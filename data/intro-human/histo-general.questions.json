@@ -1,0 +1,257 @@
+[
+ {
+  "id": "h5-1",
+  "source": "考古（105、106 年）",
+  "num": 1,
+  "stem": "Which type of junctional complex provides a channel for small molecules to travel between neighboring cells?",
+  "options": [
+   "zonula occludens (tight junction)",
+   "zonula adherens (intermediate junction)",
+   "macula adherens (desmosome)",
+   "gap junction (nexus)"
+  ],
+  "answer": 3,
+  "explain": "**Gap junction** 由 connexin 組成通道，離子和小分子可以過。緊密連接是擋住縫隙，橋粒是固定。",
+  "tags": [],
+  "zh": "哪一種連接能讓小分子在相鄰細胞間通過？"
+ },
+ {
+  "id": "h5-2",
+  "source": "考古（105、106 年）",
+  "num": 2,
+  "stem": "Which of the following is NOT the function of epithelium?",
+  "options": [
+   "It is selectively permeable",
+   "It is designed for physical protection",
+   "It serves as a binding material by extracellular matrix",
+   "The cells can produce secretory products"
+  ],
+  "answer": 2,
+  "explain": "用細胞外基質來連接和支撐，是**結締組織**的工作。上皮幾乎沒有細胞外基質。",
+  "tags": [],
+  "zh": "何者不是上皮的功能？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-3",
+  "source": "考古（105、106 年）",
+  "num": 3,
+  "stem": "Which of the following is NOT correct about connective tissue?",
+  "options": [
+   "Blood vessels, cartilage and bone are specialized connective tissues",
+   "It is composed of cells, fibers and ground substance",
+   "Three types of fibers are collagen, reticular and elastic fibers",
+   "Tendon is classified into the dense regular connective tissue"
+  ],
+  "answer": 0,
+  "explain": "血管壁的內襯是上皮，血管是器官，不算特化的結締組織。特化的結締組織是**血液**、軟骨、骨。",
+  "tags": [],
+  "zh": "關於結締組織，何者不正確？"
+ },
+ {
+  "id": "h5-4",
+  "source": "考古（105、106 年）",
+  "num": 4,
+  "stem": "The car-wheel like nucleus could be observed in ____.",
+  "options": [
+   "macrophage",
+   "mast cell",
+   "plasma cell",
+   "fibroblast"
+  ],
+  "answer": 2,
+  "explain": "**漿細胞**的染色質一塊一塊貼在核邊，像車輪。",
+  "tags": [],
+  "zh": "哪種細胞的核像車輪？"
+ },
+ {
+  "id": "h5-5",
+  "source": "考古（105、106 年）",
+  "num": 5,
+  "stem": "The stroma of ____ is rich in reticular fibers and classified into the reticular connective tissue.",
+  "options": [
+   "lung",
+   "liver",
+   "kidney",
+   "pancreas"
+  ],
+  "answer": 1,
+  "explain": "**肝**、脾、淋巴結、骨髓的骨架都是網狀纖維（第三型膠原）。",
+  "tags": [],
+  "zh": "哪個器官的間質富含網狀纖維？"
+ },
+ {
+  "id": "h5-6",
+  "source": "考古（105、106 年）",
+  "num": 6,
+  "stem": "The wall of large arteries is abundant in ____ and ____ fibers.",
+  "options": [
+   "collagen, elastic",
+   "elastic, reticular",
+   "collagen, reticular"
+  ],
+  "answer": 0,
+  "explain": "**膠原**承受壓力，**彈性**纖維在心臟舒張時把血繼續往前推。",
+  "tags": [],
+  "zh": "大動脈壁富含哪兩種纖維？"
+ },
+ {
+  "id": "h5-7",
+  "source": "考古（105、106 年）",
+  "num": 7,
+  "stem": "Dermis is classified into ____ connective tissue.",
+  "options": [
+   "loose",
+   "reticular",
+   "dense regular",
+   "dense irregular"
+  ],
+  "answer": 3,
+  "explain": "真皮各方向都會被拉，膠原排得很亂，所以是**緻密不規則**。肌腱才是緻密規則。",
+  "tags": [],
+  "zh": "真皮屬於哪一種結締組織？"
+ },
+ {
+  "id": "h3-4",
+  "source": "考古（103 年）",
+  "num": 4,
+  "stem": "What kind of way does the sebaceous gland secrete?",
+  "options": [
+   "Merocrine",
+   "Apocrine",
+   "Holocrine",
+   "Endocrine"
+  ],
+  "answer": 2,
+  "explain": "**Holocrine**：整個細胞裝滿油後破掉。",
+  "tags": [],
+  "zh": "皮脂腺用哪一種方式分泌？"
+ },
+ {
+  "id": "h3-5",
+  "source": "考古（103 年）",
+  "num": 5,
+  "stem": "Which of the following is not from the fibroblast?",
+  "options": [
+   "Reticular fiber",
+   "Elastic fiber",
+   "Collagen",
+   "Muscle"
+  ],
+  "answer": 3,
+  "explain": "纖維母細胞做膠原、網狀、彈性三種纖維，**不做肌肉**。",
+  "tags": [],
+  "zh": "何者不是纖維母細胞做的？"
+ },
+ {
+  "id": "hx-1",
+  "source": "考古（年分不詳）",
+  "num": 1,
+  "stem": "Which of the following statements is NOT the function of epithelium?",
+  "options": [
+   "secretion and sensation",
+   "connection and support",
+   "selective permeability",
+   "protection"
+  ],
+  "answer": 1,
+  "explain": "**連接和支撐**是結締組織的工作。",
+  "tags": [],
+  "zh": "何者不是上皮的功能？"
+ },
+ {
+  "id": "hx-2",
+  "source": "考古（年分不詳）",
+  "num": 2,
+  "stem": "上皮細胞的表現常以下列何種特化構造增加表面積？",
+  "options": [
+   "cilia 絨毛",
+   "microvilli 微絨毛",
+   "basement membrane 基底膜",
+   "junctional complex 接合複體"
+  ],
+  "answer": 1,
+  "explain": "**微絨毛**。纖毛是用來擺動的。",
+  "tags": [],
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "hx-3",
+  "source": "考古（年分不詳）",
+  "num": 3,
+  "stem": "有關骨骼肌和平滑肌的比較，下列敘述何者錯誤？",
+  "options": [
+   "骨骼肌是多核細胞，平滑肌是單核細胞",
+   "骨骼肌細胞核為在細胞周邊，平滑肌細胞核為在中央",
+   "骨骼肌具有橫紋，平滑肌無",
+   "骨骼肌可經有絲分裂增殖，平滑肌則否"
+  ],
+  "answer": 3,
+  "explain": "骨骼肌細胞**不會分裂**，靠衛星細胞修補。平滑肌反而可以分裂。",
+  "tags": []
+ },
+ {
+  "id": "hx-4",
+  "source": "考古（年分不詳）",
+  "num": 4,
+  "stem": "胰臟外分泌細胞屬於何種分泌（secretion）方式？",
+  "options": [
+   "部分分泌（merocrine）",
+   "頂漿分泌（apocrine）",
+   "全漿分泌（holocrine）",
+   "擴散方式（diffusion）"
+  ],
+  "answer": 0,
+  "explain": "**Merocrine**，胞吐，細胞沒受傷。大多數腺體都是。",
+  "tags": []
+ },
+ {
+  "id": "hx-5",
+  "source": "考古（年分不詳）",
+  "num": 5,
+  "stem": "胸膜壁層（parietal pleura）的上皮屬於下列何者？",
+  "options": [
+   "單層扁平上皮（simple squamous epithelium）",
+   "單層柱狀上皮（simple columnar epithelium）",
+   "單層立方上皮（simple cuboidal epithelium）",
+   "移形上皮（transitional epithelium）"
+  ],
+  "answer": 0,
+  "explain": "漿膜都是**單層扁平**，叫間皮。",
+  "tags": []
+ },
+ {
+  "id": "hx-6",
+  "source": "考古（年分不詳）",
+  "num": 6,
+  "stem": "下列消化道中，哪一部位黏膜為非角質化多層扁平上皮（nonkeratinized squamous epithelium）？",
+  "options": [
+   "十二指腸",
+   "盲腸",
+   "胃",
+   "食道"
+  ],
+  "answer": 3,
+  "explain": "**食道**要耐磨。胃以下都是單層柱狀。",
+  "tags": []
+ },
+ {
+  "id": "hx-12",
+  "source": "考古（年分不詳）",
+  "num": 12,
+  "stem": "氣管的上皮組織是哪種？",
+  "options": [
+   "角質化多層扁平上皮",
+   "非角質化多層扁平上皮",
+   "偽多層柱狀上皮",
+   "transitional"
+  ],
+  "answer": 2,
+  "explain": "**偽複層柱狀**，有纖毛和杯狀細胞。",
+  "tags": []
+ }
+]

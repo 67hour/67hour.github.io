@@ -1,0 +1,267 @@
+[
+ {
+  "id": "h5-44",
+  "source": "考古（105、106 年）",
+  "num": 44,
+  "stem": "The parafollicular cells (clear cells) of thyroid gland are derived from the ____.",
+  "options": [
+   "3rd pharyngeal groove",
+   "3rd pharyngeal pouch",
+   "4th & 6th pharyngeal groove",
+   "4th & 6th pharyngeal pouch"
+  ],
+  "answer": 3,
+  "explain": "**第 4（和 6）咽囊**的 ultimopharyngeal body。是囊，不是溝。",
+  "tags": [],
+  "zh": "甲狀腺的濾泡旁細胞（C 細胞）來自哪裡？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-45",
+  "source": "考古（105、106 年）",
+  "num": 45,
+  "stem": "Thymus and ____ are both derived from the third pharyngeal pouch.",
+  "options": [
+   "thyroid gland",
+   "palatine tonsil",
+   "superior parathyroid gland",
+   "inferior parathyroid gland"
+  ],
+  "answer": 3,
+  "explain": "**下副甲狀腺**，被胸腺一起往下拖。",
+  "tags": [],
+  "zh": "胸腺和哪個構造都來自第 3 咽囊？"
+ },
+ {
+  "id": "h5-46",
+  "source": "考古（105、106 年）",
+  "num": 46,
+  "stem": "Muscles of facial expression are derived from the ____ pharyngeal arch.",
+  "options": [
+   "first",
+   "second",
+   "third",
+   "fourth"
+  ],
+  "answer": 1,
+  "explain": "**第 2 弓**，顏面神經。",
+  "tags": [],
+  "zh": "表情肌來自第幾咽弓？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-47",
+  "source": "考古（105、106 年）",
+  "num": 47,
+  "stem": "The vagus nerve innervates structures derived from the ____ pharyngeal arch.",
+  "options": [
+   "first",
+   "second",
+   "third",
+   "fourth"
+  ],
+  "answer": 3,
+  "explain": "**第 4**（和第 6）弓：上喉神經管第 4，喉返神經管第 6。",
+  "tags": [],
+  "zh": "迷走神經支配第幾咽弓來的構造？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-48",
+  "source": "考古（105、106 年）",
+  "num": 48,
+  "stem": "The tympanic membrane is derived from the ____ pharyngeal membrane.",
+  "options": [
+   "first",
+   "second",
+   "third",
+   "fourth"
+  ],
+  "answer": 0,
+  "explain": "**第 1**。外面是外耳道（溝 1），裡面是中耳（囊 1）。",
+  "tags": [],
+  "zh": "鼓膜來自第幾咽膜？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-49",
+  "source": "考古（105、106 年）",
+  "num": 49,
+  "stem": "Which of the following is derived from foramen cecum of tongue?",
+  "options": [
+   "thymus",
+   "palatine tonsil",
+   "thyroid gland",
+   "parathyroid gland"
+  ],
+  "answer": 2,
+  "explain": "**甲狀腺**從盲孔往下掉。",
+  "tags": [],
+  "zh": "何者來自舌頭的盲孔？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h1-22",
+  "source": "考古（101、104 年）",
+  "num": 22,
+  "stem": "Which structure of tongue is derived from the second pharyngeal arch?",
+  "options": [
+   "Median lingual swelling",
+   "Lateral lingual swelling",
+   "Copula",
+   "Hypopharyngeal eminence"
+  ],
+  "answer": 2,
+  "explain": "**Copula**，後來被第 3 弓蓋過去。",
+  "tags": [],
+  "zh": "舌頭的哪個構造來自第 2 咽弓？"
+ },
+ {
+  "id": "h1-26",
+  "source": "考古（101、104 年）",
+  "num": 26,
+  "stem": "Six auricular hillocks are derived from ____ and ____.",
+  "options": [
+   "maxillary prominence; mandibular prominence",
+   "mandibular prominence; the second pharyngeal arch",
+   "the second; third pharyngeal arches",
+   "the third; fourth pharyngeal arches"
+  ],
+  "answer": 1,
+  "explain": "一半在**下頷突**（第 1 弓），一半在**第 2 弓**，圍著第 1 咽溝。",
+  "tags": [],
+  "zh": "六個耳丘來自哪兩個構造？"
+ },
+ {
+  "id": "h1-27",
+  "source": "考古（101、104 年）",
+  "num": 27,
+  "stem": "The optic placode is derived from the ____ prominence.",
+  "options": [
+   "fronto-nasal",
+   "maxillary",
+   "mandibular"
+  ],
+  "answer": 0,
+  "explain": "**額鼻突**，鼻基板也是。",
+  "tags": [],
+  "zh": "視基板（optic placode）來自哪個突起？"
+ },
+ {
+  "id": "h1-28",
+  "source": "考古（101、104 年）",
+  "num": 28,
+  "stem": "The second palate is derived from ____.",
+  "options": [
+   "nasal septum",
+   "intermaxillary segment",
+   "median palatine process",
+   "lateral palatine process"
+  ],
+  "answer": 3,
+  "explain": "**側顎突**，左右往中間合。中央的 median palatine process 做的是初級顎。",
+  "tags": [],
+  "zh": "次級顎來自哪裡？"
+ },
+ {
+  "id": "h1-29",
+  "source": "考古（101、104 年）",
+  "num": 29,
+  "stem": "The naso-lacrimal groove is a cleft between ____ and ____.",
+  "options": [
+   "median nasal prominence; lateral nasal prominence",
+   "lateral nasal prominence; maxillary prominence",
+   "maxillary prominence; mandibular prominence",
+   "mandibular prominence; the second pharyngeal arch"
+  ],
+  "answer": 1,
+  "explain": "**外鼻突和上頷突**之間，以後變成鼻淚管。",
+  "tags": [],
+  "zh": "鼻淚溝在哪兩個突起之間？"
+ },
+ {
+  "id": "hx-15",
+  "source": "考古（年分不詳）",
+  "num": 15,
+  "stem": "下列有關甲狀腺（thyroid gland）及副甲狀腺（parathyroid gland）之發育，何項敘述正確？",
+  "options": [
+   "甲狀腺主要源於第三咽弓（pharyngeal arch）",
+   "上與下副甲狀腺均來自第三咽囊（pharyngeal pouch）",
+   "上與下副甲狀腺分別來自第二及第三咽囊（pharyngeal pouch）",
+   "甲狀腺亦有源自第四咽囊（pharyngeal pouch）"
+  ],
+  "answer": 3,
+  "explain": "甲狀腺的 **C 細胞來自第 4 咽囊**。上副甲狀腺是第 4，下副甲狀腺是第 3。",
+  "tags": []
+ },
+ {
+  "id": "hx-16",
+  "source": "考古（年分不詳）",
+  "num": 16,
+  "stem": "鰓竇（branchial sinus）形成的原因，肇因於胚胎時期下列何者閉鎖不全？",
+  "options": [
+   "咽囊（pharyngeal pouch）",
+   "咽弓（pharyngeal arch）",
+   "頸竇（cervical sinus）",
+   "口咽膜（oropharyngeal membrane）"
+  ],
+  "answer": 2,
+  "explain": "**頸竇**（第 2–4 咽溝合成）沒有消失，在脖子側邊留洞。",
+  "tags": []
+ },
+ {
+  "id": "hx-18",
+  "source": "考古（年分不詳）",
+  "num": 18,
+  "stem": "下列何者和下副甲狀腺（inferior parathyroid gland）有相同的胚胎起源？",
+  "options": [
+   "甲狀腺（thyroid gland）",
+   "頸竇（cervical sinus）",
+   "氣管（trachea）",
+   "胸腺（thymus）"
+  ],
+  "answer": 3,
+  "explain": "**胸腺**，都來自第 3 咽囊。",
+  "tags": []
+ },
+ {
+  "id": "hx-19",
+  "source": "考古（年分不詳）",
+  "num": 19,
+  "stem": "下列有關動脈導管（ductus arteriosus）之敘述，何者正確？",
+  "options": [
+   "源自右側第六動脈弓（aortic arch）",
+   "連接右側肺動脈（pulmonary artery）及主動脈弓（aortic arch）",
+   "出生後，閉鎖形成動脈韌帶（ligamentum arteriosum）",
+   "右側喉返神經（recurrent laryngeal nerve）自動脈韌帶（ligamentum arteriosum）旁通過"
+  ],
+  "answer": 2,
+  "explain": "出生後閉合成**動脈韌帶**。它來自左側第 6 弓，繞過它的是左邊的喉返神經。",
+  "tags": []
+ },
+ {
+  "id": "hx-20",
+  "source": "考古（年分不詳）",
+  "num": 20,
+  "stem": "下列何者做為前唇顎裂（cleft lip and palate）和後唇顎裂分界的指標？",
+  "options": [
+   "盲孔（foramen cecum）",
+   "門齒窩（incisive fossa）",
+   "大顎管（greater palatine canal）",
+   "軟圓孔（foramen ovale）"
+  ],
+  "answer": 1,
+  "explain": "**門齒窩**，初級顎和次級顎交接的地方。",
+  "tags": []
+ }
+]

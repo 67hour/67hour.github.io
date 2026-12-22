@@ -1,0 +1,137 @@
+[
+ {
+  "id": "h5-12",
+  "source": "考古（105、106 年）",
+  "num": 12,
+  "stem": "Which of the following is NOT correct statement about fertilization?",
+  "options": [
+   "The usual site is in the ampulla of the uterine tube",
+   "Sperms must finish capacitation and acrosome reaction to cause lysis of the zona pellucida",
+   "Oocytes must finish cortical reaction and 2nd meiosis to permit sperms penetration",
+   "The second polar body will appear after fertilization"
+  ],
+  "answer": 2,
+  "explain": "皮質反應和第二次減數分裂是精子進來**之後**才發生，用來擋住其他精子，不是讓精子進來的條件。",
+  "tags": [],
+  "zh": "關於受精，何者不正確？"
+ },
+ {
+  "id": "h5-13",
+  "source": "考古（105、106 年）",
+  "num": 13,
+  "stem": "Compaction is occurred at ____ stage of zygote cleavage.",
+  "options": [
+   "four-cell",
+   "eight-cell",
+   "morula",
+   "blastocyst"
+  ],
+  "answer": 1,
+  "explain": "**8 細胞期**。之後細胞緊貼，不再分開。",
+  "tags": [],
+  "zh": "緊密化（compaction）發生在卵裂的哪一期？"
+ },
+ {
+  "id": "h5-14",
+  "source": "考古（105、106 年）",
+  "num": 14,
+  "stem": "Hatching from zona pellucida is occurred at ____ stage.",
+  "options": [
+   "four-cell",
+   "eight-cell",
+   "morula",
+   "blastocyst"
+  ],
+  "answer": 3,
+  "explain": "**囊胚**約第 5 天脫掉透明帶，才能黏上子宮內膜。",
+  "tags": [],
+  "zh": "從透明帶孵化（hatching）發生在哪一期？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-15",
+  "source": "考古（105、106 年）",
+  "num": 15,
+  "stem": "Which hormone could be used to detect implantation and pregnancy?",
+  "options": [
+   "estrogen",
+   "progesterone",
+   "luteinizing hormone",
+   "human chorionic gonadotropin"
+  ],
+  "answer": 3,
+  "explain": "**hCG** 由融合滋養層做，著床後才有，所以拿來驗孕。",
+  "tags": [],
+  "zh": "哪個激素可以用來偵測著床和懷孕？"
+ },
+ {
+  "id": "h5-16",
+  "source": "考古（105、106 年）",
+  "num": 16,
+  "stem": "At birth, all primary oocytes in ovary have arrested at ____ of first meiotic division (meiosis I).",
+  "options": [
+   "interphase",
+   "prophase",
+   "metaphase",
+   "anaphase",
+   "telophase"
+  ],
+  "answer": 1,
+  "explain": "**前期（prophase I）**。排卵時才停在第二次減數分裂的中期。",
+  "tags": [],
+  "zh": "出生時，卵巢裡的初級卵母細胞停在第一次減數分裂的哪一期？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-17",
+  "source": "考古（105、106 年）",
+  "num": 17,
+  "stem": "Spermatids are gradually transformed into mature sperms during a process known as ____.",
+  "options": [
+   "capacitation",
+   "acrosome reaction",
+   "spermatogenesis",
+   "spermiogenesis"
+  ],
+  "answer": 3,
+  "explain": "**Spermiogenesis** 只指最後的改裝。Spermatogenesis 是從精原細胞開始的全部過程。",
+  "tags": [],
+  "zh": "精細胞逐漸變成成熟精子的過程叫什麼？"
+ },
+ {
+  "id": "h5-18",
+  "source": "考古（105、106 年）",
+  "num": 18,
+  "stem": "Which cells of embryo could release enzymes to invade maternal endometrial connective tissue?",
+  "options": [
+   "epiblast",
+   "hypoblast",
+   "cytotrophoblast",
+   "syncytiotrophoblast"
+  ],
+  "answer": 3,
+  "explain": "**融合滋養層**最前線，挖開內膜，也做 hCG。",
+  "tags": [],
+  "zh": "胚胎的哪種細胞會放酵素侵入母體子宮內膜？"
+ },
+ {
+  "id": "h5-24",
+  "source": "考古（105、106 年）",
+  "num": 24,
+  "stem": "Sertoli cells in testis and follicular cells in ovary are derived from ____ and ____ sex cord cells, respectively.",
+  "options": [
+   "medullary, cortical",
+   "cortical, medullary",
+   "medullary, medullary",
+   "cortical, cortical"
+  ],
+  "answer": 0,
+  "explain": "男生留**髓質**，女生留**皮質**。",
+  "tags": [],
+  "zh": "睪丸的 Sertoli 細胞和卵巢的濾泡細胞，分別來自哪種性索？"
+ }
+]

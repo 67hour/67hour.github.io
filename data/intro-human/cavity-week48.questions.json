@@ -1,0 +1,154 @@
+[
+ {
+  "id": "h5-26",
+  "source": "考古（105、106 年）",
+  "num": 26,
+  "stem": "Which of the following could seal off pericardio-peritoneal canals?",
+  "options": [
+   "septum transversum",
+   "pleuro-peritoneal membrane",
+   "body wall mesoderm",
+   "esophageal mesoderm"
+  ],
+  "answer": 1,
+  "explain": "**胸腹膜**在第 7 週關上。關不好就是先天性橫膈疝氣。",
+  "tags": [],
+  "zh": "哪個構造把心包腹膜管關起來？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-27",
+  "source": "考古（105、106 年）",
+  "num": 27,
+  "stem": "Central tendon of diaphragm is derived from ____.",
+  "options": [
+   "septum transversum",
+   "pleuro-peritoneal membrane",
+   "body wall mesoderm",
+   "esophageal mesoderm"
+  ],
+  "answer": 0,
+  "explain": "**Septum transversum**。",
+  "tags": [],
+  "zh": "橫膈的中央腱來自哪裡？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-28",
+  "source": "考古（105、106 年）",
+  "num": 28,
+  "stem": "The crura of diaphragm are derived from ____.",
+  "options": [
+   "septum transversum",
+   "pleuro-peritoneal membrane",
+   "body wall mesoderm",
+   "esophageal mesoderm"
+  ],
+  "answer": 3,
+  "explain": "**食道中胚層**，往後夾住主動脈，固定在腰椎。",
+  "tags": [],
+  "zh": "橫膈的腳（crura）來自哪裡？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h1-7",
+  "source": "考古（101、104 年）",
+  "num": 7,
+  "stem": "____ can divide primitive pericardial cavity into three cavities.",
+  "options": [
+   "Pleuro-peritoneal membranes",
+   "Pleuro-pericardial folds",
+   "Septum transversum",
+   "Body wall mesoderm"
+  ],
+  "answer": 1,
+  "explain": "**胸心包褶**分出一個心包腔和兩個胸膜腔。胸腹膜是後來關管子的。",
+  "tags": [],
+  "zh": "哪個構造把原始心包腔分成三個腔？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-34",
+  "source": "考古（105、106 年）",
+  "num": 34,
+  "stem": "Which of the following is correct statement about development during 4-8 week?",
+  "options": [
+   "The rostral neuropore closes more earlier than the caudal neuropore",
+   "The lower limb buds appear more earlier than the upper limb buds",
+   "The nasal pits appear more earlier than the otic pits",
+   "The eyelids appear more earlier than the lens placode"
+  ],
+  "answer": 0,
+  "explain": "頭比尾早：**前神經孔先關**。上肢芽比下肢芽早，耳比鼻早，水晶體板比眼皮早。",
+  "tags": [],
+  "zh": "關於第 4–8 週，何者正確？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-35",
+  "source": "考古（105、106 年）",
+  "num": 35,
+  "stem": "Embryos in the ____ week show spontaneous movements (reflex responses to touch).",
+  "options": [
+   "four",
+   "five",
+   "six",
+   "eight"
+  ],
+  "answer": 2,
+  "explain": "**第 6 週**。媽媽要到 17–20 週才感覺得到。",
+  "tags": [],
+  "zh": "第幾週的胚胎會自己動、碰了有反應？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-36",
+  "source": "考古（105、106 年）",
+  "num": 36,
+  "stem": "During the ____ week the intestines first enter the extra-embryonic coelom (also called umbilical herniation).",
+  "options": [
+   "four",
+   "five",
+   "six",
+   "eight"
+  ],
+  "answer": 2,
+  "explain": "**第 6 週**，肚子裝不下。第 10 週回去。",
+  "tags": [],
+  "zh": "第幾週腸子第一次跑進臍帶（生理性臍疝氣）？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-37",
+  "source": "考古（105、106 年）",
+  "num": 37,
+  "stem": "The tail-like caudal eminence has disappeared by the end of the ____ week.",
+  "options": [
+   "four",
+   "five",
+   "six",
+   "eight"
+  ],
+  "answer": 3,
+  "explain": "**第 8 週**，看起來像人了。",
+  "tags": [],
+  "zh": "尾巴在第幾週結束前消失？",
+  "rep": [
+   "其他年度"
+  ]
+ }
+]

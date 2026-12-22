@@ -1,0 +1,28 @@
+突觸與神經傳導物質
+  靜止電位
+    鉀漏出 → −70
+    鈉通道兩道門
+  電突觸
+    Gap junction、connexin
+    快、雙向
+  化學突觸
+    單向、可放大
+  釋放
+    靠岸 → 準備 → 鈣 → 融合
+    v-SNARE：synaptobrevin
+    t-SNARE：syntaxin、SNAP-25
+    鈣感應：synaptotagmin
+    NSF：拆開
+  傳導物質
+    小分子：末梢合成
+    胜肽：本體合成
+  受體
+    Ionotropic：快
+    Metabotropic：GPCR
+  電位
+    EPSP：Glu
+    IPSP：GABA、Cl⁻
+    動作電位：全有全無
+  移除
+    再回收
+    酵素：ACh

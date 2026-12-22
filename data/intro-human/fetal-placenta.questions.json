@@ -1,0 +1,180 @@
+[
+ {
+  "id": "h5-19",
+  "source": "考古（105、106 年）",
+  "num": 19,
+  "stem": "Which of the following could NOT be found in secondary stem villi of placenta?",
+  "options": [
+   "blood vessel",
+   "extra-embryonic mesoderm",
+   "cytotrophoblast",
+   "syncytiotrophoblast"
+  ],
+  "answer": 0,
+  "explain": "次級絨毛有滋養層和胚外中胚層，**血管**要到三級絨毛才出現。",
+  "tags": [],
+  "zh": "次級絨毛裡找不到什麼？"
+ },
+ {
+  "id": "h5-38",
+  "source": "考古（105、106 年）",
+  "num": 38,
+  "stem": "By the end of the ____ week, the external genitalia of males and females can be distinguishable externally.",
+  "options": [
+   "eight",
+   "ten",
+   "twelve",
+   "fourteen"
+  ],
+  "answer": 2,
+  "explain": "**第 12 週**。第 8 週外生殖器有了，但看不出來。",
+  "tags": [],
+  "zh": "第幾週結束時可以從外觀分出男女？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-39",
+  "source": "考古（105、106 年）",
+  "num": 39,
+  "stem": "Although a 22- to 25-week fetus born prematurely may survive initially, the fetus may die because its system is still immature.",
+  "options": [
+   "muscular",
+   "digestive",
+   "respiratory",
+   "urinary"
+  ],
+  "answer": 2,
+  "explain": "**呼吸**。表面張力素還不夠，肺泡會塌。",
+  "tags": [],
+  "zh": "22–25 週早產的胎兒，常因哪個系統不成熟而死亡？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-40",
+  "source": "考古（105、106 年）",
+  "num": 40,
+  "stem": "Fetal movements (quickening) are commonly felt by the mother during ____.",
+  "options": [
+   "9-12 weeks",
+   "13-16 weeks",
+   "17-20 weeks",
+   "21-25 weeks"
+  ],
+  "answer": 2,
+  "explain": "**17–20 週**，叫 quickening。",
+  "tags": [],
+  "zh": "媽媽通常在哪段時間感覺到胎動？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-41",
+  "source": "考古（105、106 年）",
+  "num": 41,
+  "stem": "Which of the following does NOT develop from zygote?",
+  "options": [
+   "umbilical cord",
+   "amnion",
+   "chorion",
+   "decidua"
+  ],
+  "answer": 3,
+  "explain": "**蛻膜**是媽媽的子宮內膜。羊膜、絨毛膜、臍帶都是胚胎的。",
+  "tags": [],
+  "zh": "何者不是受精卵發育來的？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-42",
+  "source": "考古（105、106 年）",
+  "num": 42,
+  "stem": "After the 20th week, ____ of placental membrane disappear over large areas of the villi.",
+  "options": [
+   "cytotrophoblast",
+   "syncytiotrophoblast",
+   "connective tissue core",
+   "endothelium of capillary"
+  ],
+  "answer": 0,
+  "explain": "**細胞滋養層**。剩下三層，交換更快。",
+  "tags": [],
+  "zh": "20 週後，胎盤膜的哪一層在大部分絨毛上消失？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-43",
+  "source": "考古（105、106 年）",
+  "num": 43,
+  "stem": "____ is the part of decidua that forms the maternal part of the placenta.",
+  "options": [
+   "Decidua basalis",
+   "Decidua capsularis",
+   "Decidua parietalis"
+  ],
+  "answer": 0,
+  "explain": "**基蛻膜**，在胚胎正下方。",
+  "tags": [],
+  "zh": "哪一部分的蛻膜形成胎盤的母體部分？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-50",
+  "source": "考古（105、106 年）",
+  "num": 50,
+  "stem": "The last normal menstrual period (LNMP) is 2018.01.12, the day of childbirth is ____.",
+  "options": [
+   "2018.10.05",
+   "2018.10.14",
+   "2018.10.19",
+   "2018.10.26"
+  ],
+  "answer": 2,
+  "explain": "加 280 天是 **2018.10.19**。快算：1 月減 3 是 10 月，12 日加 7 是 19 日。",
+  "tags": [],
+  "zh": "最後一次正常月經第一天是 2018.01.12，預產期是哪一天？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "hx-21",
+  "source": "考古（年分不詳）",
+  "num": 21,
+  "stem": "下列何者不是絨毛膜（chorion）的組成結構？",
+  "options": [
+   "細胞滋養層（cytotrophoblast）",
+   "融合滋養層（syncytiotrophoblast）",
+   "胚外體壁中胚層（extraembryonic somaticme soderm）",
+   "胚外臟壁中胚層（extraembryonic splanchnic mesoderm）"
+  ],
+  "answer": 3,
+  "explain": "絨毛膜有兩層滋養層加胚外**體壁**中胚層。**臟壁**的包在卵黃囊外面。",
+  "tags": []
+ },
+ {
+  "id": "hx-23",
+  "source": "考古（年分不詳）",
+  "num": 23,
+  "stem": "下列何者之血管形成臍動脈和臍靜脈？",
+  "options": [
+   "羊膜（amnion）",
+   "絨毛膜（chorion）",
+   "卵黃囊（yolk sac）",
+   "尿囊（allantois）"
+  ],
+  "answer": 3,
+  "explain": "**尿囊**的血管。",
+  "tags": []
+ }
+]

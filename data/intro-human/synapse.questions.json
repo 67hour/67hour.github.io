@@ -1,0 +1,173 @@
+[
+ {
+  "id": "h3-11",
+  "source": "考古（103 年）",
+  "num": 11,
+  "stem": "Fast IPSPs in the nervous system is mediated by (neurotransmitter) and produced by increased (ion)?",
+  "options": [
+   "Glutamate; Na+&K+",
+   "Glutamate; Cl-",
+   "GABA; Na+&K+",
+   "GABA; Cl-"
+  ],
+  "answer": 3,
+  "explain": "**GABA**（和 glycine）打開**氯**通道，氯進來，更負。",
+  "tags": [],
+  "zh": "神經系統的快速 IPSP 由什麼傳導物質、增加什麼離子的通透造成？"
+ },
+ {
+  "id": "h3-12",
+  "source": "考古（103 年）",
+  "num": 12,
+  "stem": "When a voltage gated sodium channel is at resting state?",
+  "options": [
+   "Inactivation gate is open and activation gate is closed",
+   "Activation gate and inactivation gate are both open",
+   "Activation gate is open and inactivation gate is closed",
+   "Activation gate and inactivation gate are both closed"
+  ],
+  "answer": 0,
+  "explain": "靜止時**活化門關、不活化門開**，隨時可以被打開。",
+  "tags": [],
+  "zh": "電壓門控鈉通道在靜止狀態是哪一種？"
+ },
+ {
+  "id": "h3-13",
+  "source": "考古（103 年）",
+  "num": 13,
+  "stem": "下列何者符合 All or none rule?",
+  "options": [
+   "EPSP",
+   "IPSP",
+   "AP",
+   "以上皆是"
+  ],
+  "answer": 2,
+  "explain": "只有**動作電位**。EPSP、IPSP 大小會變，也會衰減。",
+  "tags": []
+ },
+ {
+  "id": "h3-17",
+  "source": "考古（103 年）",
+  "num": 17,
+  "stem": "下列有關 inhibitory post-synaptic potential (IPSP)的敘述何者錯誤?",
+  "options": [
+   "在 post-synaptic membrane 成 hyperpolarization",
+   "K+由內向外流",
+   "可以發生在 neuromuscular junction",
+   "可透過ligand gate channel"
+  ],
+  "answer": 2,
+  "explain": "人的神經肌肉接頭只有興奮性的 ACh，**不會有 IPSP**。抑制都在脊髓和腦裡做。",
+  "tags": []
+ },
+ {
+  "id": "hx-7",
+  "source": "考古（年分不詳）",
+  "num": 7,
+  "stem": "Which of the following best describe the electrochemical force acting on potassium and sodium ions at resting membrane potential?",
+  "options": [
+   "Force on both potassium and sodium ions are to move out the cell",
+   "Force on potassium is to move out the cell and force on sodium is to move into the cell",
+   "Force on both potassium and sodium ions are to move into the cell",
+   "Force on potassium is to into move the cell and force on sodium is to move out the cell"
+  ],
+  "answer": 1,
+  "explain": "**鉀往外、鈉往內**，兩個方向相反。",
+  "tags": [],
+  "zh": "靜止時，鉀和鈉受到的電化學力往哪裡？"
+ },
+ {
+  "id": "hx-8",
+  "source": "考古（年分不詳）",
+  "num": 8,
+  "stem": "The electrical membrane potential at rest is closer to potassium's equilibrium membrane potential because?",
+  "options": [
+   "More potassium channels are open, allowing more potassium to flow out of the cell",
+   "More sodium channels are open, allowing more potassium to flow into the cell",
+   "More potassium channels are open, allowing more potassium to flow into the cell",
+   "More sodium channels are open, allowing more sodium to flow out of the cell"
+  ],
+  "answer": 0,
+  "explain": "平常開著的**漏鉀通道多**，鉀一直往外漏。",
+  "tags": [],
+  "zh": "為什麼靜止電位比較接近鉀的平衡電位？"
+ },
+ {
+  "id": "hx-9",
+  "source": "考古（年分不詳）",
+  "num": 9,
+  "stem": "Fast EPSPs in the central nervous can be mediated by (a neurotransmitter) and produced by increased (an ion) permeability",
+  "options": [
+   "Glutamate; Na+&K+",
+   "Glutamate; Cl-",
+   "GABA; Na+&K+",
+   "GABA; Cl-"
+  ],
+  "answer": 0,
+  "explain": "**Glutamate** 打開鈉鉀都能過的通道，鈉進得多，所以去極化。",
+  "tags": [],
+  "zh": "中樞的快速 EPSP 由什麼傳導物質、增加什麼離子的通透造成？"
+ },
+ {
+  "id": "hx-11",
+  "source": "考古（年分不詳）",
+  "num": 11,
+  "stem": "Which of the following does not create a graded potential?",
+  "options": [
+   "Light impinging on a photo-receptors",
+   "Touching a sensory receptor",
+   "Release of a neurotransmitter on a dendrite",
+   "The arrival of a suprathreshold stimulus at the axon hillock"
+  ],
+  "answer": 3,
+  "explain": "超過閾值的刺激到達軸丘，產生的是**動作電位**。",
+  "tags": [],
+  "zh": "何者不會產生階梯電位（graded potential）？"
+ },
+ {
+  "id": "h-sy1",
+  "source": "本站練習",
+  "num": 9,
+  "stem": "下列何者在突觸囊泡的膜上（v-SNARE）？",
+  "options": [
+   "Syntaxin",
+   "SNAP-25",
+   "Synaptobrevin（VAMP）",
+   "NSF"
+  ],
+  "answer": 2,
+  "explain": "**Synaptobrevin** 在囊泡上。Syntaxin 和 SNAP-25 在細胞膜上。NSF 是拆拉鍊的 ATPase。",
+  "tags": []
+ },
+ {
+  "id": "h-sy2",
+  "source": "本站練習",
+  "num": 10,
+  "stem": "哪個蛋白感應鈣離子，觸發囊泡融合？",
+  "options": [
+   "Synaptotagmin",
+   "Clathrin",
+   "Connexin",
+   "Synapsin"
+  ],
+  "answer": 0,
+  "explain": "**Synaptotagmin** 結合鈣後改變形狀，讓兩片膜融合。Clathrin 管回收，connexin 做間隙連接。",
+  "tags": []
+ },
+ {
+  "id": "h-sy3",
+  "source": "本站練習",
+  "num": 11,
+  "stem": "多數單胺類傳導物質（例如 serotonin）最主要靠什麼方式從突觸間隙移除？",
+  "options": [
+   "酵素在間隙中水解",
+   "再回收 reuptake",
+   "被血液沖走",
+   "進入突觸後細胞"
+  ],
+  "answer": 1,
+  "explain": "單胺類主要靠**再回收**，SSRI 擋的就是它。乙醯膽鹼才主要靠酵素水解。",
+  "tags": []
+ }
+]

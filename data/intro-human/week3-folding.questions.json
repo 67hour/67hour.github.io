@@ -1,0 +1,161 @@
+[
+ {
+  "id": "h5-20",
+  "source": "考古（105、106 年）",
+  "num": 20,
+  "stem": "The neurenteric canal communicate with ____.",
+  "options": [
+   "amniotic cavity, chorionic cavity",
+   "amniotic cavity, yolk sac",
+   "chorionic cavity, yolk sac",
+   "intra-embryonic cavity, yolk sac"
+  ],
+  "answer": 1,
+  "explain": "它把上面的**羊膜腔**和下面的**卵黃囊**短暫打通。",
+  "tags": [],
+  "zh": "神經腸管（neurenteric canal）連通哪兩個腔？"
+ },
+ {
+  "id": "h5-21",
+  "source": "考古（105、106 年）",
+  "num": 21,
+  "stem": "Which of the following is between somatic mesoderm and visceral mesoderm after fusion of lateral folding?",
+  "options": [
+   "intra-embryonic coelom",
+   "extra-embryonic coelom",
+   "amniotic cavity",
+   "chorionic cavity"
+  ],
+  "answer": 0,
+  "explain": "側板中胚層裂開的空隙就是**胚內體腔**，以後是胸腔和腹腔。胚外的是絨毛膜腔。",
+  "tags": [],
+  "zh": "左右摺疊癒合後，體壁中胚層和臟壁中胚層之間是什麼？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-22",
+  "source": "考古（105、106 年）",
+  "num": 22,
+  "stem": "Kidney of urinary system is derived from ____.",
+  "options": [
+   "paraxial mesoderm",
+   "intermediate mesoderm",
+   "splanchnopleuric mesoderm",
+   "somatopleuric mesoderm"
+  ],
+  "answer": 1,
+  "explain": "**中間中胚層**負責泌尿和生殖。",
+  "tags": [],
+  "zh": "腎臟來自哪裡？"
+ },
+ {
+  "id": "h5-23",
+  "source": "考古（105、106 年）",
+  "num": 23,
+  "stem": "Spinal ganglion is derived from ____ cells.",
+  "options": [
+   "neural crest",
+   "neural tube",
+   "paraxial mesoderm",
+   "intermediate mesoderm"
+  ],
+  "answer": 0,
+  "explain": "周邊的神經節都來自**神經脊**，腦和脊髓才來自神經管。",
+  "tags": [],
+  "zh": "脊神經節來自哪種細胞？"
+ },
+ {
+  "id": "h5-25",
+  "source": "考古（105、106 年）",
+  "num": 25,
+  "stem": "The primordial heart begins to beat at day ____ after fertilization.",
+  "options": [
+   "10",
+   "15",
+   "20",
+   "25"
+  ],
+  "answer": 2,
+  "explain": "約 21–22 天，選項中最接近的是 **20**。",
+  "tags": [],
+  "zh": "原始心臟在受精後第幾天開始跳？"
+ },
+ {
+  "id": "h5-29",
+  "source": "考古（105、106 年）",
+  "num": 29,
+  "stem": "Epithelium of respiratory tract is derived from ____.",
+  "options": [
+   "ectoderm",
+   "endoderm",
+   "somatic mesoderm",
+   "visceral mesoderm"
+  ],
+  "answer": 1,
+  "explain": "呼吸道從前腸長出來，上皮是**內胚層**。軟骨和肌肉才是中胚層。",
+  "tags": [],
+  "zh": "呼吸道上皮來自哪裡？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-30",
+  "source": "考古（105、106 年）",
+  "num": 30,
+  "stem": "The excretion portion of liver and pancreas is derived from ____.",
+  "options": [
+   "ectoderm",
+   "endoderm",
+   "somatic mesoderm",
+   "visceral mesoderm"
+  ],
+  "answer": 1,
+  "explain": "都是前腸長出來的芽，屬於**內胚層**。",
+  "tags": [],
+  "zh": "肝和胰的外分泌部分來自哪裡？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-31",
+  "source": "考古（105、106 年）",
+  "num": 31,
+  "stem": "Which of the following cell is derived from mesoderm?",
+  "options": [
+   "primordial germ cell",
+   "blood island",
+   "epithelium of GI tract",
+   "neural crest cell"
+  ],
+  "answer": 1,
+  "explain": "**血島**是最早的血管和血球，來自胚外中胚層。神經脊是外胚層，腸胃上皮是內胚層。",
+  "tags": [],
+  "zh": "下列哪種細胞來自中胚層？",
+  "rep": [
+   "其他年度"
+  ]
+ },
+ {
+  "id": "h5-33",
+  "source": "考古（105、106 年）",
+  "num": 33,
+  "stem": "Allantois is an endodermal diverticulum of ____.",
+  "options": [
+   "foregut",
+   "midgut",
+   "hindgut",
+   "yolk sac"
+  ],
+  "answer": 2,
+  "explain": "**後腸**。它的血管以後變成臍血管。",
+  "tags": [],
+  "zh": "尿囊是從哪裡長出來的內胚層小管？",
+  "rep": [
+   "其他年度"
+  ]
+ }
+]

@@ -722,35 +722,51 @@
    "chapters": [
     {
      "id": "body-overview",
-     "title": "人體結構概論"
+     "title": "人體結構概論",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "gamete-week12",
-     "title": "配子生成與第一、二週"
+     "title": "配子生成與第一、二週",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "week3-folding",
-     "title": "第三週與胚胎摺疊"
+     "title": "第三週與胚胎摺疊",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "cavity-week48",
-     "title": "體腔與第 4–8 週"
+     "title": "體腔與第 4–8 週",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "fetal-placenta",
-     "title": "胎兒期、胎盤與胎膜"
+     "title": "胎兒期、胎盤與胎膜",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "pharyngeal-arch",
-     "title": "咽弓器官"
+     "title": "咽弓器官",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "synapse",
-     "title": "突觸傳遞與神經傳導物質"
+     "title": "突觸傳遞與神經傳導物質",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "histo-general",
-     "title": "組織學總論與結締組織"
+     "title": "組織學總論與結締組織",
+     "ready": true,
+     "teach": true
     },
     {
      "id": "nat",
@@ -759,7 +775,8 @@
      "nat": true
     }
    ],
-   "term": "2-2"
+   "term": "2-2",
+   "know": true
   },
   {
    "id": "musculoskeletal",
