@@ -139,87 +139,100 @@
      "id": "bact",
      "title": "細菌構造、代謝、遺傳與滅菌",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "path",
      "title": "細菌致病機制",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "inna",
      "title": "先天免疫與補體",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "antb",
      "title": "抗體與 B 細胞發育",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "tdev",
      "title": "MHC 與 T 細胞發育",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "tact",
      "title": "T 細胞活化與細胞合作",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "infe",
      "title": "抗感染免疫與免疫缺陷",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "gpos",
      "title": "葡萄球菌、鏈球菌、腸球菌",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "bacl",
      "title": "芽孢桿菌、白喉桿菌、李斯特菌",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "ente",
      "title": "腸內菌科與弧菌",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "neis",
      "title": "奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "fung",
      "title": "真菌與抗真菌藥",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "viro",
      "title": "病毒總論與抗病毒藥",
      "ready": true,
      "exam": "期中",
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "herp",

@@ -1,0 +1,26 @@
+腸內菌科與弧菌
+  鑑定
+    Oxidase(−)、發酵葡萄糖
+    乳糖＋：E. coli、Klebsiella
+    乳糖−：Salmonella、Shigella、Proteus
+    O＝LPS、H＝鞭毛、K＝莢膜
+  E. coli
+    ETEC：水瀉、LT、ST
+    EPEC：嬰兒
+    EHEC：Shiga、血便、HUS
+    EIEC：像 Shigella
+    UPEC：P fimbriae
+  Salmonella
+    10⁵、會動、H₂S
+    Typhi：只有人、膽囊
+  Shigella
+    10–100、不動
+    逃到細胞質、血便
+  Vibrio（oxidase＋）
+    霍亂：Gs → cAMP、ORS
+    腸炎弧菌：海鮮
+    V. vulnificus：肝病
+  其他
+    Klebsiella：肝膿瘍
+    Proteus：urease、結石
+    Y. pestis：鼠蚤

@@ -1,0 +1,27 @@
+病毒總論與抗病毒藥
+  本質
+    一種核酸、無核糖體
+    絕對寄生
+  複製步驟
+    附著 → 進入 → 脫殼 → 合成 → 組裝 → 釋放
+  基因體
+    (＋)RNA：直接轉譯
+    (−)RNA：自帶 RdRp
+    DNA：在核（痘病毒例外）
+    RNA：細胞質（流感、反轉錄例外）
+  套膜
+    有：出芽、怕酒精
+    無：裂解、耐環境
+  留下來
+    潛伏：HSV、VZV
+    持續：HBV、HIV
+  噬菌體
+    溶解：廣泛轉導
+    溶原：特殊轉導、給毒素基因
+  藥
+    脫殼：amantadine
+    DNA polymerase：acyclovir（TK）、ganciclovir（UL97）、foscarnet
+    反轉錄：AZT
+    RNA polymerase：remdesivir
+    蛋白酶：-navir
+    釋放：oseltamivir

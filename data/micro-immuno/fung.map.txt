@@ -1,0 +1,29 @@
+真菌與抗真菌藥
+  構造
+    Ergosterol 細胞膜
+    β-glucan、chitin 細胞壁
+  型態
+    酵母：Candida、Cryptococcus
+    黴菌
+      Aspergillus：有分隔、45°
+      毛黴：無分隔、90°、DKA
+    雙型性：25°C 絲、37°C 酵母
+      Histoplasma：蝙蝠
+      Coccidioides：球囊
+      Blastomyces：寬基底
+      Sporothrix：玫瑰刺
+  Candida
+    Germ tube
+    C. krusei：fluconazole 抗藥
+  Cryptococcus
+    鴿糞、莢膜、腦膜炎
+    India ink
+  藥
+    Azole：14α-demethylase
+    Terbinafine：squalene epoxidase
+    Amphotericin B：打洞、傷腎
+    Echinocandin：β-glucan
+    Flucytosine：5-FU
+  表淺
+    皮癬菌
+    Malassezia：花斑癬

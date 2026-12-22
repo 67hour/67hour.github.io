@@ -1,0 +1,27 @@
+抗感染免疫與免疫缺陷
+  警報
+    PAMP、DAMP
+    IFN-α、β：抗病毒狀態
+    Inflammasome → IL-1β、IL-18
+    NETs
+  T 細胞缺陷
+    XSCID：IL2RG、T−B＋NK−
+    RAG：T−B−NK＋
+    ADA：體隱性
+  B 細胞缺陷
+    XLA：BTK、沒有 B 細胞
+    Hyper-IgM：CD40L
+    IgA 缺乏：最常見
+    6 個月後發病
+  吞噬細胞
+    CGD：NADPH oxidase、catalase(＋)
+    LAD-1：CD18、沒有膿
+  補體
+    C1、C2、C4：像 SLE
+    C3：化膿菌
+    C5–C9：Neisseria
+  看感染猜
+    分枝桿菌：IL-12／IFN-γ
+    念珠菌：Th17
+  治療
+    補、重建、修

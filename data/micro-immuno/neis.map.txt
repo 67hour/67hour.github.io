@@ -1,0 +1,22 @@
+奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌
+  Neisseria（G− 雙球菌、oxidase＋）
+    腦膜炎：莢膜、maltose、疫苗
+      紫斑、腎上腺出血
+      C5–C9 缺乏
+    淋病：沒有莢膜
+      抗原變異、相位變異
+      PID、不孕
+      NAAT
+  Campylobacter
+    42°C、微需氧、雞肉
+    Guillain-Barré
+  H. pylori
+    Urease
+    CagA、VacA
+    潰瘍、胃癌、MALT
+    尿素呼氣試驗
+  Pseudomonas
+    需氧、pyocyanin
+    ExoA → EF-2
+    燒燙傷、CF、插管
+    多重抗藥

@@ -1,0 +1,21 @@
+抗體與 B 細胞發育
+  結構
+    Fab：抓抗原
+    Fc：後續功能、決定類別
+  五類
+    IgM：最先、五聚體、補體最強
+    IgG：最多、過胎盤
+    IgA：黏膜、secretory component
+    IgE：過敏、寄生蟲
+    J chain：IgM、IgA
+  見抗原前（骨髓）
+    D-J → V-DJ → κ → λ
+    RAG：RSS 12／23
+    Artemis：P 核苷酸
+    TdT：N 核苷酸
+    CDR3 變異最大
+  見抗原後（生發中心）
+    AID
+      超突變
+      類別轉換
+    親和力成熟＝突變＋篩選

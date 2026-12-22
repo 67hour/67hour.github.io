@@ -1,0 +1,30 @@
+細菌構造、代謝、遺傳與滅菌
+  共通
+    沒有核膜、70S
+    轉錄轉譯同時
+  外殼
+    G(+)：厚肽聚糖、磷壁酸
+    G(−)：外膜、LPS、周質空間
+    LPS：Lipid A 毒性、O antigen 分型
+    革蘭染色：測牆厚
+  肽聚糖
+    NAG–NAM：溶菌酶切
+    交聯：青黴素擋
+  內孢子
+    Bacillus、Clostridium
+    冬眠，不是繁殖
+  滅菌
+    121°C、15 psi、15–20 分
+    環氧乙烷、戊二醛、gamma
+    酒精不殺孢子
+  生長曲線
+    Lag、Log、Stationary、Death
+    厭氧菌缺 SOD、catalase
+  基因轉移
+    Transformation
+    Transduction
+    Conjugation
+    Transposon（同一細胞）
+  調控
+    lac：可誘導
+    trp：可抑制

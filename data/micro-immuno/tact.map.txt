@@ -1,0 +1,23 @@
+T 細胞活化與細胞合作
+  三個訊號
+    1：TCR–MHC
+    2：CD28–B7
+      沒有 → anergy
+    3：細胞激素
+  煞車
+    CTLA-4、PD-1
+  訊息
+    Lck → ZAP-70 → Ca²⁺ → calcineurin → NFAT → IL-2
+  Th 分化
+    Th1：IL-12、T-bet、IFN-γ
+    Th2：IL-4、GATA3、IL-5
+    Th17：TGF-β＋IL-6、RORγt
+    Treg：TGF-β、FoxP3
+    Tfh：Bcl-6、IL-21
+  幫 B 細胞
+    CD40L–CD40
+    IL-4 → IgE
+    TGF-β → IgA
+    IFN-γ → IgG
+  CTL
+    Perforin、granzyme、FasL

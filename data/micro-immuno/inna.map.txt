@@ -1,0 +1,28 @@
+先天免疫與補體
+  認敵人
+    TLR4：LPS
+    TLR5：鞭毛
+    TLR3：dsRNA
+    TLR7、8：ssRNA
+    TLR9：CpG DNA
+  白血球移行
+    Selectin 滾動
+    Chemokine 觸發
+    Integrin 黏牢
+    LAD-1：CD18 缺陷、沒有膿
+  補體
+    古典：抗體、C1
+    凝集素：MBL
+    替代：C3 自發、Factor B、D
+    C3b 調理
+    C3a、C5a 發炎
+    C5b–9 打洞 → Neisseria
+  NK 細胞
+    Missing self
+    ITIM 煞車
+  ILC
+    1：IFN-γ
+    2：IL-5、IL-13
+    3：IL-17、IL-22
+  殺細胞
+    FasL、TNF、perforin＋granzyme

@@ -1,0 +1,18 @@
+> 真菌是**真核生物**，和我們太像，所以能用的藥很少。主線是兩個問題：**它和人差在哪裡（藥打哪裡）**，和**它在體內長什麼樣（怎麼認）**。
+## 1. 和人不同的地方只有兩個
+::vs 細胞膜：ergosterol|人是 cholesterol;Azole 擋合成;Amphotericin B 直接打洞（也會傷到人的膜，所以傷腎） || 細胞壁：β-glucan、chitin|人沒有細胞壁;Echinocandin 擋 β-glucan;副作用小;對隱球菌無效
+**Flucytosine** 進到真菌才變成 5-FU，常和 amphotericin B 一起治隱球菌腦膜炎。
+## 2. 兩種樣子，和會變身的
+::flow 酵母|單顆、出芽：Candida、Cryptococcus > 黴菌|長絲：Aspergillus、毛黴 > 雙型性|外面 25°C 是黴菌，體內 37°C 是酵母
+吸進去的是輕飄飄的孢子，進到身體變成酵母，在巨噬細胞裡活。例外：**Coccidioides 在體內是大球囊**。
+## 3. 看菌絲分兩種致命黴菌
+::vs Aspergillus|細、**有分隔**、45° 分枝;白血球低下的人;侵犯血管 → 肺栓塞壞死;舊空洞裡長菌球 || 毛黴 Mucor、Rhizopus|寬、**沒有分隔**、90° 分枝;糖尿病酮酸中毒;從鼻竇往眼睛、腦壞死;要馬上清創
+::ask 為什麼糖尿病酮酸中毒的人特別容易得毛黴？ || 酸性環境讓鐵從運鐵蛋白放出來，血糖又高，毛黴長得很快；白血球功能也變差。
+## 4. 念珠菌與隱球菌
+**Candida** 本來就住在你身上。抗生素殺掉細菌、類固醇壓住免疫，它就長出來。皮膚黏膜靠 **T 細胞（Th17）**，血流靠**嗜中性球**。germ tube 陽性就是 C. albicans。
+**Cryptococcus** 從鴿糞吸進來，厚莢膜躲吞噬，喜歡跑到腦。AIDS 病人慢性頭痛要想到它。India ink 把背景染黑，莢膜是一圈透明。
+::flow C. krusei|天生抗 fluconazole > 隱球菌|echinocandin 無效 > 毛黴|voriconazole 無效，要 amphotericin B
+## 5. 地方性雙型真菌：用故事認
+::vs 吸進去的|Histoplasma：蝙蝠洞、塞滿巨噬細胞;Coccidioides：沙漠、球囊;Blastomyces：寬基底出芽;Paracoccidioides：舵輪狀 || 其他|Sporothrix：玫瑰刺，沿淋巴管一顆一顆;Talaromyces marneffei：東南亞、AIDS
+## 6. 只在表面的
+皮癬菌吃角蛋白，所以只在皮膚、頭髮、指甲。Malassezia 造成花斑癬，顯微鏡像義大利麵加肉丸。

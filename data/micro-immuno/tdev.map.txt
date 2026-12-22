@@ -1,0 +1,23 @@
+MHC 與 T 細胞發育
+  MHC I
+    有核細胞、給 CD8
+    內源：proteasome → TAP → ER
+    胜肽 8–10、β2-microglobulin
+  MHC II
+    APC、給 CD4
+    外源：invariant chain → CLIP → HLA-DM
+    胜肽 13–17
+  交叉呈現
+    樹突細胞 → CD8
+  胸腺
+    DN：β 鏈
+    DP：α 鏈
+    正向選擇：皮質、認得自己 MHC
+    負向選擇：髓質、AIRE
+    SP：畢業
+  TCR
+    CD3、ITAM
+    沒有超突變
+  γδ T
+    不受 MHC 限制
+    守在上皮

@@ -1,0 +1,27 @@
+細菌致病機制
+  五關
+    進入 → 黏附 → 躲避 → 傷害 → 離開
+  黏附
+    Adhesin、線毛
+    Biofilm
+    Quorum sensing
+  外毒素
+    蛋白質、怕熱、可做類毒素
+    A-B：B 黏、A 傷
+      EF-2：白喉、ExoA
+      cAMP：霍亂、LT、百日咳、EF
+      神經：破傷風、肉毒
+    超級抗原：TSST-1、SpeA
+  內毒素
+    Lipid A → TLR4
+    發燒、休克
+    LAL 檢測
+  躲免疫
+    莢膜
+    抗原變異
+    IgA protease
+    Protein A
+    擋溶體融合
+    逃到細胞質
+  致病島
+    可水平轉移

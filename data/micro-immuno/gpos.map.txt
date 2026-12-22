@@ -1,0 +1,21 @@
+葡萄球菌、鏈球菌、腸球菌
+  葡萄球菌 catalase(＋)
+    S. aureus：coagulase(＋)
+      膿瘍
+      SSSS：水泡無菌
+      TSST-1
+      食物中毒 1–6 小時
+      MRSA：mecA → PBP2a
+    S. epidermidis：導管、biofilm
+    S. saprophyticus：年輕女性泌尿道、novobiocin 抗性
+  鏈球菌 catalase(−)
+    A 群：β、bacitracin 敏感
+      擴散、壞死性筋膜炎
+      風濕熱：咽炎後、分子擬態
+      腎炎：免疫複合物
+    B 群：CAMP(＋)、新生兒
+    肺炎：α、optochin 敏感、莢膜
+    草綠色：α、optochin 抗性、心內膜炎
+  腸球菌
+    6.5% NaCl、膽汁
+    VRE
