@@ -466,7 +466,8 @@
      "note": "和今年重複的已併入上一組",
      "key": "y113"
     }
-   ]
+   ],
+   "know": true
   },
   {
    "id": "biochem",
@@ -523,7 +524,8 @@
      "note": "歷屆不只出現一次的題目",
      "key": "rep"
     }
-   ]
+   ],
+   "know": true
   },
   {
    "id": "parasitology",
@@ -601,7 +603,8 @@
      "note": "歷屆不只出現一次的題目",
      "key": "rep"
     }
-   ]
+   ],
+   "know": true
   },
   {
    "id": "epidemiology",
@@ -691,7 +694,8 @@
      "note": "去年的考卷，答案對過",
      "key": "ef"
     }
-   ]
+   ],
+   "know": true
   },
   {
    "id": "intro-human",

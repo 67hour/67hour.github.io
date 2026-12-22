@@ -1,0 +1,130 @@
+#### 革蘭氏陽性與陰性 | bact | mid-y-2,mid-113-3,mid-y-3 | gram|革蘭|LPS|teichoic | 114、113 都考
+1 陽性：很厚的肽聚糖，抓得住結晶紫。陰性：很薄，外面多一層外膜，酒精一洗就掉色。
+|陽性|陰性|
+|厚肽聚糖、teichoic acid|薄肽聚糖、外膜、LPS|
+|沒有周質空間|有周質空間|
+x 內毒素是 LPS 的 lipid A，只有陰性有。
+m 陽厚紫，陰薄紅。
+#### 滅菌與內孢子 | bact | mid-y-6,mid-y-12,mid-y-13,mid-113-12 | steril|spore|孢子|滅菌|消毒 | 114、113 都考
+1 孢子有 dipicolinic acid 和鈣，沒有水，所以耐熱耐乾。
+|用在哪|方法|
+|耐熱器械|高壓蒸氣 121°C、15–20 分、15 psi|
+|怕熱的器材|ethylene oxide|
+|內視鏡|glutaraldehyde 等高層次消毒|
+|皮膚、手|chlorhexidine|
+x 酒精殺不死孢子。
+m 121、15、15。
+#### 基因怎麼搬家 | bact | mid-y-11,mid-y-9,m1-20 | conjugat|transduc|transform|plasmid|質體 | 考過多次
+1 三種方式只差在誰幫忙搬。
+|方式|靠什麼|
+|轉形 transformation|直接撿環境裡的 DNA|
+|轉導 transduction|噬菌體|
+|接合 conjugation|性纖毛，兩菌接觸|
+x 需要直接接觸的是接合。
+m 撿、毒、牽手。
+#### A–B 毒素與超級抗原 | path | mid-y-14,mid-y-16,mn12 | toxin|毒素|superantigen | 114 考過
+1 B 找細胞表面的受體，A 進去作用。超級抗原不進細胞，直接把 MHC II 和 TCR 的 Vβ 夾在一起，一次叫醒很多 T 細胞。
+|毒素|A 做什麼|
+|白喉、綠膿 exotoxin A|ADP 核糖化 EF-2，蛋白質停工|
+|霍亂、LT|Gs 一直開，cAMP 上升|
+|百日咳|Gi 關掉，cAMP 上升|
+|志賀|切 28S rRNA|
+x 霍亂動的是 Gs，百日咳動的是 Gi，結果都是 cAMP 上升。
+m B 是門票，A 是炸彈。
+#### 補體三條路 | inna | m2-35,m2-19,m2-36,m2-32 | complement|C3|補體 | 考過多次
+1 三條路在 C3 convertase 會合，之後都一樣。
+|路徑|起頭|C3 convertase|
+|經典|IgG、IgM、C1q|C4b2a|
+|凝集素|MBL 抓甘露糖|C4b2a|
+|替代|C3b 自己黏上去|C3bBb|
+x MAC 是 C5b–C9。最先發現的是經典，感染最早動的是替代。
+m 三條路，C3 會合。
+#### NK 細胞 | inna | m2-27,m2-25,m2-11 | NK|KIR|NKG2 | 考過多次
+1 平常被 MHC I 按住煞車（KIR、CD94/NKG2A）。病毒或腫瘤把 MHC I 藏起來，煞車放掉就殺。
+x NK 是先天免疫，沒有抗原專一性，也不用先接觸過。
+m 沒帶證件就抓。
+#### 五種抗體 | antb | mid-113-72,m3-15,m3-7,m3-13 | IgG|IgM|IgA|IgE|antibod | 考過多次
+1 尾巴（Fc）決定去哪裡、叫誰。
+|抗體|重點|
+|IgM|第一個出來，五聚體，補體最強|
+|IgG|血中最多，唯一過胎盤|
+|IgA|黏膜、初乳，雙體|
+|IgE|過敏、寄生蟲，黏肥大細胞|
+|IgD|naive B 細胞表面|
+x IgM 不能過胎盤，新生兒有 IgM 表示自己感染。J chain 在 IgM 和 IgA。
+m G 過胎盤，A 顧黏膜，M 打先鋒。
+#### 重組、突變、換班 | antb | mid-113-73,mid-y-62,mid-113-53,m3-14 | RAG|AID|somatic|switch|重組 | 114、113 都考
+1 骨髓裡用 RAG 抽 V(D)J，還沒遇到抗原。生發中心裡用 AID，遇到抗原之後才做。
+|事件|酵素|地點|
+|V(D)J 重組|RAG、TdT|骨髓|
+|體細胞超突變|AID|生發中心|
+|類型轉換|AID|生發中心|
+x TCR 不會體細胞超突變。換班只換 Fc，不換抗原專一性。
+m RAG 在骨髓，AID 在生發中心。
+#### MHC I 與 II | tdev | mid-y-63,mid-113-54,mid-y-66 | MHC | 考過多次
+|項目|MHC I|MHC II|
+|誰有|有核細胞|APC：DC、巨噬、B|
+|給誰看|CD8|CD4|
+|抗原|細胞內、蛋白酶體、TAP|吞進來、溶酶體|
+|胜肽長度|8–10|13–17 以上|
+1 裡面壞掉給 CD8 看，叫它來殺；外面撿到的給 CD4 看，叫它來指揮。
+x II 比較能裝長的胜肽。嗜中性球不是專職 APC。
+m 1×8＝8，2×4＝8。
+#### 胸腺兩次考試 | tdev | mid-y-58,mid-113-40,m4a-1 | selection|thym|胸腺 | 114、113 都考
+1 正向選擇（皮質）：認得自己的 MHC 才留。負向選擇（髓質）：抓自我抗原太緊就死。
+x 正向選擇是「有訊號才活」，不是認得外來抗原。
+m 先認得家人，再不打家人。
+#### Th 分型 | tact | mid-y-64,mid-y-70,mid-y-61,m4b-3 | Th1|Th2|Th17|TFH|IL- | 考過多次
+|型|誰叫它變|放出|對付|
+|Th1|IL-12、IFN-γ|IFN-γ、IL-2|胞內菌|
+|Th2|IL-4|IL-4、5、13|寄生蟲、過敏|
+|Th17|TGF-β＋IL-6|IL-17|胞外菌、真菌|
+|TFH|IL-6、21|IL-21|幫 B 細胞|
+|Treg|TGF-β|IL-10、TGF-β|踩煞車|
+1 訊號 3 的細胞激素決定職業。
+x IL-12 不是 Th2 放的，是 DC、巨噬細胞放給 Th1 的。
+m 12 → 1，4 → 2，6 → 17。
+#### 免疫缺陷看感染猜 | infe | mid-y-92,mid-113-84,mn14,mn15 | deficien|SCID|CGD|缺陷|缺乏 | 114、113 都考
+|感染什麼|缺什麼|
+|病毒、黴菌、什麼都來，嬰兒|T 細胞，SCID|
+|有莢膜的細菌，6 個月後|B 細胞，XLA|
+|catalase(+) 菌、肉芽腫|CGD，NADPH oxidase|
+|一直感染 Neisseria|C5–C9|
+|傷口沒有膿、臍帶晚掉|LAD-1，CD18|
+1 哪個兵種壞掉，就讓哪種敵人進來。
+x ADA 缺乏是體染色體隱性，γc 缺乏才是 X 連鎖。
+m 看敵人，猜缺誰。
+#### 球菌鑑定與毒素 | gpos | m5b-7,m5b-5,m5a-5,m5b-1 | staph|strep|coagulase|葡萄球|鏈球 | 考過多次
+1 catalase 分葡萄球菌（＋）和鏈球菌（−）；coagulase 分金黃色（＋）和其他。
+|菌|線索|
+|金黃色|毒素預先做好，吃完幾小時就吐|
+|A 群|咽炎、猩紅熱、風濕熱、AGN|
+|B 群|新生兒腦膜炎|
+|肺炎鏈球菌|莢膜、optochin 敏感|
+|草綠色|亞急性心內膜炎|
+x 風濕熱只在咽炎後；AGN 咽炎或皮膚感染後都會。
+m 金黃會凝，A 有後遺，B 傷寶寶。
+#### 炭疽、白喉、李斯特 | bacl | mid-y-24,mid-113-32,m6b-10,m6b-11 | anthrac|diphther|Listeria|cereus|炭疽|白喉 | 114、113 都考
+1 炭疽：莢膜是 poly-D-glutamic acid，其他菌多半是多醣。PA 是門，EF 讓 cAMP 上升，LF 切 MAPKK。
+1 白喉毒素基因是噬菌體帶來的，ADP 核糖化 EF-2。Elek 試驗看有沒有做毒素。
+1 李斯特用肌動蛋白推自己到隔壁細胞，冰箱裡也會長，孕婦、新生兒危險。
+x 皮膚炭疽不要切開。炒飯吃完幾小時就吐是仙人掌桿菌。
+m PA 開門，EF 水腫，LF 致死。
+#### 腸道菌怎麼分 | ente | mid-113-25,mid-113-27,mid-y-37,m6a-3 | E\. coli|Salmonella|Shigella|chol|腸內|志賀|霍亂 | 考過多次
+|菌|怎麼傷|大便|
+|ETEC|LT、ST|水瀉|
+|EHEC O157:H7|志賀毒素 → HUS|血便、多半沒發燒|
+|Shigella|侵入，10–100 隻就夠|血便、膿|
+|Salmonella|侵入，要很多隻|發燒、腹瀉|
+|霍亂|Gs 一直開|洗米水|
+1 只有毒素 → 水瀉；侵入或志賀毒素 → 血便。
+x EHEC 盡量不要用抗生素，可能放出更多毒素。
+m 水是毒素，血是侵入。
+#### 病毒基因體與用藥 | viro | mid-y-95,mid-113-90,mn03,mid-y-94 | virus|病毒|acyclovir|polymerase | 114、113 都考
+1 人沒有「看 RNA 做 RNA」的酵素。正股進來可以直接當 mRNA；負股要自己帶聚合酶。
+|例外|內容|
+|RNA 病毒在核內|流感|
+|DNA 病毒在細胞質|痘病毒|
+1 Acyclovir 要先被病毒的 thymidine kinase 加第一個磷酸，所以沒感染的細胞幾乎不受影響。
+x Acyclovir 的毒性低，不是高。清不掉潛伏的病毒。
+m 正股直接讀，負股自己帶。

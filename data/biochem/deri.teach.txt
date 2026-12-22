@@ -1,20 +1,34 @@
 > 胺基酸不只做蛋白質，還是**神經傳導物質、荷爾蒙和血基質的原料**。把每個原料接到產品，再看哪一步斷掉會得什麼病。
+依據：今年生化（二）共筆第 7 週、生化二 Ch20–21 考古。
 ## 1. 從 tyrosine 出發：一條線做三個荷爾蒙
 ::flow Phe → Tyr|需要 BH₄ > DOPA|tyrosine hydroxylase，速率決定 > Dopamine|脫羧，PLP（B6） > NE|維生素 C、銅 > Epinephrine|SAM 給甲基
 這條線斷在不同地方，就是不同的病。巴金森氏症缺 dopamine，但 dopamine 過不了血腦障壁，所以要吃上游的 **DOPA**。
 Tyrosine 還會走另一條：tyrosinase → 黑色素。**名字很像但不同酵素**：tyrosine hydroxylase 做荷爾蒙，tyrosinase 做黑色素。
+BH₄ 是三個羥化酶共用的輔因子：Phe、Tyr、Trp hydroxylase，還有做 NO 的酵素也要。
+::q b2m4-10,b2m4-46,b2m4-26
 ## 2. 其他原料和產品
 ::vs 神經與發炎|Trp → serotonin → melatonin;Glu → GABA;His → histamine || 其他|Arg → NO、creatine、尿素;Gly → heme、嘌呤、creatine;Trp → niacin（B3）
 共同點：做胺類都要**脫羧**，脫羧都要 **PLP**。所以缺 B6 會癲癇，因為 GABA 做不出來。吃 INH 治結核要補 B6。
+老師說常考 **GABA 的前驅物**：是 **glutamate**，不是 glutamine。脫羧一次，要 PLP。
+**Glutathione** ＝ Glu＋Cys＋Gly，保護紅血球不被氧化；用過要靠 **NADPH**（不是 NADH 或 ATP）還原。
+**NO** 由 Arg 做，活化 guanylyl cyclase，血管放鬆。
+::q b2m4-31,b2m4-66,b2m4-83,b2m4-58
 ## 3. 代謝疾病：看堆什麼、缺什麼
 ::flow Phe 堆積|PKU：智力障礙、老鼠味、皮膚白 > Tyr 代謝中段斷|黑尿症：尿變黑、關節痛 > 支鏈 keto acid 堆積|楓糖尿病：尿像楓糖 > Homocysteine 堆積|水晶體往下脫位、血栓、高瘦
 為什麼 PKU 會皮膚白？Phe 變不成 Tyr，黑色素原料不足；Tyr 因此變成必需胺基酸。
 ::ask 新生兒 PKU 篩檢陽性，限制 Phe 後還是有神經症狀。要想到什麼？ || BH₄ 缺乏。它也是 Tyr、Trp hydroxylase 的輔因子，所以 dopamine、serotonin 也做不出來，只限制飲食不夠。
+黑尿症缺 **homogentisate 1,2-dioxygenase**，黑尿酸堆在關節和脊椎，老師說是「第三常考的疾病」。
+PKU 堆出來的三個代謝物要記：phenylpyruvate、phenylacetate、phenyllactate。
+楓糖尿病缺的是**支鏈 α-keto acid 去氫酶**（氧化脫羧那一步），不是轉胺酶。
+Val、Ile、Met、Thr 走到 methylmalonyl-CoA 卡住，就是 **MMA**：缺 B12 的打 B12 有用，缺 mutase 的只能控制飲食。
+::q b2m4-11,b2m4-14,b2m4-30,b2m4-51
 ## 4. 做血基質（heme）
 ::flow Glycine＋succinyl-CoA|粒線體 > ALA|ALA synthase（PLP），速率決定 > 中間幾步|細胞質 > 裝上鐵|ferrochelatase，回粒線體
 **鉛中毒**擋兩步：ALA dehydratase 和 ferrochelatase。所以 ALA 堆積、血基質不足、小球性貧血。
 Heme 自己會回頭抑制 ALA synthase。所以急性紫質症發作時給 **hemin**，叫它不要再做。
+::q b2m4-39
 ## 5. 拆血基質：黃疸是怎麼來的
 ::flow Heme|巨噬細胞拆老紅血球 > Biliverdin|綠色，同時放出 CO 和鐵 > Bilirubin|黃色、不溶於水，搭 albumin > 肝|接上糖醛酸，變水溶性 > 腸|urobilinogen，便便的顏色
 ::vs 未結合型升高|溶血：做太多;新生兒：肝酵素還沒成熟;不溶於水 → 可進腦 || 結合型升高|膽道阻塞：排不出去;水溶 → 茶色尿;大便變白
 ::ask 瘀青為什麼先紅紫、再綠、再黃？ || 就是 heme → biliverdin（綠）→ bilirubin（黃）在皮膚下面發生。
+::q b2m4-70,b2m4-1,b2m4-87

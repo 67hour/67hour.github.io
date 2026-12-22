@@ -1,23 +1,37 @@
 > 脂肪是身體最大的能量倉庫。這一章跟著一個脂肪酸走：從倉庫領出來、進粒線體、被一段一段剪斷，剪出來的東西太多時就變成酮體。
+依據：今年生化（二）共筆第 1、2 週、生化二 Ch17 考古。
 ## 1. 從脂肪到粒線體門口
 ::flow 餓了|升糖素、腎上腺素上升 > 脂肪細胞|脂解酶切開三酸甘油酯 > 血液|脂肪酸搭著 albumin 走 > 肌肉、肝|進到細胞質
 脂肪酸不溶於水，所以要搭白蛋白（albumin）。甘油則溶於水，送到肝做葡萄糖。
 進細胞後先「上標籤」：接上 CoA，變成 fatty acyl-CoA。這一步 ATP 變成 AMP＋PPi，等於**花掉 2 個 ATP**。
+共筆把領出脂肪的步驟講得更細，三把剪刀一次各切一條：
+::flow 升糖素、腎上腺素|cAMP → PKA > PKA 磷酸化兩個|油滴外皮 perilipin 打開、HSL 靠過來 > ATGL 切第一條|TG → DG > HSL 切第二條|DG → MG > MGL 切第三條|放出甘油
+一個 albumin 大約能載 7 個脂肪酸。甘油到肝變成 **DHAP**，可以進糖解或糖質新生。
+飲食來的脂肪由**乳糜微粒**載，靠 **apoC-II** 叫醒微血管上的 **LPL** 卸貨。
+::q b2m1-1,b2m1-2,b2m1-4
 ## 2. 進粒線體：carnitine 接駁車
 長鏈脂肪酸過不了粒線體內膜，要換搭 **carnitine**。
 ::flow CPT-I|外膜，把脂肪酸交給 carnitine > 轉運蛋白|送過內膜 > CPT-II|換回 CoA > 開始剪|β 氧化
 **CPT-I 是總開關**，被 **malonyl-CoA** 關掉。Malonyl-CoA 是合成脂肪的第一個原料，它多，表示現在正在存，當然不該燒。一個分子就讓合成和分解不會同時進行。
 ::ask 飯後為什麼不燒脂肪？ || 胰島素上升 → acetyl-CoA carboxylase 開 → malonyl-CoA 變多 → CPT-I 關 → 脂肪酸進不了粒線體。
+共筆寫 CAT-1、CAT-2，和 CPT-I、CPT-II 是同一個東西。能穿過內膜的是 **fatty acyl-carnitine**。
+::q b2m1-3,b2m1-13,b2m1-23
 ## 3. β 氧化：四步剪一刀
 ::flow 氧化|FAD → FADH₂ > 加水 > 再氧化|NAD⁺ → NADH > 硫解|剪下一個 acetyl-CoA
 這四步和 TCA 後半段（succinate → OAA）的邏輯一樣：先做雙鍵、加水、再氧化成酮基。
 算 ATP：16 碳要切 **7 刀**，得 **8 個 acetyl-CoA**。7 × 4 ＋ 8 × 10 − 2 ＝ **106 ATP**。
+早期實驗也考過：Knoop 把苯環接在脂肪酸尾巴餵狗，發現每次都少兩個碳，才知道是兩個兩個切。
+::q b2m1-24,b2m1-33,b2m1-17
 ## 4. 奇數碳的尾巴
 最後剩 3 個碳（propionyl-CoA），不能再剪。用 **biotin** 加一個碳，再用 **B12** 重排成 **succinyl-CoA**，進 TCA。所以缺 B12 時 methylmalonic acid 會升高。
 這三個碳是脂肪酸裡唯一能做葡萄糖的部分（甘油另計）。
 ::ask 為什麼偶數碳脂肪酸不能淨變成葡萄糖？ || Acetyl-CoA 的兩個碳進 TCA 後，會以兩個 CO₂ 離開，沒有多出來的 OAA 可以做糖。而且 PDC 是單行道，acetyl-CoA 變不回 pyruvate。
+::q b2m1-10,b2m1-28
 ## 5. 為什麼會有酮體
 ::flow 餓很久|脂肪酸大量進肝 > Acetyl-CoA 堆積 > OAA 被拿去做葡萄糖|TCA 轉不動 > 改做酮體|送去給腦和肌肉
 酮體是**水溶性的脂肪**，可以過血腦障壁。肝負責做，自己卻不能用，因為沒有 **thiophorase**，這樣才不會自己吃掉。
 第一型糖尿病沒有胰島素，身體以為一直在餓，酮體做太多就酸中毒。
 ::ask MCAD 缺乏的小孩感冒不吃東西就低血糖昏迷，為什麼酮體卻很低？ || 中鏈脂肪酸剪不下去 → acetyl-CoA 不夠 → 酮體做不出來；糖質新生也缺少能量和 acetyl-CoA 的活化。
+三種酮體：acetoacetate、β-hydroxybutyrate、acetone。**血裡最多的是 β-hydroxybutyrate**；**最先做出來的是 acetoacetate**；acetone 只會呼出去，不能當能量。
+名字很像但不同：**HMG-CoA synthase、lyase 在粒線體**做酮體；**HMG-CoA reductase 在細胞質側**做膽固醇。
+::q b2m1-16,b2m1-25,b2m1-11

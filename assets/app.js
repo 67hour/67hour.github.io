@@ -166,6 +166,15 @@ function drill(items,done){
   }
   next();return box;
 }
+/* 課文裡的考古題：點開題目，選了就對答案 */
+function pastq(x){
+  const multi=isMulti(x),sel=new Set(),out=el("div",{"aria-live":"polite"});
+  const opts=x.options.map((o,i)=>el("button",{class:"ans",type:"button","aria-pressed":multi?"false":null,onclick(){if(!multi){sel.add(i);return check()}sel.has(i)?sel.delete(i):sel.add(i);this.setAttribute("aria-pressed",String(sel.has(i)))}},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(x,i))));
+  const conf=multi?el("button",{class:"pri",type:"button",onclick:()=>sel.size&&check()},"確認"):null;
+  const mark=el("small",{},(isPast(x)?"考古":x.source||"練習")+(S.q[x.key]?.l===1?" ✓":""));
+  function check(){const ok=right(x,[...sel]);opts.forEach((b,i)=>{b.disabled=true;b.removeAttribute("aria-pressed");if(x.ans.includes(i))b.classList.add("ok");else if(sel.has(i))b.classList.add("no")});conf?.remove();grade(x.key,ok);save();out.replaceChildren(explain(x,ok,false,[...sel]))}
+  return el("details",{class:"unit pastq"},el("summary",{},mark,el("b",{},x.stem+(multi?"（複選）":""),zhq(x))),x.image?PIC(x):"",...opts,conf||"",out);
+}
 /* 英文題的中文對照。預設顯示，按「隱藏中文」可以關掉 */
 const zhq=x=>x.zh?el("span",{class:"zh"},x.zh):"",opt=(x,i)=>[x.options[i],x.ozh?.[i]?el("span",{class:"zh"},x.ozh[i]):""];
 const zhbtn=x=>x.zh?el("button",{class:"fav zht",type:"button",onclick(){S.nozh=!S.nozh;save();zhset()}},S.nozh?"顯示中文":"隱藏中文"):null;
@@ -342,7 +351,9 @@ const sets=(s,qs,more)=>{const l=(s.sets||[]).map(t=>[t,qs.filter(SETS[t.key]||(
   return el("section",{},el("h2",{},"考前先做這幾組"),el("div",{class:"scs"},l.map(([t,q])=>{const d=q.filter(x=>S.q[x.key]).length,g=q.filter(x=>S.q[x.key]?.l).length;return el("a",{class:"sc",href:`#/set/${s.id}/${t.key}`},el("small",{},t.title),el("b",{},`${q.length} 題`),el("span",{},t.note),el("span",{},d?`做過 ${d} 題，最近答對 ${g} 題`:"還沒做過"))}),w))};
 const tools=(s,has)=>el("div",{class:"tabs"},el("a",{class:"btn",href:"#/practice/"+s.id},"篩選練習"),el("a",{class:"btn",href:"#/analysis/"+s.id},"考題分析"),has?el("a",{class:"btn",href:"#/sheet/"+s.id},"速記表"):null,el("a",{class:"btn",href:"#/roots"},"字根表"),el("a",{class:"btn",href:"#/exam/"+s.id},"模擬考"));
 /* 有圖解課的科目，在最前面放兩個入口 */
-const guides=s=>s.guide&&partOf(s)!=="期中"?el("section",{},el("div",{class:"scs"},el("a",{class:"sc",href:"#/guide/"+s.id},el("small",{},"圖解課"),el("b",{},"12 課連貫讀"),el("span",{},"一步一步亮起來的圖，最後考自己講一次")),el("a",{class:"sc",href:"#/aim/"+s.id},el("small",{},"出題整理"),el("b",{},"期末怎麼考"),el("span",{},"各單元配分和 39 張考點卡")))):null;
+const guides=s=>{const tile=(h,a,b,c)=>el("a",{class:"sc",href:h},el("small",{},a),el("b",{},b),el("span",{},c)),mid=partOf(s)==="期中";
+  if(s.guide&&!mid)return el("section",{},el("div",{class:"scs"},tile("#/guide/"+s.id,"圖解課","12 課連貫讀","一步一步亮起來的圖，最後考自己講一次"),tile("#/aim/"+s.id,"出題整理","期末怎麼考","各單元配分和 39 張考點卡")));
+  return s.know?el("section",{},el("div",{class:"scs"},tile("#/aim/"+s.id,"出題整理","考點卡","考古和共筆反覆出現的重點，一張一個"))):null};
 const SORT={order:"課程順序",count:"題目數",weak:"待加強"};
 const sorter=()=>el("div",{class:"tabs terms",role:"group","aria-label":"章節排序"},Object.entries(SORT).map(([k,t])=>el("button",{"aria-pressed":String(S.sort===k),onclick(){S.sort=k;save();route()}},t)));
 
@@ -673,7 +684,7 @@ const V={
   },
   /* 圖解課：從頭連貫讀一遍 */
   async guide(id,n){
-    const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const k=id+"/~guide",i=Math.min(g.lessons.length,Math.max(1,+n||1+Math.max(0,g.lessons.findIndex((_,j)=>!S.step[k]?.[j+1]))))-1,L=g.lessons[i],last=i===g.lessons.length-1;
+    const s=subject(id),g=await Guide.load(s);if(!g?.lessons.length)return V.none();const k=id+"/~guide",i=Math.min(g.lessons.length,Math.max(1,+n||1+Math.max(0,g.lessons.findIndex((_,j)=>!S.step[k]?.[j+1]))))-1,L=g.lessons[i],last=i===g.lessons.length-1;
     const path=el("div",{class:"tabs"},g.lessons.map((l,j)=>el("a",{class:"btn",href:`#/guide/${id}/${j+1}`,"aria-current":i===j?"page":null},`${S.step[k]?.[j+1]?"✓ ":""}${j+1}. ${l.t.split("：")[0]}`)));
     setTimeout(()=>{const a=path.querySelector("[aria-current]");if(a)path.scrollLeft=a.offsetLeft-path.offsetLeft-20});
     return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},L.t),path,...Guide.lesson(s,g,i),
@@ -681,7 +692,9 @@ const V={
   },
   /* 老師怎麼考：配分、對照去年、考點卡 */
   async aim(id){
-    const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const nm=c=>chapters(s).find(x=>x.id===c)?.title||c,sec=(w,h,t)=>[el("h2",{},h),el("p",{},t),Guide.cards(s,g.know.filter(k=>k.who===w))];
+    const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const nm=c=>chapters(s).find(x=>x.id===c)?.title||c;
+    if(!g.lessons.length||partOf(s)==="期中"){const cs=chapters(s).filter(c=>g.know.some(k=>k.g&&k.ch[0]===c.id));return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"考點卡"),el("p",{},"每一張都從考古題出發，再對照共筆整理。右邊的標籤說明為什麼要先看。"),...cs.map(c=>[el("h2",{},el("a",{href:`#/${id}/${c.id}`},c.title)),Guide.cards(s,g.know.filter(k=>k.g&&k.ch[0]===c.id))]).flat()]}
+    const sec=(w,h,t)=>[el("h2",{},h),el("p",{},t),Guide.cards(s,g.know.filter(k=>k.who===w))];
     return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"期末怎麼考"),el("p",{},"對照今年投影片、上課內容和 114 期末記題整理。去年的規律不保證今年一樣。"),
       el("ul",{class:"rows aim"},g.aim.map(a=>el("li",{},el("div",{},el("b",{},a.ch.map((c,i)=>[i?"、":"",el("a",{href:`#/${id}/${c}`},nm(c))]).flat()),el("p",{class:"mut"},[a.n+"老師",a.look].filter(Boolean).join("。"))),el("strong",{},a.p+" 分")))),
       ...sec("lee","投影片 11 題（12 分）","114 期末第 41 到 50 題，記得內容的 8 題全部出自這 11 題。"),el("p",{},el("a",{class:"btn pri",href:`#/set/${id}/slide`},"做這 11 題")),

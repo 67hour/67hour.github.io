@@ -1,0 +1,106 @@
+#### 脂肪酸怎麼進粒線體 | fato | b2m1-3,b2m1-13,b2m1-23 | carnitine|mitochondri|acyltransferase | 考過多次
+1 長鏈脂肪酸過不了內膜，要先換搭 carnitine。CPT-I（共筆寫 CAT-1）在外膜，是總開關。
+1 Malonyl-CoA 多表示正在做脂肪，它會關掉 CPT-I，兩條路不會同時開。
+x 能過內膜的是 fatty acyl-carnitine，不是 fatty acyl-CoA。
+m 換車（carnitine）才能過橋。
+#### Palmitate 算 ATP | fato | b2m1-33,b2m1-17,b2m1-31 | ATP|oxidiz|palmit | 必算
+1 碳數 n：切 n/2 − 1 刀，得 n/2 個 acetyl-CoA。每刀 4 ATP，每個 acetyl-CoA 10 ATP，最後扣活化的 2。
+|16 碳|數量|ATP|
+|FADH₂|7|10.5|
+|NADH|7|17.5|
+|Acetyl-CoA|8|80|
+|活化|−|−2|
+|淨得| |106|
+x 刀數比 acetyl-CoA 少一個。忘記扣 2 會選到 108。
+m 7 刀 8 塊，106。
+#### 酮體 | fato | b2m1-11,b2m1-16,b2m1-25 | ketone|acetoacet|hydroxybutyr | 考過多次
+1 餓或沒有胰島素時，OAA 被拿去做葡萄糖，acetyl-CoA 進不了 TCA，肝就改做酮體。
+1 肝自己沒有 thiophorase，不能用，全部送給腦和肌肉。
+x 血中最多的是 β-hydroxybutyrate；最先做出來的是 acetoacetate；acetone 不能當能量。
+m 肝做菜，自己不吃。
+#### 脂肪酸合成對氧化 | lips | b2m1-18,b2m1-19,b2m1-27 | synthesis|carboxylase|NADPH|citrate | 考過多次
+1 Acetyl-CoA 變成 citrate 才能出粒線體。第一步 ACC 是速率決定，要 biotin。
+|項目|合成|β 氧化|
+|地點|細胞質|粒線體|
+|輔酶|NADPH|FAD、NAD⁺|
+|開關|ACC|CPT-I|
+|載體|ACP|CoA|
+x ACC 是「去磷酸化」才活化，胰島素打開它。
+m 存在外面，燒在裡面。
+#### 膽固醇的調控與衍生物 | lips | b2m2-3,b2m2-11,b2m1-29,b2m1-26 | cholesterol|HMG|LDL | 老師說會考
+1 膽固醇夠多時：SREBP 留在 ER，HMG-CoA reductase 少做，還會被泛素標記分解，LDL 受體也變少。
+1 膽固醇做的東西：膽鹽、類固醇激素、維生素 D。
+x 前列腺素（prostacyclin）不是膽固醇做的，是 arachidonic acid 做的。
+m 鹽、激素、D。
+#### 磷脂質與訊息 | lips | b2m2-4,b2m2-14,b2m2-10 | phosphatidyl|InsP3|phospholipid | 兩分題
+1 PC 的關鍵酵素是第二步 CCT（CTP: phosphocholine cytidylyltransferase）。早產兒還沒成熟，表面張力素不夠。
+1 PE 可以加三個甲基變 PC，甲基來自 SAM，不能反向。
+1 PI 負責傳訊息：PLC 把 PIP₂ 切成 IP₃（放出鈣）和 DAG（活化 PKC）。
+x IP₃ 開的是內質網的鈣通道，不是細胞膜的。
+m 只有 PI 會說話。
+#### 胰島素怎麼放、怎麼做事 | orga | b2m3-16,b2m3-23,b2m3-5,b2m3-15 | insulin|GLUT | 考過多次
+1 葡萄糖 → ATP 上升 → K_ATP 通道關 → 去極化 → 鈣進來 → 放出胰島素。
+1 做的事都是「存」：肝醣、脂肪、蛋白質。糖質新生和脂解被關掉。
+|GLUT|哪裡|特點|
+|1、3|紅血球、腦|一直開|
+|2|肝、β 細胞|血糖高才明顯進|
+|4|肌肉、脂肪|唯一受胰島素控制|
+x 肝用 GLUT2，不用 GLUT4。
+m 二乾姨嘗、四雞汁（2 肝胰腸、4 肌脂）。
+#### 磷酸化是開還是關 | orga | b2m3-14,b2m3-25,b2m3-8 | phosphorylas|glucagon|epinephrine|starv|fasting | 考過多次
+1 餓的時候 cAMP → PKA → 磷酸化。餓要用的酵素打開，飽要用的關掉。
+|磷酸化後打開|磷酸化後關掉|
+|glycogen phosphorylase|glycogen synthase|
+|HSL|ACC|
+|FBPase-2|PDH、pyruvate kinase（肝）|
+x 飢餓時的 phosphorylase 是「磷酸化」的，寫成去磷酸化就錯。
+m 餓就加磷。
+#### 食慾與能量的激素 | orga | b2m3-24,b2m3-17,b2m3-34 | leptin|ghrelin|adiponectin|grelin | 考過多次
+1 Leptin 說飽，ghrelin 說餓，adiponectin 讓胰島素更有效。
+|激素|來自|肥胖時|
+|Leptin|脂肪|很高但阻抗|
+|Adiponectin（ADIPOQ）|脂肪|下降|
+|Ghrelin|胃|Prader–Willi 很高|
+|GLP-1|腸 L 細胞|很快被 DPP-4 分解|
+x 肥胖不是缺 leptin，是沒反應。
+m Leptin：Let’s stop eating。
+#### 尿素循環 | amin | b2m4-22,b2m4-63,b2m4-23 | urea|carbamoyl|ornithine|citrulline | 考過多次
+1 兩個氮：一個來自 NH₄⁺，一個來自 aspartate。CPS I 在粒線體，被 N-acetylglutamate 打開。
+1 用 ATP 的有兩個酵素：CPS I、argininosuccinate synthetase。Fumarate 接到 TCA。
+|酵素|地點|氮來源|做什麼|
+|CPS I|粒線體|氨|尿素|
+|CPS II|細胞質|glutamine|嘧啶|
+x OTC 缺乏 orotic acid 高；CPS I 缺乏不高。
+m 一粒尿，二質嘧。
+#### 生酮、必需、B12 | amin | b2m4-7,b2m4-9,b2m4-27,b2m4-36 | ketogenic|essential|B12|cobalamin | 考過多次
+1 會生酮的 3T2LIP：Thr、Trp、Tyr、Leu、Lys、Ile、Phe。純生酮只有 Leu、Lys。
+1 必需胺基酸再加 His、Met、Val，並扣掉 Tyr（條件式必需）。
+1 B12 只管兩個反應：homocysteine → Met；methylmalonyl-CoA → succinyl-CoA。
+x P 是 Phe，不是 Pro。
+m 3T2LIP＋HMV。
+#### 胺基酸代謝疾病 | deri | b2m4-11,b2m4-14,b2m4-30,b2m4-51 | disease|defect|phenylketon|maple|alkapton | 考過多次
+1 看缺哪個酵素，前面的東西就堆起來。
+|疾病|缺|線索|
+|PKU|phenylalanine hydroxylase 或 BH₄ 再生|老鼠味、白、智力障礙|
+|黑尿症|homogentisate 1,2-dioxygenase|尿變黑、關節痛|
+|楓糖尿病|支鏈 α-keto acid 去氫酶|甜味尿|
+|白化症|tyrosinase|沒有黑色素|
+|MMA|methylmalonyl-CoA mutase 或 B12|酸中毒|
+x 白化症是 tyrosinase，不是 tyrosine hydroxylase。楓糖尿病不是缺轉胺酶。
+m 酶（-ase）名字很像，先看產物。
+#### 胺基酸做成什麼 | deri | b2m4-10,b2m4-31,b2m4-66,b2m4-81 | precursor|derive|dopa|GABA|serotonin | 老師說常考
+1 做胺類要脫羧，脫羧要 PLP（B6）。
+|原料|產品|
+|Tyr|DOPA、dopamine、NE、Epi、甲狀腺素、黑色素|
+|Trp|serotonin、melatonin、niacin|
+|Glu|GABA|
+|His|histamine|
+|Arg|NO、creatine、尿素|
+|Gly|heme、creatine、嘌呤|
+x GABA 的前驅物是 glutamate，不是 glutamine。NE → Epi 用 SAM，不用 PLP。
+m 脫羧找 B6，甲基找 SAM。
+#### 血基質的合成與分解 | deri | b2m4-1,b2m4-70,b2m4-87 | heme|bilirubin|porphyr|albumin | 考過多次
+1 合成：glycine ＋ succinyl-CoA → ALA，ALA synthase 是速率決定，要 PLP。
+1 分解：heme → biliverdin（綠，放出 CO）→ bilirubin（黃，搭 albumin）→ 肝接上糖醛酸 → 腸。
+x 未結合型不溶於水，不會出現在尿裡；尿變茶色是結合型。
+m 綠 → 黃 → 便便。

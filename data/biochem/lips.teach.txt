@@ -1,20 +1,39 @@
 > 吃飽時，多的能量要存起來。這一章看三件事：怎麼做脂肪酸、怎麼管膽固醇、怎麼把油送到全身。最後看拆不掉會堆成什麼病。
+依據：今年生化（二）共筆第 1–3 週、生化二 Ch17、Ch19 考古。
 ## 1. 做脂肪酸：和 β 氧化反著來
 ::vs 燒（β 氧化）|粒線體;用 FAD、NAD⁺;拿掉 2 個碳;掛在 CoA;CPT-I 管 || 存（合成）|細胞質;用 NADPH;加上 2 個碳;掛在 ACP;acetyl-CoA carboxylase 管
 原料 acetyl-CoA 在粒線體裡出不來，要先和 OAA 變成 **citrate** 帶出去。所以 **citrate 多＝能量多**，它自己就會活化第一步。
 **NADPH** 來自五碳糖磷酸路徑（PPP）和 malic enzyme。
 ::ask Acetyl-CoA carboxylase 用什麼維生素？誰活化、誰抑制？ || Biotin。Citrate、胰島素活化；palmitoyl-CoA（成品）、AMPK、升糖素抑制。
+共筆標「記」的兩點：ACC 是**去磷酸化才活化**，活化時一個一個接成**長絲**。AMPK、PKA 把它磷酸化就關掉。
+磷酸化會關掉的還有：glycogen synthase、pyruvate kinase（肝）、PDH。都是「吃飽才要用的」。
+::q b2m1-18,b2m1-19,b2m1-27
 ## 2. 必需脂肪酸與發炎
 人不能在第 9 碳之後加雙鍵，所以 ω-6、ω-3 要用吃的。ω-6 會變成 arachidonic acid，走兩條路：
 ::vs COX|Prostaglandin：發炎、發燒、保護胃;Thromboxane：血小板凝集 || LOX|Leukotriene：氣管收縮;氣喘藥 montelukast 擋它
 **Aspirin 不可逆**地抑制 COX。血小板沒有核，做不出新的 COX，所以一顆效果持續到血小板換新，約 7–10 天。
+Arachidonic acid 平時綁在細胞膜磷脂質的**第二個碳**，要 **PLA2** 切下來才能用。類固醇擋 PLA2，所以前列腺素和白三烯都變少；aspirin 只擋 COX。
+類花生酸只作用在附近的細胞，用完就分解，**不會存起來**。
+::q b2m2-1,b2m2-5,b2m1-20
 ## 3. 膽固醇：細胞自己有溫控器
 ::flow 細胞內膽固醇少|SREBP 進核 > 多做兩樣東西|HMG-CoA reductase、LDL 受體 > 膽固醇回升|SREBP 留在 ER > 兩樣都減少
 **Statin** 擋住 reductase，細胞覺得不夠，就長出更多 **LDL 受體**，把血裡的 LDL 撈進來。真正降血脂的是這一步。
 ::ask 為什麼家族性高膽固醇血症（沒有 LDL 受體）的同合子，吃 statin 效果很差？ || Statin 靠的是增加 LDL 受體。兩個基因都壞掉，做不出受體，就沒東西可以增加。
+膽固醇夠多時還有一招：HMG-CoA reductase 會被**泛素標記、送去分解**。共筆標「重要」。
+LDL 進細胞的順序：受體抓住 apoB-100 → 內吞 → 內體變酸，受體放手回到膜上 → 溶酶體拆開，放出膽固醇。
+老師說會考「哪一個**不是**膽固醇做的」。膽固醇做：膽鹽、類固醇激素、維生素 D。**前列腺素不是**，它來自花生四烯酸。
+::q b2m2-3,b2m2-11,b2m1-26,b2m1-21
 ## 4. 脂蛋白：四種貨車
 ::flow 乳糜微粒|腸 → 全身，載飲食的油，apoB-48 > VLDL|肝 → 全身，載肝做的油，apoB-100 > LDL|VLDL 卸完油，剩膽固醇，給組織 > HDL|把多的膽固醇收回肝，apoA-I
 每張車票（apo）都有用途：**C-II** 叫 LPL 卸貨，**E** 讓肝認出空車，**B-100** 讓細胞的 LDL 受體認出 LDL。
+HDL 上的 apoA-I 會活化 **LCAT**，把撿到的膽固醇加上脂肪酸變成酯，才能塞進 HDL 肚子裡帶回肝。氧化的 LDL 被巨噬細胞吃進去，變成泡沫細胞，就是粥狀硬化的開始。
+::q b2m1-22,b2m1-32
 ## 5. 膜脂拆不掉：溶酶體儲積症
 膜脂每天都在更新。溶酶體少一把剪刀，那一段就堆起來，堆在哪裡就哪裡壞。
 ::vs 有櫻桃紅斑|Tay–Sachs：沒有肝脾腫大;Niemann–Pick：有肝脾腫大 || 沒有|Gaucher：皺紙狀巨噬細胞、骨痛;Fabry：四肢灼痛、X 連鎖;Krabbe：視神經萎縮
+磷脂質怎麼做，老師說過第二步的酵素「很重要，兩分題」：
+::flow choline|加磷酸 > phosphocholine|**CCT**（CTP: phosphocholine cytidylyltransferase）速率決定 > CDP-choline|接上 DAG > PC|肺泡表面張力素的主角
+早產兒這條路還沒成熟，表面張力素不夠，肺泡會塌。
+**PE 可以變 PC，不能倒著走**：靠 SAM（AdoMet）給三次甲基。
+常考：磷脂質多半負責結構，只有 **PI（phosphatidylinositol）** 負責傳訊息。它變成 PIP₂，被 PLC 切成 **IP₃（放出內質網的鈣）** 和 **DAG（活化 PKC）**。
+::q b2m2-4,b2m2-14,b2m2-9,b2m2-10

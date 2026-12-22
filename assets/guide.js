@@ -1,7 +1,7 @@
 /* 圖解課、考點卡：資料在 data/<科目>/guide.json */
 window.Guide=(()=>{
   const bold=t=>{const d=el("span");String(t).split(/\*\*(.+?)\*\*/).forEach((x,i)=>x&&d.append(i%2?el("b",{},x):x));return d};
-  const load=async s=>s.guide?(await bag(s.id))["guide.json"]:null;
+  const load=async s=>s.guide||s.know?(await bag(s.id))["guide.json"]:null;
   /* 一張分步圖：點步驟或按下一步，圖一塊一塊亮起來 */
   function fig(f){
     const pic=el("div",{class:"gpic"});pic.innerHTML=html(f.svg,1);const n=f.s.length,gs=[...pic.querySelectorAll("[data-s]")];let at=1;
@@ -12,29 +12,30 @@ window.Guide=(()=>{
   }
   const lesson=(s,g,i)=>{const L=g.lessons[i];return [el("p",{class:"lead"},L.pre),...L.f.map(fig),el("h3",{},"把它串起來"),...L.say.map(t=>el("p",{},bold(t))),
     el("details",{class:"unit"},el("summary",{},el("b",{},"先自己講一次："+L.ask)),el("p",{},L.ans))]};
-  const card=(s,k)=>el("details",{class:"unit know"},el("summary",{},el("b",{},k.t),k.hot?el("small",{class:"k r"},k.who==="chung"?"說過會考":"期末考過"):null),
+  const card=(s,k)=>el("details",{class:"unit know"},el("summary",{},el("b",{},k.t),k.hot?el("small",{class:"k r"},k.g?(k.tag||"考過多次"):k.who==="chung"?"說過會考":"期末考過"):null),
     el("h4",{},"考什麼"),el("ul",{class:"asked"},k.test.map(t=>el("li",{},el("span",{class:"k"},t[0])," ",t[1],t[2]?el("b",{class:"a"},(t[3]?"要選的（錯的或例外）：":"答：")+t[2]):null))),
     el("h4",{},"為什麼"),el("ol",{},k.w.map(x=>el("li",{},bold(x)))),
     k.b?el("div",{class:"tw md",tabindex:"0",role:"region","aria-label":"表格，可左右捲動"},el("table",{},el("thead",{},el("tr",{},k.b[0].map(c=>el("th",{scope:"col"},bold(c))))),el("tbody",{},k.b.slice(1).map(r=>el("tr",{},r.map(c=>el("td",{},bold(c)))))))):null,
     el("p",{class:"trap"},el("b",{},"易錯　"),bold(k.x)),k.m?el("p",{class:"tip"},el("b",{},"記法　"),bold(k.m)):null,
-    el("div",{class:"tabs"},el("a",{class:"btn",href:`#/point/${s.id}/${k.id}`},"練這個考點"),el("a",{class:"btn",href:`#/guide/${s.id}/${k.l}`},`看圖解第 ${k.l} 課`)));
+    el("div",{class:"tabs"},el("a",{class:"btn",href:`#/point/${s.id}/${k.id}`},"練這個考點"),k.g?el("a",{class:"btn",href:`#/${s.id}/${k.ch[0]}`},"看上課"):el("a",{class:"btn",href:`#/guide/${s.id}/${k.l}`},`看圖解第 ${k.l} 課`)));
   const cards=(s,l)=>l.length?el("div",{},l.map(k=>card(s,k))):null;
   /* 上課：data/<科目>/<章>.teach.txt。::flow 流程、::vs 對照、::fig 課.圖、::main 這章的圖解、::pic 真實圖編號、::ask 想一想 */
   const photos=l=>el("div",{class:"photos"},l.map(q=>el("figure",{},PIC(q,q.name),el("figcaption",{},el("b",{},q.name),bold(q.how)))));
   function teach(src,g,flow,qs){
     const box=el("article",{class:"teach"}),heads=[];let buf=[];
     const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
-    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/^([^\n>#-].*)$/gm,"$1\n")))};
+    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#-].*)$/gm,"$1\n")))};
     for(const l of src.split("\n")){
       const m=/^::(\w+) ?(.*)$/.exec(l);
       if(l.startsWith("## ")){flush();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
       if(l.startsWith("> ")){box.append(el("p",{class:"lead"},bold(l.slice(2))));continue}
       if(!m){buf.push(l);continue}
       flush();const [,k,x]=m;
-      if(k==="flow")box.append(el("ol",{class:"chain"},x.split(" > ").map(p=>{const [a,b]=cut(p,"|");return el("li",{},el("b",{},a),b?el("span",{},b):null)})));
+      if(k==="flow")box.append(el("ol",{class:"chain"},x.split(" > ").map(p=>{const [a,b]=cut(p,"|");return el("li",{},el("b",{},bold(a)),b?el("span",{},bold(b)):null)})));
       else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},a),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
       else if(k==="fig"&&g){const [a,b]=x.split(".");box.append(fig(g.lessons[a-1].f[b-1]))}
       else if(k==="pic"&&qs)box.append(photos(x.split(",").map(n=>qs.find(q=>q.id==="ph"+n.trim())).filter(Boolean)));
+      else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},"考古這樣考"),l.map(pastq)))}
       else if(k==="main"&&flow)box.append(flowFigure(flow,el));
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }
