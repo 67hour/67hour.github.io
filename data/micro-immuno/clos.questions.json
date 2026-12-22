@@ -778,5 +778,95 @@
 "梭菌與厭氧菌",
 "革蘭氏陽性桿菌與厭氧菌"
 ]
+},
+{
+"id": "ev354",
+"source": "114 同考點變化題",
+"stem": "破傷風的診斷主要依據什麼？",
+"options": [
+"臨床表現（牙關緊閉、痙笑、角弓反張）",
+"血液培養",
+"傷口抗酸染色",
+"血清抗體力價",
+"糞便毒素檢驗"
+],
+"answer": 0,
+"explain": "傷口培養常陰性、毒素量極少，靠臨床診斷；治療：清創＋TIG＋類毒素。",
+"note": "114 期末第 86 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"梭菌與厭氧菌"
+]
+},
+{
+"id": "ev355",
+"source": "114 同考點變化題",
+"stem": "C. perfringens type C 的 beta toxin 造成什麼疾病？",
+"options": [
+"氣性壞疽",
+"壞死性腸炎（pig-bel）",
+"偽膜性結腸炎",
+"嘔吐型食物中毒",
+"肉毒中毒"
+],
+"answer": 1,
+"explain": "Type A：alpha toxin（lecithinase）→ 氣性壞疽，加上腸毒素食物中毒；type C beta toxin → 壞死性腸炎。",
+"note": "114 期末第 87 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"梭菌與厭氧菌"
+]
+},
+{
+"id": "ev356",
+"source": "114 同考點變化題",
+"stem": "住院病人使用 clindamycin 後腹瀉，內視鏡見黃白色偽膜，最可能的病原為？",
+"options": [
+"C. perfringens",
+"C. difficile",
+"B. fragilis",
+"C. botulinum",
+"B. cereus"
+],
+"answer": 1,
+"explain": "C. difficile：toxin A（腸毒素）、toxin B（細胞毒素）；口服 vancomycin，嚴重難治時 FMT。",
+"note": "114 期末第 88 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"梭菌與厭氧菌"
+]
+},
+{
+"id": "ev357",
+"source": "114 同考點變化題",
+"stem": "Bacteroides fragilis 屬於哪一類細菌？",
+"options": [
+"G(−) 厭氧桿菌",
+"G(+) 厭氧桿菌",
+"G(−) 需氧球菌",
+"抗酸菌",
+"無細胞壁細菌"
+],
+"answer": 0,
+"explain": "腸道最多的 G(−) 絕對厭氧菌，耐膽鹽、水解 esculin，莢膜抗吞噬 → 膿瘍；metronidazole。",
+"note": "114 期末第 89 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"梭菌與厭氧菌"
+]
+},
+{
+"id": "ev358",
+"source": "114 同考點變化題",
+"stem": "Botox（肉毒桿菌毒素）的作用機轉為何？",
+"options": [
+"阻斷 GABA 釋放",
+"增加 ACh 釋放",
+"切斷 SNARE 蛋白，阻斷神經肌肉接合處 ACh 釋放",
+"阻斷 Na⁺ 通道",
+"活化腺苷酸環化酶"
+],
+"answer": 2,
+"explain": "肉毒 → 弛緩性麻痺；破傷風 → 阻斷抑制性 GABA／glycine → 痙攣。",
+"note": "114 期末第 90 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"梭菌與厭氧菌"
+]
 }
 ]

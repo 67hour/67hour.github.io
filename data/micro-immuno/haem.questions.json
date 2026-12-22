@@ -750,5 +750,41 @@
 "嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
 "其他革蘭氏陰性菌"
 ]
+},
+{
+"id": "ev351",
+"source": "114 同考點變化題",
+"stem": "兔熱病（tularemia）的病原為何？",
+"options": [
+"Brucella abortus",
+"Pasteurella multocida",
+"Legionella pneumophila",
+"Francisella tularensis",
+"Bordetella pertussis"
+],
+"answer": 3,
+"explain": "Francisella：嚴格需氧胞內菌、需 cysteine；蜱叮咬或接觸野兔；潰瘍腺型最常見，肺炎型可致死；生物恐怖候選。",
+"note": "114 期末第 77 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌"
+]
+},
+{
+"id": "ev352",
+"source": "114 同考點變化題",
+"stem": "Legionella 的主要傳染途徑為何？",
+"options": [
+"人傳人飛沫",
+"糞口",
+"吸入冷卻水塔或空調水的氣溶膠",
+"蜱叮咬",
+"生乳"
+],
+"answer": 2,
+"explain": "上課：冷卻水塔／空調水、氣溶膠吸入、不會人傳人；Pontiac fever 自癒 vs Legionnaires 肺炎。",
+"note": "114 期末第 78 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌"
+]
 }
 ]

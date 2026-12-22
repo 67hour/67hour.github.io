@@ -246,5 +246,120 @@
 "RNA 病毒"
 ],
 "zh": "哪種病毒經糞口傳染、在腸胃道複製，卻常造成神經併發症（意識改變、持續發燒、頸部僵硬、麻痺）？"
+},
+{
+"id": "ev303",
+"source": "原創題",
+"stem": "Which feature distinguishes rhinoviruses from enteroviruses?",
+"options": [
+"Rhinoviruses are enveloped",
+"Rhinoviruses are acid-labile and replicate best at ~33°C, so they stay in the upper airway",
+"Rhinoviruses have a segmented genome",
+"Rhinoviruses have a vaccine"
+],
+"answer": 1,
+"explain": "Rhinovirus 不耐酸（無法通過胃）、偏好較低溫的鼻腔 → 一般感冒；Enterovirus 耐酸 → 經腸道感染。",
+"zh": "鼻病毒和腸病毒的差別是？",
+"ozh": [
+"鼻病毒有套膜",
+"鼻病毒不耐酸，約 33°C 複製最好，所以留在上呼吸道",
+"鼻病毒的基因體分段",
+"鼻病毒有疫苗"
+],
+"tags": [
+"小 RNA 病毒與冠狀病毒"
+]
+},
+{
+"id": "ev304",
+"source": "原創題",
+"stem": "Compared with the inactivated Salk vaccine (IPV), the oral Sabin vaccine (OPV):",
+"options": [
+"Induces intestinal secretory IgA and can rarely revert to cause vaccine-associated paralytic polio",
+"Cannot be given orally",
+"Is safer for immunocompromised patients",
+"Induces no mucosal immunity"
+],
+"answer": 0,
+"explain": "OPV：活性減毒、腸道 IgA、可阻斷傳播、但可能回復毒性（VAPP／cVDPV），免疫不全禁用。IPV：注射、只有血清 IgG、安全。",
+"zh": "和不活化的沙克疫苗（IPV）相比，口服沙賓疫苗（OPV）？",
+"ozh": [
+"誘發腸道分泌型 IgA，但偶爾會回復毒性，造成疫苗相關麻痺",
+"不能口服",
+"對免疫低下的病人更安全",
+"不會誘發黏膜免疫"
+],
+"tags": [
+"小 RNA 病毒與冠狀病毒"
+]
+},
+{
+"id": "ev305",
+"source": "原創題",
+"stem": "Coxsackievirus group B is classically associated with:",
+"options": [
+"Hand-foot-and-mouth disease",
+"Herpangina",
+"Myocarditis/pericarditis and pleurodynia (Bornholm disease)",
+"Acute hemorrhagic conjunctivitis only"
+],
+"answer": 2,
+"explain": "CVB：心肌炎、心包膜炎、流行性肋肌痛、無菌性腦膜炎、新生兒全身感染。CVA：疱疹性咽峽炎、HFMD。",
+"zh": "克沙奇病毒 B 群典型和何者有關？",
+"ozh": [
+"手足口病",
+"",
+"心肌炎／心包膜炎和流行性胸肋痛（Bornholm 病）",
+"只造成急性出血性結膜炎"
+],
+"tags": [
+"小 RNA 病毒與冠狀病毒"
+]
+},
+{
+"id": "ev306",
+"source": "原創題",
+"stem": "Which pairing of coronavirus and its cellular receptor is correct?",
+"options": [
+"SARS-CoV-2 – DPP4",
+"MERS-CoV – ACE2",
+"SARS-CoV and SARS-CoV-2 – ACE2; MERS-CoV – DPP4",
+"SARS-CoV – CD4"
+],
+"answer": 2,
+"explain": "SARS-CoV／SARS-CoV-2 用 ACE2（TMPRSS2 切 spike），MERS-CoV 用 DPP4（CD26）。",
+"zh": "冠狀病毒和它的細胞受體，哪一組配對正確？",
+"ozh": [
+"",
+"",
+"SARS-CoV 和 SARS-CoV-2：ACE2；MERS-CoV：DPP4",
+""
+],
+"tags": [
+"小 RNA 病毒與冠狀病毒"
+]
+},
+{
+"id": "ev307",
+"source": "原創題",
+"stem": "Picornaviruses translate their genome into a single polyprotein. How are the mature viral proteins produced?",
+"options": [
+"By host spliceosome",
+"By viral-encoded proteases cleaving the polyprotein",
+"By reverse transcription",
+"By ribosomal frameshifting only"
+],
+"answer": 1,
+"explain": "(+) RNA 經 IRES 起始轉譯成一條 polyprotein，再由病毒 2A、3C protease 切割。3C protease 是抗病毒藥物研究標的。",
+"zh": "小 RNA 病毒把基因體轉譯成單一多蛋白。成熟的病毒蛋白如何產生？",
+"ozh": [
+"由宿主的剪接體",
+"由病毒自己的蛋白酶切割多蛋白",
+"由反轉錄",
+"只靠核糖體移碼"
+],
+"tags": [
+"小 RNA 病毒與冠狀病毒"
+]
 }
 ]

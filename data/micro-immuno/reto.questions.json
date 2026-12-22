@@ -413,5 +413,243 @@
 "tags": [
 "反轉錄病毒與 prion"
 ]
+},
+{
+"id": "ev106",
+"source": "原創題",
+"stem": "Which feature is shared by all retroviruses but NOT by HBV?",
+"options": [
+"Reverse transcriptase",
+"Enveloped virion",
+"Integrase that inserts provirus into host chromosome",
+"Partially double-stranded DNA genome"
+],
+"answer": 2,
+"explain": "HBV 也有反轉錄酶，但沒有 integrase，不形成 provirus。Retrovirus：兩條相同 (+)ssRNA、RT＋integrase＋tRNA primer。",
+"zh": "哪個特徵是所有反轉錄病毒都有、但 HBV 沒有？",
+"ozh": [
+"",
+"有套膜的病毒顆粒",
+"把前病毒插入宿主染色體的嵌入酶",
+"部分雙股的 DNA 基因體"
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev107",
+"source": "原創題",
+"stem": "In early HIV infection, the virus mainly uses which co-receptor together with CD4?",
+"options": [
+"CXCR4",
+"CCR5",
+"CD21",
+"DC-SIGN only"
+],
+"answer": 1,
+"explain": "早期 R5（M-tropic）用 CCR5，先耗損腸道 GALT 的 CCR5⁺ 記憶 CD4 T 細胞；晚期 env 突變轉為 X4（CXCR4, T-tropic）。CD21 是 EBV 受體。",
+"zh": "HIV 感染早期，除了 CD4，主要用哪個共同受體？",
+"ozh": [
+"",
+"",
+"",
+"只有 DC-SIGN"
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev108",
+"source": "原創題",
+"stem": "Which HIV structural gene product mediates membrane fusion after gp120 binds CD4?",
+"options": [
+"gp41 (env)",
+"p24 (gag)",
+"Integrase (pol)",
+"Tat"
+],
+"answer": 0,
+"explain": "env → gp120（結合 CD4＋co-receptor）＋gp41（融合）。gag → p24 capsid、matrix；pol → protease、RT、integrase。",
+"zh": "gp120 結合 CD4 後，哪個 HIV 結構基因產物負責膜融合？",
+"ozh": [
+"",
+"",
+"",
+""
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev109",
+"source": "原創題",
+"stem": "HTLV-1 causes adult T-cell leukemia/lymphoma mainly through which mechanism?",
+"options": [
+"Insertion next to c-myc (insertional mutagenesis)",
+"Tax protein trans-activating IL-2 and IL-2R genes",
+"Carrying a v-onc gene captured from host",
+"Integrase-mediated deletion of p53"
+],
+"answer": 1,
+"explain": "HTLV-1 是 complex retrovirus，Tax 反式活化 IL-2／IL-2R → 自泌性增生。約 5% 感染者在 30–50 年後發生 ATLL（flower cells）。",
+"zh": "HTLV-1 主要經由何種機制造成成人 T 細胞白血病？",
+"ozh": [
+"插入 c-myc 旁（插入突變）",
+"Tax 蛋白活化 IL-2 和 IL-2 受體基因",
+"帶有從宿主取得的 v-onc 致癌基因",
+"嵌入酶造成 p53 缺失"
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev110",
+"source": "原創題",
+"stem": "Which statement about prions is CORRECT?",
+"options": [
+"They contain a small circular RNA",
+"They induce strong neutralizing antibody responses",
+"PrPSc is a misfolded form of host PrPC and is resistant to heat and disinfectants",
+"They are inactivated by standard autoclave and UV"
+],
+"answer": 2,
+"explain": "Prion：無核酸、無免疫反應、無發炎，PrPC→PrPSc 構形轉變並自我催化；耐熱、耐輻射、耐一般消毒，蛋白酶可降低感染性。",
+"zh": "關於普恩蛋白，何者正確？",
+"ozh": [
+"含有小型環狀 RNA",
+"會引起強烈的中和抗體反應",
+"PrPSc 是宿主 PrPC 摺疊錯誤的形式，耐熱、耐消毒劑",
+"一般高壓滅菌和紫外線即可去活化"
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev111",
+"source": "原創題",
+"stem": "Which of the following is NOT a prion disease?",
+"options": [
+"Kuru",
+"Variant CJD",
+"Fatal familial insomnia",
+"Progressive multifocal leukoencephalopathy (PML)"
+],
+"answer": 3,
+"explain": "PML 是 JC polyomavirus 在免疫低下（如 AIDS）時造成的脫髓鞘疾病。Prion：Kuru、CJD、vCJD、GSS、FFI、羊搔癢症、狂牛症。",
+"zh": "下列何者「不是」普恩蛋白疾病？",
+"ozh": [
+"",
+"新型庫賈氏病",
+"致死性家族失眠症",
+"進行性多灶性白質腦病（PML）"
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev112",
+"source": "原創題",
+"stem": "HAART usually uses two nucleoside reverse transcriptase inhibitors as a backbone. The first antiretroviral drug, zidovudine (AZT), targets:",
+"options": [
+"Protease",
+"Reverse transcriptase",
+"Integrase",
+"CCR5"
+],
+"answer": 1,
+"explain": "AZT 是 NRTI，作用在反轉錄。",
+"zh": "HAART 通常以兩種核苷類反轉錄酶抑制劑為骨幹。第一個抗反轉錄病毒藥 zidovudine（AZT）的標的是？",
+"ozh": [
+"",
+"",
+"",
+""
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev113",
+"source": "原創題",
+"stem": "Which is the most widely used marker defining progression from HIV infection to AIDS?",
+"options": [
+"Viral load > 10,000 copies/mL",
+"CD4 T cell count < 200 cells/μL or AIDS-defining illness",
+"Detection of p24 antigen",
+"Positive western blot"
+],
+"answer": 1,
+"explain": "CD4 <200/μL 或出現 AIDS 指標疾病（PCP、Kaposi sarcoma、隱球菌腦膜炎、弓形蟲腦炎、CMV 視網膜炎等）。",
+"zh": "哪個指標最常用來界定 HIV 感染進展為 AIDS？",
+"ozh": [
+"病毒量 > 10,000 copies/mL",
+"CD4 T 細胞 < 200／μL，或出現 AIDS 定義疾病",
+"驗到 p24 抗原",
+"西方墨點法陽性"
+],
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev330",
+"source": "114 同考點變化題",
+"stem": "關於 retrovirus，下列敘述何者錯誤？",
+"options": [
+"帶有反轉錄酶與 integrase",
+"基因體為兩條相同的 (+)ssRNA",
+"Simple retrovirus 帶有 tat、rev、tax、rex 等調控基因",
+"Complex retrovirus（如 HIV、HTLV）帶有額外調控基因",
+"LTR 含 promoter 與 enhancer"
+],
+"answer": 2,
+"explain": "Simple retrovirus 只有 gag、pol、env；tat/rev（HIV）、tax/rex（HTLV）是 complex retrovirus 的調控基因。",
+"note": "114 期末第 29 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev331",
+"source": "114 同考點變化題",
+"stem": "Retrovirus 的 provirus 嵌入宿主基因體的位置有何特性？",
+"options": [
+"嵌入位置大致隨機，不是固定位點",
+"只嵌入粒線體 DNA",
+"固定嵌入第 19 號染色體",
+"只嵌入 rRNA 基因",
+"不嵌入，以 episome 存在"
+],
+"answer": 0,
+"explain": "Integrase 把病毒 DNA 嵌入宿主染色體，位置沒有固定序列（HIV 偏好轉錄活躍區）；嵌入可能造成插入突變。",
+"note": "114 期末第 30 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "ev332",
+"source": "114 同考點變化題",
+"stem": "PrPSc 與 PrPC 的差異為何？",
+"options": [
+"胺基酸序列不同",
+"PrPSc 富含 β-sheet、抗蛋白酶",
+"PrPSc 含有核酸",
+"PrPC 會引發強烈免疫反應",
+"PrPSc 可被煮沸破壞"
+],
+"answer": 1,
+"explain": "兩者序列相同，差在構形：PrPC 以 α-helix 為主，PrPSc 以 β-sheet 為主、抗蛋白酶、會把 PrPC 轉成 PrPSc；無核酸、無免疫反應、耐熱。",
+"note": "114 期末第 32 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"反轉錄病毒與 prion"
+]
 }
 ]

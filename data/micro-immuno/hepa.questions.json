@@ -339,5 +339,41 @@
 "肝炎病毒"
 ],
 "note": "記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "ev319",
+"source": "114 同考點變化題",
+"stem": "關於 HDV 與 HBV，下列何者正確？",
+"options": [
+"HDV 是 DNA 病毒，可自行複製",
+"HDV 自帶 RNA polymerase，不需宿主酵素",
+"HDV 不需要 HBV 也能形成完整病毒顆粒",
+"HDV 需要 HBsAg 作為外殼，所以 HBV 疫苗也能預防 HDV",
+"HDV superinfection 比 coinfection 輕微"
+],
+"answer": 3,
+"explain": "HDV 是缺陷的 (−) 環狀 RNA 病毒，用宿主 RNA pol II 複製，外殼借 HBsAg。Superinfection（HBV 帶原者再感染）較重、易肝硬化。",
+"note": "114 期末第 1 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "ev323",
+"source": "114 同考點變化題",
+"stem": "下列哪一種肝炎病毒因高度變異（quasispecies）而至今沒有疫苗？",
+"options": [
+"HAV",
+"HBV",
+"HDV",
+"HCV",
+"以上都有疫苗"
+],
+"answer": 3,
+"explain": "HCV（Flaviviridae）RdRp 無校對、E2 高度變異區不斷改變 → 逃避中和抗體，無疫苗；但 DAA 可治癒。",
+"note": "114 期末第 12 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"肝炎病毒"
+]
 }
 ]

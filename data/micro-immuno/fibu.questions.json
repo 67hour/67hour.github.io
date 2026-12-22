@@ -511,5 +511,77 @@
 "RNA 病毒"
 ],
 "note": "記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "ev326",
+"source": "114 同考點變化題",
+"stem": "關於 Ebola virus，下列何者正確？",
+"options": [
+"無套膜 dsRNA 病毒",
+"經 NPC1 進入細胞，屬 BSL-4，天然宿主推測為果蝠",
+"由 Culex 蚊傳播",
+"基因體分為 3 段",
+"主要感染 B 細胞"
+],
+"answer": 1,
+"explain": "Filoviridae：(−)ssRNA 不分段、絲狀；主要標的內皮細胞、肝細胞、單核吞噬細胞；接觸體液傳染。",
+"note": "114 期末第 19–21 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒"
+]
+},
+{
+"id": "ev327",
+"source": "114 同考點變化題",
+"stem": "Colorado tick fever 的病原屬於哪一科？",
+"options": [
+"Togaviridae",
+"Reoviridae",
+"Bunyavirales",
+"Arenaviridae",
+"Filoviridae"
+],
+"answer": 1,
+"explain": "Colorado tick fever 由硬蜱（Dermacentor）傳播，病毒屬 Reoviridae（Coltivirus 屬）；記題寫成 Orbivirus，也是 Reoviridae 的一屬。",
+"note": "114 期末第 22 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒"
+]
+},
+{
+"id": "ev328",
+"source": "114 同考點變化題",
+"stem": "Hantavirus 的主要傳播方式為何？",
+"options": [
+"蚊子叮咬",
+"吸入囓齒類排泄物形成的氣溶膠",
+"蜱叮咬",
+"糞口",
+"輸血"
+],
+"answer": 1,
+"explain": "Bunyavirales 多為節肢動物傳播，Hantavirus 是例外（robovirus，囓齒類）：舊大陸 HFRS（腎）、新大陸 HPS（肺）。",
+"note": "114 期末第 25 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒"
+]
+},
+{
+"id": "ev329",
+"source": "114 同考點變化題",
+"stem": "關於 Arenaviridae，下列何者正確？",
+"options": [
+"病毒顆粒內含宿主核糖體，基因體為 2 段 ambisense RNA",
+"無套膜 dsDNA",
+"由 Aedes 蚊傳播",
+"基因體 8 段，可發生 shift",
+"Hantavirus 屬於此科"
+],
+"answer": 0,
+"explain": "Arena：沙粒狀（內含核糖體）、L 與 S 兩段 ambisense RNA、囓齒類宿主；Lassa、LCMV、Junin、Machupo。",
+"note": "114 期末第 26 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒"
+]
 }
 ]

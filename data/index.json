@@ -129,7 +129,7 @@
    "sets": []
   },
   {
-   "id": "micro-immuno",
+   "id": "micro-immuno", "guide": true,
    "title": "微生物與免疫學",
    "en": "Microbiology and immunology",
    "term": "2-1",

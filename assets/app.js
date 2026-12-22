@@ -326,6 +326,8 @@ const SETS={slide:q=>q.slide,rep:q=>q.rep?.length&&!q.slide,f114:q=>/114 期末/
 const sets=(s,qs)=>{const l=(s.sets||[]).map(t=>[t,qs.filter(SETS[t.key]||(()=>0))]).filter(x=>x[1].length);if(!l.length)return null;
   return el("section",{},el("h2",{},"考前先做這幾組"),el("div",{class:"scs"},l.map(([t,q])=>{const d=q.filter(x=>S.q[x.key]).length,g=q.filter(x=>S.q[x.key]?.l).length;return el("a",{class:"sc",href:`#/set/${s.id}/${t.key}`},el("small",{},t.title),el("b",{},`${q.length} 題`),el("span",{},t.note),el("span",{},d?`做過 ${d} 題，最近答對 ${g} 題`:"還沒做過"))})))};
 const tools=(s,has)=>el("div",{class:"tabs"},el("a",{class:"btn",href:"#/practice/"+s.id},"篩選練習"),el("a",{class:"btn",href:"#/analysis/"+s.id},"考題分析"),has?el("a",{class:"btn",href:"#/sheet/"+s.id},"速記表"):null,el("a",{class:"btn",href:"#/roots"},"字根表"),el("a",{class:"btn",href:"#/exam/"+s.id},"模擬考"));
+/* 有圖解課的科目，在最前面放兩個入口 */
+const guides=s=>s.guide&&partOf(s)!=="期中"?el("section",{},el("h2",{},"從頭讀懂"),el("div",{class:"scs"},el("a",{class:"sc",href:"#/guide/"+s.id},el("small",{},"圖解課"),el("b",{},"12 課連貫讀"),el("span",{},"一步一步亮起來的圖，最後考自己講一次")),el("a",{class:"sc",href:"#/aim/"+s.id},el("small",{},"出題整理"),el("b",{},"期末怎麼考"),el("span",{},"配分、39 張考點卡、容易記反的地方")))):null;
 const SORT={order:"課程順序",count:"題目數",weak:"待加強"};
 const sorter=()=>el("div",{class:"tabs terms",role:"group","aria-label":"章節排序"},Object.entries(SORT).map(([k,t])=>el("button",{"aria-pressed":String(S.sort===k),onclick(){S.sort=k;save();route()}},t)));
 
@@ -567,7 +569,7 @@ const V={
       for(const {c,d} of info){const k=s.id+"/"+c.id,x=d&&score(d.qs);path.push(el("li",{class:c.ready?null:"empty"},el("a",{href:c.nat||c.notes===false?"#/practice/"+s.id+"/"+c.id:"#/"+k},el("b",{},c.title),el("small",{},(c.points?c.points+" 分，":"")+(!d?"待加教材":x.total?`${x.total} 題，`+(skip.has(c.title)?"沒有加進練習":`掌握 ${x.now}%`):"只有重點"))),d&&!c.nat&&c.notes!==false?ticks(k,d):null))}
     }
     return [el("p",{class:"mut"},el("a",{href:"#/"},"首頁")),el("h1",{},s.title),scope(s),
-      ...(!rows.length?[el("p",{},"這一科還沒有章節。匯入教材包後，章節會自動出現。")]:calm?[all.length?stats(cs,all):null,sets(s,all),await shortcuts(s,all),all.length?tools(s,cs.some(c=>c.ready&&!c.nat&&c.notes!==false)):null,el("h2",{},"章節"),all.length?sorter():null,el("ul",{class:"rows lesson"},path)]:[sets(s,all),all.length?tools(s,cs.some(c=>c.ready&&!c.nat&&c.notes!==false)):null,table("章節",rows.filter(r=>!skip.has(r[1])),all)]),
+      ...(!rows.length?[el("p",{},"這一科還沒有章節。匯入教材包後，章節會自動出現。")]:calm?[all.length?stats(cs,all):null,guides(s),sets(s,all),await shortcuts(s,all),all.length?tools(s,cs.some(c=>c.ready&&!c.nat&&c.notes!==false)):null,el("h2",{},"章節"),all.length?sorter():null,el("ul",{class:"rows lesson"},path)]:[sets(s,all),guides(s),all.length?tools(s,cs.some(c=>c.ready&&!c.nat&&c.notes!==false)):null,table("章節",rows.filter(r=>!skip.has(r[1])),all)]),
       weakest(all),sources(s),rows.length&&!calm?legend():null];
   },
   async practice(id,ch){
@@ -625,20 +627,45 @@ const V={
     const head=[el("p",{class:"mut"},el("a",{href:"#/"+s.id},s.title)),el("h1",{},c.title)];
     if(!c.ready)return [...head,el("p",{},"這一章還沒有教材。拿到講義後，做成教材包從「教材」頁匯入，這裡就會出現內容。"),el("a",{class:"btn",href:"#/data"},"前往教材頁")];
     if(c.nat||c.notes===false){location.replace("#/practice/"+k);return head}
+    const g=await Guide.load(s),kn=g?g.know.filter(x=>x.ch.includes(cid)):[],fx=g?g.fix.filter(x=>x.ch===cid):[],les=g?g.lessons.map((l,i)=>[l,i]).filter(([l])=>l.ch.includes(cid)):[],aim=["aim",`考點 ${kn.length+fx.length}`,kn.length+fx.length];
     const past=d.qs.filter(isPast),qs=calm||!past.length?d.qs:past,short=calm?"":condense(d.notes);
-    const tabs=(calm?[["","重點",d.notes],["flow","圖解",d.flow],["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
-      :[["","考點速讀",d.notes],["flow","圖解",d.flow],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
+    const tabs=(calm?[["","重點",d.notes],["flow","圖解",d.flow],aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
+      :[["","考點速讀",d.notes],["flow","圖解",d.flow],aim,["cards",`必背卡 ${d.cards.length}`,d.cards.length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
     const nav=el("div",{class:"tabs"},tabs.map(t=>el("a",{class:"btn",href:base+(t[0]&&"/"+t[0]),"aria-current":(tab||"")===t[0]?"page":null},t[1])));
     const step=STEP.filter(x=>stepsOf(d).includes(x)),nx=id=>{const i=step.findIndex(x=>x[0]===id),n=step[i+1];return n?el("a",{class:"btn pri",href:base+n[2]},"下一步："+n[1]):el("a",{class:"btn pri",href:"#/"},"這章讀完了，回首頁")};
     let body;
     if(tab==="map")body=await mindmap(c.title,d.notes);
-    else if(tab==="flow"&&d.flow){await lib("assets/flow.js");const w=el("div");w.append(el("button",{class:"pri",onclick(){mark(k,"flow");w.replaceChildren(nx("flow"))}},"看懂了"));body=[flowFigure(d.flow,el),calm?w:null]}
+    else if(tab==="flow"&&d.flow){await lib("assets/flow.js");const w=el("div");w.append(el("button",{class:"pri",onclick(){mark(k,"flow");w.replaceChildren(nx("flow"))}},"看懂了"));body=[flowFigure(d.flow,el),...les.flatMap(([l,i])=>[el("h2",{},"圖解課："+l.t),...l.f.map(Guide.fig),el("p",{},el("a",{class:"btn",href:`#/guide/${s.id}/${i+1}`},`從第 ${i+1} 課連貫讀`))]),calm?w:null]}
+    else if(tab==="aim")body=[Guide.cards(s,kn),Guide.fixes(fx)];
     else if(tab==="cards"){const w=el("div");body=[drill(shuffle(d.cards).map(card=>({card})),()=>{mark(k,"cards");if(calm)w.append(nx("cards"))}),w]}
     else if(tab==="fig"){const w=el("div");body=[...d.figs.map(f=>figure(f,()=>{mark(k,"fig");w.replaceChildren(nx("fig"))})),w]}
     else if(tab==="quiz")body=calm?quiz(d.qs,null,()=>mark(k,"quiz")):[drill(spread(qs,qs.length).map(q=>({q})))];
     else body=calm?[md(d.notes),el("p",{style:"margin-top:40px"},el("button",{class:"pri",onclick(){mark(k,"read");this.replaceWith(nx("read"))}},"我讀完了"))]
       :[short?md(short):el("p",{},"這一章的重點還沒有標記【必背】等標籤，先看完整版。"),short?el("details",{},el("summary",{},"看完整重點"),md(d.notes)):md(d.notes)];
     return [...head,nav,...body];
+  },
+  /* 圖解課：從頭連貫讀一遍 */
+  async guide(id,n){
+    const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const k=id+"/~guide",i=Math.min(g.lessons.length,Math.max(1,+n||1+Math.max(0,g.lessons.findIndex((_,j)=>!S.step[k]?.[j+1]))))-1,L=g.lessons[i],last=i===g.lessons.length-1;
+    const path=el("div",{class:"tabs"},g.lessons.map((l,j)=>el("a",{class:"btn",href:`#/guide/${id}/${j+1}`,"aria-current":i===j?"page":null},`${S.step[k]?.[j+1]?"✓ ":""}${j+1}. ${l.t.split("：")[0]}`)));
+    setTimeout(()=>{const a=path.querySelector("[aria-current]");if(a)path.scrollLeft=a.offsetLeft-path.offsetLeft-20});
+    return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},L.t),path,...Guide.lesson(s,g,i),
+      el("div",{class:"tabs",style:"margin-top:32px"},el("a",{class:"btn",href:`#/point/${id}/L${i+1}`},"做這課 10 題"),el("a",{class:"btn pri",href:last?"#/"+id:`#/guide/${id}/${i+2}`,onclick:()=>mark(k,i+1)},last?"12 課讀完了":"讀懂了，下一課"))];
+  },
+  /* 老師怎麼考：配分、對照去年、考點卡 */
+  async aim(id){
+    const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const nm=c=>chapters(s).find(x=>x.id===c)?.title||c,sec=(w,h,t)=>[el("h2",{},h),el("p",{},t),Guide.cards(s,g.know.filter(k=>k.who===w))];
+    return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"期末怎麼考"),el("p",{},"對照今年投影片、上課內容和 114 期末記題整理。去年的規律不保證今年一樣。"),
+      el("ul",{class:"rows aim"},g.aim.map(a=>el("li",{},el("div",{},el("b",{},a.ch.map((c,i)=>[i?"、":"",el("a",{href:`#/${id}/${c}`},nm(c))]).flat()),el("p",{class:"mut"},[a.n+"老師",a.look].filter(Boolean).join("。"))),el("strong",{},a.p+" 分")))),
+      ...sec("lee","投影片 11 題（12 分）","114 期末第 41 到 50 題，記得內容的 8 題全部出自這 11 題。"),el("p",{},el("a",{class:"btn pri",href:`#/set/${id}/slide`},"做這 11 題")),
+      ...sec("lin","考古重複率最高（23 分）","114 期末第 1、2、5、6 題和 108 期末是同一題，第 11 題在單元考古裡也有。"),el("p",{},el("a",{class:"btn pri",href:`#/set/${id}/rep`},"做重複出現的考古")),
+      ...sec("chung","上課說過會考（14 分）","標「說過會考」的是上課明講會考，或期末考過的。"),el("details",{class:"unit"},el("summary",{},el("b",{},"說過不考的")),el("ul",{},g.skip.map(x=>el("li",{},x)))),
+      Guide.fixes(g.fix)];
+  },
+  async point(id,k){
+    const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const les=/^L(\d+)$/.exec(k||""),x=les?g.lessons[les[1]-1]:g.know[k];if(!x)return V.none();
+    const qs=[];for(const c of x.ch)qs.push(...(await chapter(id,c)).qs);const re=les?null:new RegExp(x.re,"i"),hit=q=>!re||re.test(q.stem+(q.zh||"")+q.ans.map(a=>q.options[a]).join());
+    return [el("p",{class:"mut"},el("a",{href:les?`#/guide/${id}/${les[1]}`:`#/aim/${id}`},les?"回圖解課":"期末怎麼考")),el("h1",{},x.t),drill(spread(qs.filter(hit),10).map(q=>({q})))];
   },
   async review(){
     const items=[];
@@ -705,7 +732,7 @@ let turn=0;
 async function route(){
   const me=++turn,[a,b,t]=location.hash.replace(/^#\/?/,"").split("/");let v;
   if(a==="cram"&&S.mode!=="sprint")mode("sprint");
-  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam","find"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account","crew"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
+  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic","guide","aim","point"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam","find"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account","crew"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
   catch(e){v=[el("h1",{},"這一頁載入失敗"),el("p",{},e.message+"。請確認網路後重新整理。")]}
   if(me!==turn)return;
   main.replaceChildren(...v.filter(Boolean));document.querySelectorAll("#links a").forEach(x=>x.getAttribute("href")==="#/"+(a==="cram"?"":a||"")?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));

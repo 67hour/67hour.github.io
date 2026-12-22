@@ -319,5 +319,41 @@
 "RNA 病毒"
 ],
 "note": "記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "ev324",
+"source": "114 同考點變化題",
+"stem": "懷疑日本腦炎（JEV），最常用的實驗室診斷是？",
+"options": [
+"血清或腦脊髓液 IgM capture ELISA",
+"Tzanck smear",
+"Heterophile antibody test",
+"Weil-Felix test",
+"糞便抗原快篩"
+],
+"answer": 0,
+"explain": "JEV 病毒血症短暫、病毒分離困難，臨床以血清／CSF 的特異 IgM 診斷。",
+"note": "114 期末第 13 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"披膜病毒與黃病毒"
+]
+},
+{
+"id": "ev325",
+"source": "114 同考點變化題",
+"stem": "Togaviridae 與 Flaviviridae 的共同點為何？",
+"options": [
+"無套膜",
+"(−)ssRNA 基因體",
+"多數成員經節肢動物（蚊）傳播（arbovirus）",
+"在細胞核複製",
+"具分段基因體"
+],
+"answer": 2,
+"explain": "兩科都是有套膜 (+)ssRNA，多數為 arbovirus（例外：Rubella 飛沫、HCV 血液）。",
+"note": "114 期末第 14 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"披膜病毒與黃病毒"
+]
 }
 ]

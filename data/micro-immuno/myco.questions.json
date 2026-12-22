@@ -930,5 +930,23 @@
 "分枝桿菌與放線菌",
 "分枝桿菌"
 ]
+},
+{
+"id": "ev353",
+"source": "114 同考點變化題",
+"stem": "Mycobacterium 有抗酸性，主要因為細胞壁富含什麼？",
+"options": [
+"Mycolic acid",
+"Teichoic acid",
+"LPS",
+"特別厚的 peptidoglycan",
+"莢膜多醣"
+],
+"answer": 0,
+"explain": "Mycolic acid＋LAM 使細胞壁疏水、革蘭染色差，抗酸染色呈粉紅。",
+"note": "114 期末第 79 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"分枝桿菌與放線菌"
+]
 }
 ]

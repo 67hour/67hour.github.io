@@ -664,5 +664,41 @@
 "RNA 病毒"
 ],
 "note": "記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "ev333",
+"source": "114 同考點變化題",
+"stem": "關於減毒活性流感疫苗（LAIV），下列何者正確？",
+"options": [
+"肌肉注射",
+"適合免疫不全病人",
+"含不活化病毒",
+"經鼻噴霧，為冷適應（cold-adapted）減毒株，免疫不全者與孕婦不宜",
+"只含 NA 抗原"
+],
+"answer": 3,
+"explain": "LAIV 冷適應株只在較冷的鼻腔複製 → 誘發黏膜 IgA；活疫苗，免疫不全與孕婦不用。",
+"note": "114 期末第 37 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"正、副黏液病毒"
+]
+},
+{
+"id": "ev334",
+"source": "114 同考點變化題",
+"stem": "Oseltamivir 的作用機轉為何？",
+"options": [
+"抑制 M2 離子通道，阻止脫殼",
+"抑制 neuraminidase，使新病毒無法從細胞釋出",
+"抑制 PA cap-dependent endonuclease",
+"抑制反轉錄酶",
+"阻斷 HA 與 sialic acid 結合"
+],
+"answer": 1,
+"explain": "Oseltamivir／zanamivir 是 NA 抑制劑（A、B 型都有效）；amantadine 擋 M2（只對 A）；baloxavir 擋 PA。",
+"note": "114 期末第 38 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"正、副黏液病毒"
+]
 }
 ]

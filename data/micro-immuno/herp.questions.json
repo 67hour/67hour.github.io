@@ -730,5 +730,59 @@
 "",
 "麻疹淋巴結炎"
 ]
+},
+{
+"id": "ev320",
+"source": "114 同考點變化題",
+"stem": "關於 Herpesviridae，下列敘述何者錯誤？",
+"options": [
+"有套膜的線形 dsDNA 病毒",
+"在細胞核內複製與組裝",
+"初次感染後進入潛伏，可再活化",
+"在細胞質內複製，並自帶 DNA-dependent RNA polymerase",
+"基因表現分 IE、E、L 三階段"
+],
+"answer": 3,
+"explain": "細胞質複製＋自帶 RNA polymerase 是 Poxvirus 的特徵；疱疹病毒在核內複製、從核膜出芽。",
+"note": "114 期末第 5 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疱疹、痘、腺與其他 DNA 病毒"
+]
+},
+{
+"id": "ev321",
+"source": "114 同考點變化題",
+"stem": "接觸羊隻後手部出現膿皰性病灶（Orf），病原屬於哪一科？",
+"options": [
+"Herpesviridae",
+"Adenoviridae",
+"Papillomaviridae",
+"Poxviridae（Parapoxvirus）",
+"Parvoviridae"
+],
+"answer": 3,
+"explain": "Orf（傳染性膿皰）是 Parapoxvirus，屬 Poxviridae，接觸羊傳染。",
+"note": "114 期末第 6 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疱疹、痘、腺與其他 DNA 病毒"
+]
+},
+{
+"id": "ev322",
+"source": "114 同考點變化題",
+"stem": "下列何者不是人類致癌病毒？",
+"options": [
+"EBV",
+"HPV-16",
+"HBV",
+"HTLV-1",
+"CMV"
+],
+"answer": 4,
+"explain": "EBV → 鼻咽癌、Burkitt；HPV-16/18 → 子宮頸癌；HBV → 肝癌；HTLV-1 → ATLL。CMV 重要在先天感染與移植病人，但不是致癌病毒。",
+"note": "114 期末第 11 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疱疹、痘、腺與其他 DNA 病毒"
+]
 }
 ]

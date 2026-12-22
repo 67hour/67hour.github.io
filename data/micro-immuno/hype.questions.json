@@ -418,5 +418,287 @@
 "過敏反應",
 "過敏與自體免疫"
 ]
+},
+{
+"id": "ev268",
+"source": "原創題",
+"stem": "In type I hypersensitivity, the initial sensitization phase mainly involves:",
+"options": [
+"Th1 cells producing IFN-γ",
+"Th2 cells producing IL-4/IL-13 driving B cell class switch to IgE",
+"CTL killing mast cells",
+"Complement activation by IgM"
+],
+"answer": 1,
+"explain": "首次接觸過敏原 → Th2（IL-4、IL-13）→ B 細胞轉換為 IgE → IgE 結合肥大細胞 FcεRI（致敏）。再接觸 → 交聯 → 去顆粒。",
+"zh": "第一型過敏的初次致敏階段主要涉及？",
+"ozh": [
+"Th1 細胞分泌 IFN-γ",
+"Th2 細胞分泌 IL-4／IL-13，使 B 細胞轉換成製造 IgE",
+"CTL 殺死肥大細胞",
+"IgM 活化補體"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev269",
+"source": "原創題",
+"stem": "Which mediator is preformed (stored in granules) in mast cells, rather than newly synthesized?",
+"options": [
+"Leukotriene C4",
+"Prostaglandin D2",
+"Histamine",
+"Platelet-activating factor"
+],
+"answer": 2,
+"explain": "預存：histamine、tryptase、heparin。新合成：LTC4/D4/E4（遲相支氣管收縮主角）、PGD2、PAF、細胞激素。",
+"zh": "哪個介質是預先存在肥大細胞顆粒裡，而不是新合成的？",
+"ozh": [
+"",
+"",
+"",
+"血小板活化因子"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev270",
+"source": "原創題",
+"stem": "The late-phase reaction of type I hypersensitivity (4–8 h later) is mainly due to:",
+"options": [
+"Eosinophil, Th2 and neutrophil infiltration recruited by cytokines and lipid mediators",
+"Immune complex deposition",
+"Direct CTL killing",
+"Complement C1 deficiency"
+],
+"answer": 0,
+"explain": "速發相（分鐘）：組織胺→血管擴張、通透↑；遲發相：細胞浸潤（嗜酸性球為主），是氣喘慢性發炎的基礎。",
+"zh": "第一型過敏的晚期反應（4–8 小時後）主要由於？",
+"ozh": [
+"細胞激素和脂質介質招來嗜酸性球、Th2 和嗜中性球",
+"免疫複合物沉積",
+"CTL 直接毒殺",
+"補體 C1 缺乏"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev271",
+"source": "原創題",
+"stem": "Which of the following is a type II hypersensitivity disease?",
+"options": [
+"Serum sickness",
+"Allergic contact dermatitis",
+"Graves’ disease",
+"Systemic lupus erythematosus"
+],
+"answer": 2,
+"explain": "Type II（抗體對細胞或基質抗原）：溶血性貧血、輸血反應、新生兒溶血、Goodpasture、Graves（刺激型）、重症肌無力（阻斷型）。血清病、SLE＝type III；接觸性皮膚炎＝type IV。",
+"zh": "下列何者是第二型過敏疾病？",
+"ozh": [
+"",
+"過敏性接觸性皮膚炎",
+"",
+""
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev272",
+"source": "原創題",
+"stem": "Arthus reaction and serum sickness are examples of:",
+"options": [
+"Type I",
+"Type II",
+"Type III (immune complex)",
+"Type IV"
+],
+"answer": 2,
+"explain": "Type III：可溶性抗原–抗體複合物沉積於血管壁、腎絲球、關節 → 補體活化、嗜中性球浸潤。Arthus 是局部型。",
+"zh": "Arthus 反應和血清病屬於？",
+"ozh": [
+"第一型",
+"第二型",
+"第三型（免疫複合物）",
+"第四型"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev273",
+"source": "原創題",
+"stem": "The tuberculin (PPD) skin test reaction peaks at 48–72 hours and is mediated by:",
+"options": [
+"IgE and mast cells",
+"IgG and complement",
+"Th1 cells and activated macrophages",
+"Immune complexes"
+],
+"answer": 2,
+"explain": "Type IV（遲發型）：唯一不靠抗體的一型。Th1→IFN-γ→巨噬細胞活化；接觸性皮膚炎還有 CD8 T 細胞參與。",
+"zh": "結核菌素（PPD）皮膚試驗在 48–72 小時最明顯，由何者介導？",
+"ozh": [
+"IgE 和肥大細胞",
+"",
+"Th1 細胞和活化的巨噬細胞",
+""
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev274",
+"source": "原創題",
+"stem": "Epinephrine is the first-line treatment for anaphylaxis mainly because it:",
+"options": [
+"Blocks IgE binding to FcεRI",
+"Causes vasoconstriction (α1) and bronchodilation (β2), reversing hypotension and airway obstruction",
+"Neutralizes histamine directly",
+"Depletes mast cells"
+],
+"answer": 1,
+"explain": "大腿外側肌肉注射 epinephrine。抗組織胺、類固醇只能輔助（類固醇有助預防遲發相）。",
+"zh": "腎上腺素是全身性過敏反應的第一線治療，主要因為它？",
+"ozh": [
+"阻斷 IgE 結合 FcεRI",
+"收縮血管（α1）並擴張支氣管（β2），逆轉低血壓和氣道阻塞",
+"直接中和組織胺",
+"清除肥大細胞"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev275",
+"source": "原創題",
+"stem": "Omalizumab treats severe allergic asthma by:",
+"options": [
+"Blocking IL-5",
+"Binding free IgE so it cannot bind FcεRI",
+"Blocking leukotriene receptor",
+"Depleting B cells"
+],
+"answer": 1,
+"explain": "Anti-IgE。Mepolizumab＝anti-IL-5；Dupilumab＝anti-IL-4Rα（同時阻斷 IL-4、IL-13）；Montelukast＝LT 受體拮抗劑。",
+"zh": "Omalizumab 如何治療嚴重過敏性氣喘？",
+"ozh": [
+"阻斷 IL-5",
+"結合游離 IgE，使它無法結合 FcεRI",
+"阻斷白三烯受體",
+"清除 B 細胞"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev276",
+"source": "原創題",
+"stem": "Allergen-specific immunotherapy (desensitization) is thought to work mainly by:",
+"options": [
+"Inducing IgG4 blocking antibodies and IL-10/TGF-β producing Treg, shifting away from Th2",
+"Destroying all mast cells",
+"Increasing IgE production",
+"Activating complement"
+],
+"answer": 0,
+"explain": "逐步增加劑量 → 誘導 Treg 與 IgG4（攔截過敏原）。",
+"zh": "過敏原免疫療法（減敏）主要靠什麼機制？",
+"ozh": [
+"誘發 IgG4 阻斷抗體和分泌 IL-10／TGF-β 的 Treg，離開 Th2 路線",
+"摧毀所有肥大細胞",
+"增加 IgE 製造",
+"活化補體"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev277",
+"source": "原創題",
+"stem": "Hemolytic disease of the newborn (Rh incompatibility) is prevented by giving Rh(−) mothers:",
+"options": [
+"Rh vaccine",
+"Anti-RhD immunoglobulin (RhoGAM) at 28 weeks and after delivery",
+"Antihistamines",
+"Corticosteroids"
+],
+"answer": 1,
+"explain": "Type II。被動給予 anti-D 清除進入母體的胎兒 Rh⁺ 紅血球，避免母親致敏產生 IgG（IgM 不過胎盤，所以第一胎通常沒事）。",
+"zh": "給 Rh(−) 母親什麼，可預防新生兒溶血症（Rh 不合）？",
+"ozh": [
+"",
+"懷孕 28 週和產後給抗 RhD 免疫球蛋白（RhoGAM）",
+"抗組織胺藥",
+"皮質類固醇"
+],
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev338",
+"source": "114 同考點變化題",
+"stem": "Goodpasture syndrome 屬於哪一型過敏反應？",
+"options": [
+"Type I",
+"Type II",
+"Type III",
+"Type IV"
+],
+"answer": 1,
+"explain": "IgG 抗 type IV collagen（基底膜）→ 補體活化 → 腎炎＋肺出血，屬 Type II。",
+"note": "114 期末第 44 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev339",
+"source": "114 同考點變化題",
+"stem": "血清病（serum sickness）與 Arthus reaction 屬於哪一型過敏反應？",
+"options": [
+"Type I",
+"Type II",
+"Type III",
+"Type IV"
+],
+"answer": 2,
+"explain": "可溶性抗原與抗體形成免疫複合物沉積：血清病為全身性、Arthus 為局部。",
+"note": "114 期末第 45 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"過敏反應"
+]
+},
+{
+"id": "ev340",
+"source": "114 同考點變化題",
+"stem": "第一型過敏反應主要由哪一類抗體介導？",
+"options": [
+"IgA",
+"IgG",
+"IgM",
+"IgE",
+"IgD"
+],
+"answer": 3,
+"explain": "IgE 結合肥大細胞與嗜鹼性球的 FcεRI，再次接觸過敏原交聯 → 去顆粒。",
+"note": "114 期末第 46 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"過敏反應"
+]
 }
 ]

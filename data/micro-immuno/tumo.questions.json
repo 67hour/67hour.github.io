@@ -875,5 +875,59 @@
 "腫瘤免疫",
 "移植、腫瘤與疫苗"
 ]
+},
+{
+"id": "ev341",
+"source": "114 同考點變化題",
+"stem": "抗體依賴性細胞毒殺（ADCC）主要由哪種細胞經哪個受體執行？",
+"options": [
+"CTL 經 TCR",
+"巨噬細胞經 CR3",
+"NK 細胞經 CD16（FcγRIII）",
+"B 細胞經 CD21",
+"T 細胞經 CD28"
+],
+"answer": 2,
+"explain": "NK 細胞以 CD16 結合 IgG Fc → 釋放 perforin／granzyme；trastuzumab、rituximab 部分靠 ADCC。",
+"note": "114 期末第 57 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"腫瘤免疫"
+]
+},
+{
+"id": "ev349",
+"source": "114 同考點變化題",
+"stem": "CTL 殺死腫瘤細胞主要靠什麼？",
+"options": [
+"補體膜攻擊複合物",
+"Perforin 與 granzyme B（及 Fas–FasL）",
+"IgE",
+"組織胺",
+"IL-4"
+],
+"answer": 1,
+"explain": "Perforin 打孔、granzyme B 進入活化 caspase → 細胞凋亡。",
+"note": "114 期末第 69 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"腫瘤免疫"
+]
+},
+{
+"id": "ev350",
+"source": "114 同考點變化題",
+"stem": "調節性 T 細胞（Treg）的特徵為何？",
+"options": [
+"表現 CD8 與 perforin",
+"表現 Foxp3，以 IL-10、TGF-β 抑制免疫",
+"分泌 IL-4 促進 IgE",
+"表現 CD19",
+"表現 CD16"
+],
+"answer": 1,
+"explain": "Treg：CD4⁺CD25⁺Foxp3⁺；腫瘤微環境招募 Treg 是逃脫機制之一。",
+"note": "114 期末第 70 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"腫瘤免疫"
+]
 }
 ]

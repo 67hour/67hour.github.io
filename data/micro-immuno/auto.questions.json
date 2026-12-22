@@ -347,5 +347,103 @@
 "耐受性與自體免疫",
 "過敏與自體免疫"
 ]
+},
+{
+"id": "ev239",
+"source": "原創題",
+"stem": "Mutation of AIRE gene causes autoimmune polyendocrine syndrome type 1 (APS-1) because:",
+"options": [
+"B cells fail to undergo receptor editing",
+"Thymic medullary epithelial cells fail to express tissue-restricted self-antigens for negative selection",
+"Treg cells lack FOXP3",
+"Fas-FasL mediated deletion is impaired"
+],
+"answer": 1,
+"explain": "AIRE 讓胸腺髓質上皮細胞表現周邊組織抗原（如胰島素），以刪除自體反應 T 細胞。FOXP3 缺陷 → IPEX；Fas 缺陷 → ALPS。",
+"zh": "AIRE 基因突變造成第一型自體免疫多內分泌症候群（APS-1），因為？",
+"ozh": [
+"B 細胞無法進行受體編輯",
+"胸腺髓質上皮細胞無法表現組織專一的自體抗原來做負向選擇",
+"Treg 細胞缺乏 FOXP3",
+"Fas–FasL 造成的刪除受損"
+],
+"tags": [
+"耐受性與自體免疫"
+]
+},
+{
+"id": "ev240",
+"source": "原創題",
+"stem": "Rheumatic fever after Streptococcus pyogenes pharyngitis is a classic example of:",
+"options": [
+"Epitope spreading",
+"Molecular mimicry",
+"Bystander activation only",
+"Release of sequestered antigen"
+],
+"answer": 1,
+"explain": "M protein 與心肌肌凝蛋白結構相似 → 交叉反應。其他例子：Campylobacter → GBS；Mycoplasma → 冷凝集素。",
+"zh": "化膿性鏈球菌咽喉炎後的風濕熱，是何者的典型例子？",
+"ozh": [
+"抗原決定位擴散",
+"分子擬態",
+"只有旁觀者活化",
+"隱蔽抗原釋出"
+],
+"tags": [
+"耐受性與自體免疫"
+]
+},
+{
+"id": "ev335",
+"source": "114 同考點變化題",
+"stem": "第一型糖尿病的主要致病機轉為何？",
+"options": [
+"抗胰島素受體抗體阻斷",
+"自體反應性 T 細胞破壞胰島 β 細胞",
+"免疫複合物沉積於胰臟",
+"IgE 介導肥大細胞去顆粒"
+],
+"answer": 1,
+"explain": "第一型糖尿病是自體反應性 T 細胞破壞胰島 β 細胞，胰島素絕對缺乏。抗胰島細胞的自體抗體是指標，不是主要的破壞者。",
+"note": "114 期末第 41 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"耐受性與自體免疫"
+]
+},
+{
+"id": "ev336",
+"source": "114 同考點變化題",
+"stem": "下列何者不是器官專一性（organ-specific）自體免疫疾病？",
+"options": [
+"Hashimoto’s thyroiditis",
+"Systemic lupus erythematosus（SLE）",
+"Graves’ disease",
+"第一型糖尿病",
+"Multiple sclerosis"
+],
+"answer": 1,
+"explain": "SLE、RA 是非器官專一性（全身性）。上課說臨床上器官專一性較多。",
+"note": "114 期末第 42 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"耐受性與自體免疫"
+]
+},
+{
+"id": "ev337",
+"source": "114 同考點變化題",
+"stem": "風濕熱病人對鏈球菌 M protein 的抗體會與心臟組織交叉反應，這屬於哪一種機轉？",
+"options": [
+"隱蔽抗原釋出",
+"分子擬態（molecular mimicry）",
+"MHC class II 不當表現",
+"多株 B 細胞非特異活化"
+],
+"answer": 1,
+"explain": "病原抗原與宿主抗原結構相似 → 交叉反應。其他例子：Campylobacter → GBS。",
+"note": "114 期末第 43 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"耐受性與自體免疫"
+]
 }
 ]

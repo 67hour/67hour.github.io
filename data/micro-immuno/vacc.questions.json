@@ -393,5 +393,228 @@
 "疫苗與免疫治療",
 "移植、腫瘤與疫苗"
 ]
+},
+{
+"id": "ev298",
+"source": "原創題",
+"stem": "Why do pure polysaccharide vaccines work poorly in children under 2 years, and how is this solved?",
+"options": [
+"They are T-independent antigens; conjugating to a protein carrier recruits T helper cells, class switching and memory",
+"They are degraded by stomach acid; given by injection",
+"They need adjuvant alum only",
+"Infants lack B cells"
+],
+"answer": 0,
+"explain": "多醣＝T-independent（主要 IgM、無記憶、嬰兒脾邊緣區未成熟）。Conjugate vaccine（Hib、肺炎鏈球菌 PCV、腦膜炎雙球菌）→ T-dependent。",
+"zh": "為什麼純多醣疫苗對 2 歲以下幼兒效果差？怎麼解決？",
+"ozh": [
+"多醣是 T 細胞非依賴抗原；接上蛋白質載體可召來輔助 T 細胞，產生類別轉換和記憶",
+"會被胃酸分解；改用注射",
+"只需要加鋁鹽佐劑",
+"嬰兒沒有 B 細胞"
+],
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev299",
+"source": "原創題",
+"stem": "Which of the following vaccines is a live attenuated vaccine and is contraindicated in severely immunocompromised patients and pregnancy?",
+"options": [
+"Hepatitis B vaccine (recombinant HBsAg)",
+"Tetanus toxoid",
+"MMR",
+"Inactivated influenza vaccine"
+],
+"answer": 2,
+"explain": "活性減毒：MMR、水痘、BCG、口服輪狀、口服小兒麻痺（OPV）、黃熱病、日本腦炎（部分）。優點：細胞免疫強、持久；缺點：可能回復毒性、免疫不全禁用。",
+"zh": "下列何者是減毒活疫苗，嚴重免疫低下者和孕婦禁用？",
+"ozh": [
+"B 肝疫苗（重組 HBsAg）",
+"",
+"",
+""
+],
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev300",
+"source": "原創題",
+"stem": "Tetanus and diphtheria vaccines are toxoids. A toxoid is:",
+"options": [
+"A killed whole bacterium",
+"A toxin chemically inactivated (formalin) to lose toxicity but retain immunogenicity",
+"A live attenuated strain",
+"A recombinant capsid protein"
+],
+"answer": 1,
+"explain": "類毒素誘導中和抗毒素 IgG（第 W13 破傷風題的延伸）。",
+"zh": "破傷風和白喉疫苗是類毒素。類毒素是？",
+"ozh": [
+"殺死的整顆細菌",
+"用福馬林化學去活化的毒素，失去毒性但保留免疫原性",
+"減毒活菌株",
+"重組外殼蛋白"
+],
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev301",
+"source": "原創題",
+"stem": "Passive immunization differs from active immunization in that passive immunization:",
+"options": [
+"Induces long-lasting memory",
+"Provides immediate but short-term protection without memory",
+"Requires multiple boosters",
+"Only uses live organisms"
+],
+"answer": 1,
+"explain": "被動：HBIG、RIG、抗毒素、母體 IgG、單株抗體（palivizumab）。B 肝母親新生兒：HBIG（24 小時內）＋疫苗。",
+"zh": "被動免疫和主動免疫的差別是，被動免疫？",
+"ozh": [
+"誘發長期記憶",
+"提供立即但短期的保護，沒有記憶",
+"需要多次追加",
+"只使用活的病原"
+],
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev302",
+"source": "原創題",
+"stem": "Which adjuvant is most widely used in human vaccines and mainly promotes Th2/antibody responses?",
+"options": [
+"Alum (aluminum salts)",
+"Complete Freund’s adjuvant",
+"BCG",
+"IL-2"
+],
+"answer": 0,
+"explain": "Alum：抗原緩釋、活化 NLRP3 inflammasome、偏 Th2。CFA 毒性太強只用於動物。",
+"zh": "哪種佐劑在人類疫苗中最常用，主要促進 Th2／抗體反應？",
+"ozh": [
+"鋁鹽（alum）",
+"完全弗氏佐劑",
+"",
+""
+],
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev342",
+"source": "114 同考點變化題",
+"stem": "治療 B 細胞白血病的 CAR-T，最常用的標的是？",
+"options": [
+"CD3",
+"CD4",
+"CD19",
+"CD25",
+"CD56"
+],
+"answer": 2,
+"explain": "CD19 是 B 細胞標記；上課也提到 anti-CD19／CD20 CAR-T，在實體腫瘤效果有限。",
+"note": "114 期末第 58 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev343",
+"source": "114 同考點變化題",
+"stem": "CAR 的抗原辨識區是什麼？",
+"options": [
+"TCR α/β 鏈",
+"單鏈可變區片段（scFv），不受 MHC 限制",
+"MHC class I",
+"CD28 細胞內區",
+"抗體 Fc 區"
+],
+"answer": 1,
+"explain": "CAR = scFv（胞外）＋ CD3ζ（胞內），第二代再加 CD28 或 4-1BB 共刺激區。",
+"note": "114 期末第 61 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev344",
+"source": "114 同考點變化題",
+"stem": "CAR-T 輸注後病人高燒、低血壓，IL-6 大量上升，最可能是？",
+"options": [
+"GVHD",
+"過敏性休克",
+"細胞激素釋放症候群（CRS）",
+"超急性排斥",
+"血清病"
+],
+"answer": 2,
+"explain": "CRS 用 tocilizumab（anti-IL-6R）處理；另一副作用是 ICANS（神經毒性）。",
+"note": "114 期末第 62 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev346",
+"source": "114 同考點變化題",
+"stem": "破傷風疫苗屬於哪一類疫苗？",
+"options": [
+"類毒素（toxoid）",
+"減毒活疫苗",
+"不活化全病原疫苗",
+"結合型多醣疫苗",
+"mRNA 疫苗"
+],
+"answer": 0,
+"explain": "破傷風、白喉疫苗是把外毒素去毒成類毒素，誘發中和抗體。",
+"note": "114 期末第 66 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev347",
+"source": "114 同考點變化題",
+"stem": "A 型肝炎疫苗屬於哪一類？",
+"options": [
+"減毒活疫苗",
+"不活化疫苗",
+"類毒素",
+"次單位重組疫苗",
+"結合型疫苗"
+],
+"answer": 1,
+"explain": "HAV 疫苗是福馬林不活化的全病毒疫苗；Salk IPV、狂犬病疫苗也是不活化。",
+"note": "114 期末第 67 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疫苗與免疫治療"
+]
+},
+{
+"id": "ev348",
+"source": "114 同考點變化題",
+"stem": "核酸（mRNA／DNA）疫苗的特點為何？",
+"options": [
+"直接注射病原蛋白",
+"讓宿主細胞自行製造抗原，可同時誘發 CTL 與抗體",
+"只誘發 IgE",
+"屬於被動免疫",
+"需要活病原在體內複製"
+],
+"answer": 1,
+"explain": "抗原在宿主細胞內產生 → 經 MHC I 呈現給 CD8，也會分泌或呈現給 B 細胞與 CD4。",
+"note": "114 期末第 68 題考過這個考點。題幹和選項是重寫的，不是原題。",
+"tags": [
+"疫苗與免疫治療"
+]
 }
 ]
