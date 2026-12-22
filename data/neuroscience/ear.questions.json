@@ -1,0 +1,406 @@
+[
+ {
+  "id": "nv-2-12",
+  "source": "考古（105 年）",
+  "num": 12,
+  "stem": "Which of the following structure contains the endolymph?",
+  "options": [
+   "Semicircular canals",
+   "Vestibular duct",
+   "Tympanic duct",
+   "Cochlear duct"
+  ],
+  "answer": 3,
+  "explain": "**耳蝸管**。膜迷路裡是內淋巴，骨迷路裡是外淋巴。",
+  "tags": [],
+  "zh": "哪裡有內淋巴？"
+ },
+ {
+  "id": "nv-5-40",
+  "source": "考古（110 年第一次）",
+  "num": 40,
+  "stem": "The equilibrium sensation is classified as?",
+  "options": [
+   "General somatic afferent",
+   "General visceral afferent",
+   "Special visceral afferent",
+   "Special somatic afferent"
+  ],
+  "answer": 3,
+  "explain": "**特殊體感覺 SSA**，和視、聽一樣。",
+  "tags": [],
+  "zh": "平衡覺屬於哪一類？"
+ },
+ {
+  "id": "nv-19-3",
+  "source": "考古（感覺）",
+  "num": 3,
+  "stem": "When you speed the car from 0 to 100 kilometers per hour in 3 seconds, you experience the horizontal acceleration. Which part of your brain is responsible for perceiving horizontal acceleration?",
+  "options": [
+   "Semicircular canal",
+   "Saccule",
+   "Utricle",
+   "Lateral hypothalamus",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "**橢圓囊 utricle**，偵測水平直線加速。",
+  "tags": [],
+  "zh": "車子急加速的水平感覺靠？"
+ },
+ {
+  "id": "nv-19-13",
+  "source": "考古（感覺）",
+  "num": 13,
+  "stem": "The stimulation of hair cells in the semicircular ducts results from the movement of _______.",
+  "options": [
+   "Blood",
+   "Endolymph",
+   "Perilymph",
+   "Mucus",
+   "Sound wave"
+  ],
+  "answer": 1,
+  "explain": "**內淋巴**。",
+  "tags": [],
+  "zh": "半規管的毛細胞因什麼移動而受刺激？",
+  "rep": [
+   "耳朵"
+  ]
+ },
+ {
+  "id": "nv-19-14",
+  "source": "考古（感覺）",
+  "num": 14,
+  "stem": "Which of the following supports the spiral organs?",
+  "options": [
+   "Vestibular membrane",
+   "Tectorial membrane",
+   "Basilar membrane",
+   "Tympanic membrane"
+  ],
+  "answer": 2,
+  "explain": "**基底膜**。",
+  "tags": [],
+  "zh": "螺旋器坐在什麼上面？",
+  "rep": [
+   "耳朵"
+  ]
+ },
+ {
+  "id": "nv-19-15",
+  "source": "考古（感覺）",
+  "num": 15,
+  "stem": "The gelatinous structure of macula is _______.",
+  "options": [
+   "Tectorial membrane",
+   "Otolithic membrane",
+   "Cupula",
+   "Vestibular membrane"
+  ],
+  "answer": 1,
+  "explain": "**耳石膜**，上面有碳酸鈣，會被重力拉。",
+  "tags": [],
+  "zh": "聽斑（macula）的膠狀物叫什麼？",
+  "rep": [
+   "耳朵"
+  ]
+ },
+ {
+  "id": "nv-19-16",
+  "source": "考古（感覺）",
+  "num": 16,
+  "stem": "The endolymph of cochlear duct is produced by _______.",
+  "options": [
+   "Spiral lamina",
+   "Stria vascularis",
+   "Helicotrema",
+   "Modiolus"
+  ],
+  "answer": 1,
+  "explain": "**血管紋 stria vascularis**，鉀很高。",
+  "tags": [],
+  "zh": "耳蝸的內淋巴由誰做？"
+ },
+ {
+  "id": "nv-19-17",
+  "source": "考古（感覺）",
+  "num": 17,
+  "stem": "Which statement is true about the utricle?",
+  "options": [
+   "It is part of the bony labyrinth",
+   "It is filled with perilymph",
+   "It contains a spiral organ that rests on maculae",
+   "It contains hair cells that detect linear acceleration of the head"
+  ],
+  "answer": 3,
+  "explain": "毛細胞偵測頭的**直線加速**。它是膜迷路，裝內淋巴。",
+  "tags": [],
+  "zh": "關於橢圓囊，何者正確？"
+ },
+ {
+  "id": "nv-20-6",
+  "source": "考古（第三次生理）",
+  "num": 6,
+  "stem": "When you take the fastest elevator to the 89th floor of Taipei 101, you experience vertical acceleration. Which part of your brains is responsible for perceiving vertical acceleration?",
+  "options": [
+   "Saccule",
+   "Utricle",
+   "Lateral Hypothalamus",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "**球囊 saccule**。",
+  "tags": [],
+  "zh": "搭電梯的垂直加速靠？"
+ },
+ {
+  "id": "nv-23-1",
+  "source": "考古（耳朵）",
+  "num": 1,
+  "stem": "In what order do the following vibrates as sound is transmitted? 1.Stapes 2. Tympanic membrane 3. Oval membrane 4.Incus 5.Malleus",
+  "options": [
+   "51423",
+   "34512",
+   "21543",
+   "25413",
+   "12345"
+  ],
+  "answer": 3,
+  "explain": "鼓膜 → **錘、砧、鐙** → 卵圓窗 → 外淋巴 → 基底膜。",
+  "tags": [],
+  "zh": "聲音傳遞時，哪個先震動？"
+ },
+ {
+  "id": "nv-23-2",
+  "source": "考古（耳朵）",
+  "num": 2,
+  "stem": "Which sensory structure has kinocilia of hair cells embedded in the cupula?",
+  "options": [
+   "semicircular duct",
+   "saccule",
+   "cochlear duct",
+   "utricle",
+   "Glands of Zeis"
+  ],
+  "answer": 0,
+  "explain": "**半規管**的壺腹。",
+  "tags": [],
+  "zh": "哪裡的毛細胞埋在 cupula 裡？"
+ },
+ {
+  "id": "nv-23-3",
+  "source": "考古（耳朵）",
+  "num": 3,
+  "stem": "The external acoustic meatus is formed from the____.",
+  "options": [
+   "1st pharyngeal pouch",
+   "1st pharyngeal cleft",
+   "Mesenchyme",
+   "1st pharyngeal membrane"
+  ],
+  "answer": 1,
+  "explain": "**第 1 咽溝**。中耳和耳咽管是第 1 咽囊。",
+  "tags": [],
+  "zh": "外耳道來自？"
+ },
+ {
+  "id": "nv-23-9",
+  "source": "考古（耳朵）",
+  "num": 9,
+  "stem": "Which statement is true about the cochlear duct?",
+  "options": [
+   "It is part of the bony labyrinth",
+   "It is filled with perilymph",
+   "It contains a spiral organ that rest on a basilar membrane",
+   "It contains hair cells that detect acceleration or deceleration of the head"
+  ],
+  "answer": 2,
+  "explain": "裡面有**螺旋器坐在基底膜上**。",
+  "tags": [],
+  "zh": "關於耳蝸管，何者正確？"
+ },
+ {
+  "id": "nv-24-21",
+  "source": "考古（106 年第三次）",
+  "num": 21,
+  "stem": "Which event promotes the auditory system to interpret a sound as loud?",
+  "options": [
+   "A decrease number of inner hair cells become stimulated.",
+   "A decrease number of outer hair cells become stimulated.",
+   "Hair cells excite nerve endings at a diminished rate.",
+   "The amplitude of vibration of the basilar membrane decrease.",
+   "The amplitude of vibration of the basilar membrane increase."
+  ],
+  "answer": 4,
+  "explain": "基底膜**振幅變大**，更多毛細胞、放電更快。音高看的是**位置**。",
+  "tags": [],
+  "zh": "怎麼讓聽覺系統覺得聲音大？",
+  "rep": [
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-43",
+  "source": "考古（106 年第三次）",
+  "num": 43,
+  "stem": "Which of the following structure is continuous with the semicircular ducts?",
+  "options": [
+   "Vestibule",
+   "Saccule",
+   "Cochlear",
+   "Utricle",
+   "Oval window"
+  ],
+  "answer": 3,
+  "explain": "**橢圓囊**。",
+  "tags": [],
+  "zh": "半規管接到哪裡？"
+ },
+ {
+  "id": "nv-24-44",
+  "source": "考古（106 年第三次）",
+  "num": 44,
+  "stem": "Which of the following structures monitor the changes of rotational movements?",
+  "options": [
+   "Otolith membrane",
+   "Macula",
+   "Tectorial membrane",
+   "Ganglion",
+   "Ampulla"
+  ],
+  "answer": 4,
+  "explain": "**壺腹**。",
+  "tags": [],
+  "zh": "誰偵測旋轉？"
+ },
+ {
+  "id": "nv-24-45",
+  "source": "考古（106 年第三次）",
+  "num": 45,
+  "stem": "Which of the following structure develops from the first pharyngeal pouch?",
+  "options": [
+   "Bony labyrinth",
+   "Membranous labyrinth",
+   "External acoustic meatus",
+   "Auditory tube",
+   "Malleus"
+  ],
+  "answer": 3,
+  "explain": "**耳咽管**和中耳腔。",
+  "tags": [],
+  "zh": "第 1 咽囊變成什麼？"
+ },
+ {
+  "id": "nv-24-48",
+  "source": "考古（106 年第三次）",
+  "num": 48,
+  "stem": "The transmission of sound waves through the inner ear occurs chiefly through＿?",
+  "options": [
+   "Nerve fiber",
+   "Air",
+   "Fluid",
+   "Bone"
+  ],
+  "answer": 2,
+  "explain": "**液體**。外耳空氣，中耳固體。",
+  "tags": [],
+  "zh": "聲波在內耳靠什麼傳？"
+ },
+ {
+  "id": "nv-25-9",
+  "source": "考古（109 年第三次）",
+  "num": 9,
+  "stem": "Which of the following components listed is not a part of the spiral organ?",
+  "options": [
+   "Tectorial membrane",
+   "Inner hair cells",
+   "Outer hair cells",
+   "The spiral ganglion"
+  ],
+  "answer": 3,
+  "explain": "**螺旋神經節**在蝸軸，是第一級神經元的本體。",
+  "tags": [],
+  "zh": "何者不是螺旋器的一部分？"
+ },
+ {
+  "id": "nv-25-10",
+  "source": "考古（109 年第三次）",
+  "num": 10,
+  "stem": "The receptors for static equilibrium that report the position of a head in space relative to the pull of gravity are in the",
+  "options": [
+   "Crista ampullaris",
+   "Spiral organ",
+   "Maculae",
+   "Cupulae"
+  ],
+  "answer": 2,
+  "explain": "**Macula**（橢圓囊、球囊）。",
+  "tags": [],
+  "zh": "靜態平衡的受器是？"
+ },
+ {
+  "id": "nv-25-11",
+  "source": "考古（109 年第三次）",
+  "num": 11,
+  "stem": "Conduction of sound from the middle ear to the internal ear occurs via vibration of the",
+  "options": [
+   "Incus in the oval window",
+   "Malleus against the tympanic membrane",
+   "Stapes in the round window",
+   "Stapes in the oval window"
+  ],
+  "answer": 3,
+  "explain": "**鐙骨敲卵圓窗**。",
+  "tags": [],
+  "zh": "中耳到內耳的聲音靠？"
+ },
+ {
+  "id": "nv-25-14",
+  "source": "考古（109 年第三次）",
+  "num": 14,
+  "stem": "Which of the following is not the function of auditory ossicle?",
+  "options": [
+   "transmit sound vibrations",
+   "dampen the vibration of very loud sounds",
+   "span the middle ear cavity",
+   "amplify sound"
+  ],
+  "answer": 1,
+  "explain": "**擋太大的聲音**是鐙骨肌和鼓膜張肌的事。",
+  "tags": [],
+  "zh": "何者不是聽小骨的功能？"
+ },
+ {
+  "id": "nv-26-23",
+  "source": "考古（110 年第三次）",
+  "num": 23,
+  "stem": "Mismatches between vestibular, visual, and proprioceptive sensory inputs activate the autonomic nervous system, leading to symptoms that are characteristic of .",
+  "options": [
+   "The vomiting reflex",
+   "Fainting",
+   "The pupillary light reflex",
+   "The accommodation reflex",
+   "Motion sickness"
+  ],
+  "answer": 4,
+  "explain": "**動暈症**。",
+  "tags": [],
+  "zh": "視覺、前庭、本體覺對不起來會造成？"
+ },
+ {
+  "id": "h-nr1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "Weber 偏向左耳，Rinne 左耳骨導大於氣導，問題是？",
+  "options": [
+   "左耳傳導性聽損",
+   "左耳感覺神經性聽損",
+   "右耳傳導性聽損",
+   "正常"
+  ],
+  "answer": 0,
+  "explain": "**傳導性**：壞的那耳骨導比較好，Weber 也偏向壞耳。感覺神經性則偏向好耳。",
+  "tags": []
+ }
+]

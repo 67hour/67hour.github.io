@@ -1,0 +1,487 @@
+[
+ {
+  "id": "nv-0-3",
+  "source": "考古（CNS 一）",
+  "num": 3,
+  "stem": "Which of the following includes the common integrative area / gnostic area?",
+  "options": [
+   "limbic lobe",
+   "temporal lobe",
+   "parietal lobe",
+   "frontal lobe"
+  ],
+  "answer": 2,
+  "explain": "**頂葉**（頂枕顳交界）。視覺、聽覺、體感覺在這裡碰面，變成「懂了」。",
+  "tags": [],
+  "zh": "共同整合區（gnostic area）在哪個腦葉？"
+ },
+ {
+  "id": "nv-0-4",
+  "source": "考古（CNS 一）",
+  "num": 4,
+  "stem": "Which of the following mainly functions in speech production?",
+  "options": [
+   "broca area",
+   "premotor area",
+   "Wernicke area",
+   "angular gyrus"
+  ],
+  "answer": 0,
+  "explain": "**Broca 區**，左額葉下額回。壞了聽得懂但講不出來。",
+  "tags": [],
+  "zh": "主要負責說話輸出的是？"
+ },
+ {
+  "id": "nv-2-37",
+  "source": "考古（105 年）",
+  "num": 37,
+  "stem": "Regarding long-term potentiation (LTP) in hippocampal CA3-CA1 synapse, activation of postsynaptic _______ receptor resulting in an influx of Ca2+ ion, which in turn promotes the production of ________ (a signal that retrogradely acts on presynaptic terminals to regulate the release of glutamate).",
+  "options": [
+   "AMPA receptor / CO",
+   "AMPA receptor / CAM",
+   "NMDA receptor / NO",
+   "NMDA receptor / Mg2＋"
+  ],
+  "answer": 2,
+  "explain": "**NMDA 受體／NO**。NO 從樹突跑回去，叫前面多放一點。",
+  "tags": [],
+  "zh": "海馬 CA3–CA1 的 LTP，靠哪個突觸後受體和什麼逆行訊號？"
+ },
+ {
+  "id": "nv-2-42",
+  "source": "考古（105 年）",
+  "num": 42,
+  "stem": "Which one is not the primary region of the five sensory systems in the cerebral cortex?",
+  "options": [
+   "Auditory",
+   "Motor",
+   "Touch",
+   "Gustatory",
+   "Olfactory"
+  ],
+  "answer": 1,
+  "explain": "**Motor** 是運動。",
+  "tags": [],
+  "zh": "何者不是大腦的五大感覺區？"
+ },
+ {
+  "id": "nv-2-44",
+  "source": "考古（105 年）",
+  "num": 44,
+  "stem": "Which of the following description is not correct for the prefrontal association area when it is damaged?",
+  "options": [
+   "The patients lost their ability to solve complex problems",
+   "The patients became unable to string together sequential tasks to reach complex goals",
+   "They are able to learn to do several parallel tasks at the same time",
+   "Their social responses were often inappropriate for the occasion",
+   "The patients could still talk and comprehend language"
+  ],
+  "answer": 2,
+  "explain": "他們**沒辦法**同時學幾件事。講話和聽懂還可以，但判斷和社交變差。",
+  "tags": [],
+  "zh": "前額葉聯合區受損，何者不正確？"
+ },
+ {
+  "id": "nv-2-46",
+  "source": "考古（105 年）",
+  "num": 46,
+  "stem": "Which of the following description is not correct for the learning and memory?",
+  "options": [
+   "Riding bicycle is an implicit memory",
+   "Explicit memory is easier for loss than implicit memory",
+   "Episodic memory is a type of implicit memory",
+   "Autobiographic memory is a type of long-term memory",
+   "Long-term memory is transformed from consolidation of short-term memory"
+  ],
+  "answer": 2,
+  "explain": "事件記憶（episodic）是**外顯**記憶，說得出來的。",
+  "tags": [],
+  "zh": "關於學習與記憶，何者不正確？"
+ },
+ {
+  "id": "nv-2-47",
+  "source": "考古（105 年）",
+  "num": 47,
+  "stem": "Which of the following description is not correct for long-term memory formation?",
+  "options": [
+   "It needs gene transcription and translation in nucleus",
+   "Serotonin and CREB are critical neurotransmitters during long-term memory formation",
+   "Facilitative stimulus will promote long-term memory formation",
+   "The new spines with stable connection to presynaptic regions will be preserved and the new circuits are generated",
+   "RNA translation is turned on in spines during long-term memory formation"
+  ],
+  "answer": 1,
+  "explain": "**CREB 是轉錄因子**，不是神經傳導物質。",
+  "tags": [],
+  "zh": "關於長期記憶形成，何者不正確？"
+ },
+ {
+  "id": "nv-2-48",
+  "source": "考古（105 年）",
+  "num": 48,
+  "stem": "Which of the following description is not correct for Wernicke’s Area?",
+  "options": [
+   "The olfactory, visual, and auditory association areas all meet one another in this region",
+   "It is highly developed in the dominant side of the brain",
+   "After severe damage in Wernicke’s area, a person might hear perfectly well and even recognize different words but still be unable to arrange these words into a coherent thought",
+   "Electrical stimulation in Wernicke’s area of a conscious person occasionally causes a highly complex thought",
+   "The function of angular gyrus area is in the upstream of Wernicke’s area"
+  ],
+  "answer": 0,
+  "explain": "在這裡碰面的是體感覺、視覺、聽覺，**不是嗅覺**。",
+  "tags": [],
+  "zh": "關於 Wernicke 區，何者不正確？"
+ },
+ {
+  "id": "nv-2-49",
+  "source": "考古（105 年）",
+  "num": 49,
+  "stem": "Which of the following neurohormonal systems cannot be activated by the brain stem?",
+  "options": [
+   "Norepinephrine system",
+   "Serotonin system",
+   "Melatonin system",
+   "Dopamine system",
+   "Acetylcholine system"
+  ],
+  "answer": 2,
+  "explain": "**褪黑激素**來自松果腺。腦幹的是 NE、DA、5-HT、ACh。",
+  "tags": [],
+  "zh": "哪個神經激素系統不是腦幹活化的？"
+ },
+ {
+  "id": "nv-3-7",
+  "source": "考古（106 年第一次）",
+  "num": 7,
+  "stem": "The motor speech area, Broca’s area, is located at？",
+  "options": [
+   "Inferior frontal gyrus",
+   "Superior parietal area",
+   "Superior temporal gyrus",
+   "Premotor area"
+  ],
+  "answer": 0,
+  "explain": "左邊**下額回**。",
+  "tags": [],
+  "zh": "Broca 區在哪裡？"
+ },
+ {
+  "id": "nv-4-31",
+  "source": "考古（109 年第一次）",
+  "num": 31,
+  "stem": "Which of the followings is highly correlated with hemispheric lateralization？",
+  "options": [
+   "Handedness",
+   "Age",
+   "Brain size",
+   "Intelligence"
+  ],
+  "answer": 0,
+  "explain": "**慣用手**。右撇子九成五以上語言在左腦。",
+  "tags": [],
+  "zh": "哪個和大腦半球側化最有關？"
+ },
+ {
+  "id": "nv-12-3",
+  "source": "考古（神經生理二）",
+  "num": 3,
+  "stem": "Which of the following neurotransmitters is elevated in the deepest stage of sleep when compared to the state of waking?",
+  "options": [
+   "GABA",
+   "Histamine",
+   "Serotonin",
+   "Acetylcholine",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "**GABA**，把清醒系統壓住。",
+  "tags": [],
+  "zh": "最深的睡眠時，哪個傳導物質比清醒時高？"
+ },
+ {
+  "id": "nv-12-5",
+  "source": "考古（神經生理二）",
+  "num": 5,
+  "stem": "Which of the following brain regions of the monkey is involved in face recognition?",
+  "options": [
+   "Superior temporal cortex",
+   "Inferior temporal cortex",
+   "Lateral intraparietal cortex",
+   "Medial intraparietal cortex",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "**下顳葉皮質**。人類壞了叫臉盲症 prosopagnosia。",
+  "tags": [],
+  "zh": "猴子哪個腦區負責認臉？"
+ },
+ {
+  "id": "nv-12-7",
+  "source": "考古（神經生理二）",
+  "num": 7,
+  "stem": "Your classmate Frank Lin had a brain injury in a soccer game several weeks ago. After the accident, you found that Frank suffered from severe anterograde amnesia（順行性遺忘症）. Which of the following brain regions of Frank is most likely damaged?",
+  "options": [
+   "Broca’s area",
+   "Wernicke’s area",
+   "dorsomedial nucleus of thalamus",
+   "hippocampus",
+   "Frank may suffer from two of the brain regions mentioned above"
+  ],
+  "answer": 3,
+  "explain": "**海馬迴**，順行性失憶。",
+  "tags": []
+ },
+ {
+  "id": "nv-12-9",
+  "source": "考古（神經生理二）",
+  "num": 9,
+  "stem": "Which of the following Brodmann's areas belongs to visual cortex?",
+  "options": [
+   "Area 17",
+   "Area 20",
+   "Area 41",
+   "Area 46",
+   "None of above"
+  ],
+  "answer": 0,
+  "explain": "**17 區**，枕葉。",
+  "tags": [],
+  "zh": "哪個 Brodmann 區是視覺皮質？"
+ },
+ {
+  "id": "nv-12-11",
+  "source": "考古（神經生理二）",
+  "num": 11,
+  "stem": "Which of the following ions is critical for long-term potentiation, an important mechanism for learning and memory?",
+  "options": [
+   "Na＋ ion",
+   "K＋ ion",
+   "Cl－ ion",
+   "Ca2＋ ion",
+   "None of the above answers is correct"
+  ],
+  "answer": 3,
+  "explain": "**Ca²⁺**，從 NMDA 受體進來。",
+  "tags": [],
+  "zh": "哪個離子是 LTP 的關鍵？"
+ },
+ {
+  "id": "nv-12-12",
+  "source": "考古（神經生理二）",
+  "num": 12,
+  "stem": "How many areas did Brodmann describe for each cerebral hemisphere based on the cytoarchitecture of the cerebral cortex?",
+  "options": [
+   "48",
+   "49",
+   "50",
+   "52",
+   "None of the above answers is correct"
+  ],
+  "answer": 3,
+  "explain": "**52** 區。",
+  "tags": [],
+  "zh": "Brodmann 依細胞構造把大腦半球分成幾區？"
+ },
+ {
+  "id": "nv-12-14",
+  "source": "考古（神經生理二）",
+  "num": 14,
+  "stem": "Which of the following description is NOT correct?",
+  "options": [
+   "Granular cells have short axons and function mainly as interneurons.",
+   "Granular cells transmit neural signals only within the cortex.",
+   "Granular cells are only inhibitory neurons.",
+   "The pyramidal and fusiform cells give rise to almost all the output fibers from the cortex.",
+   "The pyramidal cells are the source of corticospinal fibers that go all the way to the spinal cord."
+  ],
+  "answer": 2,
+  "explain": "顆粒細胞有**興奮也有抑制**，不是只有抑制。",
+  "tags": [],
+  "zh": "關於大腦皮質的細胞，何者不正確？"
+ },
+ {
+  "id": "nv-12-15",
+  "source": "考古（神經生理二）",
+  "num": 15,
+  "stem": "Which of the following description is NOT the function of parieto-occipitotemporal association cortex?",
+  "options": [
+   "Analysis of the Spatial Coordinates of the Body.",
+   "It is important for language comprehension",
+   "It is needed for initial processing of visual language.",
+   "Prosophenosia is caused by damage of Wernicke’s area.",
+   "Provides the neural circuitry for word formation."
+  ],
+  "answer": 3,
+  "explain": "臉盲症傷的是**枕顳葉內側下方**，不是 Wernicke 區。",
+  "tags": [],
+  "zh": "何者不是頂枕顳聯合區的功能？"
+ },
+ {
+  "id": "nv-12-16",
+  "source": "考古（神經生理二）",
+  "num": 16,
+  "stem": "Which of the following description is the CORRECT function of prefrontal association cortex?",
+  "options": [
+   "It is NOT essential to carrying out thought processes in the mind.",
+   "Broca’s Area provides the neural circuitry for memory formation",
+   "Loss of the function will be unable to learn and to do several parallel tasks at the same time.",
+   "The patients could NOT talk and comprehend language.",
+   "The patients could also NOT perform most of the usual patterns of motor function."
+  ],
+  "answer": 2,
+  "explain": "壞了就**不能同時學、同時做**好幾件事。",
+  "tags": [],
+  "zh": "關於前額葉聯合區，何者正確？"
+ },
+ {
+  "id": "nv-12-17",
+  "source": "考古（神經生理二）",
+  "num": 17,
+  "stem": "Which of the following description is NOT correct?",
+  "options": [
+   "The somatic, visual, and auditory association areas all meet one another in Wernicke’s area.",
+   "The fusiform face area is a part of the human visual system.",
+   "Wernicke’s area is highly developed in the dominant side of the brain.",
+   "There are three aspects for communication including the sensory aspect, the motor aspect, and association aspect.",
+   "Loss of the function of angular gyrus area causes dyslexia."
+  ],
+  "answer": 3,
+  "explain": "語言溝通只有**感覺面和運動面**兩面。",
+  "tags": [],
+  "zh": "下列何者不正確？"
+ },
+ {
+  "id": "nv-13-10",
+  "source": "考古（106 年第二次）",
+  "num": 10,
+  "stem": "The condition of prosopagnosia usually results from dysfunction or damage to which area of the cerebral cortex?",
+  "options": [
+   "Prefrontosupplementary motor cortex",
+   "Media longitudinal fasciculus",
+   "Junction of the pariental and temporal lobe on the nondominant side of the brain",
+   "Underside of the medial occipital and temporal lobes",
+   "Limbic association areas of frontal and anterior temporal lobe"
+  ],
+  "answer": 3,
+  "explain": "**枕葉和顳葉內側的下方**。",
+  "tags": [],
+  "zh": "臉盲症通常傷到哪裡？"
+ },
+ {
+  "id": "nv-13-11",
+  "source": "考古（106 年第二次）",
+  "num": 11,
+  "stem": "Broca's area is a specialized portion of motor cortex. Which condition best describes the deficient resulting from damage to Broca's area?",
+  "options": [
+   "spastic paralysis of the contralateral hand",
+   "paralysis of the muscles of larynx and pharynx",
+   "inability to use two hands to grasp an object",
+   "inability to direct the two eyes to the contralateral side",
+   "inability to speak whole words correctly"
+  ],
+  "answer": 4,
+  "explain": "**講不出完整的字**，但聽得懂。",
+  "tags": [],
+  "zh": "Broca 區受傷會怎樣？",
+  "rep": [
+   "109 年第二次"
+  ]
+ },
+ {
+  "id": "nv-13-13",
+  "source": "考古（106 年第二次）",
+  "num": 13,
+  "stem": "Which is the major function of Parieto-occipitotemporal Association Area?",
+  "options": [
+   "Analysis of the Spatial Coordinates of the Body",
+   "Language Comprehension",
+   "Initial Processing of Visual Language",
+   "Naming Objects",
+   "All of above"
+  ],
+  "answer": 4,
+  "explain": "**全部都是**：身體在空間的位置、語言理解、閱讀、命名。",
+  "tags": [],
+  "zh": "頂枕顳聯合區的主要功能是？"
+ },
+ {
+  "id": "nv-24-34",
+  "source": "考古（106 年第三次）",
+  "num": 34,
+  "stem": "The NMDA receptor is an ion channel, which allows ____ to pass through.",
+  "options": [
+   "Na+",
+   "Na+ and K+",
+   "Na+, K+ and Ca2+",
+   "Na+, K+, Ca2+ and Mg2+"
+  ],
+  "answer": 2,
+  "explain": "**Na⁺、K⁺、Ca²⁺**。平常被 Mg²⁺ 塞住，去極化才彈開。",
+  "tags": [],
+  "zh": "NMDA 受體讓什麼通過？"
+ },
+ {
+  "id": "nv-25-19",
+  "source": "考古（109 年第三次）",
+  "num": 19,
+  "stem": "Which of the following is a candidate to act as a retrograde messenger from the dendrite to the nerve terminal to regulate synaptic strength in LTP?",
+  "options": [
+   "Nitric oxide.",
+   "Norepinephrine.",
+   "NMDA",
+   "Glutamate."
+  ],
+  "answer": 0,
+  "explain": "**NO**。",
+  "tags": [],
+  "zh": "LTP 的逆行訊號可能是？"
+ },
+ {
+  "id": "nv-26-37",
+  "source": "考古（110 年第三次）",
+  "num": 37,
+  "stem": "When things in your mind are converted from short term memory to long term memory, you remember this feeling for a long time. What part of the brain does this job?",
+  "options": [
+   "Cerebrum",
+   "Hypothalamus",
+   "Hippocampus",
+   "Thalamus"
+  ],
+  "answer": 2,
+  "explain": "**海馬迴**。",
+  "tags": [],
+  "zh": "短期變長期記憶靠哪裡？"
+ },
+ {
+  "id": "nv-26-40",
+  "source": "考古（110 年第三次）",
+  "num": 40,
+  "stem": "Which one of the following events is involved in the mechanisms of long-term potentiation in hippocampus?",
+  "options": [
+   "Formation of newsynapses",
+   "Activation of NMDA receptors",
+   "Inhibition of AMPA receptors",
+   "A decrease of NO synthesis"
+  ],
+  "answer": 1,
+  "explain": "**活化 NMDA 受體**。",
+  "tags": [],
+  "zh": "海馬 LTP 的機制包含？"
+ },
+ {
+  "id": "nv-26-42",
+  "source": "考古（110 年第三次）",
+  "num": 42,
+  "stem": "The neurotransmitter required for long term potentiation is?",
+  "options": [
+   "Glutamate",
+   "Glycine",
+   "Acetylcholine",
+   "Epinephrine"
+  ],
+  "answer": 0,
+  "explain": "**Glutamate**。",
+  "tags": [],
+  "zh": "LTP 需要哪個傳導物質？"
+ }
+]

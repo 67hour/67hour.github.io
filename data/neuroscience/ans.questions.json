@@ -1,0 +1,915 @@
+[
+ {
+  "id": "nv-11-3",
+  "source": "考古（神經生理一）",
+  "num": 3,
+  "stem": "At an electrical synapse, presynaptic and postsynaptic membranes interface through",
+  "options": [
+   "Neurotransmitter",
+   "Gap junction",
+   "Terminal buton",
+   "Node of Ranvier",
+   "Synaptic cleft"
+  ],
+  "answer": 1,
+  "explain": "**Gap junction**。",
+  "tags": [],
+  "zh": "電突觸前後膜靠什麼相連？"
+ },
+ {
+  "id": "nv-11-8",
+  "source": "考古（神經生理一）",
+  "num": 8,
+  "stem": "The major acetylcholine receptor subtype on the dendrites and some of postsynaptic ganglionic neurons is",
+  "options": [
+   "nicotinic cholinergic receptor",
+   "muscarinic cholinergic receptor",
+   "alpha adrenergic receptor",
+   "beta adrenergic receptor"
+  ],
+  "answer": 0,
+  "explain": "**Nicotinic**，交感副交感都一樣。",
+  "tags": [],
+  "zh": "節後神經元上主要的 ACh 受體是？"
+ },
+ {
+  "id": "nv-11-9",
+  "source": "考古（神經生理一）",
+  "num": 9,
+  "stem": "Which of the following answers correctly describes the biosynthesis procedures of norepinephrine and epinephrine ?",
+  "options": [
+   "Tyrosine → Dopamine → L-DOPA → Epinephrine → Norepinephrine",
+   "Tyrosine → L-DOPA → Dopamine → Epinephrine → Norepinephrine",
+   "Tyrosine → Dopamine → L-Dopa → Norepinephrine → Epinephrine",
+   "Tyrosine → L-DOPA → Dopamine → Norepinephrine → Epinephrine"
+  ],
+  "answer": 3,
+  "explain": "**Tyr → DOPA → DA → NE → Epi**。",
+  "tags": [],
+  "zh": "NE 和 Epi 的合成順序？",
+  "rep": [
+   "神經生理一"
+  ]
+ },
+ {
+  "id": "nv-11-10",
+  "source": "考古（神經生理一）",
+  "num": 10,
+  "stem": "The main mechanism to remove acetylcholine from synaptic cleft of the autonomic nervous system is",
+  "options": [
+   "diffusion",
+   "degradation by acetylcholinesterase",
+   "reuptake by presynaptic and postsynaptic mechanisms"
+  ],
+  "answer": 1,
+  "explain": "**乙醯膽鹼酯酶分解**。有機磷農藥擋的就是它。",
+  "tags": [],
+  "zh": "ACh 主要怎麼清掉？",
+  "rep": [
+   "神經生理一"
+  ]
+ },
+ {
+  "id": "nv-11-11",
+  "source": "考古（神經生理一）",
+  "num": 11,
+  "stem": "Which of the following receptors activated by its ligands opens ion channels via direct G protein coupling mechanism ?",
+  "options": [
+   "Nicotinic cholinergic receptors",
+   "Muscarinic cholinergic receptors",
+   "NMDA receptors",
+   "Glutamate metabotropic receptors"
+  ],
+  "answer": 1,
+  "explain": "**Muscarinic**。Nicotinic 自己就是通道。",
+  "tags": [],
+  "zh": "哪個受體靠 G 蛋白開離子通道？"
+ },
+ {
+  "id": "nv-11-13",
+  "source": "考古（神經生理一）",
+  "num": 13,
+  "stem": "What is the major neurotransmitter of sympathetic postganglionic neurons?",
+  "options": [
+   "acetylcholine",
+   "norepinephrine",
+   "epinephrine",
+   "norepinephrine and epinephrine"
+  ],
+  "answer": 1,
+  "explain": "**NE**。例外：汗腺用 ACh。",
+  "tags": [],
+  "zh": "交感節後主要的傳導物質是？"
+ },
+ {
+  "id": "nv-11-14",
+  "source": "考古（神經生理一）",
+  "num": 14,
+  "stem": "Neurotransmitters of most sympathetic postganglionic are released from _____.",
+  "options": [
+   "ganglia",
+   "dendrites",
+   "electrical synapse",
+   "varicosities"
+  ],
+  "answer": 3,
+  "explain": "**Varicosity**，軸突上一顆顆的膨大。",
+  "tags": [],
+  "zh": "多數交感節後的傳導物質從哪裡放？"
+ },
+ {
+  "id": "nv-11-15",
+  "source": "考古（神經生理一）",
+  "num": 15,
+  "stem": "Adrenal medulla is innervated by ______.",
+  "options": [
+   "sympathetic preganglionic neurons",
+   "sympathetic postganglionic neurons",
+   "parasympathetic preganglionic neurons",
+   "parasympathetic postganglionic neurons"
+  ],
+  "answer": 0,
+  "explain": "**交感節前神經**直接到，髓質自己就像節後神經元。",
+  "tags": [],
+  "zh": "腎上腺髓質由誰支配？"
+ },
+ {
+  "id": "nv-11-16",
+  "source": "考古（神經生理一）",
+  "num": 16,
+  "stem": "Most sympathetic nerve fibers that innervate sweat gland release ______.",
+  "options": [
+   "Norepinephrine",
+   "Epinephrine",
+   "Acetylcholine",
+   "Nicotin"
+  ],
+  "answer": 2,
+  "explain": "**ACh**，接 muscarinic。",
+  "tags": [],
+  "zh": "支配汗腺的交感神經放什麼？"
+ },
+ {
+  "id": "nv-11-17",
+  "source": "考古（神經生理一）",
+  "num": 17,
+  "stem": "Which of following answers correctly describes the biosynthesis procedures of norepinephrine and epinephrine in the autonomic nervous system?",
+  "options": [
+   "In cytosol: Tyrosine → Dopamine → L-DOPA In vesicle: L-DOPA → Epinephrine → Norepinephrine",
+   "In cytosol: Tyrosine → L-DOPA → Dopamine In vesicle: Dopamine → Epinephrine → Norepinephrine",
+   "In cytosol: Tyrosine → Dopamine → L-DOPA In vesicle: L-DOPA → Norepinephrine→ Epinephrine",
+   "In cytosol: Tyrosine → L-DOPA → Dopamine In vesicle: Dopamine → Norepinephrine → Epinephrine"
+  ],
+  "answer": 3,
+  "explain": "細胞質做到 **dopamine**；進囊泡後才變 **NE**（DBH 在囊泡裡）。",
+  "tags": [],
+  "zh": "兒茶酚胺合成，哪些步驟在細胞質、哪些在囊泡？"
+ },
+ {
+  "id": "nv-11-23",
+  "source": "考古（神經生理一）",
+  "num": 23,
+  "stem": "The main mechanism to remove norepinephrine from the synaptic cleft of the autonomic nervous system",
+  "options": [
+   "Diffusion",
+   "degradation by MAO and COMT",
+   "reuptake by presynaptic and postsynaptic mechanisms"
+  ],
+  "answer": 2,
+  "explain": "**再回收**，占 50–80%。",
+  "tags": [],
+  "zh": "NE 主要怎麼清掉？"
+ },
+ {
+  "id": "nv-11-25",
+  "source": "考古（神經生理一）",
+  "num": 25,
+  "stem": "Parasympathetic stimulation results in ______ and, therefore, allows eyes to ______.",
+  "options": [
+   "Contraction of ciliary muscle; focus on closer objects",
+   "Relaxation of ciliary muscle; focus on closer objects",
+   "Contraction of ciliary muscle; focus on far objects",
+   "Relaxation of ciliary muscle; focus on far objects"
+  ],
+  "answer": 0,
+  "explain": "睫狀肌**收縮** → 懸韌帶鬆 → 水晶體變圓 → **看近**。",
+  "tags": [],
+  "zh": "副交感刺激睫狀肌會怎樣？",
+  "rep": [
+   "ANS 三"
+  ]
+ },
+ {
+  "id": "nv-11-26",
+  "source": "考古（神經生理一）",
+  "num": 26,
+  "stem": "Which organ receives only sympathetic innervation?",
+  "options": [
+   "Adrenal medulla",
+   "Arrector pili muscles in the skin (arrector pili are small muscles attached to hair follicles in mammals. Contraction of these muscles cause the hairs to stand up)",
+   "Most blood vessels",
+   "All of the choices are correct."
+  ],
+  "answer": 3,
+  "explain": "三個都是：**腎上腺髓質、豎毛肌、多數血管**。",
+  "tags": [],
+  "zh": "哪個器官只有交感支配？"
+ },
+ {
+  "id": "nv-13-2",
+  "source": "考古（106 年第二次）",
+  "num": 2,
+  "stem": "Increasing vagal activity to the heart results in in SA nodal cells.",
+  "options": [
+   "increased current through funny channel",
+   "increased current through T-type calcium channel",
+   "decreased current through funny channel",
+   "decreased current through acetylcholine-sensitive potassium channels"
+  ],
+  "answer": 2,
+  "explain": "**Funny current 變小**，去極化變慢，心跳變慢。",
+  "tags": [],
+  "zh": "迷走神經變強，竇房結會怎樣？"
+ },
+ {
+  "id": "nv-13-3",
+  "source": "考古（106 年第二次）",
+  "num": 3,
+  "stem": "Which of the below does NOT describe the Sympathetic division?",
+  "options": [
+   "Does not stimulate sweat glands",
+   "Short preganglionic neurons",
+   "Synapses with blood vessels",
+   "Thoracolumbar output"
+  ],
+  "answer": 0,
+  "explain": "交感**會**刺激汗腺，選項說不會是錯的。",
+  "tags": [],
+  "zh": "何者不是交感的特徵？"
+ },
+ {
+  "id": "nv-13-4",
+  "source": "考古（106 年第二次）",
+  "num": 4,
+  "stem": "The main mechanisms to respectively remove acetylcholine and norepinephrine from synaptic cleft of the autonomic nervous system are?",
+  "options": [
+   "Uptake by a postsynaptic mechanism; degradation by enzymes",
+   "Degradation by an enzyme and reuptake by a presynaptic mechanism",
+   "Diffusion and reuptake by a presynaptic mechanism",
+   "Reuptake and diffusion"
+  ],
+  "answer": 1,
+  "explain": "ACh 靠**酵素分解**，NE 靠**突觸前再回收**。",
+  "tags": [],
+  "zh": "自主神經的 ACh 和 NE 各怎麼清？",
+  "rep": [
+   "ANS 四"
+  ]
+ },
+ {
+  "id": "nv-13-5",
+  "source": "考古（106 年第二次）",
+  "num": 5,
+  "stem": "The cranial nerve is responsible for slowing the heart rate?",
+  "options": [
+   "CNX",
+   "CNV",
+   "CNIII",
+   "CNVII"
+  ],
+  "answer": 0,
+  "explain": "**X 迷走**。",
+  "tags": [],
+  "zh": "哪條腦神經讓心跳變慢？"
+ },
+ {
+  "id": "nv-13-7",
+  "source": "考古（106 年第二次）",
+  "num": 7,
+  "stem": "A drug that affects both divisions of the autonomic system is going to bind to, or block, which type of neurotransmitter receptor?",
+  "options": [
+   "Nicotinic",
+   "Muscarinic",
+   "α-adrenergic",
+   "β-adrenergic"
+  ],
+  "answer": 0,
+  "explain": "**Nicotinic**，兩邊的神經節都用它。",
+  "tags": [],
+  "zh": "一個藥同時影響交感和副交感，最可能作用在？"
+ },
+ {
+  "id": "nv-13-8",
+  "source": "考古（106 年第二次）",
+  "num": 8,
+  "stem": "Which of these effects results from the stimulation of the parasympathetic division?",
+  "options": [
+   "increased heart rate and force",
+   "increased blood flow to skeletal muscles",
+   "increased contraction of the smooth muscle in the wall of the digestive tract",
+   "increased glucose in the blood",
+   "contraction of arrector pili muscles"
+  ],
+  "answer": 2,
+  "explain": "**腸胃蠕動增加**。",
+  "tags": [],
+  "zh": "何者是副交感的作用？"
+ },
+ {
+  "id": "nv-13-27",
+  "source": "考古（106 年第二次）",
+  "num": 27,
+  "stem": "The synapse between the motor neurons of an autonomic motor pathway occurs in the",
+  "options": [
+   "brain",
+   "spinal cord",
+   "ganglion of PNS",
+   "spinal nerve",
+   "gland"
+  ],
+  "answer": 2,
+  "explain": "周邊的**自主神經節**。",
+  "tags": [],
+  "zh": "自主神經的兩個運動神經元在哪裡接？"
+ },
+ {
+  "id": "nv-13-28",
+  "source": "考古（106 年第二次）",
+  "num": 28,
+  "stem": "A preganglionic fiber",
+  "options": [
+   "is a myelinated axon",
+   "is an unmyelinated axon",
+   "terminates in smooth muscle, cardiac muscle or a gland",
+   "only found in the spinal cord"
+  ],
+  "answer": 0,
+  "explain": "**有髓鞘**（B 纖維）。節後沒有（C 纖維）。",
+  "tags": [],
+  "zh": "關於節前纖維？"
+ },
+ {
+  "id": "nv-13-29",
+  "source": "考古（106 年第二次）",
+  "num": 29,
+  "stem": "Which of the following is NOT part of the sympathetic division?",
+  "options": [
+   "gray rami",
+   "great splanchnic nerves",
+   "superior cervical ganglion",
+   "submandibular ganglion"
+  ],
+  "answer": 3,
+  "explain": "**下頷下神經節**是副交感。",
+  "tags": [],
+  "zh": "何者不屬於交感？"
+ },
+ {
+  "id": "nv-13-31",
+  "source": "考古（106 年第二次）",
+  "num": 31,
+  "stem": "Which of the following responses is NOT a result of parasympathetic stimulation?",
+  "options": [
+   "pupillary constriction",
+   "increased saliva secretions",
+   "increased rate and depth of breathing",
+   "at rest"
+  ],
+  "answer": 2,
+  "explain": "**呼吸變快變深**是交感。",
+  "tags": [],
+  "zh": "何者不是副交感造成的？"
+ },
+ {
+  "id": "nv-13-39",
+  "source": "考古（106 年第二次）",
+  "num": 39,
+  "stem": "Which of the following sympathetic pathway DO NOT synapse at sympathetic ganglia (paravertebral ganglia)?",
+  "options": [
+   "spinal nerve pathway",
+   "postganglionic sympathetic neuron pathway",
+   "adrenal medulla pathway",
+   "sympathetic pathway to head and neck 106 第二次考試"
+  ],
+  "answer": 2,
+  "explain": "**腎上腺髓質**，節前直接到。",
+  "tags": [],
+  "zh": "哪條交感路徑不在交感神經節換？"
+ },
+ {
+  "id": "nv-14-5",
+  "source": "考古（109 年第二次）",
+  "num": 5,
+  "stem": "Which of the following is true of parasympathetic systems?",
+  "options": [
+   "The nerve fibers are contained in spinal nerve",
+   "The synapse in terminal ganglion either next to or within the organ innervated",
+   "They originate in thoracic and lumbar region of spinal cord",
+   "Postganglionic axons are longer than those of the sympathetic system"
+  ],
+  "answer": 1,
+  "explain": "神經節在**器官旁邊或裡面**，所以節前長、節後短。",
+  "tags": [],
+  "zh": "關於副交感，何者正確？"
+ },
+ {
+  "id": "nv-15-1",
+  "source": "考古（ANS 一）",
+  "num": 1,
+  "stem": "Which of the following describes a sympathetic preganglionic axon?",
+  "options": [
+   "Long, unmyelinated axon",
+   "Long, branching myelinated axon",
+   "Short, unmyelinated axon",
+   "Short, branching myelinated axon"
+  ],
+  "answer": 3,
+  "explain": "**短、會分枝、有髓鞘**。節後長、沒髓鞘。",
+  "tags": [],
+  "zh": "交感節前軸突長怎樣？"
+ },
+ {
+  "id": "nv-15-2",
+  "source": "考古（ANS 一）",
+  "num": 2,
+  "stem": "Which of the following comparisons of the effects of norepinephrine and epinephrine is correct?",
+  "options": [
+   "Metabolic effect: norepinephrine>epinephrine",
+   "Cardiac stimulation: norepinephrine<epinephrine",
+   "Elevating blood pressure: norepinephrine<epinephrine",
+   "None of the above is correct"
+  ],
+  "answer": 1,
+  "explain": "對**心臟，Epi 較強**（β）。NE 升血壓較強（α），代謝作用 Epi 強。",
+  "tags": [],
+  "zh": "比較 NE 和 Epi，何者正確？"
+ },
+ {
+  "id": "nv-15-3",
+  "source": "考古（ANS 一）",
+  "num": 3,
+  "stem": "Referred pain is?",
+  "options": [
+   "Pain from visceral organs been referred to certain parts of the body surface",
+   "Pain from certain parts of the body surface been referred to visceral organs",
+   "Due to a cross talk between visceral and somatic sensory afferents at cerebral cortex",
+   "Due to a cross talk between visceral and somatic sensory afferents at thalamus"
+  ],
+  "answer": 0,
+  "explain": "**內臟的痛被當成皮膚的痛**，因為進到同一節脊髓。",
+  "tags": [],
+  "zh": "什麼是轉移痛？"
+ },
+ {
+  "id": "nv-15-5",
+  "source": "考古（ANS 一）",
+  "num": 5,
+  "stem": "Which of the following effectors is NOT directly controlled by the autonomic nervous system?",
+  "options": [
+   "Smooth muscle",
+   "Cardiac muscle",
+   "Most glands",
+   "Skeletal muscle",
+   "Abdominal organs"
+  ],
+  "answer": 3,
+  "explain": "**骨骼肌**。",
+  "tags": [],
+  "zh": "何者不受自主神經直接控制？"
+ },
+ {
+  "id": "nv-15-6",
+  "source": "考古（ANS 一）",
+  "num": 6,
+  "stem": "Which of the following is not innervated by the parasympathetic nervous system?",
+  "options": [
+   "Adrenal medulla",
+   "Cardiac muscle",
+   "Digestive tract",
+   "Eye",
+   "Nasal mucosa"
+  ],
+  "answer": 0,
+  "explain": "**腎上腺髓質**。",
+  "tags": [],
+  "zh": "何者沒有副交感支配？"
+ },
+ {
+  "id": "nv-15-7",
+  "source": "考古（ANS 一）",
+  "num": 7,
+  "stem": "Sympathetic division fibers leave the spinal cord in the?",
+  "options": [
+   "Thoracolumbar region, and the preganglionic fibers secrete acetylcholine",
+   "Craniosacral regions, and the preganglionic fibers secrete norepinephrine",
+   "Craniosacral region, and the preganglionic fibers secrete acetylcholine",
+   "Thoracolumbar region, and the preganglionic fibers secrete norepinephrine"
+  ],
+  "answer": 0,
+  "explain": "**胸腰段 T1–L2**，節前放 ACh。",
+  "tags": [],
+  "zh": "交感纖維從哪裡離開脊髓？"
+ },
+ {
+  "id": "nv-16-1",
+  "source": "考古（ANS 二）",
+  "num": 1,
+  "stem": "Sympathetic stimulation causes contraction of and results in .",
+  "options": [
+   "The radial muscles of the iris; mydriasis",
+   "The radial muscle of the iris; miosis",
+   "The circular muscle of the iris; mydriasis",
+   "The circular muscle of the iris; miosis"
+  ],
+  "answer": 0,
+  "explain": "**輻射肌** → 散瞳（α₁）。",
+  "tags": [],
+  "zh": "交感讓虹膜的哪條肌肉收縮？"
+ },
+ {
+  "id": "nv-16-2",
+  "source": "考古（ANS 二）",
+  "num": 2,
+  "stem": "Quick adjustment of the focus of our eyes to different distance is mainly controlled by",
+  "options": [
+   "Sympathetic activity",
+   "Parasympathetic activity",
+   "Both sympathetic and parasympathetic activity"
+  ],
+  "answer": 1,
+  "explain": "**副交感**（III → 睫狀肌）。",
+  "tags": [],
+  "zh": "眼睛快速對焦主要靠？"
+ },
+ {
+  "id": "nv-16-3",
+  "source": "考古（ANS 二）",
+  "num": 3,
+  "stem": "Parasympathetic stimulation results in motility of the digestive tract and of sphincters",
+  "options": [
+   "Increased, relaxation",
+   "Increased, contraction",
+   "Decreased, relaxation",
+   "Decreased, contraction"
+  ],
+  "answer": 0,
+  "explain": "蠕動**增加**，括約肌**放鬆**。",
+  "tags": [],
+  "zh": "副交感對腸胃的作用？"
+ },
+ {
+  "id": "nv-16-4",
+  "source": "考古（ANS 二）",
+  "num": 4,
+  "stem": "During sympathetic stimulation, the activation of receptors in the heart results in enhanced current and, therefore accelerates heart rate",
+  "options": [
+   "α2; If (pacemaker current)",
+   "α1; ICa (L-type calcium current)",
+   "β1; If",
+   "β2; Ica"
+  ],
+  "answer": 2,
+  "explain": "**β₁；I_f**。",
+  "tags": [],
+  "zh": "交感靠哪個受體、哪個電流加快心跳？"
+ },
+ {
+  "id": "nv-16-5",
+  "source": "考古（ANS 二）",
+  "num": 5,
+  "stem": "The pacemaker potential of S-A nodal cell is mainly contributed by the opening of",
+  "options": [
+   "Funny channel and L-type calcium",
+   "Funny channel and T-type calcium",
+   "Voltage-gated sodium channel and funny channel",
+   "Voltage-gated potassium channel and funny channel"
+  ],
+  "answer": 1,
+  "explain": "**Funny channel 和 T 型鈣通道**。",
+  "tags": [],
+  "zh": "竇房結的節律點電位主要靠？"
+ },
+ {
+  "id": "nv-16-8",
+  "source": "考古（ANS 二）",
+  "num": 8,
+  "stem": "Basal metabolic rate can be",
+  "options": [
+   "Increased by sympathetic stimulation",
+   "Decreased by parasympathetic stimulation",
+   "Both A and B are correct",
+   "Both A and B are incorrect"
+  ],
+  "answer": 0,
+  "explain": "**交感刺激時上升**，主要靠 Epi 的 β₂。",
+  "tags": [],
+  "zh": "基礎代謝率會？"
+ },
+ {
+  "id": "nv-16-9",
+  "source": "考古（ANS 二）",
+  "num": 9,
+  "stem": "During sympathetic stimulation, receptors in the lung mediate response of bronchial muscle",
+  "options": [
+   "β1; relaxation",
+   "β2; relaxation",
+   "β1; constriction",
+   "β2; constriction"
+  ],
+  "answer": 1,
+  "explain": "**β₂，放鬆**。",
+  "tags": [],
+  "zh": "交感時支氣管靠哪個受體？",
+  "rep": [
+   "ANS 三"
+  ]
+ },
+ {
+  "id": "nv-16-11",
+  "source": "考古（ANS 二）",
+  "num": 11,
+  "stem": "All adrenergic receptors are",
+  "options": [
+   "Ligand-gated ion channels",
+   "Voltage-gated ion channels",
+   "Receptor tyrosine kinase",
+   "G proteins-coupled receptors"
+  ],
+  "answer": 3,
+  "explain": "**GPCR**：α₁ Gq、α₂ Gi、β Gs。",
+  "tags": [],
+  "zh": "所有腎上腺素受體都是？"
+ },
+ {
+  "id": "nv-16-14",
+  "source": "考古（ANS 二）",
+  "num": 14,
+  "stem": "The thoracic splanchnic nerves in the sympathetic division of the ANS",
+  "options": [
+   "Connect neighboring sympathetic trunk ganglia",
+   "Control sympathetic functions in the thoracic cavity",
+   "Are formed by preganglionic axons that travel to prevertebral ganglia",
+   "Synapse in the sympathetic trunk ganglia"
+  ],
+  "answer": 2,
+  "explain": "是**節前**纖維，穿過交感幹不換，到**椎前神經節**才換。",
+  "tags": [],
+  "zh": "關於胸內臟神經？"
+ },
+ {
+  "id": "nv-17-3",
+  "source": "考古（ANS 三）",
+  "num": 3,
+  "stem": "All parasympathetic preganglionic axons use as a neurotransmitter.",
+  "options": [
+   "Dopamine",
+   "Epinephrine",
+   "norepinephrine",
+   "acetylcholine"
+  ],
+  "answer": 3,
+  "explain": "**ACh**。所有節前都是。",
+  "tags": [],
+  "zh": "副交感節前用什麼傳導物質？"
+ },
+ {
+  "id": "nv-17-5",
+  "source": "考古（ANS 三）",
+  "num": 5,
+  "stem": "Sympathetic stimulation causes due to .",
+  "options": [
+   "miosis; contraction of the radial muscle of iris",
+   "miosis; contraction of the circular muscle of iris",
+   "mydriasis; contraction of the radial muscle of iris",
+   "mydriasis; contraction of the circular muscle of iris"
+  ],
+  "answer": 2,
+  "explain": "**散瞳**，輻射肌收縮。",
+  "tags": [],
+  "zh": "交感會造成什麼瞳孔變化？"
+ },
+ {
+  "id": "nv-17-9",
+  "source": "考古（ANS 三）",
+  "num": 9,
+  "stem": "Sympathetic stimulation results in a / an in the secretion of sweat glands. This effect is mainly mediated by the activation of receptor.",
+  "options": [
+   "Increase; muscarinic",
+   "Increase; α1",
+   "Decrease; muscarinic",
+   "Decrease; β2"
+  ],
+  "answer": 0,
+  "explain": "**增加**分泌，靠 **muscarinic** 受體。",
+  "tags": [],
+  "zh": "交感對汗腺的作用？"
+ },
+ {
+  "id": "nv-17-10",
+  "source": "考古（ANS 三）",
+  "num": 10,
+  "stem": "The sensory signals from nociceptors of visceral organs enter the central system mainly through",
+  "options": [
+   "Sympathetic afferents",
+   "Parasympathetic afferents",
+   "Somatosensory afferents"
+  ],
+  "answer": 0,
+  "explain": "跟著**交感傳入**纖維。所以痛會落在 T1–L2 的皮節。",
+  "tags": [],
+  "zh": "內臟的痛覺主要怎麼進中樞？"
+ },
+ {
+  "id": "nv-17-11",
+  "source": "考古（ANS 三）",
+  "num": 11,
+  "stem": "A sudden increase in pressure within the carotid sinus leads to",
+  "options": [
+   "Increased sympathetic nerve activity",
+   "Increased sympathetic nerve activity and decreased parasympathetic nerve activity",
+   "Decreased sympathetic nerve activity and increased parasympathetic nerve activity",
+   "Decreased sympathetic nerve activity"
+  ],
+  "answer": 2,
+  "explain": "**交感下降、副交感上升**，心跳變慢、血壓下來。",
+  "tags": [],
+  "zh": "頸動脈竇壓力突然上升會怎樣？"
+ },
+ {
+  "id": "nv-18-3",
+  "source": "考古（ANS 四）",
+  "num": 3,
+  "stem": "Adrenal medulla is innervated by , and releases upon stimulation.",
+  "options": [
+   "sympathetic preganglionic neurons; norepinephrine alone",
+   "sympathetic preganglionic neurons; norepinephrine and epinephrine",
+   "sympathetic postganglionic neurons; norepinephrine alone",
+   "sympathetic postganglionic neurons; norepinephrine and epinephrine"
+  ],
+  "answer": 1,
+  "explain": "**交感節前**；放 **Epi（80%）和 NE**。",
+  "tags": [],
+  "zh": "腎上腺髓質由誰支配、放什麼？"
+ },
+ {
+  "id": "nv-18-5",
+  "source": "考古（ANS 四）",
+  "num": 5,
+  "stem": "What neurotransmitter will result in constriction of the pupil?",
+  "options": [
+   "Norepinephrine",
+   "Acetylcholine",
+   "Epinephrine",
+   "Serotonin"
+  ],
+  "answer": 1,
+  "explain": "**ACh**（M3）。",
+  "tags": [],
+  "zh": "什麼讓瞳孔縮小？"
+ },
+ {
+  "id": "nv-18-7",
+  "source": "考古（ANS 四）",
+  "num": 7,
+  "stem": "Which of these structures is innervated almost entirely by the sympathetic division?",
+  "options": [
+   "Heart",
+   "Gastrointestinal tract",
+   "Urinary bladder",
+   "Blood vessels"
+  ],
+  "answer": 3,
+  "explain": "**血管**，靠交感的多寡來收縮或放鬆。",
+  "tags": [],
+  "zh": "哪個構造幾乎只有交感支配？"
+ },
+ {
+  "id": "nv-18-10",
+  "source": "考古（ANS 四）",
+  "num": 10,
+  "stem": "During parasympathetic stimulation, activation of receptor in the heart results in .",
+  "options": [
+   "nicotinic; increased current through funny channel",
+   "nicotinic; increased current through M type potassium channel",
+   "muscarinic; decreased current through funny channel",
+   "muscarinic; decreased current through M type potassium channel"
+  ],
+  "answer": 2,
+  "explain": "**Muscarinic（M2）**，funny current 下降。",
+  "tags": [],
+  "zh": "副交感靠哪個受體讓心跳變慢？"
+ },
+ {
+  "id": "nv-18-15",
+  "source": "考古（ANS 四）",
+  "num": 15,
+  "stem": "White rami communicantes carry",
+  "options": [
+   "preganglionic sympathetic axons from the T1~L2 spinal nerves to sympathetic trunks.",
+   "postganglionic sympathetic axons from the sympathetic trunks to spinal nerves.",
+   "preganglionic sympathetic axons from all spinal nerves to sympathetic trunks.",
+   "postganglionic sympathetic axons from the sympathetic trunks to the T1～L2 spinal nerves."
+  ],
+  "answer": 0,
+  "explain": "**交感節前**（有髓鞘所以白），只在 T1–L2。灰交通枝是節後，每一節都有。",
+  "tags": [],
+  "zh": "白交通枝裝什麼？"
+ },
+ {
+  "id": "nv-18-16",
+  "source": "考古（ANS 四）",
+  "num": 16,
+  "stem": "Which of the following carry the preganglionic axons to prevertebral ganglia and synapse at here?",
+  "options": [
+   "Gray rami communicantes",
+   "White rami communicantes",
+   "Thoracic splanchnic nerves",
+   "Pelvic splanchnic nerves"
+  ],
+  "answer": 2,
+  "explain": "**胸內臟神經**。",
+  "tags": [],
+  "zh": "誰把節前纖維帶到椎前神經節？"
+ },
+ {
+  "id": "nv-26-25",
+  "source": "考古（110 年第三次）",
+  "num": 25,
+  "stem": "Which of the following neurons release norepinephrine as the primary neurotransmitter?",
+  "options": [
+   "Parasympathetic postganglionic neuron",
+   "Motor neurons",
+   "Parasympathetic preganglionic neuron",
+   "Sympathetic postganglionic neuron",
+   "Sympathetic preganglionic neuron"
+  ],
+  "answer": 3,
+  "explain": "**交感節後**。",
+  "tags": [],
+  "zh": "哪種神經元放 NE？"
+ },
+ {
+  "id": "nv-26-27",
+  "source": "考古（110 年第三次）",
+  "num": 27,
+  "stem": "The parasympathetic neurons innervates the stomach are from?",
+  "options": [
+   "Somatic nerve",
+   "Cranial nerve III",
+   "Sacral spinal cord",
+   "Vagus nerve"
+  ],
+  "answer": 3,
+  "explain": "**迷走神經**。",
+  "tags": [],
+  "zh": "胃的副交感來自？"
+ },
+ {
+  "id": "nv-26-29",
+  "source": "考古（110 年第三次）",
+  "num": 29,
+  "stem": "Sympathetic stimulation causes an increase in the permeability of and, therefore, an increase in heart rate.",
+  "options": [
+   "Potassium channel",
+   "Voltage-gated sodium channel",
+   "Funny channel",
+   "L-type calcium channel"
+  ],
+  "answer": 2,
+  "explain": "**Funny channel**。",
+  "tags": [],
+  "zh": "交感讓哪個通道通透增加、心跳變快？"
+ },
+ {
+  "id": "nv-26-30",
+  "source": "考古（110 年第三次）",
+  "num": 30,
+  "stem": "The sensory signal from physiological receptor of visceral organs enter the central nervous system mainly through?",
+  "options": [
+   "parasympathetic pathway",
+   "somatic efferent pathway",
+   "somatic afferent pathway",
+   "sympathetic pathway"
+  ],
+  "answer": 0,
+  "explain": "**副交感**（迷走）。痛才跟交感。",
+  "tags": [],
+  "zh": "內臟的生理感覺（不是痛）主要跟著誰進中樞？"
+ },
+ {
+  "id": "nv-26-32",
+  "source": "考古（110 年第三次）",
+  "num": 32,
+  "stem": "A beta 1 receptor is primarily found on the?",
+  "options": [
+   "Heart",
+   "Adipose tissue",
+   "Lungs",
+   "Stomach"
+  ],
+  "answer": 0,
+  "explain": "**心臟**，還有腎的 JG 細胞。",
+  "tags": [],
+  "zh": "β₁ 受體主要在哪裡？"
+ }
+]

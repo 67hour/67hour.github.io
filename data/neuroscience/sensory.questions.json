@@ -1,0 +1,411 @@
+[
+ {
+  "id": "nv-1-7",
+  "source": "考古（CNS 二）",
+  "num": 7,
+  "stem": "Which of the following structure relays all sensory signal (except olfaction) to the primary sensory cortex?",
+  "options": [
+   "Thalamus",
+   "Hypothalamus",
+   "Reticular formation",
+   "Parietal association area"
+  ],
+  "answer": 0,
+  "explain": "**視丘 thalamus**，像秘書。",
+  "tags": [],
+  "zh": "除了嗅覺，所有感覺都先經過哪裡再到皮質？",
+  "rep": [
+   "109 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-15",
+  "source": "考古（105 年）",
+  "num": 15,
+  "stem": "Which of the following sensation does not transmit via the ventral posterior nucleus of the thalamus?",
+  "options": [
+   "vision",
+   "nociception",
+   "gustation",
+   "equilibrium"
+  ],
+  "answer": 0,
+  "explain": "**視覺**走外側膝狀體（LGN）。聽覺走 MGN。",
+  "tags": [],
+  "zh": "哪種感覺不經過視丘的腹後核？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-41",
+  "source": "考古（105 年）",
+  "num": 41,
+  "stem": "Which of the following pathway is the principal exception of the thalamocortical system?",
+  "options": [
+   "Visual",
+   "Olfactory",
+   "Somatosensory",
+   "Gustatory",
+   "Equilibrium"
+  ],
+  "answer": 1,
+  "explain": "**嗅覺**，直接到顳葉的嗅皮質。",
+  "tags": [],
+  "zh": "哪個感覺不經過視丘？"
+ },
+ {
+  "id": "nv-3-38",
+  "source": "考古（106 年第一次）",
+  "num": 38,
+  "stem": "Which part of the CNS contains the cross fibers of the anterolateral pathway？",
+  "options": [
+   "Spinal cord",
+   "Medulla",
+   "Pons",
+   "Midbrain"
+  ],
+  "answer": 0,
+  "explain": "**脊髓**，一進來就過去。後柱則到延腦才交叉。",
+  "tags": [],
+  "zh": "前外側徑在哪裡交叉？",
+  "rep": [
+   "感覺生理與胚胎"
+  ]
+ },
+ {
+  "id": "nv-3-39",
+  "source": "考古（106 年第一次）",
+  "num": 39,
+  "stem": "All the following structures are related to conscious proprioception except？",
+  "options": [
+   "Posterior funiculus",
+   "Medial lemniscus",
+   "Cuneate nucleus",
+   "Middle cerebellar peduncle"
+  ],
+  "answer": 3,
+  "explain": "**中小腦腳**進小腦，小腦處理的是無意識的本體感覺。",
+  "tags": [],
+  "zh": "何者和「有意識」的本體感覺無關？"
+ },
+ {
+  "id": "nv-4-17",
+  "source": "考古（109 年第一次）",
+  "num": 17,
+  "stem": "Which of the following pathway mainly transmit discriminative touch？",
+  "options": [
+   "Posterior column",
+   "Anterior spinothalamic tract",
+   "Lateral spinothalamic tract",
+   "Spinocerebellum tract"
+  ],
+  "answer": 0,
+  "explain": "**後柱**（薄束、楔狀束）。",
+  "tags": [],
+  "zh": "誰傳精細觸覺？"
+ },
+ {
+  "id": "nv-7-2",
+  "source": "考古（PNS 二）",
+  "num": 2,
+  "stem": "Which part of the spinal cord transmits subconscious proprioception to the cerebellum?",
+  "options": [
+   "Dorsal",
+   "Ventral",
+   "Medial",
+   "Lateral"
+  ],
+  "answer": 3,
+  "explain": "**外側**的脊髓小腦徑。",
+  "tags": [],
+  "zh": "脊髓哪一部分把無意識本體感覺送去小腦？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-7-3",
+  "source": "考古（PNS 二）",
+  "num": 3,
+  "stem": "Which of the following pathway transmits mainly discriminative touch?",
+  "options": [
+   "Posterior column",
+   "Spinocerebellar tracts",
+   "Ventral spinothalamic tract",
+   "Dorsal spinothalamic tract"
+  ],
+  "answer": 0,
+  "explain": "**後柱**。",
+  "tags": [],
+  "zh": "誰主要傳精細觸覺？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-7-17",
+  "source": "考古（PNS 二）",
+  "num": 17,
+  "stem": "Which of the following transmits discriminative touch of upper limb?",
+  "options": [
+   "Anterior spinothalamic tract",
+   "Anterior spinocerebellar tract",
+   "Gracile fasciculus",
+   "Cuneate fasciculus"
+  ],
+  "answer": 3,
+  "explain": "**楔狀束 cuneate**。下肢是薄束 gracile（T6 以下）。",
+  "tags": [],
+  "zh": "誰傳上肢的精細觸覺？"
+ },
+ {
+  "id": "nv-19-6",
+  "source": "考古（感覺）",
+  "num": 6,
+  "stem": "One of your classmates suffered from a lesion in the ventral posterior medial nucleus of the thalamus on both sides. Which of the following is most likely one of his symptoms?",
+  "options": [
+   "Aphagia",
+   "Aphasia",
+   "Ageusia",
+   "Ataxia",
+   "Akinesia"
+  ],
+  "answer": 2,
+  "explain": "**失去味覺**。VPM 收臉和味覺，VPL 收身體。",
+  "tags": [],
+  "zh": "視丘 VPM 兩側受傷會怎樣？"
+ },
+ {
+  "id": "nv-20-22",
+  "source": "考古（第三次生理）",
+  "num": 22,
+  "stem": "The detection of sweat by taste receptors occurs via the binding of organic molecules to receptors on the cell membrane activating _______ that ultimately causes a _______.",
+  "options": [
+   "gustducin;sodium channel to close",
+   "transducin;sodium channel to close",
+   "transducin;potassium channel to open",
+   "gustducin;potassium channel to close",
+   "golf;potassium channel to close"
+  ],
+  "answer": 3,
+  "explain": "受體接 **gustducin** → cAMP → **鉀通道關** → 去極化。",
+  "tags": [],
+  "zh": "甜味怎麼傳？"
+ },
+ {
+  "id": "nv-21-10",
+  "source": "考古（感覺生理與胚胎）",
+  "num": 10,
+  "stem": "Which of the following conducts stimuli related to crude touch, pressure, pain and temperature?",
+  "options": [
+   "Spinothalamic tract",
+   "Posterior funiculi",
+   "Spinocerebellar tract",
+   "Anterior white commissure"
+  ],
+  "answer": 0,
+  "explain": "**脊髓視丘徑**。",
+  "tags": [],
+  "zh": "誰傳粗觸、壓、痛、溫？"
+ },
+ {
+  "id": "nv-24-13",
+  "source": "考古（106 年第三次）",
+  "num": 13,
+  "stem": "Sensory systems code four aspects of a stimulus, which of the following description is NOT correct?",
+  "options": [
+   "An increased stimulus results in a larger receptor potential leading to a higher amplitude of action potential.",
+   "Rapid adapting receptors respond rapidly at the onset of stimulus but slow down or stop firing during the remainder of stimulus.",
+   "Using lateral inhibition, a process by which information from neurons at the edge of a stimulus is inhibited.",
+   "Lateral inhibition enhances a contrast in stimulated site that allows increased sensory perception.",
+   "Slow adapting receptors are capable of detecting a long, continuous signal and continue to respond as long as the stimulus is present."
+  ],
+  "answer": 0,
+  "explain": "刺激變強，動作電位是**頻率變高**，不是變大。",
+  "tags": [],
+  "zh": "感覺編碼，何者不正確？",
+  "rep": [
+   "109 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-14",
+  "source": "考古（106 年第三次）",
+  "num": 14,
+  "stem": "Which of the following description is correct for the somatosensory pathway?",
+  "options": [
+   "There are two pathways including dorsal column medial lemniscal tract and anterolateral tract, and anterolateral tract has faster transfer speed.",
+   "Anterolateral tract is response to nociception, temperature, and vibration sensation.",
+   "The upper terminus of the anterolateral fibers has three pathways including spinoreticular tract, spinomecencephalic tract, and spinohypothalamic tract.",
+   "The discriminative touch system crosses to opposite site in the medulla and the pain system crosses in the spinal cord.",
+   "Touch sensation do not require a high degree of localization of the stimulus."
+  ],
+  "answer": 3,
+  "explain": "精細觸覺**在延腦交叉**，走內側蹄系到視丘。",
+  "tags": [],
+  "zh": "關於體感覺路徑，何者正確？",
+  "rep": [
+   "109 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-15",
+  "source": "考古（106 年第三次）",
+  "num": 15,
+  "stem": "Which of the following description is NOT correct for the pain sensation?",
+  "options": [
+   "A pain nervous pathway sometimes becomes excessively excitable; this gives rise to hyperalgesia.",
+   "Herpes Zoster is the cause of the pain that is infection of the pain neuronal cells in the dorsal root ganglion by the herpes virus.",
+   "A few visceral areas such as the parenchyma of the liver and the alveoli of the lungs are insensitive to pain of any type.",
+   "β-endorphin is present in both the hypothalamus and the pituitary gland.",
+   "The analgesia system consists of three major components including Periaqueductal gray, Raphe magnus nucleus, and the pain inhibitory complex located in the ventral horns of the spinal cord."
+  ],
+  "answer": 4,
+  "explain": "內生止痛系統：**中腦導水管周圍灰質 → 中縫核 → 脊髓背角**，選項把部位寫錯。",
+  "tags": [],
+  "zh": "關於痛覺，何者不正確？",
+  "rep": [
+   "109 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-16",
+  "source": "考古（106 年第三次）",
+  "num": 16,
+  "stem": "Which of following is an important functional parameter of pain receptors?",
+  "options": [
+   "Exhibit no adaptation",
+   "Not affect by muscle tension",
+   "Signal only flexion at joint capsules",
+   "Can voluntarily inhibited",
+   "Can voluntarily enhanced"
+  ],
+  "answer": 0,
+  "explain": "**不會適應**，才能一直提醒你。",
+  "tags": [],
+  "zh": "痛覺受器的重要特性是？"
+ },
+ {
+  "id": "nv-24-22",
+  "source": "考古（106 年第三次）",
+  "num": 22,
+  "stem": "Which classification of nerve fibers is NOT correct?",
+  "options": [
+   "Alpha fiber: myelinated fiber, efferent to extrafusal fiber",
+   "Alpha type Ia fiber: myelinated fiber, afferent sensory fiber",
+   "Signal transduction speed: alpha > beta > gamma > delta",
+   "C fiber: unmyelinated fiber, sensation of pain and temperature",
+   "Beta fiber: myelinated fiber, sensation of pain and temperature"
+  ],
+  "answer": 4,
+  "explain": "傳痛和溫的是 **Aδ 和 C**，β 傳觸壓。",
+  "tags": [],
+  "zh": "神經纖維分類，何者不正確？",
+  "rep": [
+   "109 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-23",
+  "source": "考古（106 年第三次）",
+  "num": 23,
+  "stem": "Which of the following description is correct for the gustatory sensory system?",
+  "options": [
+   "Taste bud is composed by five different cells including type 1, 2, 3 gustatory hair cells, gustatory basal ganglion cells, and gustatory epithelial cells.",
+   "Old gustatory hair cells move to the center of taste bud and can be replaced around every ten days.",
+   "Type 1 gustatory hair cells have response for sour flavor",
+   "Type 2 gustatory hair cells have response for salty, umami, and bitter flavor",
+   "Type 3 gustatory hair cells have response for the ATP secreted from type 2 gustatory hair cells"
+  ],
+  "answer": 4,
+  "explain": "第 **III 型**細胞對第 II 型放出的 **ATP** 有反應，也負責酸味。",
+  "tags": [],
+  "zh": "關於味覺，何者正確？"
+ },
+ {
+  "id": "nv-24-36",
+  "source": "考古（106 年第三次）",
+  "num": 36,
+  "stem": "The change of sensitivity of a receptor to a stimulus is called：",
+  "options": [
+   "Sensation",
+   "Transduction",
+   "Perception",
+   "Adaptation",
+   "Transformation"
+  ],
+  "answer": 3,
+  "explain": "**適應 adaptation**。",
+  "tags": [],
+  "zh": "受器對持續刺激變不敏感叫？"
+ },
+ {
+  "id": "nv-24-37",
+  "source": "考古（106 年第三次）",
+  "num": 37,
+  "stem": "Which of the following is not basic taste sensation?",
+  "options": [
+   "Sweet",
+   "Spicy",
+   "Sour",
+   "Bitter",
+   "Umami"
+  ],
+  "answer": 1,
+  "explain": "**辣**是痛覺（TRPV1，三叉神經）。",
+  "tags": [],
+  "zh": "何者不是基本味覺？"
+ },
+ {
+  "id": "nv-25-1",
+  "source": "考古（109 年第三次）",
+  "num": 1,
+  "stem": "Which of the following receptor located in dermal papillae and sensitive to discriminative touch?",
+  "options": [
+   "Pacinian (lamellated) corpuscles",
+   "Meissner’s corpuscles",
+   "Hair root plexus",
+   "Merkel (tactile) discs"
+  ],
+  "answer": 1,
+  "explain": "**Meissner**，快適應。",
+  "tags": [],
+  "zh": "真皮乳頭裡、管精細觸覺的受器是？"
+ },
+ {
+  "id": "nv-25-2",
+  "source": "考古（109 年第三次）",
+  "num": 2,
+  "stem": "Which of the following receptor sensitive to pressure in skin, joint and some viscera?",
+  "options": [
+   "Hair root plexus",
+   "Merkel (tactile) discs",
+   "Meissner’s corpuscles",
+   "Pacinian (lamellated) corpuscles"
+  ],
+  "answer": 3,
+  "explain": "**Pacinian**，像洋蔥，最快適應，管震動。",
+  "tags": [],
+  "zh": "皮膚深處、關節、內臟的壓力受器是？"
+ },
+ {
+  "id": "nv-25-3",
+  "source": "考古（109 年第三次）",
+  "num": 3,
+  "stem": "Which of the following sensory cells are also first-order sensory neurons?",
+  "options": [
+   "Olfactory receptor",
+   "Hair cells of spiral organs",
+   "Bipolar cells of retina",
+   "Taste cell"
+  ],
+  "answer": 0,
+  "explain": "**嗅覺受器**。味覺、毛細胞、感光細胞都不是。",
+  "tags": [],
+  "zh": "哪種感覺細胞自己就是第一級神經元？"
+ }
+]

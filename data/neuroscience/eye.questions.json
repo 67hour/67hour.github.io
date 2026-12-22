@@ -1,0 +1,394 @@
+[
+ {
+  "id": "nv-4-1",
+  "source": "考古（109 年第一次）",
+  "num": 1,
+  "stem": "Retina is derived from？",
+  "options": [
+   "Diencephalon",
+   "Mesencephalon",
+   "Metencephalon",
+   "Myelencephalon"
+  ],
+  "answer": 0,
+  "explain": "**間腦**長出的視泡。所以視神經其實是中樞，髓鞘是寡突膠細胞做的。",
+  "tags": [],
+  "zh": "視網膜從哪裡來？"
+ },
+ {
+  "id": "nv-19-8",
+  "source": "考古（感覺）",
+  "num": 8,
+  "stem": "Which of the following statements is (are) correct?",
+  "options": [
+   "Action potentials can be initiated in the bipolar cells of the retina",
+   "Horizontal cells are located between bipolar cells and ganglion cells in the retina",
+   "Superior colliculus integrates auditory and visual information",
+   "None of the above answers is correct",
+   "Two or more of the above answers are correct"
+  ],
+  "answer": 2,
+  "explain": "**上丘整合聽覺和視覺**，讓頭轉向聲音。雙極細胞只有漸進電位。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "nv-19-11",
+  "source": "考古（感覺）",
+  "num": 11,
+  "stem": "Aqueous humor is drained in to the canal of Schlemm at _______.",
+  "options": [
+   "Ciliary body",
+   "Ora serrata",
+   "Pupil",
+   "Limbus"
+  ],
+  "answer": 3,
+  "explain": "**角膜緣 limbus** 的隅角。塞住就是青光眼。",
+  "tags": [],
+  "zh": "房水從哪裡進 Schlemm 管？"
+ },
+ {
+  "id": "nv-19-12",
+  "source": "考古（感覺）",
+  "num": 12,
+  "stem": "Which of the following cells are concentrated in the fovea centralis, the area of keenest vision?",
+  "options": [
+   "Rods",
+   "Cones",
+   "Ganglion cells",
+   "Bipolar cell",
+   "Muller cells"
+  ],
+  "answer": 1,
+  "explain": "**錐細胞**，而且一對一接線，所以最清楚。",
+  "tags": [],
+  "zh": "中央小窩集中了什麼細胞？",
+  "rep": [
+   "眼睛"
+  ]
+ },
+ {
+  "id": "nv-19-18",
+  "source": "考古（感覺）",
+  "num": 18,
+  "stem": "The arrangement of tunics in the eye, from the periphery of the eye to the center, is _______.",
+  "options": [
+   "Retina, vascular, fibrous",
+   "Retina, fibrous, vascular",
+   "Fibrous, retina, vascular",
+   "Fibrous, vascular, retina"
+  ],
+  "answer": 3,
+  "explain": "**纖維層、血管層、視網膜**。",
+  "tags": [],
+  "zh": "眼球由外到內三層是？",
+  "rep": [
+   "眼睛"
+  ]
+ },
+ {
+  "id": "nv-22-1",
+  "source": "考古（眼睛）",
+  "num": 1,
+  "stem": "Which of the following types of cells is the first to receive a light ray as it travels to the retina?",
+  "options": [
+   "Bipolar cell",
+   "Ganglion cell",
+   "Pigment epithelium",
+   "Photoreceptor cell"
+  ],
+  "answer": 1,
+  "explain": "**神經節細胞**。光要穿過整層才到最深的感光細胞。",
+  "tags": [],
+  "zh": "光到視網膜，先碰到哪種細胞？"
+ },
+ {
+  "id": "nv-22-2",
+  "source": "考古（眼睛）",
+  "num": 2,
+  "stem": "The elevation located in the medial commissure of the eye and that contains modified sweat glands and sebaceous glands is called?",
+  "options": [
+   "Lacrimal gland",
+   "Lacrimal caruncle",
+   "Lacrimal sac",
+   "Tarsal glands",
+   "Glands of Zeis"
+  ],
+  "answer": 1,
+  "explain": "**淚阜 caruncle**。",
+  "tags": [],
+  "zh": "眼睛內角、有汗腺和皮脂腺的小突起是？"
+ },
+ {
+  "id": "nv-22-3",
+  "source": "考古（眼睛）",
+  "num": 3,
+  "stem": "Which of the following assists lens shape changes?",
+  "options": [
+   "Retina",
+   "Fibrous tunic",
+   "Vascular tunic",
+   "Pigmented epithelium"
+  ],
+  "answer": 2,
+  "explain": "**血管層**裡的睫狀體。",
+  "tags": [],
+  "zh": "誰幫忙改變水晶體形狀？"
+ },
+ {
+  "id": "nv-22-4",
+  "source": "考古（眼睛）",
+  "num": 4,
+  "stem": "The region of the eye which has the most cones (and thus has the highest acuity) and has no rods?",
+  "options": [
+   "Blind spot",
+   "Macula lutea",
+   "Iris",
+   "Ciliary body"
+  ],
+  "answer": 1,
+  "explain": "**黃斑**，中央就是小窩。",
+  "tags": [],
+  "zh": "錐細胞最多、最清楚的地方是？"
+ },
+ {
+  "id": "nv-22-7",
+  "source": "考古（眼睛）",
+  "num": 7,
+  "stem": "Which of the following is not an avascular tissue?",
+  "options": [
+   "Iris",
+   "Cornea",
+   "Lens",
+   "Vitreous body"
+  ],
+  "answer": 0,
+  "explain": "**虹膜**有血管。角膜、水晶體、玻璃體沒有。",
+  "tags": [],
+  "zh": "何者不是無血管組織？"
+ },
+ {
+  "id": "nv-22-9",
+  "source": "考古（眼睛）",
+  "num": 9,
+  "stem": "A layer of vascular connective tissue that covers the entire eyeball except the cornea is called____.",
+  "options": [
+   "Choroid",
+   "Conjunctiva",
+   "Sclera",
+   "Retina",
+   "Lens"
+  ],
+  "answer": 0,
+  "explain": "**脈絡膜**，養視網膜外層。",
+  "tags": [],
+  "zh": "供應血液、包住眼球（角膜除外）的一層是？"
+ },
+ {
+  "id": "nv-24-17",
+  "source": "考古（106 年第三次）",
+  "num": 17,
+  "stem": "Ant-man looks at ants through a magnifying glass. He finds that the ants must be 10-cm from the convex lens to be focus. Which value best describes the refractive power of lens (in diopters)?",
+  "options": [
+   "0.1",
+   "1.0",
+   "10",
+   "100",
+   "1000"
+  ],
+  "answer": 2,
+  "explain": "1 ÷ 0.1 公尺 ＝ **10 D**。",
+  "tags": [],
+  "zh": "焦距 10 公分的凸透鏡是幾 D？"
+ },
+ {
+  "id": "nv-24-18",
+  "source": "考古（106 年第三次）",
+  "num": 18,
+  "stem": "The three sets of color receptors within the retina are sensitive to wavelengths of visible light that are (wavelength from short to long):",
+  "options": [
+   "Blue, green, and red",
+   "Green, yellow, and purple",
+   "Orange, green, and purple",
+   "Green, blue, and red",
+   "Red, green, and yellow"
+  ],
+  "answer": 0,
+  "explain": "**藍、綠、紅**。",
+  "tags": [],
+  "zh": "三種錐細胞對哪三色敏感？",
+  "rep": [
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-19",
+  "source": "考古（106 年第三次）",
+  "num": 19,
+  "stem": "Ganglion cells attached to photoreceptors located on the temporal portion of the retina project to which structure?",
+  "options": [
+   "Contralateral lateral geniculate nucleus",
+   "Ipsilateral lateral geniculate nucleus",
+   "Ipsilateral medial geniculate nucleus",
+   "Calcarine fissure",
+   "Contralateral medial geniculate nucleus"
+  ],
+  "answer": 1,
+  "explain": "**同側** LGN。鼻側才交叉。",
+  "tags": [],
+  "zh": "顳側視網膜的神經節細胞投射到？",
+  "rep": [
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-20",
+  "source": "考古（106 年第三次）",
+  "num": 20,
+  "stem": "Naruto is trapped in an elevator with no light. Thirty minutes later he finds an emergency torch and turns it on. Which substance is most likely to increase in the rods of retina when the torch is turned on?",
+  "options": [
+   "Cyclic adenosine monophosphate",
+   "Cyclic guanosine monophosphate",
+   "Metarhodopsin II",
+   "Rhodopsin",
+   "Vitamin A"
+  ],
+  "answer": 2,
+  "explain": "**Metarhodopsin II** → transducin → PDE → cGMP 下降 → 鈉通道關 → **過極化**。",
+  "tags": [],
+  "zh": "暗中突然見光，視桿裡的什麼開始訊號？"
+ },
+ {
+  "id": "nv-24-40",
+  "source": "考古（106 年第三次）",
+  "num": 40,
+  "stem": "Which of the following neurons in the retina forms the optic nerve?",
+  "options": [
+   "Bipolar cell",
+   "Rod and Cone cell",
+   "Horizontal cell",
+   "Amacrine cell",
+   "Ganglion cell"
+  ],
+  "answer": 4,
+  "explain": "**神經節細胞**的軸突。",
+  "tags": [],
+  "zh": "視神經由哪種細胞組成？"
+ },
+ {
+  "id": "nv-24-46",
+  "source": "考古（106 年第三次）",
+  "num": 46,
+  "stem": "Which of the following structure provides maximal visual acuity?",
+  "options": [
+   "Optic disc",
+   "Macula lutea",
+   "Fovea centralis",
+   "Oral serrata",
+   "Vitreous body"
+  ],
+  "answer": 2,
+  "explain": "**中央小窩**。",
+  "tags": [],
+  "zh": "視力最好的地方？"
+ },
+ {
+  "id": "nv-24-47",
+  "source": "考古（106 年第三次）",
+  "num": 47,
+  "stem": "A light ray passes through the refractory structures of the eye in this order?",
+  "options": [
+   "cornea, lens, aqueous humor, vitreous body",
+   "cornea, aqueous humor, lens, vitreous body",
+   "lens, aqueous humor, cornea, vitreous body",
+   "cornea, lens, vitreous body, aqueous humor",
+   "lens, vitreous body, aqueous humor, cornea"
+  ],
+  "answer": 1,
+  "explain": "**角膜 → 房水 → 水晶體 → 玻璃體**。折射最多的是角膜。",
+  "tags": [],
+  "zh": "光穿過眼睛的順序？"
+ },
+ {
+  "id": "nv-24-49",
+  "source": "考古（106 年第三次）",
+  "num": 49,
+  "stem": "Which layer of the eyeball supplies blood to the retina?",
+  "options": [
+   "Iris",
+   "Ciliary body",
+   "Choroid",
+   "Sclera",
+   "Conjunctive 第 50、51 題為題組："
+  ],
+  "answer": 2,
+  "explain": "**脈絡膜**（外層）。內層靠視網膜中央動脈。",
+  "tags": [],
+  "zh": "眼球哪一層供血給視網膜？"
+ },
+ {
+  "id": "nv-25-4",
+  "source": "考古（109 年第三次）",
+  "num": 4,
+  "stem": "The shape of the lens is altered by the contraction and relaxation of the",
+  "options": [
+   "Ciliary muscle",
+   "Radial muscle",
+   "Pupil dilator",
+   "Superior oblique muscle"
+  ],
+  "answer": 0,
+  "explain": "**睫狀肌**。",
+  "tags": [],
+  "zh": "水晶體的形狀靠誰改變？"
+ },
+ {
+  "id": "nv-25-5",
+  "source": "考古（109 年第三次）",
+  "num": 5,
+  "stem": "In the eye, only cones are present in the:",
+  "options": [
+   "Bipolar cell layer",
+   "Optic disc",
+   "Sclera",
+   "Central fovea"
+  ],
+  "answer": 3,
+  "explain": "**中央小窩**。",
+  "tags": [],
+  "zh": "只有錐細胞的地方是？"
+ },
+ {
+  "id": "nv-25-6",
+  "source": "考古（109 年第三次）",
+  "num": 6,
+  "stem": "Which of the following structure regulates the amount of light entering the eye?",
+  "options": [
+   "Limbus",
+   "Iris",
+   "Ciliary body",
+   "Pupil"
+  ],
+  "answer": 1,
+  "explain": "**虹膜**。",
+  "tags": [],
+  "zh": "誰調節進光量？"
+ },
+ {
+  "id": "nv-25-8",
+  "source": "考古（109 年第三次）",
+  "num": 8,
+  "stem": "Which of the following embryonic layer do not form the eye?",
+  "options": [
+   "Surface ectoderm",
+   "Mesoderm",
+   "Endoderm",
+   "Neuroectoderm"
+  ],
+  "answer": 2,
+  "explain": "**內胚層**。視網膜是神經外胚層，水晶體、角膜上皮是表面外胚層，其他是神經脊和中胚層。",
+  "tags": [],
+  "zh": "哪個胚層不參與眼睛？"
+ }
+]

@@ -1,0 +1,254 @@
+#### 腦泡與它的產物 | neuro-intro | nv-3-1,nv-3-2,nv-5-35,nv-21-16 | derived|midbrain|develops from|brainstem | 考過多次
+|腦泡|變成|
+|端腦|大腦半球|
+|間腦|視丘、視網膜|
+|中腦|導水管|
+|metencephalon|橋腦、小腦|
+|myelencephalon|延腦|
+1 界溝把管壁分兩半：翼板感覺在背側，基板運動在腹側。
+x 視網膜是間腦來的，不是端腦。
+m 橋小同一家。
+#### 脊髓結束在哪裡 | neuro-intro | nv-1-20,nv-3-43,nv-4-20,nv-1-19,nv-3-18,nv-0-1 | spinal cord|filum|dural sac|conus|ligament | 考過多次
+|構造|高度|
+|脊髓圓錐|L1–L2|
+|硬膜囊|S2|
+|終絲|到尾骨，軟膜|
+1 齒狀韌帶和內終絲都是軟膜。
+x 終絲不是神經。新生兒的脊髓到 L3。
+m 髓一二，囊薦二。
+#### 膠細胞與神經元形狀 | neuro-intro | nv-18-14,nv-3-44,nv-18-13,nv-4-27,nv-3-45,nv-4-23,nv-16-12,nv-3-49 | glia|neuron type|myelin|GFAP|bipolar|unipolar | 考過多次
+|細胞|關鍵字|
+|星狀|GFAP、血腦障壁|
+|寡突|中樞髓鞘|
+|許旺|周邊髓鞘|
+|微膠|吞噬|
+1 多極最多；背根是偽單極；嗅、視網膜、內耳是雙極。
+x 寡突一個包很多段，許旺一個只包一段。
+m 中寡周許。
+#### 動眼的神經與瞳孔 | cn-eye | nv-14-10,nv-3-32,nv-2-13,nv-5-30,nv-2-14 | eyeball|oculomotor|trochlear|pupil|retina | 考過多次
+|神經|壞了|
+|III|下垂、外下斜、瞳孔大|
+|IV|下樓梯複視|
+|VI|不能往外看|
+|交感|微垂、瞳孔小|
+1 光反射進 II 出 III，中間經過頂蓋前區。
+x 縮瞳肌是副交感，不是頸上神經節。
+m III 開眼，VII 閉眼。
+#### 副交感神經節與岩神經 | cn-578 | nv-2-3,nv-5-3,nv-2-8,nv-2-28,nv-13-21,nv-5-33 | petrosal|ganglion|preganglionic|parasympathetic motor | 考過多次
+|名稱|內容|
+|岩大|VII 副交感節前|
+|岩小|IX 副交感節前|
+|鼓索|VII 副交感節前、味覺|
+|岩深|交感節後|
+1 膝狀、三叉、背根都是感覺神經節，沒有突觸。
+x 三叉神經自己沒有副交感。
+m 深的是交感。
+#### 顏面神經管什麼 | cn-578 | nv-2-25,nv-2-29,nv-1-15,nv-2-11 | facial|stylohyoid|smallest muscle|external auditory|innervated by | 考過多次
+1 表情肌、鐙骨肌、莖突舌骨、二腹後腹；味覺前 2/3；淚腺、下頷下腺。
+|題目|答案|
+|最小的肌肉|鐙骨肌 VII|
+|顏面丘|外旋神經核|
+|外耳道沒有誰|V2|
+x 顏面丘底下的核是 VI，不是 VII。
+m 小肌大臉都 VII。
+#### 後四條腦神經 | cn-9to12 | nv-0-8,nv-1-16,nv-2-5,nv-2-4,nv-2-27,nv-2-30,nv-25-15 | hypoglossal|olive|accessory|ambiguus|glossopharyngeal|taste | 考過多次
+|神經|重點|
+|IX|莖突咽肌、鼓室神經叢、腮腺|
+|X|咽喉、顎舌肌|
+|XI|胸鎖乳突、斜方|
+|XII|舌肌、橄欖體前|
+1 疑核和三叉運動核同屬 SVE。味覺 VII、IX、X 都到孤束核。
+x 顎舌肌是 X，不是 XII。
+m 前舌後三兄弟。
+#### 喉返神經 | cn-9to12 | nv-2-18,nv-2-19,nv-8-3 | recurrent|laryngeal|thyroid|glottid|cricoarytenoid | 考過多次
+|邊|繞|
+|左|主動脈弓|
+|右|右鎖骨下動脈|
+1 甲狀腺手術最容易傷。後環杓肌是唯一打開聲門的。
+x 環甲肌是上喉神經。
+m 左長繞弓。
+#### 一條神經一種壞法 | pns | nv-6-1,nv-13-35,nv-6-16,nv-7-11,nv-6-5,nv-6-19,nv-13-32,nv-6-10 | nerve|innervates|drop|adductor|perineum | 考過多次
+|神經|記一件事|
+|肌皮|穿喙肱肌|
+|橈|垂腕|
+|正中|腕隧道、拇指球|
+|閉孔|內收|
+|深腓|背屈、第一趾縫|
+|陰部|會陰、坐骨棘|
+|隱|小腿內側皮膚|
+1 後枝管背，前枝成叢。
+x 膈神經是頸叢；閉孔神經是腰叢，不是薦叢。
+m 橈垂腕，腓垂足。
+#### 脊神經的分枝 | pns | nv-0-12,nv-6-14,nv-9-19,nv-7-5,nv-6-18,nv-5-38,nv-7-8 | rami|ramus|root|dermatome|intercostal|spinal nerve | 考過多次
+|部分|內容|
+|腹根|只有運動|
+|背根|只有感覺|
+|後枝|背部|
+|前枝|四肢、胸腹|
+1 C1–C7 在同號椎骨上面，C8 以後在下面。T10 是肚臍。
+x root 和 ramus 不同：root 還沒混合，ramus 已經混合。
+m 根分、枝合。
+#### Broca 和 Wernicke | memory | nv-0-4,nv-3-7,nv-13-11,nv-2-48,nv-12-17 | Broca|Wernicke|speech|language|unable | 考過多次
+| |Broca|Wernicke|
+|位置|額葉下額回|顳葉上後|
+|壞了|懂但講不出|順但沒意義|
+1 兩區都在左腦。右撇子幾乎都是。
+x 中風講不出話是 Broca，不是 Wernicke。
+m B 說（嘴），W 聽（What）。
+#### 記憶與 LTP | memory | nv-12-7,nv-2-46,nv-2-47,nv-2-37,nv-24-34,nv-12-11,nv-26-40 | memory|LTP|potentiation|NMDA|hippocamp | 考過多次
+1 Glutamate → AMPA 去極化 → Mg²⁺ 彈開 → NMDA 進 Ca²⁺ → CREB → 新蛋白質。NO 往回送。
+|記憶|腦區|
+|外顯|海馬|
+|技能|紋狀體|
+x CREB 是轉錄因子。episodic 是外顯記憶。
+m 鎂走鈣來。
+#### 感光與神經節細胞 | eye | nv-22-1,nv-24-20,nv-24-40,nv-24-19,nv-19-12,nv-25-5 | retina|cone|photoreceptor|rod|fovea|ganglion|Naruto | 考過多次
+|事|答案|
+|光先碰到|神經節細胞|
+|光的第一步|metarhodopsin II|
+|感光細胞照光|過極化|
+|顳側纖維|同側 LGN|
+|小窩|只有錐細胞|
+1 光 → PDE → cGMP 下降 → 鈉通道關。
+x 照光是過極化，glutamate 變少。
+m 光照反而安靜。
+#### 眼睛的構造與來源 | eye | nv-4-1,nv-25-8,nv-19-18,nv-19-11,nv-24-47,nv-25-4,nv-22-7,nv-24-49 | lens|cornea|aqueous|layer|tunic|embryonic|avascular|refract | 考過多次
+|構造|來源|
+|視網膜|神經外胚層（間腦）|
+|水晶體、角膜上皮|表面外胚層|
+1 光：角膜、房水、水晶體、玻璃體。房水從角膜緣排走。
+x 睫狀肌收縮，水晶體變圓（看近），不是變扁。
+m 縮肌圓鏡看近。
+#### 內耳誰管什麼 | ear | nv-19-3,nv-20-6,nv-24-44,nv-25-10,nv-23-2,nv-19-15 | accelerat|utricle|saccule|semicircular|macula|cupula|equilibrium | 考過多次
+|構造|偵測|
+|橢圓囊|水平直線|
+|球囊|垂直直線|
+|半規管壺腹|旋轉|
+1 Macula 上是耳石膜，壺腹嵴上是 cupula。
+x 半規管接回橢圓囊，不是球囊。
+m 開車橢圓，電梯球。
+#### 耳蝸 | ear | nv-19-14,nv-19-16,nv-25-9,nv-24-21,nv-23-1,nv-24-48,nv-2-12 | cochlea|spiral|endolymph|sound|basilar | 考過多次
+1 螺旋器坐在基底膜上；內淋巴由血管紋做，鉀多。
+|問題|答案|
+|大聲|基底膜振幅大|
+|音高|基底膜位置|
+|內耳介質|液體|
+x 螺旋神經節不在螺旋器裡。
+m 高底低頂。
+#### 自主神經的傳導物質與受體 | ans | nv-11-8,nv-13-7,nv-11-13,nv-11-16,nv-17-9,nv-16-11,nv-11-11,nv-17-3 | receptor|neurotransmitter|release|sweat|cholinergic|adrenergic | 考過多次
+|位置|傳導物質|受體|
+|所有節前|ACh|nicotinic|
+|副交感節後|ACh|muscarinic|
+|交感節後|NE|α、β|
+|汗腺|ACh|muscarinic|
+1 Nicotinic 是通道，其他都是 GPCR。
+x 汗腺是交感，但用 ACh。
+m 節前全 ACh。
+#### 節前節後與腎上腺髓質 | ans | nv-15-1,nv-13-28,nv-11-15,nv-18-3,nv-13-39,nv-18-15,nv-14-5 | preganglionic|postganglionic|medulla|rami communic|splanchnic | 考過多次
+| |節前|節後|
+|交感|短、有髓鞘|長、無髓鞘|
+|副交感|長|短|
+1 腎上腺髓質不換手，節前直接到，放 Epi 和 NE。
+x 白交通枝是節前，只在 T1–L2；灰的每節都有。
+m 白前灰後。
+#### 心臟、支氣管、瞳孔 | ans | nv-16-4,nv-13-2,nv-18-10,nv-16-9,nv-16-1,nv-11-25,nv-16-5,nv-16-3 | heart rate|vagal|funny|lung|iris|ciliary|motility|parasympathetic stim | 考過多次
+|器官|交感|副交感|
+|心|β₁，I_f 變大|M₂，I_f 變小|
+|支氣管|β₂，放鬆|收縮|
+|瞳孔|散|縮、看近|
+|腸胃|慢、括約肌緊|快、括約肌鬆|
+1 節律點靠 funny current 和 T 型鈣。
+x 散瞳靠輻射肌收縮，不是環狀肌收縮。
+m 一心二肺。
+#### 傳導物質怎麼清掉、怎麼做 | ans | nv-13-4,nv-11-10,nv-11-23,nv-11-9,nv-11-17 | remove|biosynthesis|cleft|mechanism | 考過多次
+|物質|清掉|
+|ACh|酵素分解|
+|NE|再回收|
+1 Tyr → DOPA → DA（細胞質）→ NE（囊泡）→ Epi（髓質）。
+x Dopamine 到 NE 在囊泡裡。
+m A 拆、N 收。
+#### 內臟的感覺與轉移痛 | ans | nv-15-3,nv-17-10,nv-26-30 | visceral|referred|sensory signal|stomachache | 考過多次
+|感覺|跟著誰|
+|痛|交感|
+|生理（飽、血壓）|副交感|
+1 內臟和皮膚的痛進同一節脊髓，大腦猜成皮膚。
+x 胃痛走交感，不走迷走。
+m 痛交感，飽副交感。
+#### 肌梭與運動神經元 | motor | nv-24-1,nv-24-5,nv-24-6,nv-24-7,nv-24-10 | spindle|fusal|motor neuron|monosynaptic|reflex | 考過多次
+|構造|神經|
+|梭外|α|
+|梭內|γ|
+|肌梭感覺|Ia、II|
+|腱器|Ib|
+1 牽張反射是唯一單突觸反射。
+x Nuclear chain 比 bag 多。
+m 外 α 內 γ。
+#### 錐體與錐體外 | motor | nv-24-8,nv-24-9,nv-1-18,nv-3-40,nv-26-12,nv-3-37,nv-20-7 | pyramidal|tract|corticospinal|descending|motor pathway | 考過多次
+|徑|管|
+|外側皮質脊髓|手指精細|
+|紅核|遠端屈肌|
+|前庭、橋腦網狀|伸肌|
+|延腦網狀|屈肌|
+1 錐體外從腦幹出發。
+x 紅核脊髓徑不管粗大動作。
+m 橋伸延屈。
+#### 基底核 | motor | nv-2-1,nv-3-16,nv-24-11,nv-2-6,nv-20-13,nv-20-17,nv-2-16 | basal ganglia|direct pathway|lenticular|striatum|Huntington|Parkinson|nigra | 考過多次
+|病|壞在|
+|巴金森|黑質 dopamine|
+|亨丁頓|尾狀核，IT15 CAG|
+|hemiballismus|視丘下核|
+1 直接路徑：紋狀體 → GPi；間接多 GPe 和視丘下核。
+x 紅核、視丘、屏狀核不是基底核。
+m 直接放，間接踩。
+#### 小腦的線路 | motor | nv-0-9,nv-1-10,nv-2-2,nv-1-8,nv-1-9,nv-2-22,nv-3-33,nv-0-10 | cerebell|climbing|parallel|peduncle|granul|dentate | 考過多次
+|構造|重點|
+|climbing fiber|下橄欖核|
+|平行纖維|顆粒細胞軸突|
+|中腳|只進|
+|上腳|主要輸出|
+|齒狀核|最外側，到 VL|
+1 顆粒細胞是小腦皮質唯一興奮的細胞。
+x Purkinje 是抑制，它不直接出小腦皮質到大腦。
+m 中進上出。
+#### 兩條感覺大路 | sensory | nv-4-17,nv-3-38,nv-21-10,nv-7-17,nv-24-14,nv-1-7,nv-2-41 | touch|pathway|pain and temp|thalamus|cross|proprioc | 考過多次
+|路|內容|交叉|
+|後柱|精細、震動、本體|延腦|
+|前外側|痛、溫、粗觸|脊髓|
+1 上肢楔狀束，下肢薄束。嗅覺不經視丘。
+x 脊髓小腦徑是無意識的。
+m 痛先過馬路。
+#### 受器與編碼 | sensory | nv-25-1,nv-25-2,nv-24-16,nv-24-22,nv-24-13,nv-24-37 | receptor|corpuscle|nociceptor|pain|fiber|stimulus | 考過多次
+|受器|特性|
+|Meissner|真皮乳頭、快|
+|Pacinian|深、震動、快|
+|痛覺|不適應|
+1 強度靠頻率。痛溫走 Aδ 和 C。
+x 辣不是味覺。
+m 痛不停。
+#### 下視丘各區 | limbic | nv-20-5,nv-25-20,nv-25-24,nv-2-35,nv-20-10,nv-20-18,nv-25-27 | hypothalam|heat loss|circadian|temperature|thirst | 考過多次
+|區|工作|
+|視前區|散熱|
+|後|產熱、清醒|
+|外側|餓、暴怒|
+|腹內側|飽|
+|SCN|時鐘|
+1 發燒是 PGE₂ 調高設定點。
+x 松果腺放褪黑激素，但主時鐘是 SCN。
+m 前散後產，外餓內飽。
+#### 餓和飽 | limbic | nv-24-27,nv-20-2,nv-20-19,nv-25-21,nv-26-39,nv-20-3 | leptin|ghrelin|CCK|satiety|Neuropeptide|hypovolemia|released from | 考過多次
+|訊號|來源|作用|
+|ghrelin|胃|餓|
+|NPY|弓狀核|餓|
+|leptin|脂肪|飽|
+|CCK|小腸|飽|
+1 失血時口渴靠 angiotensin II，不靠滲透壓受器。
+x ghrelin 是唯一讓人餓的腸胃激素。
+m G 咕嚕叫。
+#### 情緒、獎賞、不是邊緣系統的 | limbic | nv-2-38,nv-2-45,nv-20-1,nv-25-17,nv-4-13,nv-2-23 | limbic|fear|reward|emotion|amygdala|mammillary | 考過多次
+|構造|功能|
+|杏仁核|恐懼|
+|VTA|獎賞，dopamine|
+|乳頭體|Papez，到視丘前核|
+1 有意識的知覺屬於皮質。
+x 網狀結構、韁核不是邊緣系統。
+m 杏仁怕，VTA 爽。

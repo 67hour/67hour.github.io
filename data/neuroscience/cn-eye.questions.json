@@ -1,0 +1,183 @@
+[
+ {
+  "id": "nv-2-13",
+  "source": "考古（105 年）",
+  "num": 13,
+  "stem": "Damage to the trochlear nerve would not permit the eyeball to rotate to the?",
+  "options": [
+   "superolateral side",
+   "inferolateral side",
+   "superomedial side",
+   "inferomedial side"
+  ],
+  "answer": 1,
+  "explain": "**外下方**。上斜肌單獨收縮時把眼睛往下往外帶。臨床測試則是先往內看再往下看。",
+  "tags": [],
+  "zh": "滑車神經受傷，眼球不能轉向？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-14",
+  "source": "考古（105 年）",
+  "num": 14,
+  "stem": "Neurons in the superior cervical ganglion do not innervate the?",
+  "options": [
+   "lacrimal gland",
+   "parotid gland",
+   "constrictor pupillae",
+   "pineal gland"
+  ],
+  "answer": 2,
+  "explain": "**縮瞳肌**是副交感（動眼神經）。頸上節管散瞳肌、上瞼板肌、汗腺。",
+  "tags": [],
+  "zh": "頸上神經節不支配什麼？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-20",
+  "source": "考古（105 年）",
+  "num": 20,
+  "stem": "The supratrochlear nerve is the terminal branch of the?",
+  "options": [
+   "nasociliary nerve",
+   "frontal nerve",
+   "supraorbital nerve",
+   "lacrimal nerve"
+  ],
+  "answer": 1,
+  "explain": "**額神經**（V1）。V1 三枝：淚、額、鼻睫。",
+  "tags": [],
+  "zh": "滑車上神經是誰的末枝？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-3-32",
+  "source": "考古（106 年第一次）",
+  "num": 32,
+  "stem": "Which of the following is the only one cranial nerve emerging from the dorsal surface of the midbrain？",
+  "options": [
+   "Trochlear nerve",
+   "Facial nerve",
+   "Accessory nerve",
+   "Vestibulocochlear nerve"
+  ],
+  "answer": 0,
+  "explain": "**滑車神經 IV**。它也是最細、顱內走最長的。",
+  "tags": [],
+  "zh": "唯一從腦幹背面出來的腦神經是？"
+ },
+ {
+  "id": "nv-5-30",
+  "source": "考古（110 年第一次）",
+  "num": 30,
+  "stem": "Which of the following structure does not receive the direct projection from the retina?",
+  "options": [
+   "Pretectal area",
+   "Suprachiasmatic nucleus",
+   "E-W nucleus",
+   "Lateral geniculate body"
+  ],
+  "answer": 2,
+  "explain": "**E–W 核**。光反射：視網膜 → 頂蓋前區 → 兩側 E–W 核 → 縮瞳。",
+  "tags": [],
+  "zh": "何者沒有直接收到視網膜的訊號？"
+ },
+ {
+  "id": "nv-5-39",
+  "source": "考古（110 年第一次）",
+  "num": 39,
+  "stem": "Which of the following structure does not locate in the olfactory epithelium?",
+  "options": [
+   "Mitral cells",
+   "Sustentacular cells",
+   "Basal cells",
+   "Olfactory receptor cells"
+  ],
+  "answer": 0,
+  "explain": "**Mitral cell** 在嗅球。",
+  "tags": [],
+  "zh": "何者不在嗅上皮？"
+ },
+ {
+  "id": "nv-14-10",
+  "source": "考古（109 年第二次）",
+  "num": 10,
+  "stem": "Which of the following nerve injury can lead to ptosis and pupil dilated?",
+  "options": [
+   "optic nerve",
+   "oculomotor nerve",
+   "facial nerve",
+   "glossopharyngeal nerve"
+  ],
+  "answer": 1,
+  "explain": "**動眼神經 III**：提上眼瞼和縮瞳都歸它。",
+  "tags": [],
+  "zh": "眼瞼下垂加瞳孔放大，哪條神經？"
+ },
+ {
+  "id": "h-ne1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人左眼下垂、瞳孔縮小、左臉不流汗，問題在哪裡？",
+  "options": [
+   "左動眼神經",
+   "左交感神經（Horner）",
+   "左顏面神經",
+   "左視神經"
+  ],
+  "answer": 1,
+  "explain": "**Horner 症候群**：交感斷了，上瞼板肌、散瞳肌、汗腺都沒力。動眼神經壞是瞳孔**放大**。",
+  "tags": []
+ },
+ {
+  "id": "h-ne2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "垂體腫瘤壓到視交叉中央，會看不到哪裡？",
+  "options": [
+   "左眼全部",
+   "兩眼的外側（顳側）視野",
+   "兩眼的右側視野",
+   "兩眼的內側視野"
+  ],
+  "answer": 1,
+  "explain": "交叉的是**鼻側**視網膜的纖維，它們看的是**顳側**視野，所以是雙顳側偏盲。",
+  "tags": []
+ },
+ {
+  "id": "h-ne3",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "照右眼時兩眼都不縮；照左眼時兩眼都縮。哪裡壞了？",
+  "options": [
+   "右視神經",
+   "右動眼神經",
+   "左動眼神經",
+   "左視神經"
+  ],
+  "answer": 0,
+  "explain": "傳入壞了：**右視神經**。訊號進不去，兩邊都不動；從左眼進去，兩邊的動眼神經都正常。",
+  "tags": []
+ },
+ {
+  "id": "h-ne4",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "眼睛轉不到外側，看遠方時兩個影子並排，哪條神經？",
+  "options": [
+   "III",
+   "IV",
+   "V1",
+   "VI"
+  ],
+  "answer": 3,
+  "explain": "**外旋神經 VI** 管外直肌。它走很長，腦壓高時最先被拉傷。",
+  "tags": []
+ }
+]

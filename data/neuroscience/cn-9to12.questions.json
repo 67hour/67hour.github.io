@@ -1,0 +1,213 @@
+[
+ {
+  "id": "nv-0-8",
+  "source": "考古（CNS 一）",
+  "num": 8,
+  "stem": "The following cranial nerves are posterior to the olive except?",
+  "options": [
+   "CN XII",
+   "CN XI",
+   "CN IX",
+   "CN X"
+  ],
+  "answer": 0,
+  "explain": "**XII** 在橄欖體前面（和錐體之間）。IX、X、XI 在後面。",
+  "tags": [],
+  "zh": "下列腦神經都在橄欖體後方，除了？"
+ },
+ {
+  "id": "nv-0-11",
+  "source": "考古（CNS 一）",
+  "num": 11,
+  "stem": "The cranial nerve responsible for controlling tongue movements is________ .",
+  "options": [
+   "Glossopharyngeal nerve",
+   "Vagus nerve",
+   "Facial nerve",
+   "Hypoglossal nerve"
+  ],
+  "answer": 3,
+  "explain": "**舌下神經 XII**。",
+  "tags": [],
+  "zh": "控制舌頭運動的神經是？"
+ },
+ {
+  "id": "nv-1-16",
+  "source": "考古（CNS 二）",
+  "num": 16,
+  "stem": "Which of the following cranial nerve emerges ventral to the olive?",
+  "options": [
+   "Glossopharyngeal nerve",
+   "Hypoglossal nerve",
+   "Accessory nerve",
+   "Vagus nerve"
+  ],
+  "answer": 1,
+  "explain": "**舌下神經**。",
+  "tags": [],
+  "zh": "哪條腦神經從橄欖體前面出來？"
+ },
+ {
+  "id": "nv-2-4",
+  "source": "考古（105 年）",
+  "num": 4,
+  "stem": "The sternocleidomastoid muscle is innervated by the ?",
+  "options": [
+   "Greater auricular nerve",
+   "Supraclavicular nerve",
+   "Ansa cervicalis",
+   "Accessory nerve"
+  ],
+  "answer": 3,
+  "explain": "**副神經 XI**，它也管斜方肌。",
+  "tags": [],
+  "zh": "胸鎖乳突肌由誰支配？"
+ },
+ {
+  "id": "nv-2-5",
+  "source": "考古（105 年）",
+  "num": 5,
+  "stem": "Which of the following structure is not innervated by the hypoglossal nerve ?",
+  "options": [
+   "Genioglossus muscle",
+   "Styloglossus muscle",
+   "Hyoglossus muscle",
+   "Palatoglossus muscle"
+  ],
+  "answer": 3,
+  "explain": "**顎舌肌**是迷走神經。",
+  "tags": [],
+  "zh": "哪個不是舌下神經支配？"
+ },
+ {
+  "id": "nv-2-18",
+  "source": "考古（105 年）",
+  "num": 18,
+  "stem": "Which of the following structure is responsible for opening the rima glottidis?",
+  "options": [
+   "cricothyroid muscle",
+   "transverse arytenoid muscle",
+   "vocalis muscle",
+   "posterior cricoarytenoid muscle"
+  ],
+  "answer": 3,
+  "explain": "**後環杓肌**，唯一的外展肌。",
+  "tags": [],
+  "zh": "誰打開聲門？"
+ },
+ {
+  "id": "nv-2-19",
+  "source": "考古（105 年）",
+  "num": 19,
+  "stem": "Which of the following nerve is more vulnerable to injury during thyroid surgery?",
+  "options": [
+   "superior laryngeal nerve",
+   "external laryngeal nerve",
+   "internal laryngeal nerve",
+   "recurrent laryngeal nerve"
+  ],
+  "answer": 3,
+  "explain": "**喉返神經**，跟著甲狀腺下動脈。傷了會沙啞。",
+  "tags": [],
+  "zh": "甲狀腺手術最容易傷到哪條神經？",
+  "rep": [
+   "神經解剖"
+  ]
+ },
+ {
+  "id": "nv-2-27",
+  "source": "考古（105 年）",
+  "num": 27,
+  "stem": "The tympanic plexus is derived from branches of the _______?",
+  "options": [
+   "vagus nerve",
+   "glossopharyngeal nerve",
+   "facial nerve",
+   "trigeminal nerve"
+  ],
+  "answer": 1,
+  "explain": "**舌咽神經**（鼓室神經），出來變岩小神經到耳神經節。",
+  "tags": [],
+  "zh": "鼓室神經叢來自誰？"
+ },
+ {
+  "id": "nv-2-30",
+  "source": "考古（105 年）",
+  "num": 30,
+  "stem": "Which of the following structure has the same functional component with the nucleus ambiguous?",
+  "options": [
+   "trigeminal motor nucleus",
+   "oculomotor nucleus",
+   "inferior salivary nucleus",
+   "dorsal motor nucleus of the vagus nerve"
+  ],
+  "answer": 0,
+  "explain": "**三叉神經運動核**，都是 SVE（咽弓的肌肉）。",
+  "tags": [],
+  "zh": "誰和疑核的功能成分相同？"
+ },
+ {
+  "id": "nv-4-36",
+  "source": "考古（109 年第一次）",
+  "num": 36,
+  "stem": "Which of the following cranial nerves emerges ventral to the olive？",
+  "options": [
+   "Hypoglossal nerves",
+   "Glossopharyngeal nerves",
+   "Accessory nerves",
+   "Vagus nerves"
+  ],
+  "answer": 0,
+  "explain": "**舌下神經**。",
+  "tags": [],
+  "zh": "誰從橄欖體腹側出來？"
+ },
+ {
+  "id": "nv-5-33",
+  "source": "考古（110 年第一次）",
+  "num": 33,
+  "stem": "Which type of nerve fibers could be found in the auriculotemporal nerve?",
+  "options": [
+   "Sympathetic post-ganglionic fibers",
+   "Parasympathetic pre-ganglionic fibers",
+   "Sympathetic pre-ganglionic fibers",
+   "Parasympathetic post-ganglionic fibers"
+  ],
+  "answer": 3,
+  "explain": "**副交感節後**：耳神經節出來，搭耳顳神經到腮腺。",
+  "tags": [],
+  "zh": "耳顳神經裡有哪種纖維？"
+ },
+ {
+  "id": "nv-8-3",
+  "source": "考古（神經解剖）",
+  "num": 3,
+  "stem": "Left vagus nerve passes around, where recurrent laryngeal nerve originates? [PNS]",
+  "options": [
+   "Bronchus",
+   "aortic arch",
+   "subclavian artery",
+   "pulmonary vein"
+  ],
+  "answer": 1,
+  "explain": "**主動脈弓**下方，繞過動脈韌帶。右邊繞鎖骨下動脈。",
+  "tags": [],
+  "zh": "左迷走神經在哪裡分出喉返神經？"
+ },
+ {
+  "id": "nv-25-15",
+  "source": "考古（109 年第三次）",
+  "num": 15,
+  "stem": "The sense of taste is served by cranial nerves?",
+  "options": [
+   "V, VII, IX",
+   "V, VII, X",
+   "VII, IX, X",
+   "III, V, VII"
+  ],
+  "answer": 2,
+  "explain": "**VII、IX、X**。",
+  "tags": [],
+  "zh": "味覺由哪些腦神經負責？"
+ }
+]

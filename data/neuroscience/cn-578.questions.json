@@ -1,0 +1,220 @@
+[
+ {
+  "id": "nv-1-15",
+  "source": "考古（CNS 二）",
+  "num": 15,
+  "stem": "Which of the following structure produces the facial colliculus?",
+  "options": [
+   "Facial nucleus",
+   "Abducens nucleus",
+   "Motor nucleus of the trigeminal nerve",
+   "Dorsal motor nucleus of the vagus nerve"
+  ],
+  "answer": 1,
+  "explain": "底下是**外旋神經核**，顏面神經繞過它。這裡壞了，VI 和 VII 一起出事。",
+  "tags": [],
+  "zh": "顏面丘由什麼造成？",
+  "rep": [
+   "神經解剖"
+  ]
+ },
+ {
+  "id": "nv-2-3",
+  "source": "考古（105 年）",
+  "num": 3,
+  "stem": "Which of the following structure does not contain the parasympathetic pre-ganglionic fibers ?",
+  "options": [
+   "Greater petrosal nerve",
+   "Lesser petrosal nerve",
+   "Deep petrosal nerve",
+   "Chorda tympani"
+  ],
+  "answer": 2,
+  "explain": "**岩深神經**是交感節後。岩大、岩小、鼓索才有副交感節前。",
+  "tags": [],
+  "zh": "何者沒有副交感節前纖維？"
+ },
+ {
+  "id": "nv-2-8",
+  "source": "考古（105 年）",
+  "num": 8,
+  "stem": "Which of the following structure does not contain the parasympathetic post-ganglionic neurons?",
+  "options": [
+   "Ciliary ganglion",
+   "Otic ganglion",
+   "Geniculate ganglion",
+   "Pterygopalatine ganglion"
+  ],
+  "answer": 2,
+  "explain": "**膝狀神經節**是感覺神經節（味覺）。四個副交感節：睫狀、翼顎、下頷下、耳。",
+  "tags": [],
+  "zh": "何者沒有副交感節後神經元？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-11",
+  "source": "考古（105 年）",
+  "num": 11,
+  "stem": "Which of the following structure does not innervate the skin of the external auditory meatus?",
+  "options": [
+   "Glossopharyngeal nerve",
+   "Facial nerve",
+   "Maxillary nerve",
+   "Vagus nerve"
+  ],
+  "answer": 2,
+  "explain": "**V2**。外耳道靠 V3、VII、IX、X。",
+  "tags": [],
+  "zh": "哪條不管外耳道皮膚？"
+ },
+ {
+  "id": "nv-2-21",
+  "source": "考古（105 年）",
+  "num": 21,
+  "stem": "Which of the following nerve is not derived from the mandibular nerve?",
+  "options": [
+   "inferior alveolar nerve",
+   "zygomatic nerve",
+   "buccal nerve",
+   "auriculotemporal nerve"
+  ],
+  "answer": 1,
+  "explain": "**顴神經**來自 V2。V3：頰、耳顳、舌、下齒槽。",
+  "tags": [],
+  "zh": "哪條不來自下頷神經？",
+  "rep": [
+   "106 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-25",
+  "source": "考古（105 年）",
+  "num": 25,
+  "stem": "The stylohyoid muscle is innervated by the?",
+  "options": [
+   "glossopharyngeal nerve",
+   "vagus nerve",
+   "facial nerve",
+   "cervical nerve"
+  ],
+  "answer": 2,
+  "explain": "**顏面神經**，第 2 咽弓。",
+  "tags": [],
+  "zh": "莖突舌骨肌由誰支配？",
+  "rep": [
+   "106 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-28",
+  "source": "考古（105 年）",
+  "num": 28,
+  "stem": "Which of the following structure does not contain the sensory neurons?",
+  "options": [
+   "submandibular ganglion",
+   "nodose ganglion",
+   "petrosal ganglion",
+   "jugular ganglion"
+  ],
+  "answer": 0,
+  "explain": "**下頷下神經節**是副交感。三叉、膝狀、上下神經節才是感覺。",
+  "tags": [],
+  "zh": "何者沒有感覺神經元？"
+ },
+ {
+  "id": "nv-2-29",
+  "source": "考古（105 年）",
+  "num": 29,
+  "stem": "The smallest muscle in the human body is innervated by the?",
+  "options": [
+   "trigeminal nerve",
+   "facial nerve",
+   "glossopharyngeal nerve",
+   "vagus nerve"
+  ],
+  "answer": 1,
+  "explain": "**顏面神經**（鐙骨肌）。壞了會覺得聲音很大。",
+  "tags": [],
+  "zh": "全身最小的肌肉由誰支配？"
+ },
+ {
+  "id": "nv-4-38",
+  "source": "考古（109 年第一次）",
+  "num": 38,
+  "stem": "Which of the following cranial nerves do not emerge from the junction of the pons and medulla？",
+  "options": [
+   "IV",
+   "VI",
+   "VII",
+   "VIII"
+  ],
+  "answer": 0,
+  "explain": "**IV** 在中腦背面。交界處是 VI、VII、VIII。",
+  "tags": [],
+  "zh": "哪條不從橋腦和延腦交界出來？"
+ },
+ {
+  "id": "nv-5-3",
+  "source": "考古（110 年第一次）",
+  "num": 3,
+  "stem": "Which of the following structure does not contain the parasympathetic pre-ganglionic fiber?",
+  "options": [
+   "Deep petrosal nerve",
+   "Chorda tympani",
+   "Lesser petrosal nerve",
+   "Greater petrosal nerve"
+  ],
+  "answer": 0,
+  "explain": "**岩深神經**，它是交感節後。",
+  "tags": [],
+  "zh": "何者沒有副交感節前纖維？"
+ },
+ {
+  "id": "nv-13-21",
+  "source": "考古（106 年第二次）",
+  "num": 21,
+  "stem": "Which of the following do not contain parasympathetic motor fibers?",
+  "options": [
+   "Vagus nerve",
+   "Trigeminal nerve",
+   "Oculomotor nerve",
+   "Glossopharyngeal nerve"
+  ],
+  "answer": 1,
+  "explain": "**三叉神經**。副交感在 III、VII、IX、X。三叉只是借路給別人搭。",
+  "tags": [],
+  "zh": "哪條沒有副交感運動纖維？"
+ },
+ {
+  "id": "h-nf1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人右半臉全癱，額頭也不能皺，病灶在哪裡？",
+  "options": [
+   "左大腦皮質",
+   "右大腦皮質",
+   "右顏面神經（周邊）",
+   "右三叉神經"
+  ],
+  "answer": 2,
+  "explain": "**額頭也癱是周邊型**。上臉由兩側皮質管，所以中風時額頭還能皺。",
+  "tags": []
+ },
+ {
+  "id": "h-nf2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "鼓索神經帶了什麼？",
+  "options": [
+   "舌後 1/3 味覺",
+   "舌前 2/3 味覺和到下頷下腺的副交感",
+   "舌頭的運動",
+   "咬肌的運動"
+  ],
+  "answer": 1,
+  "explain": "鼓索從顏面神經出來，搭 V3 的**舌神經**，帶舌前 2/3 **味覺**和**下頷下、舌下腺**的副交感。",
+  "tags": []
+ }
+]

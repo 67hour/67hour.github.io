@@ -962,55 +962,81 @@
    "chapters": [
     {
      "id": "neuro-intro",
-     "title": "神經系統介紹與胚胎發育"
+     "title": "神經系統介紹與胚胎發育",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "cn-eye",
-     "title": "嗅神經、眼球構造與眼球相關神經"
+     "title": "嗅神經、眼球構造與眼球相關神經",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "cn-578",
-     "title": "三叉神經下頷支、顏面神經、聽神經"
+     "title": "三叉神經下頷支、顏面神經、聽神經",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "cn-9to12",
-     "title": "舌咽、迷走、副神經與舌下神經"
+     "title": "舌咽、迷走、副神經與舌下神經",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "pns",
-     "title": "周邊神經系統與脊神經叢"
+     "title": "周邊神經系統與脊神經叢",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "memory",
-     "title": "意識、學習與記憶"
+     "title": "意識、學習與記憶",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "eye",
-     "title": "眼睛"
+     "title": "眼睛",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "ear",
-     "title": "耳朵"
+     "title": "耳朵",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "ans",
-     "title": "自主神經系統"
+     "title": "自主神經系統",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "motor",
-     "title": "運動控制"
+     "title": "運動控制",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "sensory",
-     "title": "感覺生理"
+     "title": "感覺生理",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "limbic",
-     "title": "下視丘與邊緣系統"
+     "title": "下視丘與邊緣系統",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "eeg",
-     "title": "腦電波實驗"
+     "title": "腦電波實驗",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "nat",
@@ -1019,7 +1045,8 @@
      "nat": true
     }
    ],
-   "term": "2-2"
+   "term": "2-2",
+   "know": true
   },
   {
    "id": "digestive",

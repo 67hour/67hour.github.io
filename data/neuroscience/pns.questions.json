@@ -1,0 +1,598 @@
+[
+ {
+  "id": "nv-0-12",
+  "source": "考古（CNS 一）",
+  "num": 12,
+  "stem": "Which structure provides motor innervations to the deep back muscles?",
+  "options": [
+   "Anterior ramus",
+   "Anterior root",
+   "Posterior ramus",
+   "Posterior root"
+  ],
+  "answer": 2,
+  "explain": "脊神經**後枝**。前枝管其他所有地方。",
+  "tags": [],
+  "zh": "背部深層肌由什麼支配？"
+ },
+ {
+  "id": "nv-5-38",
+  "source": "考古（110 年第一次）",
+  "num": 38,
+  "stem": "The dermatome covers the umbilical region is originated from the?",
+  "options": [
+   "T9",
+   "T11",
+   "T12",
+   "T10"
+  ],
+  "answer": 3,
+  "explain": "**T10**。乳頭 T4、鼠蹊 L1。",
+  "tags": [],
+  "zh": "肚臍的皮節是？"
+ },
+ {
+  "id": "nv-6-1",
+  "source": "考古（PNS 一）",
+  "num": 1,
+  "stem": "Damage to this nerve results in “wrist drop”, the inability to extend the hand at the wrist.",
+  "options": [
+   "Musculocutaneous nerve",
+   "Radial nerve",
+   "Axillary nerve",
+   "Median nerve"
+  ],
+  "answer": 1,
+  "explain": "**橈神經**。",
+  "tags": [],
+  "zh": "哪條神經受傷會垂腕？"
+ },
+ {
+  "id": "nv-6-2",
+  "source": "考古（PNS 一）",
+  "num": 2,
+  "stem": "The branch of the cervical plexus that innervates the infrahyoid muscles is____?",
+  "options": [
+   "Transverse cervical nerve",
+   "Supraclavicular nerve",
+   "Ansa cervicalis",
+   "Phrenic nerve"
+  ],
+  "answer": 2,
+  "explain": "**頸襻 ansa cervicalis**（C1–C3）。",
+  "tags": [],
+  "zh": "頸叢哪一枝管舌骨下肌？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-3",
+  "source": "考古（PNS 一）",
+  "num": 3,
+  "stem": "The nerve receives sensory information from the dorsum of the foot is____?",
+  "options": [
+   "Common fibular nerve",
+   "Saphenous nerve",
+   "Sural nerve",
+   "Tibial nerve"
+  ],
+  "answer": 0,
+  "explain": "**總腓神經**（主要是淺腓枝）。第一、二趾之間是深腓。",
+  "tags": [],
+  "zh": "腳背的感覺靠誰？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-4",
+  "source": "考古（PNS 一）",
+  "num": 4,
+  "stem": "Which of the following innervates the Hamstring muscles?",
+  "options": [
+   "Sciatic nerve",
+   "Femoral nerve",
+   "Obturator nerve",
+   "Inferior gluteal nerve"
+  ],
+  "answer": 0,
+  "explain": "**坐骨神經**（脛神經部分；股二頭短頭是總腓）。",
+  "tags": [],
+  "zh": "誰支配大腿後肌？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-5",
+  "source": "考古（PNS 一）",
+  "num": 5,
+  "stem": "Which of the following innervates muscles of perineum?",
+  "options": [
+   "Obturator nerve",
+   "Genitofemoral nerve",
+   "Inferior gluteal nerve",
+   "Pudendal nerve"
+  ],
+  "answer": 3,
+  "explain": "**陰部神經** S2–S4。",
+  "tags": [],
+  "zh": "誰支配會陰的肌肉？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-6",
+  "source": "考古（PNS 一）",
+  "num": 6,
+  "stem": "Which of the following innervates the most muscles of anterior abdominal wall?",
+  "options": [
+   "Cervical plexus",
+   "Intercostal nerves",
+   "Lumbar plexus",
+   "Brachial plexus"
+  ],
+  "answer": 1,
+  "explain": "**肋間神經**（T7–T11）加肋下神經。",
+  "tags": [],
+  "zh": "前腹壁肌肉主要由誰支配？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-8",
+  "source": "考古（PNS 一）",
+  "num": 8,
+  "stem": "Which of the following pairs about muscles and their innervation is correct?",
+  "options": [
+   "muscles of anterior arm－median nerve",
+   "infrahyoid muscle－hypoglossal nerve",
+   "triceps brachii－radial nerve",
+   "fibularis longus and brevis－deep fibular nerve"
+  ],
+  "answer": 2,
+  "explain": "**肱三頭肌—橈神經**。上臂前是肌皮，腓骨長短肌是淺腓。",
+  "tags": [],
+  "zh": "肌肉和神經的配對，何者正確？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-9",
+  "source": "考古（PNS 一）",
+  "num": 9,
+  "stem": "Which is not a branch of brachial plexus?",
+  "options": [
+   "long thoracic nerve",
+   "suprascapular nerve",
+   "lateral pectoral nerve",
+   "phrenic nerve"
+  ],
+  "answer": 3,
+  "explain": "**膈神經**來自頸叢 C3–C5。",
+  "tags": [],
+  "zh": "何者不是臂叢的分枝？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-10",
+  "source": "考古（PNS 一）",
+  "num": 10,
+  "stem": "Which muscle receives its nerve supply from deep fibular nerve?",
+  "options": [
+   "hamstring muscles",
+   "fibularis longus and brevis",
+   "tibialis anterior",
+   "tibialis posterior"
+  ],
+  "answer": 2,
+  "explain": "**脛前肌**，背屈。",
+  "tags": [],
+  "zh": "哪條肌肉由深腓神經支配？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-11",
+  "source": "考古（PNS 一）",
+  "num": 11,
+  "stem": "Posterior interosseous nerve is the extension of ________ nerve?",
+  "options": [
+   "Musculocutaneous",
+   "median",
+   "ulnar",
+   "radial"
+  ],
+  "answer": 3,
+  "explain": "**橈神經**深枝。傷了手指伸不直，但感覺正常。",
+  "tags": [],
+  "zh": "後骨間神經是誰的延續？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-13",
+  "source": "考古（PNS 一）",
+  "num": 13,
+  "stem": "Which nerve passes through both greater and lesser sciatic foramina?",
+  "options": [
+   "Sciatic",
+   "superior gluteal",
+   "posterior femoral cutaneous",
+   "pudendal"
+  ],
+  "answer": 3,
+  "explain": "**陰部神經**，繞過坐骨棘。",
+  "tags": [],
+  "zh": "誰從大坐骨孔出來，又從小坐骨孔進去？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-6-14",
+  "source": "考古（PNS 一）",
+  "num": 14,
+  "stem": "A nerve plexus is a network of interweaving ________ of spinal nerve.",
+  "options": [
+   "dorsal root",
+   "dorsal rami",
+   "ventral root",
+   "ventral rami"
+  ],
+  "answer": 3,
+  "explain": "**前枝**。T2–T11 不成叢。",
+  "tags": [],
+  "zh": "神經叢由脊神經的什麼交織成？",
+  "rep": [
+   "PNS 四"
+  ]
+ },
+ {
+  "id": "nv-6-15",
+  "source": "考古（PNS 一）",
+  "num": 15,
+  "stem": "The supraclavicular nerve of____innervates the skin on superior part of chest and shoulder.",
+  "options": [
+   "cervical plexus",
+   "thoracic plexus",
+   "lumbar plexus",
+   "sacral plexus"
+  ],
+  "answer": 0,
+  "explain": "**頸叢** C3–C4。",
+  "tags": [],
+  "zh": "鎖骨上神經屬於哪個叢？",
+  "rep": [
+   "PNS 四"
+  ]
+ },
+ {
+  "id": "nv-6-16",
+  "source": "考古（PNS 一）",
+  "num": 16,
+  "stem": ". ____innervates the thenar muscles to move thumb.",
+  "options": [
+   "axillary nerve",
+   "musculocutaneous nerve",
+   "ulnar nerve",
+   "median nerve"
+  ],
+  "answer": 3,
+  "explain": "**正中神經**返枝。",
+  "tags": [],
+  "zh": "誰支配拇指球肌肉？",
+  "rep": [
+   "PNS 四"
+  ]
+ },
+ {
+  "id": "nv-6-17",
+  "source": "考古（PNS 一）",
+  "num": 17,
+  "stem": "____innervates the skin of the medial side of leg.",
+  "options": [
+   "femoral nerve",
+   "saphenous nerve",
+   "sciatic nerve",
+   "obturator nerve"
+  ],
+  "answer": 1,
+  "explain": "**隱神經**，股神經的末枝，全身最長的皮神經。",
+  "tags": [],
+  "zh": "小腿內側皮膚靠誰？",
+  "rep": [
+   "PNS 四"
+  ]
+ },
+ {
+  "id": "nv-6-18",
+  "source": "考古（PNS 一）",
+  "num": 18,
+  "stem": "Anterior rami of____spinal nerves innervate not only the intercostal spaces, but also the abdominal muscles and their overlying skin.",
+  "options": [
+   "C5～T1",
+   "T2～T6",
+   "T7～T12",
+   "L1～L4"
+  ],
+  "answer": 2,
+  "explain": "**T7–T12**。",
+  "tags": [],
+  "zh": "哪些脊神經前枝同時管肋間、腹肌和腹部皮膚？",
+  "rep": [
+   "PNS 四"
+  ]
+ },
+ {
+  "id": "nv-6-19",
+  "source": "考古（PNS 一）",
+  "num": 19,
+  "stem": "The____nerve pierces the coracobrachialis and supplies the anterior arm muscles.",
+  "options": [
+   "axillary nerve",
+   "radial nerve",
+   "ulnar nerve",
+   "musculocutaneous nerve"
+  ],
+  "answer": 3,
+  "explain": "**肌皮神經**，末端變前臂外側皮神經。",
+  "tags": [],
+  "zh": "誰穿過喙肱肌，支配上臂前側？"
+ },
+ {
+  "id": "nv-7-5",
+  "source": "考古（PNS 二）",
+  "num": 5,
+  "stem": "Which of the following intervertebral foramen is traveled by C7 spinal nerve?",
+  "options": [
+   "Above C7 vertebra",
+   "Above T1 vertebra",
+   "Below C7",
+   "Between C7 and T1"
+  ],
+  "answer": 0,
+  "explain": "**C7 椎骨上面**。C8 從 C7 下面出，之後都在同號椎骨下面。",
+  "tags": [],
+  "zh": "C7 脊神經從哪裡出來？"
+ },
+ {
+  "id": "nv-7-8",
+  "source": "考古（PNS 二）",
+  "num": 8,
+  "stem": "Which statement is true about intercostal nerves?",
+  "options": [
+   "They are formed from the posterior rami of spinal nerves.",
+   "They form a thoracic plexus of nerves.",
+   "They innervate the deep back muscle of the thoracic region.",
+   "They originate from the thoracic part of the spinal cord."
+  ],
+  "answer": 3,
+  "explain": "從**胸段脊髓**出來，是前枝，不形成神經叢。",
+  "tags": [],
+  "zh": "關於肋間神經，何者正確？"
+ },
+ {
+  "id": "nv-7-11",
+  "source": "考古（PNS 二）",
+  "num": 11,
+  "stem": "Which of following innervates adductors of thighs?",
+  "options": [
+   "Sciatic nerve",
+   "Femoral nerve",
+   "Obturator nerve",
+   "Saphenous nerve"
+  ],
+  "answer": 2,
+  "explain": "**閉孔神經** L2–L4。",
+  "tags": [],
+  "zh": "誰支配大腿內收肌？"
+ },
+ {
+  "id": "nv-7-13",
+  "source": "考古（PNS 二）",
+  "num": 13,
+  "stem": "Which of the following nerve-plexus associations is incorrect?",
+  "options": [
+   "Obturator-sacral",
+   "Phrenic-cervical",
+   "Axillary-brachial",
+   "Femoral-lumbar"
+  ],
+  "answer": 0,
+  "explain": "**閉孔神經屬於腰叢**，不是薦叢。",
+  "tags": [],
+  "zh": "神經和神經叢的配對，何者錯誤？",
+  "rep": [
+   "PNS 四"
+  ]
+ },
+ {
+  "id": "nv-9-19",
+  "source": "考古（PNS 三）",
+  "num": 19,
+  "stem": "Which of the following contains only motor fibers?",
+  "options": [
+   "Dorsal root",
+   "Dorsal ramus",
+   "Ventral root",
+   "Ventral ramus"
+  ],
+  "answer": 2,
+  "explain": "**腹根**。背根只有感覺，兩者合起來就混合。",
+  "tags": [],
+  "zh": "何者只有運動纖維？"
+ },
+ {
+  "id": "nv-13-23",
+  "source": "考古（106 年第二次）",
+  "num": 23,
+  "stem": "Which of the following serve the muscles and skin of the limbs?",
+  "options": [
+   "dorsal root",
+   "ventral root",
+   "ventral rami",
+   "dorsal rami",
+   "rami communicantes"
+  ],
+  "answer": 2,
+  "explain": "**前枝**。",
+  "tags": [],
+  "zh": "誰支配四肢的肌肉和皮膚？"
+ },
+ {
+  "id": "nv-13-25",
+  "source": "考古（106 年第二次）",
+  "num": 25,
+  "stem": "Which of the following is NOT true regarding the sciatic nerve?",
+  "options": [
+   "It arises from the lumbar plexus",
+   "It splits at the level of knee into tibial and common peroneal nerves",
+   "It is the largest nerve in the body",
+   "Innervates the hamstring muscles"
+  ],
+  "answer": 0,
+  "explain": "來自**薦叢 L4–S3**，不是腰叢。",
+  "tags": [],
+  "zh": "關於坐骨神經，何者不正確？"
+ },
+ {
+  "id": "nv-13-26",
+  "source": "考古（106 年第二次）",
+  "num": 26,
+  "stem": "Intercostals muscles and overlying skin are innervated by",
+  "options": [
+   "ventral rami of thoracic spinal nerves",
+   "dorsal rami of thoracic spinal nerves",
+   "autonomic plexus",
+   "cervical plexus",
+   "brachial plexus"
+  ],
+  "answer": 0,
+  "explain": "胸神經**前枝**，就是肋間神經。",
+  "tags": [],
+  "zh": "肋間肌和上面的皮膚由誰支配？"
+ },
+ {
+  "id": "nv-13-32",
+  "source": "考古（106 年第二次）",
+  "num": 32,
+  "stem": "Which of the following nerve DO pass through carpal tunnel in the wrist to reach hand?",
+  "options": [
+   "axillary nerve",
+   "radial nerve",
+   "median nerve",
+   "musculocutaneous nerve"
+  ],
+  "answer": 2,
+  "explain": "**正中神經**。",
+  "tags": [],
+  "zh": "哪條神經穿過腕隧道？"
+ },
+ {
+  "id": "nv-13-33",
+  "source": "考古（106 年第二次）",
+  "num": 33,
+  "stem": "Which of the following nerve receives sensory information from the skin between the first and second toes on the dorsum of the foot?",
+  "options": [
+   "sciatic nerve",
+   "tibial nerve",
+   "sural nerve",
+   "deep fibular nerve",
+   "superficial fibular nerve"
+  ],
+  "answer": 3,
+  "explain": "**深腓神經**，只有這一小塊。",
+  "tags": [],
+  "zh": "第一、二趾間的皮膚靠誰？"
+ },
+ {
+  "id": "nv-13-35",
+  "source": "考古（106 年第二次）",
+  "num": 35,
+  "stem": "Which of the following nerve paralysis results in the inability to dorsiflexion of foot?",
+  "options": [
+   "obturator nerve",
+   "tibial nerve",
+   "superficial fibular nerve",
+   "deep fibular nerve",
+   "femoral nerve"
+  ],
+  "answer": 3,
+  "explain": "**深腓神經**，垂足。",
+  "tags": [],
+  "zh": "哪條神經麻痺會不能背屈？"
+ },
+ {
+  "id": "nv-14-6",
+  "source": "考古（109 年第二次）",
+  "num": 6,
+  "stem": "Sensory nerve within spinal nerve serve specific, constant segment of the skin called?",
+  "options": [
+   "選項遺失",
+   "Neurulation",
+   "Dermatome",
+   "Myotome"
+  ],
+  "answer": 2,
+  "explain": "**皮節 dermatome**。",
+  "tags": [],
+  "zh": "脊神經感覺在皮膚的固定範圍叫？"
+ },
+ {
+  "id": "nv-14-7",
+  "source": "考古（109 年第二次）",
+  "num": 7,
+  "stem": "Which of the following nerve innervates the extensor of forearm?",
+  "options": [
+   "Axillary",
+   "Radial",
+   "musculocutaneous",
+   "median"
+  ],
+  "answer": 1,
+  "explain": "**橈神經**。",
+  "tags": [],
+  "zh": "誰支配前臂的伸肌？"
+ },
+ {
+  "id": "nv-14-11",
+  "source": "考古（109 年第二次）",
+  "num": 11,
+  "stem": "The pinching motion（with opposed thumb and forefinger）is highly dependent upon impulses transmitted by the ____.",
+  "options": [
+   "musculocutaneous nerve",
+   "axillary nerve",
+   "ulnar nerve",
+   "median nerve"
+  ],
+  "answer": 3,
+  "explain": "**正中神經**。",
+  "tags": [],
+  "zh": "拇指和食指捏東西靠誰？"
+ },
+ {
+  "id": "nv-14-12",
+  "source": "考古（109 年第二次）",
+  "num": 12,
+  "stem": "Which is the FALSE regarding about sciatic nerve?",
+  "options": [
+   "Sciatic nerve is a single nerve",
+   "Sciatic nerve innervates the whole lower limb except for the anteriomedial thigh",
+   "Sciatic nerve is the longest and thickest nerve in body",
+   "Sciatic nerve is a branch of sacral plexus"
+  ],
+  "answer": 0,
+  "explain": "它是**兩條**包在一起：脛神經和總腓神經。",
+  "tags": [],
+  "zh": "關於坐骨神經，何者錯誤？"
+ }
+]

@@ -1,0 +1,109 @@
+[
+ {
+  "id": "nv-12-21",
+  "source": "考古（神經生理二）",
+  "num": 21,
+  "stem": "Which of the following description is true about sleep?",
+  "options": [
+   "Muscle relaxation is observed during REM sleep",
+   "The alpha waves result from spontaneous feedback oscillation in this diffuse thalamocortical system.",
+   "Transaction of the fiber tracts from the thalamus to the cerebral cortex will block delta waves in the cortex.",
+   "Sleep spindle and K-complex can be detected during REM sleep.",
+   "The delta wave can be recorded in infant and depression"
+  ],
+  "answer": 2,
+  "explain": "切斷**視丘到皮質**的纖維，α 波就消失，所以 α 波靠視丘皮質迴路。",
+  "tags": [],
+  "zh": "關於睡眠，何者正確？"
+ },
+ {
+  "id": "h-eg1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "清醒、閉眼、放鬆時，枕葉最明顯的是哪種腦波？",
+  "options": [
+   "α",
+   "β",
+   "θ",
+   "δ"
+  ],
+  "answer": 0,
+  "explain": "**α 波（8–13 Hz）**。一睜眼或開始心算就消失，換成 β。",
+  "tags": []
+ },
+ {
+  "id": "h-eg2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "EEG 記錄到的主要是什麼？",
+  "options": [
+   "單一神經元的動作電位",
+   "很多錐狀細胞突觸後電位的總和",
+   "膠細胞的電流",
+   "肌肉的動作電位"
+  ],
+  "answer": 1,
+  "explain": "頭皮離得遠，只有**一大群細胞的 EPSP、IPSP 同時加起來**才看得到。",
+  "tags": []
+ },
+ {
+  "id": "h-eg3",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "為什麼過度換氣可以誘發癲癇波？",
+  "options": [
+   "血氧升高",
+   "CO₂ 下降，腦血管收縮、呼吸性鹼中毒",
+   "體溫升高",
+   "血糖上升"
+  ],
+  "answer": 1,
+  "explain": "**CO₂ 掉 → 鹼中毒、腦血管收縮**，神經元變得容易同步放電。",
+  "tags": []
+ },
+ {
+  "id": "h-eg4",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "從閉眼休息改成閉眼心算，α 波會怎樣？",
+  "options": [
+   "變強",
+   "減弱",
+   "不變",
+   "變成 δ 波"
+  ],
+  "answer": 1,
+  "explain": "各腦區開始各做各的，不再同步，**α 減弱、β 增加**。",
+  "tags": []
+ },
+ {
+  "id": "h-eg5",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "睡眠紡錘波和 K 複合波出現在哪一期？",
+  "options": [
+   "N1",
+   "N2",
+   "N3",
+   "REM"
+  ],
+  "answer": 1,
+  "explain": "**N2**。N1 是 θ，N3 是 δ，REM 像清醒的低幅快波。",
+  "tags": []
+ },
+ {
+  "id": "h-eg6",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "細胞愈同步，腦波會怎樣？",
+  "options": [
+   "振幅大、頻率低",
+   "振幅小、頻率高",
+   "變平",
+   "沒有影響"
+  ],
+  "answer": 0,
+  "explain": "**一起放電 → 疊得高、變慢**，像 δ 波。各做各的就互相抵銷，又小又快。",
+  "tags": []
+ }
+]

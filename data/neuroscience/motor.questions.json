@@ -1,0 +1,800 @@
+[
+ {
+  "id": "nv-0-9",
+  "source": "考古（CNS 一）",
+  "num": 9,
+  "stem": "Which of the following is the only source of the climbing fibers in the cerebellum?",
+  "options": [
+   "red nucleus",
+   "vestibular nuclei",
+   "inferior olivary nucleus",
+   "deep cerebellar nuclei"
+  ],
+  "answer": 2,
+  "explain": "**下橄欖核**。其他進小腦的都是 mossy fiber。",
+  "tags": [],
+  "zh": "小腦 climbing fiber 的唯一來源是？"
+ },
+ {
+  "id": "nv-0-10",
+  "source": "考古（CNS 一）",
+  "num": 10,
+  "stem": "Which of the following is the main efferent system of the cerebellum?",
+  "options": [
+   "superior cerebellar peduncle",
+   "middle cerebellar peduncle",
+   "inferior cerebellar peduncle",
+   "none of them"
+  ],
+  "answer": 0,
+  "explain": "**上小腦腳**。中腳只進，下腳大多是進。",
+  "tags": [],
+  "zh": "小腦主要的輸出路是？"
+ },
+ {
+  "id": "nv-1-8",
+  "source": "考古（CNS 二）",
+  "num": 8,
+  "stem": "Which of the following structure is the axon of granular cell in the cerebellum?",
+  "options": [
+   "Mossy fiber",
+   "Parallel fiber",
+   "Climbing fiber",
+   "Arbor vitae"
+  ],
+  "answer": 1,
+  "explain": "**平行纖維**，接 Purkinje 的樹突。",
+  "tags": [],
+  "zh": "小腦顆粒細胞的軸突叫什麼？"
+ },
+ {
+  "id": "nv-1-9",
+  "source": "考古（CNS 二）",
+  "num": 9,
+  "stem": "Which of the following deep cerebellar nucleus is located at the lateral hemisphere of the cerebellum?",
+  "options": [
+   "Fastigial nucleus",
+   "Emboliform nucleus",
+   "Globose nucleus",
+   "Dentate nucleus"
+  ],
+  "answer": 3,
+  "explain": "**齒狀核**。由外到內：Don't Eat Greasy Food（齒狀、栓狀、球狀、頂）。",
+  "tags": [],
+  "zh": "最外側的小腦深部核是？"
+ },
+ {
+  "id": "nv-1-10",
+  "source": "考古（CNS 二）",
+  "num": 10,
+  "stem": "Which of the following structure contains only afferents into the cerebellum?",
+  "options": [
+   "Superior cerebellar peduncle",
+   "Middle cerebellar peduncle",
+   "Inferior cerebellar peduncle",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "**中小腦腳**，從橋腦來。",
+  "tags": [],
+  "zh": "哪個構造只有進小腦的纖維？"
+ },
+ {
+  "id": "nv-1-11",
+  "source": "考古（CNS 二）",
+  "num": 11,
+  "stem": "Which of the following structure relays cerebellar signals to the brainstem, spinal cord etc?",
+  "options": [
+   "Deep cerebellar nuclei",
+   "Pontine nucleus",
+   "Red nucleus",
+   "Inferior olivary nucleus"
+  ],
+  "answer": 0,
+  "explain": "**小腦深部核**。Purkinje 只管抑制它們。",
+  "tags": [],
+  "zh": "誰把小腦的訊號送出去？"
+ },
+ {
+  "id": "nv-1-18",
+  "source": "考古（CNS 二）",
+  "num": 18,
+  "stem": "Which of the following tract does not belong to the extra pyramidal pathway?",
+  "options": [
+   "Lateral corticospinal tract",
+   "Reticulospinal tract",
+   "Tectospinal tract",
+   "Vestibulospinal tract"
+  ],
+  "answer": 0,
+  "explain": "**外側皮質脊髓徑**就是錐體徑。紅核、網狀、前庭、頂蓋脊髓徑才是外徑。",
+  "tags": [],
+  "zh": "哪條不屬於錐體外徑？",
+  "rep": [
+   "109 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-1",
+  "source": "考古（105 年）",
+  "num": 1,
+  "stem": "Which of the following structure does not participate in the direct pathway within the basal ganglia is the role of calcium in muscle contractions ?",
+  "options": [
+   "External segment of the globus pallidus",
+   "Nucleus accumbens",
+   "Putamen",
+   "Substantia nigra pars reticulate"
+  ],
+  "answer": 0,
+  "explain": "**蒼白球外節（GPe）**在間接路徑。直接：皮質 → 紋狀體 → GPi → 視丘。",
+  "tags": [],
+  "zh": "哪個構造不參與基底核的直接路徑？"
+ },
+ {
+  "id": "nv-2-2",
+  "source": "考古（105 年）",
+  "num": 2,
+  "stem": "The only excitatory neuron of the cerebellar cortex is ?",
+  "options": [
+   "Golgi cell",
+   "Granular cell",
+   "Basket cell",
+   "Purkinje cell"
+  ],
+  "answer": 1,
+  "explain": "**顆粒細胞**（glutamate）。其他都用 GABA。",
+  "tags": [],
+  "zh": "小腦皮質唯一的興奮性神經元是？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-6",
+  "source": "考古（105 年）",
+  "num": 6,
+  "stem": "The lenticular nucleus is composed of ?",
+  "options": [
+   "Putamen and globus pallidus",
+   "Putamen and caudate nucleus",
+   "External segment and internal segment of globus pallidus",
+   "Caudate nucleus and globus pallidus"
+  ],
+  "answer": 0,
+  "explain": "**殼核＋蒼白球**。尾狀核＋殼核叫紋狀體。",
+  "tags": [],
+  "zh": "豆狀核由什麼組成？"
+ },
+ {
+  "id": "nv-2-16",
+  "source": "考古（105 年）",
+  "num": 16,
+  "stem": "The major neurotransmitter secreted by the neurons of the substantia nigra pars compacta is?",
+  "options": [
+   "acetylcholine",
+   "dopamine",
+   "serotonin",
+   "norepinephrine"
+  ],
+  "answer": 1,
+  "explain": "**Dopamine**。少了就是巴金森氏症。",
+  "tags": [],
+  "zh": "黑質緻密部分泌什麼？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-22",
+  "source": "考古（105 年）",
+  "num": 22,
+  "stem": "The efferent fibers projecting to the ventral lateral nucleus of the thalamus are originated from?",
+  "options": [
+   "globose nucleus",
+   "emboliform nucleus",
+   "dentate nucleus",
+   "fastigial nucleus"
+  ],
+  "answer": 2,
+  "explain": "**齒狀核**（小腦）。VL／VA 負責運動，把小腦和基底核的意見交給皮質。",
+  "tags": [],
+  "zh": "送到視丘腹外側核（VL）的纖維來自？",
+  "rep": [
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-24",
+  "source": "考古（105 年）",
+  "num": 24,
+  "stem": "The major neurotransmitter secreted by the neurons of the striatum is?",
+  "options": [
+   "glutamate",
+   "dopamine",
+   "acetylcholine",
+   "GABA"
+  ],
+  "answer": 3,
+  "explain": "**GABA**，所以基底核的輸出多是抑制。",
+  "tags": [],
+  "zh": "紋狀體神經元主要分泌什麼？",
+  "rep": [
+   "106 年第一次",
+   "110 年第一次"
+  ]
+ },
+ {
+  "id": "nv-2-26",
+  "source": "考古（105 年）",
+  "num": 26,
+  "stem": "Which of the following structure does not make synapse with the parallel fibers?",
+  "options": [
+   "golgi cell",
+   "basket cell",
+   "stellate cell",
+   "granular cell"
+  ],
+  "answer": 3,
+  "explain": "**顆粒細胞**自己就是平行纖維的主人。",
+  "tags": [],
+  "zh": "誰不和平行纖維形成突觸？"
+ },
+ {
+  "id": "nv-3-10",
+  "source": "考古（106 年第一次）",
+  "num": 10,
+  "stem": "The corpus striatum includes all of the following structures except:",
+  "options": [
+   "Lentiform nucleus",
+   "Putamen",
+   "Caudate nucleus",
+   "Claustrum"
+  ],
+  "answer": 3,
+  "explain": "**屏狀核 claustrum**。紋狀體：尾狀、殼、蒼白球。",
+  "tags": [],
+  "zh": "何者不屬於紋狀體？",
+  "rep": [
+   "109 年第一次"
+  ]
+ },
+ {
+  "id": "nv-3-15",
+  "source": "考古（106 年第一次）",
+  "num": 15,
+  "stem": "The followings are parts of the cerebral nuclei except________.",
+  "options": [
+   "Lentiform nucleus",
+   "Claustrum",
+   "Thalamus",
+   "Amygdala"
+  ],
+  "answer": 2,
+  "explain": "**視丘**屬於間腦。",
+  "tags": [],
+  "zh": "何者不是大腦核（基底核）？"
+ },
+ {
+  "id": "nv-3-16",
+  "source": "考古（106 年第一次）",
+  "num": 16,
+  "stem": "The followings are involved in the direct pathway of voluntary motor control except________.",
+  "options": [
+   "Substantia nigra",
+   "Striatum",
+   "Globus pallidus",
+   "Subthalamic nucleus"
+  ],
+  "answer": 3,
+  "explain": "**視丘下核**在間接路徑。它壞了 → 對側 hemiballismus。",
+  "tags": [],
+  "zh": "何者不參與直接路徑？"
+ },
+ {
+  "id": "nv-3-33",
+  "source": "考古（106 年第一次）",
+  "num": 33,
+  "stem": "Which of the following structure generates an error-correcting signal to cerebrum during the movement？",
+  "options": [
+   "Basal ganglia",
+   "Cerebellum",
+   "Motor association area",
+   "Reticular formation"
+  ],
+  "answer": 1,
+  "explain": "**小腦**，像比較器：想做的和正在做的差多少。",
+  "tags": [],
+  "zh": "誰在動作中送出修正訊號？",
+  "rep": [
+   "109 年第一次"
+  ]
+ },
+ {
+  "id": "nv-3-34",
+  "source": "考古（106 年第一次）",
+  "num": 34,
+  "stem": "In terms of corresponding structures of the cerebellum to cerebrum, which of the following pair is incorrect？",
+  "options": [
+   "Cerebellar peduncle－cerebral peduncle",
+   "Deep cerebellar nuclei－basal nuclei",
+   "Arbor vitae－corpus callosum",
+   "Folium－gyrus"
+  ],
+  "answer": 2,
+  "explain": "小腦的 arbor vitae 是**白質**，不是對應胼胝體；連接兩半球的是蚓部附近的纖維。",
+  "tags": [],
+  "zh": "小腦和大腦的對應，何者錯誤？"
+ },
+ {
+  "id": "nv-3-35",
+  "source": "考古（106 年第一次）",
+  "num": 35,
+  "stem": "Which of the following transmits the signals to the cerebellum via climbing fibers？",
+  "options": [
+   "Pontine nucleus",
+   "Spinal cord",
+   "Inferior olive",
+   "Vestibular nuclei"
+  ],
+  "answer": 2,
+  "explain": "**下橄欖核**。",
+  "tags": [],
+  "zh": "誰經由 climbing fiber 把訊號送進小腦？"
+ },
+ {
+  "id": "nv-3-37",
+  "source": "考古（106 年第一次）",
+  "num": 37,
+  "stem": "The upper motor neurons of indirect motor pathway (extrapyramidal system) are located at ________？",
+  "options": [
+   "Primary motor cortex",
+   "Medial hemisphere of the cerebellum",
+   "Brainstem",
+   "Basal ganglia"
+  ],
+  "answer": 2,
+  "explain": "**腦幹**：紅核、前庭核、網狀結構、上丘。",
+  "tags": [],
+  "zh": "錐體外徑的上運動神經元在哪裡？"
+ },
+ {
+  "id": "nv-3-40",
+  "source": "考古（106 年第一次）",
+  "num": 40,
+  "stem": "All the following motor pathways regulate the gross movement except？",
+  "options": [
+   "Rubrospinal tract",
+   "Vestibulospinal tract",
+   "Reticulospinal tract",
+   "Tectospinal tract"
+  ],
+  "answer": 0,
+  "explain": "**紅核脊髓徑**在外側，管遠端、屈肌。內側那群才管軀幹和姿勢。",
+  "tags": [],
+  "zh": "哪條不管粗大動作？"
+ },
+ {
+  "id": "nv-4-10",
+  "source": "考古（109 年第一次）",
+  "num": 10,
+  "stem": "Which of the following structure allows us to perform a skilled tasks without fully recognizing what you are doing？",
+  "options": [
+   "putamen",
+   "caudate nucleus",
+   "globes pallidus",
+   "claustrum"
+  ],
+  "answer": 0,
+  "explain": "**殼核 putamen**，習慣動作的倉庫。",
+  "tags": [],
+  "zh": "讓你不用想就能做熟練動作的是？"
+ },
+ {
+  "id": "nv-4-15",
+  "source": "考古（109 年第一次）",
+  "num": 15,
+  "stem": "Which of the following tracts controls precise movement of the distal portions of the lower limbs？",
+  "options": [
+   "Lateral corticospinal tract",
+   "Reticulospinal tract",
+   "Tectospinal tract",
+   "Vestibulospinal tract"
+  ],
+  "answer": 0,
+  "explain": "**外側皮質脊髓徑**，管手指。",
+  "tags": [],
+  "zh": "誰控制遠端精細動作？"
+ },
+ {
+  "id": "nv-7-4",
+  "source": "考古（PNS 二）",
+  "num": 4,
+  "stem": "Which of the following cell column in the spinal cord controls muscles of proximal end of the limb?",
+  "options": [
+   "Lateral motor nuclei",
+   "Medial motor nuclei",
+   "Intermediolateral nucleus",
+   "Intermediomedial nucleus"
+  ],
+  "answer": 1,
+  "explain": "**內側運動核**。內管軀幹，外管四肢遠端。",
+  "tags": [],
+  "zh": "脊髓哪個細胞柱管近端肌肉？",
+  "rep": [
+   "PNS 三"
+  ]
+ },
+ {
+  "id": "nv-17-12",
+  "source": "考古（ANS 三）",
+  "num": 12,
+  "stem": "Which of the following is an effector of somatic motor neurons?",
+  "options": [
+   "Smooth muscles of blood vessel",
+   "Sweat gland",
+   "Biceps brachii",
+   "Adrenal gland"
+  ],
+  "answer": 2,
+  "explain": "**肱二頭肌**，骨骼肌。",
+  "tags": [],
+  "zh": "何者是體運動神經元的作用器？"
+ },
+ {
+  "id": "nv-20-7",
+  "source": "考古（第三次生理）",
+  "num": 7,
+  "stem": "Which of the following pathways works to enhance the antigravity reflex of the spinal cord by facilitating flexors of the lower limbs?",
+  "options": [
+   "Tectospinal tract",
+   "Pontine reticulospinal tract",
+   "Medullary reticulospinal tract",
+   "Rubrospinal tract",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "**延腦網狀脊髓徑**。橋腦網狀脊髓徑幫伸肌、抗重力。",
+  "tags": [],
+  "zh": "哪條徑幫助下肢屈肌？"
+ },
+ {
+  "id": "nv-20-9",
+  "source": "考古（第三次生理）",
+  "num": 9,
+  "stem": "Lambert-Eaton myasthenic syndrome results from:",
+  "options": [
+   "Reduced production of postsynaptic nicotinic cholinergic receptors",
+   "Binding of antibodies to the presynaptic voltage gated Na+ ion channels leading to the reduction of aaaathe amount of acetylcholine released",
+   "Binding of antibodies to the presynaptic voltage gated Ca2+ ion channels leading to the reduction aaaaof the amount of acetylcholine released",
+   "Binding of antibodies to the presynaptic voltage gated Ca2+ ion channels leading to the reduction aaaaof postsynaptic membrane potential and the reduced response"
+  ],
+  "answer": 2,
+  "explain": "抗體打**突觸前的電壓門控鈣通道**，愈用反而愈有力。重症肌無力相反。",
+  "tags": [],
+  "zh": "Lambert–Eaton 症候群的原因是？"
+ },
+ {
+  "id": "nv-20-11",
+  "source": "考古（第三次生理）",
+  "num": 11,
+  "stem": "One of your classmates is an amateur piano player. He was hit on the head during a football game. He suffered from retrograde amnesia and anterograde amnesia. However, he still knows how to play the piano well. Which of his brain is most likely to be responsible for his memory of piano repertoire?",
+  "options": [
+   "Hippocampus",
+   "Cerebellum",
+   "Amygdala",
+   "Striatum",
+   "None of the above"
+  ],
+  "answer": 3,
+  "explain": "**紋狀體**，存程序記憶。",
+  "tags": [],
+  "zh": "會彈鋼琴的人受傷後忘了怎麼彈，傷到？"
+ },
+ {
+  "id": "nv-20-13",
+  "source": "考古（第三次生理）",
+  "num": 13,
+  "stem": "Which of the following diseases results from the expanded polyglutamine repeats in the IT15 gene?",
+  "options": [
+   "Spinal cerebellar ataxia-6 (SCA-6)",
+   "SCA-17",
+   "SCA-7",
+   "Huntington’s disease"
+  ],
+  "answer": 3,
+  "explain": "**亨丁頓舞蹈症**，第 4 對染色體，紋狀體 GABA 神經元死掉。",
+  "tags": [],
+  "zh": "IT15 基因的 CAG 重複變長是哪種病？"
+ },
+ {
+  "id": "nv-20-14",
+  "source": "考古（第三次生理）",
+  "num": 14,
+  "stem": "Spinal cerebellar ataxia-3 (SCA-3) results from the expanded polyglutamine repeats in the ataxia-3 gene,which is located at the chromosome ______.",
+  "options": [
+   "6",
+   "12",
+   "14",
+   "19"
+  ],
+  "answer": 2,
+  "explain": "**第 14 對**，也是 CAG 重複，又叫 Machado–Joseph 病。",
+  "tags": [],
+  "zh": "SCA-3 的基因在哪條染色體？"
+ },
+ {
+  "id": "nv-20-15",
+  "source": "考古（第三次生理）",
+  "num": 15,
+  "stem": "Which of the following is a descending tract?",
+  "options": [
+   "Anterior pyramidal tract",
+   "Dorsal columns",
+   "Anterior spinothalamic tract",
+   "Spinotectal tract",
+   "Lateral spinothalamic tract"
+  ],
+  "answer": 0,
+  "explain": "**前錐體徑**。上行的是脊髓視丘、脊髓小腦、後柱。",
+  "tags": [],
+  "zh": "何者是下行徑？"
+ },
+ {
+  "id": "nv-20-16",
+  "source": "考古（第三次生理）",
+  "num": 16,
+  "stem": "The efferent neurons that innervate skeletal muscle, and induce them to contract, originate from?",
+  "options": [
+   "Ventral horn of the spinal cord",
+   "Dorsal horn of the spinal cord",
+   "Motor cortex",
+   "Basal nuclei",
+   "Pyramidal tract"
+  ],
+  "answer": 0,
+  "explain": "脊髓**腹角**。",
+  "tags": [],
+  "zh": "支配骨骼肌的神經元在哪裡？"
+ },
+ {
+  "id": "nv-20-17",
+  "source": "考古（第三次生理）",
+  "num": 17,
+  "stem": "Which of the following description is not true?",
+  "options": [
+   "Reticulospinal tract and vestibulospinal tract are extra-pyramidal system",
+   "Rubrospinal tract crosses to the opposite side in the lower brain stem",
+   "Basal ganglion includes caudate nucleus, putamen, globus pallidus, substantia nigra",
+   "Parkinson’s disease is caused by hyper activation of substantia nigra",
+   "Pathway between neostriatum and substantia nigra is inhibitory pathway"
+  ],
+  "answer": 3,
+  "explain": "巴金森氏症是黑質**退化**，不是過度活化。",
+  "tags": [],
+  "zh": "下列何者不正確？"
+ },
+ {
+  "id": "nv-21-13",
+  "source": "考古（感覺生理與胚胎）",
+  "num": 13,
+  "stem": "Which of these are not parts of an indirect motor pathway?",
+  "options": [
+   "Rubrospinal tract",
+   "Tectospinal tract",
+   "Reticulospinal tract",
+   "Corticobulbar tract"
+  ],
+  "answer": 3,
+  "explain": "**皮質延腦徑**是直接路徑，管臉和喉嚨。",
+  "tags": [],
+  "zh": "何者不屬於間接（錐體外）路徑？"
+ },
+ {
+  "id": "nv-21-14",
+  "source": "考古（感覺生理與胚胎）",
+  "num": 14,
+  "stem": "Which of the following is part of the origins of the pyramidal tract?",
+  "options": [
+   "Raphe nucleus",
+   "somatosensory cortex",
+   "medullary reticular formation",
+   "None of the above answers is correct"
+  ],
+  "answer": 1,
+  "explain": "**體感覺皮質**，約占三成。",
+  "tags": [],
+  "zh": "錐體徑也從哪裡出發？"
+ },
+ {
+  "id": "nv-24-1",
+  "source": "考古（106 年第三次）",
+  "num": 1,
+  "stem": "Which two are sensory endings in the center of the muscle spindle?",
+  "options": [
+   "Type 1a and type 2",
+   "Type 1b and type 2",
+   "Type 2a and type 3",
+   "Type 1a and type 1b"
+  ],
+  "answer": 0,
+  "explain": "**Ia 和 II**。Ib 在高基氏腱器。",
+  "tags": [],
+  "zh": "肌梭中央的兩種感覺末梢是？",
+  "rep": [
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-2",
+  "source": "考古（106 年第三次）",
+  "num": 2,
+  "stem": "Which of the following is NOT the cell in spinal gray matter?",
+  "options": [
+   "Solitary cell",
+   "Basal cell",
+   "Renshaw cell",
+   "Motor cell",
+   "Pyramidal cell"
+  ],
+  "answer": 4,
+  "explain": "**錐狀細胞**在大腦皮質。",
+  "tags": [],
+  "zh": "脊髓灰質沒有哪種細胞？",
+  "rep": [
+   "109 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-5",
+  "source": "考古（106 年第三次）",
+  "num": 5,
+  "stem": "In which type of neuron does the axon form synaptic connection with extrafusal fibers?",
+  "options": [
+   "Alpha motor neuron",
+   "Beta motor neuron",
+   "Gamma motor neuron",
+   "Granule neuron",
+   "Purkinje neuron"
+  ],
+  "answer": 0,
+  "explain": "**α 運動神經元**。",
+  "tags": [],
+  "zh": "誰接梭外肌纖維？",
+  "rep": [
+   "109 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-6",
+  "source": "考古（106 年第三次）",
+  "num": 6,
+  "stem": "Which of the following reflexes is a monosynaptic reflex found in the human body?",
+  "options": [
+   "Muscle spindle stretch reflex",
+   "Flexor reflex",
+   "Withdrawal reflex",
+   "Crossed-extensor reflex",
+   "Crossed-flexor reflex"
+  ],
+  "answer": 0,
+  "explain": "**肌梭牽張反射**，敲膝蓋就是。",
+  "tags": [],
+  "zh": "人體唯一的單突觸反射是？",
+  "rep": [
+   "109 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-7",
+  "source": "考古（106 年第三次）",
+  "num": 7,
+  "stem": "Which of the following description is NOT correct for the intrafusal fibers?",
+  "options": [
+   "There are two types of the intrafusal fibers.",
+   "Dynamic response is induced by nuclear bag fibers.",
+   "Nuclear bag fibers have much more numbers than nuclear chain fibers.",
+   "Gamma dynamic is induced by gamma motors fiber through activating nuclear bag fibers.",
+   "Static stretch reflex is elicited by the continuous static receptor signals transmitted by both primary and secondary endings."
+  ],
+  "answer": 2,
+  "explain": "**nuclear chain 比 bag 多**，選項寫反。",
+  "tags": [],
+  "zh": "關於梭內肌纖維，何者不正確？"
+ },
+ {
+  "id": "nv-24-8",
+  "source": "考古（106 年第三次）",
+  "num": 8,
+  "stem": "Which pathway belongs to extrapyramidal system?",
+  "options": [
+   "Tectospinal tract",
+   "Rubrospinal tract",
+   "Reticulospinal tract",
+   "Vestibulospinal tract",
+   "All of above"
+  ],
+  "answer": 4,
+  "explain": "**全部都是**：紅核、網狀、前庭、頂蓋脊髓徑。",
+  "tags": [],
+  "zh": "哪些屬於錐體外系統？",
+  "rep": [
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-9",
+  "source": "考古（106 年第三次）",
+  "num": 9,
+  "stem": "Which statement is NOT the property of pyramidal system?",
+  "options": [
+   "Play a role in controlling purposeful, voluntary movements.",
+   "Known as the descending pathways.",
+   "The somatic efferent neurons projecting to skeletal muscle are considered lower motor neurons.",
+   "After leaving the cortex, it passes through the posterior limb of the internal capsule, downward through the brain stem, forming the medullary pyramid.",
+   "Terminating on the motor neuron in the intermediate regions of the spinal cord gray matter"
+  ],
+  "answer": 4,
+  "explain": "它最後接**前角**的運動神經元和中間神經元，不是「停在中間區」。",
+  "tags": [],
+  "zh": "何者不是錐體系統的特性？"
+ },
+ {
+  "id": "nv-24-10",
+  "source": "考古（106 年第三次）",
+  "num": 10,
+  "stem": "In which type of neuron does the axon form synaptic connection with intrafusal fibers?",
+  "options": [
+   "Alpha motor neuron",
+   "Beta motor neuron",
+   "Gamma motor neuron",
+   "Granule neuron",
+   "Purkinje neuron"
+  ],
+  "answer": 2,
+  "explain": "**γ 運動神經元**，調肌梭的靈敏度。",
+  "tags": [],
+  "zh": "誰接梭內肌纖維？",
+  "rep": [
+   "109 年第三次"
+  ]
+ },
+ {
+  "id": "nv-24-11",
+  "source": "考古（106 年第三次）",
+  "num": 11,
+  "stem": "Which one is NOT included in parts of the basal ganglia?",
+  "options": [
+   "Caudate nucleus",
+   "Putamen",
+   "Globus pallidus",
+   "Subthalamic nucleus",
+   "Red nucleus"
+  ],
+  "answer": 4,
+  "explain": "**紅核**在中腦，屬於小腦和下行路徑。",
+  "tags": [],
+  "zh": "何者不屬於基底核？",
+  "rep": [
+   "109 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-26-12",
+  "source": "考古（110 年第三次）",
+  "num": 12,
+  "stem": "The fibers of the corticospinal tract pass through which structure?",
+  "options": [
+   "Posterior funiculus medial lemniscus",
+   "Medial longitudinal fasciculus",
+   "Medullary pyramid",
+   "Anterior root"
+  ],
+  "answer": 2,
+  "explain": "內囊後肢 → 大腦腳 → **延腦錐體**，在這裡交叉。",
+  "tags": [],
+  "zh": "皮質脊髓徑穿過哪裡？"
+ }
+]

@@ -1,0 +1,557 @@
+[
+ {
+  "id": "nv-0-1",
+  "source": "考古（CNS 一）",
+  "num": 1,
+  "stem": "Which of the following constitutes the denticulate ligament of the spinal cord?",
+  "options": [
+   "pia mater",
+   "arachnoid mater",
+   "dura mater",
+   "periosteum"
+  ],
+  "answer": 0,
+  "explain": "**軟腦膜**往兩側伸出，釘在硬膜上，讓脊髓不亂晃。",
+  "tags": [],
+  "zh": "脊髓的齒狀韌帶由什麼構成？"
+ },
+ {
+  "id": "nv-1-2",
+  "source": "考古（CNS 二）",
+  "num": 2,
+  "stem": "Which of the following structure is not found in the brain?",
+  "options": [
+   "Subdural space",
+   "Epidural space",
+   "Subarachnoid space",
+   "Arachnoid villus"
+  ],
+  "answer": 1,
+  "explain": "**硬膜上腔**只有脊椎管才有，裝脂肪和靜脈。腦的硬膜貼著骨頭。",
+  "tags": [],
+  "zh": "哪個構造在腦部找不到？"
+ },
+ {
+  "id": "nv-1-6",
+  "source": "考古（CNS 二）",
+  "num": 6,
+  "stem": "Which of the following artery may be affected in a patient with stroke and suffers with urinary incontinence?",
+  "options": [
+   "Anterior cerebral artery",
+   "Middle cerebral artery",
+   "Posterior cerebral artery",
+   "Basilar artery"
+  ],
+  "answer": 0,
+  "explain": "**前大腦動脈**，管內側面的旁中央小葉：腿和排尿。",
+  "tags": [],
+  "zh": "中風後尿失禁，最可能是哪條動脈？",
+  "rep": [
+   "109 年第一次"
+  ]
+ },
+ {
+  "id": "nv-1-13",
+  "source": "考古（CNS 二）",
+  "num": 13,
+  "stem": "In corresponding to the fourth ventricle, brainstem nuclei adjacent to the sulcus limitans is in general related to the:",
+  "options": [
+   "Visceral",
+   "Body",
+   "Special senses",
+   "Branchiomeric muscles"
+  ],
+  "answer": 0,
+  "explain": "**內臟**。界溝內側是內臟運動，外側是內臟感覺；最外側才是特殊感覺。",
+  "tags": [],
+  "zh": "第四腦室底，靠近界溝的神經核和什麼有關？"
+ },
+ {
+  "id": "nv-1-14",
+  "source": "考古（CNS 二）",
+  "num": 14,
+  "stem": "Which level of the brainstem sections contains red nucleus?",
+  "options": [
+   "Superior colliculus",
+   "Inferior colliculus",
+   "Facial colliculus",
+   "Rostral pons"
+  ],
+  "answer": 0,
+  "explain": "**上丘**（中腦），同層還有動眼神經核。",
+  "tags": [],
+  "zh": "腦幹哪個高度看得到紅核？"
+ },
+ {
+  "id": "nv-1-19",
+  "source": "考古（CNS 二）",
+  "num": 19,
+  "stem": "Filum terminale internus comes from:",
+  "options": [
+   "Pia mater",
+   "Arachnoid mater",
+   "Dura mater",
+   "All structures above mentioned"
+  ],
+  "answer": 0,
+  "explain": "**軟膜**。外終絲才包了硬膜。",
+  "tags": [],
+  "zh": "內終絲來自什麼？"
+ },
+ {
+  "id": "nv-1-20",
+  "source": "考古（CNS 二）",
+  "num": 20,
+  "stem": "The spinal cord extends from the foramen magnum to the level of vertebrae:",
+  "options": [
+   "T11~12",
+   "L1~2",
+   "L4~5",
+   "S1~2"
+  ],
+  "answer": 1,
+  "explain": "**L1–L2**。所以腰椎穿刺打 L3/4 以下。",
+  "tags": [],
+  "zh": "脊髓從枕骨大孔延伸到哪裡？"
+ },
+ {
+  "id": "nv-3-1",
+  "source": "考古（106 年第一次）",
+  "num": 1,
+  "stem": "The cerebellum is derived from？",
+  "options": [
+   "Diencephalon",
+   "Mesencephalon",
+   "Metencephalon",
+   "Myelencephalon"
+  ],
+  "answer": 2,
+  "explain": "**Metencephalon**（和橋腦一起）。",
+  "tags": [],
+  "zh": "小腦來自哪裡？",
+  "rep": [
+   "感覺生理與胚胎"
+  ]
+ },
+ {
+  "id": "nv-3-2",
+  "source": "考古（106 年第一次）",
+  "num": 2,
+  "stem": "Which of the following is located at the midbrain？",
+  "options": [
+   "Fourth ventricle",
+   "Third ventricle",
+   "Cerebral aqueduct",
+   "Central canal"
+  ],
+  "answer": 2,
+  "explain": "**大腦導水管**，最窄，最容易塞住變水腦。",
+  "tags": [],
+  "zh": "哪個在中腦？"
+ },
+ {
+  "id": "nv-3-5",
+  "source": "考古（106 年第一次）",
+  "num": 5,
+  "stem": "Blood vessels supplying the brain and spinal cord are located at？",
+  "options": [
+   "Arachnoid mater",
+   "Pia mater",
+   "Dura mater",
+   "Choroid plexus"
+  ],
+  "answer": 0,
+  "explain": "**蛛網膜下腔**，選項寫蛛網膜。動脈瘤破了就是蛛網膜下出血。",
+  "tags": [],
+  "zh": "供應腦和脊髓的血管走在哪裡？"
+ },
+ {
+  "id": "nv-3-18",
+  "source": "考古（106 年第一次）",
+  "num": 18,
+  "stem": "The thinnest strand among the cauda equina is the filum terminalis that is ________ in nature.",
+  "options": [
+   "Dura mater",
+   "Pia mater",
+   "Ependyma",
+   "Lymphatic vessels"
+  ],
+  "answer": 1,
+  "explain": "**軟膜**，不是神經。",
+  "tags": [],
+  "zh": "馬尾裡最細的終絲是什麼組織？"
+ },
+ {
+  "id": "nv-3-43",
+  "source": "考古（106 年第一次）",
+  "num": 43,
+  "stem": "Conus medullaris, the cone-shaped terminal end of the spinal cord, is usually found at ________ vertebrae.",
+  "options": [
+   "L1～2",
+   "S1～2",
+   "L4～5",
+   "C1"
+  ],
+  "answer": 0,
+  "explain": "**L1–L2**。",
+  "tags": [],
+  "zh": "脊髓圓錐在哪個高度？"
+ },
+ {
+  "id": "nv-3-44",
+  "source": "考古（106 年第一次）",
+  "num": 44,
+  "stem": "Which of the following neuroglia is most responsible for helping determine capillary permeability in nervous tissue？",
+  "options": [
+   "Astrocyte",
+   "Ependymal cell",
+   "Microglia cell",
+   "Oligodendrocyte",
+   "Schwann cell"
+  ],
+  "answer": 0,
+  "explain": "**星狀膠細胞**，用腳包住血管，維持血腦障壁。",
+  "tags": [],
+  "zh": "哪種膠細胞幫忙決定微血管通透性？"
+ },
+ {
+  "id": "nv-3-45",
+  "source": "考古（106 年第一次）",
+  "num": 45,
+  "stem": "Which type of glial cell provides myelin for axons in the PNS？",
+  "options": [
+   "Astrocyte",
+   "Ependymal cell",
+   "Microglia cell",
+   "Oligodendrocyte",
+   "Schwann cell"
+  ],
+  "answer": 4,
+  "explain": "**許旺細胞**，一個只包一段。",
+  "tags": [],
+  "zh": "周邊神經的髓鞘由誰做？"
+ },
+ {
+  "id": "nv-3-46",
+  "source": "考古（106 年第一次）",
+  "num": 46,
+  "stem": "Which term describes a bundle of axons in the PNS？",
+  "options": [
+   "Nucleus",
+   "Ganglion",
+   "Tract",
+   "Epineurium",
+   "Fascicle"
+  ],
+  "answer": 4,
+  "explain": "**Fascicle 神經束**，外面包 perineurium。在中樞叫 tract。",
+  "tags": [],
+  "zh": "周邊神經裡一束軸突叫什麼？"
+ },
+ {
+  "id": "nv-3-47",
+  "source": "考古（106 年第一次）",
+  "num": 47,
+  "stem": "A whole nerve is wrapped by a",
+  "options": [
+   "Endoneurium",
+   "Perineurium",
+   "Myelin sheath",
+   "Epineurium"
+  ],
+  "answer": 3,
+  "explain": "**Epineurium**。endo 包一根，peri 包一束。",
+  "tags": [],
+  "zh": "整條神經外面包的是？"
+ },
+ {
+  "id": "nv-3-49",
+  "source": "考古（106 年第一次）",
+  "num": 49,
+  "stem": "Which of the following is the most common neuron type in humans？",
+  "options": [
+   "Motor neuron",
+   "Multipolar neuron",
+   "Sensory neuron",
+   "Bipolar neuron",
+   "Unipolar neuron"
+  ],
+  "answer": 1,
+  "explain": "**多極**。雙極在視網膜、嗅、內耳；偽單極在背根神經節。",
+  "tags": [],
+  "zh": "人類最常見的神經元形狀？"
+ },
+ {
+  "id": "nv-3-50",
+  "source": "考古（106 年第一次）",
+  "num": 50,
+  "stem": "Which of the following characteristic is NOT associated with a myelinated nerve fiber？",
+  "options": [
+   "The presence of nodes of Ranvier",
+   "Slow conduction of nerve impulses",
+   "Rapid conduction of nerve impulses",
+   "It is associated with an axon 106 考古：解答"
+  ],
+  "answer": 1,
+  "explain": "有髓鞘會**變快**（跳躍式傳導），選項說慢是錯的。",
+  "tags": [],
+  "zh": "何者不是有髓神經的特徵？"
+ },
+ {
+  "id": "nv-4-3",
+  "source": "考古（109 年第一次）",
+  "num": 3,
+  "stem": "Which of the following separate the cerebrum from the cerebellum？",
+  "options": [
+   "falx cerebri",
+   "falx cerebelli",
+   "tentorium cerebelli",
+   "diaphragm sellae"
+  ],
+  "answer": 2,
+  "explain": "**小腦天幕**。大腦鐮隔左右半球。",
+  "tags": [],
+  "zh": "誰隔開大腦和小腦？"
+ },
+ {
+  "id": "nv-4-4",
+  "source": "考古（109 年第一次）",
+  "num": 4,
+  "stem": "The confluence of sinus is the connecting point of the following structures except:",
+  "options": [
+   "Superior sagittal sinus",
+   "Occipital sinus",
+   "Sigmoid sinus",
+   "Straight sinus"
+  ],
+  "answer": 2,
+  "explain": "**乙狀竇**在橫竇後面，不直接連。上矢狀、直、枕、橫竇才連到竇匯。",
+  "tags": [],
+  "zh": "何者不連到竇匯？"
+ },
+ {
+  "id": "nv-4-6",
+  "source": "考古（109 年第一次）",
+  "num": 6,
+  "stem": "Which of the following structures connects two arterial systems (basilar artery and internal carotid artery) to form Circle of Willis？",
+  "options": [
+   "Posterior communicating artery",
+   "Anterior communicating artery",
+   "Middle cerebral artery",
+   "Posterior cerebral artery"
+  ],
+  "answer": 3,
+  "explain": "這題給**後大腦動脈**，真正的橋是**後交通動脈**，連到後大腦動脈上。",
+  "tags": [],
+  "zh": "誰連接基底動脈和頸內動脈兩套系統？"
+ },
+ {
+  "id": "nv-4-20",
+  "source": "考古（109 年第一次）",
+  "num": 20,
+  "stem": "Which of the corresponding vertebrae indicate the end of dural sac？",
+  "options": [
+   "L5",
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "answer": 2,
+  "explain": "**S2**。脊髓到 L1–L2，中間裝馬尾和腦脊髓液。",
+  "tags": [],
+  "zh": "硬膜囊到哪一節？"
+ },
+ {
+  "id": "nv-4-23",
+  "source": "考古（109 年第一次）",
+  "num": 23,
+  "stem": "Which type of neuron comprises dorsal root ganglion？",
+  "options": [
+   "pseudounipolar neuron",
+   "bipolar neuron",
+   "multipolar neuron",
+   "motor neuron"
+  ],
+  "answer": 0,
+  "explain": "**偽單極**。",
+  "tags": [],
+  "zh": "背根神經節是哪種神經元？"
+ },
+ {
+  "id": "nv-4-27",
+  "source": "考古（109 年第一次）",
+  "num": 27,
+  "stem": "Which type of the glial cell is the resident macrophage behind the blood-brain barrier？",
+  "options": [
+   "Oligodendrocyte",
+   "Astrocyte",
+   "Schwann cell",
+   "satellite cell",
+   "microglial cell"
+  ],
+  "answer": 4,
+  "explain": "**微膠細胞**，來自中胚層（單核系統）。",
+  "tags": [],
+  "zh": "血腦障壁裡的巨噬細胞是？"
+ },
+ {
+  "id": "nv-4-33",
+  "source": "考古（109 年第一次）",
+  "num": 33,
+  "stem": "The spinal cord comprises the following components except：",
+  "options": [
+   "General somatic afferents",
+   "General visceral afferents",
+   "General somatic efferents",
+   "Special somatic afferents"
+  ],
+  "answer": 3,
+  "explain": "**特殊體感覺 SSA**（視、聽、平衡）只在腦神經。",
+  "tags": [],
+  "zh": "脊髓沒有哪種成分？"
+ },
+ {
+  "id": "nv-5-34",
+  "source": "考古（110 年第一次）",
+  "num": 34,
+  "stem": "Which of the following structures does not belonging to the projection fiber?",
+  "options": [
+   "Medial lemniscus",
+   "Medial longitudinal fasciculus",
+   "Gracile fasciculus",
+   "Corpus callosum"
+  ],
+  "answer": 3,
+  "explain": "**胼胝體**是聯合纖維，連左右。投射纖維連上下（內囊）。",
+  "tags": [],
+  "zh": "何者不是投射纖維？"
+ },
+ {
+  "id": "nv-5-35",
+  "source": "考古（110 年第一次）",
+  "num": 35,
+  "stem": "Which of the following structure does not belong to the brainstem?",
+  "options": [
+   "Diencephalon",
+   "Midbrain",
+   "Medulla oblongata",
+   "Pons"
+  ],
+  "answer": 0,
+  "explain": "**間腦**。腦幹：中腦、橋腦、延腦。",
+  "tags": [],
+  "zh": "何者不屬於腦幹？"
+ },
+ {
+  "id": "nv-5-36",
+  "source": "考古（110 年第一次）",
+  "num": 36,
+  "stem": "Which of the following structure does not contain the cerebrospinal fluid?",
+  "options": [
+   "Subarachnoid fluid",
+   "Central canal of the spinal cord",
+   "Cerebral aqueduct",
+   "Cavernous sinus"
+  ],
+  "answer": 3,
+  "explain": "**海綿竇**裝的是靜脈血。",
+  "tags": [],
+  "zh": "哪裡沒有腦脊髓液？"
+ },
+ {
+  "id": "nv-11-6",
+  "source": "考古（神經生理一）",
+  "num": 6,
+  "stem": "Which of the following statements is correct ?",
+  "options": [
+   "Unmyelinated axons are not surrounded by Schwann cell",
+   "Structures surrounding each nerve fascicle are called epineurium",
+   "A myelinated axon is wrapped by several Schwann cells"
+  ],
+  "answer": 2,
+  "explain": "一條有髓軸突由**很多個**許旺細胞接力包。無髓軸突也埋在許旺細胞裡，只是沒有繞圈。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "nv-11-12",
+  "source": "考古（神經生理一）",
+  "num": 12,
+  "stem": "Which of the following is the unipolar neuron?",
+  "options": [
+   "Pyramidal cell",
+   "Olfactory receptor",
+   "Purkinje cell",
+   "Dorsal root ganglion cell"
+  ],
+  "answer": 3,
+  "explain": "**背根神經節細胞**（偽單極）。",
+  "tags": [],
+  "zh": "何者是單極神經元？"
+ },
+ {
+  "id": "nv-16-12",
+  "source": "考古（ANS 二）",
+  "num": 12,
+  "stem": "Which of the following is the bipolar neuron?",
+  "options": [
+   "Motor neuron",
+   "Olfactory receptor",
+   "Interneuron",
+   "Dorsal root ganglion cell"
+  ],
+  "answer": 1,
+  "explain": "**嗅覺受器細胞**。還有視網膜雙極細胞、螺旋和前庭神經節。",
+  "tags": [],
+  "zh": "何者是雙極神經元？"
+ },
+ {
+  "id": "nv-18-13",
+  "source": "考古（ANS 四）",
+  "num": 13,
+  "stem": "Neuroglia that engulf and destroy microbes and cellular debris in the CNS are the .",
+  "options": [
+   "astrocytes",
+   "microglial cells",
+   "oligodendrocytes",
+   "ependymal cells"
+  ],
+  "answer": 1,
+  "explain": "**微膠細胞**。",
+  "tags": [],
+  "zh": "中樞吞噬微生物和碎片的是？"
+ },
+ {
+  "id": "nv-18-14",
+  "source": "考古（ANS 四）",
+  "num": 14,
+  "stem": "Which of the following glial cells have GFAP (glial fibrillary acidic protein)?",
+  "options": [
+   "Astrocyte",
+   "Ganglion",
+   "Oligodendrocytes",
+   "Ependymal cells",
+   "Schwann cell"
+  ],
+  "answer": 0,
+  "explain": "**星狀膠細胞**，神經膠母細胞瘤也會染到。",
+  "tags": [],
+  "zh": "哪種膠細胞有 GFAP？"
+ },
+ {
+  "id": "nv-21-16",
+  "source": "考古（感覺生理與胚胎）",
+  "num": 16,
+  "stem": "Which of the following develops from the alar plates?",
+  "options": [
+   "Anterior horn",
+   "Posterior horn",
+   "Lateral horn",
+   "Central canal"
+  ],
+  "answer": 1,
+  "explain": "**後角**，感覺。基板變前角，運動。",
+  "tags": [],
+  "zh": "翼板（alar plate）發育成什麼？"
+ }
+]

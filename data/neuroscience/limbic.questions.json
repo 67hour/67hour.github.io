@@ -1,0 +1,441 @@
+[
+ {
+  "id": "nv-2-23",
+  "source": "考古（105 年）",
+  "num": 23,
+  "stem": "Which of the following structure directly receives the message coming form the mammillary body?",
+  "options": [
+   "hippocampus",
+   "anterior nucleus of the thalamus",
+   "ventral anterior nucleus of the thalamus",
+   "hypothalamus"
+  ],
+  "answer": 1,
+  "explain": "**視丘前核**。Papez 迴路：海馬 → 乳頭體 → 視丘前核 → 扣帶回。",
+  "tags": [],
+  "zh": "誰直接接收乳頭體的訊號？"
+ },
+ {
+  "id": "nv-2-35",
+  "source": "考古（105 年）",
+  "num": 35,
+  "stem": "Where is the master pacemaker of circadian rhythms located?",
+  "options": [
+   "the supraoptic nucleus of the hypothalamus",
+   "the suprachiasmatic nucleus of the hypothalamus",
+   "amygdala",
+   "pituitary gland"
+  ],
+  "answer": 1,
+  "explain": "**視交叉上核 SCN**，靠視網膜的光來對時。",
+  "tags": [],
+  "zh": "晝夜節律的主時鐘在哪裡？"
+ },
+ {
+  "id": "nv-2-38",
+  "source": "考古（105 年）",
+  "num": 38,
+  "stem": "Which of the following region is primarily involved in the fear emotion?",
+  "options": [
+   "Fornix",
+   "Hippocampus",
+   "Cingulate gyrus",
+   "Amygdala"
+  ],
+  "answer": 3,
+  "explain": "**杏仁核 amygdala**。",
+  "tags": [],
+  "zh": "恐懼主要靠哪裡？"
+ },
+ {
+  "id": "nv-2-39",
+  "source": "考古（105 年）",
+  "num": 39,
+  "stem": "What is the limbic system’s primary function?",
+  "options": [
+   "Releases hormones and regulates endocrine glands",
+   "Involved in emotional reactions with motivated behaviors",
+   "Contributes to sense of coordination and balance"
+  ],
+  "answer": 1,
+  "explain": "**情緒和動機行為**，也參與記憶。",
+  "tags": [],
+  "zh": "邊緣系統的主要功能是？"
+ },
+ {
+  "id": "nv-2-45",
+  "source": "考古（105 年）",
+  "num": 45,
+  "stem": "Which of the following structure is not a part of the limbic system?",
+  "options": [
+   "Reticular formation",
+   "Hypothalamus",
+   "Hippocampus",
+   "Cingulate cortex"
+  ],
+  "answer": 0,
+  "explain": "**網狀結構**在腦幹，管清醒。",
+  "tags": [],
+  "zh": "何者不屬於邊緣系統？"
+ },
+ {
+  "id": "nv-3-12",
+  "source": "考古（106 年第一次）",
+  "num": 12,
+  "stem": "Which of the following structure develops the moods and expresses the emotion？",
+  "options": [
+   "Amygdala",
+   "Claustrum",
+   "Hippocampus",
+   "Thalamus"
+  ],
+  "answer": 0,
+  "explain": "**杏仁核**。",
+  "tags": [],
+  "zh": "誰產生情緒、表達情緒？"
+ },
+ {
+  "id": "nv-4-12",
+  "source": "考古（109 年第一次）",
+  "num": 12,
+  "stem": "Which of the neural output of the hypothalamus is not involved in control of autonomic functions？",
+  "options": [
+   "Mammillotegmental tract",
+   "Mammillothalamic tract",
+   "Medial forebrain bundle",
+   "Dorsal longitudinal fasciculus"
+  ],
+  "answer": 1,
+  "explain": "**乳頭體視丘徑**走記憶迴路。",
+  "tags": [],
+  "zh": "下視丘的哪個輸出不管自主神經？"
+ },
+ {
+  "id": "nv-4-13",
+  "source": "考古（109 年第一次）",
+  "num": 13,
+  "stem": "The following elements are the limbic system except",
+  "options": [
+   "Habenular nucleus",
+   "Septal nuclei",
+   "Amygdala",
+   "Cingulate gyrus"
+  ],
+  "answer": 0,
+  "explain": "**韁核 habenular** 在上視丘。",
+  "tags": [],
+  "zh": "何者不屬於邊緣系統？"
+ },
+ {
+  "id": "nv-19-9",
+  "source": "考古（感覺）",
+  "num": 9,
+  "stem": "Which of the following is responsible for the primitive responses to olfaction?",
+  "options": [
+   "The lateral olfactory area",
+   "The medial olfactory area",
+   "The olfactory bulb olfactory tubercle thalamus orbitofrontal cortex",
+   "Two of the above answers are responsible for the primitive responses to olfaction",
+   "None of the above answers is correct"
+  ],
+  "answer": 1,
+  "explain": "**內側嗅區**：流口水、舔嘴唇。",
+  "tags": [],
+  "zh": "誰負責對氣味的原始反應？"
+ },
+ {
+  "id": "nv-20-1",
+  "source": "考古（第三次生理）",
+  "num": 1,
+  "stem": "____ is the midbrain nucleus that is activated in response to rewarding stimuli(and also addictive drugs). Cells in this nucleus produce the neurotransmitter ____, which is an important neurotransmitter of reward system.",
+  "options": [
+   "Ventral tegmentum;dopamine",
+   "Ventral tegmentum;acetylcholine",
+   "Nucleus accumbens;dopamine",
+   "Nucleus accumbens;acetylcholine"
+  ],
+  "answer": 0,
+  "explain": "**腹側被蓋區 VTA；dopamine**，送到伏隔核。",
+  "tags": [],
+  "zh": "受獎勵和成癮藥活化的中腦核是？分泌什麼？",
+  "rep": [
+   "106 年第三次"
+  ]
+ },
+ {
+  "id": "nv-20-2",
+  "source": "考古（第三次生理）",
+  "num": 2,
+  "stem": "Which of the following signals is released from adipose tissue and function as a satiety factor?",
+  "options": [
+   "Leptin",
+   "CCK",
+   "Ghrelin",
+   "Neuropeptide Y"
+  ],
+  "answer": 0,
+  "explain": "**Leptin**。",
+  "tags": [],
+  "zh": "哪個訊號由脂肪放出、讓人飽？"
+ },
+ {
+  "id": "nv-20-3",
+  "source": "考古（第三次生理）",
+  "num": 3,
+  "stem": "Which of the following compensatory response will not be induced by hypovolemia resulted from acute blood loss?",
+  "options": [
+   "Increased drinking behavior by activating osmoreceptors in the anterior hypothalamus",
+   "Increase of formation of angiotensin II",
+   "Increased secretion of vasopressin",
+   "Vasoconstriction"
+  ],
+  "answer": 0,
+  "explain": "血的**滲透壓沒變**，所以滲透壓受器不會動。口渴靠 angiotensin II。",
+  "tags": [],
+  "zh": "急性失血，不會出現哪個代償？"
+ },
+ {
+  "id": "nv-20-5",
+  "source": "考古（第三次生理）",
+  "num": 5,
+  "stem": "Which region of the hypothalamus is important in the regulation of heat loss?",
+  "options": [
+   "Preoptic area",
+   "Posterior hypothalamus",
+   "Lateral hypothalamic area",
+   "Optic chiasm"
+  ],
+  "answer": 0,
+  "explain": "**視前區**（前）。後下視丘負責產熱。",
+  "tags": [],
+  "zh": "下視丘哪裡負責散熱？",
+  "rep": [
+   "106 年第三次",
+   "110 年第三次"
+  ]
+ },
+ {
+  "id": "nv-20-10",
+  "source": "考古（第三次生理）",
+  "num": 10,
+  "stem": "Which of the following brain region releases histamine that activates the neurons in the thalamus leading to activation of neurons in the cortex and walking of an individual?",
+  "options": [
+   "Anterior hypothalamus",
+   "Periventricular nucleus",
+   "Preoptic area",
+   "Posterior hypothalamus",
+   "None of the above"
+  ],
+  "answer": 3,
+  "explain": "**後下視丘**（結節乳頭核）。所以抗組織胺會想睡。",
+  "tags": [],
+  "zh": "哪裡放 histamine 讓人清醒？"
+ },
+ {
+  "id": "nv-20-18",
+  "source": "考古（第三次生理）",
+  "num": 18,
+  "stem": "Which of the following is not a function of the hypothalamus?",
+  "options": [
+   "Food intake control",
+   "Coordination center with the autonomic nervous system",
+   "Production of posterior pituitary hormones",
+   "Sensory inputs from skeletal muscles"
+  ],
+  "answer": 3,
+  "explain": "**骨骼肌的感覺**由體感覺系統處理。",
+  "tags": [],
+  "zh": "何者不是下視丘的功能？"
+ },
+ {
+  "id": "nv-20-19",
+  "source": "考古（第三次生理）",
+  "num": 19,
+  "stem": "Which of the following signals is released from gastrointestinal system and function as a satiety factor?",
+  "options": [
+   "Leptin",
+   "CCK",
+   "Ghrelin",
+   "Neuropeptide"
+  ],
+  "answer": 1,
+  "explain": "**CCK**（小腸）。胃的 ghrelin 是讓人餓。",
+  "tags": [],
+  "zh": "腸胃哪個訊號讓人飽？"
+ },
+ {
+  "id": "nv-24-27",
+  "source": "考古（106 年第三次）",
+  "num": 27,
+  "stem": "Leptin is released from whereas ghrelin is released from",
+  "options": [
+   "Hypothalamus；stomach",
+   "GI tract；pancreas",
+   "adipose tissue；stomach",
+   "arcuate nucleus；pancreas"
+  ],
+  "answer": 2,
+  "explain": "**脂肪；胃**。",
+  "tags": [],
+  "zh": "Leptin 和 ghrelin 各從哪裡來？"
+ },
+ {
+  "id": "nv-25-17",
+  "source": "考古（109 年第三次）",
+  "num": 17,
+  "stem": "Which is not a function of the limbic system?",
+  "options": [
+   "coordinate aspects of learning.",
+   "coordinate survival instincts.",
+   "provide ‘reward’ stimulation.",
+   "provide conscious perceptions."
+  ],
+  "answer": 3,
+  "explain": "**有意識的知覺**是大腦皮質。",
+  "tags": [],
+  "zh": "何者不是邊緣系統的功能？"
+ },
+ {
+  "id": "nv-25-18",
+  "source": "考古（109 年第三次）",
+  "num": 18,
+  "stem": "Which of the following is a correct pair of a signal and the tissue that releases the signal?",
+  "options": [
+   "Neuropeptide Y – adipose tissue",
+   "Ghrelin - stomach",
+   "Leptin – hypothalamus",
+   "CCK – gallbladder"
+  ],
+  "answer": 1,
+  "explain": "**Ghrelin—胃**。",
+  "tags": [],
+  "zh": "訊號和來源的配對，何者正確？"
+ },
+ {
+  "id": "nv-25-20",
+  "source": "考古（109 年第三次）",
+  "num": 20,
+  "stem": "Which of the following structure – function pairs is matched correctly?",
+  "options": [
+   "supraoptic nucleus – detecting core temperature",
+   "lateral hypothalamic area – satiety center",
+   "preoptic area – heat loss",
+   "arcuate nucleus – leptin secretion"
+  ],
+  "answer": 2,
+  "explain": "**視前區—散熱**。外側區是飢餓中樞，腹內側核是飽食中樞。",
+  "tags": [],
+  "zh": "構造和功能，何者正確？"
+ },
+ {
+  "id": "nv-25-21",
+  "source": "考古（109 年第三次）",
+  "num": 21,
+  "stem": "Which of the following circulating signals is not a satiety signal?",
+  "options": [
+   "cholecystokinin (CCK)",
+   "ghrelin",
+   "insulin",
+   "glucose"
+  ],
+  "answer": 1,
+  "explain": "**Ghrelin**，唯一讓人餓的胃腸激素。",
+  "tags": [],
+  "zh": "何者不是飽足訊號？"
+ },
+ {
+  "id": "nv-25-23",
+  "source": "考古（109 年第三次）",
+  "num": 23,
+  "stem": "During the light period of a day, the secretion of melatonin from the pineal is",
+  "options": [
+   "increased.",
+   "decreased.",
+   "unchanged."
+  ],
+  "answer": 1,
+  "explain": "**下降**。光 → SCN → 壓住松果腺。",
+  "tags": [],
+  "zh": "白天松果腺的褪黑激素？"
+ },
+ {
+  "id": "nv-25-24",
+  "source": "考古（109 年第三次）",
+  "num": 24,
+  "stem": "What behavior patterns could be induced by stimulating the lateral hypothalamic area?",
+  "options": [
+   "Fear and punishment reactions.",
+   "Satiety and tranquility.",
+   "An increase in food intake, rage and fighting.",
+   "Sleeping."
+  ],
+  "answer": 2,
+  "explain": "**吃更多、暴怒、打架**。",
+  "tags": [],
+  "zh": "刺激外側下視丘會怎樣？"
+ },
+ {
+  "id": "nv-25-25",
+  "source": "考古（109 年第三次）",
+  "num": 25,
+  "stem": "Which one of the following structures is a reward center?",
+  "options": [
+   "Hippocampus",
+   "None of above",
+   "Central gray area",
+   "Ventral tegmental area"
+  ],
+  "answer": 3,
+  "explain": "**腹側被蓋區**。",
+  "tags": [],
+  "zh": "哪個是獎賞中樞？"
+ },
+ {
+  "id": "nv-25-27",
+  "source": "考古（109 年第三次）",
+  "num": 27,
+  "stem": "Displacement of the set point of body temperature is due to an increase in the production of ____ in the hypothalamus",
+  "options": [
+   "angiotensin II",
+   "dopamine",
+   "prostaglandins",
+   "vasopressin"
+  ],
+  "answer": 2,
+  "explain": "**Prostaglandin（PGE₂）**。退燒藥擋 COX。",
+  "tags": [],
+  "zh": "發燒時設定點上升，是因為什麼增加？"
+ },
+ {
+  "id": "nv-26-38",
+  "source": "考古（110 年第三次）",
+  "num": 38,
+  "stem": "Which part of the limbic system is responsible for regulating your hunger, thirst, emotional responses and more?",
+  "options": [
+   "Amygdala",
+   "Hippocampus",
+   "Thalamus",
+   "Hypothalamus"
+  ],
+  "answer": 3,
+  "explain": "**下視丘**。",
+  "tags": [],
+  "zh": "邊緣系統中管飢渴的是？"
+ },
+ {
+  "id": "nv-26-39",
+  "source": "考古（110 年第三次）",
+  "num": 39,
+  "stem": "Neuropeptide Y is a signal of?",
+  "options": [
+   "Satiety",
+   "Hunger",
+   "Reward",
+   "Pain"
+  ],
+  "answer": 1,
+  "explain": "**飢餓**。",
+  "tags": [],
+  "zh": "Neuropeptide Y 是什麼訊號？"
+ }
+]
