@@ -189,3 +189,15 @@ html[data-mode][data-theme] .mmw{border:0;border-radius:20px;box-shadow:var(--sh
 
 /* 載入中的細進度條 */
 .busy::before{content:"";position:fixed;z-index:99;inset:0 auto auto 0;height:3px;width:100%;background:var(--vein);transform-origin:0 0;animation:busy 6s cubic-bezier(.05,.8,.2,1) forwards}@keyframes busy{from{transform:scaleX(.08)}to{transform:scaleX(.95)}}
+
+/* 下一題固定在畫面下方；每個選項的說明 */
+html[data-mode][data-theme]{
+  & .nextbar{position:sticky;bottom:14px;z-index:3;margin-top:16px;display:flex}& main .nextbar .pri{flex:1;min-height:50px;font-size:17px;justify-content:center;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+  & .whys{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}& .whys li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:16px;line-height:1.6}& .whys .ltr{background:var(--fill)}& .whys .ok .ltr{background:var(--ok);color:var(--card)}& .whys .no .ltr{background:var(--art);color:var(--card)}
+  & .scs.one{margin-bottom:14px}& .more{margin-top:34px}& .more .scs{margin-top:14px}& .more .sc{background:var(--band);box-shadow:none}& .more .nums{box-shadow:none}
+}
+@media(max-width:760px){html[data-mode][data-theme]{
+  & .nextbar{bottom:calc(64px + env(safe-area-inset-bottom))}
+  & .scs:not(.one){grid-template-columns:1fr 1fr;gap:10px}& .scs:not(.one) .sc{padding:15px 15px}& .scs:not(.one) .sc b{font-size:18px}& .scs:not(.one) .sc span{font-size:14px;line-height:1.45}
+}}
+html[data-mode][data-theme] .scs.one{margin-top:16px}
