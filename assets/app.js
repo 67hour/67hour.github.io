@@ -691,8 +691,9 @@ const V={
     return [el("p",{class:"mut"},el("a",{href:les?`#/guide/${id}/${les[1]}`:`#/aim/${id}`},les?"回圖解課":"期末怎麼考")),el("h1",{},x.t),drill(spread(qs.filter(hit),10).map(q=>({q})))];
   },
   async review(){
-    const items=[];
-    for(const k of due()){const [a,b]=k.split("/");if(!subject(a))continue;try{const d=await chapter(a,b),q=d.qs.find(q=>q.key===k),card=d.cards.find(c=>c.key===k);if(q)items.push({q});else if(card)items.push({card})}catch{}}
+    const items=[];let gone=0;
+    for(const k of due()){const [a,b]=k.split("/");if(!subject(a))continue;try{const d=await chapter(a,b),q=d.qs.find(q=>q.key===k),card=d.cards.find(c=>c.key===k);if(q)items.push({q});else if(card)items.push({card});else if(k.includes("/#")){delete S.cards[k];gone=1}}catch{}}
+    if(gone){save();badge()}
     const total=Object.keys(S.cards).length;
     const wn=wrongs().length;return [el("h1",{},"今日複習"),wn?el("p",{},el("a",{class:"btn",href:"#/wrong"},`錯題本 ${wn} 題`)):null,items.length?drill(items.slice(0,60),()=>badge()):el("p",{},total?`今天沒有到期的項目。排程裡有 ${total} 項，到期當天會出現在這裡。`:"還沒有複習排程。做過的題目和必背卡會自動排進來。"),!items.length&&total?window.Cell?.quip("free",3):null,items.length?null:el("a",{class:"btn",href:"#/"},"回首頁")];
   },

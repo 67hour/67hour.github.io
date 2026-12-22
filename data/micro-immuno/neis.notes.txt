@@ -6,19 +6,19 @@
 
 【必背】腦膜炎雙球菌：==有厚莢膜、有疫苗==、發酵 maltose。淋病雙球菌：==沒有莢膜、沒有專用疫苗==、靠 pili。
 
-【必背】==Antigenic variation== = 基因重組換樣子；==Phase variation== = slipped-strand mispairing 開或關。
+【必背】==Antigenic variation 抗原變異== = 基因重組換樣子；==Phase variation 相位變異== = slipped-strand mispairing 開或關。
 
 【必背】淋病併發症：==PID、不孕==、新生兒眼炎、關節炎。診斷用==NAAT==，不看抗體。
 
 【必背】Campylobacter jejuni：==微需氧、42°C、未熟雞肉==，併發==Guillain-Barré==。
 
-【必背】H. pylori：==urease(+)==、一端多根鞭毛、==VacA 空泡==、==CagA 經 T4SS → IL-8==。檢查用==urea breath test==。
+【必背】H. pylori：==urease(+)==、一端多根鞭毛、==VacA 空泡==、==CagA 經 T4SS → IL-8==。檢查用==urea breath test 尿素呼氣試驗==。
 
-【必背】綠膿桿菌：==需氧、oxidase(+)、不發酵乳糖、藍綠色 pyocyanin==。==Exotoxin A 抑制 EF-2==。CF 病人靠==alginate== 做 biofilm。
+【必背】綠膿桿菌：==需氧、oxidase(+)、不發酵乳糖、藍綠色 pyocyanin==。==Exotoxin A 抑制 EF-2==。CF 病人靠==alginate 褐藻酸== 做 biofilm。
 
-【易錯陷阱】抑制蛋白質合成的是==Exotoxin A==，不是 Exoenzyme S（T3SS，破壞細胞骨架）。
+【易錯陷阱】抑制蛋白質合成的是==Exotoxin A 外毒素 A==，不是 Exoenzyme S（T3SS，破壞細胞骨架）。
 
-【易錯陷阱】十二指腸潰瘍者胃癌風險==較低==。GBS 是==Campylobacter==，不是 H. pylori。
+【易錯陷阱】十二指腸潰瘍者胃癌風險==較低==。GBS 是==Campylobacter 彎曲桿菌==，不是 H. pylori。
 
 ## 兩隻 Neisseria
 

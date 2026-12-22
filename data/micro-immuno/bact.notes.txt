@@ -10,9 +10,9 @@
 
 【必懂】Gram 染色：結晶紫 → 碘 → ==酒精脫色== → 番紅。G(+) 厚壁脫水後把==結晶紫–碘複合物==留住，呈紫色；G(−) 外膜被酒精溶掉，呈紅色。
 
-【必背】肽聚糖骨架是==NAG–NAM==，由==lysozyme==切斷；交聯（==transpeptidation==）由==penicillin==擋住。
+【必背】肽聚糖骨架是==NAG–NAM==，由==lysozyme 溶菌酶==切斷；交聯（==transpeptidation 轉胜肽反應==）由==penicillin 青黴素==擋住。
 
-【必背】內孢子：含==dipicolinic acid==，用來==熬過惡劣環境==，不是繁殖。只有==Bacillus 與 Clostridium==會做。
+【必背】內孢子：含==dipicolinic acid 吡啶二羧酸==，用來==熬過惡劣環境==，不是繁殖。只有==Bacillus 與 Clostridium==會做。
 
 【必背】三種水平基因轉移：==Transformation 撿裸 DNA==、==Transduction 靠噬菌體==、==Conjugation 靠性線毛==。Transposon 是在==同一細胞內==跳位置。
 

@@ -9,7 +9,7 @@
 
 ## 一頁重點
 
-【必背】移植物分類：==autograft== 自體、==isograft== 同卵雙胞胎、==allograft== 同種異體、==xenograft== 異種。
+【必背】移植物分類：==autograft 自體移植== 自體、==isograft 同系移植== 同卵雙胞胎、==allograft 同種異體移植== 同種異體、==xenograft 異種移植== 異種。
 
 【必背】超急性排斥：==既存抗體==（ABO、HLA、α-Gal）＋補體，==數分鐘到數小時==，血栓。
 
@@ -27,7 +27,7 @@
 
 【必背】手足 HLA 完全相合的機率是==25%==。
 
-【易錯陷阱】MHC 完全相同仍會排斥，因為==minor histocompatibility antigens== 不同（例如 ==H-Y==）。
+【易錯陷阱】MHC 完全相同仍會排斥，因為==minor histocompatibility antigens 次要組織相容性抗原== 不同（例如 ==H-Y==）。
 
 【易錯陷阱】Cyclosporin 與 rapamycin 都結合 immunophilin，但一個擋==活化（訊號 1）==，一個擋==增殖（IL-2 訊號）==。
 

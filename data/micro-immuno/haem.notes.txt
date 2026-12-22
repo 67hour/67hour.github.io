@@ -17,7 +17,7 @@
 
 【必背】Haemophilus 需要 X factor（==hemin==）與 V factor（==NAD==），所以長在==巧克力培養基==。
 
-【必背】在 S. aureus 旁邊長出小菌落叫==satellite phenomenon==。
+【必背】在 S. aureus 旁邊長出小菌落叫==satellite phenomenon 衛星現象==。
 
 【必背】Hib 莢膜是==PRP（polyribitol phosphate）==，造成==腦膜炎、會厭炎、蜂窩性組織炎、關節炎==。
 
@@ -33,13 +33,13 @@
 
 【必背】百日咳採檢用==鼻咽吸出物==、合成纖維拭子，==不可用棉棒==；培養基是==Regan-Lowe==。
 
-【必背】Francisella 與 Legionella 都需要==cysteine==，可用==BCYE agar==。
+【必背】Francisella 與 Legionella 都需要==cysteine 半胱胺酸==，可用==BCYE agar==。
 
 【必背】Legionella：水塔、冷氣，==不會人傳人==；特別的檢驗是==尿液抗原==。
 
-【必背】Brucella：==B. melitensis== 羊（最嚴重）、abortus 牛、suis 豬、canis 狗；臨床是==波狀熱==。
+【必背】Brucella：==B. melitensis 馬爾他布氏桿菌== 羊（最嚴重）、abortus 牛、suis 豬、canis 狗；臨床是==波狀熱==。
 
-【易錯陷阱】==Pontiac fever== 是輕症自限；==Legionnaires' disease== 才是高死亡率肺炎。
+【易錯陷阱】==Pontiac fever 龐提亞克熱== 是輕症自限；==Legionnaires' disease 退伍軍人症== 才是高死亡率肺炎。
 
 【易錯陷阱】軟性下疳==痛==、病原 H. ducreyi；硬下疳==不痛==、病原 T. pallidum。
 
@@ -62,4 +62,4 @@
 
 【必懂】四種絕對需氧：==Bordetella、Francisella、Brucella、Legionella==。
 
-【必背】兔熱病最常見型是==ulceroglandular==：蜱咬 → 潰瘍＋局部淋巴結腫大。
+【必背】兔熱病最常見型是==ulceroglandular 潰瘍淋巴結型==：蜱咬 → 潰瘍＋局部淋巴結腫大。

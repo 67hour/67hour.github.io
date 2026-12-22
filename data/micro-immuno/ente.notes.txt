@@ -20,7 +20,7 @@
 
 【必背】V. parahaemolyticus：==海鮮食物中毒、Kanagawa hemolysin（耐熱）==。V. vulnificus：==肝病、血鐵沉積者==死亡率高，傷口或生蠔都會。
 
-【必背】鼠疫 ==Y. pestis==：==鼠蚤==傳；腺鼠疫、肺鼠疫。
+【必背】鼠疫 ==Y. pestis 鼠疫桿菌==：==鼠蚤==傳；腺鼠疫、肺鼠疫。
 
 【易錯陷阱】HUS 是==EHEC==，泌尿道感染才是==UPEC==（P fimbriae、hemolysin）。
 
@@ -54,4 +54,4 @@
 - **第 3 週**：糞便培養陽性、可能腸穿孔。
 - **之後**：少數人菌留在膽囊，變成長期帶菌者。
 
-【臨床連結】其他：==Proteus== 會 swarming、有 urease → 鹼性尿、==鳥糞石==。==Klebsiella== 厚莢膜，台灣常見==化膿性肝膿瘍==，糖尿病人要小心。
+【臨床連結】其他：==Proteus 變形桿菌== 會 swarming、有 urease → 鹼性尿、==鳥糞石==。==Klebsiella 克雷伯氏菌== 厚莢膜，台灣常見==化膿性肝膿瘍==，糖尿病人要小心。

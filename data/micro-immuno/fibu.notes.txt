@@ -4,13 +4,13 @@
 
 【必背】分段數：filovirus ==不分段==；reovirus ==10–12 段==（rotavirus ==11==）；bunyavirus ==3 段 (L、M、S)==；arenavirus ==2 段 (L、S)==。
 
-【必背】四科中唯一沒有套膜、又是雙股 RNA 的是==reovirus==。
+【必背】四科中唯一沒有套膜、又是雙股 RNA 的是==reovirus 呼腸孤病毒==。
 
-【必背】Bunyavirus 多由節肢動物傳播，例外是==hantavirus==，靠吸入==鼠類排泄物==的氣膠。
+【必背】Bunyavirus 多由節肢動物傳播，例外是==hantavirus 漢他病毒==，靠吸入==鼠類排泄物==的氣膠。
 
 【必背】Hantaan virus → ==HFRS（出血熱腎症候群）==；Sin Nombre virus → ==HPS（肺症候群）==，宿主是==鹿鼠==。
 
-【必背】Arenavirus 顆粒內有==宿主核糖體==，電顯像沙粒；基因表現是==ambisense==。
+【必背】Arenavirus 顆粒內有==宿主核糖體==，電顯像沙粒；基因表現是==ambisense 雙向基因==。
 
 【必背】Rotavirus 腹瀉的毒素是==NSP4==，使 Ca²⁺ 湧入腸細胞、水分外流。
 
@@ -20,7 +20,7 @@
 
 【必背】Ebola 與 Marburg 的宿主是==蝙蝠==，要在==BSL-4==操作，致死率 50–90%。
 
-【易錯陷阱】嬰幼兒腸胃炎主因是==rotavirus==，成人是==norovirus==。
+【易錯陷阱】嬰幼兒腸胃炎主因是==rotavirus 輪狀病毒==，成人是==norovirus 諾羅病毒==。
 
 【易錯陷阱】LCMV 會侵犯==CNS==；Lassa 等出血熱==不會==造成 CNS 病灶。
 
@@ -47,4 +47,4 @@ S RNA 上兩個基因方向相反、中間有髮夾。先由基因體直接轉�
 
 【臨床連結】Colorado tick fever 有==雙峰熱==，病毒躲在==紅血球==裡，病毒血症可持續數週到數月，所以康復後不能馬上捐血。
 
-【必懂】Lassa fever 可用==ribavirin==；預防靠把老鼠隔離在食物與住家之外。
+【必懂】Lassa fever 可用==ribavirin 雷巴威林==；預防靠把老鼠隔離在食物與住家之外。

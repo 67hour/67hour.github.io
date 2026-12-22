@@ -20,11 +20,11 @@
 
 【必背】Poxvirus 是==最大==的 DNA 病毒，在==細胞質==複製；parvovirus B19 是==最小==的，而且是==單股== DNA。
 
-【必懂】Acyclovir 先被病毒的==thymidine kinase==磷酸化，再抑制病毒==DNA polymerase==。只對正在複製的病毒有效，==不能清除潛伏==。
+【必懂】Acyclovir 先被病毒的==thymidine kinase 胸腺嘧啶激酶==磷酸化，再抑制病毒==DNA polymerase DNA 聚合酶==。只對正在複製的病毒有效，==不能清除潛伏==。
 
 【必背】CMV 首選==ganciclovir==，對 acyclovir 抗藥時改用==foscarnet==（焦磷酸類似物，不需磷酸化）。
 
-【必背】HPV：E6 對付==p53==、E7 對付==pRb==。Polyomavirus 的==large T antigen==同時結合 p53 與 pRb。Adenovirus：E1A 對==pRb==、E1B 對==p53==。
+【必背】HPV：E6 對付==p53==、E7 對付==pRb==。Polyomavirus 的==large T antigen 大 T 抗原==同時結合 p53 與 pRb。Adenovirus：E1A 對==pRb==、E1B 對==p53==。
 
 【易錯陷阱】Downey cell（非典型淋巴球）是活化的==T 細胞==，被 EBV 感染的才是 B 細胞。
 
@@ -62,4 +62,4 @@
 
 【臨床連結】慢性溶血病人（鐮刀型、球狀紅血球症）感染 B19 會出現==再生不良性危象 (aplastic crisis)==，因為病毒殺死紅血球前驅細胞，而他們的紅血球壽命本來就短。
 
-【臨床連結】單核球增多症被當成細菌性咽炎給了==ampicillin==後，常會出疹。
+【臨床連結】單核球增多症被當成細菌性咽炎給了==ampicillin 安比西林==後，常會出疹。

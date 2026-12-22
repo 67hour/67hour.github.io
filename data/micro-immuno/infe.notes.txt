@@ -14,7 +14,7 @@
 
 【必背】XLA：==BTK== 缺陷 → 沒有成熟 B 細胞。X-linked hyper-IgM：==CD40L== 缺陷 → 不能類別轉換，==IgM 正常或高、IgG 與 IgA 低==。
 
-【必背】CGD：==NADPH oxidase== 缺陷 → 吞得下、殺不死，反覆==catalase(+)== 菌感染。最常見==gp91==，其次==p47==。
+【必背】CGD：==NADPH oxidase NADPH 氧化酶== 缺陷 → 吞得下、殺不死，反覆==catalase(+)== 菌感染。最常見==gp91==，其次==p47==。
 
 【必背】LAD-1：==CD18（β2 integrin）==缺陷 → 白血球出不了血管 → ==沒有膿==。
 

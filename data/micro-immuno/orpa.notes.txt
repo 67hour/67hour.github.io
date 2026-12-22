@@ -14,13 +14,13 @@
 
 【必背】Oseltamivir（口服）、zanamivir（吸入）抑制==NA==，對 A、B 型都有效；amantadine 抑制==M2==，只對 A 型。
 
-【必背】麻疹前驅症狀 3C：==cough、coryza、conjunctivitis==，接著出現==Koplik spots==，再出疹（由頭往下）。
+【必背】麻疹前驅症狀 3C：==cough、coryza、conjunctivitis==，接著出現==Koplik spots 柯氏斑==，再出疹（由頭往下）。
 
 【必背】Mumps 併發症：==睪丸炎==、胰臟炎、腦膜炎、==感音性耳聾==。
 
 【必背】Croup 主因是==parainfluenza virus 1、2 型==：犬吠樣咳嗽、吸氣喘鳴。嬰兒細支氣管炎主因是==RSV==。
 
-【易錯陷阱】German measles (rubella) 屬==Togaviridae==，不是副黏液病毒。
+【易錯陷阱】German measles (rubella) 屬==Togaviridae 披膜病毒科==，不是副黏液病毒。
 
 【易錯陷阱】命名 A/Bangkok/1/79 的 79 是==西元==年；順序是 型／地點／編號／年份。
 

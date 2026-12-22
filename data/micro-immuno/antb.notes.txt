@@ -18,7 +18,7 @@
 
 【必背】CDR==3== 變異最大，因為它落在 ==V-(D)-J 接合處==。
 
-【易錯陷阱】抗體多樣性機制有 gene ==conversion==（雞），沒有 gene ==crossover==。
+【易錯陷阱】抗體多樣性機制有 gene ==conversion==（雞），沒有 gene ==crossover 互換==。
 
 【易錯陷阱】超突變只有==B 細胞==有；TCR 沒有。
 

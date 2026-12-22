@@ -4,13 +4,13 @@
 
 【必懂】感染順序：==進入 → 黏附 → 侵入或定殖 → 逃避免疫 → 造成傷害 → 離開==。
 
-【必背】黏附靠==adhesin==（多在 fimbriae）。黏上後做==biofilm==，數量夠了用==quorum sensing==一起開始做毒力因子。
+【必背】黏附靠==adhesin==（多在 fimbriae）。黏上後做==biofilm 生物膜==，數量夠了用==quorum sensing 群體感應==一起開始做毒力因子。
 
 【必背】A-B toxin：==A 有酵素活性==、==B 負責結合==。G(+) 與 G(−) ==都會做==。
 
 【必背】Superantigen 把==MHC II 與 TCR Vβ==直接夾住，==非專一性==活化大量 T 細胞。代表：==TSST-1、SpeA、葡萄球菌腸毒素==。
 
-【必懂】內毒素 = ==Lipid A== → LBP → ==CD14／TLR4== → ==IL-1、TNF-α、IL-6== → 發燒、休克。用==鱟試劑 (LAL)==檢測。
+【必懂】內毒素 = ==Lipid A 脂質 A== → LBP → ==CD14／TLR4== → ==IL-1、TNF-α、IL-6== → 發燒、休克。用==鱟試劑 (LAL)==檢測。
 
 【必背】致病島（pathogenicity island）：毒力基因集中的==染色體區段==，可以==水平轉移==。
 

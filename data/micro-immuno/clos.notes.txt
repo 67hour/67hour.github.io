@@ -34,7 +34,7 @@
 
 【必背】C. septicum：==內源性、無外傷==的氣性壞疽，和==大腸癌、白血病==有關，會 swarming。
 
-【必背】破傷風毒素：擋住==GABA／glycine== 釋放 → ==痙攣性==麻痺。肉毒毒素：切==SNARE==、擋住==acetylcholine== → ==弛緩性==麻痺。
+【必背】破傷風毒素：擋住==GABA／glycine== 釋放 → ==痙攣性==麻痺。肉毒毒素：切==SNARE==、擋住==acetylcholine 乙醯膽鹼== → ==弛緩性==麻痺。
 
 【必背】破傷風有==類毒素疫苗==；肉毒==沒有==常規疫苗，用三價抗毒素 (A、B、E)。
 
@@ -42,7 +42,7 @@
 
 【必背】Bacteroides fragilis：==革蘭氏陰性==、耐==20% 膽汁==、==莢膜==促成膿瘍、有 β-lactamase。
 
-【必背】牙周炎 red complex：==P. gingivalis、T. forsythia、T. denticola==。P. gingivalis 的毒力是==gingipains==。
+【必背】牙周炎 red complex：==P. gingivalis、T. forsythia、T. denticola==。P. gingivalis 的毒力是==gingipains 牙齦蛋白酶==。
 
 【易錯陷阱】C. perfringens ==沒有鞭毛==；C. tetani 與 C. septicum 會動。
 
