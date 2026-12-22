@@ -129,7 +129,8 @@
    "sets": []
   },
   {
-   "id": "micro-immuno", "guide": true,
+   "id": "micro-immuno",
+   "guide": true,
    "title": "微生物與免疫學",
    "en": "Microbiology and immunology",
    "term": "2-1",
@@ -226,7 +227,8 @@
      "ready": true,
      "exam": "期末",
      "points": 8,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "pico",
@@ -234,7 +236,8 @@
      "ready": true,
      "exam": "期末",
      "points": 7,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "orpa",
@@ -242,7 +245,8 @@
      "ready": true,
      "exam": "期末",
      "points": 8,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "fibu",
@@ -250,7 +254,8 @@
      "ready": true,
      "exam": "期末",
      "points": 8,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "tofl",
@@ -258,7 +263,8 @@
      "ready": true,
      "exam": "期末",
      "points": 4,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "hepa",
@@ -266,7 +272,8 @@
      "ready": true,
      "exam": "期末",
      "points": 4,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "reto",
@@ -274,7 +281,8 @@
      "ready": true,
      "exam": "期末",
      "points": 7,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "auto",
@@ -282,7 +290,8 @@
      "ready": true,
      "exam": "期末",
      "points": 4,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "tran",
@@ -290,7 +299,8 @@
      "ready": true,
      "exam": "期末",
      "points": 4,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "hype",
@@ -298,7 +308,8 @@
      "ready": true,
      "exam": "期末",
      "points": 8,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "tumo",
@@ -306,7 +317,8 @@
      "ready": true,
      "exam": "期末",
      "points": 8,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "vacc",
@@ -314,7 +326,8 @@
      "ready": true,
      "exam": "期末",
      "points": 8,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "haem",
@@ -322,7 +335,8 @@
      "ready": true,
      "exam": "期末",
      "points": 7,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "myco",
@@ -330,7 +344,8 @@
      "ready": true,
      "exam": "期末",
      "points": 7,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "clos",
@@ -338,7 +353,8 @@
      "ready": true,
      "exam": "期末",
      "points": 7,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "spir",
@@ -346,7 +362,8 @@
      "ready": true,
      "exam": "期末",
      "points": 7,
-     "flow": true
+     "flow": true,
+     "teach": true
     },
     {
      "id": "nat",

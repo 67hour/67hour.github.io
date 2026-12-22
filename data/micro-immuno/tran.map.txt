@@ -1,0 +1,37 @@
+移植免疫與排斥
+  移植物分類
+    Autograft 自體
+    Isograft 同卵雙胞胎
+    Allograft 同種異體
+    Xenograft 異種：抗 α-Gal
+  為什麼反應強
+    1–10% T 細胞認異體 MHC
+    次要組織相容性抗原：H-Y
+    手足 HLA 全合 25%
+  辨識途徑
+    直接
+      捐贈者 APC
+      CD4、CD8 → 急性
+    間接
+      受贈者 APC 處理後呈現
+      CD4、抗體 → 慢性
+  三種排斥
+    超急性：分鐘～小時
+      既存抗體＋補體 → 血栓
+      預防：crossmatch、ABO
+    急性：天～週
+      T 細胞、新生抗體
+    慢性：月～年
+      內膜增厚、纖維化
+  藥物擋哪一步
+    表面：anti-CD3、alemtuzumab（CD52）
+    訊號 2：belatacept（B7）
+    Calcineurin：cyclosporin、tacrolimus
+    IL-2 受體：basiliximab
+    mTOR：sirolimus
+    核苷酸：mycophenolate、azathioprine
+  造血幹細胞移植
+    GVHD：捐贈者成熟 T 細胞
+      皮膚、腸道、肝臟
+    GVL：殺殘存白血病
+    MLR 預測 GVHD

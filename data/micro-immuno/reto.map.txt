@@ -1,0 +1,38 @@
+反轉錄病毒與 prion
+  反轉錄病毒
+    兩條 (+)ssRNA、套膜
+    RT、integrase、protease
+    gag 骨架、pol 酵素、env 外套
+    整合成 provirus → 終身
+  HIV
+    進入
+      gp120 → CD4＋CCR5／CXCR4
+      gp41 → 融合
+    附屬蛋白
+      Tat 轉錄、Rev 運 RNA
+      Nef 降 CD4、Vif 擋 APOBEC3G
+    病程
+      急性期
+      臨床潛伏期
+      AIDS：CD4 < 200
+    CD4 死亡
+      病毒裂解
+      Pyroptosis
+    伺機感染
+      Pneumocystis 肺炎
+      CMV、MAC、弓形蟲
+      Kaposi sarcoma（HHV-8）
+    藥物（至少三種）
+      CCR5、融合抑制劑
+      NRTI、NNRTI
+      -tegravir 整合酶
+      -navir 蛋白酶
+  致癌
+    RSV（Rous）：src、急性
+    HTLV-1：Tax、ATLL、慢性
+  Prion
+    α-helix → β-sheet
+    沒有核酸、沒有免疫反應
+    羊搔癢症、狂牛症
+    CJD、GSS、FFI、Kuru
+    海綿狀腦

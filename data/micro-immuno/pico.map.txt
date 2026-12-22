@@ -1,0 +1,27 @@
+小 RNA 病毒與冠狀病毒
+  共通：(+)ssRNA
+    直接轉譯成 polyprotein
+    病毒 protease 切開
+    裸 RNA 就有感染力
+  Picornavirus（無套膜）
+    酒精無效 → 漂白水
+    裂解釋放
+    Enterovirus
+      耐酸、37°C、糞口
+      Poliovirus
+        前角運動神經元
+        Salk 去活化注射
+        Sabin 減毒口服
+      EV71、CVA16：手足口病
+      Coxsackie B：心肌炎
+    Rhinovirus
+      不耐酸、33°C
+      ICAM-1
+      >100 血清型 → 無疫苗
+    Aphthovirus：口蹄疫（偶蹄）
+  Coronavirus（有套膜）
+    最大的 RNA 病毒
+    酒精、肥皂有效
+    SARS-CoV：ACE2、蝙蝠
+    MERS-CoV：DPP4、駱駝、致死最高
+    SARS-CoV-2：ACE2、症狀前就傳染

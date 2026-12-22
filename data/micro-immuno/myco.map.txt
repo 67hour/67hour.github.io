@@ -1,0 +1,32 @@
+分枝桿菌與放線菌
+  蠟質細胞壁
+    Mycolic acid
+    抗酸染色：紅色
+    長很慢（18–24 小時）
+  結核 M. tuberculosis
+    致病
+      住在肺泡巨噬細胞
+      擋吞噬體—溶體融合
+      IL-12 → Th1 → IFN-γ
+      肉芽腫、乾酪性壞死
+      不產毒素
+    病程
+      初次：Ghon complex
+      潛伏：約九成
+      再活化：上肺葉、會傳染
+    檢查
+      TST：硬塊 5／10／15 mm
+      IGRA：不受 BCG 影響
+      分不出潛伏或發病
+    治療
+      RIPE 2 個月 → RI 4 個月
+      MDR：INH＋RIF 都抗藥
+    BCG：減毒 M. bovis
+  麻風 M. leprae
+    不能人工培養（犰狳）
+    皮膚、Schwann cell
+    結核樣型 TL：免疫強、菌少
+    結節型 LL：免疫弱、菌多
+  放線菌
+    Nocardia：需氧、弱抗酸、土壤、磺胺
+    Actinomyces：厭氧、口腔、硫磺顆粒、penicillin

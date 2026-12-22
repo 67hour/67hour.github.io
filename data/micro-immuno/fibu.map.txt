@@ -1,0 +1,26 @@
+絲狀、呼腸孤、本洋與沙狀病毒
+  Filovirus（1 段）
+    Ebola、Marburg
+    蝙蝠、體液
+    細胞激素風暴 → 血管滲漏 → 休克
+    BSL-4
+  Reovirus（10–12 段）
+    唯一：無套膜、dsRNA
+    Rotavirus（11 段）
+      VP4 被切才活化
+      NSP4 毒素
+      VP7 = G、VP4 = P、VP6 = 群
+      口服疫苗
+    Colorado tick fever
+      蜱、躲在紅血球、雙峰熱
+  Bunyavirus（3 段 L M S）
+    多由蚊、蜱、蠅傳播
+    例外 Hantavirus：吸入鼠排泄物
+      Hantaan → HFRS（腎）
+      Sin Nombre → HPS（肺）
+  Arenavirus（2 段）
+    夾帶宿主核糖體
+    Ambisense：N 早、醣蛋白晚
+    鼠類
+    LCMV：中樞神經
+    Lassa：出血熱、ribavirin

@@ -1,0 +1,35 @@
+疱疹、痘、腺與其他 DNA 病毒
+  疱疹病毒（套膜、dsDNA、終身潛伏）
+    α：感覺神經節
+      HSV-1：三叉、唇疱疹、腦炎
+      HSV-2：腰薦、生殖器
+      VZV：背根、水痘 → 帶狀疱疹
+    β：骨髓系、淋巴球
+      CMV：owl's eye、先天感染、視網膜炎
+      HHV-6、7：玫瑰疹
+    γ：B 細胞
+      EBV：單核球增多症、Burkitt、鼻咽癌
+      HHV-8：Kaposi sarcoma
+    基因三波 IE → E → L
+    藥物
+      Acyclovir：靠病毒 TK
+      Ganciclovir：CMV
+      Foscarnet：不需磷酸化
+  痘病毒
+    最大、細胞質複製
+    自帶 RNA polymerase
+    Guarnieri body
+    天花：一種血清型
+  腫瘤病毒
+    HPV：E6 → p53、E7 → pRb
+      16、18 子宮頸癌
+      6、11 生殖器疣
+    Polyoma：large T
+      BK 腎、JC 腦（PML）
+    Adenovirus：E1A → pRb、E1B → p53
+      結膜炎、出血性膀胱炎
+  Parvovirus B19
+    最小、單股 DNA
+    第五病
+    再生不良性危象
+    胎兒水腫

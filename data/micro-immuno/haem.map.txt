@@ -1,0 +1,37 @@
+嗜血桿菌與其他 G(−) 桿菌
+  Haemophilus
+    需 X（hemin）、V（NAD）
+      巧克力培養基
+      衛星現象
+    H. influenzae b
+      PRP 莢膜
+      腦膜炎、會厭炎、關節炎
+      結合型疫苗
+    H. ducreyi：軟性下疳（痛）
+    H. aegyptius：結膜炎
+  Bordetella pertussis
+    黏附：FHA、pertactin
+    毒素
+      TCT：纖毛停擺
+      PT：關 Giα → cAMP ↑
+    三期
+      黏膜期（最會傳染）
+      發作期（whoop）
+      恢復期
+    鼻咽拭子、Regan-Lowe
+  胞內寄生
+    Brucella
+      羊（最嚴重）、牛、豬、狗
+      波狀熱
+      赤蘚醇
+    Francisella
+      蜱、兔
+      潰瘍淋巴結型最常見
+    Legionella
+      水霧、不人傳人
+      尿液抗原、BCYE
+      Pontiac fever 是輕症
+  動物咬傷
+    Pasteurella：貓狗
+  共通點
+    絕對需氧：Bordetella、Francisella、Brucella、Legionella

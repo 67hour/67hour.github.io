@@ -7,6 +7,8 @@ for s in json.loads((R / "index.json").read_text())["subjects"]:
         if not c.get("ready") or c.get("nat"): continue
         d = R / s["id"]
         if c.get('notes') is not False and not (d / f'{c["id"]}.notes.txt').exists(): bad.append(f'缺少 {c["id"]}.notes.txt')
+        for k in ("teach", "map") if c.get("teach") else ():
+            if not (d / f'{c["id"]}.{k}.txt').exists(): bad.append(f'缺少 {c["id"]}.{k}.txt')
         ids = set()
         for q in json.loads((d / f'{c["id"]}.questions.json').read_text()):
             n += 1

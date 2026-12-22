@@ -1,0 +1,37 @@
+螺旋體、黴漿菌、披衣菌、立克次體
+  螺旋體（endoflagella、暗視野）
+    Treponema 梅毒
+      一期：無痛硬下疳
+      二期：手掌腳掌紅疹
+      三期：不傳染
+      篩檢 VDRL、RPR；確認 TPPA、FTA-ABS
+      Penicillin
+    Borrelia
+      萊姆病：硬蜱、遊走性紅斑
+      回歸熱：抗原變異
+    Leptospira
+      鼠尿、淹水
+      Weil：黃疸＋腎衰竭
+  Mycoplasma
+    沒有細胞壁、有固醇
+    P1 adhesin
+    Walking pneumonia
+    L form：無固醇、可恢復
+  Chlamydia
+    EB 感染、RB 複製
+    A–C 砂眼
+    D–K 性病、新生兒
+    L1–L3 LGV
+    是細菌：DNA＋RNA、核糖體
+  立克次體（血管內皮）
+    落磯山斑疹熱：蜱
+    流行性斑疹傷寒：體蝨
+    地方性斑疹傷寒：跳蚤
+    恙蟲病：恙蟎、焦痂
+  Coxiella（Q 熱）
+    吸入，不需病媒
+    SCV 感染、LCV 複製
+    急性 phase II；慢性 I＋II
+  用藥
+    β-lactam 對三者無效
+    Doxycycline、macrolide

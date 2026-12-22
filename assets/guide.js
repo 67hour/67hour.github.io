@@ -19,5 +19,26 @@ window.Guide=(()=>{
     el("p",{class:"trap"},el("b",{},"易錯　"),bold(k.x)),k.m?el("p",{class:"tip"},el("b",{},"記法　"),bold(k.m)):null,
     el("div",{class:"tabs"},el("a",{class:"btn",href:`#/point/${s.id}/${k.id}`},"練這個考點"),el("a",{class:"btn",href:`#/guide/${s.id}/${k.l}`},`看圖解第 ${k.l} 課`)));
   const cards=(s,l)=>l.length?el("div",{},l.map(k=>card(s,k))):null;
-  return {load,fig,lesson,cards};
+  /* 上課：data/<科目>/<章>.teach.txt。::flow 流程、::vs 對照、::fig 課.圖、::main 這章的圖解、::ask 想一想 */
+  function teach(src,g,flow){
+    const box=el("article",{class:"teach"}),heads=[];let buf=[];
+    const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
+    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/^([^\n>#-].*)$/gm,"$1\n")))};
+    for(const l of src.split("\n")){
+      const m=/^::(\w+) ?(.*)$/.exec(l);
+      if(l.startsWith("## ")){flush();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
+      if(l.startsWith("> ")){box.append(el("p",{class:"lead"},bold(l.slice(2))));continue}
+      if(!m){buf.push(l);continue}
+      flush();const [,k,x]=m;
+      if(k==="flow")box.append(el("ol",{class:"chain"},x.split(" > ").map(p=>{const [a,b]=cut(p,"|");return el("li",{},el("b",{},a),b?el("span",{},b):null)})));
+      else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},a),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
+      else if(k==="fig"&&g){const [a,b]=x.split(".");box.append(fig(g.lessons[a-1].f[b-1]))}
+      else if(k==="main"&&flow)box.append(flowFigure(flow,el));
+      else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
+    }
+    flush();
+    box.querySelector(".route")?.append(el("b",{},"這章的路線"),el("ol",{},heads.map(h=>el("li",{},el("button",{type:"button",onclick:()=>h.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},h.textContent.replace(/^\d+\. /,""))))));
+    return box;
+  }
+  return {teach,load,fig,lesson,cards};
 })();

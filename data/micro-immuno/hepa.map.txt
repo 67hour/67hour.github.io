@@ -1,0 +1,29 @@
+肝炎病毒
+  糞口：無套膜、不變慢性
+    HAV
+      Picorna、(+)RNA
+      IgM 診斷、有疫苗
+    HEV
+      孕婦第三期約 20% 死亡
+  血液：有套膜、會變慢性
+    HBV
+      唯一 DNA
+      cccDNA → pgRNA → 反轉錄
+      沒有 integrase
+      嬰兒九成慢性、成人九成清除
+      傷害來自 CTL
+    HCV
+      Flavi、NS5B 無校對
+      60–85% 慢性、無疫苗
+      DAA 可治癒
+    HDV
+      借 HBsAg
+      Superinfection 較嚴重
+      B 肝疫苗可防
+  B 肝血清
+    HBsAg：正在感染
+    HBeAg：高傳染
+    anti-HBs：保護力
+    anti-HBc：真的感染過
+      IgM：急性、空窗期
+    疫苗：只有 anti-HBs

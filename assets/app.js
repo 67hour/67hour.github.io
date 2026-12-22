@@ -65,17 +65,17 @@ const chapter=(sid,cid)=>{const k=sid+"/"+cid;return cache[k]||=load(sid,cid).ca
 const warm=(s,l=chapters(s))=>Promise.all(l.filter(c=>c.ready).map(c=>chapter(s.id,c.id)));
 async function load(sid,cid){
   const k=sid+"/"+cid;
-  const c=subject(sid)?.chapters.find(c=>c.id===cid),d="data/"+sid+"/";let notes="",qs=[],figs=[],flow=null;
+  const c=subject(sid)?.chapters.find(c=>c.id===cid),d="data/"+sid+"/";let notes="",qs=[],figs=[],flow=null,teach="",map="";
   /* 各科的「一階國考題」和國考區共用同一批題目，紀錄也共用 */
   if(c?.nat){const all=[],hit=q=>(!c.tags||q.tags.some(t=>c.tags.includes(t)))&&(!c.not||!q.tags.some(t=>c.not.includes(t)));for(const n of await warm(subject("nat-1")))all.push(...n.all.filter(q=>q.b===sid&&hit(q)));return {notes:"",all,qs:all.filter(usable),figs:[],cards:[]}}
   if(c?.ready){
-    if(c.notes!==false)notes=await get(d+cid+".notes.txt");qs=await get(d+cid+".questions.json",1);if(c.flow)flow=await get(d+cid+".flow.json",1);
+    if(c.notes!==false)notes=await get(d+cid+".notes.txt");qs=await get(d+cid+".questions.json",1);if(c.flow)flow=await get(d+cid+".flow.json",1);if(c.teach)[teach,map]=await Promise.all([get(d+cid+".teach.txt"),get(d+cid+".map.txt")]);
     for(const f of c.figures||[]){const j=await get(d+f+".figure.json",1);j.id=f;if(j.image.endsWith(".svg"))j.svg=await get(d+j.image);else j.image=d+j.image;figs.push(j)}
   }
   const own=packed(sid,cid).filter(p=>p.notes);if(own.length)notes=own.map(p=>p.notes).join("\n\n---\n\n");
   for(const p of packed(sid,cid)){qs=qs.concat(p.questions||[]);figs=figs.concat(p.figures||[])}
   qs=qs.map(q=>{q={options:[],...q,key:k+"/"+q.id,ans:[].concat(q.answer??[])};return window.Crew?Crew.apply(q):q});
-  return {notes,flow,all:qs,qs:qs.filter(usable),figs,cards:cards(k,notes)};
+  return {notes,flow,teach,map,all:qs,qs:qs.filter(usable),figs,cards:cards(k,notes)};
 }
 const allReady=()=>IX.subjects.flatMap(s=>chapters(s).filter(c=>c.ready&&!c.nat).map(c=>({s,c})));
 const due=()=>Object.keys(S.cards).filter(k=>S.cards[k].due<=today());
@@ -301,8 +301,10 @@ function mode(m){
 }
 
 /* 平時模式：每章五步 */
-const STEP=[["read","讀重點",""],["flow","看圖解","/flow"],["cards","必背卡","/cards"],["fig","認圖","/fig"],["quiz","做題","/quiz"]];
-const stepsOf=d=>STEP.filter(([k])=>k==="read"?d.notes:k==="flow"?d.flow:k==="cards"?d.cards.length:k==="fig"?d.figs.length:d.qs.length);
+const STEP=[["teach","上課",""],["read","讀重點",""],["flow","看圖解","/flow"],["cards","必背卡","/cards"],["fig","認圖","/fig"],["quiz","做題","/quiz"]];
+/* 有「上課」的章節：第一頁是上課，重點移到 /read，圖解已經放在課文裡 */
+const TSTEP=STEP.filter(x=>x[0]!=="flow").map(x=>x[0]==="read"?["read","讀重點","/read"]:x);
+const stepsOf=d=>(d.teach?TSTEP:STEP).filter(([k])=>k==="teach"?d.teach:k==="read"?d.notes:k==="flow"?d.flow:k==="cards"?d.cards.length:k==="fig"?d.figs.length:d.qs.length);
 const mark=(k,step)=>{(S.step[k]||={})[step]=Date.now();save()};
 const ticks=(k,d)=>el("ol",{class:"path"},stepsOf(d).map(([id,t,u])=>{const ok=S.step[k]?.[id];return el("li",{class:ok?"done":null},el("a",{href:"#/"+k+u},t,ok?el("span",{class:"sr"},"（已完成）"):null))}));
 
@@ -423,10 +425,11 @@ async function cram(){
 }
 
 /* 心智圖：由重點的標題自動產生（markmap） */
-async function mindmap(title,notes){
+async function mindmap(title,notes,outline){
   const root={content:title,children:[]},st=[[0,root]],txt=t=>html(marked.parseInline(t.replace(/==(.+?)==/g,"$1").replace(/【[^】]+】/g,"")));
   const cut=t=>t.length>46?t.slice(0,45).replace(/[*`]+$/,"")+"…":t;
-  for(const k of marked.lexer(notes)){
+  if(outline){const l=outline.split("\n").filter(x=>x.trim());root.content=txt(l[0].trim());const q=[[0,root]];for(const x of l.slice(1)){const d=x.search(/\S/),n={content:txt(x.trim()),children:[]};while(q[q.length-1][0]>=d)q.pop();n.payload={c:q.length===1?root.children.length:q[q.length-1][1].payload.c};q[q.length-1][1].children.push(n);q.push([d,n])}}
+  else for(const k of marked.lexer(notes)){
     const top=()=>st[st.length-1][1];
     if(k.type==="heading"){while(st[st.length-1][0]>=k.depth)st.pop();const n={content:txt(k.text),children:[]};top().children.push(n);st.push([k.depth,n])}
     else if(k.type==="list")k.items.forEach(i=>top().children.push({content:txt(cut(i.text.split("\n")[0].replace(/\*\*/g,""))),children:[]}));
@@ -434,10 +437,10 @@ async function mindmap(title,notes){
     else if(k.type==="table")k.rows.forEach(r=>top().children.push({content:txt(cut(r[0].text.replace(/\*\*/g,""))),children:[]}));
   }
   const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("class","mm");svg.setAttribute("aria-label",title+"心智圖");
-  const w=el("div",{class:"mmw"},svg);
+  const w=el("div",{class:"mmw"+(outline?" big":"")},svg);
   await lib("assets/vendor/d3.min.js");await lib("assets/vendor/markmap-view.js");
-  const css=getComputedStyle(document.documentElement),pal=["--art","--vein","--ok","--mut"].map(v=>css.getPropertyValue(v).trim());
-  setTimeout(()=>{const m=markmap.Markmap.create(svg,{duration:0,maxWidth:260,initialExpandLevel:2,color:n=>pal[(+(n.state?.path||"").split(".")[1]||0)%4]},root);setTimeout(()=>m.fit(),50)});
+  const css=getComputedStyle(document.documentElement),pal=outline?dark()||S.mode==="sprint"?["#6fd3a6","#8dbaff","#ffbe6b","#ff8a80","#c9a7ff","#7fd6e0"]:["#1a6b4d","#1c5fa8","#9a5b00","#b3261e","#6b3fa0","#0f7480"]:["--art","--vein","--ok","--mut"].map(v=>css.getPropertyValue(v).trim());
+  setTimeout(()=>{const m=markmap.Markmap.create(svg,{duration:0,maxWidth:260,initialExpandLevel:outline?innerWidth<700?2:-1:2,spacingVertical:outline?7:5,color:n=>pal[n.payload?.c!=null?n.payload.c%pal.length:(+(n.state?.path||"").split(".")[1]||0)%pal.length]},root);setTimeout(()=>m.fit(),50)});
   return [el("p",{class:"mut"},"點圓點展開或收合，拖曳可移動，滾輪或雙指縮放。"),w];
 }
 
@@ -629,17 +632,18 @@ const V={
     if(c.nat||c.notes===false){location.replace("#/practice/"+k);return head}
     const g=await Guide.load(s),kn=g?g.know.filter(x=>x.ch.includes(cid)):[],les=g?g.lessons.map((l,i)=>[l,i]).filter(([l])=>l.ch.includes(cid)):[],aim=["aim",`考點 ${kn.length}`,kn.length];
     const past=d.qs.filter(isPast),qs=calm||!past.length?d.qs:past,short=calm?"":condense(d.notes);
-    const tabs=(calm?[["","重點",d.notes],["flow","圖解",d.flow],aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
+    const tabs=(calm?[...(d.teach?[["","上課",1],["read","重點",d.notes]]:[["","重點",d.notes],["flow","圖解",d.flow]]),aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
       :[["","考點速讀",d.notes],["flow","圖解",d.flow],aim,["cards",`必背卡 ${d.cards.length}`,d.cards.length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
     const nav=el("div",{class:"tabs"},tabs.map(t=>el("a",{class:"btn",href:base+(t[0]&&"/"+t[0]),"aria-current":(tab||"")===t[0]?"page":null},t[1])));
-    const step=STEP.filter(x=>stepsOf(d).includes(x)),nx=id=>{const i=step.findIndex(x=>x[0]===id),n=step[i+1];return n?el("a",{class:"btn pri",href:base+n[2]},"下一步："+n[1]):el("a",{class:"btn pri",href:"#/"},"這章讀完了，回首頁")};
+    const step=stepsOf(d),nx=id=>{const i=step.findIndex(x=>x[0]===id),n=step[i+1];return n?el("a",{class:"btn pri",href:base+n[2]},"下一步："+n[1]):el("a",{class:"btn pri",href:"#/"},"這章讀完了，回首頁")};
     let body;
-    if(tab==="map")body=await mindmap(c.title,d.notes);
+    if(tab==="map")body=await mindmap(c.title,d.notes,d.map);
     else if(tab==="flow"&&d.flow){await lib("assets/flow.js");const w=el("div");w.append(el("button",{class:"pri",onclick(){mark(k,"flow");w.replaceChildren(nx("flow"))}},"看懂了"));body=[flowFigure(d.flow,el),...les.flatMap(([l,i])=>[el("h2",{},"圖解課："+l.t),...l.f.map(Guide.fig),el("p",{},el("a",{class:"btn",href:`#/guide/${s.id}/${i+1}`},`從第 ${i+1} 課連貫讀`))]),calm?w:null]}
     else if(tab==="aim")body=[Guide.cards(s,kn)];
     else if(tab==="cards"){const w=el("div");body=[drill(shuffle(d.cards).map(card=>({card})),()=>{mark(k,"cards");if(calm)w.append(nx("cards"))}),w]}
     else if(tab==="fig"){const w=el("div");body=[...d.figs.map(f=>figure(f,()=>{mark(k,"fig");w.replaceChildren(nx("fig"))})),w]}
     else if(tab==="quiz")body=calm?quiz(d.qs,null,()=>mark(k,"quiz")):[drill(spread(qs,qs.length).map(q=>({q})))];
+    else if(calm&&d.teach&&!tab){const w=el("p",{style:"margin-top:40px"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"))}},"這章聽懂了"));body=[Guide.teach(d.teach,g,d.flow),w]}
     else body=calm?[md(d.notes),el("p",{style:"margin-top:40px"},el("button",{class:"pri",onclick(){mark(k,"read");this.replaceWith(nx("read"))}},"我讀完了"))]
       :[short?md(short):el("p",{},"這一章的重點還沒有標記【必背】等標籤，先看完整版。"),short?el("details",{},el("summary",{},"看完整重點"),md(d.notes)):md(d.notes)];
     return [...head,nav,...body];

@@ -1,0 +1,26 @@
+正、副黏液病毒
+  共通：(−)ssRNA、套膜、自帶 RdRp
+  正黏液：流感
+    分段：A、B 8 段，C 7 段
+    細胞核複製（cap snatching）
+    HA：黏附＋融合
+    NA：釋放
+    分型看 NP、M1；亞型看 HA、NA
+    變異
+      Drift：點突變 → 每年流行
+      Shift：重配 → 大流行，只有 A
+    藥物
+      Amantadine：M2、只對 A
+      Oseltamivir：NA
+  副黏液（不分段、細胞質、F 蛋白融合）
+    Measles
+      3C → Koplik → 疹
+      免疫失憶
+      ADEM、MIBE、SSPE
+    Mumps
+      睪丸炎、胰臟炎、耳聾
+    Parainfluenza：croup
+    RSV：嬰兒細支氣管炎
+    hMPV
+  易混
+    德國麻疹是 Togaviridae

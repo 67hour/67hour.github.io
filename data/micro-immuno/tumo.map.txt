@@ -1,0 +1,39 @@
+腫瘤免疫
+  為什麼認得
+    新抗原：突變的胜肽
+    AFP：胎兒蛋白又出現
+    記憶性＋專一性
+  3E 免疫編輯
+    Elimination 清除
+    Equilibrium 平衡
+    Escape 逃脫
+  誰來殺
+    CTL：要 MHC I
+    NK：MHC I 消失才殺
+      CD16 → ADCC
+    M1 巨噬細胞（IFN-γ 誘導）
+    γδ T、NKT、CD4
+  腫瘤怎麼躲
+    降 MHC I（>50%）
+    不表現 B7、表現 PD-L1
+    IL-10、TGF-β
+    IDO 分解色胺酸
+    招來 Treg、MDSC、M2
+  兩個煞車
+    CTLA-4：搶 B7，在淋巴結
+      Allison
+    PD-1：接 PD-L1，在組織
+      本庶佑
+    解除 → 自體免疫副作用
+  治療
+    單株抗體
+      Rituximab：CD20
+      Trastuzumab：HER2
+    CAR-T
+      scFv＋CD3ζ＋共刺激
+      不需 MHC
+      副作用：細胞激素風暴
+  胎盤也用同一招
+    沒有 MHC I、II
+    HLA-G 安撫 NK
+    IDO、IL-10、Treg

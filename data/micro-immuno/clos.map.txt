@@ -1,0 +1,35 @@
+梭菌與厭氧菌
+  共通
+    G(+)、絕對厭氧、孢子
+    靠外毒素
+    外傷先清創
+  神經毒素（切 SNARE）
+    破傷風
+      逆行到脊髓
+      擋 GABA、glycine → 痙攣
+      靠臨床診斷
+      清創＋TIG＋類毒素
+    肉毒
+      留在神經肌肉接合處
+      擋 acetylcholine → 弛緩
+      驗毒素
+      嬰兒：蜂蜜
+  腸道
+    C. difficile
+      抗生素後
+      毒素 A、B（B 較毒）
+      偽膜性腸炎
+      口服 vancomycin、糞便移植
+    C. perfringens
+      A 型：食物中毒
+      C 型：beta 毒素、壞死性腸炎
+  氣性壞疽
+    C. perfringens：外傷、alpha 毒素（卵磷脂酶）
+    C. septicum：內源、大腸癌、swarming
+  AB 毒素
+    是：破傷風、肉毒
+    不是：perfringens alpha、difficile A／B
+  其他厭氧菌
+    B. fragilis：G(−)、莢膜、膿瘍
+    C. acnes：青春痘、人工關節
+    Actinomyces：硫磺顆粒
