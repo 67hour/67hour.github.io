@@ -1,0 +1,26 @@
+胺基酸衍生物、Heme 與代謝疾病
+  Tyrosine
+    DOPA → dopamine → NE → Epi
+      PLP、維生素 C＋銅、SAM
+    Tyrosinase → 黑色素
+  其他原料
+    Trp → serotonin、melatonin、niacin
+    Glu → GABA
+    His → histamine
+    Arg → NO、creatine
+  輔因子
+    PLP：脫羧、轉胺、ALA
+    BH₄：Phe、Tyr、Trp hydroxylase、NOS
+  Heme 合成
+    ALA synthase：速率決定
+    鉛：ALA dehydratase、ferrochelatase
+  Heme 分解
+    Biliverdin → bilirubin
+    未結合：溶血、新生兒
+    結合：膽道阻塞
+  代謝疾病
+    PKU：老鼠味
+    黑尿症：尿變黑
+    楓糖尿病
+    高胱胺酸尿：水晶體往下
+    白化症

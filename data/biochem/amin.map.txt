@@ -1,0 +1,26 @@
+胺基酸分解與尿素循環
+  拿掉氮
+    轉胺：PLP（B6）
+    集中到 glutamate
+    GDH：ADP 開、GTP 關
+  運送氮
+    肌肉：alanine
+    其他：glutamine
+  尿素循環
+    CPS I：速率決定、N-acetylglutamate
+    兩個氮：NH₄⁺、aspartate
+    粒線體 → 細胞質
+    OTC 缺乏：X 連鎖、orotic acid 高
+    CPS I 缺乏：orotic acid 不高
+  氨中毒
+    TCA 停擺
+    星狀膠細胞水腫
+  碳架
+    純生酮：Leu、Lys
+    兩性：Ile、Phe、Tyr、Trp、Thr
+    必需：PVT TIM HALL
+  一碳代謝
+    THF：dTMP、嘌呤
+    SAM：甲基化
+    B12：兩個反應
+      缺乏 → MMA 升高

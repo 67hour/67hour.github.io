@@ -1,0 +1,24 @@
+脂肪酸氧化與酮體
+  動員
+    升糖素、腎上腺素 → 脂解
+    脂肪酸搭 albumin
+    甘油 → 肝做糖
+  進粒線體
+    活化：花 2 ATP
+    CPT-I：速率決定
+      Malonyl-CoA 抑制
+    Carnitine、CPT-II
+  β 氧化四步
+    FAD、加水、NAD⁺、硫解
+    16C：7 刀、8 個 acetyl-CoA、106 ATP
+  奇數碳
+    Propionyl-CoA
+    Biotin → B12 → succinyl-CoA
+    可以做糖
+  酮體
+    原因：acetyl-CoA 多、OAA 少
+    肝粒線體、HMG-CoA synthase
+    肝沒有 thiophorase
+    糖尿病酮酸中毒
+  疾病
+    MCAD 缺乏：低血糖、低酮體

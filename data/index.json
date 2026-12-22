@@ -465,31 +465,36 @@
      "id": "fato",
      "title": "脂肪酸氧化與酮體",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "lips",
      "title": "脂質合成、膽固醇與膜脂",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "orga",
      "title": "器官間代謝與荷爾蒙",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "amin",
      "title": "胺基酸分解與尿素循環",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "deri",
      "title": "胺基酸衍生物、Heme 與代謝疾病",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "nat",
@@ -595,55 +600,64 @@
      "id": "epin",
      "title": "流行病學概論與預防",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "meas",
      "title": "疾病的測量",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "dyna",
      "title": "傳染病動態與疫情調查",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "scre",
      "title": "篩檢與診斷工具",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "tria",
      "title": "預後與臨床試驗",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "desi",
      "title": "研究設計",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "risk",
      "title": "風險估計",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "bias",
      "title": "偏差、干擾與交互作用",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "caus",
      "title": "因果推論",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "nat",

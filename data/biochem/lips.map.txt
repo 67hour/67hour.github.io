@@ -1,0 +1,27 @@
+脂質合成、膽固醇與膜脂
+  脂肪酸合成
+    細胞質、NADPH、ACP
+    Acetyl-CoA 靠 citrate 出來
+    ACC（biotin）：速率決定
+      活化：citrate、胰島素
+      抑制：palmitoyl-CoA、AMPK
+  必需脂肪酸
+    ω-6、ω-3
+    COX → PG、TX（aspirin 不可逆）
+    LOX → leukotriene
+  膽固醇
+    HMG-CoA reductase
+    SREBP 調控
+    Statin → LDL 受體變多
+  脂蛋白
+    乳糜微粒：B-48
+    VLDL：B-100
+    LDL：送到組織
+    HDL：A-I、收回肝
+    C-II → LPL；E → 肝認
+  儲積症
+    Tay–Sachs：GM2
+    Niemann–Pick：肝脾腫大
+    Gaucher：骨痛
+    Fabry：X 連鎖、灼痛
+    Krabbe
