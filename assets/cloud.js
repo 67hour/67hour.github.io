@@ -1,9 +1,9 @@
 /* 雲端同步（選用）：Supabase。data/cloud.json 沒填就完全不連線 */
 const Cloud=(()=>{
-  let C={},T=null,timer=0,busy=false,on=()=>{},state="off";
+  let R=null,C={},T=null,timer=0,busy=false,on=()=>{},state="off";
   const LS="bs-auth",say=s=>{state=s;on()};
   const call=async(p,o={},auth=true)=>{const r=await fetch(C.url+p,{...o,headers:{apikey:C.key,"Content-Type":"application/json",...(auth&&T?{Authorization:"Bearer "+T.access_token}:{}),...o.headers}});const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch{}if(!r.ok){const e=Error(j?.msg||j?.message||j?.error_description||"連線失敗 "+r.status);e.status=r.status;e.code=j?.error_code||j?.code;throw e}return j};
-  const keep=j=>{T=j?.access_token?{access_token:j.access_token,refresh_token:j.refresh_token,exp:Date.now()+j.expires_in*1e3,email:j.user?.email,id:j.user?.id}:null;try{T?localStorage.setItem(LS,JSON.stringify(T)):localStorage.removeItem(LS)}catch{}};
+  const keep=j=>{T=j?.access_token?{access_token:j.access_token,refresh_token:j.refresh_token,exp:Date.now()+j.expires_in*1e3,email:j.user?.email,id:j.user?.id}:null;if(!T){R=null;try{localStorage.removeItem("bs-role")}catch{}}try{T?localStorage.setItem(LS,JSON.stringify(T)):localStorage.removeItem(LS)}catch{}};
   const fresh=async()=>{if(T&&T.exp-Date.now()<6e4){try{keep(await call("/auth/v1/token?grant_type=refresh_token",{method:"POST",body:JSON.stringify({refresh_token:T.refresh_token})},false))}catch(e){if(e.status===400||e.status===401||e.status===403)keep(null);throw e}}};
   /* 兩台裝置的紀錄合併：作答取次數多的，卡片取較晚複習的，天數取大的 */
   function merge(a,b){
@@ -18,9 +18,20 @@ const Cloud=(()=>{
   const strip=s=>{const {ex,cram,...r}=s;return r};
   async function pull(S){await fresh();if(!T)return null;const r=await call("/rest/v1/progress?select=state,updated_at&user_id=eq."+T.id);return r[0]?merge(S,r[0].state):null}
   async function push(S){await fresh();if(!T)return;await call("/rest/v1/progress?on_conflict=user_id",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({user_id:T.id,state:strip(S),updated_at:new Date().toISOString()})})}
+  const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
   return{
+    /* open 不帶身分，api 帶登入身分 */
+    open:p=>call(p,{},false),api:async(p,o)=>{await fresh();return call(p,o)},get role(){return R},
+    async me(){await fresh();if(!T)return null;const r=await call("/rest/v1/profiles?select=role&id=eq."+T.id);R=r[0]?.role||"user";try{localStorage.setItem("bs-role",R)}catch{}return R},
+    providers:()=>call("/auth/v1/settings",{},false).then(j=>j.external||{}).catch(()=>({})),
+    /* Google 登入：PKCE，回來時網址帶 ?code= */
+    async google(){const v=b64(crypto.getRandomValues(new Uint8Array(48)));localStorage.setItem("bs-pkce",v);const h=b64(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v)));
+      location.href=C.url+"/auth/v1/authorize?"+new URLSearchParams({provider:"google",redirect_to:location.origin+location.pathname,code_challenge:h,code_challenge_method:"s256"})},
+    async back(){const u=new URL(location.href),c=u.searchParams.get("code"),e=u.searchParams.get("error_description");if(!c&&!e)return null;history.replaceState(null,"",u.pathname+"#/account");if(e)return e;
+      const v=localStorage.getItem("bs-pkce");localStorage.removeItem("bs-pkce");if(!v||!this.ready)return "登入逾時，再按一次。";
+      try{keep(await call("/auth/v1/token?grant_type=pkce",{method:"POST",body:JSON.stringify({auth_code:c,code_verifier:v})},false));say("idle");return ""}catch(x){return x.message}},
     merge,get ready(){return!!(C.url&&C.key)},get user(){return T},get state(){return state},
-    init(c,cb){C={url:(c.url||"").replace(/\/+$/,""),key:c.key||""};on=cb||on;if(!this.ready)return;try{T=JSON.parse(localStorage.getItem(LS))}catch{}state=T?"idle":"out"},
+    init(c,cb){C={url:(c.url||"").replace(/\/+$/,""),key:c.key||""};on=cb||on;if(!this.ready)return;try{T=JSON.parse(localStorage.getItem(LS));R=T&&localStorage.getItem("bs-role")}catch{}state=T?"idle":"out"},
     async sign(kind,email,password){const j=await call(kind==="up"?"/auth/v1/signup":"/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email,password})},false);if(!j.access_token)return"confirm";keep(j);say("idle")},
     async out(){try{await call("/auth/v1/logout",{method:"POST"})}catch{}keep(null);say("out")},
     async sync(S,use){if(!this.ready||!T||busy)return;busy=true;say("busy");try{const m=await pull(S);if(m)use({...m,ex:S.ex,cram:S.cram});await push(m||S);say(T?"ok":"out")}catch(e){say(T?"err":"out");throw e}finally{busy=false}},

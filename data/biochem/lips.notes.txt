@@ -1,0 +1,40 @@
+> **依據：** 依歷屆生化二考古的範圍和課本常識整理，不是今年共筆。上課有另外強調的，以老師的投影片為準。
+
+## 一頁重點
+
+【必背】脂肪酸合成速率決定：==acetyl-CoA carboxylase==（biotin），==citrate、insulin 活化==，==palmitoyl-CoA、AMPK、升糖素抑制==。
+
+【必背】Acetyl-CoA 用 ==citrate== 帶出粒線體。NADPH 來自 ==PPP 和 malic enzyme==。
+
+【必背】膽固醇速率決定：==HMG-CoA reductase==，statin 抑制它。
+
+【必背】必需脂肪酸：==linoleic（ω-6）、α-linolenic（ω-3）==。
+
+【必背】==COX → prostaglandin、thromboxane==；==LOX → leukotriene==。Aspirin ==不可逆==抑制 COX。
+
+【必懂】膽固醇多 → SREBP 不進核 → reductase 和 LDL 受體==都變少==，而且 reductase 被==泛素化分解==。
+
+【必懂】Statin 有效的真正原因：細胞內膽固醇少 → ==LDL 受體變多== → 把血中 LDL 清掉。
+
+【易錯陷阱】Reductase ==磷酸化是不活化==，AMPK 做的。
+
+## 脂蛋白
+
+| | 主要載 | 關鍵 apo |
+|---|---|---|
+| 乳糜微粒 | 飲食三酸甘油酯 | B-48 |
+| VLDL | 肝做的三酸甘油酯 | B-100 |
+| LDL | 膽固醇送到組織 | B-100 |
+| HDL | 膽固醇送回肝 | A-I（活化 LCAT） |
+
+【必背】apoC-II 活化 ==LPL==；apoE 給==肝臟認殘餘顆粒==。
+
+## 溶酶體儲積症
+
+| 病 | 缺 | 堆積 | 線索 |
+|---|---|---|---|
+| Tay–Sachs | Hexosaminidase A | GM2 | 櫻桃紅斑、沒有肝脾腫大 |
+| Niemann–Pick | Sphingomyelinase | Sphingomyelin | 櫻桃紅斑、肝脾腫大 |
+| Gaucher | β-glucocerebrosidase | Glucocerebroside | 皺紙狀巨噬細胞、骨痛 |
+| Fabry | α-galactosidase A | Ceramide trihexoside | 四肢灼痛、X 連鎖 |
+| Krabbe | Galactocerebrosidase | Galactocerebroside | 視神經萎縮 |

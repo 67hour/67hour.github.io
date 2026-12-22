@@ -1,0 +1,516 @@
+[
+{
+"id": "b2m3-1",
+"source": "生化二考古 Ch18",
+"num": 1,
+"stem": "Which of the following hormone does not trigger mobilization of Stored Triacylglycerols to form ATP?",
+"options": [
+"Glucocorticoids",
+"Glucagon",
+"Epinephrine",
+"Insulin"
+],
+"answer": 3,
+"explain": "**Insulin** 存脂肪。其他三個都叫脂肪出來燒。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "哪個激素不會動員儲存的三酸甘油酯？",
+"ozh": [
+"糖皮質素",
+"升糖素",
+"腎上腺素",
+"胰島素"
+]
+},
+{
+"id": "b2m3-2",
+"source": "生化二考古 Ch18",
+"num": 2,
+"stem": "Which of the following enzyme needs pyridoxal phosphate to activate itself?",
+"options": [
+"Hexokinase",
+"Glycogen phosphorylase",
+"Phosphofructokinase-1",
+"Pyruvate dehydrogenase"
+],
+"answer": 1,
+"explain": "**Glycogen phosphorylase** 用 PLP 的磷酸根幫忙，這是 PLP 少見的用法。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "哪個酵素需要 PLP？"
+},
+{
+"id": "b2m3-5",
+"source": "生化二考古 Ch18",
+"num": 5,
+"stem": "Which of the following mechanism could not be enhanced by insulin?",
+"options": [
+"Glycolysis",
+"Glucose uptake",
+"Gluconeogenesis",
+"Glycogen synthesis"
+],
+"answer": 2,
+"explain": "Insulin **抑制糖質新生**，其他三個都增加。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "胰島素不會增強哪一個？",
+"ozh": [
+"糖解",
+"葡萄糖攝取",
+"糖質新生",
+"肝醣合成"
+]
+},
+{
+"id": "b2m3-6",
+"source": "生化二考古 Ch18",
+"num": 6,
+"stem": "Dr. Chen wants to extract the GLUT2 mRNA from cells. Which of the following organs (tissues) he could use by your suggestion? (1) Liver (2) Pancreas (3) Small intestine (4) Renal tubular (5) Heart",
+"options": [
+"(1), (2), and (3)",
+"(1), (2), (3), and (4)",
+"(1), (2), (3), and (5)",
+"All"
+],
+"answer": 1,
+"explain": "GLUT2 在**肝、胰 β 細胞、小腸、腎小管**。心臟和肌肉是 GLUT4。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "想取得 GLUT2 的 mRNA，可以用哪些組織？（1 肝 2 胰 3 小腸 4 腎小管 5 心臟）",
+"ozh": [
+"1、2、3",
+"1、2、3、4",
+"1、2、3、5",
+"全部"
+]
+},
+{
+"id": "b2m3-8",
+"source": "生化二考古 Ch18",
+"num": 8,
+"stem": "Which of the following statement about Glucagon and Epinephrine is correct?",
+"options": [
+"Glucagon could enhance glycogenolysis in liver.",
+"Glucagon could enhance glycolysis in liver.",
+"Epinephrine could inhibit glycolysis in muscle.",
+"Epinephrine could inhibit glycogenolysis in muscle."
+],
+"answer": 0,
+"explain": "升糖素的目標是**肝**：分解肝醣、抑制糖解。腎上腺素在肌肉是**促進**兩者。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於升糖素與腎上腺素，何者正確？",
+"ozh": [
+"升糖素促進肝的肝醣分解",
+"升糖素促進肝的糖解",
+"腎上腺素抑制肌肉糖解",
+"腎上腺素抑制肌肉肝醣分解"
+]
+},
+{
+"id": "b2m3-9",
+"source": "生化二考古 Ch18",
+"num": 9,
+"stem": "Which of the following molecular does not directly involve in Glucagon-stimulated triacylglycerol hydrolysis?",
+"options": [
+"Protein kinase C",
+"cAMP",
+"Albumin",
+"G protein"
+],
+"answer": 0,
+"explain": "升糖素 → Gs → cAMP → **PKA** → HSL。沒有 PKC。Albumin 負責載出來的脂肪酸。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "升糖素刺激三酸甘油酯水解，哪個沒有直接參與？",
+"ozh": [
+"蛋白激酶 C",
+"cAMP",
+"白蛋白",
+"G 蛋白"
+]
+},
+{
+"id": "b2m3-10",
+"source": "生化二考古 Ch18",
+"num": 10,
+"stem": "Which of the following mechanism could not be observed when you are in long term starvation?",
+"options": [
+"Insulin deficiency",
+"Gluconeogenesis",
+"Glycogenesis",
+"β-oxidation"
+],
+"answer": 2,
+"explain": "餓的時候不會**存肝醣**（glycogenesis）。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "長期飢餓時看不到哪一個？",
+"ozh": [
+"胰島素低",
+"糖質新生",
+"肝醣合成",
+"β 氧化"
+]
+},
+{
+"id": "b2m3-11",
+"source": "生化二考古 Ch18",
+"num": 11,
+"stem": "Which of the following description could not be the major cause resulting in type I diabetes mellitus formation?",
+"options": [
+"Insulin deficiency",
+"Destruction of islet β cells",
+"Autoimmune disease",
+"Insulin resistance"
+],
+"answer": 3,
+"explain": "**Insulin 阻抗**是第 2 型。第 1 型是自體免疫破壞 β 細胞。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "哪一項不是第 1 型糖尿病的主因？",
+"ozh": [
+"胰島素缺乏",
+"β 細胞被破壞",
+"自體免疫",
+"胰島素阻抗"
+],
+"rep": [
+"生化二考古 Ch18 第 19 題",
+"生化二考古 Ch18 第 35 題"
+]
+},
+{
+"id": "b2m3-12",
+"source": "生化二考古 Ch18",
+"num": 12,
+"stem": "Which of the following statement about fuel metabolism of organs in vertebrates is “correct”?",
+"options": [
+"Brain tissues use the α-hydroxybutyrate as energy sources during long-term starvation.",
+"In aerobic exercises, the pyruvate will be converted to lactate in skeletal muscles cells.",
+"In the liver ketogenesis, less malonyl-CoA levels, and more ketone bodies generations.",
+"In the rest, skeletal muscles use glucoses as major energy sources."
+],
+"answer": 2,
+"explain": "Malonyl-CoA 少 → CPT-I 放行 → β 氧化多 → **酮體多**。腦用的是 **β**-hydroxybutyrate；肌肉休息時用脂肪酸。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於各器官的能量代謝，何者正確？",
+"ozh": [
+"長期飢餓時腦用 α-hydroxybutyrate",
+"有氧運動時骨骼肌把 pyruvate 變乳酸",
+"肝 malonyl-CoA 越少，酮體越多",
+"休息時骨骼肌主要用葡萄糖"
+]
+},
+{
+"id": "b2m3-13",
+"source": "生化二考古 Ch18",
+"num": 13,
+"stem": "Which of the following statement about fuel metabolism of muscles is “incorrect”?",
+"options": [
+"Since the muscle cells lack the glucose-6-phophatase, glucose derivatives produced from muscle glycogen cannot be transported and utilized by other tissues.",
+"In the Cori cycle, the released lactate will be transported from skeletal muscles to the liver.",
+"In muscle cells, glucoses are directly generated from lactates by gluconeogenesis.",
+"In skeletal muscles, nitrogen-containing wastes from amino acid metabolism are cleared by glucose- alanine cycle."
+],
+"answer": 2,
+"explain": "肌肉**不會做糖質新生**，乳酸要送回肝。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於肌肉的能量代謝，何者錯誤？",
+"ozh": [
+"缺 glucose-6-phosphatase，肝醣來源的葡萄糖不能外送",
+"Cori cycle 中乳酸由肌肉送到肝",
+"肌肉用乳酸做糖質新生",
+"用 glucose–alanine cycle 清除含氮廢物"
+]
+},
+{
+"id": "b2m3-14",
+"source": "生化二考古 Ch18",
+"num": 14,
+"stem": "Which of the following statement about fuel metabolism is “incorrect”?",
+"options": [
+"When starvation, dephosphorylated glycogen phosphorylase in liver cells increases blood sugar concentration.",
+"In the long-term starvation, glucagon could enhance ketogenesis in liver cells to generate ketone bodies.",
+"The glycerol-3-phosphate could not be directly generated from glycerol in adipocytes which lack glycerol kinases.",
+"The lactate is the end product of glycolysis in erythrocytes."
+],
+"answer": 0,
+"explain": "飢餓時 phosphorylase 是**磷酸化**的（活化）。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於能量代謝，何者錯誤？",
+"ozh": [
+"飢餓時去磷酸化的 glycogen phosphorylase 使血糖上升",
+"長期飢餓時升糖素促進生酮",
+"脂肪細胞缺 glycerol kinase，不能由甘油直接得到 G3P",
+"紅血球糖解終產物是乳酸"
+]
+},
+{
+"id": "b2m3-15",
+"source": "生化二考古 Ch18",
+"num": 15,
+"stem": "In liver cells, which of the following molecule is not related to glycogen synthesis?",
+"options": [
+"Glucokinase",
+"Hexokinase IV",
+"Glycogen synthase",
+"Glucose transporter 4 (GLUT4)"
+],
+"answer": 3,
+"explain": "肝用 **GLUT2**。GLUT4 在肌肉和脂肪，受 insulin 控制。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "肝細胞中，哪個和肝醣合成無關？"
+},
+{
+"id": "b2m3-16",
+"source": "生化二考古 Ch18",
+"num": 16,
+"stem": "Which of the following statement about insulin is “correct”?",
+"options": [
+"Insulin inhibits glycolysis in liver and muscle cells.",
+"Voltage gated Ca2+-channel is important for releasing insulin from pancreas beta cells.",
+"Insulin enhances activation of protein kinase A (PKA) in inhibiting gluconeogenesis.",
+"The Insulin receptor, belonging to a receptor serine/threonine kinase, is maintained in dimer form without stimulation."
+],
+"answer": 1,
+"explain": "血糖高 → ATP 多 → K⁺ 通道關 → 去極化 → **Ca²⁺ 通道開** → 放 insulin。Insulin 受體是**酪胺酸**激酶。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於胰島素，何者正確？",
+"ozh": [
+"抑制肝和肌肉的糖解",
+"電位控制 Ca²⁺ 通道對 β 細胞釋放胰島素很重要",
+"活化 PKA 抑制糖質新生",
+"受體是絲胺酸／蘇胺酸激酶"
+]
+},
+{
+"id": "b2m3-17",
+"source": "生化二考古 Ch18",
+"num": 17,
+"stem": "Which of the following hormone is encoded from ADIPOQ gene in adipose tissues? Deficiency in this hormone results in obesity formation. Furthermore, this hormone could enhance fatty acid oxidation and insulin sensitivity.",
+"options": [
+"Leptin",
+"Ghrelin",
+"Somatostatin",
+"Adiponectin"
+],
+"answer": 3,
+"explain": "**Adiponectin** 由脂肪細胞分泌，越胖反而越少，能提高胰島素敏感度。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "ADIPOQ 基因編碼哪個激素？它促進脂肪酸氧化與胰島素敏感度。",
+"ozh": [
+"瘦體素",
+"飢餓素",
+"體抑素",
+"脂聯素"
+]
+},
+{
+"id": "b2m3-20",
+"source": "生化二考古 Ch18",
+"num": 20,
+"stem": "Which of the following statement about fuel metabolism of the organ in vertebrates is “correct”?",
+"options": [
+"Brain tissues use the β-hydroxybutyrate as energy sources during long-term starvation.",
+"In aerobic exercises, the NADH is generated from the conversion of pyruvate to lactate in skeletal muscle cells.",
+"In the rest, heart muscles use the ketone bodies as energy sources.",
+"In the liver ketogenesis, less acetyl-CoA levels, and more ketone bodies generations."
+],
+"answer": 0,
+"explain": "長期飢餓時腦約三分之二的能量來自**酮體**。心臟平常主要用脂肪酸。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於各器官能量代謝，何者正確？",
+"ozh": [
+"長期飢餓時腦用 β-hydroxybutyrate",
+"有氧運動時 pyruvate 變乳酸產生 NADH",
+"休息時心肌用酮體",
+"肝 acetyl-CoA 越少酮體越多"
+]
+},
+{
+"id": "b2m3-21",
+"source": "生化二考古 Ch18",
+"num": 21,
+"stem": "Which of the following statement about fuel metabolism of muscles is “correct”?",
+"options": [
+"Since the muscle cells lack glycogen phosphorylase, glucose produced from muscle glycogen cannot be transported and used by other tissues.",
+"In the Cori cycle, the released alanine will be transported from skeletal muscles to the liver.",
+"In muscle cells, glucose is directly produced from lactate by gluconeogenesis.",
+"In skeletal muscles, nitrogen-containing wastes from amino acids are cleared by glucose-alanine cycle."
+],
+"answer": 3,
+"explain": "肌肉的氮以 **alanine** 送到肝。Cori cycle 送的是乳酸。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於肌肉代謝，何者正確？",
+"ozh": [
+"肌肉缺 glycogen phosphorylase",
+"Cori cycle 送出 alanine",
+"肌肉用乳酸直接做葡萄糖",
+"用 glucose–alanine cycle 清除氮"
+]
+},
+{
+"id": "b2m3-23",
+"source": "生化二考古 Ch18",
+"num": 23,
+"stem": "Which of the following statement about insulin is “incorrect”?",
+"options": [
+"Insulin induces fatty acids synthesis in liver cells.",
+"Insulin enhances glucose uptake in muscle cells through GLUT2 channel.",
+"The insulin receptor, belonging to a receptor tyrosine kinase, is maintained in dimerization without stimulation.",
+"IRS-1 and PI 3-Kinase are important downstream regulators in insulin signaling."
+],
+"answer": 1,
+"explain": "肌肉用 **GLUT4**，不是 GLUT2。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於胰島素，何者錯誤？",
+"ozh": [
+"促進肝合成脂肪酸",
+"經 GLUT2 增加肌肉葡萄糖攝取",
+"受體是酪胺酸激酶，平時就是雙體",
+"下游有 IRS-1 與 PI3K"
+]
+},
+{
+"id": "b2m3-24",
+"source": "生化二考古 Ch18",
+"num": 24,
+"stem": "Which of the following statement about leptin is “correct”?",
+"options": [
+"Leptin is a 16-kD hypothalamus-derived enzyme. Leptin could inhibit fat synthesis.",
+"Leptin is produced from hypothalamus, and acts on adipose tissue.",
+"Leptin is a product of OB (obese) gene. Defective leptin levels results in obesity and leptin levels increase.",
+"Leptin enhances thermogenin gene expression via inducing norepinephrine release."
+],
+"answer": 3,
+"explain": "Leptin 由**脂肪**分泌、作用在**下視丘**，經交感神經增加產熱（UCP1）。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "關於瘦體素，何者正確？",
+"ozh": [
+"由下視丘產生的酵素",
+"由下視丘產生、作用於脂肪",
+"是 OB 基因產物，缺乏時濃度上升",
+"經 norepinephrine 增加產熱蛋白表現"
+]
+},
+{
+"id": "b2m3-25",
+"source": "生化二考古 Ch18",
+"num": 25,
+"stem": "Which of the following compound cannot activate the glycogen phosphorylase?",
+"options": [
+"Cyclic AMP",
+"Insulin",
+"Protein kinase A",
+"Epinephrine"
+],
+"answer": 1,
+"explain": "**Insulin** 活化 phosphatase，把 phosphorylase 關掉。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "哪一個不能活化 glycogen phosphorylase？"
+},
+{
+"id": "b2m3-29",
+"source": "生化二考古 Ch18",
+"num": 29,
+"stem": "During fasting, which of the following statement cannot be observed in liver cells?",
+"options": [
+"Inactive Glucose-6-Phosphatase",
+"Phosphorylated glycogen synthase",
+"Phosphorylated glycogen phosphorylase",
+"Activated carnitine palmitoyltransferase I 17"
+],
+"answer": 0,
+"explain": "禁食時肝要放葡萄糖，**glucose-6-phosphatase 是活化的**。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "禁食時肝細胞看不到哪一項？",
+"ozh": [
+"不活化的 glucose-6-phosphatase",
+"磷酸化的 glycogen synthase",
+"磷酸化的 glycogen phosphorylase",
+"活化的 CPT-I"
+]
+},
+{
+"id": "b2m3-30",
+"source": "生化二考古 Ch18",
+"num": 30,
+"stem": "Which of the following statement can be in muscle cell?",
+"options": [
+"Glycogen is converted to glucose",
+"Lactate is converted to glucose",
+"Glucose is converted to lactate",
+"Acetyl-CoA is converted to acetoacetate"
+],
+"answer": 2,
+"explain": "肌肉可以把葡萄糖變**乳酸**，其他三件都要在肝做。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "肌肉細胞可以做哪一件事？",
+"ozh": [
+"肝醣變成游離葡萄糖",
+"乳酸變葡萄糖",
+"葡萄糖變乳酸",
+"Acetyl-CoA 變 acetoacetate"
+]
+},
+{
+"id": "b2m3-34",
+"source": "生化二考古 Ch18",
+"num": 34,
+"stem": "Exceptionally higher blood levels of which compound can be measured in patient with Prader-Willi syndrome?",
+"options": [
+"Adiponectin",
+"Serotonin",
+"Methylmalonic acid",
+"Grelin"
+],
+"answer": 3,
+"explain": "Prader–Willi 的病人 **ghrelin** 特別高，一直覺得餓。",
+"tags": [
+"器官間代謝與荷爾蒙"
+],
+"zh": "Prader–Willi 症候群病人血中哪一個特別高？",
+"ozh": [
+"脂聯素",
+"血清素",
+"甲基丙二酸",
+"飢餓素（ghrelin）"
+]
+}
+]

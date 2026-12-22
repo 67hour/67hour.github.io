@@ -1,0 +1,228 @@
+[
+{
+"id": "gb1-1",
+"source": "普生考古（能量與訊息）",
+"num": 1,
+"stem": "Are most chemical reactions at equilibrium in living cells?",
+"options": [
+"yes",
+"no",
+"only the exergonic reactions",
+"all reactions except those powered by ATP hydrolysis"
+],
+"answer": 1,
+"explain": "細胞是**開放系統**，一直有東西進出，所以反應停在不平衡。到了平衡就是死亡。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "活細胞裡的化學反應大多處於平衡嗎？",
+"ozh": [
+"是",
+"否",
+"只有放能反應是",
+"除了 ATP 水解推動的以外都是"
+]
+},
+{
+"id": "gb1-2",
+"source": "普生考古（能量與訊息）",
+"num": 2,
+"stem": "Firefly luciferase catalyzes the reactions luciferin +ATP adenylyl-luciferin pyrophosphate then the next reaction occurs spontaneously: adenylyl-luciferin+ O2→ oxyluciferin+H2O+CO2+AMP+light What is the role of luciferase?",
+"options": [
+"Luciferase makes the ∆G of the reaction more negative.",
+"Luciferase lowers the transition energy of reaction.",
+"Luciferase alters the equilibrium point of the reaction.",
+"Luciferase makes the reaction irreversible.",
+"all of the above"
+],
+"answer": 1,
+"explain": "酵素只降低**活化能**，不改變 ΔG，也不改變平衡。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "螢火蟲的螢光酵素（luciferase）在發光反應中的角色是什麼？",
+"ozh": [
+"讓 ΔG 更負",
+"降低反應的活化能",
+"改變平衡點",
+"讓反應不可逆",
+"以上皆是"
+]
+},
+{
+"id": "gb1-3",
+"source": "普生考古（能量與訊息）",
+"num": 3,
+"stem": "The oxidation of glucose to CO2 and H2O is highly exergonic: ∆G=636kcal/mole Why doesn’t glucose spontaneously combust?",
+"options": [
+"The glucose molecules lack the activation energy at room temperature.",
+"There is too much CO2 in the air.",
+"CO2 has higher energy than glucose.",
+"The formation of six CO2 molecules from one glucose molecule decreases entropy.",
+"The water molecules quench the reaction."
+],
+"answer": 0,
+"explain": "放能不代表會自己發生，還要跨過**活化能**這道坎。室溫的能量不夠。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "葡萄糖氧化會放出大量能量，為什麼不會自己燒起來？",
+"ozh": [
+"室溫下缺乏活化能",
+"空氣中 CO₂ 太多",
+"CO₂ 的能量比葡萄糖高",
+"產生 6 個 CO₂ 使熵下降",
+"水分子使反應熄滅"
+]
+},
+{
+"id": "gb1-4",
+"source": "普生考古（能量與訊息）",
+"num": 4,
+"stem": "Cellular respiration can best be described as",
+"options": [
+"Using energy released from breaking high energy covalent bonds in organic molecules to make ATP.",
+"Taking electrons from food and giving them to phosphate to make ATP.",
+"Taking electrons from food and giving them to oxygen to make water, and using the energy released to make ATP.",
+"Converting higher energy organic molecules to lower energy organic molecules, and using the energy released to make ATP."
+],
+"answer": 2,
+"explain": "呼吸作用是把食物的**電子交給氧**變成水，途中的能量拿來做 ATP。「斷鍵放能」是常見的錯誤說法。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "細胞呼吸最好的描述是什麼？",
+"ozh": [
+"打斷高能鍵放能來做 ATP",
+"把食物的電子交給磷酸做 ATP",
+"把食物的電子交給氧變成水，用放出的能量做 ATP",
+"把高能分子變低能分子來做 ATP"
+]
+},
+{
+"id": "gb1-5",
+"source": "普生考古（能量與訊息）",
+"num": 5,
+"stem": "To sustain high rates of glycolysis under anaerobic conditions, cells require",
+"options": [
+"functioning mitochondria.",
+"oxygen.",
+"oxidative phosphorylation of ATP.",
+"NAD+.",
+"All of the above are correct."
+],
+"answer": 3,
+"explain": "沒氧時要靠發酵把 NADH 變回 **NAD⁺**，糖解才能繼續。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "無氧時要維持高速糖解，細胞需要什麼？",
+"ozh": [
+"有功能的粒線體",
+"氧氣",
+"氧化磷酸化",
+"NAD⁺",
+"以上皆是"
+]
+},
+{
+"id": "gb1-6",
+"source": "普生考古（能量與訊息）",
+"num": 6,
+"stem": "Drugs known as uncouplers facilitate diffusion of protons across the membrane when such a drug is added, what will happen to ATP synthesis and oxygen consumption, if the rates of glycolysis and the citric acid cycle stay the same?",
+"options": [
+"Both ATP synthesis and oxygen consumption will decrease",
+"ATP synthesis will decrease; oxygen consumption will increase",
+"ATP synthesis will increase; oxygen consumption will decrease",
+"Both ATP synthesis and oxygen consumption will increase",
+"ATP synthesis will decrease; oxygen consumption will stay the same"
+],
+"answer": 1,
+"explain": "解偶聯劑讓質子直接漏回去，**ATP 變少**；電子跑得更順，**耗氧變多**，多的能量變成熱。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "加入解偶聯劑後，ATP 合成與耗氧會怎麼變？",
+"ozh": [
+"兩者都下降",
+"ATP 下降、耗氧上升",
+"ATP 上升、耗氧下降",
+"兩者都上升",
+"ATP 下降、耗氧不變"
+]
+},
+{
+"id": "gb1-7",
+"source": "普生考古（能量與訊息）",
+"num": 7,
+"stem": "Rotenone inhibits complex I (NADH dehydrogenase) of electron transport chain. When complex I is completely inhibited, cells will",
+"options": [
+"neither consume oxygen nor make ATP.",
+"not consume oxygen and will make ATP only through glycolysis and fermentation.",
+"not consume oxygen and will make ATP only through substrate level phosphorylation.",
+"consume less oxygen but still make some ATP through both glycolysis and respiration."
+],
+"answer": 3,
+"explain": "Complex I 堵住，但 FADH₂ 還能從 **complex II** 進去，所以耗氧變少但沒有停。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "Rotenone 完全抑制複合體 I 時，細胞會怎樣？",
+"ozh": [
+"不耗氧也不做 ATP",
+"不耗氧，只靠糖解與發酵做 ATP",
+"不耗氧，只靠受質層次磷酸化",
+"耗氧較少，但仍能靠糖解與呼吸做一些 ATP"
+]
+},
+{
+"id": "gb1-8",
+"source": "普生考古（能量與訊息）",
+"num": 8,
+"stem": "If your muscle cells used alcohol fermentation instead of lactic acid fermentation, which of the following might occur?",
+"options": [
+"Your cells would make more ATP in anaerobic conditions.",
+"Your cells would not be able to produce ATP in anaerobic conditions.",
+"You might become drunk when sprinting to catch a bus.",
+"Your cells would recycle less NADH to NAD+ in anaerobic conditions.",
+"Your cells would release less CO2 in anaerobic conditions."
+],
+"answer": 2,
+"explain": "酒精發酵的產物是**酒精和 CO₂**。做出的 ATP 和乳酸發酵一樣多。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "如果肌肉用酒精發酵取代乳酸發酵，可能會怎樣？",
+"ozh": [
+"無氧時做更多 ATP",
+"無氧時無法做 ATP",
+"衝刺趕公車時會喝醉",
+"NADH 變回 NAD⁺ 的量變少",
+"放出較少 CO₂"
+]
+},
+{
+"id": "gb1-9",
+"source": "普生考古（能量與訊息）",
+"num": 9,
+"stem": "Newborn mammals have a specialized organ called brown fat, where cells burn fat to CO2 without capturing the energy to reduce electron carriers or make ATP. This energy may be used, instead, to",
+"options": [
+"synthesize glucose from CO2.",
+"directly power muscle contraction.",
+"provide energy for endergonic biosynthetic reactions.",
+"generate heat."
+],
+"answer": 3,
+"explain": "棕色脂肪有 **UCP1**，把質子梯度直接變成**熱**，保護新生兒。",
+"tags": [
+"能量與細胞呼吸"
+],
+"zh": "新生兒的棕色脂肪燃燒時不做 ATP，能量用來做什麼？",
+"ozh": [
+"用 CO₂ 合成葡萄糖",
+"直接推動肌肉收縮",
+"供應生合成反應",
+"產熱"
+]
+}
+]

@@ -1,0 +1,210 @@
+[
+{
+"id": "gb5-1",
+"source": "普生考古（生殖）",
+"num": 1,
+"stem": "When you become an attending physician 14 years later, you and your wife (or husband) are very busy but you both are eager to have a baby. If you only have time to make love once a month, you will decide the best time to make love during the time when your honeybunch (or you) is ovulating. If your honeybunch’s period (or your period) is already ten days late, you can determine if your honey (or you) is pregnant by detecting the _____ level in her (or your) urine.",
+"options": [
+"HCG",
+"progesterone",
+"LH",
+"FSH",
+"two of the above"
+],
+"answer": 0,
+"explain": "著床後胚胎的滋養層分泌 **hCG**，尿液就驗得到。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "月經晚了十天，驗尿中的哪個激素可以知道有沒有懷孕？",
+"ozh": [
+"hCG",
+"黃體素",
+"LH",
+"FSH",
+"以上兩種"
+]
+},
+{
+"id": "gb5-2",
+"source": "普生考古（生殖）",
+"num": 2,
+"stem": "Which combination of hormones helps a mother to produce milk and nurse her baby?",
+"options": [
+"prolactin and calcitrone",
+"oxytocin, prolactin, and luteinizing hormone",
+"luteinizing hormone and oxytocin",
+"oxytocin and prolactin",
+"follicle-stimulating hormone and luteinizing hormone"
+],
+"answer": 3,
+"explain": "**Prolactin 製造**乳汁，**oxytocin 射出**乳汁。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "哪一組激素幫助媽媽泌乳與哺乳？",
+"ozh": [
+"泌乳素與降鈣素",
+"催產素、泌乳素與 LH",
+"LH 與催產素",
+"催產素與泌乳素",
+"FSH 與 LH"
+]
+},
+{
+"id": "gb8-1",
+"source": "普生考古（免疫）",
+"num": 1,
+"stem": "Which of the following is not a component of an insect’s defense against infection?",
+"options": [
+"enzyme activation of microbe-killing chemicals",
+"activation of natural killer cells",
+"phagocytosis by hemocytes",
+"production of antimicrobial peptides",
+"a protective exoskeleton"
+],
+"answer": 1,
+"explain": "昆蟲只有先天免疫，**沒有 NK 細胞**。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "下列何者不是昆蟲的防禦？",
+"ozh": [
+"酵素活化殺菌物質",
+"活化自然殺手細胞",
+"血球吞噬",
+"產生抗菌胜肽",
+"外骨骼保護"
+]
+},
+{
+"id": "gb8-2",
+"source": "普生考古（免疫）",
+"num": 2,
+"stem": "Which of the following is a characteristic of the early stages of local inflammation?",
+"options": [
+"anaphylactic shock",
+"fever",
+"attack by cytotoxic T cells",
+"release of histamine",
+"antibody- and complement-mediated lysis of microbes"
+],
+"answer": 3,
+"explain": "發炎一開始是肥大細胞放出 **histamine**，血管擴張、滲漏，紅腫熱痛。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "局部發炎早期的特徵是什麼？",
+"ozh": [
+"過敏性休克",
+"發燒",
+"胞毒 T 細胞攻擊",
+"放出組織胺",
+"抗體與補體溶解微生物"
+]
+},
+{
+"id": "gb8-4",
+"source": "普生考古（免疫）",
+"num": 4,
+"stem": "Which of the following is not true about helper T cells?",
+"options": [
+"They function in cell-mediated and humoral responses.",
+"They recognize polysaccharide fragments presented by class II MHC molecules.",
+"They bear surface CD4 molecules.",
+"They are subject to infection by HIV.",
+"When activated, they secrete cytokines."
+],
+"answer": 1,
+"explain": "MHC II 呈現的是**胜肽**，不是多醣。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "關於輔助型 T 細胞，何者錯誤？",
+"ozh": [
+"參與細胞與體液免疫",
+"辨識 MHC II 呈現的多醣片段",
+"表面有 CD4",
+"會被 HIV 感染",
+"活化後分泌細胞激素"
+]
+},
+{
+"id": "gb8-5",
+"source": "普生考古（免疫）",
+"num": 5,
+"stem": "Which statement best describes the difference in responses of effector B cells (plasma cells) and cytotoxic T cells?",
+"options": [
+"B cells confer active immunity; cytotoxic T cells confer passive immunity.",
+"B cells kill viruses directly; cytotoxic T cells kill virus-infected cells.",
+"B cells secrete antibodies against a virus; cytotoxic T cells kill virus-infected cells.",
+"B cells accomplish the cell-mediated response; cytotoxic T cells accomplish the humoral response.",
+"B cells respond the first time the invader is present; cytotoxic T cells respond subsequent times."
+],
+"answer": 2,
+"explain": "B 細胞放**抗體**打外面的病毒，CTL 殺**已被感染的細胞**。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "漿細胞與胞毒 T 細胞的反應有什麼不同？",
+"ozh": [
+"B 給主動免疫、T 給被動免疫",
+"B 直接殺病毒",
+"B 分泌抗體，胞毒 T 殺受感染細胞",
+"B 是細胞免疫、T 是體液免疫",
+"B 第一次反應、T 之後才反應"
+]
+},
+{
+"id": "gb8-7",
+"source": "普生考古（免疫）",
+"num": 7,
+"stem": "Which of the following results in long-term immunity?",
+"options": [
+"the passage of maternal antibodies to a developing fetus",
+"the inflammatory response to a splinter",
+"the administration of serum obtained from people immune to rabies",
+"the administration of the chicken pox vaccine",
+"the passage of maternal antibodies to a nursing infant"
+],
+"answer": 3,
+"explain": "**疫苗**讓自己產生記憶，是主動免疫。別人給的抗體幾週到幾個月就沒了。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "何者能產生長期免疫？",
+"ozh": [
+"母親抗體傳給胎兒",
+"被刺傷的發炎反應",
+"給予狂犬病免疫者的血清",
+"接種水痘疫苗",
+"母乳中的抗體"
+]
+},
+{
+"id": "gb8-8",
+"source": "普生考古（免疫）",
+"num": 8,
+"stem": "HIV targets include all of the following except",
+"options": [
+"macrophages.",
+"cytotoxic T cells.",
+"helper T cells.",
+"cells bearing CD4.",
+"brain cells."
+],
+"answer": 1,
+"explain": "HIV 要靠 **CD4** 進入。胞毒 T 細胞是 CD8，不是目標。",
+"tags": [
+"免疫與生殖"
+],
+"zh": "HIV 的目標不包括哪一種？",
+"ozh": [
+"巨噬細胞",
+"胞毒 T 細胞",
+"輔助 T 細胞",
+"帶有 CD4 的細胞",
+"腦部細胞"
+]
+}
+]

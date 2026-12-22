@@ -1,0 +1,30 @@
+> **依據：** 依歷屆生化二考古的範圍和課本常識整理，不是今年共筆。上課有另外強調的，以老師的投影片為準。
+
+## 一頁重點
+
+【必背】Tyr → DOPA →（==PLP==）dopamine →（==維生素 C、銅==）NE →（==SAM==）epinephrine。
+
+【必背】Trp → ==serotonin → melatonin==，也做 ==niacin==。His → histamine。Glu → ==GABA==。Arg → ==NO、creatine、urea==。Gly → ==heme、purine、creatine==。
+
+【必背】BH₄ 用在 ==Phe、Tyr、Trp hydroxylase 和 NO synthase==。
+
+【必背】Heme 起步：==glycine ＋ succinyl-CoA → ALA==，酵素 ==ALA synthase（PLP）==，在粒線體。
+
+【必背】Heme 分解：heme → ==biliverdin ＋ CO ＋ Fe== → ==bilirubin== → 肝結合 → 腸道 ==urobilinogen==。
+
+【必懂】PLP 做三類事：==轉胺、脫羧、ALA 與轉硫==。看到胺基酸反應先想 B6。
+
+【易錯陷阱】==Tyrosinase== 做黑色素（白化症）；==tyrosine hydroxylase== 做兒茶酚胺。
+
+【臨床連結】鉛中毒擋 ==ALA dehydratase 和 ferrochelatase==。INH 會讓 B6 不足。
+
+## 代謝疾病
+
+| 病 | 缺 | 線索 |
+|---|---|---|
+| 苯酮尿症 PKU | Phe hydroxylase 或 BH₄ | 老鼠味、智力障礙、皮膚白，Tyr 變必需 |
+| 黑尿症 | Homogentisate oxidase | 尿放著變黑、關節痛 |
+| 白化症 | Tyrosinase | 沒有黑色素 |
+| 楓糖尿病 MSUD | 支鏈 α-keto acid DH | 尿像楓糖、嬰兒昏睡 |
+| 高胱胺酸尿症 | Cystathionine β-synthase | 水晶體往下脫位、血栓、高瘦 |
+| 甲基丙二酸血症 | Methylmalonyl-CoA mutase 或 B12 | 酸中毒 |

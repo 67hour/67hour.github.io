@@ -74,7 +74,7 @@ async function load(sid,cid){
   }
   const own=packed(sid,cid).filter(p=>p.notes);if(own.length)notes=own.map(p=>p.notes).join("\n\n---\n\n");
   for(const p of packed(sid,cid)){qs=qs.concat(p.questions||[]);figs=figs.concat(p.figures||[])}
-  qs=qs.map(q=>({options:[],...q,key:k+"/"+q.id,ans:[].concat(q.answer??[])}));
+  qs=qs.map(q=>{q={options:[],...q,key:k+"/"+q.id,ans:[].concat(q.answer??[])};return window.Crew?Crew.apply(q):q});
   return {notes,flow,all:qs,qs:qs.filter(usable),figs,cards:cards(k,notes)};
 }
 const allReady=()=>IX.subjects.flatMap(s=>chapters(s).filter(c=>c.ready&&!c.nat).map(c=>({s,c})));
@@ -167,7 +167,7 @@ const zhset=()=>{document.documentElement.classList.toggle("nozh",!!S.nozh);docu
 const inl=(tag,t)=>{const e=el(tag,{});e.innerHTML=html(marked.parseInline(t));return e};
 const extra=x=>[x.note?inl("p","**校對備註：**"+x.note):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null];
 const explain=(x,ok,plain)=>el("div",{class:"ex"},inl("p",(plain?"":ok?"答對。":"答錯，")+(ok&&!plain?"":"正解 "+x.ans.map(i=>"ABCDEFGH"[i]).join(x.any?" 或 ":"、")+"。")+(x.any?(isNat(x)?"官方公告這些答案都給分。":"這幾個答案都算對。"):"")+(x.explain||(isNat(x)?"這題還沒有詳解。":""))),...extra(x));
-const report=x=>x.key.startsWith("nat-1/")?el("a",{class:"rep",target:"_blank",rel:"noopener",href:"https://github.com/67hour/67hour.github.io/issues/new?title="+encodeURIComponent("題目回報 "+x.key)},"回報這題"):"";
+const report=x=>window.Crew?Crew.tools(x):"";
 
 /* 選擇題：整組作答後一次批改 */
 function quiz(qs,after,fin){
@@ -664,16 +664,20 @@ const V={
         try{const p=JSON.parse(await this.files[0].text());if(p.kind!=="block-study-backup"||!p.state.cards||!p.state.q||!Array.isArray(p.packs))throw 0;
           for(const k of p.packs)if(checkPack(k))throw 0;for(const k of p.packs)await tx("readwrite",s=>s.put(k));S={...S,exam:{},step:{},day:{},fav:{},log:[],pf:{},ex:null,exh:[],mode:"calm",...p.state};save();mode();await fresh("已還原備份。")}catch{say("無法還原：這不是本站的備份檔。",1)}}})];
   },
-  account(){
+  async account(){
     const msg=el("p",{class:"msg","aria-live":"polite"}),u=Cloud.user,say=(t,e)=>{msg.className="msg"+(e?" err":"");msg.textContent=t};
     const use=m=>{S={...S,...m};save()},go=()=>Cloud.sync(S,use).then(()=>say("已同步，"+new Date().toLocaleTimeString("zh-TW",{hour:"2-digit",minute:"2-digit"})+"。")).catch(e=>say("同步失敗："+e.message,1));
     if(!Cloud.ready)return [el("h1",{},"帳號與同步"),el("p",{},"還沒有接上後端，學習紀錄只存在這台瀏覽器。站長照 README 的「雲端同步」設定完就會出現登入。"),el("a",{class:"btn",href:"#/data"},"先下載備份")];
-    if(u)return [el("h1",{},"帳號與同步"),el("p",{},"目前登入：",el("b",{},u.email||"")),el("p",{class:"mut"},"做題後約 8 秒自動上傳。換裝置登入同一個帳號，兩邊的紀錄會合併。"),el("div",{class:"tabs"},el("button",{class:"pri",onclick:go},"立即同步"),el("button",{onclick:()=>Cloud.out().then(route)},"登出")),msg];
-    const em=el("input",{type:"email",id:"em",autocomplete:"email",required:true}),pw=el("input",{type:"password",id:"pw",autocomplete:"current-password",minlength:8,required:true});let kind="in";
-    return [el("h1",{},"登入"),el("p",{},"登入後，手機和電腦的進度會自動合併。不登入也能用全部功能。"),el("form",{class:"start",onsubmit(e){e.preventDefault();kind=e.submitter?.value||"in";say("處理中…");
-      Cloud.sign(kind,em.value.trim(),pw.value).then(x=>{if(x==="confirm"){say("註冊完成，請到信箱點確認連結後再登入。");return}return Cloud.sync(S,use).then(route)}).catch(e=>say(/invalid login/i.test(e.message)?"信箱或密碼不對。":/already/i.test(e.message)?"這個信箱已經註冊過，請直接登入。":"沒有成功："+e.message,1))}},
-      el("div",{class:"fld"},el("label",{for:"em"},"Email"),em),el("div",{class:"fld"},el("label",{for:"pw"},"密碼（至少 8 碼，不要和其他網站共用）"),pw),el("div",{class:"tabs"},el("button",{class:"pri",value:"in"},"登入"),el("button",{value:"up"},"註冊新帳號"))),msg];
+    if(u){await Cloud.me().catch(()=>{});return [el("h1",{},"帳號與同步"),el("p",{},"目前登入：",el("b",{},u.email||""),`（${ROLE[Crew.role]}）`),el("p",{class:"mut"},"做題後約 8 秒自動上傳。換裝置登入同一個帳號，兩邊的紀錄會合併。"),
+      el("div",{class:"tabs"},el("button",{class:"pri",onclick:go},"立即同步"),Crew.staff?el("a",{class:"btn",href:"#/crew"},"管理"):null,el("button",{onclick:()=>Cloud.out().then(route)},"登出")),msg]}
+    const em=el("input",{type:"email",id:"em",autocomplete:"email",required:true}),pw=el("input",{type:"password",id:"pw",autocomplete:"current-password",minlength:8,required:true}),P=await Cloud.providers();let kind="in";
+    const form=el("form",{class:"start",onsubmit(e){e.preventDefault();kind=e.submitter?.value||"in";say("處理中…");
+      Cloud.sign(kind,em.value.trim(),pw.value).then(x=>{if(x==="confirm"){say("註冊完成，請到信箱點確認連結後再登入。");return}return Cloud.sync(S,use).then(route)}).catch(e=>say(/invalid login/i.test(e.message)?"信箱或密碼不對。":/already/i.test(e.message)?"這個信箱已經註冊過，請直接登入。":/not confirmed/i.test(e.message)?"信箱還沒確認，請到信箱點確認連結。":"沒有成功："+e.message,1))}},
+      el("div",{class:"fld"},el("label",{for:"em"},"Email"),em),el("div",{class:"fld"},el("label",{for:"pw"},"密碼（至少 8 碼，不要和其他網站共用）"),pw),el("div",{class:"tabs"},el("button",{class:P.google?"":"pri",value:"in"},"登入"),el("button",{value:"up"},"註冊新帳號")));
+    if(V.fail){say("Google 登入沒有成功："+V.fail,1);V.fail=""}
+    return [el("h1",{},"登入"),el("p",{},"登入後，手機和電腦的進度會自動合併。不登入也能用全部功能。"),P.google?el("button",{type:"button",class:"pri gbtn",onclick:()=>Cloud.google()},"用 Google 登入"):null,msg,P.google?el("details",{},el("summary",{},"改用 Email 和密碼"),form):form];
   },
+  crew:()=>Crew.page(),
   none(){return [el("h1",{},"找不到這一頁"),window.Cell?.quip("none",2),el("a",{class:"btn",href:"#/"},"回首頁")]}
 };
 function checkPack(p){
@@ -700,7 +704,7 @@ let turn=0;
 async function route(){
   const me=++turn,[a,b,t]=location.hash.replace(/^#\/?/,"").split("/");let v;
   if(a==="cram"&&S.mode!=="sprint")mode("sprint");
-  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam","find"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
+  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam","find"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account","crew"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
   catch(e){v=[el("h1",{},"這一頁載入失敗"),el("p",{},e.message+"。請確認網路後重新整理。")]}
   if(me!==turn)return;
   main.replaceChildren(...v.filter(Boolean));document.querySelectorAll("#links a").forEach(x=>x.getAttribute("href")==="#/"+(a==="cram"?"":a||"")?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
@@ -717,5 +721,5 @@ let early=0;const ask=()=>window.IXok?Find.open():early=1;
 addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||e.key==="/"&&!e.target.matches("input,textarea,select")&&!document.querySelector("dialog[open]")){e.preventDefault();ask()}});$("#sbtn").onclick=ask;
 $(".skip").onclick=e=>{e.preventDefault();main.focus()};
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
-(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();try{QT=await get("data/quotes.json",1)}catch{}const acc=$("#acc"),lab=()=>{acc.textContent=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;lab();window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
+(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();try{QT=await get("data/quotes.json",1)}catch{}const acc=$("#acc"),lab=()=>{const t=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號";acc.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>';acc.append(el("span",{class:"lb"},t));acc.setAttribute("aria-label",t);acc.title=t;acc.dataset.s=Cloud.user?Cloud.state:"out"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;const bk=await Cloud.back();if(bk)V.fail=bk;lab();await window.Crew?.start();if(Cloud.user)Cloud.me().catch(()=>{});window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
   document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});if(early)Find.open();await Cell.start();await route()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();

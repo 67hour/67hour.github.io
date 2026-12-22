@@ -1,0 +1,32 @@
+> **依據：** 依歷屆生化二考古的範圍和課本常識整理，不是今年共筆。上課有另外強調的，以老師的投影片為準。
+
+## 一頁重點
+
+【必背】必需胺基酸口訣 ==PVT TIM HALL==：Phe、Val、Thr、Trp、Ile、Met、His、Arg（半必需）、Leu、Lys。
+
+【必背】純生酮：==Leu、Lys==。兩性：==Ile、Phe、Tyr、Trp、Thr==。
+
+【必背】轉胺用 ==PLP（B6）==；氧化脫胺 ==GDH==（ADP 活化、GTP 抑制）。
+
+【必背】尿素兩個氮：==NH₄⁺ 和 aspartate==。速率決定 ==CPS I==，要 ==N-acetylglutamate==。
+
+【必背】運氮：肌肉用 ==alanine==，其他組織用 ==glutamine==。
+
+【必懂】順序：（粒線體）carbamoyl phosphate ＋ ornithine → ==citrulline== →（細胞質）＋ Asp → ==argininosuccinate== → fumarate ＋ ==arginine== → urea ＋ ornithine。
+
+【必懂】氨為什麼傷腦：拿 α-KG 做 glutamate、glutamine → ==TCA 停擺＋星狀膠細胞水腫==。
+
+【易錯陷阱】==CPS I 粒線體、尿素==；==CPS II 細胞質、嘧啶==。
+
+【臨床連結】==OTC 缺乏==（X 連鎖）：高血氨＋==orotic acid 高==。CPS I 缺乏的 orotic acid ==不高==。
+
+## 一碳和甲基
+
+| 載體 | 做什麼 |
+|---|---|
+| 5,10-methylene-THF | dUMP → dTMP |
+| 10-formyl-THF | 嘌呤 |
+| 5-methyl-THF | 給 B12，Hcy → Met |
+| SAM | 幾乎所有甲基化 |
+
+【必背】B12 兩個反應：==methionine synthase、methylmalonyl-CoA mutase==。葉酸缺乏==沒有 methylmalonic acid 升高==，B12 缺乏才有。

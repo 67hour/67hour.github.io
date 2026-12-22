@@ -1,0 +1,517 @@
+[
+{
+"id": "b2m1-18",
+"source": "生化二考古 Ch17",
+"num": 18,
+"stem": "Which of the following is NOT required in the synthesis of fatty acids?",
+"options": [
+"Acetyl-CoA",
+"Biotin",
+"HCO3- (CO2)",
+"Malonyl-CoA",
+"NADH"
+],
+"answer": 4,
+"explain": "合成脂肪酸用 **NADPH**，不是 NADH。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "脂肪酸合成不需要哪一個？",
+"ozh": [
+"Acetyl-CoA",
+"Biotin",
+"HCO₃⁻",
+"Malonyl-CoA",
+"NADH"
+]
+},
+{
+"id": "b2m1-19",
+"source": "生化二考古 Ch17",
+"num": 19,
+"stem": "The rate-limiting step in fatty acid synthesis is:",
+"options": [
+"Condensation of acetyl-CoA and malonyl-CoA",
+"Formation of acetyl-CoA from acetate",
+"Formation of malonyl-CoA from malonate and coenzyme A",
+"The reaction catalyzed by acetyl-CoA carboxylase",
+"The reduction of the acetoacetyl group to a β-Hydroxybutyryl group"
+],
+"answer": 3,
+"explain": "速率決定步驟是 **acetyl-CoA carboxylase**，要 biotin 和 ATP。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "脂肪酸合成的速率決定步驟是？",
+"ozh": [
+"Acetyl-CoA 與 malonyl-CoA 縮合",
+"由 acetate 形成 acetyl-CoA",
+"由 malonate 與 CoA 形成 malonyl-CoA",
+"Acetyl-CoA carboxylase 催化的反應",
+"Acetoacetyl 還原"
+]
+},
+{
+"id": "b2m1-20",
+"source": "生化二考古 Ch17",
+"num": 20,
+"stem": "Which of these can be synthesized by plants but NOT by humans?",
+"options": [
+"Linoleate [18:2 (△9,12)]",
+"Palmitate (16:0)",
+"Phosphatidylcholine",
+"Pyruvate",
+"Stearate (18:0)"
+],
+"answer": 0,
+"explain": "人不能在 C9 之後加雙鍵，所以 **linoleate** 是必需脂肪酸。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "哪一個植物能合成、人不能？",
+"ozh": [
+"亞麻油酸",
+"棕櫚酸",
+"磷脂醯膽鹼",
+"丙酮酸",
+"硬脂酸"
+]
+},
+{
+"id": "b2m1-21",
+"source": "生化二考古 Ch17",
+"num": 21,
+"stem": "Which of the following event occurs first in the process of transporting an LDL into a cell?",
+"options": [
+"formation of a coated pit with the aid of clathrin",
+"receptor-mediated endocytosis",
+"fusion of the clathrin-lined vesicles to produce an endosome",
+"interaction of apoprotein B-100 with the LDL receptor"
+],
+"answer": 3,
+"explain": "先是 **apoB-100 和 LDL 受體**認出彼此，才有後面的凹陷、吞入、融合。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "LDL 進入細胞時最先發生什麼？",
+"ozh": [
+"形成 clathrin 凹陷",
+"受體媒介胞吞",
+"囊泡融合成內體",
+"apoB-100 與 LDL 受體結合"
+]
+},
+{
+"id": "b2m1-22",
+"source": "生化二考古 Ch17",
+"num": 22,
+"stem": "Dietary lipids are distributed by which of the following lipoproteins?",
+"options": [
+"Chylomicron",
+"Low density lipoprotein (LDL)",
+"Very low density lipoprotein (VLDL)",
+"High density lipoprotein (HDL)"
+],
+"answer": 0,
+"explain": "腸子吸收的脂肪裝進**乳糜微粒**。肝自己做的裝 VLDL。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "膳食脂質由哪種脂蛋白運送？"
+},
+{
+"id": "b2m1-26",
+"source": "生化二考古 Ch17",
+"num": 26,
+"stem": "Familial hypercholesterolemia is caused by a defect of which of following?",
+"options": [
+"mutation of HMG-CoA synthase",
+"mutation of LDL-receptor",
+"mutation of HMA-CoA reductase",
+"mutation of LDL synthase"
+],
+"answer": 1,
+"explain": "家族性高膽固醇血症最常見是 **LDL 受體**突變，LDL 清不掉。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "家族性高膽固醇血症是什麼缺陷？",
+"ozh": [
+"HMG-CoA synthase 突變",
+"LDL 受體突變",
+"HMG-CoA reductase 突變",
+"LDL synthase 突變"
+]
+},
+{
+"id": "b2m1-27",
+"source": "生化二考古 Ch17",
+"num": 27,
+"stem": "Which of following is serves as a carrier to the Acetyl-CoA in fatty acid synthesis?",
+"options": [
+"OAA",
+"Pyruvate",
+"Citrate",
+"None of the above"
+],
+"answer": 2,
+"explain": "Acetyl-CoA 出不了粒線體，先和 OAA 接成 **citrate** 帶出去，再切開。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "脂肪酸合成時，誰把 acetyl-CoA 帶出粒線體？",
+"ozh": [
+"OAA",
+"Pyruvate",
+"Citrate",
+"以上皆非"
+]
+},
+{
+"id": "b2m1-29",
+"source": "生化二考古 Ch17",
+"num": 29,
+"stem": "Which one is the critical enzyme for cholesterol biosynthesis? And where this enzyme could be detected?",
+"options": [
+"HMG-CoA synthase, Mitochondria",
+"HMG-CoA reductase, Mitochondria",
+"HMG-CoA synthase, Cytoplasm",
+"HMG-CoA reductase, Cytoplasm"
+],
+"answer": 3,
+"explain": "**HMG-CoA reductase**，statin 的標的。課本說在細胞質面，酵素嵌在內質網膜上。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "膽固醇合成的關鍵酵素是哪個、在哪裡？",
+"ozh": [
+"HMG-CoA synthase，粒線體",
+"HMG-CoA reductase，粒線體",
+"HMG-CoA synthase，細胞質",
+"HMG-CoA reductase，細胞質"
+]
+},
+{
+"id": "b2m1-30",
+"source": "生化二考古 Ch17",
+"num": 30,
+"stem": "The incorrect supplement regarding the enzyme which regulates the Palmitate biosynthesis from acetyl-CoA is:",
+"options": [
+"Acetyl-CoA carboxylase",
+"Need biotin as coenzyme",
+"Will be suppressed by insulin",
+"Located in cytoplasm"
+],
+"answer": 2,
+"explain": "Insulin **活化** ACC（去磷酸化）。Glucagon 和 AMPK 才抑制它。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "關於 palmitate 合成的調節酵素，何者錯誤？",
+"ozh": [
+"是 acetyl-CoA carboxylase",
+"需要 biotin",
+"受 insulin 抑制",
+"位於細胞質"
+]
+},
+{
+"id": "b2m1-32",
+"source": "生化二考古 Ch17",
+"num": 32,
+"stem": "Which of the following leads to the formation of atherosclerotic plaques?",
+"options": [
+"Non-specific interactions between LDL particles",
+"Oxidation of LDL particles resulting in cross linking with proteins",
+"Uptake of oxidized LDL particles by macrophages",
+"Excess uptake of LDL particles converting endothelial cells to foam cells"
+],
+"answer": 2,
+"explain": "巨噬細胞用清道夫受體狂吃**氧化的 LDL**，變成泡沫細胞，堆成斑塊。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "動脈粥狀硬化斑塊如何形成？",
+"ozh": [
+"LDL 顆粒彼此非專一作用",
+"LDL 氧化後與蛋白交聯",
+"巨噬細胞吞入氧化 LDL",
+"內皮細胞吸收過多 LDL 變泡沫細胞"
+]
+},
+{
+"id": "b2m2-1",
+"source": "生化二考古 Ch19",
+"num": 1,
+"stem": "Which of these statements about eicosanoid synthesis is true?",
+"options": [
+"An early step in the path to thromboxanes is blocked by ibuprofen.",
+"Arachidonate is derived mainly by hydrolysis of triacylglycerols.",
+"Aspirin acts by blocking the synthesis of arachidonate.",
+"Plants can synthesize leukotrienes, but humans cannot.",
+"Thromboxanes are produced from arachidonate via the “linear” path."
+],
+"answer": 0,
+"explain": "Ibuprofen 和 aspirin 都擋 **COX**，做不出 prostaglandin 和 thromboxane。Leukotriene 走直線路徑（LOX）。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "關於 eicosanoid 合成，何者正確？",
+"ozh": [
+"Ibuprofen 阻斷 thromboxane 路徑的早期步驟",
+"Arachidonate 主要來自三酸甘油酯水解",
+"Aspirin 阻斷 arachidonate 的合成",
+"植物能合成 leukotriene、人不能",
+"Thromboxane 走「直線」路徑"
+]
+},
+{
+"id": "b2m2-2",
+"source": "生化二考古 Ch19",
+"num": 2,
+"stem": "Which of these statements about the regulation of cholesterol synthesis is NOT true?",
+"options": [
+"Cholesterol acquired in the diet has essentially no effect on the synthesis of cholesterol in the liver.",
+"Failure to regulate cholesterol synthesis predisposes humans to atherosclerosis.",
+"High intracellular cholesterol stimulates formation of cholesterol esters.",
+"Insulin stimulates HMG-CoA reductase.",
+"Some metabolite or derivative of cholesterol inhibits HMG-CoA reductase."
+],
+"answer": 0,
+"explain": "吃進來的膽固醇會**壓低**肝臟自己的合成（SREBP 路徑）。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "關於膽固醇合成的調控，何者錯誤？",
+"ozh": [
+"飲食膽固醇對肝合成幾乎沒有影響",
+"調控失敗易有動脈硬化",
+"細胞內膽固醇高會促進酯化",
+"Insulin 促進 HMG-CoA reductase",
+"膽固醇衍生物抑制 HMG-CoA reductase"
+]
+},
+{
+"id": "b2m2-3",
+"source": "生化二考古 Ch19",
+"num": 3,
+"stem": "Which of the following derivate is not from cholesterol?",
+"options": [
+"Prostacyclin",
+"Progesterone",
+"Calcitriol",
+"Androgens"
+],
+"answer": 0,
+"explain": "**Prostacyclin** 來自 arachidonic acid。類固醇激素、膽汁酸、維生素 D 才來自膽固醇。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "哪一個不是膽固醇的衍生物？",
+"ozh": [
+"前列環素（prostacyclin）",
+"黃體素",
+"骨化三醇",
+"雄性素"
+]
+},
+{
+"id": "b2m2-4",
+"source": "生化二考古 Ch19",
+"num": 4,
+"stem": "In the synthesis of phosphatidylcholine from phosphatidylethanolamine, the methyl group donor is:",
+"options": [
+"a tetrahydrofolate derivative.",
+"choline.",
+"methanol.",
+"S-adneosylmethionine (AdoMet).",
+"serine."
+],
+"answer": 3,
+"explain": "甲基都找 **SAM**，三次甲基化把 PE 變成 PC。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "由 PE 合成 PC 時，甲基從哪來？",
+"ozh": [
+"四氫葉酸衍生物",
+"膽鹼",
+"甲醇",
+"S-adenosylmethionine（SAM）",
+"絲胺酸"
+],
+"rep": [
+"生化二考古 Ch19 第 16 題"
+]
+},
+{
+"id": "b2m2-5",
+"source": "生化二考古 Ch19",
+"num": 5,
+"stem": "Eicosanoids are groups of compounds derived from reaction of oxygen with polyunsaturated fatty acids. Choose correct answer for the property of these lipid metabolites from the following:",
+"options": [
+"Eicosanoids are usually stable in tissues",
+"They act as a polymer molecule to affect the function of the remote tissues",
+"Eicosanoids can only be synthesized in lymphoid tissues",
+"They are produced intracellularly but do not accumulate within the cells"
+],
+"answer": 3,
+"explain": "Eicosanoid **現做現用、很快分解**，只作用在附近，不會存起來。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "關於 eicosanoid 的性質，何者正確？",
+"ozh": [
+"在組織中很穩定",
+"以聚合物形式影響遠處組織",
+"只在淋巴組織合成",
+"在細胞內產生但不累積"
+]
+},
+{
+"id": "b2m2-6",
+"source": "生化二考古 Ch19",
+"num": 6,
+"stem": "Which of the following phospholipid is produced in eukaryotes but not prokaryotes?",
+"options": [
+"Phosphatidylglycerol",
+"Phosphatidylserine",
+"Phosptidylethanolamine",
+"Phosphatidylinositol"
+],
+"answer": 3,
+"explain": "**PI** 主要是真核細胞才有，是 PIP₂ 訊息路徑的原料。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "哪種磷脂真核有而原核沒有？"
+},
+{
+"id": "b2m2-9",
+"source": "生化二考古 Ch19",
+"num": 9,
+"stem": "Tay-Sachs disease is caused by a deficiency of ______ which results in an accumulation of ______.",
+"options": [
+"Sphingomyelinase; sphingomyelin",
+"Ceramidase; ceramide",
+"α-galactosidase A; GM1 ganglioside",
+"Lysosomal N-acetylhexosaminidase A; GM2 ganglioside"
+],
+"answer": 3,
+"explain": "Tay–Sachs：缺 **hexosaminidase A**，堆積 **GM2 ganglioside**。櫻桃紅斑、沒有肝脾腫大。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "Tay–Sachs 病缺乏什麼、堆積什麼？",
+"ozh": [
+"Sphingomyelinase；sphingomyelin",
+"Ceramidase；ceramide",
+"α-galactosidase A；GM1",
+"Hexosaminidase A；GM2"
+],
+"rep": [
+"生化二考古 Ch19 第 8 題",
+"生化二考古 Ch19 第 13 題"
+]
+},
+{
+"id": "b2m2-10",
+"source": "生化二考古 Ch19",
+"num": 10,
+"stem": "Phospholipids are synthesized in the ______, then transferred to the ______ via transportation vesicles.",
+"options": [
+"Smooth endoplasmic reticulum; Golgi complex",
+"Rough endoplasmic reticulum, smooth endoplasmic reticulum",
+"Smooth endoplasmic reticulum; lysosome",
+"Golgi complex; smooth endoplasmic reticulum"
+],
+"answer": 0,
+"explain": "磷脂在**平滑內質網**合成，再用囊泡送**高基氏體**。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "磷脂在哪裡合成，再送到哪裡？",
+"ozh": [
+"平滑內質網；高基氏體",
+"粗糙內質網；平滑內質網",
+"平滑內質網；溶酶體",
+"高基氏體；平滑內質網"
+]
+},
+{
+"id": "b2m2-11",
+"source": "生化二考古 Ch19",
+"num": 11,
+"stem": "How is the activity of HMG-CoA reductase retraced?",
+"options": [
+"Allosteric inhibition by cholesterol",
+"Ubiquitination in response to sterol accumulation resulting in proteolysis",
+"Serine phosphorylation by an insulin-activated protein kinase",
+"Tyrosine phosphorylation by AMPK"
+],
+"answer": 1,
+"explain": "膽固醇太多 → reductase 被貼上 **ubiquitin** 拿去分解。AMPK 是磷酸化**絲胺酸**讓它不活化。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "HMG-CoA reductase 的活性如何被抑制？",
+"ozh": [
+"膽固醇異位抑制",
+"固醇堆積時被泛素化並分解",
+"Insulin 活化的激酶磷酸化絲胺酸",
+"AMPK 磷酸化酪胺酸"
+],
+"rep": [
+"生化二考古 Ch19 第 15 題",
+"生化二考古 Ch19 第 17 題"
+]
+},
+{
+"id": "b2m2-12",
+"source": "生化二考古 Ch19",
+"num": 12,
+"stem": "The synthesis of phosphatidylethanolamine in prokaryotes involves ______, while in mammals ______ occurs.",
+"options": [
+"Reaction of CDP-diacylglycerol with ethanolamine; decarboxylation of phosphatidylserine",
+"Decarboxylation of phosphatidylserine; reaction of CDP-ethanolamine with diacylglycerol",
+"Reaction of phosphoethanolamine with diacylglycerol; reaction of CDP-ethanolamine with diacylglycerol",
+"Decarboxylation of phosphatidylserine; reaction of CDP-diacylglycerol with ethanolamine"
+],
+"answer": 1,
+"explain": "細菌：PS **脫羧**變 PE。哺乳類：**CDP-ethanolamine ＋ DAG**。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "PE 的合成，原核與哺乳類分別走哪條路？",
+"ozh": [
+"CDP-DAG 加 ethanolamine；PS 脫羧",
+"PS 脫羧；CDP-ethanolamine 加 DAG",
+"Phosphoethanolamine 加 DAG；CDP-ethanolamine 加 DAG",
+"PS 脫羧；CDP-DAG 加 ethanolamine"
+]
+},
+{
+"id": "b2m2-14",
+"source": "生化二考古 Ch19",
+"num": 14,
+"stem": "InsP3 binds to _____ channels in the endoplasmic reticulum while DAG activates _____.",
+"options": [
+"Na+; protein kinase A",
+"Na+; protein kinase C",
+"Ca2+; protein kinase A",
+"Ca2+; protein kinase C"
+],
+"answer": 3,
+"explain": "IP₃ 開內質網 **Ca²⁺ 通道**，DAG 活化 **PKC**。",
+"tags": [
+"脂質合成、膽固醇與膜脂"
+],
+"zh": "IP₃ 打開內質網的什麼通道，DAG 活化什麼？",
+"ozh": [
+"Na⁺；PKA",
+"Na⁺；PKC",
+"Ca²⁺；PKA",
+"Ca²⁺；PKC"
+]
+}
+]

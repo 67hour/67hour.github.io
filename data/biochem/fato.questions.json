@@ -1,0 +1,441 @@
+[
+{
+"id": "b2m1-1",
+"source": "生化二考古 Ch17",
+"num": 1,
+"stem": "Lipoprotein lipase acts in:",
+"options": [
+"Intestinal uptake of dietary fat",
+"Intracellular lipid breakdown of lipoproteins.",
+"Hydrolysis of triacylglycerols of plasma lipoproteins to supply fatty acids",
+"Lipoprotein breakdown to supply needed amino acids."
+],
+"answer": 2,
+"explain": "LPL 站在微血管壁，把乳糜微粒和 VLDL 的三酸甘油酯**切成脂肪酸**給組織用。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "Lipoprotein lipase（LPL）的作用是什麼？",
+"ozh": [
+"小腸吸收膳食脂肪",
+"細胞內分解脂蛋白",
+"水解血漿脂蛋白的三酸甘油酯，供應脂肪酸",
+"分解脂蛋白供應胺基酸"
+]
+},
+{
+"id": "b2m1-2",
+"source": "生化二考古 Ch17",
+"num": 2,
+"stem": "Free fatty acids in the bloodstream are:",
+"options": [
+"Carried by the protein serum albumin",
+"Bound to hemoglobin",
+"Freely soluble in the aqueous phase of the blood",
+"Carried by LDL"
+],
+"answer": 0,
+"explain": "脂肪酸不溶於水，靠 **albumin** 載。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "血液中的游離脂肪酸如何運送？",
+"ozh": [
+"由血清白蛋白攜帶",
+"與血紅素結合",
+"直接溶在血中",
+"由 LDL 攜帶"
+],
+"rep": [
+"生化二考古 Ch17 第 12 題"
+]
+},
+{
+"id": "b2m1-3",
+"source": "生化二考古 Ch17",
+"num": 3,
+"stem": "Which of the following compound is a carrier to take fatty acyl-CoA into mitochondria?",
+"options": [
+"Carnitine",
+"FAD",
+"Coenzyme A",
+"Cytochrome"
+],
+"answer": 0,
+"explain": "長鏈脂肪酸要換上 **carnitine** 才過得了粒線體內膜。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "哪個載體把 fatty acyl-CoA 帶進粒線體？",
+"ozh": [
+"肉鹼（carnitine）",
+"FAD",
+"輔酶 A",
+"細胞色素"
+]
+},
+{
+"id": "b2m1-4",
+"source": "生化二考古 Ch17",
+"num": 4,
+"stem": "The glycerol produced from the hydrolysis of triacylglycerides enters glycolysis as:",
+"options": [
+"Glucose",
+"Dihydroxyacetone phosphate",
+"Glucose-6-phosphate",
+"Glyceryl-CoA"
+],
+"answer": 1,
+"explain": "Glycerol → glycerol 3-P → **DHAP**，從糖解中段進去。肝臟才有 glycerol kinase。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "三酸甘油酯水解出的甘油，以什麼形式進入糖解？",
+"ozh": [
+"葡萄糖",
+"DHAP",
+"葡萄糖 6-磷酸",
+"Glyceryl-CoA"
+]
+},
+{
+"id": "b2m1-5",
+"source": "生化二考古 Ch17",
+"num": 5,
+"stem": "Which of the following compound does not involve in fatty acid β-oxidation?",
+"options": [
+"Carnitine",
+"NADP+",
+"H2O",
+"CoA"
+],
+"answer": 1,
+"explain": "β 氧化用 **FAD 和 NAD⁺**。NADP⁺/NADPH 是合成在用。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "哪一個不參與脂肪酸 β 氧化？",
+"ozh": [
+"肉鹼",
+"NADP⁺",
+"水",
+"CoA"
+]
+},
+{
+"id": "b2m1-7",
+"source": "生化二考古 Ch17",
+"num": 7,
+"stem": "After β-oxidation, how many waters are needed for one molecular palmitoyl-CoA totally?",
+"options": [
+"9",
+"8",
+"7",
+"6"
+],
+"answer": 2,
+"explain": "16 碳切 **7 刀**，每一刀加一個水，所以 7 個。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "一個 palmitoyl-CoA 完成 β 氧化共需要幾個水？"
+},
+{
+"id": "b2m1-8",
+"source": "生化二考古 Ch17",
+"num": 8,
+"stem": "Which of the following statements concerning the β-oxidation of fatty acids is true?",
+"options": [
+"About 1200 ATP molecules are ultimately produced per 20-carbon fatty acid oxidized.",
+"The free fatty acid must be converted to a thioester before the process of β-oxidation commences.",
+"One FADH2 and two NADH are produced for each acetyl-CoA.",
+"The free fatty acid must be carboxylated in the β position by a biotin-dependent reaction commences."
+],
+"answer": 1,
+"explain": "脂肪酸先接 CoA 變成**硫酯**（活化），這步等於用掉 2 個 ATP。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "關於 β 氧化，何者正確？",
+"ozh": [
+"每個 20 碳脂肪酸產生約 1200 ATP",
+"要先變成硫酯才能開始",
+"每個 acetyl-CoA 產生 1 FADH₂ 和 2 NADH",
+"要先由 biotin 酵素在 β 位羧化"
+]
+},
+{
+"id": "b2m1-10",
+"source": "生化二考古 Ch17",
+"num": 10,
+"stem": "The carbon atoms from a fatty acid with an odd number of carbons will enter the citrus cycle (by)?",
+"options": [
+"Succinyl-CoA",
+"Fumarate",
+"Malate",
+"α-Ketoglutarate"
+],
+"answer": 0,
+"explain": "奇數碳最後剩 propionyl-CoA → methylmalonyl-CoA → **succinyl-CoA**。需要 biotin 和 B12。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "奇數碳脂肪酸的碳以什麼形式進入 TCA？"
+},
+{
+"id": "b2m1-11",
+"source": "生化二考古 Ch17",
+"num": 11,
+"stem": "The major site of formation of acetoacetate from fatty acids is the:",
+"options": [
+"Intestinal mucosa",
+"Kidney",
+"Liver",
+"Muscle"
+],
+"answer": 2,
+"explain": "酮體由**肝**製造，但肝自己不能用，因為沒有 thiophorase。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "由脂肪酸產生 acetoacetate 的主要地點是？",
+"ozh": [
+"腸黏膜",
+"腎",
+"肝",
+"肌肉"
+]
+},
+{
+"id": "b2m1-13",
+"source": "生化二考古 Ch17",
+"num": 13,
+"stem": "Which of these is able to cross the inner mitochondria membrane?",
+"options": [
+"Acetyl-CoA",
+"Fatty acyl-carnitine",
+"Fatty acyl-CoA",
+"Malonyl-CoA",
+"None of the above"
+],
+"answer": 1,
+"explain": "能過內膜的只有 **acyl-carnitine**，CoA 的東西都過不去。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "哪一個可以穿過粒線體內膜？",
+"ozh": [
+"Acetyl-CoA",
+"Fatty acyl-carnitine",
+"Fatty acyl-CoA",
+"Malonyl-CoA",
+"以上皆非"
+]
+},
+{
+"id": "b2m1-14",
+"source": "生化二考古 Ch17",
+"num": 14,
+"stem": "Saturated fatty acids are degraded by the stepwise reactions of β oxidation, producing Acetyl- CoA, under aerobic condition, how many ATP molecules would be produced as a consequence of removal of each Acetyl-CoA?",
+"options": [
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"answer": 2,
+"explain": "每切一刀得 1 FADH₂（1.5）＋1 NADH（2.5）＝**4 ATP**，不含 acetyl-CoA 進 TCA 的部分。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "β 氧化每移除一個 acetyl-CoA，直接產生多少 ATP？"
+},
+{
+"id": "b2m1-16",
+"source": "生化二考古 Ch17",
+"num": 16,
+"stem": "Ketone bodies are formed in the liver and transported to the extrahepatic tissues mainly as:",
+"options": [
+"acetoacetyl-CoA",
+"acetone",
+"β-hydroxybutyric acid",
+"β-hydroxybutyryl-CoA",
+"lactic acid"
+],
+"answer": 2,
+"explain": "血中酮體以 **β-hydroxybutyrate** 最多。尿酮試紙測的是 acetoacetate，可能低估。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "肝製造的酮體主要以什麼形式送到其他組織？",
+"ozh": [
+"Acetoacetyl-CoA",
+"丙酮",
+"β-羥丁酸",
+"β-hydroxybutyryl-CoA",
+"乳酸"
+],
+"rep": [
+"生化二考古 Ch17 第 34 題"
+]
+},
+{
+"id": "b2m1-17",
+"source": "生化二考古 Ch17",
+"num": 17,
+"stem": "Which of the following is NOT true regarding the oxidation of 1 mol of palmitate (16: 0) by the β- oxidation pathway?",
+"options": [
+"1 mol of ATP is needed.",
+"8 mol of acetyl-CoA are formed.",
+"8 mol of FADH2 are formed.",
+"AMP and PPi are formed.",
+"The reactions occur in the mitochondria."
+],
+"answer": 2,
+"explain": "16 碳只切 7 次，所以是 **7 個** FADH₂、7 個 NADH、8 個 acetyl-CoA。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "關於 1 mol palmitate 的 β 氧化，何者錯誤？",
+"ozh": [
+"需要 1 mol ATP",
+"產生 8 mol acetyl-CoA",
+"產生 8 mol FADH₂",
+"產生 AMP 和 PPi",
+"在粒線體進行"
+]
+},
+{
+"id": "b2m1-23",
+"source": "生化二考古 Ch17",
+"num": 23,
+"stem": "Which of the following enzyme is responsible for transport of fatty acid into the mitochondria?",
+"options": [
+"long chain fatty acid specific acyl-CoA synthetase",
+"short chain fatty acid specific acyl-CoA synthetase",
+"carnitine acyltransferase I",
+"carnitine acyltransferase II"
+],
+"answer": 2,
+"explain": "**CPT-I**（carnitine acyltransferase I）是入口，也是速率決定步驟，被 malonyl-CoA 抑制。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "哪個酵素負責把脂肪酸送進粒線體？",
+"ozh": [
+"長鏈 acyl-CoA synthetase",
+"短鏈 acyl-CoA synthetase",
+"Carnitine acyltransferase I",
+"Carnitine acyltransferase II"
+]
+},
+{
+"id": "b2m1-24",
+"source": "生化二考古 Ch17",
+"num": 24,
+"stem": "Which of the following represents the correct order of a cycle of β-oxidation event with a saturated fatty acyl-CoA?",
+"options": [
+"FAD-coupled oxidation, hydration, NAD+-coupled oxidation, thiolytic cleavage",
+"FAD-coupled oxidation, NAD+-coupled oxidation, hydration, thiolytic cleavage",
+"NAD+-coupled oxidation, FAD-coupled oxidation, hydration, thiolytic cleavage",
+"NAD+-coupled oxidation, hydration, FAD-coupled oxidation, thiolytic cleavage"
+],
+"answer": 0,
+"explain": "口訣：**氧化（FAD）→ 加水 → 氧化（NAD⁺）→ 切斷**。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "飽和 acyl-CoA 一輪 β 氧化的正確順序？",
+"ozh": [
+"FAD 氧化、加水、NAD⁺ 氧化、硫解",
+"FAD 氧化、NAD⁺ 氧化、加水、硫解",
+"NAD⁺ 氧化、FAD 氧化、加水、硫解",
+"NAD⁺ 氧化、加水、FAD 氧化、硫解"
+]
+},
+{
+"id": "b2m1-25",
+"source": "生化二考古 Ch17",
+"num": 25,
+"stem": "Low levels of oxaloacetate with high levels of Acetyl-CoA cause the production of what metabolites, particularly within the liver?",
+"options": [
+"acetate and ethanol",
+"acetoacetate and β-hydroxylbutyrate",
+"succinate-CoA and propionyl-CoA",
+"D-methylmalonyl-CoA and L-methylmalonyl-CoA"
+],
+"answer": 1,
+"explain": "OAA 被拿去做糖，acetyl-CoA 進不了 TCA，只好變成**酮體**。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "肝臟 oxaloacetate 少、acetyl-CoA 多時，會產生什麼？",
+"ozh": [
+"醋酸與乙醇",
+"Acetoacetate 與 β-hydroxybutyrate",
+"Succinyl-CoA 與 propionyl-CoA",
+"D 與 L-methylmalonyl-CoA"
+]
+},
+{
+"id": "b2m1-28",
+"source": "生化二考古 Ch17",
+"num": 28,
+"stem": "Vitamin B12 is the coenzyme for methionine synthase in the conversion of homocysteine to methionine. Vitamin B12 could also be the coenzyme for which of the following enzyme?",
+"options": [
+"Methylmalonyl-CoA mutase",
+"Tyrosine hydroxylase",
+"Phenylalanine hydroxylase",
+"Pyruvate carboxylase"
+],
+"answer": 0,
+"explain": "B12 只有兩個酵素用：**methionine synthase** 和 **methylmalonyl-CoA mutase**。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "B12 是 methionine synthase 的輔酶，還是哪個酵素的？"
+},
+{
+"id": "b2m1-31",
+"source": "生化二考古 Ch17",
+"num": 31,
+"stem": "Individuals with diets high in coconut oil consume large amounts of lauricacid (12:0). What are the β- oxidation products of lauric acid?",
+"options": [
+"6 acetyl-CoA, 6 NADH, 6 FADH2, 1 ATP used for activation",
+"6 acetyl-CoA, 5 NADH, 5 FADH2, 1 ATP used for activation",
+"6 acetyl-CoA, 5 NADH, 5 FADH2, 2 ATP used for activation",
+"6 acetyl-CoA, 6 NADH, 6 FADH2, 2 ATP used for activation"
+],
+"answer": 2,
+"explain": "12 碳切 5 刀：**6 acetyl-CoA、5 NADH、5 FADH₂**，活化用掉相當於 2 ATP。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "月桂酸（12:0）β 氧化的產物是？",
+"ozh": [
+"6 acetyl-CoA、6 NADH、6 FADH₂、用 1 ATP",
+"6 acetyl-CoA、5 NADH、5 FADH₂、用 1 ATP",
+"6 acetyl-CoA、5 NADH、5 FADH₂、用 2 ATP",
+"6 acetyl-CoA、6 NADH、6 FADH₂、用 2 ATP"
+]
+},
+{
+"id": "b2m1-33",
+"source": "生化二考古 Ch17",
+"num": 33,
+"stem": "If the 16-carbon saturated fatty acid palmitate is oxidized completely to carbon dioxide and water (via β- oxidation pathway and the citric acid cycle), and all of the energy-conserving products are used to drive ATP synthesis in the mitochondrion, the net yield of ATP per molecule of palmitate is?",
+"options": [
+"25",
+"106",
+"108",
+"110"
+],
+"answer": 1,
+"explain": "8 acetyl-CoA × 10 ＋ 7 × 4 − 2＝**106**。",
+"tags": [
+"脂肪酸氧化與酮體"
+],
+"zh": "Palmitate 完全氧化淨得多少 ATP？"
+}
+]

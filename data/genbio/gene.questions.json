@@ -1,0 +1,78 @@
+[
+{
+"id": "gb2-1",
+"source": "普生考古（基因調控）",
+"num": 1,
+"stem": "Genomic imprinting, DNA methylation, and histone acetylation are all examples of",
+"options": [
+"genetic mutation",
+"chromosomal rearrangements",
+"karyotypes",
+"epigenetic phenomena",
+"translocation"
+],
+"answer": 3,
+"explain": "不改變 DNA 序列、卻改變基因開關，叫**表觀遺傳**。",
+"tags": [
+"基因表現與調控"
+],
+"zh": "基因體印記、DNA 甲基化、組蛋白乙醯化都是什麼現象？",
+"ozh": [
+"基因突變",
+"染色體重排",
+"核型",
+"表觀遺傳",
+"易位"
+]
+},
+{
+"id": "gb2-2",
+"source": "普生考古（基因調控）",
+"num": 2,
+"stem": "Mitochondrial DNA is primarily involved in coding for proteins needed for electron transport. Therefore, in which body system would you expect most mitochondrial gene mutations to be exhibited?",
+"options": [
+"The immune system and the blood",
+"the excretory and respiratory systems",
+"the skin and the senses",
+"the nervous and the muscular systems",
+"the circulation system"
+],
+"answer": 3,
+"explain": "粒線體壞掉，最吃能量的**神經和肌肉**先出問題。",
+"tags": [
+"基因表現與調控"
+],
+"zh": "粒線體基因突變最容易影響哪個系統？",
+"ozh": [
+"免疫與血液",
+"排泄與呼吸",
+"皮膚與感覺",
+"神經與肌肉",
+"循環"
+]
+},
+{
+"id": "gb2-3",
+"source": "普生考古（基因調控）",
+"num": 3,
+"stem": "In a tissue, which of the following cell types divides to create a continuous supply of differentiated cells?",
+"options": [
+"Fibroblast",
+"Stem cells",
+"Epithelial cells",
+"Glial cells"
+],
+"answer": 1,
+"explain": "**幹細胞**一邊自我更新，一邊產生分化的細胞。",
+"tags": [
+"基因表現與調控"
+],
+"zh": "組織中哪種細胞分裂，持續供應已分化的細胞？",
+"ozh": [
+"纖維母細胞",
+"幹細胞",
+"上皮細胞",
+"神經膠細胞"
+]
+}
+]

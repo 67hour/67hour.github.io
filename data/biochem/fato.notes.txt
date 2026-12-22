@@ -1,0 +1,34 @@
+> **依據：** 依歷屆生化二考古的範圍和課本常識整理，不是今年共筆。上課有另外強調的，以老師的投影片為準。
+
+## 一頁重點
+
+【必背】活化用掉==相當於 2 ATP==（ATP → AMP＋PPi）。
+
+【必背】進粒線體：==CPT-I → carnitine → CPT-II==。CPT-I 是速率決定步驟，被 ==malonyl-CoA== 抑制。
+
+【必背】一輪四步：==FAD 氧化 → 加水 → NAD⁺ 氧化 → 硫解==。
+
+【必背】n 碳：切 ==n/2 − 1== 刀，得 ==n/2== 個 acetyl-CoA。Palmitate（16C）淨得 ==106 ATP==。
+
+【必背】奇數碳：propionyl-CoA →（==biotin==）→ methylmalonyl-CoA →（==B12==）→ ==succinyl-CoA==。
+
+【必背】酮體：在==肝粒線體==製造，速率決定 ==HMG-CoA synthase==。肝==不能用==，因為沒有 ==thiophorase==。
+
+【必懂】為什麼餓了會有酮體：升糖素↑ → malonyl-CoA↓ → CPT-I 放行 → acetyl-CoA 很多；OAA 又被拿去做糖 → 只好做==酮體==。
+
+【必懂】合成和分解不會同時進行，靠的就是 ==malonyl-CoA==。
+
+【易錯陷阱】偶數碳脂肪酸==不能淨合成葡萄糖==；只有甘油和奇數碳的最後三個碳可以。
+
+【臨床連結】==MCAD 缺乏==：禁食後低血糖但==酮體很低==。
+
+## 合成和分解對照
+
+| | β 氧化 | 脂肪酸合成 |
+|---|---|---|
+| 地點 | 粒線體 | 細胞質 |
+| 載體 | CoA | ACP |
+| 電子 | FAD、NAD⁺ | NADPH |
+| 單位 | 拿走 acetyl-CoA | 加 malonyl-CoA |
+| 速率決定 | CPT-I | Acetyl-CoA carboxylase |
+| 什麼時候 | 餓 | 飽 |

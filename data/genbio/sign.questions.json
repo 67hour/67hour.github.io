@@ -1,0 +1,132 @@
+[
+{
+"id": "gb1-10",
+"source": "普生考古（能量與訊息）",
+"num": 10,
+"stem": "A steroid hormone binds to intracellular receptor. When it does, the resulting complex is able to do which of the following? Why?",
+"options": [
+"opening channels in the membrane for other substances to enter",
+"opening channels in the nuclear envelope for cytoplasmic molecules to enter",
+"mediate the transfer of phosphate groups to/from ATP",
+"act as a transcription factor in the nucleus",
+"make water-soluble molecules able to diffuse across membrane"
+],
+"answer": 3,
+"explain": "類固醇是脂溶性，直接進細胞。受體複合體進細胞核當**轉錄因子**。",
+"tags": [
+"細胞訊息傳遞"
+],
+"zh": "類固醇荷爾蒙與細胞內受體結合後，複合體可以做什麼？",
+"ozh": [
+"打開細胞膜通道",
+"打開核膜通道",
+"轉移 ATP 的磷酸根",
+"在細胞核當轉錄因子",
+"讓水溶性分子穿過膜"
+]
+},
+{
+"id": "gb1-11",
+"source": "普生考古（能量與訊息）",
+"num": 11,
+"stem": "In reactions mediated by protein kinases, what does phosphorylation of successive proteins do to drive the reactions?",
+"options": [
+"make functional ATP",
+"change a protein from its inactive to its active form",
+"change a protein from its active to its inactive form",
+"alter the permeability of the cell’s membranes",
+"produce an increase in the cell’s store of inorganic phosphates"
+],
+"answer": 1,
+"explain": "Kinase 一個接一個加磷酸，讓下一個蛋白從**不活化變活化**，像骨牌。",
+"tags": [
+"細胞訊息傳遞"
+],
+"zh": "蛋白激酶連續磷酸化，如何推動反應？",
+"ozh": [
+"製造 ATP",
+"把蛋白質由不活化變活化",
+"由活化變不活化",
+"改變膜通透性",
+"增加細胞的無機磷酸"
+]
+},
+{
+"id": "gb1-12",
+"source": "普生考古（能量與訊息）",
+"num": 12,
+"stem": "Which of the following is an example of signal amplification?",
+"options": [
+"catalysis of many cAMP molecules by several simultaneously binding signal molecules",
+"activation of 100 molecules by a single signal binding events",
+"activation of specific gene by a growth factor",
+"activation of an enzyme molecule",
+"utilization of a second messenger system cell’s membranes"
+],
+"answer": 1,
+"explain": "一個訊號開啟**很多**下游分子，就是放大。",
+"tags": [
+"細胞訊息傳遞"
+],
+"zh": "下列何者是訊號放大的例子？",
+"ozh": [
+"多個訊號分子同時結合催化 cAMP",
+"單一訊號結合事件活化 100 個分子",
+"生長因子活化特定基因",
+"活化一個酵素分子",
+"使用第二傳訊者系統"
+]
+},
+{
+"id": "gb1-13",
+"source": "普生考古（能量與訊息）",
+"num": 13,
+"stem": "Which of the following would need to be present to produce a realistic signal to control the cell cycle?",
+"options": [
+"a set of molecules that are sensitive to fluctuations in the abundance of regulators",
+"protein kinases",
+"molecules that activate kinases",
+"molecules that degrade activators",
+"All of the above."
+],
+"answer": 4,
+"explain": "細胞週期要會感測、會開（kinase、cyclin）、也要會**關**（分解活化物），缺一不可。",
+"tags": [
+"細胞訊息傳遞"
+],
+"zh": "要產生能控制細胞週期的訊號，需要哪些東西？",
+"ozh": [
+"能感測調節物多寡的分子",
+"蛋白激酶",
+"活化激酶的分子",
+"分解活化物的分子",
+"以上皆是"
+]
+},
+{
+"id": "gb4-19",
+"source": "普生考古（課本題）",
+"num": 19,
+"stem": "Which of the following statements is/are true of hormones?",
+"options": [
+"They are chemical signals broadcast throughout the body.",
+"They are relatively slow-acting compared to nerve impulses.",
+"They are distributed by the bloodstream.",
+"They act only on cells with receptors specific to that hormone.",
+"All of the listed responses are correct."
+],
+"answer": 4,
+"explain": "荷爾蒙：走血液、比神經慢、全身都到，但只有**有受體**的細胞會反應。",
+"tags": [
+"細胞訊息傳遞"
+],
+"zh": "關於荷爾蒙，何者正確？",
+"ozh": [
+"是傳遍全身的化學訊號",
+"比神經衝動慢",
+"由血液運送",
+"只作用在有受體的細胞",
+"以上皆是"
+]
+}
+]
