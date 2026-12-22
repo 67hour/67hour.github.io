@@ -882,47 +882,68 @@
      "ready": true,
      "figures": [
       "wiggers"
-     ]
+     ],
+     "teach": true
     },
     {
      "id": "heart-anat",
-     "title": "心臟解剖"
+     "title": "心臟解剖",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "arteries",
-     "title": "體循環動脈"
+     "title": "體循環動脈",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "cv-histo",
-     "title": "心臟與血管組織"
+     "title": "心臟與血管組織",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "cv-embryo",
-     "title": "心血管系統胚胎"
+     "title": "心血管系統胚胎",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "blood",
-     "title": "血液組織與血液生理"
+     "title": "血液組織與血液生理",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "lymphatic",
-     "title": "淋巴系統"
+     "title": "淋巴系統",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "resp-anat",
-     "title": "呼吸系統解剖與肺的血液供應"
+     "title": "呼吸系統解剖與肺的血液供應",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "resp-histo",
-     "title": "呼吸與淋巴系統組織"
+     "title": "呼吸與淋巴系統組織",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "resp-physio",
-     "title": "呼吸生理"
+     "title": "呼吸生理",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "resp-control",
-     "title": "呼吸調節與呼吸生理實驗"
+     "title": "呼吸調節與呼吸生理實驗",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "nat",
@@ -931,7 +952,8 @@
      "nat": true
     }
    ],
-   "term": "2-2"
+   "term": "2-2",
+   "know": true
   },
   {
    "id": "neuroscience",

@@ -1,0 +1,298 @@
+[
+ {
+  "id": "cp-2-4",
+  "source": "考古（課堂練習題）",
+  "num": 4,
+  "stem": "The receptor responsible for regulating the volume feedback in the lung is?",
+  "options": [
+   "Peripheral chemoreceptor",
+   "Pulmonary stretch receptor",
+   "Pulmonary oxygen receptor",
+   "Central chemoreceptor",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "**肺牽張受器**，經迷走神經抑制吸氣，就是 Hering–Breuer 反射。",
+  "tags": [],
+  "zh": "哪種受器負責肺的容積回饋？"
+ },
+ {
+  "id": "cp-3-5",
+  "source": "國考（呼循考古收錄）",
+  "num": 5,
+  "stem": "頸動脈體是由第幾對腦神經支配？",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "8"
+  ],
+  "answer": 2,
+  "explain": "頸動脈體是 **IX**，主動脈體是 X。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-13",
+  "source": "國考（呼循考古收錄）",
+  "num": 13,
+  "stem": "呼吸性酸中毒（respiration acidosis）患者體內的氫離子是透過以下哪種化學受器偵測？ (1)頸動脈體（carotid body）和主動脈體（aortic body）(2)延腦的呼吸中樞 (3)橋腦的呼吸中樞 (4)小腦的呼吸中樞",
+  "options": [
+   "(1)(3)",
+   "(2)(4)",
+   "(1)(2)",
+   "(2)(3)"
+  ],
+  "answer": 2,
+  "explain": "呼吸性酸中毒是 CO₂ 上升：**周邊和延腦的中樞受器**都偵測得到。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-14",
+  "source": "國考（呼循考古收錄）",
+  "num": 14,
+  "stem": "下列何者是測定肺的潮氣容積（tidal volume）的正確方法？",
+  "options": [
+   "肺量量計法（spirometer）",
+   "大氣壓法",
+   "用力呼吸法",
+   "用力吸氣法"
+  ],
+  "answer": 0,
+  "explain": "潮氣容積可以直接用**肺量計**量。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-17",
+  "source": "國考（呼循考古收錄）",
+  "num": 17,
+  "stem": "可偵測氧分壓的化學受器有： (1)頸動脈體（carotid body）(2)主動脈體（aortic body）(3)髓腦的呼吸中樞 (4)橋腦的呼吸中樞",
+  "options": [
+   "(1)(2)",
+   "(3)(4)",
+   "(1)(3)",
+   "(2)(4)"
+  ],
+  "answer": 0,
+  "explain": "只有**周邊受器**（頸動脈體、主動脈體）能偵測氧。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-30",
+  "source": "國考（呼循考古收錄）",
+  "num": 30,
+  "stem": "以下有關呼吸調控的敘述，何者錯誤？",
+  "options": [
+   "化學感受器（chemoreceptor）可偵測血液中 PCO2，PO2，及 pH 的情況而調節呼吸",
+   "周邊的化學感受器位於主動脈體及頸動脈體",
+   "中樞的化學感受器位於橋腦及延腦",
+   "橋腦及延腦皆具有調節呼吸的神經核"
+  ],
+  "answer": 2,
+  "explain": "中樞化學受器**只在延腦**。橋腦管節奏。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-36",
+  "source": "國考（呼循考古收錄）",
+  "num": 36,
+  "stem": "可偵測二氧化碳分壓的化學受器有： (1)頸動脈體（carotid body）(2)主動脈體（aortic body）(3)延腦的呼吸中樞 (4)橋腦的呼吸中樞",
+  "options": [
+   "(1)(3)(4)",
+   "(2)(3)(4)",
+   "(1)(2)(3)",
+   "(1)(2)(4)"
+  ],
+  "answer": 2,
+  "explain": "CO₂ 三個地方都偵測得到：**頸動脈體、主動脈體、延腦**。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-11",
+  "source": "考古（呼吸生理彙整）",
+  "num": 11,
+  "stem": "Hypoxia can only be detected by",
+  "options": [
+   "pulmonary stretch receptors",
+   "pulmonary oxygen receptors",
+   "central chemoreceptor",
+   "peripheral chemoreceptor"
+  ],
+  "answer": 3,
+  "explain": "**周邊化學受器**。中樞受器對缺氧沒反應。",
+  "tags": [],
+  "zh": "缺氧只能被誰偵測？"
+ },
+ {
+  "id": "cp-4-12",
+  "source": "考古（呼吸生理彙整）",
+  "num": 12,
+  "stem": "Which of the following description for Hering-Breuer reflex is true? a. responsible for volume control b. conducted by glossopharyngeal nerves c. resulting in inhibition of expiration d. resulting in enhancement of expiration",
+  "options": [
+   "ab",
+   "abd",
+   "ad",
+   "abc"
+  ],
+  "answer": 2,
+  "explain": "負責**容積控制**，由**迷走神經**傳入，吸太多時抑制吸氣。",
+  "tags": [],
+  "zh": "關於 Hering–Breuer 反射，何者正確？"
+ },
+ {
+  "id": "cp-4-14",
+  "source": "考古（呼吸生理彙整）",
+  "num": 14,
+  "stem": "The principle for detecting lung volume by body plethysmograph (body box) is",
+  "options": [
+   "Boyle’s Law",
+   "Fick’s Law",
+   "Poiseuille’s Law",
+   "none of the above"
+  ],
+  "answer": 0,
+  "explain": "**波以耳定律**：P × V 固定。",
+  "tags": [],
+  "zh": "人體體箱計測肺容積的原理是？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "cp-4-21",
+  "source": "考古（呼吸生理彙整）",
+  "num": 21,
+  "stem": "If you only have a spirometer, which of the following data can be detected by this machine?",
+  "options": [
+   "functional residual capacity",
+   "anatomical dead space",
+   "total lung capacity",
+   "none of the above"
+  ],
+  "answer": 3,
+  "explain": "選項都要用到肺餘容積，肺量計**量不到吐不出來的氣**。",
+  "tags": [],
+  "zh": "只有肺量計，能測到哪個？"
+ },
+ {
+  "id": "cp-4-33",
+  "source": "考古（呼吸生理彙整）",
+  "num": 33,
+  "stem": "A subject connected to and re-breathed with a 15-liter spirometer containing 6% of helium. While the steady status is approaching, the concentration of helium in this system is 2%. What is the gas volume of lung for this subject before connecting to the spirometer.〔非常類似〕",
+  "options": [
+   "45 liter",
+   "30 liter",
+   "10 liter",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "C₁V₁ ＝ C₂（V₁＋V₂）。濃度剩 1/3，表示總體積變 3 倍（45 L），扣掉機器的 15，剩 **30 L**。數字誇張，是為了好算。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-49",
+  "source": "考古（呼吸生理彙整）",
+  "num": 49,
+  "stem": "下列哪一個肺功能的容積或容量是用肺量計（Spirometer）即可以測量到的？",
+  "options": [
+   "肺總容量（Total lung capacity；TLC）",
+   "肺活量（Vital capacity；VC）",
+   "功能肺餘量（Functional residual capacity）",
+   "肺餘容積（Residual volume）"
+  ],
+  "answer": 1,
+  "explain": "**肺活量**是吹得出來的量。RV、FRC、TLC 都含肺餘容積，量不到。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-50",
+  "source": "考古（呼吸生理彙整）",
+  "num": 50,
+  "stem": "一個病人的肺臟因呼吸道阻塞，出現一個大型的氣泡（Bulla），此氣泡在呼吸時不與氣道交通， 進行肺功能檢查時，下列敘述何者正確？",
+  "options": [
+   "氦氣稀釋法會將此氣泡的容積計算進去，因此測得的肺總容量可能因此增加",
+   "以人體體箱計（Body Plethysmograph）測量時，會將此氣泡的容積計算進去，因此測得的肺總 容積可能因此增加",
+   "氦氣稀釋法與人體體箱計兩者所測得的肺總容量相同"
+  ],
+  "answer": 1,
+  "explain": "**體箱計**量全部的氣，連不通的氣泡也算；氦稀釋法只算通的，會低估。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-64",
+  "source": "考古（呼吸生理彙整）",
+  "num": 64,
+  "stem": "當一個病人發生低血氧現象時，會刺激通氣（Ventilation）急遽上升；這個反應要是來自於下列何 受體，下列選項何者最為正確？（When a patient has low blood oxygen, this may stimulate a rapid increase of ventilation. This reaction occurs because of which of the following receptor(s) below?） (1)中樞化學受體（Central chemoreceptor） (2)周邊化學受體（Peripheral chemoreceptor） (3)刺激物受體（Irritant receptor） (4) J 受體（J receptor）",
+  "options": [
+   "(1)",
+   "(2)",
+   "(1)(2)",
+   "(3)(4)",
+   "(2)(3)(4)"
+  ],
+  "answer": 1,
+  "explain": "靠**周邊受器（頸動脈體）**，PaO₂ 低於 60 才明顯。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-86",
+  "source": "考古（呼吸生理彙整）",
+  "num": 86,
+  "stem": "Which of the following statement is correct?",
+  "options": [
+   "Both hypoxia and hypercapnia stimulate carotid body chemoreceptor",
+   "Central chemoreceptors play a major role in ventilatory response to hypoxia",
+   "ventilatory response is more sensitive to hypoxia than to hypercapnia",
+   "none of the above"
+  ],
+  "answer": 0,
+  "explain": "**缺氧和高 CO₂ 都會**刺激頸動脈體。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "cp-7-40",
+  "source": "考古（110 年期中）",
+  "num": 40,
+  "stem": "Hering-Breuer reflex is a reflex triggered to prevent",
+  "options": [
+   "Lung overinflation",
+   "Hypoxia",
+   "Emphysema",
+   "Two of the above"
+  ],
+  "answer": 0,
+  "explain": "**肺過度膨脹**。",
+  "tags": [],
+  "zh": "Hering–Breuer 反射用來防止什麼？"
+ },
+ {
+  "id": "h-rc1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "切斷兩側迷走神經後，呼吸會變成怎樣？",
+  "options": [
+   "淺而快",
+   "深而慢",
+   "立刻停止",
+   "不變"
+  ],
+  "answer": 1,
+  "explain": "少了牽張受器的煞車，每一口都吸得更多才停，所以**深而慢**。共筆的貓咪實驗就是這個。",
+  "tags": []
+ },
+ {
+  "id": "h-rc2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "COPD 的 FEV₁/FVC 會怎麼變？",
+  "options": [
+   "下降",
+   "上升",
+   "不變",
+   "先升後降"
+  ],
+  "answer": 0,
+  "explain": "阻塞型是**吐不快**，FEV₁ 掉得比 FVC 多，比值低於 0.7。限制型兩個一起掉，比值正常或偏高。",
+  "tags": []
+ }
+]

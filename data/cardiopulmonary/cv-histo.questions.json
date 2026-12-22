@@ -1,0 +1,283 @@
+[
+ {
+  "id": "cp-5-25",
+  "source": "考古（106 年）",
+  "num": 25,
+  "stem": "Which of the following will continue into chordae tendineae?",
+  "options": [
+   "Fibrosa",
+   "Spongiosa",
+   "Ventricularis",
+   "Epicardium"
+  ],
+  "answer": 2,
+  "explain": "**Ventricularis**，在心室那一面。",
+  "tags": [],
+  "zh": "瓣膜的哪一層延續成腱索？",
+  "rep": [
+   "血液與血管組織"
+  ]
+ },
+ {
+  "id": "cp-5-26",
+  "source": "考古（106 年）",
+  "num": 26,
+  "stem": "Cells in the heart that control contraction of cardiac muscles are:",
+  "options": [
+   "nervous cells",
+   "modified cardiac muscle cells",
+   "composed of many myofibrils",
+   "all smaller than normal cardiac muscle cells"
+  ],
+  "answer": 1,
+  "explain": "**特化的心肌細胞**，不是神經。",
+  "tags": [],
+  "zh": "控制心跳的是什麼細胞？",
+  "rep": [
+   "血液與血管組織"
+  ]
+ },
+ {
+  "id": "cp-5-28",
+  "source": "考古（106 年）",
+  "num": 28,
+  "stem": "Prominent internal elastic membrane can be observed in",
+  "options": [
+   "elastic artery",
+   "muscular artery",
+   "large vein",
+   "medium vein"
+  ],
+  "answer": 1,
+  "explain": "**肌肉型動脈**。彈性動脈到處都是彈性板，反而不明顯。",
+  "tags": [],
+  "zh": "明顯的內彈性膜在哪裡？",
+  "rep": [
+   "109 年期中",
+   "血液與血管組織",
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-5-29",
+  "source": "考古（106 年）",
+  "num": 29,
+  "stem": "Which of type of capillaries is in the endocrine gland?",
+  "options": [
+   "continuous type",
+   "fenestrated capillaries",
+   "sinusoids (discontinuous capillaries)",
+   "same as liver"
+  ],
+  "answer": 1,
+  "explain": "**有孔型**，激素要快點進血。",
+  "tags": [],
+  "zh": "內分泌腺的微血管是哪一種？"
+ },
+ {
+  "id": "cp-6-1",
+  "source": "考古（109 年期中）",
+  "num": 1,
+  "stem": "What is the function of metarteriole?",
+  "options": [
+   "Link artery to capillaries",
+   "Link arteriole to capillaries",
+   "Link arterioles to venules",
+   "Link capillaries to venues"
+  ],
+  "answer": 1,
+  "explain": "**連接小動脈和微血管**，靠前微血管括約肌開關。",
+  "tags": [],
+  "zh": "後小動脈（metarteriole）的功能是？"
+ },
+ {
+  "id": "cp-6-2",
+  "source": "考古（109 年期中）",
+  "num": 2,
+  "stem": "Where is the location of Purkinje fiber?",
+  "options": [
+   "Subendocardiac layer",
+   "Myocardium",
+   "Epicardium",
+   "Pericardium"
+  ],
+  "answer": 0,
+  "explain": "**心內膜下層**。細胞大、肝醣多、染色淡。",
+  "tags": [],
+  "zh": "Purkinje 纖維在哪裡？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-10-3",
+  "source": "考古（循環解剖二）",
+  "num": 3,
+  "stem": "Which of the following is not functions of cardiac skeleton?",
+  "options": [
+   "Help maintain integrity of opening.",
+   "Provide points of attachments for cups.",
+   "Separate atrial musculature from ventricular musculature.",
+   "Serves as electrical transduction."
+  ],
+  "answer": 3,
+  "explain": "它是緻密結締組織，**不傳電**。",
+  "tags": [],
+  "zh": "何者不是心臟骨架的功能？"
+ },
+ {
+  "id": "cp-10-16",
+  "source": "考古（循環解剖二）",
+  "num": 16,
+  "stem": "Which of the following is not features of nodal cells of heart? (105)",
+  "options": [
+   "Fewer myofibrils",
+   "Lack intercalated discs",
+   "Larger than normal",
+   "For signal transduction"
+  ],
+  "answer": 2,
+  "explain": "結細胞比一般心肌**小**，肌絲少。Purkinje 才比較大。",
+  "tags": [],
+  "zh": "何者不是結細胞的特徵？"
+ },
+ {
+  "id": "cp-10-17",
+  "source": "考古（循環解剖二）",
+  "num": 17,
+  "stem": "Which of the pairing is right? (105)",
+  "options": [
+   "Continuous capillaries: lung",
+   "Fenestrated capillaries: liver",
+   "Sinusoids (discontinuous capillaries): kidney",
+   "Sinusoids (discontinuous capillaries): gallbladder"
+  ],
+  "answer": 0,
+  "explain": "**連續型：肺**、肌肉、腦。有孔型：腎、腸、內分泌。竇狀：肝、脾、骨髓。",
+  "tags": [],
+  "zh": "微血管的配對，何者正確？"
+ },
+ {
+  "id": "cp-14-2",
+  "source": "考古（血球心血管組織）",
+  "num": 2,
+  "stem": "Weibel-Palade bodies are in the tunica intima of",
+  "options": [
+   "elastic artery",
+   "muscular artery",
+   "arteriole",
+   "large vein"
+  ],
+  "answer": 0,
+  "explain": "在**內皮細胞**裡，裝 vWF 和 P-selectin，大動脈的內皮最多。",
+  "tags": [],
+  "zh": "Weibel–Palade body 在哪裡的內膜？"
+ },
+ {
+  "id": "cp-14-4",
+  "source": "考古（血球心血管組織）",
+  "num": 4,
+  "stem": "Sinusoids are not located in the",
+  "options": [
+   "bone marrow",
+   "spleen",
+   "liver",
+   "kidney"
+  ],
+  "answer": 3,
+  "explain": "**腎臟**是有孔型。竇狀在肝、脾、骨髓。",
+  "tags": [],
+  "zh": "竇狀微血管不在哪裡？"
+ },
+ {
+  "id": "cp-22-1",
+  "source": "考古（期末彙整）",
+  "num": 1,
+  "stem": "有關肌型動脈（muscular artery）的敘述，下列何者正確？",
+  "options": [
+   "外膜（tunica adventitia）是血管壁最薄的一層",
+   "中膜（tunica media）的主要組成是彈性板（elastic lamellae）",
+   "內膜（tunica intima）是由多層扁平狀的內皮細胞（endothelial cells）和結締組織組成",
+   "有明顯的波浪狀內彈性膜（internal elastic membrane）"
+  ],
+  "answer": 3,
+  "explain": "**波浪狀內彈性膜**，血管收縮時皺起來。",
+  "tags": []
+ },
+ {
+  "id": "cp-22-2",
+  "source": "考古（期末彙整）",
+  "num": 2,
+  "stem": "下列何種構造之主成分不是由膠原組織（collagenous tissues）組成？",
+  "options": [
+   "動脈瓣（aortic valve）",
+   "中型靜脈瓣膜（valves of medium-sized vein）",
+   "腱索（chordae tendineae）",
+   "浦金氏纖維（Purkinje fibers）"
+  ],
+  "answer": 3,
+  "explain": "**Purkinje 纖維是心肌**，不是膠原。",
+  "tags": []
+ },
+ {
+  "id": "cp-22-3",
+  "source": "考古（期末彙整）",
+  "num": 3,
+  "stem": "下列何者不屬於彈性動脈（elastic artery）？",
+  "options": [
+   "主動脈（aorta）",
+   "頭臂動脈（brachiocephalic artery）",
+   "肺動脈幹（pulmonary trunk）",
+   "肱動脈（brachial artery）"
+  ],
+  "answer": 3,
+  "explain": "**肱動脈**是肌肉型。彈性型：主動脈、肺動脈、頭臂幹、總頸。",
+  "tags": []
+ },
+ {
+  "id": "cp-22-4",
+  "source": "考古（期末彙整）",
+  "num": 4,
+  "stem": "心臟傳導系統的浦金氏纖維（Purkinje fibers）為下列何者特化而成？",
+  "options": [
+   "心肌細胞（cardiac muscle cell）",
+   "神經細胞（nerve cell）",
+   "纖維母細胞（fibroblast）",
+   "內皮細胞（endothelial cell）"
+  ],
+  "answer": 0,
+  "explain": "**心肌細胞**特化的，不是神經。",
+  "tags": []
+ },
+ {
+  "id": "cp-22-5",
+  "source": "考古（期末彙整）",
+  "num": 5,
+  "stem": "有關 von Willebrand factor 之敘述，下列何者錯誤？",
+  "options": [
+   "主要由血管平滑肌細胞製造",
+   "血管壁受損時，可和血小板結合",
+   "可直接活化血小板",
+   "可調控凝血因子八（factor VIII）"
+  ],
+  "answer": 0,
+  "explain": "vWF 由**內皮細胞**（Weibel–Palade body）和巨核細胞製造。",
+  "tags": []
+ },
+ {
+  "id": "cp-23-1",
+  "source": "考古（110 年期末）",
+  "num": 1,
+  "stem": "Which of the following molecules is able to stimulate vessel dilation? P.29 (23",
+  "options": [
+   "prostaglandin H2",
+   "Thromboxane A2",
+   "Prostacyclin",
+   "Angiotensin-converting enzymes"
+  ],
+  "answer": 2,
+  "explain": "**Prostacyclin（PGI₂）**，也抑制血小板。",
+  "tags": [],
+  "zh": "何者讓血管擴張？"
+ }
+]

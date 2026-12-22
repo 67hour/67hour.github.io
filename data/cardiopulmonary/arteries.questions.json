@@ -1,0 +1,684 @@
+[
+ {
+  "id": "cp-6-14",
+  "source": "考古（109 年期中）",
+  "num": 14,
+  "stem": "Which of the following has branches that supply the cranial cavity?",
+  "options": [
+   "facial artery",
+   "occipital artery",
+   "Maxillary artery",
+   "superficial temporal artery"
+  ],
+  "answer": 2,
+  "explain": "**上頷動脈** → 中腦膜動脈，從棘孔進去。",
+  "tags": [],
+  "zh": "何者有分支供應顱腔？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-6-15",
+  "source": "考古（109 年期中）",
+  "num": 15,
+  "stem": "Which of the following passes between flexor digitorum superficialis and profundusm.?",
+  "options": [
+   "ulnar artery",
+   "radial artery",
+   "common interosseous artery",
+   "anterior interosseous artery"
+  ],
+  "answer": 0,
+  "explain": "**尺動脈**。",
+  "tags": [],
+  "zh": "屈指淺肌和深肌之間走的是？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-6-16",
+  "source": "考古（109 年期中）",
+  "num": 16,
+  "stem": "Which of the following does not have branch to supply pancreas?",
+  "options": [
+   "Splenic a.",
+   "Gastroduodenal a.",
+   "Superior mesenteric a.",
+   "Hepatic proper a."
+  ],
+  "answer": 3,
+  "explain": "**肝固有動脈**。胰臟靠脾動脈、胃十二指腸動脈、上腸繫膜動脈。",
+  "tags": [],
+  "zh": "何者沒有分支給胰臟？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-6-18",
+  "source": "考古（109 年期中）",
+  "num": 18,
+  "stem": "Which of the following supply anterior compartment of leg?",
+  "options": [
+   "Formal artery",
+   "Popliteal artery",
+   "Anterior tibial artery",
+   "Posterior tibial artery"
+  ],
+  "answer": 2,
+  "explain": "**脛前動脈**，往下變足背動脈。",
+  "tags": [],
+  "zh": "小腿前側由誰供應？"
+ },
+ {
+  "id": "cp-6-19",
+  "source": "考古（109 年期中）",
+  "num": 19,
+  "stem": "Which doesn't enter azygos vein?",
+  "options": [
+   "left superior intercostal vein",
+   "all right posterior intercostal vein (except 1st)",
+   "esophagus vein",
+   "bronchial vein"
+  ],
+  "answer": 0,
+  "explain": "**左上肋間靜脈**進左頭臂靜脈。",
+  "tags": [],
+  "zh": "何者不進奇靜脈？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-9-4",
+  "source": "考古（循環解剖一）",
+  "num": 4,
+  "stem": "Which of the following has branches that supply the nasal cavity?",
+  "options": [
+   "facial artery",
+   "lingual artery",
+   "maxillary artery",
+   "superficial temporal artery"
+  ],
+  "answer": 2,
+  "explain": "**上頷動脈** → 蝶顎動脈，後鼻出血的來源。",
+  "tags": [],
+  "zh": "何者有分支供應鼻腔？"
+ },
+ {
+  "id": "cp-9-5",
+  "source": "考古（循環解剖一）",
+  "num": 5,
+  "stem": "The artery distribution in the inner surface of the intercostal space does not come from",
+  "options": [
+   "internal thoracic artery",
+   "descending thoracic aorta",
+   "supreme intercostal artery",
+   "superior thoracic artery"
+  ],
+  "answer": 3,
+  "explain": "**上胸動脈**在胸壁外面。肋間靠內胸、最上肋間、胸主動脈。",
+  "tags": [],
+  "zh": "肋間內面的動脈不來自誰？"
+ },
+ {
+  "id": "cp-9-6",
+  "source": "考古（循環解剖一）",
+  "num": 6,
+  "stem": "Which of the following has branches in the scapular region?",
+  "options": [
+   "vertebral artery",
+   "thyrocervical trunk",
+   "costocervical trunk",
+   "internal thoracic artery"
+  ],
+  "answer": 1,
+  "explain": "**甲狀頸幹** → 肩胛上動脈、頸橫動脈。",
+  "tags": [],
+  "zh": "何者有分支到肩胛區？"
+ },
+ {
+  "id": "cp-9-7",
+  "source": "考古（循環解剖一）",
+  "num": 7,
+  "stem": "Which of the following courses around the posterior surface with radial nerve in the radial groove?",
+  "options": [
+   "posterior humeral circumflex artery",
+   "brachial artery",
+   "deep brachial artery",
+   "superior collateral ulnar artery"
+  ],
+  "answer": 2,
+  "explain": "**肱深動脈**。",
+  "tags": [],
+  "zh": "和橈神經一起走在橈神經溝的是？"
+ },
+ {
+  "id": "cp-9-8",
+  "source": "考古（循環解剖一）",
+  "num": 8,
+  "stem": "Run alongside lateral aspect of upper limb and enter deltopectoral triangle into axillary vein is",
+  "options": [
+   "cephalic vein",
+   "basilic vein",
+   "greater saphenous vein",
+   "median cubital vein"
+  ],
+  "answer": 0,
+  "explain": "**頭靜脈**，裝節律器常用它。內側的是貴要靜脈。",
+  "tags": [],
+  "zh": "從上肢外側上來，經三角胸肌三角進腋靜脈的是？"
+ },
+ {
+  "id": "cp-9-10",
+  "source": "考古（循環解剖一）",
+  "num": 10,
+  "stem": "Which of the following does not send branches to the stomach?",
+  "options": [
+   "gastroduodenal artery",
+   "superior mesenteric artery",
+   "splenic artery",
+   "celiac trunk"
+  ],
+  "answer": 1,
+  "explain": "**上腸繫膜動脈**。胃全部靠腹腔幹。",
+  "tags": [],
+  "zh": "何者沒有分支給胃？"
+ },
+ {
+  "id": "cp-9-11",
+  "source": "考古（循環解剖一）",
+  "num": 11,
+  "stem": "Student stressful took medicine “Let it be” to release the exam stress. “Let it be” is absorbed at the sigmoid colon and functions at the right atrium. Which of the following is the possible route for “Let it be” from sigmoid colon to the right atrium?",
+  "options": [
+   "sigmoid vein → inferior mesenteric vein → splenic vein → hepatic portal vein → liver → hepatic vein → inferior vena cava → right atrium",
+   "left colic vein → inferior mesenteric vein → splenic vein → hepatic portal vein → liver → hepatic vein → inferior vena cava → right atrium",
+   "sigmoid vein → superior mesenteric vein → splenic vein → hepatic portal vein → liver → hepatic vein → inferior vena cava → right atrium",
+   "left colic vein → superior mesenteric vein → splenic vein → hepatic portal vein → liver → hepatic vein → inferior vena cava → right atrium"
+  ],
+  "answer": 0,
+  "explain": "**乙狀結腸靜脈 → 下腸繫膜靜脈 → 脾靜脈 → 門靜脈 → 肝**。",
+  "tags": [],
+  "zh": "乙狀結腸吸收的藥，靜脈怎麼走？"
+ },
+ {
+  "id": "cp-9-12",
+  "source": "考古（循環解剖一）",
+  "num": 12,
+  "stem": "Passing through the space between lumbosacral trunk and ventral primary S1 to the gluteal region is?",
+  "options": [
+   "internal pudendal artery",
+   "superior gluteal artery",
+   "inferior gluteal artery",
+   "middle rectal artery"
+  ],
+  "answer": 1,
+  "explain": "**臀上動脈**。臀下動脈在 S2–S3 之間。",
+  "tags": [],
+  "zh": "從腰薦幹和 S1 之間穿出到臀部的是？"
+ },
+ {
+  "id": "cp-9-14",
+  "source": "考古（循環解剖一）",
+  "num": 14,
+  "stem": "Right subclavian artery is from",
+  "options": [
+   "Ascending aorta",
+   "Aortic arch",
+   "Brachiocephalic trunk",
+   "Right common carotid artery"
+  ],
+  "answer": 2,
+  "explain": "**頭臂幹**。左邊直接從主動脈弓出來。",
+  "tags": [],
+  "zh": "右鎖骨下動脈從哪裡來？"
+ },
+ {
+  "id": "cp-9-15",
+  "source": "考古（循環解剖一）",
+  "num": 15,
+  "stem": "Ophthalmic artery 為下列何者的分支？",
+  "options": [
+   "Common carotid artery",
+   "Internal carotid artery",
+   "External carotid artery",
+   "Anterior cerebral artery"
+  ],
+  "answer": 1,
+  "explain": "眼動脈是**頸內動脈**的第一個大分支。",
+  "tags": [],
+  "rep": [
+   "循環解剖三"
+  ]
+ },
+ {
+  "id": "cp-9-16",
+  "source": "考古（循環解剖一）",
+  "num": 16,
+  "stem": "Anterior intercostal vein 會匯入下列何者？",
+  "options": [
+   "Internal thoracic vein",
+   "Azygos vein",
+   "Hemiazygos vein",
+   "Accessory hemiazygos vein"
+  ],
+  "answer": 0,
+  "explain": "前肋間靜脈進**內胸靜脈**。後肋間靜脈進奇靜脈系統。",
+  "tags": [],
+  "rep": [
+   "循環解剖三"
+  ]
+ },
+ {
+  "id": "cp-9-17",
+  "source": "考古（循環解剖一）",
+  "num": 17,
+  "stem": "下列何者不是 superior mesenteric artery 的分支？",
+  "options": [
+   "Ileocolic vein",
+   "Right colic vein",
+   "Middle colic vein",
+   "Left colic vein"
+  ],
+  "answer": 3,
+  "explain": "**左結腸**屬於下腸繫膜。上腸繫膜管到橫結腸前 2/3。",
+  "tags": []
+ },
+ {
+  "id": "cp-9-18",
+  "source": "考古（循環解剖一）",
+  "num": 18,
+  "stem": "下列何者會進入 inferior vena cava?",
+  "options": [
+   "Hepatic portal vein",
+   "Hepatic vein",
+   "Splenic vein",
+   "Inferior mesenteric vein"
+  ],
+  "answer": 1,
+  "explain": "**肝靜脈**直接進下腔靜脈。腸子的靜脈先進門靜脈。",
+  "tags": [],
+  "rep": [
+   "循環解剖三"
+  ]
+ },
+ {
+  "id": "cp-10-6",
+  "source": "考古（循環解剖二）",
+  "num": 6,
+  "stem": "1st and 2nd posterior intercostal a. are from",
+  "options": [
+   "supreme intercostal a.",
+   "thoracic aorta",
+   "superior thoracic artery",
+   "internal thoracic artery"
+  ],
+  "answer": 0,
+  "explain": "**最上肋間動脈**（肋頸幹）。第 3 以下從胸主動脈。",
+  "tags": [],
+  "zh": "第 1、2 後肋間動脈從哪裡來？"
+ },
+ {
+  "id": "cp-10-7",
+  "source": "考古（循環解剖二）",
+  "num": 7,
+  "stem": "Which of the following passes through quadrangular space with axillary nerve?",
+  "options": [
+   "Subscapular artery",
+   "Anterior humeral circumflex artery",
+   "Posterior humeral circumflex artery",
+   "Deep brachial artery"
+  ],
+  "answer": 2,
+  "explain": "**旋肱後動脈**，繞過外科頸。",
+  "tags": [],
+  "zh": "和腋神經一起穿過四邊孔的是？"
+ },
+ {
+  "id": "cp-10-9",
+  "source": "考古（循環解剖二）",
+  "num": 9,
+  "stem": "Which of the following passes out pelvis between ventral primary rami S2-S3 and inferior to piriformis m.?",
+  "options": [
+   "Middle rectal artery",
+   "Internal pudendal artery",
+   "Superior gluteal artery",
+   "Inferior gluteal artery"
+  ],
+  "answer": 3,
+  "explain": "**臀下動脈**。",
+  "tags": [],
+  "zh": "從 S2–S3 之間、梨狀肌下方離開骨盆的是？"
+ },
+ {
+  "id": "cp-10-10",
+  "source": "考古（循環解剖二）",
+  "num": 10,
+  "stem": "Internal carotid artery runs through",
+  "options": [
+   "Superior sagittal sinuses",
+   "Inferior sagittal sinuses",
+   "Cavernous sinuses",
+   "Sigmoid sinuses"
+  ],
+  "answer": 2,
+  "explain": "**海綿竇**，和外旋神經一起在裡面。",
+  "tags": [],
+  "zh": "頸內動脈穿過哪裡？"
+ },
+ {
+  "id": "cp-10-20",
+  "source": "考古（循環解剖二）",
+  "num": 20,
+  "stem": "Which of the following is wrong? (105)",
+  "options": [
+   "Common carotid artery is divided into internal and external carotid arteries.",
+   "Internal carotid artery doesn’t have branches to neck.",
+   "External carotid artery and all its branches supply only structures outside the skull.",
+   "Internal carotid artery has branch to eye."
+  ],
+  "answer": 2,
+  "explain": "頸外動脈也有分支進顱腔：**中腦膜動脈**。",
+  "tags": [],
+  "zh": "下列何者錯誤？"
+ },
+ {
+  "id": "cp-10-22",
+  "source": "考古（循環解剖二）",
+  "num": 22,
+  "stem": "Which of the following goes through snuffbox? (105)",
+  "options": [
+   "Brachial artery",
+   "Ulnar artery",
+   "Radial artery",
+   "Palmar arterial arch"
+  ],
+  "answer": 2,
+  "explain": "**橈動脈**。",
+  "tags": [],
+  "zh": "穿過鼻煙壺的是？"
+ },
+ {
+  "id": "cp-10-24",
+  "source": "考古（循環解剖二）",
+  "num": 24,
+  "stem": "Internal pudendal artery is a branch of (105)",
+  "options": [
+   "internal iliac artery",
+   "external iliac artery",
+   "femoral artery",
+   "obturator artery"
+  ],
+  "answer": 0,
+  "explain": "**髂內動脈**。",
+  "tags": [],
+  "zh": "陰部內動脈是誰的分支？"
+ },
+ {
+  "id": "cp-10-25",
+  "source": "考古（循環解剖二）",
+  "num": 25,
+  "stem": "Artery supplying the anterior compartment of leg is from (105)",
+  "options": [
+   "femoral artery",
+   "deep femoral artery",
+   "popliteal artery",
+   "obturator artery"
+  ],
+  "answer": 2,
+  "explain": "**膕動脈**分出脛前動脈。",
+  "tags": [],
+  "zh": "小腿前側的動脈從哪裡來？"
+ },
+ {
+  "id": "cp-10-27",
+  "source": "考古（循環解剖二）",
+  "num": 27,
+  "stem": "About azygos vein, which of the following is wrong? (105)",
+  "options": [
+   "All of right posterior intercostal vein enter azygos vein.",
+   "Receive hemiazygos vein and accessory hemiazygos vein.",
+   "At T4, arch over root of right lung and join superior vena cava.",
+   "Also receive esophageal v., bronchial v. and pericardial v. Circulation system"
+  ],
+  "answer": 0,
+  "explain": "右邊**第 1 後肋間靜脈**直接進頭臂靜脈，不是全部都進奇靜脈。",
+  "tags": [],
+  "zh": "關於奇靜脈，何者錯誤？"
+ },
+ {
+  "id": "cp-11-1",
+  "source": "考古（循環解剖三）",
+  "num": 1,
+  "stem": "Which of the following contain rich nutrient and poor oxygen?",
+  "options": [
+   "Hepatic vein",
+   "Hepatic portal vein",
+   "Inferior vena cava",
+   "Aorta"
+  ],
+  "answer": 1,
+  "explain": "**肝門靜脈**。",
+  "tags": [],
+  "zh": "哪條血管養分多、氧少？"
+ },
+ {
+  "id": "cp-11-3",
+  "source": "考古（循環解剖三）",
+  "num": 3,
+  "stem": "The blood supply is very much alike in the upper and lower limbs, which of the following is not the case?",
+  "options": [
+   "Both have the main artery; brachial artery in the upper limbs, femoral artery in the lower limbs.",
+   "Both have deep branch; deep brachial artery in the upper limbs, deep femoral artery in the lower limbs.",
+   "Both have the perforating arteries.",
+   "Both have branches in the elbow and knee; ulnar and radial arteries in the upper limbs, anterior and posterior tibial arteries in the lower limbs."
+  ],
+  "answer": 2,
+  "explain": "**穿通動脈**只有大腿的股深動脈有。",
+  "tags": [],
+  "zh": "上下肢血管很像，哪一個不成立？"
+ },
+ {
+  "id": "cp-11-4",
+  "source": "考古（循環解剖三）",
+  "num": 4,
+  "stem": "在頸部沒有分支的血管為",
+  "options": [
+   "Common carotid artery",
+   "External carotid artery",
+   "Internal carotid artery",
+   "Subclavian artery"
+  ],
+  "answer": 2,
+  "explain": "**頸內動脈**在脖子沒有分支，用這點分辨內外。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-5",
+  "source": "考古（循環解剖三）",
+  "num": 5,
+  "stem": "有神經血管通過的 dural sinuses 為",
+  "options": [
+   "Superior sagittal sinuses",
+   "Inferior sagittal sinuses",
+   "Transverse sinuses",
+   "Cavernous sinuses"
+  ],
+  "answer": 3,
+  "explain": "**海綿竇**：裡面走頸內動脈和 VI，側壁是 III、IV、V1、V2。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-7",
+  "source": "考古（循環解剖三）",
+  "num": 7,
+  "stem": "Splenic artery 供應的部位不包括",
+  "options": [
+   "Stomach",
+   "Spleen",
+   "Pancreas",
+   "Duodenum"
+  ],
+  "answer": 3,
+  "explain": "**十二指腸**。脾動脈給脾、胰、胃。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-10",
+  "source": "考古（循環解剖三）",
+  "num": 10,
+  "stem": "下列何者沒有分支去到 scapular region?",
+  "options": [
+   "Thyrocervical trunk",
+   "Thoracoacromial artery",
+   "Subscapular artery",
+   "Brachial artery"
+  ],
+  "answer": 3,
+  "explain": "**肱動脈**在上臂。肩胛區靠甲狀頸幹和腋動脈的分支。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-12",
+  "source": "考古（循環解剖三）",
+  "num": 12,
+  "stem": "大腿後方的血液供應來自於下列何者的分支?",
+  "options": [
+   "Femoral artery",
+   "Deep femoral artery",
+   "Popliteal artery",
+   "Anterior tibial artery"
+  ],
+  "answer": 1,
+  "explain": "**股深動脈**的穿通支。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-14",
+  "source": "考古（循環解剖三）",
+  "num": 14,
+  "stem": "下列何者不是直接從 aorta 上發出?",
+  "options": [
+   "Right coronary artery",
+   "Right subclavian artery",
+   "Left coronary artery",
+   "Left subclavian artery"
+  ],
+  "answer": 1,
+  "explain": "**右鎖骨下動脈**從頭臂幹出來。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-21",
+  "source": "考古（循環解剖三）",
+  "num": 21,
+  "stem": "Femoral artery 會通過下列何者進入 Popliteal fossa?",
+  "options": [
+   "Adductor longus",
+   "Adductor brevis",
+   "Adductor magnus",
+   "Gracilis"
+  ],
+  "answer": 2,
+  "explain": "**內收大肌**的裂孔（adductor hiatus），過了就叫膕動脈。",
+  "tags": []
+ },
+ {
+  "id": "cp-11-22",
+  "source": "考古（循環解剖三）",
+  "num": 22,
+  "stem": "會進入 popliteal vein 的為",
+  "options": [
+   "Great saphenous vein",
+   "Small saphenous vein",
+   "Femoral vein",
+   "Fibular vein"
+  ],
+  "answer": 1,
+  "explain": "**小隱靜脈**走外踝後面。大隱靜脈走內踝前面，進股靜脈。",
+  "tags": [],
+  "zh": "哪條靜脈會進膕靜脈？"
+ },
+ {
+  "id": "cp-20-6",
+  "source": "考古（心臟動力學四）",
+  "num": 6,
+  "stem": "Which of the following is not a branch of maxillary artery?",
+  "options": [
+   "middle meningeal artery",
+   "inferior alveolar artery",
+   "supraorbital artery",
+   "sphenopalatine artery"
+  ],
+  "answer": 2,
+  "explain": "**眶上動脈**來自眼動脈。眶下動脈才是上頷動脈。",
+  "tags": [],
+  "zh": "何者不是上頷動脈的分支？"
+ },
+ {
+  "id": "cp-20-10",
+  "source": "考古（心臟動力學四）",
+  "num": 10,
+  "stem": "Which of following supplies seminal vesicle?",
+  "options": [
+   "superior vesical artery",
+   "inferior vesical artery",
+   "deep femoral artery",
+   "none of the above"
+  ],
+  "answer": 1,
+  "explain": "**膀胱下動脈**。",
+  "tags": [],
+  "zh": "精囊由誰供應？"
+ },
+ {
+  "id": "cp-20-14",
+  "source": "考古（心臟動力學四）",
+  "num": 14,
+  "stem": "Which of the following is not site of portal-systematic anastomoses?",
+  "options": [
+   "veins in inferior esophagus",
+   "hemorrhoidal veins in wall of anal canal",
+   "superficial veins in anterior abdominal wall around navel",
+   "renal vein"
+  ],
+  "answer": 3,
+  "explain": "**腎靜脈**。吻合處：食道下段、肚臍、直腸、後腹壁。",
+  "tags": [],
+  "zh": "何處不是門脈和體循環的吻合處？"
+ },
+ {
+  "id": "cp-23-2",
+  "source": "考古（110 年期末）",
+  "num": 2,
+  "stem": "Which of the following artery is not a branch of internal carotid artery?",
+  "options": [
+   "Ophthalmic artery",
+   "Anterior cerebral artery",
+   "middle cerebral artery",
+   "anterior communicating artery"
+  ],
+  "answer": 3,
+  "explain": "**前交通動脈**連接左右大腦前動脈。",
+  "tags": [],
+  "zh": "何者不是頸內動脈的分支？"
+ },
+ {
+  "id": "cp-23-3",
+  "source": "考古（110 年期末）",
+  "num": 3,
+  "stem": "Which of the following artery does not leave the pelvis cavity via the great sciatic notch?",
+  "options": [
+   "Inferior gluteal artery",
+   "Superior gluteal artery",
+   "Obturator artery",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "**閉孔動脈**走閉孔。",
+  "tags": [],
+  "zh": "何者不經大坐骨孔離開骨盆？"
+ }
+]

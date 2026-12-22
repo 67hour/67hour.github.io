@@ -1,0 +1,27 @@
+血液
+  組成
+    血漿 55、血球 45
+    血清：沒有凝血因子
+  紅血球
+    7.8 μm：尺
+    Spectrin 周邊、Band 3 穿膜
+    EPO：腎
+  白血球
+    嗜中性：細菌
+    嗜酸性：MBP、結束過敏
+    嗜鹼性：heparin、histamine
+    T：MHC 胜肽
+    B → 漿細胞
+  血小板
+    α：vWF、PDGF
+    δ：ADP、鈣
+  發育
+    正染性丟核
+    Promyelocyte：初級顆粒
+    Myelocyte：分三種
+  貧血
+    小球：缺鐵
+    大球：葉酸、B₁₂
+  止血
+    血小板 → fibrin → plasmin
+    維生素 K：II、VII、IX、X

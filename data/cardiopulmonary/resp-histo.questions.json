@@ -1,0 +1,319 @@
+[
+ {
+  "id": "cp-0-1",
+  "source": "考古（呼吸解剖組織）",
+  "num": 1,
+  "stem": "Which of the following secrete surface-active agent surfactant?",
+  "options": [
+   "Type 1 alveolar cell",
+   "Type 2 alveolar cell",
+   "alveolar macrophage",
+   "endothelial cell"
+  ],
+  "answer": 1,
+  "explain": "**第二型肺泡細胞**。第一型又薄又大，負責氣體交換。",
+  "tags": [],
+  "zh": "哪種細胞分泌表面張力素？"
+ },
+ {
+  "id": "cp-0-2",
+  "source": "考古（呼吸解剖組織）",
+  "num": 2,
+  "stem": "Which of following is similar to enteroendocrine cells?",
+  "options": [
+   "Mucous cells",
+   "Small granule cell",
+   "Brush cells",
+   "Basal cells"
+  ],
+  "answer": 1,
+  "explain": "**小顆粒細胞**，裡面有兒茶酚胺、serotonin，屬於彌散神經內分泌系統。",
+  "tags": [],
+  "zh": "哪種細胞像腸道的內分泌細胞？"
+ },
+ {
+  "id": "cp-0-4",
+  "source": "考古（呼吸解剖組織）",
+  "num": 4,
+  "stem": "Which of following is not found in bronchioles?",
+  "options": [
+   "subepithelial glands",
+   "brush cells",
+   "small granule cells",
+   "clara cells"
+  ],
+  "answer": 0,
+  "explain": "細支氣管**沒有軟骨、也沒有黏膜下腺體**，只剩平滑肌。",
+  "tags": [],
+  "zh": "細支氣管沒有什麼？"
+ },
+ {
+  "id": "cp-0-7",
+  "source": "考古（呼吸解剖組織）",
+  "num": 7,
+  "stem": "Which of the following is not in the olfactory epithelium?",
+  "options": [
+   "Supporting or sustentacular cells",
+   "Basal cells",
+   "Brush cells",
+   "Goblet cells"
+  ],
+  "answer": 3,
+  "explain": "**沒有杯狀細胞**，黏液由 Bowman 腺體分泌。",
+  "tags": [],
+  "zh": "嗅上皮沒有什麼？"
+ },
+ {
+  "id": "cp-0-9",
+  "source": "考古（呼吸解剖組織）",
+  "num": 9,
+  "stem": "Which airway is the beginning of the respiratory portion?",
+  "options": [
+   "Trachea",
+   "Bronchi",
+   "Terminal bronchiole",
+   "Respiratory bronchiole"
+  ],
+  "answer": 3,
+  "explain": "**呼吸性細支氣管**，壁上開始有肺泡。終末細支氣管是傳導部的最後一段。",
+  "tags": [],
+  "zh": "呼吸部從哪裡開始？"
+ },
+ {
+  "id": "cp-0-14",
+  "source": "考古（呼吸解剖組織）",
+  "num": 14,
+  "stem": "About the bronchiole, which of the following is wrong?",
+  "options": [
+   "larger bronchiole is simple ciliated columnar epithelium and goblet cells present",
+   "small bronchiole is simple cuboidal epithelium all composed of Clara cells and smallest conducting bronchioles is terminal bronchioles",
+   "Clara cells secrete a surface-active agent to prevent luminal adhesion",
+   "respiratory bronchioles are cuboidal epithelium, brush cells and small granule cells also present here"
+  ],
+  "answer": 1,
+  "explain": "上皮由柱狀**慢慢變成立方**，不是全程都一樣。",
+  "tags": [],
+  "zh": "關於細支氣管，何者錯誤？"
+ },
+ {
+  "id": "cp-0-15",
+  "source": "考古（呼吸解剖組織）",
+  "num": 15,
+  "stem": "下列何者不屬於 conducting portion?",
+  "options": [
+   "Larynx",
+   "Pharynx",
+   "Trachea",
+   "Alveolar duct"
+  ],
+  "answer": 3,
+  "explain": "**肺泡管**在呼吸部。鼻腔到終末細支氣管都是傳導部。",
+  "tags": []
+ },
+ {
+  "id": "cp-0-16",
+  "source": "考古（呼吸解剖組織）",
+  "num": 16,
+  "stem": "Primitive alveoli showed around",
+  "options": [
+   "5th week",
+   "6th~16th weeks",
+   "16th~28th weeks",
+   "28th week until birth"
+  ],
+  "answer": 3,
+  "explain": "**第 28 週**以後，這時表面張力素也開始夠用。",
+  "tags": [],
+  "zh": "原始肺泡大約什麼時候出現？"
+ },
+ {
+  "id": "cp-0-18",
+  "source": "考古（呼吸解剖組織）",
+  "num": 18,
+  "stem": "Which of following contact trigeminal nerve?",
+  "options": [
+   "Ciliated cell",
+   "Supporting cell",
+   "Goblet cell",
+   "Brush cell"
+  ],
+  "answer": 3,
+  "explain": "**刷狀細胞**，管一般感覺，不是嗅覺。",
+  "tags": [],
+  "zh": "哪種細胞和三叉神經相連？"
+ },
+ {
+  "id": "cp-0-29",
+  "source": "考古（呼吸解剖組織）",
+  "num": 29,
+  "stem": "位在 true vocal fold 的上皮為",
+  "options": [
+   "Nonkeratinized stratified squamous epithelium",
+   "Keratinized stratified squamous epithelium",
+   "Pseudostratified ciliated columnar epithelium",
+   "Stratified cuboidal epithelium"
+  ],
+  "answer": 0,
+  "explain": "真聲帶一直互相摩擦，所以是**非角質化複層扁平上皮**。",
+  "tags": []
+ },
+ {
+  "id": "cp-0-31",
+  "source": "考古（呼吸解剖組織）",
+  "num": 31,
+  "stem": "Respiratory diverticulum 由下列何者發育而來?",
+  "options": [
+   "Endoderm",
+   "Ectoderm",
+   "Mesoderm",
+   "Exoderm"
+  ],
+  "answer": 0,
+  "explain": "呼吸憩室從前腸長出，是**內胚層**。",
+  "tags": []
+ },
+ {
+  "id": "cp-0-33",
+  "source": "考古（呼吸解剖組織）",
+  "num": 33,
+  "stem": "Which of the following is not belong to respiratory portion?",
+  "options": [
+   "Terminal bronchioles",
+   "Respiratory bronchioles",
+   "Alveolar ducts",
+   "Air sacs"
+  ],
+  "answer": 0,
+  "explain": "**終末細支氣管**是傳導部最後一段，沒有肺泡。",
+  "tags": [],
+  "zh": "何者不屬於呼吸部？"
+ },
+ {
+  "id": "cp-0-46",
+  "source": "考古（呼吸解剖組織）",
+  "num": 46,
+  "stem": "Which of following is wrong for type I alveolar cells?",
+  "options": [
+   "Thin squamous cells",
+   "Line most of surface of alveoli",
+   "Join other cell by desmosomes",
+   "Cannot divide"
+  ],
+  "answer": 2,
+  "explain": "細胞間主要用**緊密連接**擋住液體。",
+  "tags": [],
+  "zh": "關於第一型肺泡細胞，何者錯誤？"
+ },
+ {
+  "id": "cp-0-47",
+  "source": "考古（呼吸解剖組織）",
+  "num": 47,
+  "stem": "Which of following is wrong for type II alveolar cells?",
+  "options": [
+   "Secretory cells",
+   "Less than type I cells",
+   "Tend to bulge to air space",
+   "Secrete surfactant"
+  ],
+  "answer": 1,
+  "explain": "第二型的**數量並不比第一型少**，只是面積小，約占 5%。",
+  "tags": [],
+  "zh": "關於第二型肺泡細胞，何者錯誤？"
+ },
+ {
+  "id": "cp-0-54",
+  "source": "考古（呼吸解剖組織）",
+  "num": 54,
+  "stem": "Alveolar type II cells start to secrete pulmonary surfactant during",
+  "options": [
+   "6th week",
+   "6th~16th weeks",
+   "16th~28th weeks",
+   "28th week"
+  ],
+  "answer": 3,
+  "explain": "這題的答案是**第 28 週**。其實第 20–24 週就開始少量製造，34–35 週才足夠。",
+  "tags": [],
+  "zh": "第二型細胞大約什麼時候開始大量分泌表面張力素？"
+ },
+ {
+  "id": "cp-6-51",
+  "source": "考古（109 年期中）",
+  "num": 51,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Type I alveolar cell lines most of the lung surface",
+   "Type II alveolar cell secrete surfactant",
+   "Type I alveolar cell is a progenitor of type II alveolar cell",
+   "Type II alveolar cell is a progenitor of type I alveolar cell"
+  ],
+  "answer": 2,
+  "explain": "反了：**第二型是第一型的前驅細胞**，會分裂補充。",
+  "tags": [],
+  "zh": "下列何者錯誤？"
+ },
+ {
+  "id": "cp-6-53",
+  "source": "考古（109 年期中）",
+  "num": 53,
+  "stem": "About the development of respiratory system, which of the following statement is wrong?",
+  "options": [
+   "Respiratory diverticulum is derived from mesoderm and branch to form the bronchial tree.",
+   "Before 28th week, the respiratory system is mainly undergoing branching",
+   "Between 28th week to birth, alveoli start to develop",
+   "Lung is immature after birth"
+  ],
+  "answer": 0,
+  "explain": "呼吸憩室是**內胚層**，外面的軟骨、平滑肌才是中胚層。",
+  "tags": [],
+  "zh": "關於呼吸系統發育，何者錯誤？"
+ },
+ {
+  "id": "cp-7-22",
+  "source": "考古（110 年期中）",
+  "num": 22,
+  "stem": "Which of the following pairings is wrong?",
+  "options": [
+   "Nasopharynx ; Tubal tonsil",
+   "Oropharynx ; Stratified squamous epithelium",
+   "Nasopharynx ; Salpingopharyngeus",
+   "Laryngopharynx ; Pseudostratified ciliated columnar epithelium"
+  ],
+  "answer": 3,
+  "explain": "喉咽要讓食物通過，是**非角質化複層扁平上皮**。",
+  "tags": [],
+  "zh": "何者配對錯誤？"
+ },
+ {
+  "id": "cp-7-25",
+  "source": "考古（110 年期中）",
+  "num": 25,
+  "stem": "Which of the following cells in trachea secret serotonin?",
+  "options": [
+   "Ciliated cells",
+   "Mucous cells",
+   "Brush cells",
+   "Small granule cell"
+  ],
+  "answer": 3,
+  "explain": "**小顆粒細胞**。",
+  "tags": [],
+  "zh": "氣管哪種細胞分泌 serotonin？"
+ },
+ {
+  "id": "cp-8-15",
+  "source": "考古（111 年期中）",
+  "num": 15,
+  "stem": "\"Elongate airways, almost no walls, only alveoli, rings of smooth muscle\" are the features of?",
+  "options": [
+   "Terminal bronchioles",
+   "Respiratory bronchioles",
+   "Alveolar Ducts",
+   "Alveolar sacs"
+  ],
+  "answer": 2,
+  "explain": "**肺泡管**，也是最後還有平滑肌的一段。",
+  "tags": [],
+  "zh": "幾乎沒有壁、只有肺泡和平滑肌環，是哪一段？"
+ }
+]

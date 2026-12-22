@@ -1,0 +1,385 @@
+[
+ {
+  "id": "cp-0-3",
+  "source": "考古（呼吸解剖組織）",
+  "num": 3,
+  "stem": "Bronchopulmonary segment is supplied by one",
+  "options": [
+   "primary bronchus",
+   "secondary bronchus",
+   "tertiary bronchus",
+   "bronchioles"
+  ],
+  "answer": 2,
+  "explain": "**三級支氣管**（segmental）。主支氣管管一個肺，次級管一葉。",
+  "tags": [],
+  "zh": "每個支氣管肺節由哪一種支氣管供應？"
+ },
+ {
+  "id": "cp-0-6",
+  "source": "考古（呼吸解剖組織）",
+  "num": 6,
+  "stem": "Which of following is not found in right lung?",
+  "options": [
+   "depression of heart",
+   "depression of aorta",
+   "depression of azygos vein",
+   "depression of superior vena cava"
+  ],
+  "answer": 1,
+  "explain": "**主動脈的壓痕在左肺**。右肺有上下腔靜脈和奇靜脈的壓痕。",
+  "tags": [],
+  "zh": "右肺沒有什麼壓痕？"
+ },
+ {
+  "id": "cp-0-8",
+  "source": "考古（呼吸解剖組織）",
+  "num": 8,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Thyroid cartilage is largest one of the larynx",
+   "Epiglottis is the only elastic cartilage of the larynx",
+   "Paired arytenoid cartilages connect to vocal ligaments",
+   "Paired corniculate cartilages support the aryepiglottic fold"
+  ],
+  "answer": 1,
+  "explain": "喉部的彈性軟骨不只**會厭**，還有小角、楔狀軟骨。",
+  "tags": [],
+  "zh": "下列何者錯誤？"
+ },
+ {
+  "id": "cp-0-11",
+  "source": "考古（呼吸解剖組織）",
+  "num": 11,
+  "stem": "About the pharynx, which of the following is wrong?",
+  "options": [
+   "is divided into 3 adjoining regions",
+   "nasopharynx is pseudostratified ciliated columnar epithelium, others are non-keratinized stratified squamous epithelium",
+   "pharyngeal tonsil is in the nasopharynx, palatine tonsil is in the oropharynx, lingual tonsil is in the laryngopharynx",
+   "oropharynx and laryngopharynx permit passage of both food and air"
+  ],
+  "answer": 2,
+  "explain": "咽扁桃在**鼻咽**，顎扁桃在**口咽**，舌扁桃在舌根。",
+  "tags": [],
+  "zh": "關於咽，何者錯誤？"
+ },
+ {
+  "id": "cp-0-12",
+  "source": "考古（呼吸解剖組織）",
+  "num": 12,
+  "stem": "About larynx, which of the following is wrong? (103)",
+  "options": [
+   "is supported by 9 pieces of cartilages",
+   "all cartilage are composed of hyaline cartilage",
+   "cuneiform cartilages is supporting aryepiglottic fold",
+   "the V-shaped anterior projection is prominent and larger in males"
+  ],
+  "answer": 1,
+  "explain": "甲狀、環狀是透明軟骨，**會厭是彈性軟骨**，不是全部透明。",
+  "tags": [],
+  "zh": "關於喉，何者錯誤？"
+ },
+ {
+  "id": "cp-0-20",
+  "source": "考古（呼吸解剖組織）",
+  "num": 20,
+  "stem": "Intrinsic laryngeal muscle move which of the following to control length of vocal folds and size of rima glottides?",
+  "options": [
+   "thyroid cartilage",
+   "cricoid cartilage",
+   "epiglottis",
+   "arytenoid cartilage"
+  ],
+  "answer": 3,
+  "explain": "**杓狀軟骨**，聲帶就接在它的聲帶突。",
+  "tags": [],
+  "zh": "喉內在肌靠移動什麼來調整聲帶長度和聲門大小？"
+ },
+ {
+  "id": "cp-0-21",
+  "source": "考古（呼吸解剖組織）",
+  "num": 21,
+  "stem": "Which of the following is at opening of pharyngotympanic (auditory) tube",
+  "options": [
+   "Tubal tonsil",
+   "Pharyngeal tonsil",
+   "Palatine tonsil",
+   "Lingual tonsil"
+  ],
+  "answer": 0,
+  "explain": "**耳咽管扁桃體**。腫起來會塞住耳咽管，造成中耳炎。",
+  "tags": [],
+  "zh": "耳咽管開口旁邊是什麼？"
+ },
+ {
+  "id": "cp-0-23",
+  "source": "考古（呼吸解剖組織）",
+  "num": 23,
+  "stem": "Which of the following doesn’t make depression in the medial side of left lung?",
+  "options": [
+   "Heart",
+   "Aortic arch",
+   "Azygos vein",
+   "Left subclavian artery"
+  ],
+  "answer": 2,
+  "explain": "**奇靜脈**在右邊。",
+  "tags": [],
+  "zh": "左肺內側沒有什麼壓痕？"
+ },
+ {
+  "id": "cp-0-34",
+  "source": "考古（呼吸解剖組織）",
+  "num": 34,
+  "stem": "Which of the following does not form roof of nasal cavity?",
+  "options": [
+   "Frontal bone",
+   "Nasal bone",
+   "Maxillary bone",
+   "Sphenoid bone"
+  ],
+  "answer": 2,
+  "explain": "**上頷骨**在底部和側面。頂部是鼻骨、額骨、篩板、蝶骨體。",
+  "tags": [],
+  "zh": "何者不構成鼻腔頂部？"
+ },
+ {
+  "id": "cp-0-39",
+  "source": "考古（呼吸解剖組織）",
+  "num": 39,
+  "stem": "Which of the following is in the aryepiglottic fold?",
+  "options": [
+   "Cuneiform cartilages",
+   "Corniculate cartilages",
+   "Arytenoids cartilages",
+   "Epiglottis"
+  ],
+  "answer": 0,
+  "explain": "**楔狀軟骨**，撐住這片軟組織。",
+  "tags": [],
+  "zh": "杓會厭襞裡有什麼？"
+ },
+ {
+  "id": "cp-0-41",
+  "source": "考古（呼吸解剖組織）",
+  "num": 41,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Tracheal cartilages reinforce and provide rigidity to tracheal wall, face to esophagus.",
+   "Tracheal cartilages are connected by annular ligaments.",
+   "Trachealis muscle in the unopen ends of C-shaped cartilage.",
+   "At level of suprasternal notch, trachea bifurcates into 2 tubes."
+  ],
+  "answer": 3,
+  "explain": "氣管在**胸骨角（T4/5）**分岔，不是胸骨上切跡。",
+  "tags": [],
+  "zh": "下列何者錯誤？"
+ },
+ {
+  "id": "cp-0-42",
+  "source": "考古（呼吸解剖組織）",
+  "num": 42,
+  "stem": "Which of the following is not the feature of right primary bronchus?",
+  "options": [
+   "Shorter than left",
+   "Wider than left",
+   "More horizontal than left",
+   "Foreign particles easily entering"
+  ],
+  "answer": 2,
+  "explain": "右邊**比較粗、短、直**，所以異物常掉進右邊。",
+  "tags": [],
+  "zh": "何者不是右主支氣管的特徵？"
+ },
+ {
+  "id": "cp-0-48",
+  "source": "考古（呼吸解剖組織）",
+  "num": 48,
+  "stem": "Which of following is not the root of lung?",
+  "options": [
+   "Bronchi Pulmonary veins",
+   "Lymph vessels",
+   "Pulmonary trunks"
+  ],
+  "answer": 2,
+  "explain": "肺根裡是**左右肺動脈**，肺動脈幹在縱膈裡就分岔了。",
+  "tags": [],
+  "zh": "何者不在肺根？"
+ },
+ {
+  "id": "cp-5-2",
+  "source": "考古（106 年）",
+  "num": 2,
+  "stem": "Nasal septum is composed of",
+  "options": [
+   "only perpendicular plate of ethmoid bone and vomer",
+   "only perpendicular plate of ethmoid bone, vomer and a septal cartilage",
+   "cribriform plate of ethmoid bone and sphenoid bone",
+   "palate"
+  ],
+  "answer": 1,
+  "explain": "**篩骨垂直板、犁骨、中隔軟骨**。",
+  "tags": [],
+  "zh": "鼻中隔由什麼組成？"
+ },
+ {
+  "id": "cp-5-6",
+  "source": "考古（106 年）",
+  "num": 6,
+  "stem": "Vocal ligament is attached to",
+  "options": [
+   "superior thyroid tubercle.",
+   "lamina of cricoid cartilage.",
+   "vocal process of arytenoid cartilages.",
+   "corniculate cartilages."
+  ],
+  "answer": 2,
+  "explain": "後面接杓狀軟骨的**聲帶突**，前面接甲狀軟骨。",
+  "tags": [],
+  "zh": "聲韌帶接在哪裡？"
+ },
+ {
+  "id": "cp-5-7",
+  "source": "考古（106 年）",
+  "num": 7,
+  "stem": "Vestibular folds closed under which situation?",
+  "options": [
+   "Quiet respiration",
+   "Phonation",
+   "Effort closure",
+   "Forced respiration"
+  ],
+  "answer": 2,
+  "explain": "**用力憋氣（effort closure）**：搬重物、咳嗽前、排便。",
+  "tags": [],
+  "zh": "前庭襞什麼時候會關起來？"
+ },
+ {
+  "id": "cp-5-11",
+  "source": "考古（106 年）",
+  "num": 11,
+  "stem": "At which point does the mediastinal pleura continue into visceral pleura?",
+  "options": [
+   "root of lung",
+   "superior peripheral reflection",
+   "anterior peripheral reflection",
+   "inferior peripheral reflection"
+  ],
+  "answer": 0,
+  "explain": "**肺根**，往下垂一條肺韌帶。",
+  "tags": [],
+  "zh": "縱膈胸膜在哪裡轉成臟層胸膜？"
+ },
+ {
+  "id": "cp-6-46",
+  "source": "考古（109 年期中）",
+  "num": 46,
+  "stem": "Which of the following connects to the center of semilunar hiatus?",
+  "options": [
+   "sphenoid sinuses",
+   "ethmoidal cells",
+   "maxillary sinuses",
+   "frontal sinuses"
+  ],
+  "answer": 2,
+  "explain": "**上頷竇**。",
+  "tags": [],
+  "zh": "半月裂中央開口的是？"
+ },
+ {
+  "id": "cp-6-48",
+  "source": "考古（109 年期中）",
+  "num": 48,
+  "stem": "Which of the following is not a part of pharyngeal wall?",
+  "options": [
+   "Stylopharyngeus",
+   "Salpingopharyngeus",
+   "Palatopharyngeus",
+   "Palatoglossus muscle"
+  ],
+  "answer": 3,
+  "explain": "**顎舌肌**在舌頭和軟顎之間。",
+  "tags": [],
+  "zh": "何者不屬於咽壁的肌肉？"
+ },
+ {
+  "id": "cp-7-20",
+  "source": "考古（110 年期中）",
+  "num": 20,
+  "stem": "Which following is belong to both lower respiratory tract and conducting portion?",
+  "options": [
+   "Nose",
+   "Pharynx",
+   "Larynx",
+   "Respiratory bronchiole"
+  ],
+  "answer": 2,
+  "explain": "**喉**。這門課把喉以下算下呼吸道。",
+  "tags": [],
+  "zh": "何者同時屬於下呼吸道和傳導部？"
+ },
+ {
+  "id": "cp-8-9",
+  "source": "考古（111 年期中）",
+  "num": 9,
+  "stem": "Which of following is NOT on the lateral wall of nasopharynx?",
+  "options": [
+   "Pharyngotympanic (auditory) tubes",
+   "Tubal tonsil",
+   "Salpingopharyngeal fold",
+   "Adenoids"
+  ],
+  "answer": 3,
+  "explain": "**咽扁桃（adenoid）在後上壁**。側壁有耳咽管開口、隆凸、咽隱窩。",
+  "tags": [],
+  "zh": "何者不在鼻咽側壁？"
+ },
+ {
+  "id": "cp-8-10",
+  "source": "考古（111 年期中）",
+  "num": 10,
+  "stem": "Which of the following are abductors of vocal folds?",
+  "options": [
+   "Cricothyroid muscles",
+   "Posterior crico-arytenoid muscles",
+   "Lateral crico-arytenoid muscles",
+   "Transverse arytenoid muscle"
+  ],
+  "answer": 1,
+  "explain": "**後環杓肌**，唯一的外展肌。兩側麻痺會窒息。",
+  "tags": [],
+  "zh": "哪條肌肉把聲帶打開？"
+ },
+ {
+  "id": "cp-8-17",
+  "source": "考古（111 年期中）",
+  "num": 17,
+  "stem": "Which of the following is NOT within the root of lung?",
+  "options": [
+   "Pulmonary artery",
+   "Pulmonary veins",
+   "Trachea",
+   "Nerves"
+  ],
+  "answer": 2,
+  "explain": "**氣管**在縱膈，分岔後才進肺根。",
+  "tags": [],
+  "zh": "何者不在肺根？"
+ },
+ {
+  "id": "cp-8-18",
+  "source": "考古（111 年期中）",
+  "num": 18,
+  "stem": "About bronchopulmonary segment, which of the following is WRONG?",
+  "options": [
+   "Is an autonomous unit",
+   "Adjacent segment is enveloped together by connective tissue",
+   "Each segment is supplied by its own tertiary bronchus and a branch of pulmonary artery & vein",
+   "Right lung has 10 segments, while left lung has 8-10 segments"
+  ],
+  "answer": 1,
+  "explain": "每一節**各自**有結締組織隔開，所以可以單獨切除。",
+  "tags": [],
+  "zh": "關於支氣管肺節，何者錯誤？"
+ }
+]

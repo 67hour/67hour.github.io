@@ -1,0 +1,320 @@
+[
+ {
+  "id": "cp-1-1",
+  "source": "考古（淋巴系統）",
+  "num": 1,
+  "stem": "Which of the following about lymphatic capillaries is not true?",
+  "options": [
+   "Close ended tubes",
+   "Among most blood capillary networks",
+   "Not formed in CNS",
+   "Found in cartilage"
+  ],
+  "answer": 3,
+  "explain": "**軟骨沒有血管**，自然也沒有淋巴管。",
+  "tags": [],
+  "zh": "關於微淋巴管，何者不正確？"
+ },
+ {
+  "id": "cp-1-2",
+  "source": "考古（淋巴系統）",
+  "num": 2,
+  "stem": "Which of the following is not involved in the thymus blood barrier?",
+  "options": [
+   "Epithelial reticular cells",
+   "Continuous capillaries",
+   "Macrophages",
+   "Lymphocytes"
+  ],
+  "answer": 3,
+  "explain": "**淋巴球**是被保護的對象。障壁：連續微血管內皮、基底膜、周細胞、第一型上皮網狀細胞。",
+  "tags": [],
+  "zh": "何者不參與血胸腺障壁？"
+ },
+ {
+  "id": "cp-1-3",
+  "source": "考古（淋巴系統）",
+  "num": 3,
+  "stem": "Blood reservoir is ________?",
+  "options": [
+   "Tonsil",
+   "Lymph Node",
+   "Thymus",
+   "Spleen"
+  ],
+  "answer": 3,
+  "explain": "**脾臟**。它也過濾血液、清掉老紅血球。",
+  "tags": [],
+  "zh": "儲存血液的器官是？"
+ },
+ {
+  "id": "cp-1-4",
+  "source": "考古（淋巴系統）",
+  "num": 4,
+  "stem": "Which of the following is from endoderm and mesoderm?",
+  "options": [
+   "Thymus",
+   "Pharyngeal tonsil",
+   "Palatine tonsil",
+   "Lingual tonsil"
+  ],
+  "answer": 2,
+  "explain": "**顎扁桃體**：第 2 咽囊的內胚層加周圍的中胚層。",
+  "tags": [],
+  "zh": "何者同時來自內胚層和中胚層？"
+ },
+ {
+  "id": "cp-1-5",
+  "source": "考古（淋巴系統）",
+  "num": 5,
+  "stem": "About lymphatic capillaries, which of the following is wrong?",
+  "options": [
+   "Close-ended tubes",
+   "Among all the blood capillary networks",
+   "Similar to blood capillary",
+   "Have overlapping endothelial cells"
+  ],
+  "answer": 1,
+  "explain": "不是有微血管就有淋巴管：**牙齒、硬骨、骨髓、中樞神經**是例外。",
+  "tags": [],
+  "zh": "關於微淋巴管，何者錯誤？"
+ },
+ {
+  "id": "cp-1-7",
+  "source": "考古（淋巴系統）",
+  "num": 7,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Type I epithelial reticular cells are in the cortex as a barrier to isolate developing T cells",
+   "Type II epithelial reticular cells are in the cortex to compartment cortex into isolated areas",
+   "Type III epithelial reticular cells are at boundary of cortex and medulla",
+   "Type V epithelial reticular cells are in the medulla like type I epithelial reticular cells"
+  ],
+  "answer": 3,
+  "explain": "第 V 型在**髓質**做骨架，功能像皮質的第 II 型。分隔皮質和髓質的是 III、IV 型。",
+  "tags": [],
+  "zh": "關於上皮網狀細胞，何者錯誤？"
+ },
+ {
+  "id": "cp-1-8",
+  "source": "考古（淋巴系統）",
+  "num": 8,
+  "stem": "Some lymphocytes enter lymph nodes through lymph, most lymphocytes enter lymph nodes through:",
+  "options": [
+   "Afferent lymphatic vessels",
+   "Efferent lymphatic vessels",
+   "High endothelial venules",
+   "Blood capillaries"
+  ],
+  "answer": 2,
+  "explain": "**高內皮小靜脈 HEV**，在副皮質，約九成。",
+  "tags": [],
+  "zh": "大部分淋巴球從哪裡進入淋巴結？"
+ },
+ {
+  "id": "cp-1-9",
+  "source": "考古（淋巴系統）",
+  "num": 9,
+  "stem": "Which of the following is formed from mesoderm which condenses in the future greater omentum?",
+  "options": [
+   "Thymus",
+   "Spleen",
+   "Lymph nodes",
+   "Palatine tonsils"
+  ],
+  "answer": 1,
+  "explain": "**脾臟**。",
+  "tags": [],
+  "zh": "何者來自背側胃繫膜（未來大網膜處）的中胚層？"
+ },
+ {
+  "id": "cp-1-11",
+  "source": "考古（淋巴系統）",
+  "num": 11,
+  "stem": "About Hassall corpuscles, which of following is wrong?",
+  "options": [
+   "In the thymic medulla",
+   "Closely packed, concentrically arranged cells",
+   "Aged, degenerated thymocytes",
+   "Cells contain keratohyalin granules"
+  ],
+  "answer": 2,
+  "explain": "它是**第 VI 型上皮網狀細胞**繞成同心圓，不是老化的胸腺細胞。",
+  "tags": [],
+  "zh": "關於 Hassall 小體，何者錯誤？"
+ },
+ {
+  "id": "cp-1-13",
+  "source": "考古（淋巴系統）",
+  "num": 13,
+  "stem": "The component of PALS are ________?",
+  "options": [
+   "B lymphocytes",
+   "T lymphocytes",
+   "Plasma cells",
+   "Macrophages"
+  ],
+  "answer": 1,
+  "explain": "**T 細胞**，繞著中央動脈。旁邊的淋巴小結才是 B 細胞。",
+  "tags": [],
+  "zh": "脾臟 PALS 主要是什麼細胞？"
+ },
+ {
+  "id": "cp-1-15",
+  "source": "考古（淋巴系統）",
+  "num": 15,
+  "stem": "Which of the following is wrong about lymphatic capillaries?",
+  "options": [
+   "Collect excess tissue fluid",
+   "Open-ended tubes",
+   "Among most blood capillary networks except bones, teeth & CNS",
+   "Special type of lymphatic capillaries in small intestine called lacteals"
+  ],
+  "answer": 1,
+  "explain": "微淋巴管一端是**封閉的盲管**，不是開口的。",
+  "tags": [],
+  "zh": "關於微淋巴管，何者錯誤？"
+ },
+ {
+  "id": "cp-1-17",
+  "source": "考古（淋巴系統）",
+  "num": 17,
+  "stem": "Deep cortex (paracortex) of lymph node is composed most of ________?",
+  "options": [
+   "T cells",
+   "B cells",
+   "Reticular cells",
+   "Lymphatic nodules"
+  ],
+  "answer": 0,
+  "explain": "**T 細胞**。外側皮質的濾泡是 B 細胞。",
+  "tags": [],
+  "zh": "淋巴結的深皮質主要是什麼細胞？"
+ },
+ {
+  "id": "cp-1-19",
+  "source": "考古（淋巴系統）",
+  "num": 19,
+  "stem": "回收小腸來的淋巴的結構為?",
+  "options": [
+   "Right lymphatic duct",
+   "Left lymphatic duct",
+   "Cisterna chyli",
+   "Jugular trunk"
+  ],
+  "answer": 2,
+  "explain": "**乳糜池**，再往上變成胸管。",
+  "tags": []
+ },
+ {
+  "id": "cp-1-21",
+  "source": "考古（淋巴系統）",
+  "num": 21,
+  "stem": "下列何者不會出現在 spleen 的 white pulp?",
+  "options": [
+   "B-lymphocyte",
+   "T-lymphocyte",
+   "Macrophage",
+   "Sinusoids"
+  ],
+  "answer": 3,
+  "explain": "**血竇在紅髓**。白髓是淋巴組織：PALS 和淋巴小結。",
+  "tags": []
+ },
+ {
+  "id": "cp-1-24",
+  "source": "考古（淋巴系統）",
+  "num": 24,
+  "stem": "Which of the following is not composed of T lymphocytes?",
+  "options": [
+   "Thymus",
+   "Deep cortex of lymph nodes",
+   "Periarterial lymphatic sheath (PALS)",
+   "Nodules of spleen"
+  ],
+  "answer": 3,
+  "explain": "**脾臟的淋巴小結**是 B 細胞。",
+  "tags": [],
+  "zh": "何者不是由 T 細胞組成？"
+ },
+ {
+  "id": "cp-5-14",
+  "source": "考古（106 年）",
+  "num": 14,
+  "stem": "Which of the following is right?",
+  "options": [
+   "right lymphatic duct receive lymph from right half side of body",
+   "right lymphatic duct is the largest lymphatic vessels",
+   "thoracic duct travels from cisterna chyli",
+   "thoracic duct passes through caval opening"
+  ],
+  "answer": 2,
+  "explain": "**胸管從乳糜池開始**，往上走，注入左靜脈角。右淋巴管只收右上半身。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "cp-5-15",
+  "source": "考古（106 年）",
+  "num": 15,
+  "stem": "Which of the following is located between palatopharyngeal and palatoglossal arches?",
+  "options": [
+   "pharyngeal tonsils",
+   "adenoids",
+   "palatine tonsils",
+   "lingual tonsils"
+  ],
+  "answer": 2,
+  "explain": "**顎扁桃體**。",
+  "tags": [],
+  "zh": "顎舌弓和顎咽弓之間是什麼？"
+ },
+ {
+  "id": "cp-6-54",
+  "source": "考古（109 年期中）",
+  "num": 54,
+  "stem": "Which of the following is wrong about lacteals?",
+  "options": [
+   "is a special lymphatic capillaries in the small intestine",
+   "pick up interstitial fluids",
+   "have continuous capillaries",
+   "absorb dietary fat and fat-soluble vitamins"
+  ],
+  "answer": 2,
+  "explain": "內皮**重疊有縫**、基底膜不完整，不像連續型微血管。",
+  "tags": [],
+  "zh": "關於乳糜管，何者錯誤？"
+ },
+ {
+  "id": "cp-7-17",
+  "source": "考古（110 年期中）",
+  "num": 17,
+  "stem": "Which of the following is not found in the cortex of thymus?",
+  "options": [
+   "Epithelial reticular cells",
+   "Developing T-lymphocytes",
+   "Thymic corpuscles",
+   "Macrophages"
+  ],
+  "answer": 2,
+  "explain": "**胸腺小體（Hassall）在髓質**。",
+  "tags": [],
+  "zh": "胸腺皮質沒有什麼？"
+ },
+ {
+  "id": "cp-8-2",
+  "source": "考古（111 年期中）",
+  "num": 2,
+  "stem": "Which of the following is at the boundary of thymic cortex and connective tissue capsule?",
+  "options": [
+   "Type l epithelioreticular cells",
+   "Type Ill epithelioreticular cells",
+   "Type Ill epithelioreticular cells",
+   "Type IV epithelioreticular cells"
+  ],
+  "answer": 0,
+  "explain": "**第 I 型上皮網狀細胞**，也做血胸腺障壁。",
+  "tags": [],
+  "zh": "胸腺皮質和包膜交界的是哪種細胞？"
+ }
+]

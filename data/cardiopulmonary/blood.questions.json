@@ -1,0 +1,358 @@
+[
+ {
+  "id": "cp-5-19",
+  "source": "考古（106 年）",
+  "num": 19,
+  "stem": "“Histologic ruler” is",
+  "options": [
+   "Erythrocytes (RBCs)",
+   "Granulocytes",
+   "Agranulocytes",
+   "Thrombocytes"
+  ],
+  "answer": 0,
+  "explain": "**紅血球**，直徑約 7.8 μm，大小固定。",
+  "tags": [],
+  "zh": "組織學的「尺」是什麼？"
+ },
+ {
+  "id": "cp-5-20",
+  "source": "考古（106 年）",
+  "num": 20,
+  "stem": "Which of the following is in the crystalloid body?",
+  "options": [
+   "major basic protein",
+   "eosinophil cationic protein",
+   "eosinophil peroxidase",
+   "eosinophil-derived neurotoxin"
+  ],
+  "answer": 0,
+  "explain": "**Major basic protein**，對付寄生蟲。",
+  "tags": [],
+  "zh": "嗜酸性球的結晶體裡是什麼？"
+ },
+ {
+  "id": "cp-5-23",
+  "source": "考古（106 年）",
+  "num": 23,
+  "stem": "At which stage, granulocytes can be first recognized to 3 groups?",
+  "options": [
+   "Myeloblast",
+   "Promyelocytes",
+   "Myelocytes",
+   "Metamyelocyte"
+  ],
+  "answer": 2,
+  "explain": "**Myelocyte**，開始做特異顆粒。",
+  "tags": [],
+  "zh": "顆粒球在哪個階段可以分出三種？"
+ },
+ {
+  "id": "cp-6-5",
+  "source": "考古（109 年期中）",
+  "num": 5,
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Eosinophil is responsible for initiating allergic reactions.",
+   "Eosinophil is responsible for terminating allergic reactions.",
+   "Eosinophil contain 3 kind of granules",
+   "Eosinophil make up 0.5～1% of the total WBCs."
+  ],
+  "answer": 1,
+  "explain": "**嗜酸性球**幫忙結束過敏反應（分解組織胺、leukotriene）。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "cp-6-6",
+  "source": "考古（109 年期中）",
+  "num": 6,
+  "stem": "Which of the following is correct about platelet",
+  "options": [
+   "Membrane → 題目缺漏",
+   "Organelle → 2 types of granules in cytoplasm",
+   "Organelle → 3 types of granules in nucleus",
+   "alpha granules → platelet derived growth factor"
+  ],
+  "answer": 3,
+  "explain": "**α 顆粒有 PDGF**、vWF、纖維蛋白原；δ 顆粒有 ADP、鈣、serotonin。",
+  "tags": [],
+  "zh": "關於血小板，何者正確？"
+ },
+ {
+  "id": "cp-6-21",
+  "source": "考古（109 年期中）",
+  "num": 21,
+  "stem": "Circulating antibodies are secreted mainly by which of the following?",
+  "options": [
+   "T helper lymphocytes",
+   "T suppressor lymphocytes",
+   "Dormant B lymphocytes",
+   "Plasma cells"
+  ],
+  "answer": 3,
+  "explain": "**漿細胞**。",
+  "tags": [],
+  "zh": "血中的抗體主要由誰分泌？",
+  "rep": [
+   "111 年期中"
+  ]
+ },
+ {
+  "id": "cp-7-1",
+  "source": "考古（110 年期中）",
+  "num": 1,
+  "stem": "A 65-year-old with persistent diarrhea is found to be severely underweight and to have a hematocrit of 26% with mean corpuscular volume of 110 fl. Her peripheral blood smear shows oversized red blood cellswith bizarre shapes. What is the most likely cause of her anemia?",
+  "options": [
+   "Absence of erythropoietin because of poor nutrition",
+   "Gastrointestinal cancer",
+   "Deficiency of folate and potentially also vitamin B12",
+   "Aplastic anemia"
+  ],
+  "answer": 2,
+  "explain": "大球性貧血 → **葉酸**（和 B₁₂）吸收不良，DNA 合成慢，細胞長大卻分不開。",
+  "tags": [],
+  "zh": "長期腹瀉、體重過輕、Hct 26%、MCV 偏高，最可能缺什麼？"
+ },
+ {
+  "id": "cp-7-2",
+  "source": "考古（110 年期中）",
+  "num": 2,
+  "stem": "Which of the following state of granulocyte development produce primary granules?",
+  "options": [
+   "Myeloblast",
+   "promyelocyte",
+   "Myelocyte",
+   "Metamyelocyte"
+  ],
+  "answer": 1,
+  "explain": "**Promyelocyte**，只有這個階段做。",
+  "tags": [],
+  "zh": "哪個階段製造初級（嗜天青）顆粒？"
+ },
+ {
+  "id": "cp-7-3",
+  "source": "考古（110 年期中）",
+  "num": 3,
+  "stem": "What is the T cell connected to?",
+  "options": [
+   "intact antigen",
+   "free antigen",
+   "peptide on MHC molecule",
+   "none of the above 4 & 5：Which point on the graph most closely defines the following conditions? Normal erythropoietin (EPO) levels are approximately 10（右圖）"
+  ],
+  "answer": 2,
+  "explain": "**MHC 上的胜肽**，不認游離抗原。",
+  "tags": [],
+  "zh": "T 細胞受體認什麼？"
+ },
+ {
+  "id": "cp-7-7",
+  "source": "考古（110 年期中）",
+  "num": 7,
+  "stem": "Which of the following pairing is wrong?",
+  "options": [
+   "Monocytes; azurophilic granules",
+   "Neutrophils; type IV collagenase & phospholipase",
+   "Eosinophils; eosinophil peroxidase",
+   "Basophils; major basic protein"
+  ],
+  "answer": 3,
+  "explain": "**Major basic protein 是嗜酸性球**的。嗜鹼性球是 heparin、histamine。",
+  "tags": [],
+  "zh": "何者配對錯誤？"
+ },
+ {
+  "id": "cp-8-21",
+  "source": "考古（111 年期中）",
+  "num": 21,
+  "stem": "___________ is NOT involved in primary and secondary hemostatic plug formation.",
+  "options": [
+   "Serotonin",
+   "Thromboxane A2",
+   "Glycocalyx of the platelets",
+   "Plasminogen"
+  ],
+  "answer": 3,
+  "explain": "**Plasminogen** 是用來溶解血塊的。",
+  "tags": [],
+  "zh": "何者不參與初級和次級止血栓的形成？"
+ },
+ {
+  "id": "cp-8-22",
+  "source": "考古（111 年期中）",
+  "num": 22,
+  "stem": "___________ are known to secrete arylsulfatase that ___________.",
+  "options": [
+   "Basophils; neutralizes leukotrienes",
+   "Mast cells; neutralizes histamine",
+   "Eosinophils; neutralizes leukotrienes",
+   "Neutrophils; breaks down the collagen"
+  ],
+  "answer": 2,
+  "explain": "**嗜酸性球**，中和 leukotriene。",
+  "tags": [],
+  "zh": "誰分泌 arylsulfatase，作用是什麼？"
+ },
+ {
+  "id": "cp-8-23",
+  "source": "考古（111 年期中）",
+  "num": 23,
+  "stem": "Which of the following does NOT possess the “professional phagocytic ability”?",
+  "options": [
+   "Monocytes",
+   "Neutrophils",
+   "Basophils",
+   "Macrophages"
+  ],
+  "answer": 2,
+  "explain": "**嗜鹼性球**。專業的是嗜中性球、單核球／巨噬細胞、樹突細胞。",
+  "tags": [],
+  "zh": "何者沒有專業吞噬能力？"
+ },
+ {
+  "id": "cp-8-24",
+  "source": "考古（111 年期中）",
+  "num": 24,
+  "stem": "Which of the following does NOT involve in the oxygen-independent killing mechanisms of neutrophils?",
+  "options": [
+   "Lactoferrins",
+   "Heparan sulfate",
+   "Cathelicidins",
+   "Lysosomal hydrolytic enzymes"
+  ],
+  "answer": 1,
+  "explain": "**Heparan sulfate** 在嗜鹼性球。不靠氧的有溶菌酶、defensin、lactoferrin。",
+  "tags": [],
+  "zh": "何者不參與嗜中性球「不靠氧」的殺菌？"
+ },
+ {
+  "id": "cp-8-25",
+  "source": "考古（111 年期中）",
+  "num": 25,
+  "stem": "Which of the following does NOT belong to peripheral membrane proteins of the RBC?",
+  "options": [
+   "Band 3 protein",
+   "Band 4.1 protein",
+   "Adducin",
+   "Ankyrin"
+  ],
+  "answer": 0,
+  "explain": "**Band 3** 是穿膜的 Cl⁻/HCO₃⁻ 交換器。周邊的是 spectrin、ankyrin、actin。",
+  "tags": [],
+  "zh": "何者不是紅血球膜的周邊蛋白？"
+ },
+ {
+  "id": "cp-8-29",
+  "source": "考古（111 年期中）",
+  "num": 29,
+  "stem": "Which of the following are components of the innate immune system?",
+  "options": [
+   "Skin, natural killer cells, gastric acid, mannose receptors, alternative pathway of complement",
+   "T lymphocytes, integrins, plasma cells, immunoglobulin D",
+   "Endothelial glycocalyx, Fc receptors, major basic protein, MHC class II",
+   "Mast cells, immunoglobulin E receptors, thrombin, perforin"
+  ],
+  "answer": 0,
+  "explain": "**皮膚、NK 細胞、胃酸**這一組。B、T、抗體是後天。",
+  "tags": [],
+  "zh": "何者屬於先天免疫？"
+ },
+ {
+  "id": "cp-10-12",
+  "source": "考古（循環解剖二）",
+  "num": 12,
+  "stem": "*Which of the following about erythrocytes is wrong? (105)",
+  "options": [
+   "Shape is biconcave disk.",
+   "Diameter is 7.8 μm also called histologic ruler.",
+   "Thickness at central is 2.6 μm；thickness at edge is 0.8 μm.",
+   "Hemoglobin is high concentration in erythrocytes."
+  ],
+  "answer": 2,
+  "explain": "**中間薄（約 0.8 μm）、邊緣厚（約 2.6 μm）**，選項寫反了。",
+  "tags": [],
+  "zh": "關於紅血球，何者錯誤？"
+ },
+ {
+  "id": "cp-10-13",
+  "source": "考古（循環解剖二）",
+  "num": 13,
+  "stem": "*About specific granules of leukocytes, which of the following is wrong? (105)",
+  "options": [
+   "In neutrophils, specific granules are smallest granules.",
+   "Eosinophil-derived neurotoxin (EDN) is in crystalloid body and causes nervous system dysfunction in parasitic organisms.",
+   "Heparin & heparan sulfate contain glycosaminoglycan molecules which cause specific granules of basophils intense basophilia.",
+   "Specific granules also called secondary granules."
+  ],
+  "answer": 1,
+  "explain": "嗜酸性球的**結晶體裡是 MBP**，EDN 在外圍基質。",
+  "tags": [],
+  "zh": "關於白血球的特異顆粒，何者錯誤？"
+ },
+ {
+  "id": "cp-10-15",
+  "source": "考古（循環解剖二）",
+  "num": 15,
+  "stem": "*During the development of erythrocytes, in which stage, the cell extrude nucleus? (105)",
+  "options": [
+   "Proerythroblast",
+   "Basophilic erythroblast",
+   "Polychromatophilic erythroblast",
+   "Orthochromatophilic erythroblast (normoblast)"
+  ],
+  "answer": 3,
+  "explain": "**正染性紅血球母細胞（normoblast）**，之後變網狀紅血球。",
+  "tags": [],
+  "zh": "紅血球發育中，哪個階段把核丟掉？"
+ },
+ {
+  "id": "cp-13-2",
+  "source": "考古（血球心臟血管）",
+  "num": 2,
+  "stem": "*Which of the following paring is right?",
+  "options": [
+   "Lymphocyte: specific granules",
+   "Neutrophils: major basic protein",
+   "Eosinophils: tertiary granules",
+   "Basophils: heparin"
+  ],
+  "answer": 3,
+  "explain": "**嗜鹼性球：heparin**。",
+  "tags": [],
+  "zh": "何者配對正確？"
+ },
+ {
+  "id": "cp-19-16",
+  "source": "考古（心臟動力學三）",
+  "num": 16,
+  "stem": "Which of the formation of fibrin polymer is incorrect?",
+  "options": [
+   "is initially activation of fibrinogen by thrombin",
+   "is cross linking by fibrin stabilizing factor",
+   "is then lysis by plasmin",
+   "requires Vitamin K for post transcriptional modification in factors"
+  ],
+  "answer": 3,
+  "explain": "需要維生素 K 的是 **II、VII、IX、X**，fibrinogen 不用。",
+  "tags": [],
+  "zh": "關於 fibrin 聚合，何者錯誤？"
+ },
+ {
+  "id": "cp-19-23",
+  "source": "考古（心臟動力學三）",
+  "num": 23,
+  "stem": "The release of _______ from normal endothelial cells prevents from platelet induced blood clotting",
+  "options": [
+   "NO",
+   "Prostaglandin H2",
+   "Atrial natriuretic peptide",
+   "Endothelin-1",
+   "Two of the above"
+  ],
+  "answer": 0,
+  "explain": "**NO**，還有 prostacyclin。",
+  "tags": [],
+  "zh": "正常內皮放出什麼防止血小板凝集？"
+ }
+]

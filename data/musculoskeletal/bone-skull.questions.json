@@ -595,10 +595,10 @@
   "num": 11,
   "stem": "Identify the incorrect pair.",
   "options": [
-   "superior orbital fissure; 1st division of cranial nerve",
-   "foramen ovale; 2nd division of cranial nerve",
-   "jugular foramen; cranial nerve",
-   "stylomastoid foramen; cranial nerve"
+   "superior orbital fissure; 1st division of cranial nerve 5",
+   "foramen ovale; 2nd division of cranial nerve 5",
+   "jugular foramen; cranial nerve 9",
+   "stylomastoid foramen; cranial nerve 7"
   ],
   "answer": 1,
   "explain": "卵圓孔走 **V3**。V1 走眶上裂，V2 走圓孔。",

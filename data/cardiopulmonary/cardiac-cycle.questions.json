@@ -1,5 +1,917 @@
 [
  {
+  "id": "cp-6-22",
+  "source": "考古（109 年期中）",
+  "num": 22,
+  "stem": "The electrical activity for the construction of heart is initiated by ____.",
+  "options": [
+   "motor cortex of the brain",
+   "AV node",
+   "選項遺失",
+   "SA node"
+  ],
+  "answer": 3,
+  "explain": "**竇房結**。",
+  "tags": [],
+  "zh": "心臟的電從哪裡開始？"
+ },
+ {
+  "id": "cp-6-28",
+  "source": "考古（109 年期中）",
+  "num": 28,
+  "stem": "An increase in plasma osmolarity stimulates release of what hormone from the posterior pituitary?",
+  "options": [
+   "Aldosterone",
+   "Angiotensin II",
+   "Antidiuretic hormone",
+   "Renin"
+  ],
+  "answer": 2,
+  "explain": "**ADH**，留住水。",
+  "tags": [],
+  "zh": "血漿滲透壓上升，腦下垂體後葉放出什麼？"
+ },
+ {
+  "id": "cp-13-4",
+  "source": "考古（血球心臟血管）",
+  "num": 4,
+  "stem": "A pathological heart sound resulted from regurgitation (backward flow) caused by mitral valve closure insufficiency may occur at which of the following?",
+  "options": [
+   "Just before S1",
+   "Just after S1",
+   "Just before S2",
+   "Just after S2"
+  ],
+  "answer": 1,
+  "explain": "**S1 之後**（收縮期），該關的門沒關緊，血倒流。",
+  "tags": [],
+  "zh": "二尖瓣閉鎖不全的雜音在什麼時候？",
+  "rep": [
+   "心臟動力學"
+  ]
+ },
+ {
+  "id": "cp-13-5",
+  "source": "考古（血球心臟血管）",
+  "num": 5,
+  "stem": "Which of the following can be used in estimating cardiac output?",
+  "options": [
+   "heart rate × stroke volume",
+   "glomerular filtration rate × plasma concentration",
+   "breathing frequency × tidal volume",
+   "conductance × opening rate"
+  ],
+  "answer": 0,
+  "explain": "**心率 × 心搏量**。",
+  "tags": [],
+  "zh": "心輸出量怎麼算？",
+  "rep": [
+   "心臟動力學"
+  ]
+ },
+ {
+  "id": "cp-13-6",
+  "source": "考古（血球心臟血管）",
+  "num": 6,
+  "stem": "Which of the following is the preload of the left ventricle?",
+  "options": [
+   "the total peripheral resistance",
+   "the venous return",
+   "the automatic nervous system",
+   "the beta 1 adrenergic system"
+  ],
+  "answer": 1,
+  "explain": "**靜脈回流**，決定 EDV。",
+  "tags": [],
+  "zh": "左心室的前負荷是？"
+ },
+ {
+  "id": "cp-13-8",
+  "source": "考古（血球心臟血管）",
+  "num": 8,
+  "stem": "Which of the following segments is the volume reservoir of the circulatory system?",
+  "options": [
+   "Aorta",
+   "Arteriole",
+   "Capillary",
+   "Venule"
+  ],
+  "answer": 3,
+  "explain": "**靜脈系統**，裝了約 60–70% 的血。",
+  "tags": [],
+  "zh": "循環系統的血液倉庫是？",
+  "rep": [
+   "心臟動力學",
+   "心臟動力學一",
+   "心臟動力學二"
+  ]
+ },
+ {
+  "id": "cp-13-9",
+  "source": "考古（血球心臟血管）",
+  "num": 9,
+  "stem": "Which of the following is the cause of edema (swelling) in the patients with malnutrition (pool nutrition condition)?",
+  "options": [
+   "high capillary hydrostatic pressure",
+   "low interstitial hydrostatic pressure",
+   "low capillary oncotic pressure",
+   "high interstitial oncotic pressure"
+  ],
+  "answer": 2,
+  "explain": "白蛋白少 → **血漿膠體滲透壓低**，水拉不回來。",
+  "tags": [],
+  "zh": "營養不良為什麼水腫？"
+ },
+ {
+  "id": "cp-15-1",
+  "source": "考古（心臟動力學）",
+  "num": 1,
+  "stem": "A pathological heart sound resulted from aortic valve stenosis (narrowing) may occur at which of the following?",
+  "options": [
+   "S1",
+   "after S1 and before S2",
+   "at S2",
+   "after S2 and before S1"
+  ],
+  "answer": 1,
+  "explain": "**S1 和 S2 之間**，血擠過窄門時。",
+  "tags": [],
+  "zh": "主動脈瓣狹窄的雜音在什麼時候？"
+ },
+ {
+  "id": "cp-15-3",
+  "source": "考古（心臟動力學）",
+  "num": 3,
+  "stem": "Which of the following is characterized by a maximal ventricular volume?",
+  "options": [
+   "iso-volumetric relaxation",
+   "filling",
+   "iso-volumetric contraction",
+   "Ejection"
+  ],
+  "answer": 2,
+  "explain": "**等容收縮期**，剛裝滿還沒射出去。",
+  "tags": [],
+  "zh": "哪一期心室容積最大？"
+ },
+ {
+  "id": "cp-15-4",
+  "source": "考古（心臟動力學）",
+  "num": 4,
+  "stem": "During which of the following phase, the blood volume within the left ventricle increases?",
+  "options": [
+   "iso-volumetric relaxation",
+   "filling",
+   "iso-volumetric contraction",
+   "ejection"
+  ],
+  "answer": 1,
+  "explain": "**充盈期**，只有這時二尖瓣是開的。",
+  "tags": [],
+  "zh": "哪一期左心室的血增加？"
+ },
+ {
+  "id": "cp-15-5",
+  "source": "考古（心臟動力學）",
+  "num": 5,
+  "stem": "Which of the following is the phase that atrial “c wave” occurs?",
+  "options": [
+   "iso-volumetric contraction",
+   "iso-volumetric relaxation",
+   "fast ejection",
+   "fast filling"
+  ],
+  "answer": 0,
+  "explain": "**等容收縮期**，關上的二尖瓣被往心房推。",
+  "tags": [],
+  "zh": "心房 c 波在哪一期？"
+ },
+ {
+  "id": "cp-15-6",
+  "source": "考古（心臟動力學）",
+  "num": 6,
+  "stem": "Which of the following is the phase that atrial “X descend wave” occurs?",
+  "options": [
+   "iso-volumetric contraction",
+   "iso-volumetric relaxation",
+   "ejection",
+   "filling"
+  ],
+  "answer": 2,
+  "explain": "**射血期**，心室縮小，把房室交界往下拉。",
+  "tags": [],
+  "zh": "心房 x 下降在哪一期？"
+ },
+ {
+  "id": "cp-15-7",
+  "source": "考古（心臟動力學）",
+  "num": 7,
+  "stem": "Which of the following is the phase that the first heart sound occurs?",
+  "options": [
+   "iso-volumetric contraction",
+   "iso-volumetric relaxation",
+   "fast ejection",
+   "fast filling"
+  ],
+  "answer": 0,
+  "explain": "**等容收縮**一開始，二尖瓣關。",
+  "tags": [],
+  "zh": "第一心音在哪一期？"
+ },
+ {
+  "id": "cp-15-9",
+  "source": "考古（心臟動力學）",
+  "num": 9,
+  "stem": "Which of the following is equal to the enclosed area of left ventricular pressure-volume diagram?",
+  "options": [
+   "the work done per minute",
+   "the work done per cardiac cycle",
+   "the work done per gram of myocyte",
+   "the work done through the life"
+  ],
+  "answer": 1,
+  "explain": "**一次心跳做的功**（W ＝ PΔV）。",
+  "tags": [],
+  "zh": "左心室壓力容積圖圍起來的面積是？"
+ },
+ {
+  "id": "cp-15-12",
+  "source": "考古（心臟動力學）",
+  "num": 12,
+  "stem": "Which of the following is the afterload of the left ventricle?",
+  "options": [
+   "the total peripheral resistance",
+   "the venous return",
+   "the autonomic nervous system",
+   "the beta 1 adrenergic system"
+  ],
+  "answer": 0,
+  "explain": "**總周邊阻力**（和主動脈壓）。",
+  "tags": [],
+  "zh": "左心室的後負荷是？"
+ },
+ {
+  "id": "cp-15-13",
+  "source": "考古（心臟動力學）",
+  "num": 13,
+  "stem": "Which of the following is the level that sympathetic nerve innervating the heart originated?",
+  "options": [
+   "C1〜C4",
+   "T1〜T4",
+   "L1〜L4",
+   "S1〜S4"
+  ],
+  "answer": 1,
+  "explain": "**T1–T4**，所以心絞痛會痛到左手內側。",
+  "tags": [],
+  "zh": "支配心臟的交感神經從哪幾節出來？"
+ },
+ {
+  "id": "cp-15-14",
+  "source": "考古（心臟動力學）",
+  "num": 14,
+  "stem": "Which of the following can be used to estimate cardiac output?",
+  "options": [
+   "oxygen consumption + arterial - venule oxygen difference",
+   "oxygen consumption - arterial - venule oxygen difference",
+   "(oxygen consumption) × (arterial-venule oxygen difference)",
+   "(oxygen consumption) / (arterial-venule oxygen difference)"
+  ],
+  "answer": 3,
+  "explain": "**耗氧量 ÷ 動靜脈氧含量差**（Fick 原理）。",
+  "tags": [],
+  "zh": "怎麼用氧來算心輸出量？"
+ },
+ {
+  "id": "cp-15-15",
+  "source": "考古（心臟動力學）",
+  "num": 15,
+  "stem": "How will the work done by left ventricle (per minute) change when the heart rate is increased?",
+  "options": [
+   "unchanged",
+   "decreased",
+   "increased",
+   "insufficient"
+  ],
+  "answer": 2,
+  "explain": "**增加**。",
+  "tags": [],
+  "zh": "心跳變快，左心室每分鐘做的功會？"
+ },
+ {
+  "id": "cp-15-16",
+  "source": "考古（心臟動力學）",
+  "num": 16,
+  "stem": "Which of the following segments exchanges plasma with interstitial fluid?",
+  "options": [
+   "aorta",
+   "arteriole",
+   "capillary",
+   "venule"
+  ],
+  "answer": 2,
+  "explain": "**微血管**，只有一層內皮。",
+  "tags": [],
+  "zh": "哪一段血管和組織液交換？"
+ },
+ {
+  "id": "cp-15-18",
+  "source": "考古（心臟動力學）",
+  "num": 18,
+  "stem": "Which of the following is the common afferent nucleus for the vagus and glossopharyngeal nerves?",
+  "options": [
+   "dorsal motor nucleus",
+   "nucleus ambiguous",
+   "nucleus tract solitaries",
+   "nucleus gracilis and nucleus cuneatus"
+  ],
+  "answer": 2,
+  "explain": "**孤束核 NTS**，壓力受器的訊號送到這裡。",
+  "tags": [],
+  "zh": "迷走和舌咽神經共用的感覺核是？"
+ },
+ {
+  "id": "cp-15-20",
+  "source": "考古（心臟動力學）",
+  "num": 20,
+  "stem": "Which of the following is the sound detected by the stethoscope when measuring blood pressure using a sphygmomanometer (manometer)?",
+  "options": [
+   "Vancuver’s sound",
+   "heart murmur",
+   "Korotkoff’s sound",
+   "atrial contraction sound"
+  ],
+  "answer": 2,
+  "explain": "**Korotkoff 音**，血衝過半壓扁的動脈造成紊流。",
+  "tags": [],
+  "zh": "量血壓時聽到的是什麼聲音？"
+ },
+ {
+  "id": "cp-15-21",
+  "source": "考古（心臟動力學）",
+  "num": 21,
+  "stem": "Which of the following can be used to block the renin-angiotensin-aldosterone system (RAAS)?",
+  "options": [
+   "alpha 1 antagonist",
+   "beta 1 agonist",
+   "propylthiouracil",
+   "AT1 antagonist"
+  ],
+  "answer": 3,
+  "explain": "**AT1 拮抗劑**（ARB，例如 losartan）。",
+  "tags": [],
+  "zh": "何者可以阻斷 RAAS？"
+ },
+ {
+  "id": "cp-15-23",
+  "source": "考古（心臟動力學）",
+  "num": 23,
+  "stem": "Which of the following enzymes catalyzes angiotensinogen to angiotensin I?",
+  "options": [
+   "angiotensin converting enzyme",
+   "renin",
+   "aldosterone",
+   "losartan"
+  ],
+  "answer": 1,
+  "explain": "**Renin**（腎臟）。變成 II 靠 ACE（主要在肺）。",
+  "tags": [],
+  "zh": "哪個酵素把 angiotensinogen 變成 angiotensin I？"
+ },
+ {
+  "id": "cp-15-25",
+  "source": "考古（心臟動力學）",
+  "num": 25,
+  "stem": "A pathological heart sound resulted from mitral valve stenosis (narrowing) may occur at which of the following?",
+  "options": [
+   "At S1",
+   "After S1 and before S2",
+   "At S2",
+   "After S2 and before S1"
+  ],
+  "answer": 3,
+  "explain": "**S2 之後、S1 之前**（舒張期）。",
+  "tags": [],
+  "zh": "二尖瓣狹窄的雜音在什麼時候？"
+ },
+ {
+  "id": "cp-17-1",
+  "source": "考古（心臟動力學一）",
+  "num": 1,
+  "stem": "Which of the following is the phase that S3 could occur?",
+  "options": [
+   "FE",
+   "FF",
+   "IVC",
+   "IVR"
+  ],
+  "answer": 1,
+  "explain": "**快速充盈期**，血衝進還有很多血的心室。",
+  "tags": [],
+  "zh": "S3 在哪一期？"
+ },
+ {
+  "id": "cp-17-2",
+  "source": "考古（心臟動力學一）",
+  "num": 2,
+  "stem": "Which of the following would occur when the system venule contracts?",
+  "options": [
+   "Preload increase",
+   "Afterload increase",
+   "Compliance increase",
+   "Body temperature increase"
+  ],
+  "answer": 0,
+  "explain": "血被擠回心臟，**前負荷增加**。",
+  "tags": [],
+  "zh": "體靜脈收縮時會怎樣？"
+ },
+ {
+  "id": "cp-17-5",
+  "source": "考古（心臟動力學一）",
+  "num": 5,
+  "stem": "Two serial arterioles have resistance R1 and R2, respectively. What would be the total resistance if the diameter of former (R1) is doubled and latter (R2) is reduced to half?",
+  "options": [
+   "1 / 2 R1＋2 R2",
+   "1 / 4 R1＋4 R2",
+   "1 / 8 R1＋8 R2",
+   "1 / 16 R1＋16 R2"
+  ],
+  "answer": 3,
+  "explain": "阻力和半徑**四次方**成反比：R₁/16 ＋ 16R₂。",
+  "tags": [],
+  "zh": "兩段串聯的小動脈，直徑一個變 2 倍、一個變 1/2，總阻力是？"
+ },
+ {
+  "id": "cp-17-7",
+  "source": "考古（心臟動力學一）",
+  "num": 7,
+  "stem": "Which of the following is the main receptor that mediated vasoconstriction in the arteriole?〔課外〕",
+  "options": [
+   "Alpha 1",
+   "Alpha 2",
+   "Beta 1",
+   "Beta 2"
+  ],
+  "answer": 0,
+  "explain": "**α₁**。β₂ 是擴張。",
+  "tags": [],
+  "zh": "小動脈收縮主要靠哪種受體？"
+ },
+ {
+  "id": "cp-17-10",
+  "source": "考古（心臟動力學一）",
+  "num": 10,
+  "stem": "Which of the following results in a decreased cardiac output?",
+  "options": [
+   "Preload increase",
+   "Afterload increase",
+   "Contractibility increase",
+   "Heart rate increase"
+  ],
+  "answer": 1,
+  "explain": "**後負荷增加**，射不太出去。",
+  "tags": [],
+  "zh": "何者會降低心輸出量？"
+ },
+ {
+  "id": "cp-17-11",
+  "source": "考古（心臟動力學一）",
+  "num": 11,
+  "stem": "Which of the following is in the phase that the fourth heart sound occurs?",
+  "options": [
+   "IVC",
+   "AC",
+   "FE",
+   "FF"
+  ],
+  "answer": 1,
+  "explain": "**心房收縮**，把血擠進很硬的心室。",
+  "tags": [],
+  "zh": "S4 在哪一期？"
+ },
+ {
+  "id": "cp-17-13",
+  "source": "考古（心臟動力學一）",
+  "num": 13,
+  "stem": "Which of the following phase within a cardiac cycle has a minimal LVV?",
+  "options": [
+   "IVC",
+   "IVR",
+   "FE",
+   "FF"
+  ],
+  "answer": 1,
+  "explain": "**等容舒張期**，剛射完還沒裝。",
+  "tags": [],
+  "zh": "哪一期左心室容積最小？"
+ },
+ {
+  "id": "cp-17-16",
+  "source": "考古（心臟動力學一）",
+  "num": 16,
+  "stem": "Which of the following segments is characterized by a high elasticity?",
+  "options": [
+   "Aorta",
+   "Arteriole",
+   "Capillary",
+   "Venule"
+  ],
+  "answer": 0,
+  "explain": "**主動脈**，把收縮的能量存起來，舒張時繼續推血。",
+  "tags": [],
+  "zh": "哪段血管彈性最好？"
+ },
+ {
+  "id": "cp-17-17",
+  "source": "考古（心臟動力學一）",
+  "num": 17,
+  "stem": "Which of the following segments provide major resistance for the circulatory system?",
+  "options": [
+   "Aorta",
+   "Arteriole",
+   "Capillary",
+   "Venule"
+  ],
+  "answer": 1,
+  "explain": "**小動脈**，像水龍頭，靠它調血壓。",
+  "tags": [],
+  "zh": "循環的主要阻力在哪裡？"
+ },
+ {
+  "id": "cp-17-18",
+  "source": "考古（心臟動力學一）",
+  "num": 18,
+  "stem": "Which of the following segments are characterized by the highest flow rate?",
+  "options": [
+   "Aorta",
+   "Arteriole",
+   "Capillary",
+   "Venule"
+  ],
+  "answer": 0,
+  "explain": "**主動脈**，總截面積最小。微血管總截面積最大，最慢。",
+  "tags": [],
+  "zh": "哪段血流最快？"
+ },
+ {
+  "id": "cp-17-19",
+  "source": "考古（心臟動力學一）",
+  "num": 19,
+  "stem": "Which of the following induces chronotropic effect?",
+  "options": [
+   "Beta antagonist",
+   "Calcium blocker",
+   "Sympatho-mimic agents",
+   "Selective AT1 antagonist"
+  ],
+  "answer": 2,
+  "explain": "**擬交感藥**，讓心跳變快。",
+  "tags": [],
+  "zh": "何者有變時（chronotropic）作用？"
+ },
+ {
+  "id": "cp-18-4",
+  "source": "考古（心臟動力學二）",
+  "num": 4,
+  "stem": "Which of the following is the phase that left ventricle develops the maximal propulsion tension during a cardiac cycle?",
+  "options": [
+   "IVR",
+   "FF",
+   "IVC",
+   "FE"
+  ],
+  "answer": 3,
+  "explain": "**快速射血期**。",
+  "tags": [],
+  "zh": "哪一期左心室壓力最高？"
+ },
+ {
+  "id": "cp-18-12",
+  "source": "考古（心臟動力學二）",
+  "num": 12,
+  "stem": "When measuring blood pressure using manometry, which of the following condition could result in intermittent turbulent flow?",
+  "options": [
+   "Cuff pressure > Systolic pressure > Diastolic pressure",
+   "Systolic pressure > Cuff pressure > Diastolic pressure",
+   "Systolic pressure > Diastolic pressure > Cuff pressure",
+   "Diastolic pressure > Systolic pressure > Cuff pressure"
+  ],
+  "answer": 1,
+  "explain": "**收縮壓 ＞ 袖帶壓 ＞ 舒張壓**，血一下過、一下不過。",
+  "tags": [],
+  "zh": "量血壓時，什麼情況聽得到間歇的聲音？"
+ },
+ {
+  "id": "cp-18-16",
+  "source": "考古（心臟動力學二）",
+  "num": 16,
+  "stem": "Left ventricular pressure and aortic pressure are virtually identical during?",
+  "options": [
+   "Isovolumetric contraction",
+   "Isovolumetric relaxation",
+   "The ejection period",
+   "Systole"
+  ],
+  "answer": 2,
+  "explain": "**射血期**，主動脈瓣開著，兩邊相通。",
+  "tags": [],
+  "zh": "左心室壓和主動脈壓什麼時候幾乎一樣？"
+ },
+ {
+  "id": "cp-18-18",
+  "source": "考古（心臟動力學二）",
+  "num": 18,
+  "stem": "Minimum aortic pressure during the cardiac cycle is attained?",
+  "options": [
+   "Immediately after the closure of the aortic semilunar valve",
+   "Immediately before opening of the AV valve",
+   "At the end of heart systole",
+   "Immediately before opening of the aortic semilunar valve"
+  ],
+  "answer": 3,
+  "explain": "**主動脈瓣快打開之前**，那就是舒張壓。",
+  "tags": [],
+  "zh": "主動脈壓最低是什麼時候？"
+ },
+ {
+  "id": "cp-18-19",
+  "source": "考古（心臟動力學二）",
+  "num": 19,
+  "stem": "As the action potential travels from the atria to the ventricles, it is momentary delayed by about 0.1 seconds as a result of slow conduction through_.",
+  "options": [
+   "SA node",
+   "AV node",
+   "Purkinje fiber",
+   "The atrioventricular valve"
+  ],
+  "answer": 1,
+  "explain": "**房室結**，讓心房先把血擠完。",
+  "tags": [],
+  "zh": "電從心房到心室，在哪裡停約 0.1 秒？"
+ },
+ {
+  "id": "cp-18-20",
+  "source": "考古（心臟動力學二）",
+  "num": 20,
+  "stem": "Choose the WRONG statement about the heart block.",
+  "options": [
+   "Is one kind of arrhythmia",
+   "A dissociation of atrial and ventricular rhythm",
+   "AV node myopathy is an example",
+   "Beating rate of ventricles is faster than atria"
+  ],
+  "answer": 3,
+  "explain": "訊號過不去，心室只會**比心房慢**。",
+  "tags": [],
+  "zh": "關於心臟傳導阻滯，何者錯誤？"
+ },
+ {
+  "id": "cp-19-1",
+  "source": "考古（心臟動力學三）",
+  "num": 1,
+  "stem": "Increase of arteriolar tone results _______.",
+  "options": [
+   "From elevating release of atrial natriuretic peptide",
+   "From nitric oxide production by endothelial cells",
+   "In lowering perfusion pressure of capillary network",
+   "In reduction of mean arterial pressure"
+  ],
+  "answer": 2,
+  "explain": "**微血管的灌流壓下降**，水比較不會漏出去。",
+  "tags": [],
+  "zh": "小動脈收縮變強會怎樣？"
+ },
+ {
+  "id": "cp-19-4",
+  "source": "考古（心臟動力學三）",
+  "num": 4,
+  "stem": "Which is the statement about myogenic response of the vessels is false?",
+  "options": [
+   "Change of vascular resistance in response to stretch of vascular smooth muscle",
+   "The change of myogenic response keeps blood perfusion constantly",
+   "This response is stimulated by sympathetic tones",
+   "Vasodilation induction in response to the prior lower perfusion pressure in an arteriole"
+  ],
+  "answer": 2,
+  "explain": "被**拉撐**就自己收縮，不靠交感神經。",
+  "tags": [],
+  "zh": "關於血管的肌源性反應，何者錯誤？"
+ },
+ {
+  "id": "cp-19-5",
+  "source": "考古（心臟動力學三）",
+  "num": 5,
+  "stem": "Which of the following is not the functional effect of angiotensin Ⅱ (Ang Ⅱ)?",
+  "options": [
+   "Reduction of blood volume",
+   "Induction of aldosterone in adrenal cortex",
+   "Activation of vasopressin release",
+   "Hypotension will activate Ang II"
+  ],
+  "answer": 0,
+  "explain": "它讓血量**增加**：收縮血管、叫 aldosterone 和 ADH、口渴。",
+  "tags": [],
+  "zh": "何者不是 angiotensin II 的作用？"
+ },
+ {
+  "id": "cp-19-9",
+  "source": "考古（心臟動力學三）",
+  "num": 9,
+  "stem": "The function so ANP does not include _______.",
+  "options": [
+   "Vasoconstriction",
+   "Sodium excretion in renal tubule",
+   "Inhibits RAA system",
+   "Suppression of thirst"
+  ],
+  "answer": 0,
+  "explain": "ANP **擴張**血管、排鈉、壓住 RAAS。心房被撐大時放出來。",
+  "tags": [],
+  "zh": "何者不是 ANP 的功能？"
+ },
+ {
+  "id": "cp-19-11",
+  "source": "考古（心臟動力學三）",
+  "num": 11,
+  "stem": "Which statement of Bainbridge reflex is not correct?",
+  "options": [
+   "The reflex response is via activation of low pressure baroreceptors",
+   "The sensitive receptors locate at atrium and artery",
+   "Response of this reflex is tachycardia",
+   "Reflex responses through parasympathetic nerve"
+  ],
+  "answer": 1,
+  "explain": "受器在**心房和靜脈交界**，不在動脈。回血多 → 心跳快。",
+  "tags": [],
+  "zh": "關於 Bainbridge 反射，何者不正確？"
+ },
+ {
+  "id": "cp-19-17",
+  "source": "考古（心臟動力學三）",
+  "num": 17,
+  "stem": "Maximum aortic pressure during the cardiac cycle appears during which period of EKG?",
+  "options": [
+   "P wave",
+   "QRS duration",
+   "ST segment",
+   "PR segment"
+  ],
+  "answer": 2,
+  "explain": "**ST 段**，心室全部去極化、正在射血。",
+  "tags": [],
+  "zh": "主動脈壓最高時，心電圖在哪一段？"
+ },
+ {
+  "id": "cp-19-18",
+  "source": "考古（心臟動力學三）",
+  "num": 18,
+  "stem": "During excessive exercise, which of the following will receive the greatest distribution of blood?",
+  "options": [
+   "Intestine",
+   "Brain",
+   "Skin",
+   "Skeletal muscle"
+  ],
+  "answer": 3,
+  "explain": "**骨骼肌**，可到八成以上。",
+  "tags": [],
+  "zh": "劇烈運動時，血最多去哪裡？"
+ },
+ {
+  "id": "cp-19-21",
+  "source": "考古（心臟動力學三）",
+  "num": 21,
+  "stem": "Which of the following is false? The high pressure baroreceptors _______.",
+  "options": [
+   "are a type of mechanoreceptor receptors",
+   "are located at carotid and cerebral sinus",
+   "produce an action potential with different frequency in response to the arterial pressure",
+   "as a part of the negative feedback system"
+  ],
+  "answer": 1,
+  "explain": "在**頸動脈竇和主動脈弓**，不在大腦。",
+  "tags": [],
+  "zh": "關於高壓壓力受器，何者錯誤？"
+ },
+ {
+  "id": "cp-19-24",
+  "source": "考古（心臟動力學三）",
+  "num": 24,
+  "stem": "Which description about the diastole of ventricle is correct?",
+  "options": [
+   "Opening of aortic valve",
+   "Increase of coronary blood flow",
+   "Peripheral pulse can be palpated",
+   "First heart sound is caused by beginning of diastole"
+  ],
+  "answer": 1,
+  "explain": "**冠狀動脈血流增加**，因為收縮時血管被心肌壓扁。",
+  "tags": [],
+  "zh": "關於心室舒張，何者正確？"
+ },
+ {
+  "id": "cp-20-22",
+  "source": "考古（心臟動力學四）",
+  "num": 22,
+  "stem": "The correct pathway that an erythrocyte would travel during systemic circulation is ____.",
+  "options": [
+   "Arteriole → aorta → vein → venule → capillary",
+   "capillary → venule → vein → artery → aorta",
+   "aorta → arteriole → capillary → venule → vein",
+   "venule → vein → capillary → arteriole → aorta",
+   "arteriole → capillary → venule → vein → aorta"
+  ],
+  "answer": 2,
+  "explain": "**主動脈 → 小動脈 → 微血管 → 小靜脈 → 靜脈**。",
+  "tags": [],
+  "zh": "紅血球走體循環的順序是？"
+ },
+ {
+  "id": "cp-20-23",
+  "source": "考古（心臟動力學四）",
+  "num": 23,
+  "stem": "The spike phase of action potential of sinoatrial node pacemaker cells of the heart is caused by ____.",
+  "options": [
+   "opening of voltage-gated Na＋channels",
+   "opening of voltage-gated Ca2＋channels",
+   "closure of voltage-gated K＋channels",
+   "opening of voltage-gated Cl－channels",
+   "closure of voltage-gated Ca2＋channels"
+  ],
+  "answer": 1,
+  "explain": "**鈣通道**。一般心室肌才是快鈉通道。",
+  "tags": [],
+  "zh": "竇房結動作電位的上升由什麼造成？"
+ },
+ {
+  "id": "cp-20-27",
+  "source": "考古（心臟動力學四）",
+  "num": 27,
+  "stem": "The depolarization phase of contractile cells is caused by the opening of what voltage-gated channels?",
+  "options": [
+   "Slow calcium",
+   "Fast calcium",
+   "Potassium",
+   "Fast sodium",
+   "Sodium-Potassium pump"
+  ],
+  "answer": 3,
+  "explain": "**快鈉通道**。",
+  "tags": [],
+  "zh": "一般收縮心肌的去極化靠哪種通道？"
+ },
+ {
+  "id": "cp-20-29",
+  "source": "考古（心臟動力學四）",
+  "num": 29,
+  "stem": "End diastolic volume (EDV) is the:",
+  "options": [
+   "amount of blood pumped out of each ventricle with each heartbeat",
+   "amount of blood in each ventricle at the end of diastole",
+   "amount of blood in each ventricle at the end of systole",
+   "amount of blood in each ventricle at the end of diastolic",
+   "amount of blood in veins"
+  ],
+  "answer": 1,
+  "explain": "**舒張末期**每個心室裡的血量。",
+  "tags": [],
+  "zh": "EDV 是什麼？"
+ },
+ {
+  "id": "cp-20-30",
+  "source": "考古（心臟動力學四）",
+  "num": 30,
+  "stem": "Which wave on the EKG represents ventricular repolarization?",
+  "options": [
+   "P",
+   "T",
+   "P〜T",
+   "Q",
+   "QRS"
+  ],
+  "answer": 1,
+  "explain": "**T 波**。",
+  "tags": [],
+  "zh": "心電圖哪個波是心室再極化？"
+ },
+ {
+  "id": "cp-20-34",
+  "source": "考古（心臟動力學四）",
+  "num": 34,
+  "stem": "Venous return is determined by:",
+  "options": [
+   "blood volume",
+   "skeletal muscle pumps",
+   "pressure drop during inhalation",
+   "all of the above"
+  ],
+  "answer": 3,
+  "explain": "血量、骨骼肌擠壓、呼吸的胸腔負壓**都有關**。",
+  "tags": [],
+  "zh": "靜脈回流由什麼決定？"
+ },
+ {
   "id": "cc-01",
   "source": "原創樣題",
   "stem": "左心室在等容收縮期（isovolumetric contraction）的狀態，何者正確？",

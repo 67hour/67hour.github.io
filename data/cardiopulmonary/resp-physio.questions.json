@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "cp-2-1",
+  "source": "考古（課堂練習題）",
+  "num": 1,
+  "stem": "For a person with high anatomical dead space, which of the following is the most efficient breathing?",
+  "options": [
+   "Deep but slow",
+   "Shallow but rapid",
+   "There is no difference between A and B"
+  ],
+  "answer": 0,
+  "explain": "**深而慢**。每一口都要先付死腔的錢，次數愈少愈省。",
+  "tags": [],
+  "zh": "解剖死腔很大的人，怎樣呼吸最有效率？"
+ },
+ {
+  "id": "cp-2-3",
+  "source": "考古（課堂練習題）",
+  "num": 3,
+  "stem": "Tom is a patient with severe heart failure. The O2 partial pressure at systemic artery for him is usually ________ than that for normal person.",
+  "options": [
+   "increasing (greater)",
+   "decreasing (lesser)",
+   "unaffected (equal)"
+  ],
+  "answer": 2,
+  "explain": "**不變**。肺沒問題，是血流太慢，屬於低灌流性缺氧。",
+  "tags": [],
+  "zh": "嚴重心臟衰竭的病人，動脈氧分壓通常會怎樣？"
+ },
+ {
+  "id": "cp-3-2",
+  "source": "國考（呼循考古收錄）",
+  "num": 2,
+  "stem": "住在玉山頂一段期間後，會與氧與血紅素的解離曲線（oxygen-hemoglobin dissociation curve）向 右邊移動，這表示血紅素與氧的結合力？",
+  "options": [
+   "增加",
+   "降低",
+   "不變",
+   "先增加後下降"
+  ],
+  "answer": 1,
+  "explain": "曲線右移 ＝ **親和力下降**，比較容易放氧給組織。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-3",
+  "source": "國考（呼循考古收錄）",
+  "num": 3,
+  "stem": "血液在肺部的分布情形為：",
+  "options": [
+   "上部比下部者多",
+   "上部比下部者少",
+   "上部和下部者相同",
+   "中部者比上下部者多"
+  ],
+  "answer": 1,
+  "explain": "重力把血往下拉，**上部比下部少**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-4",
+  "source": "國考（呼循考古收錄）",
+  "num": 4,
+  "stem": "下列哪一種因素會使紅血球與氧結合的能力增加？",
+  "options": [
+   "二氧化碳分壓增加",
+   "二氧化碳分壓降低",
+   "溫度增加",
+   "pH 值降低"
+  ],
+  "answer": 1,
+  "explain": "**CO₂ 降低** → 左移 → 抓得更緊。右移的因素：CO₂、H⁺、溫度、2,3-BPG 上升。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-6",
+  "source": "國考（呼循考古收錄）",
+  "num": 6,
+  "stem": "當呼吸空氣時，通氣量增加（ventilation），肺泡中的二氧化碳分壓如何改變？",
+  "options": [
+   "不變",
+   "增加",
+   "降低",
+   "先增加後降低"
+  ],
+  "answer": 2,
+  "explain": "通氣愈多，CO₂ 被吹掉愈多，所以**降低**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-7",
+  "source": "國考（呼循考古收錄）",
+  "num": 7,
+  "stem": "董小姐的肺的順應性（compliance）很高，這表示她的肺：",
+  "options": [
+   "擴張容易",
+   "擴張困難",
+   "空氣經過氣管道的阻力大",
+   "空氣經過氣管道的阻力小"
+  ],
+  "answer": 0,
+  "explain": "順應性高 ＝ 軟 ＝ **容易撐開**。但回縮力也弱。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-8",
+  "source": "國考（呼循考古收錄）",
+  "num": 8,
+  "stem": "肺泡壓（Alveolar Pressure）為 Palv，胸膜內壓（Intrapleural Pressure）為 Pip，肺間壓 （Transpulmonary Pressure）為 Ptp。當肺容積的改變為定值時，肺順應性（Lung Compliance） 是與下何者壓差的變化量成反比？",
+  "options": [
+   "Palv − Pip",
+   "Pip − Ptp",
+   "Ptp − Palv",
+   "Palv − Pip − Ptp"
+  ],
+  "answer": 0,
+  "explain": "**P_alv − P_ip** 就是跨肺壓，把肺撐開的力。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-9",
+  "source": "國考（呼循考古收錄）",
+  "num": 9,
+  "stem": "當聲門張開的情況下，某先生吸入一口 0.5 公升空氣前之胸膜內壓（intrapleural pressure）為 −5 cmH2O，而吸入此空氣後之胸膜內壓變為 −7.5 cmH2O。此先生的肺順應性（lung compliance）應為多少 L / cmH2O？",
+  "options": [
+   "0.1",
+   "0.2",
+   "0.3",
+   "0.4"
+  ],
+  "answer": 1,
+  "explain": "C ＝ ΔV ÷ ΔP ＝ 0.5 ÷ 2.5 ＝ **0.2 L/cmH₂O**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-10",
+  "source": "國考（呼循考古收錄）",
+  "num": 10,
+  "stem": "呼吸道阻力大小受下列何者影響最大？",
+  "options": [
+   "氣速",
+   "呼吸管口徑大小",
+   "呼吸管的長短",
+   "呼吸道 compliance"
+  ],
+  "answer": 1,
+  "explain": "阻力和半徑的**四次方**成反比，所以口徑影響最大。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-11",
+  "source": "國考（呼循考古收錄）",
+  "num": 11,
+  "stem": "當換氣（ventilation）不變時，無效腔（dead space）愈大，則肺泡的換氣（alveolar ventilation）：",
+  "options": [
+   "愈大",
+   "愈小",
+   "不變",
+   "先變大後變小"
+  ],
+  "answer": 1,
+  "explain": "總量不變，死腔拿走愈多，肺泡通氣**愈小**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-12",
+  "source": "國考（呼循考古收錄）",
+  "num": 12,
+  "stem": "將肺內充滿生理食鹽水後，與先前充滿空氣時做比較，其順應性（compliance）：",
+  "options": [
+   "不變",
+   "升高",
+   "降低",
+   "先升高後降低"
+  ],
+  "answer": 1,
+  "explain": "灌水後沒有空氣和液體的交界，**表面張力消失**，順應性升高。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-16",
+  "source": "國考（呼循考古收錄）",
+  "num": 16,
+  "stem": "若肺組織牽扯的能力（stretch-ability）為 S，肺泡的表層所產生的表面張力（surface tension） 為T。則下列何種情形時，肺順應性（lung compliance）為最小？",
+  "options": [
+   "S 減小而 T 增加",
+   "S 增加而 T 減少",
+   "S 與 T 皆增加",
+   "S 與 T 皆減少"
+  ],
+  "answer": 2,
+  "explain": "彈性回縮和表面張力都變大，肺最硬，順應性**最小**。題目的 S 要當成「回縮力」來理解。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-18",
+  "source": "國考（呼循考古收錄）",
+  "num": 18,
+  "stem": "當某位坐著的人自功能肺餘量（functional residual capacity）吸入一口氣時，該氣體在肺內的主 要分布在何處？",
+  "options": [
+   "肺的各部分均勻分布",
+   "肺的上部",
+   "肺的中部",
+   "肺的下部"
+  ],
+  "answer": 3,
+  "explain": "下部的肺泡在 FRC 時比較小、比較軟，所以氣**先往下部**跑。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-19",
+  "source": "國考（呼循考古收錄）",
+  "num": 19,
+  "stem": "二氧化碳在血中輸送形式的比率為何？",
+  "options": [
+   "CO2>HbCO2>HCO3–",
+   "HCO3–>HbCO2>CO2",
+   "HbCO2>HCO3–>CO2",
+   "HbCO2>CO2>HCO3–"
+  ],
+  "answer": 1,
+  "explain": "**HCO₃⁻（約 70%）＞ 結合血紅素（約 20%）＞ 直接溶解（約 10%）**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-20",
+  "source": "國考（呼循考古收錄）",
+  "num": 20,
+  "stem": "下列何者可造成 oxygen-hemoglobin dissociation curve 向右移？",
+  "options": [
+   "降低血中 CO2 的濃度",
+   "降低體溫",
+   "增加 2,3-biphosphoglycerate（2,3-BPG）",
+   "增加 OH-離子"
+  ],
+  "answer": 2,
+  "explain": "**2,3-BPG 增加**會右移，住高山時就靠它。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-21",
+  "source": "國考（呼循考古收錄）",
+  "num": 21,
+  "stem": "肺泡壓（alveolar pressure）為 Palv，胸膜內壓（intrapleural pressure）為 Pip，大氣壓為 Patm。若 呼吸道的阻力固定，則流通氣流的大小與下列列何者成正比？",
+  "options": [
+   "Patm – Palv",
+   "Palv – Pip",
+   "Pip – Patm",
+   "Patm – Palv – Pip"
+  ],
+  "answer": 0,
+  "explain": "氣流由**大氣壓和肺泡壓的差**推動。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-22",
+  "source": "國考（呼循考古收錄）",
+  "num": 22,
+  "stem": "下列哪一項是影響肺的一氧化碳（CO）瀰散量（diffusion capacity）的主要因素？",
+  "options": [
+   "肺泡的一氧化碳分壓",
+   "肺的瀰散面積",
+   "一氧化碳的濃度",
+   "肺泡的氧分壓"
+  ],
+  "answer": 1,
+  "explain": "瀰散量看**面積**和厚度。肺氣腫面積變小，DLCO 下降。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-24",
+  "source": "國考（呼循考古收錄）",
+  "num": 24,
+  "stem": "健康的成年人，最合理的潮氣容積約為多少毫升？",
+  "options": [
+   "5",
+   "50",
+   "500",
+   "5000"
+  ],
+  "answer": 2,
+  "explain": "約 **500 mL**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-26",
+  "source": "國考（呼循考古收錄）",
+  "num": 26,
+  "stem": "肺的容積在功能肺餘量時，肺泡的大小情形是：",
+  "options": [
+   "上部比下部者大",
+   "上部比下部者小",
+   "上部者和下部者相同",
+   "中部者比上下部者大"
+  ],
+  "answer": 0,
+  "explain": "上部的胸膜腔壓更負，肺泡被拉開，所以**上部比較大**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-27",
+  "source": "國考（呼循考古收錄）",
+  "num": 27,
+  "stem": "呼吸道阻力及肺容許度（compliance），在何種情況下最容易引起呼吸困難？",
+  "options": [
+   "前者增大，後者也增大",
+   "前者增大，後者變小",
+   "前者變小，後者變大",
+   "前者變小，後者也變小"
+  ],
+  "answer": 1,
+  "explain": "**阻力變大、順應性變小**，兩個都讓呼吸更費力。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-29",
+  "source": "國考（呼循考古收錄）",
+  "num": 29,
+  "stem": "當呼吸空氣時，於下列何種通氣血流比值（V/Q ratio）肺泡的氧分壓會最高？",
+  "options": [
+   "0",
+   "0.5",
+   "1.0",
+   "無限大"
+  ],
+  "answer": 3,
+  "explain": "V/Q **無限大** ＝ 有氣沒血，肺泡氧分壓接近吸入的空氣（約 150）。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-31",
+  "source": "國考（呼循考古收錄）",
+  "num": 31,
+  "stem": "氧氣由肺泡進入肺微血管中的血液時，採用以下何種氣體交換的方式？",
+  "options": [
+   "主動運輸（active transport）",
+   "次級主動運輸（secondary active transport）",
+   "過濾（filtration）",
+   "擴散（diffusion）"
+  ],
+  "answer": 3,
+  "explain": "**擴散**，順著分壓差。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-32",
+  "source": "國考（呼循考古收錄）",
+  "num": 32,
+  "stem": "與氧氣比較，二氧化碳在水中的溶解度：",
+  "options": [
+   "較高",
+   "較低",
+   "相同",
+   "視情況而定"
+  ],
+  "answer": 0,
+  "explain": "CO₂ 溶解度約是氧的 **20 倍**，所以擴散快得多。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-33",
+  "source": "國考（呼循考古收錄）",
+  "num": 33,
+  "stem": "氧的分壓（partial pressure）在肺內的分布情形是：",
+  "options": [
+   "上部（top）者比下部（bottom）者高",
+   "上部者比下部者低",
+   "上部者和下部者相同",
+   "中部（middle）者比上下部者高"
+  ],
+  "answer": 0,
+  "explain": "上部 V/Q 高，血拿走的氧少，所以**上部的氧分壓較高**。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-34",
+  "source": "國考（呼循考古收錄）",
+  "num": 34,
+  "stem": "以下對於氧氣和血紅素的敘述，何者正確？ (1)每個血紅素分子可結合 4 個氧分子 (2)當血紅素結合上第一個氧分子後，會增加其結合第二個氧分子的親和力 (3)氧分壓越高，則血紅素含氧的飽和度就越高 (4)當氧分壓等於 100 mmHg 時，血紅素含氧的飽和度約在 75%到 80%之間",
+  "options": [
+   "(1)(2)(3)",
+   "(1)(3)(4)",
+   "(1)(2)(4)",
+   "(2)(3)(4)"
+  ],
+  "answer": 0,
+  "explain": "氧分壓 100 時飽和度約 **97–98%**，不是 75%。75% 是靜脈血（40 mmHg）。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-35",
+  "source": "國考（呼循考古收錄）",
+  "num": 35,
+  "stem": "呼吸道的平滑肌收縮會引起 1 秒內強迫呼出容積（FEV1）如何改變？",
+  "options": [
+   "上升",
+   "下降",
+   "不變",
+   "先上升後下降"
+  ],
+  "answer": 1,
+  "explain": "平滑肌收縮 → 管徑變小 → FEV₁ **下降**，就是氣喘。",
+  "tags": []
+ },
+ {
+  "id": "cp-3-37",
+  "source": "國考（呼循考古收錄）",
+  "num": 37,
+  "stem": "與低容積時比較，肺在高容積時的彈性係數（compliance）會：",
+  "options": [
+   "升高",
+   "降低",
+   "不變",
+   "先升高後降低"
+  ],
+  "answer": 1,
+  "explain": "肺愈撐愈緊，像快吹滿的氣球，順應性**降低**。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-1",
+  "source": "考古（呼吸生理彙整）",
+  "num": 1,
+  "stem": "Alveoli of prematurely born infants collapse upon exhalation and find it difficult to re-inflate because",
+  "options": [
+   "no sufficient surfactant",
+   "no sufficient alveoli",
+   "epithelium not sufficient thin",
+   "no sufficient type I alveolar cells"
+  ],
+  "answer": 0,
+  "explain": "**表面張力素不足**，小肺泡的內縮壓力最大（P ＝ 2T/r）。",
+  "tags": [],
+  "zh": "早產兒吐氣後肺泡塌陷、很難再撐開，因為？"
+ },
+ {
+  "id": "cp-4-2",
+  "source": "考古（呼吸生理彙整）",
+  "num": 2,
+  "stem": "Increasing the tidal volume, while keeping everything else constant, will increase",
+  "options": [
+   "anatomical dead space",
+   "functional residual capacity",
+   "alveolar ventilation",
+   "none of the above"
+  ],
+  "answer": 2,
+  "explain": "**肺泡通氣量** ＝（V_T − V_D）× f。",
+  "tags": [],
+  "zh": "只增加潮氣容積，什麼會增加？"
+ },
+ {
+  "id": "cp-4-3",
+  "source": "考古（呼吸生理彙整）",
+  "num": 3,
+  "stem": "If a man is floating upright in space, which region of the lungs has the highest ventilation rate and which region has the highest circulatory perfusion rate?",
+  "options": [
+   "highest ventilation: Apex; highest perfusion: Apex",
+   "highest ventilation: Apex; highest perfusion: Base",
+   "highest ventilation: Base; highest perfusion: Apex",
+   "none of the above"
+  ],
+  "answer": 3,
+  "explain": "上下差別是**重力**造成的。沒有重力就沒有哪一區特別高。",
+  "tags": [],
+  "zh": "人在太空漂浮時，肺的哪一區通氣和灌流最高？"
+ },
+ {
+  "id": "cp-4-5",
+  "source": "考古（呼吸生理彙整）",
+  "num": 5,
+  "stem": "On the TV drama of“legend of 甄嬛”Ms. Lin-Lung Ang（安陵容）was killed due to overdose intake of bitter almond, a natural source of cyanide. The most likely explanation for the cause of her death is?",
+  "options": [
+   "hypoxic hypoxia",
+   "diffusion impairment",
+   "hypo-perfusion hypoxia",
+   "histotoxic hypoxia"
+  ],
+  "answer": 3,
+  "explain": "**組織毒性缺氧**：氧送到了，粒線體用不了。",
+  "tags": [],
+  "zh": "安陵容吃太多苦杏仁（含氰化物）死亡，屬於哪種缺氧？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-4-7",
+  "source": "考古（呼吸生理彙整）",
+  "num": 7,
+  "stem": "What would be the expected systemic arterial oxygen content of a normal person inhaling pure oxygen (100% O2)?",
+  "options": [
+   "100",
+   "40",
+   "22",
+   "11 ml O2 / dl blood (100 ml blood)"
+  ],
+  "answer": 2,
+  "explain": "約 **22 mL/dL**。血紅素本來就快滿了，只多了溶解的那一點點。",
+  "tags": [],
+  "zh": "正常人吸純氧，動脈血氧含量大約多少？"
+ },
+ {
+  "id": "cp-4-8",
+  "source": "考古（呼吸生理彙整）",
+  "num": 8,
+  "stem": "Which of the following muscles contracts in passive expiration?",
+  "options": [
+   "diaphragm and external intercostals muscle",
+   "diaphragm and internal intercostals muscle",
+   "abdominal muscles",
+   "none of the above"
+  ],
+  "answer": 3,
+  "explain": "**都沒有**，靠肺自己彈回去。",
+  "tags": [],
+  "zh": "平靜吐氣時哪條肌肉收縮？"
+ },
+ {
+  "id": "cp-4-9",
+  "source": "考古（呼吸生理彙整）",
+  "num": 9,
+  "stem": "Which of the following lung volumes has the lowest resistance of pulmonary vasculature?",
+  "options": [
+   "total lung capacity",
+   "functional residual capacity added with tidal volume",
+   "functional residual capacity",
+   "residual volume"
+  ],
+  "answer": 2,
+  "explain": "**FRC**。太大壓扁肺泡微血管，太小時肺泡外血管塌掉。",
+  "tags": [],
+  "zh": "哪個肺容積時肺血管阻力最低？",
+  "rep": [
+   "109 年期中"
+  ]
+ },
+ {
+  "id": "cp-4-10",
+  "source": "考古（呼吸生理彙整）",
+  "num": 10,
+  "stem": "Which of the following effects (response) owns the physiological significance for the elevation of the ventilation-perfusion ratio?",
+  "options": [
+   "Haldane effect",
+   "Bohr effect",
+   "hypoxic vasoconstriction",
+   "none of the above"
+  ],
+  "answer": 2,
+  "explain": "**缺氧性肺血管收縮**，把血趕去有氧的地方。",
+  "tags": [],
+  "zh": "哪個反應能讓通氣和灌流配得更好？"
+ },
+ {
+  "id": "cp-4-13",
+  "source": "考古（呼吸生理彙整）",
+  "num": 13,
+  "stem": "As blood passes through systemic capillaries, what happens to the affinity of hemoglobin for oxygen and what happens to the Hb-O2 dissociation curve?",
+  "options": [
+   "increase; shift left",
+   "increase; shift right",
+   "decrease; shift left",
+   "decrease; shift right"
+  ],
+  "answer": 3,
+  "explain": "組織 CO₂ 多、偏酸 → 親和力**下降、右移**（Bohr）。",
+  "tags": [],
+  "zh": "血流過組織微血管時，血紅素的親和力和曲線怎麼變？"
+ },
+ {
+  "id": "cp-4-15",
+  "source": "考古（呼吸生理彙整）",
+  "num": 15,
+  "stem": "At which of the following sites is the partial pressure of carbon dioxide (PCO2) highest?",
+  "options": [
+   "exhaled gas",
+   "alveolar gas",
+   "systemic arterial blood",
+   "systemic venous blood"
+  ],
+  "answer": 3,
+  "explain": "**體靜脈血**（約 46），剛從組織收回來。",
+  "tags": [],
+  "zh": "哪裡的 CO₂ 分壓最高？",
+  "rep": [
+   "110 年",
+   "111 年期中"
+  ]
+ },
+ {
+  "id": "cp-4-18",
+  "source": "考古（呼吸生理彙整）",
+  "num": 18,
+  "stem": "Most major part of CO2 transportation is mediated through:",
+  "options": [
+   "dissolving in plasma",
+   "binding with Hb in RBC",
+   "forming bicarbonate ion in RBC",
+   "none of the above"
+  ],
+  "answer": 2,
+  "explain": "在**紅血球**裡靠碳酸酐酶變成 HCO₃⁻，再換到血漿（和 Cl⁻ 交換）。",
+  "tags": [],
+  "zh": "大部分的 CO₂ 怎麼運送？"
+ },
+ {
+  "id": "cp-4-20",
+  "source": "考古（呼吸生理彙整）",
+  "num": 20,
+  "stem": "Which of the following agent results in the decrease in bronchomotor tone?",
+  "options": [
+   "Acetylcholine",
+   "Histamine",
+   "β2-adrenergic agonist",
+   "leukotriene"
+  ],
+  "answer": 2,
+  "explain": "**β₂ 促效劑**，治氣喘用。",
+  "tags": [],
+  "zh": "何者讓支氣管放鬆？"
+ },
+ {
+  "id": "cp-4-22",
+  "source": "考古（呼吸生理彙整）",
+  "num": 22,
+  "stem": "At which of the following sites is the partial pressure of oxygen (PO2) highest?",
+  "options": [
+   "exhaled gas",
+   "anatomical dead space at the end of inspiration",
+   "alveolar gas",
+   "about the same in all of the above (100 mmHg)"
+  ],
+  "answer": 1,
+  "explain": "**吸氣末的解剖死腔**，裝的是剛進來的新鮮空氣（約 150）。",
+  "tags": [],
+  "zh": "哪裡的氧分壓最高？"
+ },
+ {
+  "id": "cp-4-25",
+  "source": "考古（呼吸生理彙整）",
+  "num": 25,
+  "stem": "The major two components of the recoil pressure of the lungs are:",
+  "options": [
+   "lung tissue and surface tension",
+   "phospholipids and surface tension",
+   "mast cell and macrophages",
+   "none of above"
+  ],
+  "answer": 0,
+  "explain": "**肺組織彈性**和**表面張力**。",
+  "tags": [],
+  "zh": "肺回縮力的兩個來源是？"
+ },
+ {
+  "id": "cp-4-27",
+  "source": "考古（呼吸生理彙整）",
+  "num": 27,
+  "stem": "Which of the following status is the most possible cause leading to pulmonary hypertension?",
+  "options": [
+   "standing on Mount Everest (3000 ft above sea level)",
+   "walking at moon",
+   "inhalation of nitric oxide",
+   "inhalation of cigarette smoke"
+  ],
+  "answer": 0,
+  "explain": "**高山缺氧**讓整個肺的血管一起收縮。",
+  "tags": [],
+  "zh": "哪個最可能造成肺動脈高壓？"
+ },
+ {
+  "id": "cp-4-29",
+  "source": "考古（呼吸生理彙整）",
+  "num": 29,
+  "stem": "A lack of normal surfactant results in:",
+  "options": [
+   "an increased in lung compliance",
+   "stabilizing of alveolar volume",
+   "an increased retractive force of lung",
+   "two of the above"
+  ],
+  "answer": 2,
+  "explain": "**回縮力變大**，肺變硬、順應性下降。",
+  "tags": [],
+  "zh": "缺乏表面張力素會怎樣？"
+ },
+ {
+  "id": "cp-4-34",
+  "source": "考古（呼吸生理彙整）",
+  "num": 34,
+  "stem": "During upright position, the lung is grouped as three zones by the difference distribution in blood flow. At zone 2, the pulmonary arterial pressure is alveolar pressure.",
+  "options": [
+   "Greater than",
+   "Lesser than",
+   "Equal to"
+  ],
+  "answer": 0,
+  "explain": "zone 2：**Pa ＞ P_A ＞ Pv**。血流由動脈壓和肺泡壓的差決定。",
+  "tags": [],
+  "zh": "肺的 zone 2，肺動脈壓和肺泡壓比起來？"
+ },
+ {
+  "id": "cp-4-35",
+  "source": "考古（呼吸生理彙整）",
+  "num": 35,
+  "stem": "Which of following muscle contracting during active inspiration?",
+  "options": [
+   "Internal intercostals muscles",
+   "Diaphragm",
+   "Abdominus",
+   "Two of the above"
+  ],
+  "answer": 1,
+  "explain": "**橫膈**，永遠是吸氣的主角。",
+  "tags": [],
+  "zh": "主動吸氣時哪條肌肉收縮？"
+ },
+ {
+  "id": "cp-4-37",
+  "source": "考古（呼吸生理彙整）",
+  "num": 37,
+  "stem": "During upright position, going up to the lung, the ventilation-perfusion ratio and alveolar PO2 are and , respectively.",
+  "options": [
+   "Increase, increase",
+   "Increase, decrease",
+   "Decrease, decrease",
+   "Decrease, increase"
+  ],
+  "answer": 0,
+  "explain": "**都增加**。血比氣更受重力影響，上面血特別少。",
+  "tags": [],
+  "zh": "直立時，愈往肺的上面，V/Q 和肺泡氧分壓怎麼變？"
+ },
+ {
+  "id": "cp-4-40",
+  "source": "考古（呼吸生理彙整）",
+  "num": 40,
+  "stem": "During lung inflation from functional residual capacity to total lung capacity, pulmonary vascular resistance and airway resistance are and respectively.",
+  "options": [
+   "Increase, increase",
+   "Increase, decrease",
+   "Decrease, decrease",
+   "Decrease, increase"
+  ],
+  "answer": 1,
+  "explain": "血管阻力**上升**（肺泡微血管被拉扁），呼吸道阻力**下降**（管子被拉開）。",
+  "tags": [],
+  "zh": "從 FRC 吸到 TLC，肺血管阻力和呼吸道阻力怎麼變？"
+ },
+ {
+  "id": "cp-4-41",
+  "source": "考古（呼吸生理彙整）",
+  "num": 41,
+  "stem": "Alveolar surfactant acts to increase pulmonary",
+  "options": [
+   "Surface tension",
+   "Compliance",
+   "Airway resistance",
+   "Blood flow",
+   "Both B and D above"
+  ],
+  "answer": 1,
+  "explain": "**順應性**，還有穩定性。",
+  "tags": [],
+  "zh": "表面張力素會增加肺的什麼？"
+ },
+ {
+  "id": "cp-4-51",
+  "source": "考古（呼吸生理彙整）",
+  "num": 51,
+  "stem": "當一位病人因血栓流至肺部小動脈分支，導致下肺泡旁微血管無血液供應，此時所發生的問題稱 為？",
+  "options": [
+   "Anatomical dead space",
+   "Alveolar dead space",
+   "Shunt",
+   "Physiological dead space (A) (C) (B) 52. 平靜呼氣時，會使下列何呼吸肌收縮？ (A) Diaphragm (B) Internal intercostal muscles (C) Abdominal muscles (D) 以上皆非"
+  ],
+  "answer": 1,
+  "explain": "有氣沒血 ＝ **肺泡死腔**。相反的，有血沒氣是 shunt。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-53",
+  "source": "考古（呼吸生理彙整）",
+  "num": 53,
+  "stem": "在自發性呼吸週期中，何時肋膜腔內的壓力最負？",
+  "options": [
+   "呼氣末吸氣前",
+   "吸氣期中點",
+   "吸氣末呼氣前",
+   "呼氣期中點"
+  ],
+  "answer": 2,
+  "explain": "**吸氣末**，胸廓撐到最大。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-54",
+  "source": "考古（呼吸生理彙整）",
+  "num": 54,
+  "stem": "下列對於 Transairway pressure 的敘述，何者最正確？",
+  "options": [
+   "可用來克服呼吸道阻力",
+   "可用來克服肺泡彈性",
+   "Pmo－Palv",
+   "Palv－Pip"
+  ],
+  "answer": 2,
+  "explain": "跨呼吸道壓 ＝ **口腔壓 − 肺泡壓**，推動氣流。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-56",
+  "source": "考古（呼吸生理彙整）",
+  "num": 56,
+  "stem": "下列對於表面張力素的敘述，何者正確？",
+  "options": [
+   "由肺泡第一型細胞所分泌",
+   "是產生表面張力的來源",
+   "會加速肺泡的塌陷",
+   "當早產兒分泌不足時，易產生呼吸窘迫症"
+  ],
+  "answer": 3,
+  "explain": "早產兒不足 → **呼吸窘迫症**。它是第二型細胞分泌，會降低表面張力。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-57",
+  "source": "考古（呼吸生理彙整）",
+  "num": 57,
+  "stem": "就肺體積對呼吸道阻力的影響而言，下列何種肺體積或容量時，呼吸道的阻力最小？",
+  "options": [
+   "RV",
+   "FRC",
+   "TLC",
+   "以上皆一樣"
+  ],
+  "answer": 2,
+  "explain": "**TLC** 時呼吸道被肺組織拉到最開。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-58",
+  "source": "考古（呼吸生理彙整）",
+  "num": 58,
+  "stem": "依照 Fick’s law，當個體肺水腫時，會因下列何種因素減少氣體擴散量？",
+  "options": [
+   "肺泡組織壁增厚",
+   "肺泡表面積減少",
+   "肺泡、微血管兩側氣體壓差減少",
+   "氣體擴散常數改變"
+  ],
+  "answer": 0,
+  "explain": "肺水腫讓膜變**厚**，擴散變慢。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-59",
+  "source": "考古（呼吸生理彙整）",
+  "num": 59,
+  "stem": "當血液通過肺泡、微血管膜時，氣體交換在此進行，下列敘述何者正確？ (1)此交換系統由第二型肺泡細胞與微血管構成 (2)正常休息時運送時間 1.5 秒 (3) 正常休息情況下，血液流經肺泡、微血管膜至 1/3 處時，已完成氣體交換 (4) 正常休息時，傳送系統處於低壓、低阻力狀況 (5) 當病人有肺水腫時，容易因血流過快，無法完成有效的氣體交換，而有喘的感覺",
+  "options": [
+   "(1)(3)(4)(5)",
+   "(2)(3)(4)(5)",
+   "(3)(4)(5)",
+   "(3)(5)"
+  ],
+  "answer": 2,
+  "explain": "血流過微血管約 0.75 秒，走到 **1/3** 就換好了，有很大的餘裕。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-60",
+  "source": "考古（呼吸生理彙整）",
+  "num": 60,
+  "stem": "直立個體的肺由上至下可分為三區：Zone 1、Zone 2、Zone 3；Zone 1 的肺動脈壓（Pa）、肺靜脈 壓（Pv）及肺泡壓（PA）的大小，下列何者正確？",
+  "options": [
+   "Pa＞Pv＞PA",
+   "Pv＞PA＞Pa",
+   "Pa＞PA＞Pv",
+   "PA＞Pa＞Pv"
+  ],
+  "answer": 3,
+  "explain": "Zone 1：**P_A ＞ Pa ＞ Pv**，血管被壓扁，幾乎沒有血流。正常人站著時很少出現。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-61",
+  "source": "考古（呼吸生理彙整）",
+  "num": 61,
+  "stem": "以直立的肺由上而下分為肺尖、肺中與肺底三等分，下列有關各區的換氣與灌流比值（V/Q ratio） 之敘述，何者錯誤？",
+  "options": [
+   "肺尖 V/Q ratio 最高",
+   "肺中 V/Q ratio 最接近 1",
+   "肺底灌流最多",
+   "肺底 V/Q ratio 大於 1"
+  ],
+  "answer": 3,
+  "explain": "肺底 V/Q **小於 1**（約 0.6），肺尖約 3。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-62",
+  "source": "考古（呼吸生理彙整）",
+  "num": 62,
+  "stem": "有關動脈血攜氧能力（Ca-O2）的敘述，下列何者正確？（其中 Hb 為血紅素，Sa-O2 為血氧飽和 度，Pa-O2 為血氧分壓）",
+  "options": [
+   "Ca-O2＝Hb × 1.34 × Sa-O2＋Pa-O2 × 0.03",
+   "Ca-O2＝Hb × 0.03 × Sa-O2＋Pa-O2 × 1.34",
+   "Ca-O2＝Hb × 1.34 × Sa-O2＋Pa-O2 × 0.003",
+   "Ca-O2＝Hb × 0.03 × Pa-O2＋Sa-O2 × 1.34"
+  ],
+  "answer": 2,
+  "explain": "**CaO₂ ＝ 1.34 × Hb × SaO₂ ＋ 0.003 × PaO₂**。後面那項很小。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-63",
+  "source": "考古（呼吸生理彙整）",
+  "num": 63,
+  "stem": "有關血氧解離曲線圖（Oxygen hemoglobin dissociation curve）的敘述，下列何者正確？ (1)此曲線為 S 字形（The curve is S-shaped） (2)此曲線在血氧分壓（PaO2）10～60 mmHg 呈平緩斜率 (3)此曲線在血氧分壓（PaO2）60～100 mmHg 呈急升斜率 (4)當 PaO2 60 mmHg 時 SaO2 約為 90%",
+  "options": [
+   "(1)(4)",
+   "(1)(2)(3)(4)",
+   "(2)(3)",
+   "(1)(2)(4)"
+  ],
+  "answer": 0,
+  "explain": "曲線是 **S 形**：陡的那段在組織放氧，平的那段在肺保險。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-65",
+  "source": "考古（呼吸生理彙整）",
+  "num": 65,
+  "stem": "當血液中二氧化碳增加時，會造成氧氣與血色素親和力下降之敘述，何者最為正確？",
+  "options": [
+   "此為 Bohr effect",
+   "此為 Haldane effect",
+   "易發生於肺循環中",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "CO₂ 多 → 放氧，是 **Bohr effect**。氧多 → 放 CO₂，是 Haldane effect。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-66",
+  "source": "考古（呼吸生理彙整）",
+  "num": 66,
+  "stem": "組織缺氧（Hypoxia）可分為下列幾種原因，其中何者的 PvO2（混合靜脈血氧分壓）會上升？",
+  "options": [
+   "貧血性組織缺氧（Anemic hypoxia）",
+   "低灌流性組織缺氧（Hypoperfusion hypoxia）",
+   "毒性組織缺氧（Histotoxic hypoxia）",
+   "低血氧性組織缺氧（Hypoxemic hypoxia）"
+  ],
+  "answer": 2,
+  "explain": "**組織毒性缺氧**：細胞不用氧，靜脈血還很多氧。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-67",
+  "source": "考古（呼吸生理彙整）",
+  "num": 67,
+  "stem": "在肺由 TLC 呼氣後，並停止於 FRC 時，Pip（Intrapleural pressure）：",
+  "options": [
+   "大於 0",
+   "小於 0",
+   "等於 0",
+   "皆有可能"
+  ],
+  "answer": 1,
+  "explain": "FRC 時胸膜腔壓約 **−5**，一直是負的。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-68",
+  "source": "考古（呼吸生理彙整）",
+  "num": 68,
+  "stem": "在肺由 RV 吸氣後，並停止於 FRC 時，Palv（Alveolar pressure）：",
+  "options": [
+   "大於 0",
+   "小於 0",
+   "等於 0",
+   "皆有可能"
+  ],
+  "answer": 2,
+  "explain": "氣流停了，肺泡壓等於大氣壓，**0**。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-69",
+  "source": "考古（呼吸生理彙整）",
+  "num": 69,
+  "stem": "在肺 RV 變更至 FRC 的過程中，Palv（Alveolar pressure）：",
+  "options": [
+   "大於 0",
+   "小於 0",
+   "等於 0",
+   "皆有可能"
+  ],
+  "answer": 1,
+  "explain": "吸氣中，肺泡壓**小於 0** 氣才會進來。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-70",
+  "source": "考古（呼吸生理彙整）",
+  "num": 70,
+  "stem": "當肺體積由 FRC 變更至 RV 時，肺血管阻力 （During the process of lung volume FRC turning into RV, the lung vascular resistance ）",
+  "options": [
+   "增加",
+   "減少",
+   "不變",
+   "皆有可能"
+  ],
+  "answer": 0,
+  "explain": "FRC 是最低點，往 RV 走，肺泡外血管塌掉，阻力**增加**。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-71",
+  "source": "考古（呼吸生理彙整）",
+  "num": 71,
+  "stem": "當肺體積由 TLC 變更至 RV 時，呼吸道阻力 （During the process of lung volume TLC turning into RV, the airway resistance ）",
+  "options": [
+   "增加",
+   "減少",
+   "不變",
+   "皆有可能"
+  ],
+  "answer": 0,
+  "explain": "肺變小，呼吸道跟著變窄，阻力**增加**。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-72",
+  "source": "考古（呼吸生理彙整）",
+  "num": 72,
+  "stem": "下列有關肺循環敘述何者為真？",
+  "options": [
+   "為供應呼吸道 Conducting zone 的血流",
+   "血壓與體循環接近",
+   "血流量與體循環接近",
+   "前三項中有兩個正確答案"
+  ],
+  "answer": 2,
+  "explain": "左右心串聯，肺循環**血流量和體循環一樣**，但壓力和阻力都低。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-74",
+  "source": "考古（呼吸生理彙整）",
+  "num": 74,
+  "stem": "肺泡缺氧時，此肺泡鄰近的微血管：",
+  "options": [
+   "會收縮，以減少提供血液於此缺氧的肺泡",
+   "會收縮，以提供更多的血液，以滋養此缺氧的肺泡",
+   "會舒張，以減少提供血液於此缺氧的肺泡",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "**收縮**，少給沒氧的地方血。體循環相反，缺氧會擴張。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-75",
+  "source": "考古（呼吸生理彙整）",
+  "num": 75,
+  "stem": "Bohr effect 是指：",
+  "options": [
+   "二氧化碳分壓的上升，會促使血紅素更容易釋放氧氣",
+   "二氧化碳的分壓下降，會促使血紅素更容易釋放二氧化碳",
+   "氧分壓的上升，會促使血紅素更容易釋放二氧化碳",
+   "前三項中有兩個正確答案"
+  ],
+  "answer": 0,
+  "explain": "**CO₂ 上升 → 更容易放氧**。",
+  "tags": [],
+  "zh": "Bohr effect 是指什麼？"
+ },
+ {
+  "id": "cp-4-76",
+  "source": "考古（呼吸生理彙整）",
+  "num": 76,
+  "stem": "一氧化碳中毒是屬於哪一種缺氧？",
+  "options": [
+   "貧血性組織缺氧（Anemic hypoxia）",
+   "低灌流性組織缺氧（Hypoperfusion hypoxia）",
+   "毒性組織缺氧（Histotoxic hypoxia）",
+   "低血氧性組織缺氧（Hypoxemic hypoxia）"
+  ],
+  "answer": 0,
+  "explain": "CO 占住血紅素，等於**貧血性缺氧**。PaO₂ 正常，血氧含量下降。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-80",
+  "source": "考古（呼吸生理彙整）",
+  "num": 80,
+  "stem": "肺水腫時，Blood-gas interface 中那一層最容易增厚？",
+  "options": [
+   "Alveolar type I cell",
+   "Alveolar type II cell",
+   "Interstitium",
+   "Capillary endothelium"
+  ],
+  "answer": 2,
+  "explain": "水積在**間質**。",
+  "tags": []
+ },
+ {
+  "id": "cp-4-82",
+  "source": "考古（呼吸生理彙整）",
+  "num": 82,
+  "stem": "若某人之呼吸頻率為每分鐘 18 次，VT 為 500 ml，無效腔大小為 150 ml，則其肺泡通氣量大小 為多少（ml / min）？",
+  "options": [
+   "500",
+   "2700",
+   "6300",
+   "以上皆非"
+  ],
+  "answer": 2,
+  "explain": "（500 − 150）× 18 ＝ **6,300 mL/min**。",
+  "tags": []
+ },
+ {
+  "id": "cp-5-31",
+  "source": "考古（106 年）",
+  "num": 31,
+  "stem": "A patient has an alveolar PA-O2 of 60mmHg and a systemic arterial Pa-O2 of 56 mmHg. The most likely Explanation of these values is?",
+  "options": [
+   "Hypoventilation",
+   "diffusion limitation",
+   "hypo-perfusion",
+   "anemia"
+  ],
+  "answer": 0,
+  "explain": "肺泡本身就低，兩者差距正常 → **通氣不足**。",
+  "tags": [],
+  "zh": "肺泡氧分壓 60、動脈 56，最可能的原因是？"
+ },
+ {
+  "id": "cp-7-34",
+  "source": "考古（110 年期中）",
+  "num": 34,
+  "stem": "Compared with systemic artery which one in the pulmonary artery is higher",
+  "options": [
+   "PO2",
+   "Blood pressure",
+   "Bicarbonate ion concentration",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "肺動脈是缺氧血，**HCO₃⁻** 和 CO₂ 較高。",
+  "tags": [],
+  "zh": "和體動脈相比，肺動脈的什麼比較高？"
+ },
+ {
+  "id": "cp-7-43",
+  "source": "考古（110 年期中）",
+  "num": 43,
+  "stem": "When standing upright, which of the location is air ventilation the highest and circulatory perfusion the highest?",
+  "options": [
+   "Apex apex",
+   "Apex base",
+   "Base apex",
+   "Base base"
+  ],
+  "answer": 3,
+  "explain": "**都在肺底**。只是灌流差得更多，所以肺底 V/Q 反而低。",
+  "tags": [],
+  "zh": "直立時，通氣和灌流各在哪裡最高？"
+ },
+ {
+  "id": "cp-8-34",
+  "source": "考古（111 年期中）",
+  "num": 34,
+  "stem": "Which of the following might be expected to lead to pulmonary edema?",
+  "options": [
+   "Increase pulmonary arterial pressure",
+   "Decrease in pulmonary arterial pressure",
+   "Increase in partial pressure of oxygen in alveolar",
+   "Two of the above"
+  ],
+  "answer": 0,
+  "explain": "**肺血管壓力上升**，水被推出去。最常見是左心衰竭。",
+  "tags": [],
+  "zh": "何者可能造成肺水腫？"
+ },
+ {
+  "id": "cp-8-47",
+  "source": "考古（111 年期中）",
+  "num": 47,
+  "stem": "In lung fibrosis, which of the following “value of parameter(s)” would bed below normal (less positive or more negative than normal)?",
+  "options": [
+   "Lung compliance",
+   "Airway diameter",
+   "Intrapleural pressure",
+   "Two of the above"
+  ],
+  "answer": 0,
+  "explain": "**肺順應性**，變硬。",
+  "tags": [],
+  "zh": "肺纖維化時，哪個數值低於正常？"
+ },
+ {
+  "id": "cp-8-48",
+  "source": "考古（111 年期中）",
+  "num": 48,
+  "stem": "A patient has an alveolar PA-O2 of 104 mmHg, a systemic arterial Pa-O2 if 101 mmHg and Ca-O2 of 15 ml/dl blood. The most likely explanation for these values is",
+  "options": [
+   "Hypoxic hypoxia",
+   "Diffusion impairment",
+   "Anemic hypoxia",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "分壓正常、含量低 → 血紅素不夠，**貧血性缺氧**。",
+  "tags": [],
+  "zh": "肺泡和動脈氧分壓都正常，但血氧含量只有 15，最可能是？"
+ },
+ {
+  "id": "cp-8-49",
+  "source": "考古（111 年期中）",
+  "num": 49,
+  "stem": "During lung ventilation from functional residual capacity to residual volume, pulmonary vascular resistance and airway resistance are and , respectively.",
+  "options": [
+   "Increase, increase",
+   "Increase, decrease",
+   "Decrease, decrease",
+   "Decrease, increase"
+  ],
+  "answer": 0,
+  "explain": "**都增加**。",
+  "tags": [],
+  "zh": "從 FRC 吐到 RV，肺血管阻力和呼吸道阻力怎麼變？"
+ }
+]

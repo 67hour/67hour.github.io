@@ -1,0 +1,364 @@
+[
+ {
+  "id": "cp-6-9",
+  "source": "考古（109 年期中）",
+  "num": 9,
+  "stem": "The wall of the left atrium is smooth because?",
+  "options": [
+   "incorporation of primordial pulmonary artery",
+   "incorporation of primordial pulmonary vein",
+   "incorporation of right sinual born",
+   "incorporation of left sinual born"
+  ],
+  "answer": 1,
+  "explain": "長大時把**原始肺靜脈**吸進來。右心房的光滑部是右靜脈竇角。",
+  "tags": [],
+  "zh": "左心房壁為什麼光滑？"
+ },
+ {
+  "id": "cp-7-9",
+  "source": "考古（110 年期中）",
+  "num": 9,
+  "stem": "Which of the following structures is not involved in the transitional circulation?",
+  "options": [
+   "Ductus arteriosus",
+   "Sinus venosus",
+   "Oval foramen",
+   "Ductus venosus"
+  ],
+  "answer": 1,
+  "explain": "**靜脈竇**早就併進右心房了。轉換的是卵圓孔、動脈導管、靜脈導管和臍血管。",
+  "tags": [],
+  "zh": "何者不參與出生前後的循環轉換？"
+ },
+ {
+  "id": "cp-7-10",
+  "source": "考古（110 年期中）",
+  "num": 10,
+  "stem": "Which of the following forms the valve of foramen ovale?",
+  "options": [
+   "Upper part of septum secundum",
+   "Lower part of septum secundum",
+   "Upper part of septum primum",
+   "Lower part of septum primum"
+  ],
+  "answer": 3,
+  "explain": "**第一中膈（septum primum）的下部**，在左心房那側，出生後被壓上去。",
+  "tags": [],
+  "zh": "卵圓孔的瓣膜由什麼形成？"
+ },
+ {
+  "id": "cp-7-12",
+  "source": "考古（110 年期中）",
+  "num": 12,
+  "stem": "Original heart is derived from?",
+  "options": [
+   "Intermediate mesoderm",
+   "Splanchnic mesoderm",
+   "Somatic mesoderm",
+   "Septum transversum"
+  ],
+  "answer": 1,
+  "explain": "**臟壁中胚層**，在胚胎最前端的生心區。",
+  "tags": [],
+  "zh": "心臟來自哪裡？"
+ },
+ {
+  "id": "cp-7-13",
+  "source": "考古（110 年期中）",
+  "num": 13,
+  "stem": "Which of the following associations is correct?(Prenatal & Newborn)",
+  "options": [
+   "Umbilical vein and ligamentum venosum(liver)",
+   "Ductus venosus and round ligament of liver",
+   "Ductus venosus and ligamentum venosum(liver)",
+   "Round ligament and umbilical vein"
+  ],
+  "answer": 3,
+  "explain": "**臍靜脈 → 肝圓韌帶**。",
+  "tags": [],
+  "zh": "出生前後的配對，何者正確？"
+ },
+ {
+  "id": "cp-12-4",
+  "source": "考古（心血管胚胎）",
+  "num": 4,
+  "stem": "Ductus arteriosus (DA) is formed from ____?",
+  "options": [
+   "distal part of 6th pair of aortic arches",
+   "proximal part of 6th pair of aortic arches",
+   "distal part of 4th pair of aortic arches",
+   "proximal part of 3rd pair of aortic arches"
+  ],
+  "answer": 0,
+  "explain": "**左第 6 弓的遠端**。",
+  "tags": [],
+  "zh": "動脈導管由什麼形成？"
+ },
+ {
+  "id": "cp-12-5",
+  "source": "考古（心血管胚胎）",
+  "num": 5,
+  "stem": "Ductus venosus is a shunt to allow blood ____.",
+  "options": [
+   "away from liver to inferior vena cava",
+   "from right atrium to left atrium",
+   "from pulmonary trunk to aortic arch",
+   "from placenta to umbilical vein"
+  ],
+  "answer": 0,
+  "explain": "**繞過肝臟，直接進下腔靜脈**。",
+  "tags": [],
+  "zh": "靜脈導管把血帶去哪裡？"
+ },
+ {
+  "id": "cp-12-8",
+  "source": "考古（心血管胚胎）",
+  "num": 8,
+  "stem": "右心房光滑的後壁是來自於以下何者?",
+  "options": [
+   "right sinus horn",
+   "left sinus horn",
+   "superior vena cava",
+   "inferior vena cava"
+  ],
+  "answer": 0,
+  "explain": "**右靜脈竇角**。左角變成冠狀竇。",
+  "tags": []
+ },
+ {
+  "id": "cp-12-10",
+  "source": "考古（心血管胚胎）",
+  "num": 10,
+  "stem": "接受 umbilical veins、vitelline veins、common cardinal veins 的匯流是?",
+  "options": [
+   "truncus arteriosus",
+   "conus arteriosus",
+   "conus cordis",
+   "sinus venosus"
+  ],
+  "answer": 3,
+  "explain": "**靜脈竇**，三對靜脈都先到這裡。",
+  "tags": []
+ },
+ {
+  "id": "cp-12-11",
+  "source": "考古（心血管胚胎）",
+  "num": 11,
+  "stem": "心房中膈的形成，下列何者會先出現?",
+  "options": [
+   "septum primum",
+   "septum secundum",
+   "foramen primum",
+   "foramen secundum"
+  ],
+  "answer": 0,
+  "explain": "**第一中膈**先長。",
+  "tags": []
+ },
+ {
+  "id": "cp-12-13",
+  "source": "考古（心血管胚胎）",
+  "num": 13,
+  "stem": "Primitive atrium and sinus venous reposition superiorly and posteriorly due to ____.",
+  "options": [
+   "bulbus cordis pulled anteriorly on the left",
+   "ventricle move to the right",
+   "bulbus cordis and ventricle grow faster",
+   "sinus venosus received umbilical vein"
+  ],
+  "answer": 2,
+  "explain": "**心球和心室長得比較快**，心管只好彎折。",
+  "tags": [],
+  "zh": "原始心房和靜脈竇為什麼會移到後上方？"
+ },
+ {
+  "id": "cp-12-14",
+  "source": "考古（心血管胚胎）",
+  "num": 14,
+  "stem": "(a) to (f): (a) septum primum (b) septum secundum (c) foramen primum (d) foramen secundum (e) oval foramen (f) fossa ovalis. Arrange the development order from earlier event to later.",
+  "options": [
+   "(a)(b)(c)(d)(e)(f)",
+   "(a)(c)(d)(b)(e)(f)",
+   "(b)(d)(a)(c)(e)(f)",
+   "(a)(c)(b)(d)(e)(f)"
+  ],
+  "answer": 1,
+  "explain": "第一中膈 → 第一孔 → **第二孔** → 第二中膈 → 卵圓孔 → 卵圓窩。",
+  "tags": [],
+  "zh": "心房中膈形成的順序是？"
+ },
+ {
+  "id": "cp-12-15",
+  "source": "考古（心血管胚胎）",
+  "num": 15,
+  "stem": "Which of the following forms maxillary arteries?",
+  "options": [
+   "Derivatives of 1st pair of aortic arches",
+   "Derivatives of 2nd pair of aortic arches",
+   "Derivatives of 3rd pair of aortic arches",
+   "Derivatives of 4th pair of aortic arches"
+  ],
+  "answer": 0,
+  "explain": "**第 1 弓**。",
+  "tags": [],
+  "zh": "上頷動脈由第幾弓來？"
+ },
+ {
+  "id": "cp-12-16",
+  "source": "考古（心血管胚胎）",
+  "num": 16,
+  "stem": "Azygos system derives from",
+  "options": [
+   "Posterior cardinal vein",
+   "Supracardinal vein",
+   "Subcardinal vein",
+   "All of the above"
+  ],
+  "answer": 1,
+  "explain": "**上主靜脈 supracardinal**。",
+  "tags": [],
+  "zh": "奇靜脈系統來自？"
+ },
+ {
+  "id": "cp-12-20",
+  "source": "考古（心血管胚胎）",
+  "num": 20,
+  "stem": "Which of the following pairing is wrong?",
+  "options": [
+   "Sinus venosus : Smooth posterior wall of left atrium",
+   "Primitive atrium : Anterior muscular portion of left and right atria",
+   "Primitive ventricle : Most left ventricle",
+   "Truncus arteriosus : Pulmonary trunk and aorta"
+  ],
+  "answer": 0,
+  "explain": "靜脈竇變成**右**心房的光滑後壁。",
+  "tags": [],
+  "zh": "何者配對錯誤？"
+ },
+ {
+  "id": "cp-12-21",
+  "source": "考古（心血管胚胎）",
+  "num": 21,
+  "stem": "Proximal parts of derivatives of 3rd pair of aortic arch artery are?",
+  "options": [
+   "Maxillary arteries",
+   "Common carotid arteries",
+   "Subclavian arteries",
+   "Ductus arteriosus"
+  ],
+  "answer": 1,
+  "explain": "**總頸動脈**，遠端是頸內動脈。",
+  "tags": [],
+  "zh": "第 3 弓近端變成什麼？"
+ },
+ {
+  "id": "cp-12-25",
+  "source": "考古（心血管胚胎）",
+  "num": 25,
+  "stem": "Which of the following does not involve in the formation of inferior vena cava?",
+  "options": [
+   "Subcardinal vein",
+   "Subcardinal and supracardinal veins anastomosis",
+   "Supracardinal vein",
+   "Anterior cardinal vein"
+  ],
+  "answer": 3,
+  "explain": "**前主靜脈**變上腔靜脈。",
+  "tags": [],
+  "zh": "何者不參與下腔靜脈形成？"
+ },
+ {
+  "id": "cp-12-26",
+  "source": "考古（心血管胚胎）",
+  "num": 26,
+  "stem": "About fetal circulation, which of the following is wrong?",
+  "options": [
+   "When blood approaching the liver, most blood is shunted away from liver by the ductus venosus.",
+   "When blood enters right atrium, most blood enters to the left atrium through oval foramen.",
+   "Small amount of blood enters into pulmonary trunk, then all into lung.",
+   "Finally, blood enters into placenta via umbilical artery."
+  ],
+  "answer": 2,
+  "explain": "肺沒打開，進肺動脈幹的血大多**經動脈導管去降主動脈**。",
+  "tags": [],
+  "zh": "關於胎兒循環，何者錯誤？"
+ },
+ {
+  "id": "cp-20-16",
+  "source": "考古（心臟動力學四）",
+  "num": 16,
+  "stem": "Floor of oval fossa is formed from ____.",
+  "options": [
+   "septum primum",
+   "septum secundum",
+   "foramen primum",
+   "foramen secundum"
+  ],
+  "answer": 0,
+  "explain": "**第一中膈**。邊緣是第二中膈。",
+  "tags": [],
+  "zh": "卵圓窩的底由什麼形成？"
+ },
+ {
+  "id": "cp-20-18",
+  "source": "考古（心臟動力學四）",
+  "num": 18,
+  "stem": "Subcardinal vein did not form later ____.",
+  "options": [
+   "stem of renal vein",
+   "segment of inferior vena cava",
+   "azygos vein",
+   "suprarenal vein"
+  ],
+  "answer": 2,
+  "explain": "**奇靜脈**來自上主靜脈。下主靜脈做腎、性腺、腎上腺靜脈。",
+  "tags": [],
+  "zh": "下主靜脈（subcardinal）不會變成什麼？"
+ },
+ {
+  "id": "cp-12-12",
+  "source": "考古（心血管胚胎）",
+  "num": 12,
+  "stem": "人類沒有發育的血管為?",
+  "options": [
+   "aortic vessels 3",
+   "aortic vessels 4",
+   "aortic vessels 5",
+   "aortic vessels 6"
+  ],
+  "answer": 2,
+  "explain": "**第 5 對**，人類沒有或很快消失。",
+  "tags": []
+ },
+ {
+  "id": "h-ce1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "法洛氏四合症（tetralogy of Fallot）的四個異常，都來自哪一件事做錯？",
+  "options": [
+   "房中膈沒有長好",
+   "主肺動脈中膈往前偏",
+   "靜脈竇沒有併入",
+   "第 6 弓退化太早"
+  ],
+  "answer": 1,
+  "explain": "**主肺動脈中膈往前偏** → 肺動脈口變窄、室中膈缺損、主動脈騎跨，右心室再因為費力而變厚。",
+  "tags": []
+ },
+ {
+  "id": "h-ce2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "主肺動脈中膈如果沒有旋轉，會造成什麼？",
+  "options": [
+   "開放性動脈導管",
+   "大血管轉位",
+   "心房中膈缺損",
+   "主動脈狹窄"
+  ],
+  "answer": 1,
+  "explain": "沒有螺旋，主動脈就接在右心室、肺動脈接在左心室，兩個循環分開跑，就是**大血管轉位**。",
+  "tags": []
+ }
+]

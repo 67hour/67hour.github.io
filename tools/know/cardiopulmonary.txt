@@ -1,0 +1,247 @@
+#### 瓣膜開關與容積 | cardiac-cycle | cp-15-3,cp-15-4,cp-17-13,cp-15-7,cp-18-16,cp-18-18 | volum|isovol|iso-vol|LVV|valve open|S1|heart sound | 考過多次
+|期|兩扇門|容積|
+|等容收縮|都關|最大，不變|
+|射血|主動脈瓣開|變小|
+|等容舒張|都關|最小，不變|
+|充盈|二尖瓣開|變大|
+1 S1 是二尖瓣關，S2 是主動脈瓣關。主動脈壓最低在主動脈瓣快打開前。
+x 等容期容積不變，但壓力變最多。
+m 關關開，開開關。
+#### 心房壓力波 | cardiac-cycle | cp-15-5,cp-15-6 | wave|descen | 考過多次
+|波|原因|
+|a|心房收縮|
+|c|等容收縮，二尖瓣被推回|
+|x 下降|射血|
+|v|靜脈血回流|
+|y 下降|二尖瓣打開|
+1 只有 a 是主動的。
+x 心房顫動沒有 a 波，不是沒有 v 波。
+m a 房縮，c 室擠，v 回流。
+#### 雜音在哪一期 | cardiac-cycle | cp-15-1,cp-15-25,cp-13-4,cp-17-1,cp-17-11 | murmur|stenosis|regurg|pathological heart sound|third heart|fourth heart|S3 | 考過多次
+|病|時間|
+|主動脈瓣狹窄|S1–S2，收縮期|
+|二尖瓣逆流|S1 之後，收縮期|
+|二尖瓣狹窄|S2–S1，舒張期|
+|S3|快速充盈|
+|S4|心房收縮|
+1 先問這時候門該開還是該關。
+x 二尖瓣狹窄是舒張期，因為二尖瓣舒張才開。
+m 該開不開是狹窄，該關不關是逆流。
+#### 前負荷、後負荷 | cardiac-cycle | cp-13-6,cp-15-12,cp-17-2,cp-17-10,cp-13-5,cp-15-14 | preload|afterload|cardiac output|EDV | 考過多次
+|名稱|是什麼|
+|前負荷|靜脈回流、EDV|
+|後負荷|總周邊阻力、主動脈壓|
+|CO|HR × SV；耗氧量 ÷ 動靜脈氧差|
+1 靜脈收縮增加前負荷，小動脈收縮增加後負荷。
+x 後負荷上升，心搏量下降。
+m 前是裝，後是擋。
+#### 哪段血管做什麼 | cardiac-cycle | cp-13-8,cp-15-16,cp-17-16,cp-17-17,cp-17-18 | segments|arteriole|capillar|reservoir | 考過多次
+|血管|角色|
+|主動脈|彈性、流速最快|
+|小動脈|阻力最大|
+|微血管|交換、流速最慢|
+|靜脈|倉庫|
+1 流速看總截面積：微血管總面積最大，所以最慢。
+x 阻力最大是小動脈，不是微血管。
+m 存、擋、換、裝。
+#### RAAS 與體液 | cardiac-cycle | cp-15-23,cp-19-5,cp-15-21,cp-19-9,cp-13-9 | angiotensin|renin|ANP|edema|oncotic|RAAS | 考過多次
+|步驟|地點|
+|renin 切 angiotensinogen|腎|
+|ACE 變成 angiotensin II|肺|
+|aldosterone|腎上腺皮質|
+1 Angiotensin II 收縮血管又留水；ANP 剛好相反。營養不良水腫是膠體滲透壓低。
+x Angiotensin II 增加血量，不是減少。
+m R 腎、A 肺、A 腎上腺。
+#### 心臟內部構造 | heart-anat | cp-9-1,cp-14-7,cp-20-3,cp-6-13,cp-20-4,cp-10-4 | atrium|ventricle|papillary|trabecula|crista | 考過多次
+|構造|在哪|
+|卵圓窩、梳狀肌、界嵴|右心房|
+|隔緣肉柱|右心室|
+|終溝|右心房外面|
+1 乳頭肌跟心室一起收縮，只是拉住瓣膜。
+x 界嵴在裡面，終溝在外面。
+m 裡嵴外溝。
+#### 心臟骨架與冠狀靜脈 | heart-anat | cp-6-12,cp-20-5,cp-10-19 | skeleton|coronary sinus|return blood | 考過多次
+1 骨架：撐開口、給附著、絕緣。冠狀竇收大中小心靜脈。
+|靜脈|去哪|
+|心大、中、小靜脈|冠狀竇|
+|心前靜脈|直接右心房|
+x 骨架不傳電，傳電的是特化心肌。
+m 心前走捷徑。
+#### 血管的好朋友和地標 | arteries | cp-9-7,cp-10-7,cp-10-22,cp-9-8,cp-9-12,cp-10-9,cp-11-21 | radial nerve|axillary|quadrangular|snuffbox|deltopectoral|piriformis|popliteal | 考過多次
+|血管|地標|
+|肱深|橈神經溝|
+|旋肱後|四邊孔，腋神經|
+|橈動脈|鼻煙壺|
+|頭靜脈|三角胸肌三角|
+|臀上|腰薦幹和 S1 之間|
+|臀下|S2–S3 之間|
+|膕動脈|內收大肌裂孔|
+1 地標固定，題目只換問法。
+x 臀上在梨狀肌上方，臀下、陰部內在下方。
+m 上一下二三。
+#### 頸內與頸外 | arteries | cp-11-4,cp-9-4,cp-6-14,cp-10-20,cp-9-15,cp-10-10 | carotid|maxillary|cranial cavity|ophthalmic | 考過多次
+|動脈|重點|
+|頸內|頸部不分枝、海綿竇、眼動脈|
+|上頷|中腦膜動脈、蝶顎動脈|
+1 頸外也有分枝進顱腔：中腦膜動脈。
+x 眶上動脈來自眼動脈（頸內），眶下動脈來自上頷（頸外）。
+m 內不分，外多枝。
+#### 奇靜脈與門靜脈 | arteries | cp-10-27,cp-6-19,cp-11-1,cp-9-11,cp-20-14,cp-9-18 | azygos|portal|vein|vena cava | 考過多次
+|靜脈|去哪|
+|右第 1 肋間|右頭臂|
+|左上肋間|左頭臂|
+|右 2–4|經右上肋間進奇靜脈|
+|腸子|門靜脈 → 肝 → 肝靜脈|
+1 門靜脈養分最多，氧少。
+x 不是所有右後肋間靜脈都進奇靜脈。
+m 右一左上不搭奇。
+#### 胰臟和胃的血 | arteries | cp-9-10,cp-6-16,cp-11-7,cp-9-17 | stomach|pancreas|mesenteric|splenic | 考過多次
+|器官|來源|
+|胃|只有腹腔幹|
+|胰|脾、胃十二指腸、上腸繫膜|
+|左結腸|下腸繫膜|
+1 胰臟在前腸和中腸交界，兩邊都給。
+x 肝固有動脈給胃（右胃），不給胰。
+m 胃一家，胰兩家。
+#### 血管組織 | cv-histo | cp-5-28,cp-22-1,cp-10-17,cp-5-29,cp-14-4,cp-14-2 | elastic membrane|capillar|sinusoid|Weibel|彈性 | 考過多次
+|構造|地點|
+|內彈性膜明顯|肌肉型動脈|
+|連續微血管|肌、肺、腦|
+|有孔|內分泌、腸、腎|
+|竇狀|肝、脾、骨髓|
+1 換得愈多，洞愈大。
+x 腎是有孔型，不是竇狀。
+m 肝脾骨髓開大洞。
+#### 心房隔間 | cv-embryo | cp-12-14,cp-7-10,cp-20-16,cp-12-11 | septum|foramen|oval|fossa | 考過多次
+1 第一中膈 → 第一孔 → 第二孔 → 第二中膈 → 卵圓孔 → 卵圓窩。
+|構造|來自|
+|卵圓窩的底、門板|第一中膈|
+|卵圓窩邊緣|第二中膈|
+x 門板是第一中膈的下部，不是第二中膈。
+m 先開二孔，才關一孔。
+#### 胎兒循環與變身 | cv-embryo | cp-12-5,cp-12-4,cp-7-13,cp-12-26,cp-12-8,cp-12-16,cp-6-9 | ductus|umbilical|fetal|shunt|sinus|derives|smooth | 考過多次
+|以前|以後|
+|臍靜脈|肝圓韌帶|
+|靜脈導管|靜脈韌帶|
+|動脈導管（左 6 遠端）|動脈韌帶|
+|右靜脈竇角|右心房光滑部|
+|肺靜脈|左心房光滑部|
+|上主靜脈|奇靜脈|
+1 三條捷徑：繞肝一條，繞肺兩條。
+x 臍靜脈帶充氧血，臍動脈帶缺氧血。
+m 圓韌帶是臍靜脈。
+#### 顆粒與血球發育 | blood | cp-7-2,cp-5-23,cp-10-15,cp-7-7,cp-13-2,cp-8-22 | granul|myelocyte|Eosinophil|Basophil|nucleus | 考過多次
+|階段或細胞|重點|
+|promyelocyte|初級顆粒|
+|myelocyte|特異顆粒，分三種|
+|正染性|丟核|
+|嗜酸性|MBP、arylsulfatase|
+|嗜鹼性|heparin、histamine|
+1 嗜酸性球收尾過敏，嗜鹼性球開始過敏。
+x MBP 不在嗜鹼性球，名字的 basic 是「鹼性蛋白」。
+m Pro 初級，My 分家。
+#### T 在哪、B 在哪 | lymphatic | cp-1-13,cp-1-17,cp-1-24,cp-1-21,cp-1-8 | T cell|T lymph|PALS|paracortex|deep cortex|lymph node|white pulp | 考過多次
+|位置|細胞|
+|淋巴結副皮質|T，HEV|
+|淋巴結濾泡|B|
+|PALS|T|
+|脾臟小結|B|
+1 淋巴球九成從血經 HEV 進淋巴結。
+x 血竇在紅髓。
+m 圓的都是 B。
+#### 微淋巴管與胚胎來源 | lymphatic | cp-1-1,cp-1-5,cp-1-15,cp-1-9,cp-1-4,cp-1-11 | lymphatic capillar|formed from|pouch|Hassall|thymus | 考過多次
+|器官|來源|
+|胸腺|第 3 咽囊|
+|顎扁桃|第 2 咽囊＋中胚層|
+|脾臟|中胚層（胃繫膜）|
+1 微淋巴管是盲端。沒有的地方：軟骨、牙齒、硬骨、骨髓、CNS。
+x 有微血管不代表有淋巴管。Hassall 是第 VI 型上皮網狀細胞。
+m 三胸二扁脾中胚。
+#### 管壁上少了什麼 | resp-histo | cp-0-4,cp-0-9,cp-0-14,cp-0-33,cp-8-15 | bronchiol|conducting|respiratory portion|alveolar duct | 考過多次
+|段|重點|
+|細支氣管|沒有軟骨、腺體|
+|終末細支氣管|傳導部最後|
+|呼吸性細支氣管|呼吸部開始|
+|肺泡管|最後的平滑肌|
+1 前面清垃圾，後面換氣。
+x 呼吸性細支氣管才算呼吸部。
+m 終末是終點，呼吸是起點。
+#### 呼吸道的特別細胞 | resp-histo | cp-0-1,cp-0-2,cp-0-18,cp-0-7,cp-0-46,cp-0-47,cp-7-25,cp-6-51 | cell|surfactant|olfactory|trigeminal|epithelium | 考過多次
+|細胞|認法|
+|刷狀|三叉神經|
+|小顆粒|serotonin，像腸內分泌|
+|第一型|薄、不分裂|
+|第二型|表面張力素、會分裂|
+1 嗅上皮和一般呼吸上皮最大的差別是沒有杯狀細胞。
+x 第二型是第一型的前驅，不是反過來。
+m 刷三、顆腸、二張力。
+#### 喉和氣管 | resp-anat | cp-0-12,cp-0-20,cp-8-10,cp-5-7,cp-0-41,cp-0-42 | larynx|vocal|cartilage|trachea|bronchus|vestib | 考過多次
+1 杓狀軟骨動聲帶。後環杓肌是唯一打開的。氣管在胸骨角分岔。
+|狀況|哪個關|
+|用力憋氣|前庭襞|
+|說話|真聲帶|
+x 會厭是彈性軟骨，但不是唯一。
+m 右支粗短直。
+#### 左右肺的壓痕 | resp-anat | cp-0-6,cp-0-23,cp-0-3,cp-8-17 | right lung|left lung|root of|segment|depression | 考過多次
+|肺|壓痕|
+|右|上下腔、奇靜脈、食道|
+|左|主動脈弓、降主動脈、心臟|
+1 三級支氣管管一個肺節，靜脈走節與節之間。
+x 肺根裡沒有氣管和肺動脈幹。
+m 主左奇右。
+#### 重力與 V/Q | resp-physio | cp-4-37,cp-4-61,cp-3-26,cp-3-18,cp-4-60,cp-4-34,cp-7-43,cp-4-3 | upright|zone|region|V/Q|ventilation-perfusion|上部|肺底 | 考過多次
+| |肺尖|肺底|
+|肺泡|大、硬|小、軟|
+|通氣、灌流|少|多|
+|V/Q|約 3|約 0.6|
+|氧分壓|高|低|
+1 Zone 1：P_A 最大；zone 2：Pa ＞ P_A ＞ Pv；zone 3：Pa ＞ Pv ＞ P_A。
+x 肺底通氣也最多，只是灌流更多，所以比值低。太空沒有差別。
+m 尖高比，底高量。
+#### 肺容積改變時的阻力 | resp-physio | cp-4-9,cp-4-40,cp-4-70,cp-4-71,cp-8-49,cp-4-57 | resistance|阻力|total lung capacity | 考過多次
+|方向|肺血管|呼吸道|
+|FRC → TLC|上升|下降|
+|FRC → RV|上升|上升|
+1 肺血管是 U 型，FRC 最低；呼吸道是肺愈大愈低。
+x 吸氣時肺泡外的血管阻力其實下降，上升的是肺泡微血管。
+m 血管 U，氣管斜。
+#### 壓力與順應性 | resp-physio | cp-4-53,cp-4-67,cp-4-68,cp-4-41,cp-4-29,cp-3-12,cp-4-1 | intrapleural|alveolar pressure|surfactant|compliance|胸膜|肋膜|recoil | 考過多次
+|時間|肺泡壓|胸膜腔壓|
+|吐氣末|0|約 −5|
+|吸氣中|負|變更負|
+|吸氣末|0|最負|
+1 表面張力素降低表面張力，增加順應性。
+x 平靜吐氣沒有肌肉收縮。
+m 怨偶永遠負。
+#### 缺氧四型 | resp-physio | cp-5-31,cp-8-48,cp-2-3,cp-4-76,cp-4-5,cp-4-66 | hypoxi|hypoxia|缺氧|anemi|甄嬛 | 考過多次
+|型|PaO₂|血氧含量|靜脈氧|
+|低氧性|低|低|低|
+|貧血性、CO|正常|低|低|
+|低灌流|正常|正常|低|
+|毒性（氰化物）|正常|正常|高|
+1 肺泡和動脈都低、差距小，就是通氣不足。
+x CO 中毒的 PaO₂ 是正常的。
+m 車不夠、路太慢、客不下車。
+#### Bohr 和 Haldane | resp-physio | cp-4-13,cp-4-65,cp-4-75,cp-3-4,cp-3-20,cp-4-18,cp-3-19 | affinity|dissociation|Haldane|Bohr|解離|carbon dioxide | 考過多次
+|效應|內容|地點|
+|Bohr|CO₂、H⁺ 多 → 放氧|組織|
+|Haldane|氧多 → 放 CO₂|肺|
+1 右移：CO₂、H⁺、溫度、2,3-BPG 上升。CO₂ 主要以 HCO₃⁻ 運送。
+x 右移是親和力下降，不是上升。
+m Bohr 放氧，Haldane 放碳。
+#### 誰偵測什麼 | resp-control | cp-3-17,cp-3-36,cp-3-5,cp-4-11,cp-4-64,cp-3-30,cp-4-86 | chemorecept|受器|carotid bod|detect | 考過多次
+|受器|低氧|CO₂|神經|
+|頸動脈體|會|會|IX|
+|主動脈體|會|會|X|
+|延腦中樞|不會|會|—|
+1 中樞其實偵測腦脊髓液的 H⁺。
+x 橋腦沒有化學受器。
+m 缺氧只有周邊知道。
+#### 肺量計的極限 | resp-control | cp-4-21,cp-4-49,cp-4-14,cp-4-50,cp-4-33 | spiromet|helium|plethysm|肺量計|氦 | 考過多次
+|方法|能測|
+|肺量計|V_T、VC|
+|氦稀釋|FRC，只算通的氣|
+|體箱計|FRC，全部的氣|
+1 凡是含 RV 的量，肺量計都量不到。體箱計用波以耳定律。
+x 有氣泡時氦稀釋會低估。
+m 吐不出來就量不到。
