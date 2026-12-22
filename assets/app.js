@@ -327,7 +327,7 @@ const sets=(s,qs)=>{const l=(s.sets||[]).map(t=>[t,qs.filter(SETS[t.key]||(()=>0
   return el("section",{},el("h2",{},"考前先做這幾組"),el("div",{class:"scs"},l.map(([t,q])=>{const d=q.filter(x=>S.q[x.key]).length,g=q.filter(x=>S.q[x.key]?.l).length;return el("a",{class:"sc",href:`#/set/${s.id}/${t.key}`},el("small",{},t.title),el("b",{},`${q.length} 題`),el("span",{},t.note),el("span",{},d?`做過 ${d} 題，最近答對 ${g} 題`:"還沒做過"))})))};
 const tools=(s,has)=>el("div",{class:"tabs"},el("a",{class:"btn",href:"#/practice/"+s.id},"篩選練習"),el("a",{class:"btn",href:"#/analysis/"+s.id},"考題分析"),has?el("a",{class:"btn",href:"#/sheet/"+s.id},"速記表"):null,el("a",{class:"btn",href:"#/roots"},"字根表"),el("a",{class:"btn",href:"#/exam/"+s.id},"模擬考"));
 /* 有圖解課的科目，在最前面放兩個入口 */
-const guides=s=>s.guide&&partOf(s)!=="期中"?el("section",{},el("h2",{},"從頭讀懂"),el("div",{class:"scs"},el("a",{class:"sc",href:"#/guide/"+s.id},el("small",{},"圖解課"),el("b",{},"12 課連貫讀"),el("span",{},"一步一步亮起來的圖，最後考自己講一次")),el("a",{class:"sc",href:"#/aim/"+s.id},el("small",{},"出題整理"),el("b",{},"期末怎麼考"),el("span",{},"配分、39 張考點卡、容易記反的地方")))):null;
+const guides=s=>s.guide&&partOf(s)!=="期中"?el("section",{},el("h2",{},"從頭讀懂"),el("div",{class:"scs"},el("a",{class:"sc",href:"#/guide/"+s.id},el("small",{},"圖解課"),el("b",{},"12 課連貫讀"),el("span",{},"一步一步亮起來的圖，最後考自己講一次")),el("a",{class:"sc",href:"#/aim/"+s.id},el("small",{},"出題整理"),el("b",{},"期末怎麼考"),el("span",{},"各單元配分和 39 張考點卡")))):null;
 const SORT={order:"課程順序",count:"題目數",weak:"待加強"};
 const sorter=()=>el("div",{class:"tabs terms",role:"group","aria-label":"章節排序"},Object.entries(SORT).map(([k,t])=>el("button",{"aria-pressed":String(S.sort===k),onclick(){S.sort=k;save();route()}},t)));
 
@@ -627,7 +627,7 @@ const V={
     const head=[el("p",{class:"mut"},el("a",{href:"#/"+s.id},s.title)),el("h1",{},c.title)];
     if(!c.ready)return [...head,el("p",{},"這一章還沒有教材。拿到講義後，做成教材包從「教材」頁匯入，這裡就會出現內容。"),el("a",{class:"btn",href:"#/data"},"前往教材頁")];
     if(c.nat||c.notes===false){location.replace("#/practice/"+k);return head}
-    const g=await Guide.load(s),kn=g?g.know.filter(x=>x.ch.includes(cid)):[],fx=g?g.fix.filter(x=>x.ch===cid):[],les=g?g.lessons.map((l,i)=>[l,i]).filter(([l])=>l.ch.includes(cid)):[],aim=["aim",`考點 ${kn.length+fx.length}`,kn.length+fx.length];
+    const g=await Guide.load(s),kn=g?g.know.filter(x=>x.ch.includes(cid)):[],les=g?g.lessons.map((l,i)=>[l,i]).filter(([l])=>l.ch.includes(cid)):[],aim=["aim",`考點 ${kn.length}`,kn.length];
     const past=d.qs.filter(isPast),qs=calm||!past.length?d.qs:past,short=calm?"":condense(d.notes);
     const tabs=(calm?[["","重點",d.notes],["flow","圖解",d.flow],aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
       :[["","考點速讀",d.notes],["flow","圖解",d.flow],aim,["cards",`必背卡 ${d.cards.length}`,d.cards.length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
@@ -636,7 +636,7 @@ const V={
     let body;
     if(tab==="map")body=await mindmap(c.title,d.notes);
     else if(tab==="flow"&&d.flow){await lib("assets/flow.js");const w=el("div");w.append(el("button",{class:"pri",onclick(){mark(k,"flow");w.replaceChildren(nx("flow"))}},"看懂了"));body=[flowFigure(d.flow,el),...les.flatMap(([l,i])=>[el("h2",{},"圖解課："+l.t),...l.f.map(Guide.fig),el("p",{},el("a",{class:"btn",href:`#/guide/${s.id}/${i+1}`},`從第 ${i+1} 課連貫讀`))]),calm?w:null]}
-    else if(tab==="aim")body=[Guide.cards(s,kn),Guide.fixes(fx)];
+    else if(tab==="aim")body=[Guide.cards(s,kn)];
     else if(tab==="cards"){const w=el("div");body=[drill(shuffle(d.cards).map(card=>({card})),()=>{mark(k,"cards");if(calm)w.append(nx("cards"))}),w]}
     else if(tab==="fig"){const w=el("div");body=[...d.figs.map(f=>figure(f,()=>{mark(k,"fig");w.replaceChildren(nx("fig"))})),w]}
     else if(tab==="quiz")body=calm?quiz(d.qs,null,()=>mark(k,"quiz")):[drill(spread(qs,qs.length).map(q=>({q})))];
@@ -659,8 +659,7 @@ const V={
       el("ul",{class:"rows aim"},g.aim.map(a=>el("li",{},el("div",{},el("b",{},a.ch.map((c,i)=>[i?"、":"",el("a",{href:`#/${id}/${c}`},nm(c))]).flat()),el("p",{class:"mut"},[a.n+"老師",a.look].filter(Boolean).join("。"))),el("strong",{},a.p+" 分")))),
       ...sec("lee","投影片 11 題（12 分）","114 期末第 41 到 50 題，記得內容的 8 題全部出自這 11 題。"),el("p",{},el("a",{class:"btn pri",href:`#/set/${id}/slide`},"做這 11 題")),
       ...sec("lin","考古重複率最高（23 分）","114 期末第 1、2、5、6 題和 108 期末是同一題，第 11 題在單元考古裡也有。"),el("p",{},el("a",{class:"btn pri",href:`#/set/${id}/rep`},"做重複出現的考古")),
-      ...sec("chung","上課說過會考（14 分）","標「說過會考」的是上課明講會考，或期末考過的。"),el("details",{class:"unit"},el("summary",{},el("b",{},"說過不考的")),el("ul",{},g.skip.map(x=>el("li",{},x)))),
-      Guide.fixes(g.fix)];
+      ...sec("chung","上課說過會考（14 分）","標「說過會考」的是上課明講會考，或期末考過的。"),el("details",{class:"unit"},el("summary",{},el("b",{},"說過不考的")),el("ul",{},g.skip.map(x=>el("li",{},x))))];
   },
   async point(id,k){
     const s=subject(id),g=await Guide.load(s);if(!g)return V.none();const les=/^L(\d+)$/.exec(k||""),x=les?g.lessons[les[1]-1]:g.know[k];if(!x)return V.none();

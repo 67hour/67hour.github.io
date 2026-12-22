@@ -21,6 +21,8 @@
 
 【必背】2018 諾貝爾獎：==Allison（CTLA-4）==與==本庶佑（PD-1）==。
 
+【易錯陷阱】==NK 細胞==用 CD16 抓住抗體去殺，叫 ADCC；==補體==被抗體活化去殺，叫 CDC（complement-dependent cytotoxicity）。
+
 【必背】腫瘤失去 MHC I 可躲開==CTL==，但會被==NK 細胞==殺（missing self）。
 
 【必背】CAR 的組成：==scFv（認抗原）＋ CD3ζ（訊號 1）＋ CD28／4-1BB（共刺激）==，不需要==MHC==呈現。

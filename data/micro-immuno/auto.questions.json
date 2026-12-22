@@ -288,7 +288,6 @@
 ],
 "answer": 2,
 "explain": "晶體蛋白平時被隔絕，對應 T 細胞沒有被 negative selection 刪除。沒有外來病原序列相似，也沒有 LPS／EBV。",
-"note": "對照：逐字稿 358212 34:11",
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"
@@ -306,7 +305,6 @@
 ],
 "answer": 0,
 "explain": "胰臟感染或外傷後 T 細胞出 IFN-γ，讓 beta cell 表現 MHC-II，變成自己的 APC。IL-10、TGF-β 是抑制性。",
-"note": "對照：逐字稿 358212 42:28",
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"
@@ -324,7 +322,6 @@
 ],
 "answer": 0,
 "explain": "Polyclonal activation 沒有 T 細胞幫助，所以沒有 class switch，停在 IgM。",
-"note": "對照：逐字稿 358212 44:41",
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"
@@ -342,7 +339,6 @@
 ],
 "answer": 1,
 "explain": "Hashimoto 抗 TG／TPO，功能低下。兩者都是 organ-specific；non-organ-specific 記 SLE、RA。",
-"note": "對照：逐字稿 358212 18:27",
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"

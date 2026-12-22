@@ -178,7 +178,7 @@
 "產生青黴素分解酶（Penicillinase）",
 "青黴素結合蛋白質（Penicillin-Binding Protein）改變",
 "阻擋青黴素進入菌體",
-"細胞壁結構改變 Staphylococcus, Streptococcus, & Enterococcus Part I 組長：甯泰翔 勘誤組員：全體組員 學藝：陳澤宇 授課老師：鍾筱菁"
+"細胞壁結構改變"
 ],
 "answer": 1,
 "explain": "肺炎鏈球菌靠改變 PBP。葡萄球菌才有 penicillinase；MRSA 則是 mecA 做出 PBP2a。",

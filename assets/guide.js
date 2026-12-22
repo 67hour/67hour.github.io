@@ -1,4 +1,4 @@
-/* 圖解課、考點卡、容易記反：資料在 data/<科目>/guide.json */
+/* 圖解課、考點卡：資料在 data/<科目>/guide.json */
 window.Guide=(()=>{
   const memo={},bold=t=>{const d=el("span");String(t).split(/\*\*(.+?)\*\*/).forEach((x,i)=>x&&d.append(i%2?el("b",{},x):x));return d};
   const load=s=>s.guide?memo[s.id]||=get("data/"+s.id+"/guide.json",1).catch(e=>{delete memo[s.id];throw e}):null;
@@ -18,7 +18,6 @@ window.Guide=(()=>{
     k.b?el("div",{class:"tw md",tabindex:"0",role:"region","aria-label":"表格，可左右捲動"},el("table",{},el("thead",{},el("tr",{},k.b[0].map(c=>el("th",{scope:"col"},bold(c))))),el("tbody",{},k.b.slice(1).map(r=>el("tr",{},r.map(c=>el("td",{},bold(c)))))))):null,
     el("p",{class:"trap"},el("b",{},"易錯　"),bold(k.x)),k.m?el("p",{class:"tip"},el("b",{},"記法　"),bold(k.m)):null,
     el("div",{class:"tabs"},el("a",{class:"btn",href:`#/point/${s.id}/${k.id}`},"練這個考點"),el("a",{class:"btn",href:`#/guide/${s.id}/${k.l}`},`看圖解第 ${k.l} 課`)));
-  const fixes=l=>l.length?el("section",{},el("h2",{},"容易記反"),el("ul",{class:"fixes"},l.map(x=>el("li",{},el("b",{},x.h),el("p",{class:"mut"},"常記成："+x.a),el("p",{},"正確："+x.b),el("p",{class:"a"},"考試："+x.e))))):null;
   const cards=(s,l)=>l.length?el("div",{},l.map(k=>card(s,k))):null;
-  return {load,fig,lesson,cards,fixes};
+  return {load,fig,lesson,cards};
 })();

@@ -324,7 +324,6 @@
 ],
 "answer": 3,
 "explain": "從 CCR5（M-tropic）轉為 CXCR4（T-tropic），幾乎所有 CD4 T 都可感染。",
-"note": "對照：逐字稿 354952 47:43",
 "tags": [
 "反轉錄病毒與 prion"
 ]
@@ -358,7 +357,6 @@
 ],
 "answer": 2,
 "explain": "抗體從早期就出現並持續存在，但 gp120 會突變、高度醣化，病毒還能細胞間傳播，所以清不掉。",
-"note": "對照：逐字稿 354952 50:20",
 "tags": [
 "反轉錄病毒與 prion"
 ]
@@ -375,7 +373,6 @@
 ],
 "answer": 1,
 "explain": "HTLV-1 不 cytolytic，也沒有自帶 oncogene，靠 Tax 間接轉形，所以潛伏期很長。",
-"note": "對照：逐字稿 354952 01:06:26",
 "tags": [
 "反轉錄病毒與 prion"
 ]
@@ -409,7 +406,6 @@
 ],
 "answer": 2,
 "explain": "Prion 是宿主自己的蛋白錯摺，沒有免疫反應、interferon 或發炎。",
-"note": "對照：逐字稿 354952 01:21:48",
 "tags": [
 "反轉錄病毒與 prion"
 ]

@@ -21,4 +21,7 @@ for s in json.loads((R / "index.json").read_text())["subjects"]:
             j = json.loads((d / f"{f}.figure.json").read_text())
             if not (d / j["image"]).exists(): bad.append(f'缺少圖檔 {j["image"]}')
             if any(not (0 <= l["x"] <= 100 and 0 <= l["y"] <= 100) for l in j["labels"]): bad.append(f"標籤位置超出範圍 {f}")
+import re
+for f in R.rglob("*"):
+    if f.suffix in (".json", ".txt") and (m := re.search(r"學藝|組長|考古小隊|勘誤組員|逐字稿 ?\d{5}|[bB]1\d{8}\b", f.read_text())): bad.append(f"混進不該公開的內容 {f.name}：{m[0]}")
 print("\n".join(bad) or f"通過，共 {n} 題"); sys.exit(bool(bad))

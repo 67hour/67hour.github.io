@@ -305,7 +305,6 @@
 ],
 "answer": 3,
 "explain": "外來抗體先把胎兒 RBC 清掉，母體 B 細胞保持休息，就不會有 memory B。它無法消除已形成的 memory B；IgM 本來就過不了胎盤；讓母體自己產生 IgG 正是要避免的事。",
-"note": "對照：逐字稿 358635 48:09",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
@@ -323,7 +322,6 @@
 ],
 "answer": 0,
 "explain": "初次反應以 IgM 為主，分子太大過不了胎盤。二次反應由 memory B 做 IgG 才會過胎盤。這是 type II，與 IgE 無關。",
-"note": "對照：逐字稿 358635 40:40",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
@@ -341,7 +339,6 @@
 ],
 "answer": 0,
 "explain": "兩型後段都會用到補體和 FcR 細胞，抗體也都是 IgG／IgM。差別在抗原是組織自己的，還是循環複合物「住進來」的。",
-"note": "對照：逐字稿 358635 56:51",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
@@ -359,7 +356,6 @@
 ],
 "answer": 1,
 "explain": "雖然是吸入，但誘發的是 IgG，屬 type III。IgE 與 IL-5／eosinophil 是過敏性氣喘（type I）。抗 collagen type IV 是 Goodpasture（type II）。",
-"note": "對照：逐字稿 358635 01:03:47",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
@@ -377,7 +373,6 @@
 ],
 "answer": 1,
 "explain": "過敏原多為小分子、水溶性高、穩定的蛋白質。只有部分有酵素活性。需與 carrier 結合的是 hapten，那是接觸性過敏（type IV）。",
-"note": "對照：逐字稿 358635 09:19",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
@@ -395,7 +390,6 @@
 ],
 "answer": 1,
 "explain": "Langerhans cell 是皮膚的 dendritic cell，在致敏期（10–14 天）帶抗原到淋巴結。Keratinocyte 在引出期受 IFN-γ 刺激後放 IL-1、IL-6、GM-CSF。",
-"note": "對照：逐字稿 358635 01:11:40",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
@@ -413,7 +407,6 @@
 ],
 "answer": 3,
 "explain": "naive T 細胞初次反應要 7–10 天。有 memory T 才能在兩天內反應。這是 type IV，和複合物或 mast cell 無關。",
-"note": "對照：逐字稿 358635 01:20:21",
 "tags": [
 "過敏反應",
 "過敏與自體免疫"
