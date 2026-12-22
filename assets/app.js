@@ -295,7 +295,7 @@ function mode(m){
   if(m){S.mode=m;save()}
   const D=document.documentElement.dataset;D.mode=S.mode;D.theme=dark()?"dark":"light";
   const th=$("#theme");th.hidden=S.mode==="sprint";th.replaceChildren(ICON(dark()?"sun":"moon"));th.title=dark()?"切換成淺色":"切換成深色";th.setAttribute("aria-label",th.title);
-  $('meta[name=theme-color]')?.setAttribute("content",S.mode==="sprint"?"#0d0d0f":dark()?"#111a1d":"#f6f8f8");
+  $('meta[name=theme-color]')?.setAttribute("content",S.mode==="sprint"?"#0d0d0f":dark()?"#1c1c1e":"#f9f9fb");
   $("#links").replaceChildren(...NAV[S.mode].map(([h,t])=>el("a",{href:h},ICON(h.slice(2)),el("span",{class:"lb"},t),h==="#/review"?el("span",{id:"due"}):null)));
   document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",String(b.value===S.mode)));badge();
 }

@@ -123,3 +123,31 @@ html[data-mode][data-theme]{
   & .seg3 button{padding:4px 18px}
 }}
 @media(max-width:380px){html[data-mode][data-theme]{& .tool button,& .tool #acc{min-width:33px}& #mode button{padding:3px 8px}& .brand{font-size:17px}}}
+
+/* 裝置適配 */
+kbd.mac{display:none}[data-os=mac] kbd.mac{display:inline}[data-os=mac] kbd.pc{display:none}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}button,a,select,summary,label{touch-action:manipulation}
+/* 瀏海、圓角和 Home 橫條 */
+html[data-mode][data-theme]{
+  & header{padding-top:max(8px,env(safe-area-inset-top));padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
+  & main{padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
+  --gut:22px
+}
+@media(max-width:760px){html[data-mode][data-theme]{--gut:18px;& header{--gut:12px;padding-top:max(5px,env(safe-area-inset-top))}
+  & main,& ~ footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))}}}
+/* 手指點的裝置：按鈕加大 */
+@media(pointer:coarse){html[data-mode][data-theme]{
+  & #mode button,& .seg3 button{min-height:38px}
+  & .tool button,& .tool #acc,& #sbtn{min-height:42px}
+  & main .lnk,& main .fav,& ol.key button,& .pets select{min-height:42px}
+  & footer a{padding:9px 0;display:inline-block}
+  & .lab::after{content:"";position:absolute;inset:-9px}
+}}
+@media(max-width:760px) and (pointer:coarse){html[data-mode][data-theme] #mode button{min-height:36px}}
+/* 手機橫放：高度很少，頁首不跟著捲 */
+@media(max-height:480px) and (orientation:landscape){html[data-mode][data-theme]{& header{position:static}& main{padding-top:18px}& .hello{margin-bottom:6px}}}
+/* 大螢幕：放寬，頁首對齊內容 */
+@media(min-width:1280px){html[data-mode][data-theme]{& header{--gut:max(22px,calc((100vw - 1140px)/2))}}}
+@media(min-width:1600px){html[data-mode][data-theme]{--gut:22px;& main,& footer{max-width:1140px}& .rows,& .scs{font-size:1.02em}& .md{max-width:900px}& header{--gut:max(22px,calc((100vw - 1140px)/2))}}}
+@media(min-width:761px) and (pointer:coarse){html[data-mode][data-theme] #links a{min-height:42px;display:inline-flex;align-items:center}}
+@media(min-width:761px) and (max-width:900px){html[data-mode][data-theme]{& #links{gap:0;flex-wrap:nowrap}& #links a{white-space:nowrap;padding-inline:7px}& #mode button{padding-inline:11px}& header{gap:8px}}}

@@ -2,17 +2,19 @@
 <html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>67Hour</title>
 <meta name="description" content="67Hour：平時扎實讀、考前快速衝刺。重點、心智圖、必背卡、圖像辨識與考古題">
 <link rel="icon" href="assets/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#17252a">
+<meta name="theme-color" content="#f5f5f7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="67Hour">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
-<script>try{var b=JSON.parse(localStorage.getItem("bs")||"{}"),d=document.documentElement.dataset;d.mode=b.mode||"calm";d.theme=(b.theme&&b.theme!=="auto"?b.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light"}catch(e){}</script>
+<script>try{var b=JSON.parse(localStorage.getItem("bs")||"{}"),d=document.documentElement.dataset;d.mode=b.mode||"calm";if(/Mac|iPhone|iPad/.test(navigator.platform))d.os="mac";d.theme=(b.theme&&b.theme!=="auto"?b.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light"}catch(e){}</script>
 <script>/* 程式檔沒抓到就自動重新整理，最多兩次 */addEventListener("error",function(e){var t=e.target;if(t&&(t.tagName==="SCRIPT"||t.tagName==="LINK"&&t.rel==="stylesheet")){try{var n=+sessionStorage.getItem("rl")||0;if(n<2){sessionStorage.setItem("rl",n+1);setTimeout(function(){location.reload()},700)}}catch(x){}}},true);addEventListener("load",function(){setTimeout(function(){if(window.IXok)try{sessionStorage.removeItem("rl")}catch(x){}},4000)})</script>
-<link rel="stylesheet" href="assets/style.css?v=21">
-<link rel="stylesheet" href="assets/ui.css?v=21">
+<link rel="stylesheet" href="assets/style.css?v=22">
+<link rel="stylesheet" href="assets/ui.css?v=22">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -20,7 +22,7 @@
   <a class="brand" href="#/">67Hour</a>
   <div id="mode" role="group" aria-label="學習模式"><button value="calm">平時</button><button value="sprint">衝刺</button></div>
   <nav aria-label="主選單"><span id="links"></span></nav>
-  <div class="tool"><button id="sbtn" type="button" aria-label="搜尋（Ctrl K）"><span class="lb">搜尋</span><kbd>Ctrl K</kbd></button><a id="acc" href="#/account" hidden>登入</a><button id="theme" type="button"></button><button id="mbtn" type="button" aria-label="音樂" title="音樂" aria-expanded="false" aria-controls="music"></button></div>
+  <div class="tool"><button id="sbtn" type="button" aria-label="搜尋（Ctrl K）"><span class="lb">搜尋</span><kbd class="pc">Ctrl K</kbd><kbd class="mac">⌘ K</kbd></button><a id="acc" href="#/account" hidden>登入</a><button id="theme" type="button"></button><button id="mbtn" type="button" aria-label="音樂" title="音樂" aria-expanded="false" aria-controls="music"></button></div>
 </header>
 <main id="main" tabindex="-1"><p>載入中…</p></main>
 <footer><a href="#/data">教材與備份</a><a href="#/roots">字根表</a><a href="privacy.html">隱私權</a><a href="https://github.com/67hour/67hour.github.io/issues/new" target="_blank" rel="noopener">回報問題</a></footer>
@@ -28,10 +30,10 @@
 <script src="assets/vendor/marked.min.js"></script>
 <script src="assets/vendor/purify.min.js"></script>
 <script src="assets/vendor/fsrs.js"></script>
-<script src="assets/cloud.js?v=21"></script>
-<script src="assets/app.js?v=21"></script>
-<script src="assets/crew.js?v=21"></script>
-<script src="assets/cell.js?v=21"></script>
-<script src="assets/search.js?v=21"></script>
+<script src="assets/cloud.js?v=22"></script>
+<script src="assets/app.js?v=22"></script>
+<script src="assets/crew.js?v=22"></script>
+<script src="assets/cell.js?v=22"></script>
+<script src="assets/search.js?v=22"></script>
 </body>
 </html>

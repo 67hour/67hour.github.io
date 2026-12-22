@@ -1,5 +1,5 @@
 /* 有網路時抓最新版並存一份，沒網路時用存好的 */
-const C="67h-21",CORE=["./","index.html","assets/style.css","assets/ui.css","assets/app.js","assets/cloud.js","assets/flow.js","data/quotes.json","data/cell.json","assets/cell.js","assets/crew.js","data/cloud.json","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/search.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","data/roots.json","manifest.webmanifest","assets/icon-192.png"];
+const C="67h-22",CORE=["./","index.html","assets/style.css","assets/ui.css","assets/app.js","assets/cloud.js","assets/flow.js","data/quotes.json","data/cell.json","assets/cell.js","assets/crew.js","data/cloud.json","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/search.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","data/roots.json","manifest.webmanifest","assets/icon-192.png"];
 /* GitHub Pages 偶爾會回 503，等一下再試一次 */
 const nap=ms=>new Promise(r=>setTimeout(r,ms));
 async function grab(req,n=2){for(let i=0;;i++){try{const r=await fetch(req,{cache:"no-cache"});if(r.status<500&&r.status!==429||i>=n)return r}catch(e){if(i>=n)throw e}await nap(400*(i+1)*(i+1))}}
