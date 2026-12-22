@@ -1,0 +1,23 @@
+醣類
+  單醣
+    醛糖、酮糖
+    4C 酮糖：erythrulose
+    Epimer：Man C2、Gal C4
+  環狀
+    β 64% > α 36%
+  雙醣
+    乳糖 Gal β1→4 Glc
+    麥芽糖 α1→4
+    蔗糖：非還原糖
+  多醣
+    α：澱粉、肝醣
+      分支 α1→6
+    β：纖維素、幾丁質
+  GAG
+    Heparin：抗凝
+    Chondroitin：aggrecan
+    Hyaluronate：沒有硫酸
+  Lectin
+    HA、NA（oseltamivir）
+    Selectin
+    M6P：I-cell disease

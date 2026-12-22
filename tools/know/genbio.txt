@@ -1,0 +1,93 @@
+#### 解偶聯與電子傳遞抑制 | ener | gb1-6,gb1-7,gb1-9 | uncoupl|oxygen|complex|brown | 考過多次
+|狀況|耗氧|ATP|
+|擋住電子（rotenone）|下降|下降|
+|解偶聯（DNP、UCP1）|上升|下降，發熱|
+1 H⁺ 漏掉後沒有壓力，電子跑得更快，但沒有推到水車。
+x 擋住複合體 I 後，FADH₂ 還能從 II 進，所以還有一點 ATP。
+m 堵則慢，漏則熱。
+#### 發酵的目的 | ener | gb1-5,gb1-8 | ferment|anaerobic|NAD | 考過多次
+1 糖解第六步要 NAD⁺。發酵把電子丟回 pyruvate，換回 NAD⁺。
+x 不是為了多做 ATP。
+m 換車票，不是賺錢。
+#### 類固醇與膜受體 | sign | gb1-10,gb1-11,gb1-12 | receptor|kinase|signal|hormone | 考過多次
+|訊號|受體|結果|
+|類固醇、甲狀腺素|細胞內|當轉錄因子|
+|胜肽、腎上腺素|細胞膜|第二傳訊者、磷酸化|
+1 每一關一個帶一群，所以會放大。
+x 磷酸化不一定是活化，看蛋白質。
+m 油溶進門，水溶按鈴。
+#### 表觀遺傳 | gene | gb2-1 | epigenet|methyl|acetyl|imprint
+1 不改序列，只改鬆緊。DNA 甲基化關，組蛋白乙醯化開，銘印只用父或母的一份。
+x 甲基化和乙醯化方向相反。
+m 乙開甲關。
+#### 上皮的形狀 | tiss | gb3-3,gb4-4,gb4-6 | epitheli|columnar|squamous|cell shape | 考過多次
+|形狀|做什麼|在哪|
+|單層扁平|擴散|肺泡、血管|
+|單層立方|分泌|甲狀腺、唾腺、腎小管|
+|單層柱狀|吸收分泌|小腸|
+|複層扁平|耐磨|皮膚、食道|
+1 愈扁愈好通過，愈高裡面的機器愈多。
+x 氣管看起來很多層，其實只有一層（偽複層）。
+m 扁散、方泌、高吸、厚磨。
+#### 結締組織配對 | tiss | gb4-12,gb4-15,gb4-9,gb4-8 | ligament|tendon|osteo|chondro|plasma|connective | 考過多次
+|名稱|答案|
+|韌帶|骨接骨|
+|肌腱|肌肉接骨|
+|osteoblast|造骨|
+|osteoclast|拆骨|
+|chondrocyte|軟骨|
+|血漿|血液的基質|
+1 結締組織是細胞少、外面的東西多。
+x 血液是結締組織。
+m blast 建，clast 拆。
+#### 回饋與體溫 | homeo | gb3-9,gb3-10,gb3-11,gb3-8 | feedback|heat|temperature|metabolic | 考過多次
+1 負回饋把偏掉的拉回來；正回饋愈來愈強，一定有終點。
+1 環境比身體熱時，只有蒸發還能散熱。
+x BMR 是內溫動物，SMR 是外溫動物。
+m 生、吸、凝是正回饋。
+#### 動作電位 | neur | gb6-6,gb6-7,gb6-4,gb6-2 | action potential|membrane|resting|neuron | 考過多次
+|階段|誰在動|
+|靜止 −70|鉀往外漏|
+|上升|鈉進來|
+|下降|鉀出去|
+|過極化|鉀通道關得慢|
+1 剛走過的地方在不反應期，所以只能往前。
+x 從軸突中間刺激，會往兩邊走。刺激強只增加頻率。
+m 鈉進升，鉀出降。
+#### 膠細胞 | neur | gb6-11,gb6-12 | glia|ependymal|barrier|myelin
+|細胞|工作|
+|寡樹突膠細胞|中樞髓鞘|
+|許旺細胞|周邊髓鞘|
+|室管膜細胞|腦室內壁|
+|星狀膠細胞|幫忙血腦障壁|
+1 血腦障壁真正擋住東西的是內皮的緊密連接。
+x 星狀膠細胞是幫手，不是障壁本身。
+m 寡中許周。
+#### 腎元各段 | excr | gb7-6,gb7-9,gb7-4 | nephron|Henle|filtr|loop|medulla | 考過多次
+|段|做什麼|
+|腎絲球|過濾，不挑|
+|近曲|收 65%，葡萄糖全部|
+|下行支|透水，不搬鹽|
+|上行支|搬鹽，不透水|
+|集尿管|ADH 開水門|
+1 髓質的鹹來自上行支搬鹽和集尿管的尿素。
+x 下行支不把鹽送出去，這是考古的錯誤選項。
+m 下水上鹽。
+#### ADH 與 RAAS | excr | gb7-16,gb7-17,gb7-13 | ADH|RAAS|osmolar|aldosterone | 考過多次
+|項目|ADH|RAAS|
+|看什麼|滲透壓|血壓、血量|
+|留什麼|只有水|鈉，水跟著|
+|在哪|集尿管 aquaporin|遠曲、集尿管|
+1 流很多汗，血又濃又少，兩個都動。
+x 酒精擋的是 ADH。
+m ADH 開水門，aldosterone 留鈉。
+#### 免疫分工與 HIV | immu | gb8-4,gb8-5,gb8-8,gb8-7 | T cell|B cell|HIV|immun | 考過多次
+1 B 放抗體；CD8 殺被感染的細胞；CD4 指揮。HIV 感染 CD4 細胞。
+|主動|被動|
+|得病、疫苗，記得久|胎盤、母乳、血清，馬上有但很短|
+x CD4 認的是 MHC II 上的胜肽，不是多醣。
+m 8 殺 4 指揮。
+#### 懷孕與哺乳激素 | immu | gb5-1,gb5-2 | HCG|oxytocin|prolactin|hormone
+1 hCG 叫黃體繼續做 progesterone，所以拿來驗孕。Prolactin 做奶，oxytocin 把奶擠出來。
+x oxytocin 在下視丘做，只存在後葉。
+m Pro 生產，Oxy 擠出。

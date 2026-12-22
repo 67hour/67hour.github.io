@@ -1,0 +1,91 @@
+#### 電荷與等電點 | prot | bm-10,bm-24,bm-9 | pKa|pI|charge|pH | 114 考過
+1 pH 比 pKa 低，質子留著；比 pKa 高，質子跑掉。pI 取淨電荷為零前後兩個 pKa 的平均。
+|種類|pI 怎麼算|
+|中性側鏈|α-羧基和 α-胺基的平均|
+|酸性（Asp、Glu）|兩個低的|
+|鹼性（Lys、Arg、His）|兩個高的|
+x His 在 pH 7 大多不帶電，先不要算 +1。
+m 酸低低，鹼高高。
+#### 血紅素右移 | prot | bm-28,bm-18,n-bio-6,bm-27 | hemoglobin|BPG|oxygen|血紅素 | 114 考過
+1 右移就是比較容易放氧。運動時酸、CO₂、溫度、BPG 都上升，氧就放在需要的地方。
+|右移|左移|
+|H⁺、CO₂、溫度、BPG 上升|HbF、CO、低溫、鹼|
+x BPG 接的是帶「正電」的 Lys、His，因為它自己帶負電。
+m 右邊放手。
+#### 膠原 | prot | bm-14,bm-21,bm-13 | collagen|proline|膠原 | 114 考過
+1 Gly–X–Y。Pro 加 OH 要維生素 C，三股才抓得緊；Lys 之間交聯要 lysyl oxidase 和銅。
+x 交聯是 Lys，羥化是 Pro（和 Lys）。角蛋白才是靠雙硫鍵。
+m C 管 OH，銅管交聯。
+#### 肌肉收縮 | prot | bm-17,bm-23 | muscle|myosin|actin | 114 考過
+1 ATP 接上才放手，水解上膛，放 Pi 時用力拉。
+x power stroke 是放出 Pi，不是 ATP 水解的那一刻。
+m 接 ATP 放手，放 Pi 出力。
+#### 膜的運輸 | memb | bm-4,bm-7,bm-3,n-bio-9 | transport|diffusion|ATPase|exchanger | 114 考過
+|方式|能量|例子|
+|促進擴散|不用|GLUT1、Cl⁻/HCO₃⁻ 交換器|
+|初級主動|ATP|Na⁺/K⁺-ATPase：3 出 2 進|
+|次級主動|離子梯度|SGLT1|
+1 看有沒有逆著濃度走。順著走就不用能量，就算有蛋白質也一樣。
+x 促進擴散要蛋白質，但不耗能，會飽和。
+m 三鈉出，兩鉀進。
+#### 酵素動力學與抑制 | enzy | bm-33,bm-34,bm-35,bm-31 | Km|Vmax|inhibit|Michaelis|抑制 | 必算
+|抑制|Km|Vmax|雙倒數圖|
+|競爭|上升|不變|交在 y 軸|
+|純非競爭|不變|下降|交在 x 軸|
+|反競爭|下降|下降|平行線|
+1 y 截距是 1/Vmax，x 截距是 −1/Km。80% Vmax 要 4 Km，90% 要 9 Km。
+x 比效率要用 kcat/Km，不是只看 Km。
+m 競爭加料就贏，非競爭加料沒用。
+#### DNA 三型與熱變性 | nucl | bm-39,bm-45,n-bio-1 | helix|melting|GC|DNA | 114 考過
+|型|每圈|方向|
+|B|10.5|右手，細胞裡最常見|
+|A|11|右手，RNA 雙股|
+|Z|12|左手|
+1 GC 三個氫鍵，GC 多，Tm 高。變性時 260 nm 吸光上升。
+x 每圈對數 Z > A > B。
+m B 原本、A 壓扁、Z 拉長。
+#### PCR 與 qPCR | nucl | bm-41,bm-43 | PCR|annealing|Ct | 必算
+1 黏合溫度約比 Tm 低 5 度。太低亂貼，太高貼不住。
+1 Ct 差 n 輪，原本的量差 2 的 n 次方倍，Ct 愈小量愈多。
+x 溫度調太接近或高過 Tm，雜訊少，產量也少。
+m 早亮的多。
+#### CRISPR | nucl | bm-48,bm-49 | CRISPR|Cas9 | 114 考過
+1 guide 帶路，看到 PAM 才剪。亂接（NHEJ）是剔除，照模板（HDR）是修改。
+x 細菌自己的 CRISPR 序列裡沒有 PAM，所以不會剪自己。
+m 有 PAM 才開刀。
+#### 糖苷鍵與還原糖 | carb | bn-4,bn-5,bn-2,bn-6 | sugar|lactose|epimer|glyc|polysacch | 114 考過
+|糖|鍵|
+|乳糖|Gal β1→4 Glc|
+|麥芽糖|Glc α1→4 Glc|
+|蔗糖|Glc α1→β2 Fru，非還原|
+|肝醣|α1→4，分支 α1→6|
+|纖維素|β1→4|
+1 有一個變旋碳空著才能開環還原別人。
+x Man 差 C2，Gal 差 C4。
+m 蔗糖兩手都牽住，不還原。
+#### ΔG 與 ATP | ther | bn-10,bn-12,bn-13,n-bio-12 | ATP|energy|exergonic|ΔG|thermodynamic | 114 考過
+1 ΔG 小於零才往前。和 ATP 偶聯時把 ΔG°′ 相加。切到 AMP＋PPi 放得最多，因為 PPi 會再被水解。
+x 自發不代表放熱，也不代表快。
+m 熱力學不穩，動力學很穩。
+#### 糖解與糖質新生 | glyc | bn-15,bn-16,bn-17,bn-29 | glycolysis|gluconeo|PEP|hexokinase | 114 考過
+|步驟|糖解|糖質新生|
+|1|hexokinase|G6Pase（肝、腎）|
+|3|PFK-1|FBPase-1|
+|10|pyruvate kinase|pyruvate carboxylase（biotin）＋PEPCK（GTP）|
+1 F2,6BP 上升開糖解，下降開糖質新生。
+x 第 1、3 步花 ATP，第 6 步得 NADH。
+m 1、3、10 單行道。
+#### 肝醣與 PPP | glyc | bn-24,bn-26,bn-21,n-bio-14 | glycogen|pentose|NADPH|PPP|G6PD | 114 考過
+1 拆肝醣得 G1P，做肝醣要 UTP。PPP 氧化期給 2 NADPH，G6PD 是總開關。
+x 肌肉沒有 G6Pase，不能補血糖。PPP 不做 ATP。
+m 拆出 1，做用 U。
+#### 電子傳遞鏈 | tcac | bn-36,n-bio-17,n-bio-16 | complex|electron|oligomycin|proton | 114 考過
+|位置|送質子|抑制劑|
+|I|4|rotenone|
+|II|0|malonate|
+|III|4|antimycin A|
+|IV|2|CN⁻、CO|
+|ATP synthase|−|oligomycin|
+1 堵住，耗氧下降；漏水（DNP、UCP1），耗氧上升、發熱、ATP 減少。
+x 題目問「一個電子」時是 5 個質子，一個 NADH 才是 10 個。
+m 堵則停，漏則熱。

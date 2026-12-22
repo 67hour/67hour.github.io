@@ -1,0 +1,17 @@
+恆定、體溫與內分泌
+  回饋
+    負：體溫、血糖
+    正：分娩、吸奶、凝血
+  體溫
+    輻射、傳導、對流、蒸發
+    熱時只有蒸發有效
+    逆流交換
+    BMR：內溫、SMR：外溫
+  血糖
+    Insulin、glucagon
+  血鈣
+    PTH 升、calcitonin 降
+    Calcitriol：腸吸收
+  內分泌軸
+    下視丘 → 前葉 → 腺體
+    後葉只存 ADH、oxytocin

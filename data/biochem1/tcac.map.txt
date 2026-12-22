@@ -1,0 +1,20 @@
+PDC、TCA 與電子傳遞鏈
+  PDC
+    不可逆
+    五個輔因子：TPP、lipoate、CoA、FAD、NAD⁺
+    磷酸化 → 關
+    Ca²⁺、胰島素 → 開
+  TCA
+    3 NADH、1 FADH₂、1 GTP、2 CO₂
+    速率決定：isocitrate DH
+    Aconitase：鐵硫簇
+  電子傳遞鏈
+    I 4、II 0、III 4、IV 2
+    NADH 2.5、FADH₂ 1.5
+    最後給氧
+  ATP synthase
+    質子推動、放開 ATP
+  抑制（耗氧↓）
+    Rotenone、antimycin、CN⁻、oligomycin
+  解偶聯（耗氧↑、發熱）
+    DNP、UCP1

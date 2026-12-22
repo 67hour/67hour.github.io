@@ -1,0 +1,26 @@
+酵素與輔酶
+  做什麼
+    穩定過渡態
+    降低活化能
+    不變：ΔG、平衡
+  分類
+    Kinase：轉移酶
+    Phosphatase：水解酶
+  動力學
+    Km：一半 Vmax 的濃度
+    80%：4 Km
+    效率：kcat/Km
+  雙倒數圖
+    y：1/Vmax
+    x：−1/Km
+  抑制
+    競爭：Km↑、Vmax 不變
+    純非競爭：Vmax↓
+    反競爭：都↓、平行線
+  調控
+    異位
+    共價：磷酸化、切割
+    數量
+  輔酶
+    B1 TPP、B2 FAD、B3 NAD⁺
+    B5 CoA、B6 PLP、B7 biotin

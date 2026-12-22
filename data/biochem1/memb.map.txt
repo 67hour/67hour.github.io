@@ -1,0 +1,24 @@
+細胞膜與運輸
+  流動性
+    升：高溫、不飽和、短鏈
+    膽固醇：緩衝
+    FRAP：側向擴散
+  不對稱
+    Flippase 往內、floppase 往外
+    Scramblase 不用 ATP
+    PS 翻出：凋亡
+  膜蛋白
+    疏水性圖：找穿膜段
+  運輸
+    簡單擴散
+    促進擴散
+      GLUT1、Cl⁻/HCO₃⁻
+      會飽和
+    初級主動
+      Na⁺/K⁺：3 出 2 進
+    次級主動
+      SGLT1
+  Digoxin
+    鈉多 → 鈣多 → 收縮強
+  訊息
+    PLC：IP₃＋DAG

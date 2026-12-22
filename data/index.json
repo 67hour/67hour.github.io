@@ -11,49 +11,57 @@
      "id": "prot",
      "title": "胺基酸與蛋白質",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "memb",
      "title": "細胞膜與運輸",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "enzy",
      "title": "酵素與輔酶",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "nucl",
      "title": "核酸與分子生物技術",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "carb",
      "title": "醣類",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "ther",
      "title": "生物能量學",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "glyc",
      "title": "糖解、糖質新生、PPP 與肝醣",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "tcac",
      "title": "PDC、TCA 與電子傳遞鏈",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     }
    ],
    "now": "期末",
@@ -68,7 +76,8 @@
      "note": "去年的考卷，答案對過",
      "key": "ef"
     }
-   ]
+   ],
+   "know": true
   },
   {
    "id": "genbio",
@@ -80,53 +89,62 @@
      "id": "ener",
      "title": "能量與細胞呼吸",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "sign",
      "title": "細胞訊息傳遞",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "gene",
      "title": "基因表現與調控",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "tiss",
      "title": "動物組織",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "homeo",
      "title": "恆定、體溫與內分泌",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "neur",
      "title": "神經系統",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "excr",
      "title": "滲透調節與排泄",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "immu",
      "title": "免疫與生殖",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     }
    ],
    "now": "期末",
-   "sets": []
+   "sets": [],
+   "know": true
   },
   {
    "id": "micro-immuno",

@@ -1,0 +1,33 @@
+胺基酸與蛋白質
+  胺基酸
+    正電：Lys、Arg、His
+    負電：Asp、Glu
+    280 nm：Trp > Tyr
+    pI：兩個 pKa 平均
+  胜肽鍵
+    平面：共振
+    Trypsin：Lys、Arg
+    Chymotrypsin：芳香
+    CNBr：Met
+  結構
+    二級：主鏈氫鍵
+    三級：疏水效應
+    變性不斷胜肽鍵
+  纖維蛋白
+    膠原：Gly–X–Y
+      維生素 C
+      交聯：Lys、銅
+    角蛋白：雙硫鍵
+    普利昂：β 摺板
+  血紅素
+    S 形、合作性
+    右移：H⁺、CO₂、BPG、溫度
+    HbF：BPG 弱
+    CO 中毒
+  抗體
+    Papain：2 Fab＋Fc
+    Pepsin：F(ab′)₂
+  肌肉
+    ATP 放手
+    放 Pi 用力
+    鈣 → troponin C

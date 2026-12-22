@@ -1,0 +1,24 @@
+糖解、糖質新生、PPP 與肝醣
+  G6P 十字路口
+    燒：糖解
+    存：肝醣
+    NADPH：PPP
+    放回血：肝
+  糖解
+    不可逆：1、3、10
+    淨 2 ATP、2 NADH
+    PFK-1：F2,6BP、AMP 活化
+    無氧：換回 NAD⁺
+  糖質新生
+    Pyruvate carboxylase：biotin
+    PEPCK：GTP
+    FBPase-1
+    G6Pase：肝、腎
+  肝醣
+    拆：G1P
+    做：UDP-glucose
+    肌肉不能補血糖
+  PPP
+    氧化期：2 NADPH、G6PD
+    非氧化期：洗牌
+    G6PD 缺乏 → 溶血
