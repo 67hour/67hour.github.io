@@ -36,7 +36,9 @@ let packs=[],IX;
 let BASE;
 const loadPacks=async()=>{try{packs=await tx("readonly",s=>s.getAll())}catch{packs=[]}
   IX.subjects=[...BASE];packs.forEach(p=>(p.subjects||[]).forEach(s=>{if(!IX.subjects.some(x=>x.id===s.id))IX.subjects.push({en:"",chapters:[],...s})}))};
-const get=async(u,json)=>{let r;for(let i=0;i<3;i++){r=await fetch(u);if(r.status<500&&r.status!==429)break;await new Promise(k=>setTimeout(k,500*(i+1)))}if(!r.ok)throw Error("讀不到 "+u);return json?r.json():r.text()};
+/* 版本號跟著 app.js?v=，換版時資料也會跟著換 */
+const VER=new URL(document.currentScript.src).searchParams.get("v")||"";
+const get=async(u,json)=>{if(VER&&u.startsWith("data/"))u+="?v="+VER;let r;for(let i=0;i<3;i++){r=await fetch(u);if(r.status<500&&r.status!==429)break;await new Promise(k=>setTimeout(k,500*(i+1)))}if(!r.ok)throw Error("讀不到 "+u);return json?r.json():r.text()};
 
 /* 期中、期末：章節標 exam，科目標 now（預設看哪一段） */
 const partOf=s=>{const c=s.chapters.map(x=>x.exam).filter(Boolean);if(!c.length)return "all";const p=S.part[s.id]??s.now??"all";return p==="all"||c.includes(p)?p:"all"};
@@ -61,16 +63,18 @@ const right=(q,p)=>q.any?p.length===1&&q.ans.includes(p[0]):p.length===q.ans.len
 const isMulti=q=>q.ans.length>1&&!q.any;
 const find=async k=>{const [a,b]=k.split("/");return subject(a)?(await chapter(a,b)).all.find(q=>q.key===k):null};
 /* 同一章只抓一次；warm 讓同一科的檔案同時下載，不要一個等一個 */
+/* 每科只抓一個 all.json（tools/bundle.py 產生） */
+const bags={},bag=sid=>bags[sid]||=get("data/"+sid+"/all.json",1).catch(e=>{delete bags[sid];throw e});
 const chapter=(sid,cid)=>{const k=sid+"/"+cid;return cache[k]||=load(sid,cid).catch(e=>{delete cache[k];throw e})};
 const warm=(s,l=chapters(s))=>Promise.all(l.filter(c=>c.ready).map(c=>chapter(s.id,c.id)));
 async function load(sid,cid){
   const k=sid+"/"+cid;
-  const c=subject(sid)?.chapters.find(c=>c.id===cid),d="data/"+sid+"/";let notes="",qs=[],figs=[],flow=null,teach="",map="";
+  const c=subject(sid)?.chapters.find(c=>c.id===cid),B=c?.ready&&!c.nat?await bag(sid):{},part=n=>{if(!(n in B))throw Error("讀不到 "+n);return B[n]};let notes="",qs=[],figs=[],flow=null,teach="",map="";
   /* 各科的「一階國考題」和國考區共用同一批題目，紀錄也共用 */
   if(c?.nat){const all=[],hit=q=>(!c.tags||q.tags.some(t=>c.tags.includes(t)))&&(!c.not||!q.tags.some(t=>c.not.includes(t)));for(const n of await warm(subject("nat-1")))all.push(...n.all.filter(q=>q.b===sid&&hit(q)));return {notes:"",all,qs:all.filter(usable),figs:[],cards:[]}}
   if(c?.ready){
-    if(c.notes!==false)notes=await get(d+cid+".notes.txt");qs=await get(d+cid+".questions.json",1);if(c.flow)flow=await get(d+cid+".flow.json",1);if(c.teach)[teach,map]=await Promise.all([get(d+cid+".teach.txt"),get(d+cid+".map.txt")]);
-    for(const f of c.figures||[]){const j=await get(d+f+".figure.json",1);j.id=f;if(j.image.endsWith(".svg"))j.svg=await get(d+j.image);else j.image=d+j.image;figs.push(j)}
+    if(c.notes!==false)notes=part(cid+".notes.txt");qs=part(cid+".questions.json");if(c.flow)flow=part(cid+".flow.json");if(c.teach){teach=part(cid+".teach.txt");map=part(cid+".map.txt")}
+    for(const f of c.figures||[]){const j={...part(f+".figure.json"),id:f};if(j.image.endsWith(".svg"))j.svg=part(j.image);else j.image="data/"+sid+"/"+j.image;figs.push(j)}
   }
   const own=packed(sid,cid).filter(p=>p.notes);if(own.length)notes=own.map(p=>p.notes).join("\n\n---\n\n");
   for(const p of packed(sid,cid)){qs=qs.concat(p.questions||[]);figs=figs.concat(p.figures||[])}
@@ -564,12 +568,12 @@ const V={
     out.push(el("p",{class:"mut"},any?"只統計這個網站收錄的考古題，收得越多越準。":"還沒有考古題。"),any?null:el("a",{class:"btn",href:"#/data"},"匯入教材包"));return out;
   },
   async subject(s){
-    const rows=[];await warm(s,inPart(s,chapters(s)));for(const c of inPart(s,chapters(s)))rows.push([`#/${s.id}/${c.id}`,c.title,c.ready?(await chapter(s.id,c.id)).qs:[],c.ready]);
+    const rows=[],on=c=>c.ready&&(!c.nat||natOn(s));await warm(s,inPart(s,chapters(s)).filter(on));for(const c of inPart(s,chapters(s)))rows.push([`#/${s.id}/${c.id}`,c.title,on(c)?(await chapter(s.id,c.id)).qs:[],c.ready]);
     const cs=inPart(s,chapters(s)),skip=new Set(cs.filter(c=>c.nat&&!natOn(s)).map(c=>c.title)),all=rows.filter(r=>!skip.has(r[1])).flatMap(r=>r[2]),calm=S.mode==="calm",path=[];
     if(calm){
-      const info=[];for(const c of cs){const d=c.ready?await chapter(s.id,c.id):null;info.push({c,d,n:d?d.qs.length:-1,now:d?score(d.qs).now??101:102})}
+      const info=[];for(const c of cs){const d=on(c)?await chapter(s.id,c.id):null;info.push({c,d,n:d?d.qs.length:-1,now:d?score(d.qs).now??101:102})}
       if(S.sort==="count")info.sort((a,b)=>b.n-a.n);if(S.sort==="weak")info.sort((a,b)=>a.now-b.now);
-      for(const {c,d} of info){const k=s.id+"/"+c.id,x=d&&score(d.qs);path.push(el("li",{class:c.ready?null:"empty"},el("a",{href:c.nat||c.notes===false?"#/practice/"+s.id+"/"+c.id:"#/"+k},el("b",{},c.title),el("small",{},(c.points?c.points+" 分，":"")+(!d?"待加教材":x.total?`${x.total} 題，`+(skip.has(c.title)?"沒有加進練習":`掌握 ${x.now}%`):"只有重點"))),d&&!c.nat&&c.notes!==false?ticks(k,d):null))}
+      for(const {c,d} of info){const k=s.id+"/"+c.id,x=d&&score(d.qs);path.push(el("li",{class:c.ready?null:"empty"},el("a",{href:c.nat||c.notes===false?"#/practice/"+s.id+"/"+c.id:"#/"+k},el("b",{},c.title),el("small",{},(c.points?c.points+" 分，":"")+(!d?c.nat&&c.ready?"沒有加進練習":"待加教材":x.total?`${x.total} 題，`+(skip.has(c.title)?"沒有加進練習":`掌握 ${x.now}%`):"只有重點"))),d&&!c.nat&&c.notes!==false?ticks(k,d):null))}
     }
     return [el("p",{class:"mut"},el("a",{href:"#/"},"首頁")),el("h1",{},s.title),scope(s),
       ...(!rows.length?[el("p",{},"這一科還沒有章節。匯入教材包後，章節會自動出現。")]:calm?[all.length?stats(cs,all):null,guides(s),sets(s,all),await shortcuts(s,all),all.length?tools(s,cs.some(c=>c.ready&&!c.nat&&c.notes!==false)):null,el("h2",{},"章節"),all.length?sorter():null,el("ul",{class:"rows lesson"},path)]:[sets(s,all),guides(s),all.length?tools(s,cs.some(c=>c.ready&&!c.nat&&c.notes!==false)):null,table("章節",rows.filter(r=>!skip.has(r[1])),all)]),
@@ -733,12 +737,15 @@ async function landed(){
 }
 let turn=0;
 async function route(){
-  const me=++turn,[a,b,t]=location.hash.replace(/^#\/?/,"").split("/");let v;
+  const me=++turn,[a,b,t]=location.hash.replace(/^#\/?/,"").split("/"),D=document.documentElement.classList;let v;
+  /* 按下去馬上有反應：選單先亮，超過 0.12 秒還沒好就出現進度條 */
+  document.querySelectorAll("#links a").forEach(x=>x.getAttribute("href")==="#/"+(a==="cram"?"":a||"")?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
+  const wait=setTimeout(()=>me===turn&&D.add("busy"),120);
   if(a==="cram"&&S.mode!=="sprint")mode("sprint");
   try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic","guide","aim","point"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam","find"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account","crew"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
   catch(e){v=[el("h1",{},"這一頁載入失敗"),el("p",{},e.message+"。請確認網路後重新整理。")]}
-  if(me!==turn)return;
-  main.replaceChildren(...v.filter(Boolean));document.querySelectorAll("#links a").forEach(x=>x.getAttribute("href")==="#/"+(a==="cram"?"":a||"")?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
+  clearTimeout(wait);if(me!==turn)return;D.remove("busy");
+  main.replaceChildren(...v.filter(Boolean));
   document.title=(main.querySelector("h1")?.textContent||"")+"｜"+IX.title;badge();
 }
 addEventListener("hashchange",()=>{route().then(()=>{scrollTo(0,0);main.focus({preventScroll:true});Find.land()})});
@@ -751,6 +758,6 @@ document.documentElement.addEventListener("pointerleave",off);addEventListener("
 let early=0;const ask=()=>window.IXok?Find.open():early=1;
 addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||e.key==="/"&&!e.target.matches("input,textarea,select")&&!document.querySelector("dialog[open]")){e.preventDefault();ask()}});$("#sbtn").onclick=ask;
 $(".skip").onclick=e=>{e.preventDefault();main.focus()};
-if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator&&location.protocol==="https:")addEventListener("load",()=>setTimeout(()=>navigator.serviceWorker.register("sw.js").catch(()=>{}),4000));
 (async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();try{QT=await get("data/quotes.json",1)}catch{}const acc=$("#acc"),lab=()=>{const t=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號";acc.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>';acc.append(el("span",{class:"lb"},t));acc.setAttribute("aria-label",t);acc.title=t;acc.dataset.s=Cloud.user?Cloud.state:"out"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;const bk=await Cloud.back();if(bk)V.fail=bk;lab();await window.Crew?.start();if(Cloud.user)Cloud.me().catch(()=>{});window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
   document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});if(early)Find.open();await Cell.start();await route()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();

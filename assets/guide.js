@@ -1,7 +1,7 @@
 /* 圖解課、考點卡：資料在 data/<科目>/guide.json */
 window.Guide=(()=>{
-  const memo={},bold=t=>{const d=el("span");String(t).split(/\*\*(.+?)\*\*/).forEach((x,i)=>x&&d.append(i%2?el("b",{},x):x));return d};
-  const load=s=>s.guide?memo[s.id]||=get("data/"+s.id+"/guide.json",1).catch(e=>{delete memo[s.id];throw e}):null;
+  const bold=t=>{const d=el("span");String(t).split(/\*\*(.+?)\*\*/).forEach((x,i)=>x&&d.append(i%2?el("b",{},x):x));return d};
+  const load=async s=>s.guide?(await bag(s.id))["guide.json"]:null;
   /* 一張分步圖：點步驟或按下一步，圖一塊一塊亮起來 */
   function fig(f){
     const pic=el("div",{class:"gpic"});pic.innerHTML=html(f.svg,1);const n=f.s.length,gs=[...pic.querySelectorAll("[data-s]")];let at=1;

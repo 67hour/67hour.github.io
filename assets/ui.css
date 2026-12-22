@@ -186,3 +186,6 @@ html[data-mode][data-theme]{
 
 html[data-mode][data-theme] .mmw{border:0;border-radius:20px;box-shadow:var(--sh)}html[data-mode][data-theme] .mmw.big{height:min(82vh,900px)}
 @media(max-width:760px){html[data-mode][data-theme] .mmw.big{height:62vh}}
+
+/* 載入中的細進度條 */
+.busy::before{content:"";position:fixed;z-index:99;inset:0 auto auto 0;height:3px;width:100%;background:var(--vein);transform-origin:0 0;animation:busy 6s cubic-bezier(.05,.8,.2,1) forwards}@keyframes busy{from{transform:scaleX(.08)}to{transform:scaleX(.95)}}

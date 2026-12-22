@@ -116,6 +116,10 @@
 - `<章>.teach.txt`：`> ` 開場、`## ` 小節，其餘照 Markdown 寫。`::flow A|說明 > B` 流程、`::vs 左|點;點 || 右|點` 對照、`::fig 課.圖` 取 `guide.json` 的分步圖、`::main` 放這章的流程圖、`::ask 問題 || 答案` 想一想。
 - `<章>.map.txt`：心智圖，用縮排表示層級。
 
+## 改完資料要打包
+
+網站只讀 `data/<科目>/all.json`。改過 `data/` 裡的小檔案後，跑 `python3 tools/bundle.py`，再跑 `python3 tools/check.py`。換版時把 `index.html` 的 `?v=` 和 `sw.js` 的 `N` 一起加一，兩個要一樣。
+
 ## 雲端同步（選用）
 
 不設定也能用，紀錄留在瀏覽器。要讓手機和電腦同步：
