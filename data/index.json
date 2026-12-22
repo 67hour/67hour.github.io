@@ -785,55 +785,81 @@
    "chapters": [
     {
      "id": "bone-skull",
-     "title": "骨骼系統導論、關節與頭骨"
+     "title": "骨骼系統導論、關節與頭骨",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "axial",
-     "title": "中軸骨"
+     "title": "中軸骨",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "appendicular",
-     "title": "附肢骨與關節"
+     "title": "附肢骨與關節",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "membrane",
-     "title": "細胞膜運輸與細胞興奮性"
+     "title": "細胞膜運輸與細胞興奮性",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "muscle-general",
-     "title": "肌肉系統總論"
+     "title": "肌肉系統總論",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "head-back",
-     "title": "頭頸部與背部肌肉"
+     "title": "頭頸部與背部肌肉",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "upper-limb",
-     "title": "上肢肌肉"
+     "title": "上肢肌肉",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "trunk",
-     "title": "呼吸肌、腹後壁與骨盆肌"
+     "title": "呼吸肌、腹後壁與骨盆肌",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "lower-limb",
-     "title": "大腿、小腿與足部肌肉"
+     "title": "大腿、小腿與足部肌肉",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "bone-histo",
-     "title": "骨形成與軟骨、硬骨組織"
+     "title": "骨形成與軟骨、硬骨組織",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "muscle-histo",
-     "title": "肌肉組織"
+     "title": "肌肉組織",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "muscle-physio",
-     "title": "肌肉生理學"
+     "title": "肌肉生理學",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "msk-embryo",
-     "title": "骨骼肌肉系統發育"
+     "title": "骨骼肌肉系統發育",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "nat",
@@ -842,7 +868,8 @@
      "nat": true
     }
    ],
-   "term": "2-2"
+   "term": "2-2",
+   "know": true
   },
   {
    "id": "cardiopulmonary",

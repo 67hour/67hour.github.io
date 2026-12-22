@@ -1,0 +1,261 @@
+[
+ {
+  "id": "ms-2-8",
+  "source": "考古（107 年期中）",
+  "num": 8,
+  "stem": "The muscle that inserts on the acromion and scapular spine is the",
+  "options": [
+   "serratus anterior",
+   "trapezius",
+   "levator scapulae",
+   "pectoralis minor"
+  ],
+  "answer": 1,
+  "explain": "**斜方肌**，止於鎖骨外 1/3、肩峰、肩胛棘。三角肌從同一圈開始，往下走。",
+  "tags": [],
+  "zh": "止於肩峰和肩胛棘的是哪條肌肉？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-2-9",
+  "source": "考古（107 年期中）",
+  "num": 9,
+  "stem": "Which of the following is not a member of the rotator cuff?",
+  "options": [
+   "teres major",
+   "supraspinatus",
+   "teres minor",
+   "infraspinatus"
+  ],
+  "answer": 0,
+  "explain": "**大圓肌**。口訣 SITS：棘上、棘下、小圓、肩胛下。",
+  "tags": [],
+  "zh": "何者不是旋轉肌袖？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-2-10",
+  "source": "考古（107 年期中）",
+  "num": 10,
+  "stem": "The muscle that inserts on the medial border of scapula at the root of the spine is the:",
+  "options": [
+   "levator scapulae",
+   "serratus anterior",
+   "rhomboids major",
+   "rhomboids minor"
+  ],
+  "answer": 3,
+  "explain": "**小菱形肌**。大菱形肌在它下面。",
+  "tags": [],
+  "zh": "止於肩胛骨內緣、肩胛棘根部的是？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-11",
+  "source": "考古（109 年期中）",
+  "num": 11,
+  "stem": "Which of the following muscle originated scapula, and rotate medially when it contracted?",
+  "options": [
+   "deltoid",
+   "latissimus dorsi",
+   "teres major"
+  ],
+  "answer": 2,
+  "explain": "**大圓肌**，止於肱骨前面，所以內轉。小圓肌止於後面，外轉。",
+  "tags": [],
+  "zh": "哪條肌肉起自肩胛骨，收縮時往內轉？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-16",
+  "source": "考古（109 年期中）",
+  "num": 16,
+  "stem": "Which muscle can protract scapula and insert medial border of scapula?",
+  "options": [
+   "Rhomboid major",
+   "Pectoralis minor",
+   "Serratus anterior",
+   "Supraspinatus"
+  ],
+  "answer": 2,
+  "explain": "**前鋸肌**（長胸神經）。癱了就是翼狀肩胛。",
+  "tags": [],
+  "zh": "哪條肌肉止於肩胛骨內緣，把肩胛往前拉？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-26",
+  "source": "考古（109 年期中）",
+  "num": 26,
+  "stem": "Which of the following pairs are antagonists for each other?",
+  "options": [
+   "Supraspinatus and infraspinatus",
+   "Pectoralis major / minor",
+   "Teres major / minor",
+   "rhomboid major / minor"
+  ],
+  "answer": 2,
+  "explain": "**大圓肌內轉、小圓肌外轉**。",
+  "tags": [],
+  "zh": "哪一對肌肉互相拮抗？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-12-5",
+  "source": "考古（108 年期末）",
+  "num": 5,
+  "stem": "Radial groove fracture does not affect:",
+  "options": [
+   "arm extension",
+   "forearm flexion in forearm mid-pronation",
+   "forearm supination",
+   "index finger abduction",
+   "thumb abduction"
+  ],
+  "answer": 3,
+  "explain": "**食指外展**靠骨間肌，是**尺神經**。橈神經壞了是垂腕。",
+  "tags": [],
+  "zh": "橈神經溝骨折，何者不受影響？"
+ },
+ {
+  "id": "ms-12-12",
+  "source": "考古（108 年期末）",
+  "num": 12,
+  "stem": "The flexor digitorum profundus can:",
+  "options": [
+   "Flex carpometacarpal joint of thumb",
+   "Flex distal inter phalangeal joint of ring finger",
+   "Flex metacarpophalangeal joint of the middle finger",
+   "Flex metacarpophalangeal joint of the index finger",
+   "Flex proximal interphalangeal joint of little finger"
+  ],
+  "answer": 1,
+  "explain": "彎**遠端指間關節**。淺肌只到中節指骨，彎近端指間關節。",
+  "tags": [],
+  "zh": "屈指深肌可以做什麼？"
+ },
+ {
+  "id": "ms-12-13",
+  "source": "考古（108 年期末）",
+  "num": 13,
+  "stem": "A mover for pronating and flexing the forearm at the elbow is the ________ .",
+  "options": [
+   "Biceps brachii",
+   "Brachialis",
+   "Brachioradialis",
+   "Coracobrachialis",
+   "Triceps brachii"
+  ],
+  "answer": 2,
+  "explain": "**肱橈肌**把前臂帶回中間位置。肱二頭肌是旋後。",
+  "tags": [],
+  "zh": "能旋前又能彎手肘的是？"
+ },
+ {
+  "id": "ms-12-14",
+  "source": "考古（108 年期末）",
+  "num": 14,
+  "stem": "A mother has ”carpal tunnel syndrome”. Which of the following muscles may be inflamed?",
+  "options": [
+   "Abductor pollicis longus",
+   "Abductor pollicis",
+   "Flexor pollicis brevis",
+   "Flexor digitorum superficialis",
+   "Opponents pollicis"
+  ],
+  "answer": 3,
+  "explain": "**屈指淺肌**。隧道裡有 9 條腱（淺 4、深 4、屈拇長 1）加**正中神經**。",
+  "tags": [],
+  "zh": "腕隧道症候群，可能是哪條肌肉的腱發炎？"
+ },
+ {
+  "id": "ms-12-15",
+  "source": "考古（108 年期末）",
+  "num": 15,
+  "stem": "Which of the following muscle does not originate from the medial epicondyle of the humerus?",
+  "options": [
+   "Flexor carpi radialis",
+   "Flexor carpi ulnaris",
+   "Flexor digitorum profundus",
+   "Flexor digitorum superficialis",
+   "Pronator teres"
+  ],
+  "answer": 2,
+  "explain": "**屈指深肌**起自尺骨和骨間膜。內上髁是淺層屈肌的共同起點。",
+  "tags": [],
+  "zh": "何者不起自肱骨內上髁？"
+ },
+ {
+  "id": "ms-12-24",
+  "source": "考古（108 年期末）",
+  "num": 24,
+  "stem": "以下哪些肌肉 originate from 內上髁? I. flexor carpi radialis II. flexor carpi ulnalis III. flexor digitorum profundus IV. flexor pollicis V. longuspalmaris VI. longus pronator teres",
+  "options": [
+   "All",
+   "I, II, III, IV, V, VI",
+   "I, II, V, VI",
+   "II, III, V, VI",
+   "Only I, III"
+  ],
+  "answer": 2,
+  "explain": "淺層：**旋前圓肌、橈側屈腕肌、掌長肌、尺側屈腕肌**，中層屈指淺肌也是。",
+  "tags": []
+ },
+ {
+  "id": "h-ul1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "手臂外展的前 15 度，主要靠哪條肌肉？",
+  "options": [
+   "三角肌",
+   "棘上肌",
+   "前鋸肌",
+   "胸大肌"
+  ],
+  "answer": 1,
+  "explain": "**棘上肌**起步，三角肌接手到 90 度，再來靠斜方肌和前鋸肌轉肩胛骨。",
+  "tags": []
+ },
+ {
+  "id": "h-ul2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人推牆時肩胛骨內緣翹起來，哪條神經受傷？",
+  "options": [
+   "胸長神經",
+   "腋神經",
+   "肩胛上神經",
+   "胸背神經"
+  ],
+  "answer": 0,
+  "explain": "**胸長神經**管前鋸肌，前鋸肌把肩胛骨貼在胸壁上。乳癌腋下手術容易傷到。",
+  "tags": []
+ },
+ {
+  "id": "h-ul3",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "肱骨外科頸骨折，最可能出現什麼？",
+  "options": [
+   "垂腕",
+   "三角肌無力、肩外側麻",
+   "爪形手",
+   "拇指不能對掌"
+  ],
+  "answer": 1,
+  "explain": "外科頸旁邊是**腋神經**，管三角肌、小圓肌和肩外側的皮膚。",
+  "tags": []
+ }
+]

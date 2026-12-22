@@ -1,0 +1,111 @@
+[
+ {
+  "id": "ms-12-3",
+  "source": "考古（108 年期末）",
+  "num": 3,
+  "stem": "According to \"action-agonist-antagonist\" in order, which of the followings is wrong?",
+  "options": [
+   "arm lateral rotation-subscapularis-teres minor",
+   "inversion-tibialis anterior-fibularis longus",
+   "forced inspiration-scalene-internal intercostal muscle",
+   "supination-biceps brachii-pronator teres",
+   "thigh extension-gluteus maximus-iliopsoas muscles"
+  ],
+  "answer": 0,
+  "explain": "肩胛下肌做**內轉**，小圓肌做外轉，選項剛好寫反。",
+  "tags": [],
+  "zh": "「動作－作用肌－拮抗肌」，何者錯誤？"
+ },
+ {
+  "id": "ms-12-11",
+  "source": "考古（108 年期末）",
+  "num": 11,
+  "stem": "Which of the following muscles does not cross more than one joint?",
+  "options": [
+   "brachioradialis",
+   "psoas major",
+   "rectus femoris",
+   "sartorius",
+   "triceps brachii"
+  ],
+  "answer": 0,
+  "explain": "**肱橈肌**只跨手肘，止於橈骨莖突，沒到手腕。",
+  "tags": [],
+  "zh": "哪條肌肉只跨過一個關節？"
+ },
+ {
+  "id": "h-mg1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "一條肌肉從關節的後面跨過（膝關節除外），收縮時最可能做什麼？",
+  "options": [
+   "彎曲",
+   "伸直",
+   "外展",
+   "內轉"
+  ],
+  "answer": 1,
+  "explain": "走在**後面**就把骨頭往後拉，是伸直。膝關節在胚胎時轉了方向，所以相反。",
+  "tags": []
+ },
+ {
+  "id": "h-mg2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "大圓肌和小圓肌都從肩胛骨外側緣出發，為什麼旋轉方向相反？",
+  "options": [
+   "神經不同",
+   "長度不同",
+   "一條接肱骨前面，一條接後面",
+   "起點不同邊"
+  ],
+  "answer": 2,
+  "explain": "大圓肌繞到肱骨**前面**，拉了就內轉；小圓肌接在大結節**後面**，拉了就外轉。",
+  "tags": []
+ },
+ {
+  "id": "h-mg3",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪一條肌肉同時彎曲髖關節和伸直膝關節？",
+  "options": [
+   "股外側肌",
+   "股直肌",
+   "縫匠肌",
+   "半腱肌"
+  ],
+  "answer": 1,
+  "explain": "**股直肌**從髂前下棘出發，跨過髖和膝。縫匠肌兩個關節都彎；半腱肌伸髖、彎膝。",
+  "tags": []
+ },
+ {
+  "id": "h-mg4",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "前臂後側隔間的伸肌，主要由哪條神經支配？",
+  "options": [
+   "肌皮神經",
+   "正中神經",
+   "尺神經",
+   "橈神經"
+  ],
+  "answer": 3,
+  "explain": "上臂和前臂的**後側**都是橈神經。壞了就垂腕。",
+  "tags": []
+ },
+ {
+  "id": "h-mg5",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "Sternocleidomastoid 這個名字告訴你什麼？",
+  "options": [
+   "功能和形狀",
+   "起點和止點",
+   "大小和深度",
+   "神經和血管"
+  ],
+  "answer": 1,
+  "explain": "sterno（胸骨）＋cleido（鎖骨）是起點，mastoid（乳突）是**止點**。",
+  "tags": []
+ }
+]

@@ -1,0 +1,33 @@
+肌肉生理
+  接頭
+    ACh → nicotinic → 鈉進
+    酯酶拆掉
+    肉毒：放不出
+    重症肌無力：受體
+    破傷風：抑制沒了
+  偶聯
+    T 小管 → DHPR → RyR1
+    鈣接 troponin C
+    Tropomyosin 讓開
+  橫橋
+    ATP 接上：放開
+    水解：上膛
+    沒 ATP：屍僵
+    SERCA：收鈣
+  力量
+    徵召：小的先
+    加總 → 強直
+    長度與張力
+    等長、等張
+  纖維
+    I：耐久
+    IIa：走路
+    IIb：短跑
+    磷酸肌酸先用
+  平滑肌
+    Calmodulin → MLCK
+    Single-unit：gap junction
+    Multi-unit：各有神經
+  心肌
+    CICR
+    不強直

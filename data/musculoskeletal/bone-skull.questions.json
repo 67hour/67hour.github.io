@@ -1,0 +1,722 @@
+[
+ {
+  "id": "ms-0-2",
+  "source": "考古（解剖彙整）",
+  "num": 2,
+  "stem": "Which of the following descriptions is correct?",
+  "options": [
+   "Herniated disc compressed spinal nerve passing through vertebral foramen.",
+   "In clinic, palatine foramen is the marker to discriminate cleft palate and cleft lip.",
+   "In new born babies, anterior fontanelle is closed last to form bregma.",
+   "In traffic accident, middle meningeal artery is damaged resulting from asterion fracture.",
+   "Opening of sphenoid sinus is inferior to middle nasal conchae."
+  ],
+  "answer": 2,
+  "explain": "**前囟門最晚關**（18–24 個月），關了叫 bregma。椎間盤突出壓的是**椎間孔**的神經；翼點（pterion）骨折才傷中腦膜動脈。",
+  "tags": [],
+  "zh": "下列敘述何者正確？"
+ },
+ {
+  "id": "ms-0-4",
+  "source": "考古（解剖彙整）",
+  "num": 4,
+  "stem": "Which of the following bones contacts the oval window?",
+  "options": [
+   "Incus",
+   "Malleus",
+   "Maxillae",
+   "Stapes",
+   "Vomer"
+  ],
+  "answer": 3,
+  "explain": "**鐙骨**。順序是鼓膜 → 錘 → 砧 → 鐙 → 卵圓窗。",
+  "tags": [],
+  "zh": "哪塊骨頭接觸卵圓窗？"
+ },
+ {
+  "id": "ms-0-7",
+  "source": "考古（解剖彙整）",
+  "num": 7,
+  "stem": "Which of the following is the communication between the nasopharynx and the pterygopalatine fossa?",
+  "options": [
+   "Inferior orbital fissure",
+   "Palatine canal",
+   "Palatovaginal canal",
+   "Pterygoid canal",
+   "Sphenopalatine foramen"
+  ],
+  "answer": 2,
+  "explain": "**Palatovaginal canal**。通往鼻腔的是蝶顎孔，通往眼眶的是眶下裂。",
+  "tags": [],
+  "zh": "鼻咽和翼顎窩之間的通道是哪個？"
+ },
+ {
+  "id": "ms-0-8",
+  "source": "考古（解剖彙整）",
+  "num": 8,
+  "stem": "Which openings of the following sinuses is near the superior meatus of the nasal cavity?",
+  "options": [
+   "Ethmoid sinus and sphenoid sinus",
+   "Frontal sinus and ethmoid sinus",
+   "Frontal sinus and maxillary sinus",
+   "Maxillary sinus and sphenoid sinus",
+   "Sphenoid sinus and frontal sinus"
+  ],
+  "answer": 0,
+  "explain": "後篩竇開在上鼻道，**蝶竇**開在它後上方。額竇、上頷竇、前中篩竇都開在**中鼻道**。",
+  "tags": [],
+  "zh": "哪些鼻竇開口在上鼻道附近？"
+ },
+ {
+  "id": "ms-0-11",
+  "source": "考古（解剖彙整）",
+  "num": 11,
+  "stem": "Which of the following structures of areas locates between the sphenoid, and maxillary bone?",
+  "options": [
+   "Asterion",
+   "Foramen lacerum",
+   "Inferior orbital fissure",
+   "Jugular foramen",
+   "Optic foramen"
+  ],
+  "answer": 2,
+  "explain": "**眶下裂**。視神經管在蝶骨自己裡面，頸靜脈孔在顳骨和枕骨之間。",
+  "tags": [],
+  "zh": "蝶骨和上頷骨之間的構造是？"
+ },
+ {
+  "id": "ms-0-13",
+  "source": "考古（解剖彙整）",
+  "num": 13,
+  "stem": "Which of the following bones does not from the orbit?",
+  "options": [
+   "Ethmoid bone",
+   "Frontal bone",
+   "Lacrimal bone",
+   "Nasal bone",
+   "Palatine bone"
+  ],
+  "answer": 3,
+  "explain": "**鼻骨**。眼眶七塊：額、顴、上頷、淚、篩、蝶、顎。",
+  "tags": [],
+  "zh": "哪塊骨頭不構成眼眶？"
+ },
+ {
+  "id": "ms-0-14",
+  "source": "考古（解剖彙整）",
+  "num": 14,
+  "stem": "Which of the following bones and its structures is true?",
+  "options": [
+   "Ethmoid bone－inferior nasal conchae",
+   "Mandible－sublingual fossa",
+   "Occipital bone－internal acoustic (auditory) meatus",
+   "Parietal bone－perpendicular plate"
+  ],
+  "answer": 1,
+  "explain": "舌下窩在**下頷骨**內面。下鼻甲是獨立的骨頭；內聽道在顳骨；垂直板在篩骨和顎骨。",
+  "tags": [],
+  "zh": "骨頭和構造的配對，何者正確？"
+ },
+ {
+  "id": "ms-0-18",
+  "source": "考古（解剖彙整）",
+  "num": 18,
+  "stem": "Which of the following structures is not a bone marking that attaches to ligaments or muscles?",
+  "options": [
+   "External occipital crest",
+   "Ischial spine",
+   "Linea alba",
+   "Lesser tubercle",
+   "Radial tuberosity"
+  ],
+  "answer": 2,
+  "explain": "**白線（linea alba）**是腹部的筋膜，不是骨頭。",
+  "tags": [],
+  "zh": "何者不是供韌帶或肌肉附著的骨性標記？"
+ },
+ {
+  "id": "ms-0-19",
+  "source": "考古（解剖彙整）",
+  "num": 19,
+  "stem": "Which of the following is passed through by the facial nerve（CN Ⅶ）?",
+  "options": [
+   "Carotid canal",
+   "External acoustic meatus",
+   "Foramen ovale",
+   "Jugular foramen",
+   "Stylomastoid foramen"
+  ],
+  "answer": 4,
+  "explain": "內聽道進，**莖乳突孔**出。",
+  "tags": [],
+  "zh": "顏面神經從哪裡出顱？"
+ },
+ {
+  "id": "ms-0-22",
+  "source": "考古（解剖彙整）",
+  "num": 22,
+  "stem": "Which of the following about the hyoid bone is wrong?",
+  "options": [
+   "It articulates with the epiglottis and thyroid cartilage",
+   "It has a body, greater cornu, and less cornu.",
+   "It is an associated bone of the skull.",
+   "It is located on the same level as the 3rd cervical vertebrae.",
+   "The mylohyoid, omohyoid, stylohyoid and digastric muscles insert from it."
+  ],
+  "answer": 0,
+  "explain": "舌骨**不和任何骨頭形成關節**，只靠韌帶和肌肉吊著。高度約 C3。",
+  "tags": [],
+  "zh": "關於舌骨，何者錯誤？"
+ },
+ {
+  "id": "ms-0-26",
+  "source": "考古（解剖彙整）",
+  "num": 26,
+  "stem": "Which of the following bones composes orbit, nasal cavity and cranial fossa, but is not a part of pterygopalatine fossa？",
+  "options": [
+   "Ethmoid",
+   "Lacrimal",
+   "Maxilla",
+   "Sphenoid",
+   "Temporal"
+  ],
+  "answer": 0,
+  "explain": "**篩骨**。翼顎窩由上頷骨、蝶骨、顎骨圍成。",
+  "tags": [],
+  "zh": "哪塊骨頭參與眼眶、鼻腔和顱窩，但不參與翼顎窩？"
+ },
+ {
+  "id": "ms-0-28",
+  "source": "考古（解剖彙整）",
+  "num": 28,
+  "stem": "Most of the bones in the human skeleton are paired. Which of the following bones is single?",
+  "options": [
+   "Clavicle",
+   "Maxilla",
+   "Parietal",
+   "Patella",
+   "Vomer"
+  ],
+  "answer": 4,
+  "explain": "**犁骨**在正中間。單一的顱顏骨：額、枕、篩、蝶、犁、下頷。",
+  "tags": [],
+  "zh": "哪塊骨頭只有一個？"
+ },
+ {
+  "id": "ms-0-29",
+  "source": "考古（解剖彙整）",
+  "num": 29,
+  "stem": "Which of the following structures is a part of temporal bone?",
+  "options": [
+   "Hypoglossal foramen (canal)",
+   "Malleus",
+   "Sella turcica",
+   "Stylomastoid foramen",
+   "Temporal process"
+  ],
+  "answer": 3,
+  "explain": "**莖乳突孔**。蝶鞍在蝶骨，舌下神經管在枕骨，顳突在顴骨。",
+  "tags": [],
+  "zh": "何者是顳骨的構造？"
+ },
+ {
+  "id": "ms-0-31",
+  "source": "考古（解剖彙整）",
+  "num": 31,
+  "stem": "Which of the following structures is not a part of mandible?",
+  "options": [
+   "Sublingual fossa",
+   "Mental foramen",
+   "Mandibular fossa",
+   "Mylohyoid",
+   "Coronoid process"
+  ],
+  "answer": 2,
+  "explain": "**下頷窩（mandibular fossa）在顳骨**，用來裝下頷骨的髁突。名字會騙人。",
+  "tags": [],
+  "zh": "何者不是下頷骨的構造？"
+ },
+ {
+  "id": "ms-0-32",
+  "source": "考古（解剖彙整）",
+  "num": 32,
+  "stem": "Which of the following structures is not in palatine bone?",
+  "options": [
+   "Horizontal plate",
+   "Incisive foramen",
+   "Orbital process",
+   "Palatine canal (foramen)",
+   "Perpendicular plate"
+  ],
+  "answer": 1,
+  "explain": "**門齒孔**在上頷骨最前面。顎骨有水平板、垂直板、眶突。",
+  "tags": [],
+  "zh": "何者不在顎骨？"
+ },
+ {
+  "id": "ms-0-39",
+  "source": "考古（解剖彙整）",
+  "num": 39,
+  "stem": "Which of following structures is not formed by muscle attachment?",
+  "options": [
+   "Deltoid tuberosity",
+   "Internal occipital crest",
+   "Lesser tubercle",
+   "Linea aspera",
+   "Spine of scapula"
+  ],
+  "answer": 1,
+  "explain": "**內枕嵴**在顱內，接的是腦膜（小腦鐮）。",
+  "tags": [],
+  "zh": "何者不是肌肉附著形成的？"
+ },
+ {
+  "id": "ms-0-52",
+  "source": "考古（解剖彙整）",
+  "num": 52,
+  "stem": "Which of the following is the 3rd fused fontanelle?",
+  "options": [
+   "Anterior fontanelle",
+   "Mastoid fontanelle",
+   "Posterior fontanelle",
+   "Sphenoid fontanelle"
+  ],
+  "answer": 1,
+  "explain": "順序：後 → 蝶 → **乳突** → 前。",
+  "tags": [],
+  "zh": "第三個關閉的囟門是？"
+ },
+ {
+  "id": "ms-0-53",
+  "source": "考古（解剖彙整）",
+  "num": 53,
+  "stem": "Which of the followings is a reference point for stereotactic surgery of the brain?",
+  "options": [
+   "Asterion",
+   "Bregma",
+   "Glabella",
+   "Lambda",
+   "Pterion"
+  ],
+  "answer": 1,
+  "explain": "**Bregma**，冠狀縫和矢狀縫的交點。",
+  "tags": [],
+  "zh": "腦部立體定位手術的參考點是？"
+ },
+ {
+  "id": "ms-0-59",
+  "source": "考古（解剖彙整）",
+  "num": 59,
+  "stem": "Which of the following bones form the middle cranial fossa?",
+  "options": [
+   "Ethmoid, lacrimal and frontal bones",
+   "Ethmoid, nasal and frontal bones",
+   "Frontal, ethmoid and sphenoid bones",
+   "Sphenoid and temporal bones",
+   "Temporal and occipital bones"
+  ],
+  "answer": 3,
+  "explain": "**蝶骨和顳骨**。前顱窩：額、篩、蝶小翼；後顱窩：枕、顳。",
+  "tags": [],
+  "zh": "中顱窩由哪些骨頭組成？"
+ },
+ {
+  "id": "ms-0-61",
+  "source": "考古（解剖彙整）",
+  "num": 61,
+  "stem": "Which of the following bones and its structures is correct?",
+  "options": [
+   "Mandible-mandibular fossa",
+   "Occipital bone-occipital condyle",
+   "Radius bone-radial notch",
+   "Temporal bone-temporal process",
+   "Ulna bone-ulnar notch"
+  ],
+  "answer": 1,
+  "explain": "**枕髁**在枕骨，坐在寰椎上。橈切跡在尺骨、顳突在顴骨。",
+  "tags": [],
+  "zh": "骨頭和構造的配對，何者正確？"
+ },
+ {
+  "id": "ms-0-67",
+  "source": "考古（解剖彙整）",
+  "num": 67,
+  "stem": "Which of the followings is correct about facial bones?",
+  "options": [
+   "Lacrimal fossa consists of lacrimal and nasal bones.",
+   "Most of facial bones are a pair. Only mandible, maxilla, vomer are singular.",
+   "Palatine bone forms a part of hard palate, medial nasal wall and orbit.",
+   "Sublingual fossa is above the mylohyoid line of mandible.",
+   "Zygomatic bone contains frontal, maxillary and zygomatic processes. Zygomaticus major and minor muscles originate from this bone."
+  ],
+  "answer": 3,
+  "explain": "舌下腺窩在**下頷舌骨肌線上方**，下頷下腺窩在下方。",
+  "tags": [],
+  "zh": "關於顏面骨，何者正確？"
+ },
+ {
+  "id": "ms-0-78",
+  "source": "考古（解剖彙整）",
+  "num": 78,
+  "stem": "Which of the followings is correct?",
+  "options": [
+   "Hypophyseal fossa is medial to foramen lacerum",
+   "Olfactory foramina is dorsal to lesser wing",
+   "Perpendicular plate of ethmoid bone is lateral to perpendicular plate of palatine bone",
+   "Carotid canal is anteromedial to jugular foramen",
+   "Internal acoustic is lateral to external acoustic meatus"
+  ],
+  "answer": 0,
+  "explain": "**垂體窩**在正中間，破裂孔在兩旁，所以垂體窩較內側。",
+  "tags": [],
+  "zh": "下列位置關係何者正確？"
+ },
+ {
+  "id": "ms-0-88",
+  "source": "考古（解剖彙整）",
+  "num": 88,
+  "stem": "Which of the following is in the sphenoid bone and middle meningeal artery（中腦膜動脈）pierce to it?",
+  "options": [
+   "Foramen lacerum",
+   "Foramen ovale",
+   "Foramen rotundum",
+   "Foramen spinosum",
+   "Internal acoustic meatus"
+  ],
+  "answer": 3,
+  "explain": "**棘孔**。旁邊的卵圓孔走 V3，圓孔走 V2。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-91",
+  "source": "考古（解剖彙整）",
+  "num": 91,
+  "stem": "Which of the following sinus does not drain into middle meatus?",
+  "options": [
+   "Ethmoid sinus",
+   "Frontal sinus",
+   "Maxillary sinus",
+   "Sphenoid sinus"
+  ],
+  "answer": 3,
+  "explain": "**蝶竇**開在上鼻甲後上方的蝶篩隱窩。",
+  "tags": [],
+  "zh": "哪個鼻竇不開口在中鼻道？"
+ },
+ {
+  "id": "ms-0-98",
+  "source": "考古（解剖彙整）",
+  "num": 98,
+  "stem": "Sinuses are not found in the ____.（下列何者無竇這個構造？）",
+  "options": [
+   "Sphenoid bone（蝶骨）",
+   "Frontal bone（額骨）",
+   "Temporal bone（顳骨）",
+   "Maxillae（上頷骨）"
+  ],
+  "answer": 2,
+  "explain": "副鼻竇只有四個：額、篩、蝶、上頷。**顳骨**裡的是乳突氣室，通中耳。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-99",
+  "source": "考古（解剖彙整）",
+  "num": 99,
+  "stem": "Which of the following is not found as a part of the temporal bone?（何者不屬於顳骨？）",
+  "options": [
+   "Zygomatic process（顴突）",
+   "Mastoid process（乳突）",
+   "External acoustic meatus（外聽道）",
+   "Sella turcica（蝶鞍）"
+  ],
+  "answer": 3,
+  "explain": "**蝶鞍**在蝶骨，上面坐著腦垂腺。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-100",
+  "source": "考古（解剖彙整）",
+  "num": 100,
+  "stem": "Which of the followings are not facial bones?（下列何者不屬於顏面骨？）",
+  "options": [
+   "parietal bones（頂骨）",
+   "maxillae（上頷骨）",
+   "lacrimal bones（淚骨）",
+   "palatine bones（顎骨）"
+  ],
+  "answer": 0,
+  "explain": "**頂骨**是顱骨。顱骨 8 塊，顏面骨 14 塊。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-101",
+  "source": "考古（解剖彙整）",
+  "num": 101,
+  "stem": "The suture separates the temporal bones from the parietal bones.（下列哪一骨縫分隔出顳骨與頂 骨？）",
+  "options": [
+   "coronal suture（冠狀縫）",
+   "squamous suture（鱗狀縫）",
+   "lambdoid suture（人字縫）",
+   "frontal suture（額縫）"
+  ],
+  "answer": 1,
+  "explain": "**鱗狀縫**。冠狀縫：額和頂；人字縫：頂和枕；矢狀縫：兩塊頂骨。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-102",
+  "source": "考古（解剖彙整）",
+  "num": 102,
+  "stem": "Which of the followings does not contribute to the wall of the orbits?（下列何者沒有參與眼眶的 形成？）",
+  "options": [
+   "sphenoid bone（蝶骨）",
+   "frontal bone（額骨）",
+   "nasal bone（鼻骨）",
+   "zygomatic bone（顴骨）"
+  ],
+  "answer": 2,
+  "explain": "**鼻骨**在鼻樑，不到眼眶。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-106",
+  "source": "考古（解剖彙整）",
+  "num": 106,
+  "stem": "____is not found in the sphenoid bone.（下列何者不屬於蝶骨？）",
+  "options": [
+   "視神經管（optic canal）",
+   "頸靜脈孔（jugular foremen）",
+   "棘孔（spinal foremen）",
+   "卵圓孔（oval foremen）"
+  ],
+  "answer": 1,
+  "explain": "**頸靜脈孔**在顳骨和枕骨之間，走 IX、X、XI 和頸內靜脈。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-108",
+  "source": "考古（解剖彙整）",
+  "num": 108,
+  "stem": "Which of the following does not contribute to the nasal septum?",
+  "options": [
+   "蝶骨（Sphenoid bone）",
+   "篩骨（Ethmoid bone）",
+   "顎骨（Palatine bone）",
+   "上頷骨（Maxillary bone）"
+  ],
+  "answer": 0,
+  "explain": "鼻中隔主要是**篩骨垂直板、犁骨、軟骨**，選項中蝶骨最不相干。",
+  "tags": [],
+  "zh": "何者不構成鼻中隔？"
+ },
+ {
+  "id": "ms-1-8",
+  "source": "考古（課堂 Zuvio）",
+  "num": 8,
+  "stem": "Which of the following structure is not in the greater wing of sphenoid bone?",
+  "options": [
+   "Foramen lacerum",
+   "Foramen ovale",
+   "Foramen rotundum",
+   "Foramen spinosum"
+  ],
+  "answer": 0,
+  "explain": "大翼上有圓孔、卵圓孔、棘孔。**破裂孔**在蝶骨、顳骨、枕骨交界。",
+  "tags": [],
+  "zh": "何者不在蝶骨大翼？"
+ },
+ {
+  "id": "ms-2-4",
+  "source": "考古（107 年期中）",
+  "num": 4,
+  "stem": "In some individuals the supra-orbital foramen is incomplete and called the",
+  "options": [
+   "supra-orbital fissure",
+   "supra-orbital suture",
+   "supra-orbital fontanelle",
+   "supra-orbital notch"
+  ],
+  "answer": 3,
+  "explain": "**眶上切跡**。孔是一整圈，切跡是邊緣一個缺口。",
+  "tags": [],
+  "zh": "有些人的眶上孔沒有完整閉合，叫什麼？"
+ },
+ {
+  "id": "ms-2-5",
+  "source": "考古（107 年期中）",
+  "num": 5,
+  "stem": "The floor of the orbital complex is formed mainly by the",
+  "options": [
+   "maxilla",
+   "ethmoid",
+   "zygomatic",
+   "sphenoid"
+  ],
+  "answer": 0,
+  "explain": "**上頷骨**。下面就是上頷竇，眼睛被打時底部容易裂。",
+  "tags": [],
+  "zh": "眼眶底部主要由哪塊骨頭形成？"
+ },
+ {
+  "id": "ms-2-6",
+  "source": "考古（107 年期中）",
+  "num": 6,
+  "stem": "The pterygoid process consists of a medial plate and a lateral plate; the pterygoid process is located in the_______ bone.",
+  "options": [
+   "Lacrimal",
+   "ethmoid",
+   "sphenoid",
+   "nasal"
+  ],
+  "answer": 2,
+  "explain": "**蝶骨**往下伸，內外兩片夾著翼肌。",
+  "tags": [],
+  "zh": "翼突在哪塊骨頭？"
+ },
+ {
+  "id": "ms-2-7",
+  "source": "考古（107 年期中）",
+  "num": 7,
+  "stem": "A thickening of the frontal bone that helps protect the eye is the",
+  "options": [
+   "optic canal",
+   "supra-orbital margin",
+   "superior orbital fissure",
+   "supra-orbital notch"
+  ],
+  "answer": 1,
+  "explain": "**眶上緣**。",
+  "tags": [],
+  "zh": "額骨變厚、保護眼睛的部分是？"
+ },
+ {
+  "id": "ms-2-11",
+  "source": "考古（107 年期中）",
+  "num": 11,
+  "stem": "Identify the incorrect pair.",
+  "options": [
+   "superior orbital fissure; 1st division of cranial nerve",
+   "foramen ovale; 2nd division of cranial nerve",
+   "jugular foramen; cranial nerve",
+   "stylomastoid foramen; cranial nerve"
+  ],
+  "answer": 1,
+  "explain": "卵圓孔走 **V3**。V1 走眶上裂，V2 走圓孔。",
+  "tags": [],
+  "zh": "何者配對錯誤？"
+ },
+ {
+  "id": "ms-2-16",
+  "source": "考古（107 年期中）",
+  "num": 16,
+  "stem": "Which of the following is not correct?",
+  "options": [
+   "The suture that forms the articulation of the parietal bones with the frontal bone is the coronal suture.",
+   "Anterior and sphenoidal fontanelles form along the sagittal suture.",
+   "The four curves of the adult spinal column are not all present at birth. Cervical and lumbar are the secondary curves.",
+   "The first cervical vertebra is called the atlas."
+  ],
+  "answer": 1,
+  "explain": "前囟和蝶囟沿著**冠狀縫**，不是矢狀縫。",
+  "tags": [],
+  "zh": "何者不正確？"
+ },
+ {
+  "id": "ms-3-3",
+  "source": "考古（課堂前測）",
+  "num": 3,
+  "stem": "關於下列構造的敘述，何者正確？（Which of the following description is correct？）",
+  "options": [
+   "最早癒合的是Anterior fontanelle（Anterior fontanelle is fused at first）",
+   "Nasal septum由Palatine bone的perpendicular plate、Vomer和Septal cartilage形成（Nasal septum is consist of perpendicular plate of palatine bone, vomer, and septal cartilage）",
+   "Pterion是middle meningeal artery通過其內側的位置（Pterion is that middle meningeal artery pass inside）",
+   "Styloid process是在表面解剖學可以處摸到的構造",
+   "前唇顎裂與後唇顎裂的分界點是Greater palatine foramen（The marker that divides anterior and posterior cleft lip and palate is greater palatine foramen）"
+  ],
+  "answer": 2,
+  "explain": "**Pterion** 內側就是中腦膜動脈，骨頭又薄，被打會硬膜外出血。",
+  "tags": []
+ },
+ {
+  "id": "ms-3-5",
+  "source": "考古（課堂前測）",
+  "num": 5,
+  "stem": "下列構造和骨骼的組合，何者配對正確？",
+  "options": [
+   "Ethmoid bone and crista galli",
+   "Nasal bone and orbital process",
+   "Mandible and mandibular fossa",
+   "Sphenoid bone and carotid",
+   "Zygomatic bone and zygomatic process"
+  ],
+  "answer": 0,
+  "explain": "**雞冠（crista galli）**在篩骨，接大腦鐮。",
+  "tags": []
+ },
+ {
+  "id": "ms-3-7",
+  "source": "考古（課堂前測）",
+  "num": 7,
+  "stem": "下列何者不是腦神經（Cranial nerve, CN）穿過的位置？",
+  "options": [
+   "External acoustic meatus",
+   "Foramen oval",
+   "Hypoglossal canal",
+   "Jugular foramen",
+   "Superior orbital fissure"
+  ],
+  "answer": 0,
+  "explain": "**外耳道**只到鼓膜，沒有腦神經穿過。",
+  "tags": []
+ },
+ {
+  "id": "ms-3-10",
+  "source": "考古（課堂前測）",
+  "num": 10,
+  "stem": "下列何者不是位於蝶骨大翼（Greater wing of sphenoid bone）或由大翼組成其一部？",
+  "options": [
+   "Foramen lacerum",
+   "Foramen magnum",
+   "Foramen ovale",
+   "Foramen rotundum",
+   "Foramen spinosum"
+  ],
+  "answer": 1,
+  "explain": "**枕骨大孔**在枕骨。",
+  "tags": []
+ },
+ {
+  "id": "ms-4-2",
+  "source": "考古（109 年期中）",
+  "num": 2,
+  "stem": "Which of the following is the structure of ethmoid bone?",
+  "options": [
+   "inferior orbital fissure",
+   "orbital process",
+   "perpendicular plate",
+   "pterygoid plate",
+   "sella turcica"
+  ],
+  "answer": 2,
+  "explain": "**垂直板**，做鼻中隔的上部。",
+  "tags": [],
+  "zh": "何者是篩骨的構造？"
+ },
+ {
+  "id": "ms-4-24",
+  "source": "考古（109 年期中）",
+  "num": 24,
+  "stem": "Which of the following bones compose the orbital and nasal cavity, but is not found in cranial and pterygopalatine fossa?",
+  "options": [
+   "Ethmoid",
+   "Lacrimal",
+   "Maxilla",
+   "Sphenoid",
+   "zygomatic bone"
+  ],
+  "answer": 1,
+  "explain": "**淚骨**，很小一塊在眼眶內側。",
+  "tags": [],
+  "zh": "哪塊骨頭參與眼眶和鼻腔，但不在顱窩和翼顎窩？"
+ }
+]

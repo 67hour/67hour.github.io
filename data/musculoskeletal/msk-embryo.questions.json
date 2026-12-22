@@ -1,0 +1,417 @@
+[
+ {
+  "id": "ms-6-14",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 14,
+  "stem": "Somites complete segmentation and differentiate into myotomes, sclerotomes and dermatomes in ________ week?",
+  "options": [
+   "3rd",
+   "4th",
+   "5th",
+   "6th",
+   "7th"
+  ],
+  "answer": 1,
+  "explain": "**第 4 週**。第 3 週開始長體節。",
+  "tags": [],
+  "zh": "體節在第幾週分成肌節、骨節、皮節？"
+ },
+ {
+  "id": "ms-6-15",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 15,
+  "stem": "Which of the followings derive from primaxial myotome and hypomere?",
+  "options": [
+   "Iliocostalis thoracis",
+   "Multifidus",
+   "Omohyoid",
+   "scalene anterior",
+   "splenius capitis"
+  ],
+  "answer": 3,
+  "explain": "**前斜角肌**。",
+  "tags": [],
+  "zh": "何者同時來自 primaxial 肌節和下節（hypomere）？"
+ },
+ {
+  "id": "ms-6-16",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 16,
+  "stem": "Which of the followings derive from 2nd pharyngeal arch?",
+  "options": [
+   "Cricothyroid",
+   "levator veli palatine",
+   "stapedius",
+   "stylopharyngeus",
+   "tensor veli palatini"
+  ],
+  "answer": 2,
+  "explain": "**鐙骨肌**，CN VII。鼓膜張肌才是第 1 弓。",
+  "tags": [],
+  "zh": "何者來自第 2 咽弓？"
+ },
+ {
+  "id": "ms-6-17",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 17,
+  "stem": "Which of the following description of vertebrae formation is wrong?",
+  "options": [
+   "They are earlier than limb buds.",
+   "They derive from mesenchymal cell of notochord.",
+   "They split dense caudal and loose cranial part.",
+   "Annulus fibrosus derives from cell in caudal part.",
+   "Rib derives from costal process of thoracic vertebra."
+  ],
+  "answer": 1,
+  "explain": "椎骨來自**體節的骨節**，不是脊索。脊索只留下髓核。",
+  "tags": [],
+  "zh": "關於椎骨的形成，何者錯誤？",
+  "rep": [
+   "109 年期末"
+  ]
+ },
+ {
+  "id": "ms-6-18",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 18,
+  "stem": "Which of the followings is wrong?",
+  "options": [
+   "Crura of diaphragm derive from mesentery of esophagus.",
+   "In the limb development, upper limb rotated medially, but lower limb rotated laterally.",
+   "Inferior oblique muscles derive from 1st preotic myotome.",
+   "Somitogenesis undergoes craniocaudal segmentation.",
+   "Trabeculae cranii forms cribriform plate of ethmoid bone"
+  ],
+  "answer": 1,
+  "explain": "方向反了：**上肢外轉、下肢內轉**。",
+  "tags": [],
+  "zh": "何者錯誤？",
+  "rep": [
+   "108 年期末"
+  ]
+ },
+ {
+  "id": "ms-9-22",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 22,
+  "stem": "Which of the following muscles is derived from the 1st pharyngeal arch?",
+  "options": [
+   "Buccinator",
+   "Diaphragm",
+   "Posterior belly of the digastric muscle",
+   "Stylopharyngeus",
+   "Temporalis"
+  ],
+  "answer": 4,
+  "explain": "**顳肌**，咀嚼肌都是 V3。",
+  "tags": [],
+  "zh": "哪條肌肉來自第 1 咽弓？"
+ },
+ {
+  "id": "ms-9-23",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 23,
+  "stem": "Which of the following is derived from the membranous viscerocranium?",
+  "options": [
+   "Internal acoustic meatus",
+   "Maxilla",
+   "Sella turcica",
+   "Stapes",
+   "Thyroid cartilage"
+  ],
+  "answer": 1,
+  "explain": "**上頷骨**。顏面骨多是神經脊來的膜內骨化。",
+  "tags": [],
+  "zh": "何者來自膜性的內臟顱？"
+ },
+ {
+  "id": "ms-13-10",
+  "source": "考古（109 年期末）",
+  "num": 10,
+  "stem": "Which of embryonic cell type does muscle cell develop?",
+  "options": [
+   "ganglion cell",
+   "myotube cell",
+   "satellite cell",
+   "hematopoietic cell",
+   "myoblast cell"
+  ],
+  "answer": 4,
+  "explain": "**肌母細胞 myoblast**，融合成多核的肌管。",
+  "tags": [],
+  "zh": "肌肉細胞從哪種胚胎細胞來？"
+ },
+ {
+  "id": "ms-13-38",
+  "source": "考古（109 年期末）",
+  "num": 38,
+  "stem": "Sternal bars completely fused in ____ week.",
+  "options": [
+   "6th",
+   "7th",
+   "8th",
+   "9th",
+   "10th"
+  ],
+  "answer": 3,
+  "explain": "**第 9 週**。沒癒合就是胸骨裂。",
+  "tags": [],
+  "zh": "兩條胸骨條在第幾週完全癒合？"
+ },
+ {
+  "id": "ms-13-39",
+  "source": "考古（109 年期末）",
+  "num": 39,
+  "stem": "Which of the following derive from primaxial myotome and epimere?",
+  "options": [
+   "Multifidus",
+   "Omohyoid",
+   "Scalene anterior"
+  ],
+  "answer": 0,
+  "explain": "**多裂肌**。上節 → 背部深層肌，由脊神經**後枝**支配。",
+  "tags": [],
+  "zh": "何者來自 primaxial 肌節和上節（epimere）？"
+ },
+ {
+  "id": "ms-13-40",
+  "source": "考古（109 年期末）",
+  "num": 40,
+  "stem": "Which of the followings derived from 4th pharyngeal arch?",
+  "options": [
+   "Cricothyroid",
+   "Incus",
+   "Mylohyoid",
+   "Stapedius",
+   "Tensor veli palatini"
+  ],
+  "answer": 0,
+  "explain": "**環甲肌**，上喉神經外枝。",
+  "tags": [],
+  "zh": "何者來自第 4 咽弓？"
+ },
+ {
+  "id": "ms-13-41",
+  "source": "考古（109 年期末）",
+  "num": 41,
+  "stem": "Which of the following is correct?",
+  "options": [
+   "Ala temporalis forms squamous part of temporal bone.",
+   "Crura of diaphragm derived from mesentery of esophagus.",
+   "Inferior oblique muscle is derived from all three preotic myotomes.",
+   "In the limb development, upper limb rotated medially, but lower limb rotated laterally.",
+   "Somitogenesis undergoes caudal-cranial segmentation."
+  ],
+  "answer": 1,
+  "explain": "**橫膈的腳來自食道繫膜**。",
+  "tags": [],
+  "zh": "何者正確？"
+ },
+ {
+  "id": "ms-13-44",
+  "source": "考古（109 年期末）",
+  "num": 44,
+  "stem": "Which of the following is not derived from costal process?",
+  "options": [
+   "ala of sacrum",
+   "rib",
+   "transverse process of cervical vertebrae",
+   "transverse process of lumbar vertebrae",
+   "transverse process of thoracic vertebrae"
+  ],
+  "answer": 4,
+  "explain": "胸椎的 costal process 變成**肋骨**，不是橫突。",
+  "tags": [],
+  "zh": "何者不是從 costal process 來的？"
+ },
+ {
+  "id": "ms-13-45",
+  "source": "考古（109 年期末）",
+  "num": 45,
+  "stem": "______ may compress brachial plexus or subclavian artery producing neurovascular symptoms.",
+  "options": [
+   "hemivertebra",
+   "accessory cervical ribs",
+   "acrania",
+   "upper limb rotate medially",
+   "hypomere disappear"
+  ],
+  "answer": 1,
+  "explain": "**頸肋**，C7 的 costal process 沒退化。",
+  "tags": [],
+  "zh": "什麼會壓到臂神經叢或鎖骨下動脈？"
+ },
+ {
+  "id": "ms-14-11",
+  "source": "考古（110 年期末）",
+  "num": 11,
+  "stem": "Which of the following is not induced by neural tube?",
+  "options": [
+   "Posterior scalene",
+   "Rhomboid major",
+   "Semispinalis cervices",
+   "Sternohyoid",
+   "Transversus thoracis muscle"
+  ],
+  "answer": 3,
+  "explain": "**胸骨舌骨肌**屬於 abaxial，受側板影響。背部深層肌才受神經管誘導。",
+  "tags": [],
+  "zh": "何者不是由神經管誘導的？"
+ },
+ {
+  "id": "ms-14-12",
+  "source": "考古（110 年期末）",
+  "num": 12,
+  "stem": "Which of the following is derived from lateral plate mesoderm?",
+  "options": [
+   "Bicep brachii",
+   "Intervertebral disc",
+   "Petrous region of temporal bone",
+   "Rib",
+   "Sternum"
+  ],
+  "answer": 4,
+  "explain": "**胸骨**和四肢骨。椎骨、肋骨、骨骼肌來自軸旁中胚層。",
+  "tags": [],
+  "zh": "何者來自側板中胚層？"
+ },
+ {
+  "id": "ms-14-13",
+  "source": "考古（110 年期末）",
+  "num": 13,
+  "stem": "Which of the followings is correct?",
+  "options": [
+   "Apical ectodermal ridge controls the proximodistal axis of limb growing.",
+   "Cells of ventromedial lip of somite migrate to form vertebrae.",
+   "Cells of ventromedial lip of somite become myotomal.",
+   "Lower limb bud appeared earlier than upper limb buds.",
+   "Segmentation of somite is form caudal to cranial end."
+  ],
+  "answer": 0,
+  "explain": "**AER** 管遠近軸。ZPA（SHH）管前後軸，背側外胚層（Wnt7a）管背腹軸。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "ms-14-14",
+  "source": "考古（110 年期末）",
+  "num": 14,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Accessory ribs most appear in lumber region.",
+   "Acrania is related to sclerotomes migrate towards the neural tube and notochord",
+   "Hiatal hernia（食道裂孔疝氣）is related to formation of septum transversum.",
+   "Lip cleft is associated to primary pharyngeal arch developing",
+   "Scoliosis（脊柱側彎）is produced by failure of segmental sclerotome splitting."
+  ],
+  "answer": 1,
+  "explain": "無顱症是**神經孔沒關好**，頭骨長不出來，不是骨節移動的問題。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "h-em1",
+  "source": "國考（100-2，骨肌共筆收錄）",
+  "num": 1,
+  "stem": "在脊柱形成時，胚胎初期出現的脊索（notochord）最後的發育結果是？",
+  "options": [
+   "骨化並成為椎骨的一部分",
+   "轉變為滑液關節（synovial joint）",
+   "構成軟骨關節",
+   "退化並侷限在椎間盤內"
+  ],
+  "answer": 3,
+  "explain": "脊索大部分退化，只剩**椎間盤中央的髓核**。",
+  "tags": []
+ },
+ {
+  "id": "h-em2",
+  "source": "國考（108-1，骨肌共筆收錄）",
+  "num": 1,
+  "stem": "下列何者衍生自脊索（notochord）？",
+  "options": [
+   "椎體（body of vertebra）",
+   "髓核（nucleus pulposus）",
+   "纖維環（anulus fibrosus）",
+   "椎弓（vertebral arch）"
+  ],
+  "answer": 1,
+  "explain": "只有**髓核**。其他三個都來自體節的骨節。",
+  "tags": []
+ },
+ {
+  "id": "h-em3",
+  "source": "國考（102-2，骨肌共筆收錄）",
+  "num": 1,
+  "stem": "下列何者不是由膜內骨化（intramembranous ossification）方式形成？",
+  "options": [
+   "上頷骨（maxilla）",
+   "下頷骨（mandible）",
+   "顳骨岩部（petrous part of temporal bone）",
+   "頂骨（parietal bone）"
+  ],
+  "answer": 2,
+  "explain": "**顱底是軟骨內骨化**，岩部來自耳囊軟骨。頭蓋和臉是膜內骨化。",
+  "tags": []
+ },
+ {
+  "id": "h-em4",
+  "source": "國考（97-1，骨肌共筆收錄）",
+  "num": 1,
+  "stem": "下列那一項構造的胚胎起源與第二對咽弓（pharyngeal arch）無關？",
+  "options": [
+   "砧骨",
+   "莖突",
+   "莖突舌骨韌帶",
+   "舌骨之小角部"
+  ],
+  "answer": 0,
+  "explain": "**錘骨、砧骨是第 1 弓**。第 2 弓：鐙骨、莖突、莖突舌骨韌帶、舌骨小角。",
+  "tags": []
+ },
+ {
+  "id": "h-em5",
+  "source": "國考（骨肌共筆收錄）",
+  "num": 1,
+  "stem": "下列何處的肌肉組織不是衍生自中胚層（mesoderm）？",
+  "options": [
+   "肋間（intercostal region）",
+   "虹膜（iris）",
+   "心臟（heart）",
+   "消化道（digestive tract）"
+  ],
+  "answer": 1,
+  "explain": "**虹膜**的瞳孔括約肌和擴大肌來自神經外胚層（視杯）。",
+  "tags": []
+ },
+ {
+  "id": "h-em6",
+  "source": "國考（109-2，骨肌共筆收錄）",
+  "num": 1,
+  "stem": "關於顱骨（cranium）發育的敘述，何項錯誤？",
+  "options": [
+   "起源於腦組織周圍之間質組織",
+   "部分神經顱（neurocranium）由多塊軟骨癒合形成",
+   "臟顱（viscerocranium）是大腦的主要保護結構",
+   "第一、二對咽弓（pharyngeal arch）參與軟骨性臟顱的形成"
+  ],
+  "answer": 2,
+  "explain": "保護大腦的是**神經顱**，臟顱是臉。",
+  "tags": []
+ },
+ {
+  "id": "h-em7",
+  "source": "國考（110-1，骨肌共筆收錄）",
+  "num": 1,
+  "stem": "下列何者源自體節之生骨節（sclerotome）的間質細胞？",
+  "options": [
+   "脊椎骨（vertebra）",
+   "髓核（nucleus pulposus）",
+   "顱骨（cranium）",
+   "四肢骨（appendicular skeleton）"
+  ],
+  "answer": 0,
+  "explain": "**椎骨和肋骨**來自骨節。髓核是脊索，四肢骨是側板，臉骨多是神經脊。",
+  "tags": []
+ }
+]

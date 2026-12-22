@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "ms-0-10",
+  "source": "考古（解剖彙整）",
+  "num": 10,
+  "stem": "The articulation between the 4th metacarpal bone and proximal phalange of the finger is?",
+  "options": [
+   "Condylar",
+   "Hinge",
+   "Pivot",
+   "Plane",
+   "Saddle"
+  ],
+  "answer": 0,
+  "explain": "掌指關節是**髁狀關節**，可以彎伸和左右張開。",
+  "tags": [],
+  "zh": "第四掌骨和近端指骨之間是哪種關節？"
+ },
+ {
+  "id": "ms-0-15",
+  "source": "考古（解剖彙整）",
+  "num": 15,
+  "stem": "The lateral malleolus is the structure of",
+  "options": [
+   "Femur",
+   "Fibula",
+   "Humerus",
+   "Tibia",
+   "Ulna"
+  ],
+  "answer": 1,
+  "explain": "**腓骨**遠端。內踝是脛骨。",
+  "tags": [],
+  "zh": "外踝屬於哪塊骨頭？"
+ },
+ {
+  "id": "ms-0-17",
+  "source": "考古（解剖彙整）",
+  "num": 17,
+  "stem": "Which of the following joints have more stability than others?",
+  "options": [
+   "Coronal suture",
+   "Glenohumeral joint",
+   "Metacarpophalangeal joint",
+   "Pubic symphysis",
+   "Sternoclavicular joint"
+  ],
+  "answer": 0,
+  "explain": "**縫**不會動，所以最穩。穩定和靈活是相反的，肩關節最靈活也最常脫臼。",
+  "tags": [],
+  "zh": "哪個關節最穩定？"
+ },
+ {
+  "id": "ms-0-23",
+  "source": "考古（解剖彙整）",
+  "num": 23,
+  "stem": "Which of the followings about the scapula is correct?",
+  "options": [
+   "The acromion articulates with medial end of the clavicle.",
+   "All are on the posterior surface of the scapula.",
+   "The superior tubercle of the glenoid cavity is the insertion of the pectoralis major.",
+   "The supraspinatus inserts on the posterior surface of the lesser tubercle.",
+   "The muscle on the infraspinous fossa can rotate the arm laterally."
+  ],
+  "answer": 4,
+  "explain": "棘下肌在棘下窩，做**外轉**。肩峰接的是鎖骨外側端；棘上肌止於大結節。",
+  "tags": [],
+  "zh": "關於肩胛骨，何者正確？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-24",
+  "source": "考古（解剖彙整）",
+  "num": 24,
+  "stem": "The elbow joint",
+  "options": [
+   "Can flex, extend, invert and evert the palm.",
+   "Consist of the humeroradial, humeroulnar, and radioulnar joints.",
+   "Contains the radial collateral ligament to fix the radioulnar joint.",
+   "Is a fibrous joint.",
+   "Is moved by the brachialis, biceps, brachii, triceps brachii, and coracobrachialis."
+  ],
+  "answer": 1,
+  "explain": "三個關節共用一個囊：**肱尺、肱橈、近端橈尺**。固定橈骨頭的是環狀韌帶。",
+  "tags": [],
+  "zh": "關於肘關節，何者正確？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-25",
+  "source": "考古（解剖彙整）",
+  "num": 25,
+  "stem": "Which of the following is not a proximal structure in the humerus？",
+  "options": [
+   "Olecranon fossa",
+   "Greater tubercle",
+   "Head of humerus",
+   "Surgical neck",
+   "Deltoid tuberosity"
+  ],
+  "answer": 0,
+  "explain": "**鷹嘴窩**在遠端後面，伸直時裝尺骨鷹嘴。",
+  "tags": [],
+  "zh": "何者不在肱骨近端？"
+ },
+ {
+  "id": "ms-0-27",
+  "source": "考古（解剖彙整）",
+  "num": 27,
+  "stem": "Which of the following joints is not condylar joint?",
+  "options": [
+   "Atlanto-occipital joint",
+   "Carpometacarpal joint",
+   "Knuckle joint",
+   "Radiocarpal joint"
+  ],
+  "answer": 1,
+  "explain": "題目指拇指的**腕掌關節**，是鞍狀關節。寰枕、掌指、橈腕都是髁狀（橢圓）。",
+  "tags": [],
+  "zh": "何者不是髁狀關節？"
+ },
+ {
+  "id": "ms-0-33",
+  "source": "考古（解剖彙整）",
+  "num": 33,
+  "stem": "Which of following pairs forms the correlative joints?",
+  "options": [
+   "Capitulum & Head of radius → Humeroradial joint of elbow joint",
+   "Coronoid process & Glenoid cavity → Shoulder joint",
+   "Head of fibula & Lateral condyle of femur → Knee joint",
+   "Medial & Lateral malleolus → Ankle joint",
+   "Parietal & Temporal bone → Sagittal suture"
+  ],
+  "answer": 0,
+  "explain": "**肱骨小頭對橈骨頭**。盂窩對的是肱骨頭；腓骨頭不參與膝關節；頂骨和顳骨之間是鱗狀縫。",
+  "tags": [],
+  "zh": "何者是正確的關節配對？"
+ },
+ {
+  "id": "ms-0-34",
+  "source": "考古（解剖彙整）",
+  "num": 34,
+  "stem": "Which of the following structures is at the distal side of correlative bones?",
+  "options": [
+   "Gluteal tuberosity - Femur",
+   "Intertubercular sulcus (groove) - Humerus",
+   "Medial condyle - Tibia",
+   "Radial tuberosity - Radius",
+   "Styloid process – Ulna"
+  ],
+  "answer": 4,
+  "explain": "尺骨**莖突**。其他都在近端；尺骨和橈骨的「頭」一個在遠端、一個在近端。",
+  "tags": [],
+  "zh": "何者在骨頭的遠端？"
+ },
+ {
+  "id": "ms-0-35",
+  "source": "考古（解剖彙整）",
+  "num": 35,
+  "stem": "Which of followings does not characterize the clavicle?",
+  "options": [
+   "Septum Articulated with manubrium of sternum",
+   "Coned-shaped sternal end",
+   "Flat acromial end",
+   "Lateral 1/3 concave posteriorly",
+   "Smooth inferiorly"
+  ],
+  "answer": 4,
+  "explain": "鎖骨**上面平滑、下面粗糙**，下面有錐狀結節和斜方線。",
+  "tags": [],
+  "zh": "何者不是鎖骨的特徵？"
+ },
+ {
+  "id": "ms-0-38",
+  "source": "考古（解剖彙整）",
+  "num": 38,
+  "stem": "Which of the following fossa contains muscle?",
+  "options": [
+   "Infraspinous fossa",
+   "Mandibular fossa",
+   "Middle cranial fossa",
+   "Olecranon fossa",
+   "Pterygopalatine fossa"
+  ],
+  "answer": 0,
+  "explain": "**棘下窩**裝棘下肌。",
+  "tags": [],
+  "zh": "哪個窩裝著肌肉？"
+ },
+ {
+  "id": "ms-0-40",
+  "source": "考古（解剖彙整）",
+  "num": 40,
+  "stem": "Which of following ligaments does not fix the correlative bones or joints?",
+  "options": [
+   "Annular ligament-proximal radioulnar joint",
+   "Anterior longitudinal ligament-lumbar vertebra and sacrum",
+   "Conoid ligament-scapula and clavicle",
+   "Cruciate ligament-tibia and patella",
+   "Sacrospinous ligament-sacrum and ischium"
+  ],
+  "answer": 3,
+  "explain": "十字韌帶接**脛骨和股骨**。接髕骨和脛骨的是髕韌帶。",
+  "tags": [],
+  "zh": "哪條韌帶的配對是錯的？"
+ },
+ {
+  "id": "ms-0-41",
+  "source": "考古（解剖彙整）",
+  "num": 41,
+  "stem": "The types of elbow joint is ?",
+  "options": [
+   "Condylar and pivot",
+   "Condylar and saddle",
+   "Hinge and pivot",
+   "Hinge and saddle",
+   "Saddle and plate joint"
+  ],
+  "answer": 2,
+  "explain": "**樞紐**（彎伸）加**車軸**（旋前旋後）。",
+  "tags": [],
+  "zh": "肘關節是哪些類型？"
+ },
+ {
+  "id": "ms-0-43",
+  "source": "考古（解剖彙整）",
+  "num": 43,
+  "stem": "Which of the followings does not compose knee joint?",
+  "options": [
+   "Cruciate ligament",
+   "Head of fibula",
+   "Medial condyle of femur",
+   "Meniscus",
+   "Patella"
+  ],
+  "answer": 1,
+  "explain": "**腓骨頭**只跟脛骨接，不碰股骨。",
+  "tags": [],
+  "zh": "何者不構成膝關節？"
+ },
+ {
+  "id": "ms-0-44",
+  "source": "考古（解剖彙整）",
+  "num": 44,
+  "stem": "Which of the followings is not appropriate for surface anatomy?",
+  "options": [
+   "Gluteal tuberosity",
+   "Lateral malleolus",
+   "Mastoid process",
+   "Olecranon",
+   "Pisiform bone"
+  ],
+  "answer": 0,
+  "explain": "**臀肌粗隆**在股骨後面，被厚厚的肌肉蓋住，摸不到。",
+  "tags": [],
+  "zh": "何者不適合當表面解剖的標記？"
+ },
+ {
+  "id": "ms-0-46",
+  "source": "考古（解剖彙整）",
+  "num": 46,
+  "stem": "Flat feet or fallen arches results from dropped medial longitudinal arch. This arch is formed between bones and ligaments. Which of the following bones does not participate?",
+  "options": [
+   "Calcaneus",
+   "Cuboid",
+   "Medial cuneiform",
+   "1st metatarsal",
+   "Navicular bone"
+  ],
+  "answer": 1,
+  "explain": "**骰骨**在外側縱弓。內側：跟、距、舟、三塊楔骨、第 1–3 蹠骨。",
+  "tags": [],
+  "zh": "內側縱弓塌了是扁平足，何者不屬於內側縱弓？"
+ },
+ {
+  "id": "ms-0-54",
+  "source": "考古（解剖彙整）",
+  "num": 54,
+  "stem": "Which of the followings is correct in the clavicle?",
+  "options": [
+   "Lateral end is cone-shaped",
+   "Conoid tubercle is in the inferior surface of acromial end",
+   "It articulates with sternum in the level of sternal angle",
+   "It is convex anteriorly in the lateral part",
+   "It is one of axial skeletons that attach upper limb by scapula"
+  ],
+  "answer": 1,
+  "explain": "**錐狀結節**在外側端的下面，接喙鎖韌帶。",
+  "tags": [],
+  "zh": "關於鎖骨，何者正確？"
+ },
+ {
+  "id": "ms-0-58",
+  "source": "考古（解剖彙整）",
+  "num": 58,
+  "stem": "Which of the followings does not articulates with head of radius?",
+  "options": [
+   "Capitulum",
+   "Radial fossa",
+   "Radial notch",
+   "Trochlea"
+  ],
+  "answer": 3,
+  "explain": "**滑車**接尺骨。橈骨頭接肱骨小頭和尺骨橈切跡。",
+  "tags": [],
+  "zh": "何者不和橈骨頭形成關節？"
+ },
+ {
+  "id": "ms-0-62",
+  "source": "考古（解剖彙整）",
+  "num": 62,
+  "stem": "Which of the followings is wrong in the shoulder joint?",
+  "options": [
+   "It consists of head of humerus and glenoid cavity",
+   "It is a ball-socket joint",
+   "It can adduct and abduct by muscles",
+   "The joint mobility is greater than hip joint",
+   "Trapezoid, coracohumeral, glenohumeral and transverse humeral ligaments can fix the joint"
+  ],
+  "answer": 4,
+  "explain": "**斜方韌帶**是喙鎖韌帶的一部分，固定的是肩鎖關節，不是肩關節。",
+  "tags": [],
+  "zh": "關於肩關節，何者錯誤？"
+ },
+ {
+  "id": "ms-0-66",
+  "source": "考古（解剖彙整）",
+  "num": 66,
+  "stem": "Which of the followings is correct about knee joint?",
+  "options": [
+   "It consists of the condyles of femur and the fossa in the tibia.",
+   "It is a condylar joint between femur and tibia.",
+   "There are anterior and posterior cruciate ligaments between medial lateral condyles of femur.",
+   "There are collateral ligaments in anterior and posterior surface of knee joint.",
+   "There are menisci between the condyles of femur and patella."
+  ],
+  "answer": 2,
+  "explain": "股骨和脛骨之間有**前、後十字韌帶**，在關節囊內、滑膜外。",
+  "tags": [],
+  "zh": "關於膝關節，何者正確？"
+ },
+ {
+  "id": "ms-0-70",
+  "source": "考古（解剖彙整）",
+  "num": 70,
+  "stem": "Arrange the following joints in mobility order from greater to lesser. ○1 Ankle joint ○2 Atlanto-occipital joint ○3 Carpometacarpal joint of thumb ○4 Radioulnar joint ○5 Tarsometatarsal joint",
+  "options": [
+   "○1 ○3 ○4 ○5 ○2",
+   "○2 ○3 ○1 ○4 ○5",
+   "○3 ○2 ○4 ○1 ○5",
+   "○4 ○3 ○2 ○5 ○1",
+   "○5 ○3 ○2 ○1 ○4"
+  ],
+  "answer": 2,
+  "explain": "球窩 > 鞍狀 > 髁狀 > 樞紐 > 平面，軸愈多愈靈活。",
+  "tags": [],
+  "zh": "把關節依活動度由大到小排列。"
+ },
+ {
+  "id": "ms-0-79",
+  "source": "考古（解剖彙整）",
+  "num": 79,
+  "stem": "Which of the followings is wrong?",
+  "options": [
+   "Deltoid tuberosity is the insertion of deltoid muscle",
+   "Gluteal tuberosity is the insertion of gluteal muscle",
+   "Ischial tuberosity is the attachment of sacrotuberous ligament",
+   "Radial tuberosity is the insertion of brachialis muscle",
+   "Tibial tuberosity is the attachment of patellar ligament"
+  ],
+  "answer": 3,
+  "explain": "橈骨粗隆接的是**肱二頭肌**。肱肌接尺骨粗隆。",
+  "tags": [],
+  "zh": "下列何者錯誤？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-80",
+  "source": "考古（解剖彙整）",
+  "num": 80,
+  "stem": "Which of the following is not in the proximal part of bone?",
+  "options": [
+   "Adductor tubercle",
+   "Greater tubercle",
+   "Radial tuberosity",
+   "Tibial tuberosity",
+   "Trochlear notch"
+  ],
+  "answer": 0,
+  "explain": "**內收肌結節**在股骨遠端內側。",
+  "tags": [],
+  "zh": "何者不在骨頭的近端？"
+ },
+ {
+  "id": "ms-0-81",
+  "source": "考古（解剖彙整）",
+  "num": 81,
+  "stem": "Which of the following is not a bone of lower limb?",
+  "options": [
+   "Cuneiform",
+   "Femur",
+   "Lunate",
+   "Navicular",
+   "Talus"
+  ],
+  "answer": 2,
+  "explain": "**月狀骨**是腕骨。",
+  "tags": [],
+  "zh": "何者不是下肢骨？"
+ },
+ {
+  "id": "ms-0-85",
+  "source": "考古（解剖彙整）",
+  "num": 85,
+  "stem": "The most lateral and proximal carpal is ____",
+  "options": [
+   "hamate",
+   "navicular",
+   "pisiform",
+   "scaphoid",
+   "trapezium"
+  ],
+  "answer": 3,
+  "explain": "**舟狀骨 scaphoid**。跌倒手撐地最容易斷，血流差、容易壞死。",
+  "tags": [],
+  "zh": "最外側、最近端的腕骨是？"
+ },
+ {
+  "id": "ms-0-86",
+  "source": "考古（解剖彙整）",
+  "num": 86,
+  "stem": "Which of the following is a structure for patellar ligament attaching?",
+  "options": [
+   "anterior border",
+   "lateral epicondyle",
+   "medial condyle",
+   "lateral malleolus",
+   "tibia tuberosity"
+  ],
+  "answer": 4,
+  "explain": "**脛骨粗隆**。",
+  "tags": [],
+  "zh": "髕韌帶接在哪裡？"
+ },
+ {
+  "id": "ms-0-87",
+  "source": "考古（解剖彙整）",
+  "num": 87,
+  "stem": "Which of the following pairs of actions and joint is correct?",
+  "options": [
+   "abduction and elbow joint",
+   "adduction and intertarsal joint",
+   "flexion and tibiofibular joint",
+   "protraction and temporomandibular joint",
+   "rotation and atlanto-occipital joint"
+  ],
+  "answer": 3,
+  "explain": "顳下頷關節可以**前伸**。",
+  "tags": [],
+  "zh": "動作和關節的配對，何者正確？"
+ },
+ {
+  "id": "ms-0-93",
+  "source": "考古（解剖彙整）",
+  "num": 93,
+  "stem": "Which of the following fossae does not contain muscle?",
+  "options": [
+   "Coronoid fossa",
+   "Iliac fossa",
+   "Infraspinous fossa",
+   "Subscapular fossa",
+   "Supraspinous fossa"
+  ],
+  "answer": 0,
+  "explain": "**冠狀窩**裝的是尺骨冠狀突，不是肌肉。",
+  "tags": [],
+  "zh": "哪個窩裡沒有肌肉？"
+ },
+ {
+  "id": "ms-0-94",
+  "source": "考古（解剖彙整）",
+  "num": 94,
+  "stem": "The large bump in the central region of the humerus is an attachment point for the major muscle of the shoulder, the deltoid, and is called the ____.（肱骨中央區域凸起的大隆起是肩部主要肌肉 的三角肌附著點，稱為：）",
+  "options": [
+   "deltoid tubercle",
+   "deltoid tuberosity",
+   "deltoid condyle",
+   "deltoid crest"
+  ],
+  "answer": 1,
+  "explain": "**三角肌粗隆**，後面就是橈神經溝。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-96",
+  "source": "考古（解剖彙整）",
+  "num": 96,
+  "stem": "In anatomical position, the thumb is ____to the index finger.（依解剖位置而言，拇指在食指 的甚麼方位？）",
+  "options": [
+   "Proximal（近端）",
+   "Distal（遠端）",
+   "Medial（內側）",
+   "Lateral（外側）"
+  ],
+  "answer": 3,
+  "explain": "手心向前，拇指在**外側**。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-97",
+  "source": "考古（解剖彙整）",
+  "num": 97,
+  "stem": "The is the crural region of the body.",
+  "options": [
+   "Thigh（大腿）",
+   "Leg（小腿）",
+   "Arm（上臂）",
+   "Forearm（前臂）"
+  ],
+  "answer": 1,
+  "explain": "**小腿**。Femoral 是大腿，brachial 是上臂，antebrachial 是前臂。",
+  "tags": [],
+  "zh": "身體的 crural region 指哪裡？"
+ },
+ {
+  "id": "ms-0-104",
+  "source": "考古（解剖彙整）",
+  "num": 104,
+  "stem": "Which of the followings does not belong to the femur?（下列何者不屬於股骨？）",
+  "options": [
+   "大結節（Greater tubercle）",
+   "頭小凹（Fovea capitis）",
+   "內髁（Medial condyle）",
+   "大轉子（Greater trochanter）"
+  ],
+  "answer": 0,
+  "explain": "**大結節**在肱骨。股骨的是大、小轉子。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-110",
+  "source": "考古（解剖彙整）",
+  "num": 110,
+  "stem": "Which of the followings has the highest mobility?",
+  "options": [
+   "肘關節（elbow joint）",
+   "盂肱關節（glenohumeral joint）",
+   "髖關節（hip joint）",
+   "踝關節（ankle joint）"
+  ],
+  "answer": 1,
+  "explain": "**球窩關節**是三軸，最靈活。",
+  "tags": [],
+  "zh": "何者活動度最大？"
+ },
+ {
+  "id": "ms-0-111",
+  "source": "考古（解剖彙整）",
+  "num": 111,
+  "stem": "Which of the followings does not belong to the hinge joint?（以下哪一項不屬於鉸鏈關節）",
+  "options": [
+   "肘關節（elbow joint）",
+   "盂肱關節（glenohumeral joint）",
+   "指間關節（interphalangeal joint）",
+   "踝關節（ankle joint）"
+  ],
+  "answer": 1,
+  "explain": "**肩關節**是球窩。肘、膝、踝、指間是樞紐。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-112",
+  "source": "考古（解剖彙整）",
+  "num": 112,
+  "stem": "Which of the followings belongs to pivot joint?（以下哪一項屬於樞軸關節）",
+  "options": [
+   "寰椎與軸椎間關節（joint between atlas and axis）",
+   "寰椎與枕骨間關節（joint between atlas and occipital bone）",
+   "肘關節（elbow joint）",
+   "指間關節（interphalangeal joint）"
+  ],
+  "answer": 0,
+  "explain": "**寰樞關節**，搖頭說「不」靠它。點頭靠寰枕關節。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-113",
+  "source": "考古（解剖彙整）",
+  "num": 113,
+  "stem": "Surgical neck is a region particularly vulnerable to fracture, and where is the surgical neck located? （肱骨的外科頸因容易骨折而得名，這外科頸位於何處？）",
+  "options": [
+   "大、小結節遠側端（distal ends of greater and lesser tubercles）",
+   "肱骨體中央（middle portion of humeral shaft）",
+   "肱骨滑車遠側端（distal end of trochlea of the Humerus）",
+   "肱骨遠側端（distal end of Humerus）"
+  ],
+  "answer": 0,
+  "explain": "外科頸在**大小結節的下方**，旁邊是腋神經，斷了三角肌會無力。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-114",
+  "source": "考古（解剖彙整）",
+  "num": 114,
+  "stem": "Which of the followings is not at the proximal end of the ulna?（下列何者不在尺骨的近端上）",
+  "options": [
+   "鷹嘴（olecranon）",
+   "橈骨窩（radial fossa）",
+   "橈骨切跡（radial notch）",
+   "冠狀突（coronoid process）"
+  ],
+  "answer": 1,
+  "explain": "**橈骨窩**在肱骨遠端，彎手肘時裝橈骨頭。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-115",
+  "source": "考古（解剖彙整）",
+  "num": 115,
+  "stem": "Which of the followings is not a carpal bone?（下列何者不屬於腕骨？）",
+  "options": [
+   "月狀骨（lunate）",
+   "豆狀骨（pisiform）",
+   "舟狀骨（navicular）",
+   "大菱形骨（trapezium）"
+  ],
+  "answer": 2,
+  "explain": "**Navicular** 是腳的舟狀骨，手的叫 scaphoid。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-116",
+  "source": "考古（解剖彙整）",
+  "num": 116,
+  "stem": "Bones of the shoulder girdle include:（所謂肩帶骨指的是：）",
+  "options": [
+   "鎖骨與肩胛骨（clavicle and scapula）",
+   "肩胛骨與胸骨（scapula and sternum）",
+   "肩胛骨與肱骨（scapula and humerus）",
+   "肱骨與鎖骨（Humerus and clavicle）"
+  ],
+  "answer": 0,
+  "explain": "**鎖骨＋肩胛骨**。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-117",
+  "source": "考古（解剖彙整）",
+  "num": 117,
+  "stem": "Which of the followings articulates both with tibia and fibula?（下列何者與脛骨和腓骨均形成關 結？）",
+  "options": [
+   "距骨（talus）",
+   "股骨（femur）",
+   "臏骨（patella）",
+   "跟骨（calcaneous）"
+  ],
+  "answer": 0,
+  "explain": "**距骨**夾在內踝（脛骨）和外踝（腓骨）之間。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-118",
+  "source": "考古（解剖彙整）",
+  "num": 118,
+  "stem": "The skeleton of the free lower limbs have: ____bones.（自由下肢骨共計有多少骨骼？）",
+  "options": [
+   "30",
+   "32",
+   "60",
+   "62"
+  ],
+  "answer": 2,
+  "explain": "每邊 30 塊：股、髕、脛、腓共 4，跗骨 7，蹠骨 5，趾骨 14，兩邊 **60**。",
+  "tags": []
+ },
+ {
+  "id": "ms-1-2",
+  "source": "考古（課堂 Zuvio）",
+  "num": 2,
+  "stem": "Which of the following bones is the most lateral and proximal carpal bone which is attached by flexor retinaculum?",
+  "options": [
+   "Cuboid bone",
+   "Lateral cuneiform bone",
+   "Navicular bone",
+   "Pisiform bone",
+   "Scaphoid bone"
+  ],
+  "answer": 4,
+  "explain": "**舟狀骨**。支持帶內側接豌豆骨、鉤骨，外側接舟狀骨、大多角骨。",
+  "tags": [],
+  "zh": "哪塊腕骨最外側、最近端，而且接屈肌支持帶？"
+ },
+ {
+  "id": "ms-1-4",
+  "source": "考古（課堂 Zuvio）",
+  "num": 4,
+  "stem": "Which of the following joints belong to hinge joint?",
+  "options": [
+   "Glenohumeral joint",
+   "Metacarpophalangeal joint",
+   "Pubic symphysis",
+   "Radioulnar joint",
+   "Temporomandibular joint"
+  ],
+  "answer": 4,
+  "explain": "**顳下頷關節**可以開合，還可以滑動。肩是球窩，掌指是髁狀。",
+  "tags": [],
+  "zh": "何者屬於樞紐關節？"
+ },
+ {
+  "id": "ms-2-1",
+  "source": "考古（107 年期中）",
+  "num": 1,
+  "stem": "Identify the incorrect pair.",
+  "options": [
+   "gliding joint: sacroiliac joint",
+   "pivot joint: hip joint",
+   "hinge joint: ankle joint",
+   "condylar joint: radiocarpal joint"
+  ],
+  "answer": 1,
+  "explain": "髖關節是**球窩**，不是車軸。",
+  "tags": [],
+  "zh": "何者配對錯誤？"
+ },
+ {
+  "id": "ms-2-2",
+  "source": "考古（107 年期中）",
+  "num": 2,
+  "stem": "The ligament that provides support to the front of the knee joint is the _______ ligament.",
+  "options": [
+   "anterior cruciate",
+   "tibial collateral",
+   "patellar",
+   "popliteal"
+  ],
+  "answer": 2,
+  "explain": "**髕韌帶**，從髕骨到脛骨粗隆。敲它就是膝反射。",
+  "tags": [],
+  "zh": "支撐膝關節前面的是哪條韌帶？"
+ },
+ {
+  "id": "ms-2-3",
+  "source": "考古（107 年期中）",
+  "num": 3,
+  "stem": "The shoulder joint, or _______ joint, permits the greatest range of motion of any joint.",
+  "options": [
+   "coracocondylar",
+   "humeroacromial",
+   "clavicoscapular",
+   "glenohumeral"
+  ],
+  "answer": 3,
+  "explain": "**Glenohumeral joint**。窩淺球大，靠旋轉肌袖固定。",
+  "tags": [],
+  "zh": "肩關節又叫什麼，活動度最大？"
+ },
+ {
+  "id": "ms-2-18",
+  "source": "考古（107 年期中）",
+  "num": 18,
+  "stem": "Which of the following is not correct?",
+  "options": [
+   "The clavicles articulate with sternal manubrium.",
+   "Ribs 8 to 12 are called false because they do not attach directly to the sternum.",
+   "The medial end of the clavicle is also known as the sternal end.",
+   "Coracoclavicular joint is the term for the articulation of the clavicles with the scapulae."
+  ],
+  "answer": 3,
+  "explain": "鎖骨和肩峰之間叫**肩鎖關節**（acromioclavicular）。喙突和鎖骨只靠韌帶。",
+  "tags": [],
+  "zh": "何者不正確？"
+ },
+ {
+  "id": "ms-2-19",
+  "source": "考古（107 年期中）",
+  "num": 19,
+  "stem": "Which of the following is not correct?",
+  "options": [
+   "The anterior surface of the scapula is smooth and concave. The name of the concave depression is the subscapular fossa.",
+   "The depression on the posterior surface at the distal end of the humerus is the radial fossa.",
+   "The attachment site for the biceps brachii muscle to the radius is at the radial tuberosity.",
+   "In the anatomical position, the ulna is located medial to the radius."
+  ],
+  "answer": 1,
+  "explain": "肱骨遠端後面的凹陷是**鷹嘴窩**，前面才是冠狀窩和橈骨窩。",
+  "tags": [],
+  "zh": "何者不正確？"
+ },
+ {
+  "id": "ms-2-20",
+  "source": "考古（107 年期中）",
+  "num": 20,
+  "stem": "Which of the following is not correct?",
+  "options": [
+   "The ulnar notch is found on the radius.",
+   "There are 8 carpal bones located in the wrist.",
+   "The metatarsal is not an upper limb bone.",
+   "The tibia does not carry any body weight."
+  ],
+  "answer": 3,
+  "explain": "小腿的重量**大多由脛骨**承受，腓骨幾乎不承重。",
+  "tags": [],
+  "zh": "何者不正確？"
+ },
+ {
+  "id": "ms-2-21",
+  "source": "考古（107 年期中）",
+  "num": 21,
+  "stem": "Which of the following is not correct?",
+  "options": [
+   "The foot arch that is maintained by ligaments running from the calcaneus to the metatarsals is the longitudinal arch.",
+   "The distal end of the tibia articulates with the calcaneus.",
+   "The capitate bone is not a tarsal bone.",
+   "The linea aspera is located on the femur."
+  ],
+  "answer": 1,
+  "explain": "脛骨遠端接的是**距骨**，跟骨在距骨下面。",
+  "tags": [],
+  "zh": "何者不正確？"
+ },
+ {
+  "id": "ms-2-22",
+  "source": "考古（107 年期中）",
+  "num": 22,
+  "stem": "The acromion is continuous with a prominent ridge of bone on the posterior surface of the scapula known as the",
+  "options": [
+   "conoid tubercle.",
+   "glenoid cavity.",
+   "coracoid process.",
+   "spine."
+  ],
+  "answer": 3,
+  "explain": "**肩胛棘**。",
+  "tags": [],
+  "zh": "肩峰和肩胛骨後面哪條隆起相連？"
+ },
+ {
+  "id": "ms-2-25",
+  "source": "考古（107 年期中）",
+  "num": 25,
+  "stem": "Which of the following features is located near the proximal end of the humerus?",
+  "options": [
+   "medial epicondyle",
+   "lateral epicondyle",
+   "greater tubercle",
+   "capitulum"
+  ],
+  "answer": 2,
+  "explain": "**大結節**。上髁、滑車、小頭都在遠端。",
+  "tags": [],
+  "zh": "何者靠近肱骨近端？"
+ },
+ {
+  "id": "ms-2-26",
+  "source": "考古（107 年期中）",
+  "num": 26,
+  "stem": "The short projections at the distal ends of both the radius and ulna are the?",
+  "options": [
+   "styloid process",
+   "radial head and ulnar head",
+   "radial head and olecranon.",
+   "medial and lateral epicondyles."
+  ],
+  "answer": 0,
+  "explain": "**莖突**。",
+  "tags": [],
+  "zh": "橈骨和尺骨遠端的短突起叫什麼？"
+ },
+ {
+  "id": "ms-2-27",
+  "source": "考古（107 年期中）",
+  "num": 27,
+  "stem": "Which of the following processes is not found on the ulna?",
+  "options": [
+   "Olecranon",
+   "radial notch",
+   "coronoid process",
+   "trochlea"
+  ],
+  "answer": 3,
+  "explain": "**滑車**在肱骨，尺骨的是滑車切跡。",
+  "tags": [],
+  "zh": "何者不在尺骨上？"
+ },
+ {
+  "id": "ms-2-28",
+  "source": "考古（107 年期中）",
+  "num": 28,
+  "stem": "Compared to the hand, the foot",
+  "options": [
+   "has more phalanges.",
+   "has fewer metatarsals than the hand has metacarpals.",
+   "has more tarsal bones than the hand has carpal bones.",
+   "contains arches that help distribute body weight."
+  ],
+  "answer": 3,
+  "explain": "腳有**足弓**分散體重。趾骨數和手指一樣是 14，蹠骨和掌骨都 5。",
+  "tags": [],
+  "zh": "和手相比，腳有什麼不同？"
+ },
+ {
+  "id": "ms-3-8",
+  "source": "考古（課堂前測）",
+  "num": 8,
+  "stem": "下列何者關於joint的敘述何者錯誤？",
+  "options": [
+   "Fibrous joint代表性是Suture",
+   "Shoulder joint的活動程度高於hip joint",
+   "Synovial joint中活動度最小的是Plane joint",
+   "Temporal mandibular joint包括Condylar和plane Joint兩個種類",
+   "Vertebral disc是屬於Amphiarthroses"
+  ],
+  "answer": 3,
+  "explain": "顳下頷關節是**樞紐加平面（滑動）**，不是髁狀。",
+  "tags": []
+ },
+ {
+  "id": "ms-4-5",
+  "source": "考古（109 年期中）",
+  "num": 5,
+  "stem": "下列構造與對應關節的配對何者正確？",
+  "options": [
+   "coracoid process and acromion－the shoulder joint",
+   "coronoid process and mandibular fossa of mandible－TMJ joint",
+   "frontal and parietal bones－sagittal suture",
+   "The medial and lateral condyles of femur and tibia－knee joint",
+   "The trochlea and trochlear notch－proximal radioulnar joint"
+  ],
+  "answer": 3,
+  "explain": "股骨和脛骨的**內外髁**對接就是膝關節。",
+  "tags": []
+ },
+ {
+  "id": "ms-4-7",
+  "source": "考古（109 年期中）",
+  "num": 7,
+  "stem": "Which of the following does not form the shoulder joint?",
+  "options": [
+   "long head of biceps brachii",
+   "glenoid cavity",
+   "head of humerus",
+   "acromioclavicular ligament",
+   "trapezoid ligament"
+  ],
+  "answer": 4,
+  "explain": "**斜方韌帶**屬於喙鎖韌帶。",
+  "tags": [],
+  "zh": "何者不參與肩關節？"
+ },
+ {
+  "id": "ms-4-14",
+  "source": "考古（109 年期中）",
+  "num": 14,
+  "stem": "Which of the following is not appropriate for surface anatomy?",
+  "options": [
+   "Tibial tuberosity",
+   "Spine of scapula",
+   "Mastoid process",
+   "Scaphoid bone"
+  ],
+  "answer": 3,
+  "explain": "**舟狀骨**埋在鼻煙壺裡，不突出。脛骨粗隆就在皮下。",
+  "tags": [],
+  "zh": "何者不適合當表面解剖標記？"
+ },
+ {
+  "id": "ms-4-20",
+  "source": "考古（109 年期中）",
+  "num": 20,
+  "stem": "Which of the following fossae does not have muscles or nerve?",
+  "options": [
+   "cranial fossae",
+   "sublingual fossae",
+   "subscapular fossae",
+   "pterygopalatine fossae",
+   "olecranon fossae"
+  ],
+  "answer": 4,
+  "explain": "**鷹嘴窩**裝鷹嘴。",
+  "tags": [],
+  "zh": "哪個窩裡沒有肌肉和神經？"
+ },
+ {
+  "id": "ms-4-34",
+  "source": "考古（109 年期中）",
+  "num": 34,
+  "stem": "Which of the following is correct in ankle joint?",
+  "options": [
+   "Gastrocnemius, soleus, plantaris flex this joint by calcaneal tendon.",
+   "It is a saddle joint",
+   "Tibialis anterior 和 Fibularis longus 是否拮抗"
+  ],
+  "answer": 0,
+  "explain": "腓腸肌、比目魚肌、蹠肌經**跟腱**拉跟骨，做蹠屈。",
+  "tags": [],
+  "zh": "關於踝關節，何者正確？"
+ }
+]

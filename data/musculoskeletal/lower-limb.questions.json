@@ -1,0 +1,249 @@
+[
+ {
+  "id": "ms-0-82",
+  "source": "考古（解剖彙整）",
+  "num": 82,
+  "stem": "Which of the following structures is the insertion of adductor muscles below gluteal tuberosity?",
+  "options": [
+   "Linea aspera",
+   "Pectineal line",
+   "Intertrochanteric crest",
+   "Lesser trochanter",
+   "Head of femur"
+  ],
+  "answer": 0,
+  "explain": "**粗線（linea aspera）**，沿著股骨後面一長條。",
+  "tags": [],
+  "zh": "臀肌粗隆下方，內收肌群止於哪裡？"
+ },
+ {
+  "id": "ms-4-12",
+  "source": "考古（109 年期中）",
+  "num": 12,
+  "stem": "Which of the following muscle is not an adductor?",
+  "options": [
+   "Gracilis",
+   "Palmar interossei muscle",
+   "Sartorius",
+   "Teres major"
+  ],
+  "answer": 2,
+  "explain": "**縫匠肌**讓大腿彎、外展、外轉，就是盤腿的動作。",
+  "tags": [],
+  "zh": "何者不做內收？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-12-1",
+  "source": "考古（108 年期末）",
+  "num": 1,
+  "stem": "Which of the following muscle is deep to adductor longus and semimembranosus?",
+  "options": [
+   "adductor magnus",
+   "gracilis",
+   "pectineus",
+   "semitendinosus",
+   "short head of biceps femoris"
+  ],
+  "answer": 0,
+  "explain": "**內收大肌**，最大片，從前後看都在深層。",
+  "tags": [],
+  "zh": "哪條肌肉在內收長肌和半膜肌的深層？"
+ },
+ {
+  "id": "ms-12-4",
+  "source": "考古（108 年期末）",
+  "num": 4,
+  "stem": "Which of the followings is wrong?",
+  "options": [
+   "Flexor pollicis brevis and flexor hallucis brevis is in first layer of palm and sole.",
+   "Transverse head of adductor pollicis originates from 3rd metacarpal bone, but transverse head of",
+   "adductor hallucis originates from 3rd－5th metatarsal bones.",
+   "Dorsal interosseous muscles of hand and foot abduct fingers and toes and insert in 2nd－4th proximal phalanges.",
+   "Flexor digitorum superficialis and flexor digitorum brevis both insert base of middle phalange of 2nd- 5th digits in hand and foot.",
+   "Tendon of flexor digitorum longus is the origin of lumbricals and insertion of quadratus plantae."
+  ],
+  "answer": 0,
+  "explain": "屈拇短肌在手掌的淺層拇指球，**屈拇趾短肌在腳底第三層**。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "ms-12-8",
+  "source": "考古（108 年期末）",
+  "num": 8,
+  "stem": "Which of the following tendons of muscles is most posteriorly in the tarsal tunnel?",
+  "options": [
+   "Flexor digitorum longus",
+   "Flexor hallucis longus",
+   "Extensor digitorum longus",
+   "Extensor hallucis longus",
+   "Tibialis posterior"
+  ],
+  "answer": 1,
+  "explain": "**屈拇趾長肌**。由前到後：Tom, Dick, And Very Nervous Harry（TP、FDL、動脈、靜脈、神經、FHL）。",
+  "tags": [],
+  "zh": "踝管裡最後面的肌腱是？"
+ },
+ {
+  "id": "ms-12-18",
+  "source": "考古（108 年期末）",
+  "num": 18,
+  "stem": "Which of the following is not a flexor?",
+  "options": [
+   "brachioradialis",
+   "coracobrachialis",
+   "gluteus maximus",
+   "lumbricals",
+   "soleus"
+  ],
+  "answer": 2,
+  "explain": "**臀大肌**是伸髖和外轉，上樓梯、站起來用。",
+  "tags": [],
+  "zh": "何者不是屈肌？"
+ },
+ {
+  "id": "ms-12-22",
+  "source": "考古（108 年期末）",
+  "num": 22,
+  "stem": "Which of the following is the deepest in the sole?",
+  "options": [
+   "Adductor hallucis muscle",
+   "Flexor digitorum brevis",
+   "Lumbricals",
+   "Quadratus plantar",
+   "Tendon of flexor hallucis longus"
+  ],
+  "answer": 0,
+  "explain": "選項中**內收拇趾肌**最深，在第三層。",
+  "tags": [],
+  "zh": "腳底最深的是哪條肌肉？"
+ },
+ {
+  "id": "ms-12-25",
+  "source": "考古（108 年期末）",
+  "num": 25,
+  "stem": "Which of the following muscle laterally rotates the thigh but medial rotates the leg?",
+  "options": [
+   "Rectus femoris",
+   "Gracilis",
+   "Sartorius",
+   "Obturator externus"
+  ],
+  "answer": 2,
+  "explain": "**縫匠肌**，止於脛骨內側的鵝掌。鵝掌三條：縫匠、股薄、半腱。",
+  "tags": [],
+  "zh": "哪條肌肉讓大腿外轉、小腿內轉？"
+ },
+ {
+  "id": "ms-14-15",
+  "source": "考古（110 年期末）",
+  "num": 15,
+  "stem": "Which of the following muscles and its origins is wrong?",
+  "options": [
+   "Gracilis-pubic symphysis",
+   "Obturator internus-greater trochanter",
+   "Sartorius-anterior superior iliac spine",
+   "Superficial transverse perineal muscle-ischial tuberosity",
+   "Pronator teres-medial epicondyle"
+  ],
+  "answer": 1,
+  "explain": "大轉子是閉孔內肌的**止點**，不是起點。",
+  "tags": [],
+  "zh": "肌肉和起點，何者錯誤？"
+ },
+ {
+  "id": "ms-14-16",
+  "source": "考古（110 年期末）",
+  "num": 16,
+  "stem": "Which of the following muscle does not arranges from superficial to deep?",
+  "options": [
+   "Flexor digiti minimi brevis-lumbrical muscle-adductor halluces",
+   "Gastrocnemius-soleus-tibialis posterior",
+   "Ischiocavernosus-external urethral sphincter-pubococcygeus",
+   "Palmaris longus-flexor digitorum profundus-pronator quadratus"
+  ],
+  "answer": 0,
+  "explain": "腳底：**蚓狀肌在第二層**，屈小趾短肌和內收拇趾肌在第三層。",
+  "tags": [],
+  "zh": "何者不是由淺到深？"
+ },
+ {
+  "id": "ms-14-18",
+  "source": "考古（110 年期末）",
+  "num": 18,
+  "stem": "Which of the followings is correct?",
+  "options": [
+   "Tendons behind lateral malleolus are fibularis tertius, fibularis brevis and fibularis longus.",
+   "Tendons of flexor hallucis longus and fibularis longus both cross planta from lateral to medial.",
+   "The posterior surface muscles of the calf(leg), from medial to lateral : tibialis posterior, flexor pollicis longus and flexor digitorum longus"
+  ],
+  "answer": 1,
+  "explain": "**屈拇趾長肌和腓骨長肌**的腱都會繞過骨頭，走到腳底。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "ms-14-20",
+  "source": "考古（110 年期末）",
+  "num": 20,
+  "stem": "Which of the followings is wrong?",
+  "options": [
+   "Gluteus minimus and medius, superior and inferior gemellus, obturator internus and externus all rotate femur laterally.",
+   "Iliopsoas muscle flex hip joint",
+   "Puborectalis pull anus anterior to produce anorectal flexure near 80o.",
+   "Tendons of flexor digitorum profundus pass through bifid tendons of flexor digitorum superficialis to flex distal interphalangeal joint."
+  ],
+  "answer": 0,
+  "explain": "臀中肌、臀小肌做**外展、內轉**，穩住骨盆；上下孖肌做**外轉**。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "h-ll1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人用右腳單腳站時，骨盆往左邊掉，哪裡有問題？",
+  "options": [
+   "右臀上神經",
+   "左臀上神經",
+   "右臀下神經",
+   "左股神經"
+  ],
+  "answer": 0,
+  "explain": "站著的那隻腳要靠**臀中肌**撐住骨盆，所以是**站立側（右）**的臀上神經。",
+  "tags": []
+ },
+ {
+  "id": "h-ll2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "大腿內側隔間主要由哪條神經支配？",
+  "options": [
+   "股神經",
+   "閉孔神經",
+   "坐骨神經",
+   "臀下神經"
+  ],
+  "answer": 1,
+  "explain": "**閉孔神經**管內收肌群。內收大肌的後半例外，由坐骨神經的脛神經部分。",
+  "tags": []
+ },
+ {
+  "id": "h-ll3",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "石膏壓到腓骨頭後，病人腳背抬不起來，哪條神經受傷？",
+  "options": [
+   "脛神經",
+   "總腓神經",
+   "股神經",
+   "隱神經"
+  ],
+  "answer": 1,
+  "explain": "**總腓神經**繞過腓骨頸，很淺。背屈和外翻都不行，就是垂足。",
+  "tags": []
+ }
+]

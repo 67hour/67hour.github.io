@@ -1,0 +1,144 @@
+[
+ {
+  "id": "ms-4-18",
+  "source": "考古（109 年期中）",
+  "num": 18,
+  "stem": "Which of structures isn’t formed by muscle attachment?",
+  "options": [
+   "Deltoid tuberosity",
+   "Iliac crest",
+   "Linea alba",
+   "Spine of scapula",
+   "Transverse process"
+  ],
+  "answer": 2,
+  "explain": "**白線**是兩側腹肌腱膜交織成的，不是骨頭。",
+  "tags": [],
+  "zh": "何者不是肌肉附著形成的骨頭構造？"
+ },
+ {
+  "id": "ms-12-2",
+  "source": "考古（108 年期末）",
+  "num": 2,
+  "stem": "Which of the following structures is not in the correlative muscles?",
+  "options": [
+   "adductor hiatus-adductor magnus",
+   "calcaneal ligament (Achilles ligament)-soleus",
+   "cremaster-internal oblique",
+   "iliotibial tract-tensor fasciae lata",
+   "Inguinal ligament-transversus abdominis"
+  ],
+  "answer": 4,
+  "explain": "鼠蹊韌帶是**腹外斜肌**腱膜的下緣，不是腹橫肌。",
+  "tags": [],
+  "zh": "何者配對錯誤？"
+ },
+ {
+  "id": "ms-12-7",
+  "source": "考古（108 年期末）",
+  "num": 7,
+  "stem": "Which of the following does not form the floor of pelvis?",
+  "options": [
+   "bulbospongiosus",
+   "coccygeus",
+   "obturator internus",
+   "sphincter urethrovaginalis",
+   "superficial transverse perineal muscle"
+  ],
+  "answer": 2,
+  "explain": "**閉孔內肌**是側壁。骨盆底：提肛肌＋尾骨肌。",
+  "tags": [],
+  "zh": "何者不構成骨盆底？"
+ },
+ {
+  "id": "ms-14-17",
+  "source": "考古（110 年期末）",
+  "num": 17,
+  "stem": "Which of the following derivatives of corresponding muscle is correct?",
+  "options": [
+   "Adductor hiatus-adductor longus",
+   "Calcaneal tendon-gastrocnemius, soleus, and popliteus",
+   "Inguinal ligament-external oblique muscles",
+   "Plantar aponeurosis-tibialis posterior"
+  ],
+  "answer": 2,
+  "explain": "**鼠蹊韌帶來自腹外斜肌**。",
+  "tags": [],
+  "zh": "構造和肌肉的配對，何者正確？"
+ },
+ {
+  "id": "h-tr1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "安靜吸氣時，主要靠哪兩組肌肉？",
+  "options": [
+   "橫膈和外肋間肌",
+   "內肋間肌和腹肌",
+   "胸鎖乳突肌和斜角肌",
+   "腹橫肌和最內肋間肌"
+  ],
+  "answer": 0,
+  "explain": "**橫膈下降、外肋間肌抬肋骨**。安靜吐氣不用力，靠肺彈回去。",
+  "tags": []
+ },
+ {
+  "id": "h-tr2",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "食道穿過橫膈的高度是？",
+  "options": [
+   "T6",
+   "T8",
+   "T10",
+   "T12"
+  ],
+  "answer": 2,
+  "explain": "**T10**，和迷走神經一起。T8 是下腔靜脈，T12 是主動脈。",
+  "tags": []
+ },
+ {
+  "id": "h-tr3",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "弓狀線以下，腹直肌後面有什麼？",
+  "options": [
+   "完整的後鞘",
+   "只有腹橫筋膜和腹膜",
+   "腹內斜肌腱膜",
+   "鼠蹊韌帶"
+  ],
+  "answer": 1,
+  "explain": "弓狀線以下，三層腱膜全部走到腹直肌**前面**，後面只剩腹橫筋膜。",
+  "tags": []
+ },
+ {
+  "id": "h-tr4",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "間接鼠蹊疝氣從哪裡出來？",
+  "options": [
+   "下腹壁動脈內側",
+   "下腹壁動脈外側的深環",
+   "股環",
+   "臍環"
+  ],
+  "answer": 1,
+  "explain": "**間接**從深環進，在動脈**外側**。直接疝氣在動脈內側的 Hesselbach 三角。",
+  "tags": []
+ },
+ {
+  "id": "h-tr5",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪一條肌肉繞過直腸後面，維持肛直腸角？",
+  "options": [
+   "閉孔內肌",
+   "尾骨肌",
+   "恥骨直腸肌",
+   "梨狀肌"
+  ],
+  "answer": 2,
+  "explain": "**恥骨直腸肌**像彈弓把直腸往前拉，平常不漏便。",
+  "tags": []
+ }
+]

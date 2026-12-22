@@ -1,0 +1,480 @@
+[
+ {
+  "id": "ms-5-1",
+  "source": "考古（期中肌肉）",
+  "num": 1,
+  "stem": "Which of the followings is not observed in the fetal mandible formation？",
+  "options": [
+   "Chondrocyte",
+   "osteonal (Haversian) canal",
+   "osteoblast",
+   "trabeculae",
+   "zone of maturation and hypertrophy"
+  ],
+  "answer": 4,
+  "explain": "下頷骨是**膜內骨化**，沒有軟骨骨化才有的成熟肥大區。",
+  "tags": [],
+  "zh": "胎兒下頷骨形成時，看不到什麼？",
+  "rep": [
+   "骨骼與肌肉 01"
+  ]
+ },
+ {
+  "id": "ms-6-1",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 1,
+  "stem": "Which of the followings is the unique characterization of fibrocartilage?",
+  "options": [
+   "appears in nucleus pulposus",
+   "arrayed several rows of chondrocyte",
+   "basophilic interterritorial matrix",
+   "no blood vessels and nerve bundles",
+   "well-developed perichondrium"
+  ],
+  "answer": 1,
+  "explain": "軟骨細胞**排成一列一列**，夾在膠原束之間，沒有軟骨膜。",
+  "tags": [],
+  "zh": "纖維軟骨的特徵是？"
+ },
+ {
+  "id": "ms-6-2",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 2,
+  "stem": "Which of the following cells does not contain prominent basophilic cytoplasm?",
+  "options": [
+   "chondrocyte",
+   "keratinocyte in stratum granulosum",
+   "osteoblast",
+   "osteoclast",
+   "chondroblast"
+  ],
+  "answer": 3,
+  "explain": "**蝕骨細胞**的細胞質偏粉紅（嗜酸），因為粒線體和溶酶體多。成骨細胞忙著做蛋白，偏藍。",
+  "tags": [],
+  "zh": "何者的細胞質不是明顯嗜鹼性？"
+ },
+ {
+  "id": "ms-6-3",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 3,
+  "stem": "Which of the followings about endochondral ossification is true?",
+  "options": [
+   "Cells of proliferation zone divide and organize randomly.",
+   "Cells in zone of maturation and hypertrophy (hypertrophic zone) contains pale-stained glycogen granules and lipid droplet in the cytoplasm.",
+   "Cells in zone of provisional calcification (calcified cartilage zone) derive to osteocytes and cartilaginous matrix calcified.",
+   "In the ossification (resorption) zone, blood capillaries & osteoprogenitor cells from periosteum invade cavities left by chondroblasts.",
+   "Reserve zone (resting zone) is fibrocartilage."
+  ],
+  "answer": 1,
+  "explain": "**肥大區**的細胞變大、累積肝醣，然後死掉讓位給骨頭。增生區是排成整齊的一柱。",
+  "tags": [],
+  "zh": "關於軟骨內骨化，何者正確？"
+ },
+ {
+  "id": "ms-6-4",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 4,
+  "stem": "Which of the followings is not in the mature spongy bone?",
+  "options": [
+   "Canaliculi",
+   "Endosteum",
+   "interstitial lamellae",
+   "osteoid",
+   "trabecula"
+  ],
+  "answer": 2,
+  "explain": "**間質骨板**是舊哈氏系統的殘片，只有緻密骨有。",
+  "tags": [],
+  "zh": "何者不在成熟的海綿骨？"
+ },
+ {
+  "id": "ms-6-7",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 7,
+  "stem": "Which of the following does not appear in the all types of cartilages?",
+  "options": [
+   "appositional growth",
+   "glycosaminoglycan (GAG)",
+   "isogenous (isogenic) group",
+   "territorial matrix",
+   "type Il collagen"
+  ],
+  "answer": 0,
+  "explain": "**添加生長**要靠軟骨膜，纖維軟骨沒有軟骨膜。",
+  "tags": [],
+  "zh": "何者不是所有軟骨都有？"
+ },
+ {
+  "id": "ms-6-8",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 8,
+  "stem": "Which of the following stains or sections usually uses to identify corrective cell or structure prominently in light microscopy (LM)？",
+  "options": [
+   "ground section-canaliculi",
+   "H&E stain-reticular fiber",
+   "immunostaining section-keratinocyte",
+   "resorcin-fuchsin stain-glassy membrane",
+   "SDH stain-smooth muscle"
+  ],
+  "answer": 0,
+  "explain": "**磨片**看骨小管。H&E 前要去鈣；網狀纖維用銀染。",
+  "tags": [],
+  "zh": "哪種染色或切片最適合看哪個構造？"
+ },
+ {
+  "id": "ms-9-13",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 13,
+  "stem": "Which of following is acidophilic?",
+  "options": [
+   "Calcified bone matrix",
+   "Osteoblast",
+   "Glycogen",
+   "Interterritorial matrix",
+   "Langerhan’s cell"
+  ],
+  "answer": 0,
+  "explain": "**鈣化的骨基質**，因為主要是膠原。軟骨基質有很多硫酸 GAG，嗜鹼。",
+  "tags": [],
+  "zh": "何者嗜酸？"
+ },
+ {
+  "id": "ms-9-14",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 14,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Cells of the proliferative zone divide and organize into distinct columns.",
+   "Cells in the zone of maturation and hypertrophy (hypertrophic zone) accumulate glycogen in the cytoplasm.",
+   "Hypertrophied cells in zone of provisional calcification (calcified cartilage zone) begin to die and cartilaginous matrix calcified.",
+   "In the ossification (resorption) zone, blood capillaries and osteoprogenitor cells from periosteum invade cavities left by osteocytes.",
+   "Reserve zone (resting zone) is the hyaline cartilage."
+  ],
+  "answer": 3,
+  "explain": "骨化區的空洞是**軟骨細胞**死掉留下的，不是骨細胞。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "ms-9-15",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 15,
+  "stem": "Which of the following way does fibrocartilage differ from hyaline cartilage?",
+  "options": [
+   "It lacks isogenous groups of chondrocytes.",
+   "It lacks a perichondrium.",
+   "It lacks blood vessels.",
+   "It lacks type II collagen fiber.",
+   "It only undergoes appositional growth."
+  ],
+  "answer": 1,
+  "explain": "纖維軟骨**沒有軟骨膜**，而且以第一型膠原為主。",
+  "tags": [],
+  "zh": "纖維軟骨和透明軟骨差在哪？"
+ },
+ {
+  "id": "ms-9-16",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 16,
+  "stem": "Which of the following about cartilage and bone is wrong?",
+  "options": [
+   "Chondroblast appears in the perichondrium, but osteoblast both appears in the endosteum and periosteum.",
+   "Chondrocytes and osteocytes are both basophilic cells and maintain the extracellular matrix.",
+   "Extracellular matrix is basophilic in the cartilage, but acidophilic in the bone.",
+   "Osteoclasts can remodel the shape of bone and cartilage.",
+   "The extracellular matrix of fibrocartilage and bone both predominantly contain type I collagen."
+  ],
+  "answer": 3,
+  "explain": "蝕骨細胞只重塑**骨頭**，不重塑軟骨的形狀。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "ms-9-17",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 17,
+  "stem": "Which of the following is correct?",
+  "options": [
+   "All cartilages mainly contain the type II collagen in its matrix.",
+   "Elastic cartilage has no identifiable perichondrium.",
+   "Fibrocartilage is found in the articular disc.",
+   "Hyaline cartilage is the primary cartilage type in intramembranous ossification.",
+   "The elastic network of elastic cartilage may be black tissue organization in the territorial matrix when stained with a silver stain."
+  ],
+  "answer": 2,
+  "explain": "**關節盤**（顳下頷關節、膝半月板）、椎間盤、恥骨聯合都是纖維軟骨。",
+  "tags": [],
+  "zh": "何者正確？"
+ },
+ {
+  "id": "ms-9-18",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 18,
+  "stem": "Which of the following is not a part of the osteon?",
+  "options": [
+   "Canaliculi",
+   "Concentric lamellae",
+   "Haversian canal",
+   "Circumferential lamella",
+   "Volkmann’s canal"
+  ],
+  "answer": 3,
+  "explain": "**環骨板**繞著整根骨頭的內外圈，不屬於單一骨元。",
+  "tags": [],
+  "zh": "何者不屬於骨元（osteon）？"
+ },
+ {
+  "id": "ms-9-19",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 19,
+  "stem": "Osteoclast:",
+  "options": [
+   "is a basophilic cell",
+   "contains an acidophilic zone facing the bone matrix",
+   "has a ruffled border that is formed by villi",
+   "lies with Howship’s lacunae",
+   "secretes phosphoric acid"
+  ],
+  "answer": 3,
+  "explain": "坐在 **Howship’s lacuna** 裡，用波浪緣放酸和酵素。",
+  "tags": [],
+  "zh": "關於蝕骨細胞？"
+ },
+ {
+  "id": "ms-10-1",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 1,
+  "stem": "____ consists of Type I and Type II collagen principally",
+  "options": [
+   "Bones",
+   "Elastic cartilage",
+   "Fibrocartilage",
+   "Hyaline cartilage",
+   "Tendon"
+  ],
+  "answer": 2,
+  "explain": "**纖維軟骨**。透明和彈性軟骨都以第二型為主。",
+  "tags": [],
+  "zh": "哪種組織主要有第一型和第二型膠原？"
+ },
+ {
+  "id": "ms-10-2",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 2,
+  "stem": "The osteon",
+  "options": [
+   "contains a central osteonal canal that connect one another by Volkmann’s canals",
+   "consists of concentric lamellae, interstitial lamellae, circumferential lamellae",
+   "is a cylindrical(圓柱狀)units in the immature bone",
+   "is the immature bone matrix"
+  ],
+  "answer": 0,
+  "explain": "中央管是直的，靠橫的 **Volkmann 管**互相連起來。",
+  "tags": [],
+  "zh": "關於骨元？"
+ },
+ {
+  "id": "ms-10-4",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 4,
+  "stem": "The elastic cartilage",
+  "options": [
+   "contains chondrocytes isolated or chondrocytes in isogenous groups arranged axially.",
+   "displays contain blue to black elastic fiber in Resorcin-Fuchsin stain.",
+   "is the abundant cartilaginous type in embryo.",
+   "is in the adult auricle, external acoustic meatus, epiglottis, and meniscus.",
+   "lacks nerves, blood vessels and perichondrium."
+  ],
+  "answer": 1,
+  "explain": "彈性纖維用 **Resorcin-fuchsin** 染成藍黑色。在耳殼、會厭、耳咽管。",
+  "tags": [],
+  "zh": "關於彈性軟骨？"
+ },
+ {
+  "id": "ms-10-5",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 5,
+  "stem": "The typical long-bone",
+  "options": [
+   "contains osteoblast in the compact bone, but is not found in the spongy bone.",
+   "contains periosteum and endosteum that consist of dense irregular connective tissue.",
+   "contains 2 epiphyses that is the primary ossification center.",
+   "consists of a number of osteblasts that are activated by blood calcium level.",
+   "develops by appositional and interstitial growth."
+  ],
+  "answer": 1,
+  "explain": "骨膜是**緻密不規則**結締組織，藏著骨原細胞。題目的答案把骨內膜也算進去，但骨內膜其實只是薄薄一層疏鬆組織。",
+  "tags": [],
+  "zh": "關於長骨？"
+ },
+ {
+  "id": "ms-10-6",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 6,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "The chondroblast often appears near trabeculae in the bone remodeling cycle.",
+   "The chondrocyte is in the lacuna.",
+   "The osteoblast is in the cell (osteogenic) layer of periosteum.",
+   "The osteoclast sits in Howship’s lacuna.",
+   "The processes of osteocyte pass through canaliculi to contact with one another."
+  ],
+  "answer": 0,
+  "explain": "在骨小樑旁重塑骨頭的是**成骨細胞**，不是軟骨母細胞。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "ms-10-7",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 7,
+  "stem": "Which of the following cells contact one another by gap junction?",
+  "options": [
+   "Chondroblast",
+   "Chondrocyte",
+   "Fibroblast",
+   "Osteocyte",
+   "Osteoblast"
+  ],
+  "answer": 3,
+  "explain": "**骨細胞**，突起在骨小管裡相碰。基質很硬不能擴散，只好用接力。",
+  "tags": [],
+  "zh": "哪種細胞用 gap junction 彼此相連？"
+ },
+ {
+  "id": "ms-10-8",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 8,
+  "stem": "Which of the followings is wrong?",
+  "options": [
+   "Cells of the proliferation zone are chondrocytes in column.",
+   "Osteoblasts derive from mesenchymal cells in intramembranous ossification.",
+   "Hypertrophied cells in zone of provisional calcification (calcified cartilage zone) begin to die and cartilaginous matrix calcified.",
+   "Epiphyseal plate is the last endochondral ossification region.",
+   "The bone collar of radius is formed by process of endochondral ossification."
+  ],
+  "answer": 4,
+  "explain": "長骨外面的**骨領**是軟骨膜變成骨膜後，用**膜內骨化**做的。",
+  "tags": [],
+  "zh": "何者錯誤？"
+ },
+ {
+  "id": "ms-10-12",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 12,
+  "stem": "Which of the following about cartilage and bone is wrong?",
+  "options": [
+   "Extracellular matrix of the cartilage is basophilic, but acidophilic in the bone.",
+   "Many blood vessels occur in the bone to supply nutrition, but few in the cartilage.",
+   "The extracellular matrix of rib and costal cartilage both predominately contain type II collagen.",
+   "Chondroblasts only appear in the perichondrium, and osteoblasts display in the endosteum and periosteum.",
+   "Chondrocytes and osteocytes both reside in the lacuna"
+  ],
+  "answer": 2,
+  "explain": "肋骨是**第一型**膠原，肋軟骨是**第二型**，並不一樣。",
+  "tags": [],
+  "zh": "關於軟骨和骨，何者錯誤？"
+ },
+ {
+  "id": "ms-10-13",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 13,
+  "stem": "Which of the following about intramembranous and endochondral ossification is true?",
+  "options": [
+   "Both of them contain primary ossification center in the diaphysis.",
+   "Endochondral ossification only appears in appendicular skeleton, but in axial skeleton only observed intramembranous ossification.",
+   "Intramembranous ossification only forms spongy bone, but endochondral ossification forms compact and spongy part of mature bone.",
+   "Osteoblasts in intramembranous and endochondral ossification are derived from mesenchymal cells and chondroblasts, respectively.",
+   "The process of endochondral ossification will go through zone of resting, zone of proliferation, zone of mature and hypertrophy, zone of calcification and zone of ossification in order"
+  ],
+  "answer": 4,
+  "explain": "只有**軟骨內骨化**會經過一層一層的軟骨區。",
+  "tags": [],
+  "zh": "膜內和軟骨內骨化，何者正確？"
+ },
+ {
+  "id": "ms-13-28",
+  "source": "考古（109 年期末）",
+  "num": 28,
+  "stem": "Which of the following is the unique characterization of elastic cartilage?",
+  "options": [
+   "appears in pubic symphysis",
+   "basophilic interterritorial matrix",
+   "lack perichondrium",
+   "no blood vessels and nerve bundles",
+   "isogenic group surrounds with red-purple fibers that stained by Resorcin fuchsin"
+  ],
+  "answer": 4,
+  "explain": "細胞群旁邊有**特殊染色才看得到的彈性纖維**。",
+  "tags": [],
+  "zh": "彈性軟骨獨有的特徵是？"
+ },
+ {
+  "id": "ms-13-29",
+  "source": "考古（109 年期末）",
+  "num": 29,
+  "stem": "Which of the following is not prominent acidophilic?",
+  "options": [
+   "cytoplasm of osteoblast",
+   "cytoplasm of osteoclast",
+   "myofibril of cardiac muscle",
+   "osteoid",
+   "type 2 collagen of territorial matrix"
+  ],
+  "answer": 0,
+  "explain": "**成骨細胞**的 rER 多，嗜鹼。",
+  "tags": [],
+  "zh": "何者不是明顯嗜酸？"
+ },
+ {
+  "id": "ms-14-4",
+  "source": "考古（110 年期末）",
+  "num": 4,
+  "stem": "Which of the followings does not appear in the intramembranous ossification?",
+  "options": [
+   "Canaliculi",
+   "Haversian canal",
+   "Osteoblast",
+   "Perichondrium",
+   "Trabeculae"
+  ],
+  "answer": 3,
+  "explain": "**軟骨膜**，因為根本沒有軟骨。",
+  "tags": [],
+  "zh": "膜內骨化看不到什麼？"
+ },
+ {
+  "id": "ms-14-6",
+  "source": "考古（110 年期末）",
+  "num": 6,
+  "stem": "Which of the followings about endochondral ossification is false?",
+  "options": [
+   "Cells in zone of maturation and hypertrophy(hypertrophic zone) contains pale-stained glycogengranules and lipid droplet in cytoplasm.",
+   "Cells organize into distinct columns in proliferation zone just like chondrocytes in fibrocartilage.",
+   "In the calcification zone, calcified cartilage matrix appears between lacunae left by died chondrocytes",
+   "It appears in the formation of bone collar.",
+   "Primary ossification center appears in epiphyses of long bone."
+  ],
+  "answer": 4,
+  "explain": "初級骨化中心在**骨幹**，次級才在骨骺。",
+  "tags": [],
+  "zh": "關於軟骨內骨化，何者錯誤？"
+ },
+ {
+  "id": "ms-14-8",
+  "source": "考古（110 年期末）",
+  "num": 8,
+  "stem": "Which of the following descriptions of the chondrocyte and osteocyte is correct?",
+  "options": [
+   "Both of them are oval-shaped cells.",
+   "Both of them contact the same cell with gap junction.",
+   "Both of them contain eccentric nucleus.",
+   "Both of them contain prominent Golgi complex nearby nucleus.",
+   "Both of them synthesize and maintain extracellular matrix"
+  ],
+  "answer": 4,
+  "explain": "兩者都**維持自己周圍的基質**。只有骨細胞有長突起和 gap junction。",
+  "tags": [],
+  "zh": "軟骨細胞和骨細胞的比較，何者正確？"
+ }
+]

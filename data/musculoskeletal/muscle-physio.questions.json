@@ -1,0 +1,1342 @@
+[
+ {
+  "id": "ms-6-19",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 19,
+  "stem": "The action potential of skeletal muscle",
+  "options": [
+   "is always required for contraction.",
+   "spreads inward to all parts of muscle via the Z line.",
+   "causes the immediate uptake of Ca2＋into the lateral sacs of the sarcoplasmic reticulum.",
+   "sometimes has a prolonged plateau phase."
+  ],
+  "answer": 0,
+  "explain": "骨骼肌**一定要**有動作電位才會收縮。平滑肌不一定。",
+  "tags": [],
+  "zh": "關於骨骼肌的動作電位？"
+ },
+ {
+  "id": "ms-6-20",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 20,
+  "stem": "What activates the myosin head to begin cross-bridging?",
+  "options": [
+   "release of Pi",
+   "binding of ATP to the head",
+   "splitting of ATP into ADP and Pi",
+   "addition of Ca2＋ to the head"
+  ],
+  "answer": 2,
+  "explain": "**ATP 水解成 ADP＋Pi**，頭被「上膛」。放掉 Pi 時才用力。",
+  "tags": [],
+  "zh": "什麼讓肌凝蛋白頭準備好形成橫橋？"
+ },
+ {
+  "id": "ms-7-1",
+  "source": "考古（骨骼與肌肉 03）",
+  "num": 1,
+  "stem": "Which of the following statements concerning the role of calcium in the contraction of skeletal muscle is correct?",
+  "options": [
+   "Calcium entry across plasma membrane is important in sustaining the contraction of skeletal muscle",
+   "The mitochondria act as a store of calcium ion for the contractile process",
+   "A rise in intracellular calcium allows actin to interact with myosin",
+   "The tension of a skeletal muscle fiber is partly regulated by tropomyosin"
+  ],
+  "answer": 2,
+  "explain": "細胞內鈣上升 → 結合 **troponin C** → tropomyosin 讓開 → actin 和 myosin 接上。",
+  "tags": [],
+  "zh": "鈣在骨骼肌收縮的角色，何者正確？"
+ },
+ {
+  "id": "ms-7-2",
+  "source": "考古（骨骼與肌肉 03）",
+  "num": 2,
+  "stem": "The action potential of skeletal muscle",
+  "options": [
+   "has a prolonged plateau phase",
+   "spreads inward to all parts of muscle via the Z line",
+   "causes the immediate uptake of calcium into the lateral sacs of the sarcoplasmic reticulum",
+   "is essential for contraction",
+   "has the same duration as that of cardiac muscle"
+  ],
+  "answer": 3,
+  "explain": "是收縮的**必要條件**。有高原期的是心肌。",
+  "tags": [],
+  "zh": "骨骼肌的動作電位？"
+ },
+ {
+  "id": "ms-7-3",
+  "source": "考古（骨骼與肌肉 03）",
+  "num": 3,
+  "stem": "Which of the following about excitation-contraction coupling in skeletal muscle is false?",
+  "options": [
+   "An end-plate potential triggers an action potential on the sarcolemma",
+   "An action potential triggers in the sarcolemma stimulates the opening of voltage-gating calcium channels in the sarcolemma to cause contraction of the skeletal muscle",
+   "Calcium binds to troponin C, causing a shift on troponin I, troponin T, and tropomyosin complex thereby exposing the binding sites on actin for myosin",
+   "Calcium ATPase in the Sarcoplasmic reticulum are necessary for relaxation for the muscle"
+  ],
+  "answer": 1,
+  "explain": "鈣是從**肌質網**放出來，不是靠細胞外的鈣流進來。DHPR 像把手，直接拉開 RyR1。",
+  "tags": [],
+  "zh": "關於骨骼肌的興奮收縮偶聯，何者錯誤？"
+ },
+ {
+  "id": "ms-7-4",
+  "source": "考古（骨骼與肌肉 03）",
+  "num": 4,
+  "stem": "Which of the following is not a factor for muscle fatigue?",
+  "options": [
+   "Lactate accumulation",
+   "ATP depletion",
+   "ACh exhaustion",
+   "Low concentration of extra-cellular sodium ions"
+  ],
+  "answer": 3,
+  "explain": "細胞外**鈉低**不算。常見的是 Pi 和 H⁺ 堆積、肝醣用完、細胞外鉀堆積。",
+  "tags": [],
+  "zh": "何者不是肌肉疲勞的原因？"
+ },
+ {
+  "id": "ms-8-1",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 1,
+  "stem": "What is the role of calcium in muscle contractions?",
+  "options": [
+   "Ca2＋entry across the plasma membrane is important in initiating the contraction of skeletal muscle",
+   "Spread the action potential through the T tubules",
+   "Binds to the troponin complex, which leads to the exposure of the myosin-binding sites on actin",
+   "Breaks the cross-bridges as a cofactor in the hydrolysis of ATP"
+  ],
+  "answer": 2,
+  "explain": "結合 **troponin**，露出 actin 的結合位。",
+  "tags": [],
+  "zh": "鈣在肌肉收縮中做什麼？"
+ },
+ {
+  "id": "ms-8-2",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 2,
+  "stem": "Which of the following is not a factor for muscle fatigue?",
+  "options": [
+   "ATP depletion",
+   "Treppe phenomenon",
+   "Lactate accumulation",
+   "ACh exhaustion"
+  ],
+  "answer": 1,
+  "explain": "**階梯現象（treppe）**是愈做愈有力的熱身效果。",
+  "tags": [],
+  "zh": "何者不是肌肉疲勞的因素？"
+ },
+ {
+  "id": "ms-8-3",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 3,
+  "stem": "Which of the following skeletal muscles has the longest duration of isometric twitches?",
+  "options": [
+   "ocular muscle",
+   "gastrocnemius",
+   "soleus",
+   "all skeletal muscles have the same duration"
+  ],
+  "answer": 2,
+  "explain": "**比目魚肌**，慢肌最多，站著不動靠它。眼外肌最快。",
+  "tags": [],
+  "zh": "哪條骨骼肌的單次收縮最久？"
+ },
+ {
+  "id": "ms-8-4",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 4,
+  "stem": "Which type of the skeletal muscle fiber is used for walking?",
+  "options": [
+   "slow-oxidative",
+   "slow-oxidative-glycolytic",
+   "fast-glycolytic",
+   "fast-oxidative-glycolytic"
+  ],
+  "answer": 3,
+  "explain": "**Fast-oxidative-glycolytic（IIa）**，中間型。站著用 I 型，跳用 IIb／IIx。",
+  "tags": [],
+  "zh": "走路主要用哪種肌纖維？"
+ },
+ {
+  "id": "ms-8-5",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 5,
+  "stem": "Which motor unit of skeletal muscle fiber is recruited first (fastest) in aerobic exercise at low tension?",
+  "options": [
+   "slow-oxidative",
+   "fast-glycolytic",
+   "slow-oxidative-glycolytic",
+   "fast-oxidative-glycolytic"
+  ],
+  "answer": 0,
+  "explain": "**Slow-oxidative**。Size principle：小的先叫。",
+  "tags": [],
+  "zh": "低張力的有氧運動，最先徵召哪種運動單位？"
+ },
+ {
+  "id": "ms-8-6",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 6,
+  "stem": "Which of the following statements concerning the contraction of smooth muscle is correct?",
+  "options": [
+   "Each single unit smooth muscle fiber is innervated by autonomic nerves",
+   "The contraction of multi-unit smooth muscle fibers is functionally linked into a syncytium",
+   "Single unit smooth muscle fibers are electrically linked by gap junctions",
+   "Most smooth muscles are multi-unit and alternatively called visceral smooth muscle"
+  ],
+  "answer": 2,
+  "explain": "**單一單位**平滑肌靠 gap junction 連在一起，一起收縮，例如腸子。",
+  "tags": [],
+  "zh": "關於平滑肌收縮，何者正確？"
+ },
+ {
+  "id": "ms-8-7",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 7,
+  "stem": "Which of the following can NOT cause the contraction of smooth muscles?",
+  "options": [
+   "Hormones",
+   "Stretching",
+   "Change in local pH, O2, CO",
+   "Stimulation of muscle spindles"
+  ],
+  "answer": 3,
+  "explain": "**肌梭**只在骨骼肌。平滑肌可以被自發電位、激素、自主神經、牽拉叫動。",
+  "tags": [],
+  "zh": "何者不能讓平滑肌收縮？"
+ },
+ {
+  "id": "ms-8-8",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 8,
+  "stem": "In smooth muscles:",
+  "options": [
+   "Spontaneous pacemaker potentials can generate action potentials",
+   "An action potential is required for contraction",
+   "Ca2＋released from sarcoplasmic reticulum is the main source of Ca2＋ to cause muscle contraction",
+   "Smooth muscle contraction is mediated by the phosphorylation of actin, which occurs as a result of a chain of biochemical events including the binding of calcium ion to calmodulin"
+  ],
+  "answer": 0,
+  "explain": "有**節律點電位**，自己就能到閾值。",
+  "tags": [],
+  "zh": "關於平滑肌？"
+ },
+ {
+  "id": "ms-8-9",
+  "source": "考古（骨骼與肌肉 04）",
+  "num": 9,
+  "stem": "Which of the following is an important component of excitation-contraction coupling in all (skeletal, smooth, cardiac) muscles?",
+  "options": [
+   "Initiation of an action potential in the muscle cells requires the stimulation of its nerve",
+   "The binding of calcium to troponin",
+   "Myosin light chain phosphorylation",
+   "Formation of cross-bridges through binding of myosin to actin filaments"
+  ],
+  "answer": 3,
+  "explain": "都要 **myosin 和 actin 形成橫橋**。鈣的來源和感應蛋白各不相同。",
+  "tags": [],
+  "zh": "三種肌肉的共同步驟是？"
+ },
+ {
+  "id": "ms-9-1",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 1,
+  "stem": "Which of the following is Not true regarding the composition of type I (slow oxidative) and type IIb (fast glycolytic) skeletal muscle fibers?",
+  "options": [
+   "Type I fibers have more abundant mitochondria",
+   "Type I fibers fatigue faster",
+   "Type I fibers have more abundant capillaries.",
+   "Type I motor units contain fewer fibers than type IIb motor units.",
+   "Type I fibers have lower glycogen content."
+  ],
+  "answer": 1,
+  "explain": "容易累的是 **IIb**。I 型粒線體和肌紅素多，耐久。",
+  "tags": [],
+  "zh": "比較 I 型和 IIb 型，何者不正確？"
+ },
+ {
+  "id": "ms-9-2",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 2,
+  "stem": "Which type of the skeletal muscle fiber is used for aerobic exercise:",
+  "options": [
+   "Slow oxidative",
+   "Slow oxidative glycolytic",
+   "Fast glycolytic",
+   "Fast oxidative glycolytic"
+  ],
+  "answer": 0,
+  "explain": "**Slow oxidative**。",
+  "tags": [],
+  "zh": "有氧運動用哪種肌纖維？"
+ },
+ {
+  "id": "ms-9-3",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 3,
+  "stem": "Fast glycolytic muscle fibers differ from slow oxidative fibers that:",
+  "options": [
+   "the former rely on creatine phosphate as an ATP source for the first few seconds of contractions whereas the latter do not.",
+   "the former have a smaller diameter than the latter.",
+   "the former can generate greater maximal tension than the latter.",
+   "the former generate less lactic acid than do the latter."
+  ],
+  "answer": 2,
+  "explain": "快肌較粗，能產生**較大的最大張力**，但很快就累。",
+  "tags": [],
+  "zh": "快糖解纖維和慢氧化纖維差在哪？"
+ },
+ {
+  "id": "ms-9-4",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 4,
+  "stem": "Gap junctions:",
+  "options": [
+   "are absent in cardiac muscle.",
+   "are present in skeletal muscle.",
+   "are present in cardiac muscle but with little or no function.",
+   "are present in smooth muscle and provide the pathway for rapid spread of excitation from one muscle fibers to another."
+  ],
+  "answer": 3,
+  "explain": "**心肌和單一單位平滑肌**有，讓電很快傳開。骨骼肌沒有。",
+  "tags": [],
+  "zh": "關於 gap junction？"
+ },
+ {
+  "id": "ms-9-5",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 5,
+  "stem": "In smooth muscle:",
+  "options": [
+   "Spontaneous pacemaker potentials are generated.",
+   "An action potential is required for contraction.",
+   "Calcium ions released from the sarcolemma reticulum is the main source of Ca2+ to cause muscle contraction.",
+   "Smooth muscle contraction is mediated by the phosphorylation of actin, which occurs as a result of a chain of biochemical events including the binding of calcium ion to calmodulin."
+  ],
+  "answer": 0,
+  "explain": "會產生**自發的節律點電位**。",
+  "tags": [],
+  "zh": "關於平滑肌？"
+ },
+ {
+  "id": "ms-9-6",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 6,
+  "stem": "Which of the following concerning the contraction of smooth muscle are correct?",
+  "options": [
+   "All smooth muscle fibers are innervated by autonomic nerves.",
+   "All smooth muscle behaves as a single motor unit.",
+   "Some smooth muscle may contract without an action potential.",
+   "The contraction of smooth muscle is regulated by calcium in the same manner as cardiac muscle.",
+   "Smooth muscle cells have no striations as the lack myosin filaments."
+  ],
+  "answer": 2,
+  "explain": "有些平滑肌**不需要動作電位**，激素經 IP₃ 放鈣就能收縮。",
+  "tags": [],
+  "zh": "關於平滑肌收縮，何者正確？"
+ },
+ {
+  "id": "ms-9-7",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 7,
+  "stem": "Transection of a motor nerve leads to:",
+  "options": [
+   "muscle fiber hypertrophy",
+   "rigor mortis",
+   "treppe",
+   "increased ACh receptors",
+   "tetanus"
+  ],
+  "answer": 3,
+  "explain": "**ACh 受體變多**，而且散到整條肌纖維上（去神經過敏）。",
+  "tags": [],
+  "zh": "切斷運動神經會造成？"
+ },
+ {
+  "id": "ms-9-8",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 8,
+  "stem": "Which of the following is Not a specialization observed at the neuromuscular junction?",
+  "options": [
+   "The high density of ACh receptors in the motor end plate.",
+   "Every action potential that reaches in the motor end plate.",
+   "The motor end plate is relatively large compared with other synapses.",
+   "Each muscle fiber can be innervated by multiple motor neurons",
+   "Miniature end-plate potential is due to spontaneous release of ACh from nerve in neuromuscular junctions"
+  ],
+  "answer": 3,
+  "explain": "一條肌纖維**只由一個**運動神經元管。反過來，一個神經元可以管很多條肌纖維。",
+  "tags": [],
+  "zh": "何者不是神經肌肉接頭的特徵？"
+ },
+ {
+  "id": "ms-9-9",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 9,
+  "stem": "An increase in force of a skeletal muscle contraction is initially achieved by?",
+  "options": [
+   "Recruitment of nerve fibers",
+   "Recruitment of muscle fibers",
+   "Recruitment of motor units",
+   "Increased intracellular calcium"
+  ],
+  "answer": 2,
+  "explain": "**徵召更多運動單位**，再來才是提高頻率。",
+  "tags": [],
+  "zh": "骨骼肌要增加力量，最先靠什麼？"
+ },
+ {
+  "id": "ms-9-10",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 10,
+  "stem": "Which type of muscle fiber can contract in a Ca2+ free physiological solution?",
+  "options": [
+   "Cardiac muscle",
+   "Single unit smooth muscle",
+   "Multi-unit smooth muscle",
+   "Skeletal muscle"
+  ],
+  "answer": 3,
+  "explain": "**骨骼肌**的鈣都存在肌質網裡，不需要細胞外的鈣。",
+  "tags": [],
+  "zh": "哪種肌肉在沒有鈣的溶液裡還能收縮？"
+ },
+ {
+  "id": "ms-9-11",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 11,
+  "stem": "In skeletal muscle cells, the structure which stores the calcium ion that triggers contraction is extended from ___.",
+  "options": [
+   "Mitochondria",
+   "Myofilament",
+   "Plasma membrane",
+   "Smooth ER",
+   "Synaptic vesicle"
+  ],
+  "answer": 3,
+  "explain": "**平滑內質網**，在肌肉裡叫肌質網。",
+  "tags": [],
+  "zh": "骨骼肌儲存鈣的構造，由什麼延伸而來？"
+ },
+ {
+  "id": "ms-13-1",
+  "source": "考古（109 年期末）",
+  "num": 1,
+  "stem": "Relaxed muscle myosin bind on actin site is blocked by_________",
+  "options": [
+   "myoglobin",
+   "albumin",
+   "tropomyosin"
+  ],
+  "answer": 2,
+  "explain": "**Tropomyosin**。",
+  "tags": [],
+  "zh": "放鬆時，actin 上的結合位被什麼蓋住？"
+ },
+ {
+  "id": "ms-13-4",
+  "source": "考古（109 年期末）",
+  "num": 4,
+  "stem": "當骨骼肌舒張時，會發生…",
+  "options": [
+   "鈣擴散出內質網",
+   "鈣主動運輸入內質網",
+   "鈣主動運輸出內質網",
+   "選項遺失"
+  ],
+  "answer": 1,
+  "explain": "鈣靠 **SERCA** 花 ATP 打回肌質網，肌肉才放鬆。",
+  "tags": []
+ },
+ {
+  "id": "ms-13-5",
+  "source": "考古（109 年期末）",
+  "num": 5,
+  "stem": "During muscle contraction, the cross-bridge detaches when_________",
+  "options": [
+   "the myosin head binds to an ADP molecule",
+   "the myosin head binds to an ATP molecule",
+   "Calcium ions bind to troponin",
+   "Calcium ions bind to actin",
+   "Calcium ions bind to calcium-binding proteins"
+  ],
+  "answer": 1,
+  "explain": "**新的 ATP 接上** myosin 頭的時候。",
+  "tags": [],
+  "zh": "收縮時橫橋什麼時候分開？"
+ },
+ {
+  "id": "ms-13-6",
+  "source": "考古（109 年期末）",
+  "num": 6,
+  "stem": "Which aspect of creatine phosphate supplies energy to muscles?",
+  "options": [
+   "ATPase activity",
+   "Phosphate bond",
+   "Carbon bonds",
+   "Hydrogen bonds",
+   "Disulfide bonds."
+  ],
+  "answer": 1,
+  "explain": "**高能磷酸鍵**，直接把 ADP 變回 ATP，只夠前幾秒。",
+  "tags": [],
+  "zh": "磷酸肌酸用哪個部分提供能量？"
+ },
+ {
+  "id": "ms-13-8",
+  "source": "考古（109 年期末）",
+  "num": 8,
+  "stem": "Which of the following statement is true?",
+  "options": [
+   "Fast fiber’s diameter is small.",
+   "Fast fibers contain loosely packed myofibrils.",
+   "Fast fibers can contain glycogen.",
+   "Fast fibers have many mitochondria.",
+   "None of the above is correct.Flexor digitorum longus"
+  ],
+  "answer": 2,
+  "explain": "**快肌含很多肝醣**，靠糖解快速拿能量。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "ms-13-11",
+  "source": "考古（109 年期末）",
+  "num": 11,
+  "stem": "A motor unit is made up of ?",
+  "options": [
+   "all the muscle fibers within a given muscle",
+   "a motor neuron and the muscle fibers it innervates",
+   "all the neurons going into an individual section of the body",
+   "a fascicle and a nerve",
+   "muscle and neuron around the bone"
+  ],
+  "answer": 1,
+  "explain": "**一個運動神經元**加上它支配的所有肌纖維。",
+  "tags": [],
+  "zh": "運動單位由什麼組成？"
+ },
+ {
+  "id": "ms-14-23",
+  "source": "考古（110 年期末）",
+  "num": 23,
+  "stem": "Which of the following statements concerning the sliding-filament mechanism of muscle contraction is correct?",
+  "options": [
+   "Z lines slide past each other between the T tubules",
+   "Filaments slide into the lateral sacs of the sarcoplasmic reticulum.",
+   "Contractile proteins contract, thus shortening the sarcomere.",
+   "Thin filaments slide inward toward the center of the A band.",
+   "All these answers are correct."
+  ],
+  "answer": 3,
+  "explain": "**細肌絲往 A 帶中央滑**。兩種肌絲本身都沒變短。",
+  "tags": [],
+  "zh": "關於滑動理論，何者正確？"
+ },
+ {
+  "id": "ms-14-24",
+  "source": "考古（110 年期末）",
+  "num": 24,
+  "stem": "Which of the following statements concerning cross bridges is incorrect?",
+  "options": [
+   "Cross bridges are not found in the I band",
+   "Cross bridges provide power stroking",
+   "The release of inorganic phosphate induces the power stroke",
+   "The fresh ATP molecule must bind to the cross bridge to break the Rigor",
+   "The actin binding site is covered by tropomyosin except during EC coupling."
+  ],
+  "answer": 4,
+  "explain": "被 tropomyosin 蓋住的是 **actin 上給 myosin 的結合位**。",
+  "tags": [],
+  "zh": "關於橫橋，何者錯誤？"
+ },
+ {
+  "id": "ms-14-25",
+  "source": "考古（110 年期末）",
+  "num": 25,
+  "stem": "In a lab experiment you have treated a muscle cell with a calcium channel blocker. The membrane still depolarizes, but the concentration of calcium never increases in the cytosol. Which of the following describes what will happen next?",
+  "options": [
+   "Only one cross-bridge cycle will occur but no second cycle.",
+   "Tropomyosin will continue to cover the myosin binding sites on actin.",
+   "A single twitch in skeletal muscle but no sustained contraction.",
+   "Binding of myosin to actin will take place, but the muscle will be unable to relax.",
+   "Contraction will occur, but the muscle will be stuck in the contracted state."
+  ],
+  "answer": 1,
+  "explain": "**Tropomyosin 繼續蓋住**結合位，不能收縮。",
+  "tags": [],
+  "zh": "用鈣通道阻斷劑處理肌細胞，還會去極化但細胞內鈣不上升，結果是？"
+ },
+ {
+  "id": "ms-14-26",
+  "source": "考古（110 年期末）",
+  "num": 26,
+  "stem": "Which of the following statement concerning “Myasthenia Gravis” is incorrect?",
+  "options": [
+   "The severe eyestrain and weakened jaw muscle occur.",
+   "Acetylcholine is inactivated by the binding of autoimmune antibodies.",
+   "The acetylcholinesterase inhibitor treatment recovers weakened jaw muscles.",
+   "The EPP is reduced and may fail to reach threshold for muscle action potentials.",
+   "Both (C) and (D) are right."
+  ],
+  "answer": 1,
+  "explain": "抗體攻擊的是 **ACh 受體**，不是 ACh 本身。",
+  "tags": [],
+  "zh": "關於重症肌無力，何者錯誤？"
+ },
+ {
+  "id": "ms-14-27",
+  "source": "考古（110 年期末）",
+  "num": 27,
+  "stem": "With an implanted electrode you are able to cause an individual motor neuron that connects to the bicep muscle to fire an action potential. Which of the following is the most likely result?",
+  "options": [
+   "The entire muscle cell within the bicep muscle contracts",
+   "A single muscle cell within the bicep muscle contracts",
+   "Between 10-1,000 muscle cells within the bicep muscle contracts",
+   "The individual motor neuron induces 10-1,000 cross-bridge cycles",
+   "It is impossible to predict based on this information alone."
+  ],
+  "answer": 2,
+  "explain": "只有它那個運動單位的 **10–1,000 條**肌纖維收縮，而且全部一起。",
+  "tags": [],
+  "zh": "刺激支配二頭肌的一個運動神經元，會怎樣？"
+ },
+ {
+  "id": "ms-14-29",
+  "source": "考古（110 年期末）",
+  "num": 29,
+  "stem": "Which of the following statement concerning the length-tension relationship is incorrect?",
+  "options": [
+   "It is based on the amount of overlap of thick and thin filaments.",
+   "In the body, the relaxed length of muscle is at its optimal length.",
+   "If a muscle is shorter than optimal length before contraction, less tension can be developed.",
+   "If a muscle is maximally stretched, it can develop the most tension upon contraction.",
+   "Both (A) and (C) are right."
+  ],
+  "answer": 3,
+  "explain": "拉到最長時粗細肌絲幾乎沒有重疊，**張力最小**。",
+  "tags": [],
+  "zh": "關於長度與張力，何者錯誤？"
+ },
+ {
+  "id": "ms-14-30",
+  "source": "考古（110 年期末）",
+  "num": 30,
+  "stem": "Unlike humans, cows eat all the day. They spend hours and hours with very little rest from the task in a 24-hour period. The food the eat is difficult to break down, requiring a lot of chewing. Understanding the endurance required for these chewing muscles, what fiber type would you expect to be predominant in their chewing muscles?",
+  "options": [
+   "Type",
+   "Type 2A",
+   "Type 2X",
+   "Type 2B",
+   "Type 2 108 期末"
+  ],
+  "answer": 0,
+  "explain": "**第 I 型**，耐久。",
+  "tags": [],
+  "zh": "牛整天嚼草，咀嚼肌主要是哪一型？"
+ },
+ {
+  "id": "ms-15-2",
+  "source": "考古（103 年生理期中）",
+  "num": 2,
+  "stem": "人體死亡後數小時出現 Rigor mortis 狀況，此時肌肉產生攣縮與關節僵硬，造成肢體不易被彎曲， 下列何者與發生 Rigor Mortis 的原因最有關連性？",
+  "options": [
+   "Mg2+的總含量（Total amount）下降",
+   "Ca2+的代謝作用（metabolism）下降",
+   "細胞質內大量累積的鈣離子送回肌漿網 Terminal cisternae",
+   "體內的氧化磷酸化過程逐漸停止與 ATP 含量不足"
+  ],
+  "answer": 3,
+  "explain": "死後沒有 **ATP**，myosin 頭放不開 actin，就僵了。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-3",
+  "source": "考古（103 年生理期中）",
+  "num": 3,
+  "stem": "籃球員呂間擅長遠距離投籃，籃球比賽時，相較於籃框底下的近距離跳投，呂間會在籃球場的另 一端遠距離跳投，此時呂間的肌肉會產生何種作用來協助呂間達成此動作？",
+  "options": [
+   "降低刺激肌肉收縮的頻率，進而延長收縮作用的時間",
+   "減少 Refractory period 的作用",
+   "刺激並興奮更多 Motor units",
+   "抑制位於 Neuromuscular junction 之 acetylcholinesterase 的活性"
+  ],
+  "answer": 2,
+  "explain": "要更大的力，就**徵召更多運動單位**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-5",
+  "source": "考古（103 年生理期中）",
+  "num": 5,
+  "stem": "如果將細胞外液中的 Ca2+移除，而後對肌肉細胞直接施予電刺激，則會發現肌細胞的收縮狀況發 生何種變化？",
+  "options": [
+   "骨骼肌與平滑肌的收縮皆減弱",
+   "平滑肌的收縮減弱，骨骼肌則不受影響",
+   "骨骼肌與平滑肌的收縮皆不受影響",
+   "骨骼肌收縮減弱，心肌則不受影響"
+  ],
+  "answer": 1,
+  "explain": "平滑肌靠細胞外的鈣，所以變弱；骨骼肌用自己存的鈣，不受影響。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-6",
+  "source": "考古（103 年生理期中）",
+  "num": 6,
+  "stem": "下列有關 Sliding Filament Mechanism 的敘述何者正確？",
+  "options": [
+   "I Band 和 H zone 都不會縮短",
+   "Z line 會在兩個 Transverse tubules 之間相互滑動",
+   "Thin filaments 會向內往 A band 的中央滑動",
+   "Thick and thin filaments 會收縮進而造成 Sarcomere 的縮短"
+  ],
+  "answer": 2,
+  "explain": "**細肌絲往 A 帶中央滑**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-14",
+  "source": "考古（103 年生理期中）",
+  "num": 14,
+  "stem": "When an action potential in the motor end plate rapidly spreads to the central portions of a muscle cell by means of the：",
+  "options": [
+   "sarcoplasmic reticulum",
+   "transverse tubule",
+   "Z line",
+   "pores（孔洞）in the muscle membrane"
+  ],
+  "answer": 1,
+  "explain": "**T 小管**，細胞膜往內凹的管子。",
+  "tags": [],
+  "zh": "動作電位怎麼很快傳到肌細胞中央？"
+ },
+ {
+  "id": "ms-15-15",
+  "source": "考古（103 年生理期中）",
+  "num": 15,
+  "stem": "The binding of calcium to troponin will directly cause which of the following？",
+  "options": [
+   "the binding of ATP to myosin",
+   "the further release of calcium into the cytoplasm",
+   "the movement of tropomyosin, thereby exposing the myosin-binding site on the actin molecule",
+   "the movement of tropomyosin, thereby exposing the actin-binding site on the myosin molecule"
+  ],
+  "answer": 2,
+  "explain": "**Tropomyosin 移開**，露出結合位。",
+  "tags": [],
+  "zh": "鈣接上 troponin 會直接造成什麼？",
+  "rep": [
+   "105 年與他系"
+  ]
+ },
+ {
+  "id": "ms-15-16",
+  "source": "考古（103 年生理期中）",
+  "num": 16,
+  "stem": "Which of the following statements about smooth muscle is true？",
+  "options": [
+   "Phosphorylation of myosin light chains is required for contraction.",
+   "Inhibition of myosin light chain kinase increases strength of contraction.",
+   "Inhibition of myosin light chain phosphatase decreases contraction.",
+   "Stimulation of the smooth muscle cells by nitric oxide will increase contraction."
+  ],
+  "answer": 0,
+  "explain": "要先把 **myosin 輕鏈磷酸化**（MLCK）才會收縮。",
+  "tags": [],
+  "zh": "關於平滑肌，何者正確？",
+  "rep": [
+   "105 年與他系"
+  ]
+ },
+ {
+  "id": "ms-15-17",
+  "source": "考古（103 年生理期中）",
+  "num": 17,
+  "stem": "Rigor mortis（屍僵）occurs in a dead animal because？",
+  "options": [
+   "ATP, which is necessary for the detachment of cross bridges, is not being formed.",
+   "ATP, which necessary for the formation of cross bridges, is not being formed.",
+   "ATP, which is necessary for the formation of cross bridges, continues to be formed for several hours after death.",
+   "deterioration of muscle proteins prevents detachment of cross bridges"
+  ],
+  "answer": 0,
+  "explain": "沒有 **ATP** 讓橫橋分開。",
+  "tags": [],
+  "zh": "為什麼會屍僵？"
+ },
+ {
+  "id": "ms-15-18",
+  "source": "考古（103 年生理期中）",
+  "num": 18,
+  "stem": "What is a motor unit？",
+  "options": [
+   "all the muscle fibers in a fascicle",
+   "all the myofibrils in a muscle fiber",
+   "a muscle fiber and all the motor neurons that innervate it",
+   "a motor neuron and all the muscle fibers it innervates"
+  ],
+  "answer": 3,
+  "explain": "一個運動神經元和它支配的**所有**肌纖維。",
+  "tags": [],
+  "zh": "什麼是運動單位？",
+  "rep": [
+   "105 年與他系"
+  ]
+ },
+ {
+  "id": "ms-15-19",
+  "source": "考古（103 年生理期中）",
+  "num": 19,
+  "stem": "______is located between the invaginations of the motor end plate of a neuromuscular junction.",
+  "options": [
+   "β2 receptors",
+   "Nicotinic receptors",
+   "Muscarinic receptors",
+   "Acetylcholinesterase"
+  ],
+  "answer": 3,
+  "explain": "**乙醯膽鹼酯酶**，馬上把 ACh 拆掉。",
+  "tags": [],
+  "zh": "運動終板的凹陷裡有什麼？"
+ },
+ {
+  "id": "ms-15-20",
+  "source": "考古（103 年生理期中）",
+  "num": 20,
+  "stem": "When acetylcholine binds to nicotinic receptors？",
+  "options": [
+   "Na+ ion channels open",
+   "G proteins are activated",
+   "K+ channels open",
+   "Cl- channels open"
+  ],
+  "answer": 0,
+  "explain": "**鈉流進來**，產生終板電位。通道其實鈉、鉀都能過，但鈉進得多。",
+  "tags": [],
+  "zh": "ACh 接上 nicotinic 受體後？"
+ },
+ {
+  "id": "ms-15-22",
+  "source": "考古（103 年生理期中）",
+  "num": 22,
+  "stem": "骨骼肌收縮過程中，______可與______結合而引發一連串的收縮反應。",
+  "options": [
+   "ATP；troponin",
+   "ATP；tropomyosin",
+   "calcium；tropomyosin",
+   "calcium；troponin"
+  ],
+  "answer": 3,
+  "explain": "**鈣接 troponin**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-25",
+  "source": "考古（103 年生理期中）",
+  "num": 25,
+  "stem": "肉毒桿菌毒素（botulism）抑制骨骼肌神經肌肉接合處興奮之原因為：",
+  "options": [
+   "抑制軸突末梢乙醯膽鹼之釋放",
+   "競爭肌細胞膜上乙醯膽鹼接受器",
+   "抑制乙醯膽鹼脂酶的活性",
+   "抑制 Na+-K+幫浦的活性"
+  ],
+  "answer": 0,
+  "explain": "肉毒毒素剪斷 SNARE，**ACh 放不出來**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-26",
+  "source": "考古（103 年生理期中）",
+  "num": 26,
+  "stem": "Botulinum toxin 中毒造成死亡的主要原因為：",
+  "options": [
+   "顏面肌肉緊繃",
+   "心臟停止跳動",
+   "呼吸肌無法收縮",
+   "腸胃無法蠕動"
+  ],
+  "answer": 2,
+  "explain": "**呼吸肌**不能動。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-27",
+  "source": "考古（103 年生理期中）",
+  "num": 27,
+  "stem": "在骨骼肌的收縮特性中，有關最適長度（optimal length）的敘述，下列何者最為適當？",
+  "options": [
+   "肌肉在此長度，經刺激可產生最大收縮張力",
+   "生理狀態下，此長度通常為肌肉靜止長度（resting muscle length）",
+   "在此長度，肌肉進行收縮時，粗細肌絲可形成最多的橫橋（cross bridge）",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "最適長度時**重疊剛好、橫橋最多**，張力最大。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-28",
+  "source": "考古（103 年生理期中）",
+  "num": 28,
+  "stem": "單一骨骼肌肌纖維，其收縮力大小主要由何者決定？",
+  "options": [
+   "活化之運動單位數",
+   "活化之橫橋數目",
+   "細胞外鈣離子濃度",
+   "運動單位的大小"
+  ],
+  "answer": 1,
+  "explain": "看**活化的橫橋數目**。",
+  "tags": [],
+  "rep": [
+   "105 年與他系"
+  ]
+ },
+ {
+  "id": "ms-15-30",
+  "source": "考古（103 年生理期中）",
+  "num": 30,
+  "stem": "平滑肌收縮時，肌細胞內之 Ca2+結合至何種蛋白分子？",
+  "options": [
+   "Calmodulin",
+   "Troponin",
+   "Tropomyosin",
+   "Myosin"
+  ],
+  "answer": 0,
+  "explain": "平滑肌沒有 troponin，用 **calmodulin**。",
+  "tags": [],
+  "rep": [
+   "105 年與他系"
+  ]
+ },
+ {
+  "id": "ms-15-31",
+  "source": "考古（103 年生理期中）",
+  "num": 31,
+  "stem": "骨骼肌的收縮需要鈣離子的參與，是因為鈣離子：",
+  "options": [
+   "可造成 ATP 水解而產生能量",
+   "可造成肌動蛋白（Actin）的擺動",
+   "可造成肌動蛋白（Actin）與肌凝蛋白（Myosin）的結合",
+   "可造成肌凝蛋白（Myosin）的磷酸化而擺動"
+  ],
+  "answer": 2,
+  "explain": "讓 **actin 和 myosin 能結合**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-32",
+  "source": "考古（103 年生理期中）",
+  "num": 32,
+  "stem": "肌肉收縮為一種 E-C coupling event 的意思是指（請選最正確答案）：",
+  "options": [
+   "肌肉收縮前會先發生膜電位改變",
+   "肌肉收縮會進一步引發動作電位",
+   "肌細胞發生動作電位後會進一步引發肌肉收縮",
+   "肌細胞發生動作電位與其收縮為同時發生的現象"
+  ],
+  "answer": 2,
+  "explain": "E 是興奮，C 是收縮：**動作電位引發收縮**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-33",
+  "source": "考古（103 年生理期中）",
+  "num": 33,
+  "stem": "下列何者濃度太低時，會造成肌肉無法放鬆？",
+  "options": [
+   "鈣離子",
+   "ATP",
+   "肌酸（Creatine）",
+   "cAMP"
+  ],
+  "answer": 1,
+  "explain": "**ATP**：分開橫橋、把鈣打回去都要它。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-34",
+  "source": "考古（103 年生理期中）",
+  "num": 34,
+  "stem": "重症肌無力症（Myasthenia Gravis）是一種自體免疫疾病，通常為體內產生下列何者的抗體所致？",
+  "options": [
+   "腎上腺素受體（Adrenergic receptor）",
+   "乙醯膽鹼受體（Acetylcholine receptor）",
+   "乙醯膽鹼水解酵素（Acetylcholine esterase）",
+   "多巴胺受體（Dopamine receptor）"
+  ],
+  "answer": 1,
+  "explain": "抗 **ACh 受體**的抗體。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-35",
+  "source": "考古（103 年生理期中）",
+  "num": 35,
+  "stem": "肌細胞缺 ATP 時，胞內鈣離子濃度：",
+  "options": [
+   "會降低，因為 sarcoplasmic reticulum（SR）的 calcium channel 缺 ATP 而無法開啟",
+   "會升高，因為 SR 的 calcium channel 缺 ATP 而無法關閉",
+   "會降低，因為 SR 的 calcium pump 缺 ATP 而無 法將 calcium 從 SR 送至 cytoplasm",
+   "會升高，因為 SR 的 calcium pump 缺 ATP 而無法將 calcium 從 cytoplasm 送回 SR"
+  ],
+  "answer": 3,
+  "explain": "鈣幫浦沒有能量，鈣**留在細胞質**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-36",
+  "source": "考古（103 年生理期中）",
+  "num": 36,
+  "stem": "肌肉在長度不變時的收縮狀態，稱作等長收縮，下列何種現象屬於等長收縮的特性或實例？",
+  "options": [
+   "等長收縮的肌肉，張力不會改變",
+   "肌肉要行等長收縮，才能作功",
+   "手碰到燙物的回縮動作，是手臂肌肉的等長收縮所致",
+   "為維持固定姿勢所收縮的肌肉，是在行等長收縮"
+  ],
+  "answer": 3,
+  "explain": "維持姿勢時長度不變，就是**等長收縮**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-42",
+  "source": "考古（103 年生理期中）",
+  "num": 42,
+  "stem": "下列何者不屬於骨骼肌之機能？",
+  "options": [
+   "維持體溫",
+   "保持身體一定的姿勢",
+   "促進循環",
+   "自動收縮"
+  ],
+  "answer": 3,
+  "explain": "骨骼肌**不會自己收縮**，一定要神經叫。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-43",
+  "source": "考古（103 年生理期中）",
+  "num": 43,
+  "stem": "鈣離子與下列何者結合後就可引發骨骼肌的收縮？",
+  "options": [
+   "Tropomyosin",
+   "Calmodulin",
+   "Actin",
+   "Troponin"
+  ],
+  "answer": 3,
+  "explain": "**Troponin**（C 次單元）。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-50",
+  "source": "考古（103 年生理期中）",
+  "num": 50,
+  "stem": "Which of the following statements concerning the length-tension relationship is incorrect？",
+  "options": [
+   "It is based on the amount of overlap of thick and thin filaments",
+   "In the body, the relaxed length of muscle is at its optimal length",
+   "When a muscle is maximally stretched, it can develop the most tension upon contraction",
+   "If a muscle is shorter than optimal length before contraction, less tension can be developed",
+   "Both (A) and (D) are right"
+  ],
+  "answer": 2,
+  "explain": "拉到最長時張力**最小**。",
+  "tags": [],
+  "zh": "關於長度與張力，何者錯誤？"
+ },
+ {
+  "id": "ms-15-52",
+  "source": "考古（103 年生理期中）",
+  "num": 52,
+  "stem": "Which is nor characteristic of smooth muscle？",
+  "options": [
+   "It lacks troponin",
+   "It is under involuntary control",
+   "Multi-unit smooth muscle is not neurogenically activated",
+   "Single-unit smooth muscle displays pacemaker activity",
+   "The main source of Ca2+ for contraction is from extracellular space"
+  ],
+  "answer": 2,
+  "explain": "**Multi-unit** 每個細胞都有神經管，例如虹膜、豎毛肌。",
+  "tags": [],
+  "zh": "何者不是平滑肌的特性？"
+ },
+ {
+  "id": "ms-15-57",
+  "source": "考古（103 年生理期中）",
+  "num": 57,
+  "stem": "Which of the following statements concerning cross bridges is incorrect？",
+  "options": [
+   "Cross bridges are not found in the I band",
+   "Cross bridges provide power stroking",
+   "After the release of inorganic phosphate, the power strokes occur",
+   "A fresh molecule of ATP must be bound to the cross bridges to break the bond between actin and myosin",
+   "Cross bridges have actin binding sites that are normally covered by troponin and tropomyosin"
+  ],
+  "answer": 4,
+  "explain": "被蓋住的是 **actin** 那一邊。",
+  "tags": [],
+  "zh": "關於橫橋，何者錯誤？"
+ },
+ {
+  "id": "ms-15-59",
+  "source": "考古（103 年生理期中）",
+  "num": 59,
+  "stem": "下列何種神經傳遞物質（neurotransmitter）是從運動神經元（motor neuron）釋放出來？",
+  "options": [
+   "腎上腺素（epinephrine）",
+   "副腎上腺素（norepinephrine）",
+   "乙醯膽鹼（actelycholine）",
+   "多巴胺（dopamine） 103 解答"
+  ],
+  "answer": 2,
+  "explain": "**乙醯膽鹼**。",
+  "tags": []
+ },
+ {
+  "id": "ms-16-4",
+  "source": "考古（105 年）",
+  "num": 4,
+  "stem": "If you want to pick up something heavier than your pencil (such as your book), you will need to have stronger muscle contraction. In what way might you accomplish this？",
+  "options": [
+   "Decrease the frequency if stimulation to allow a more prolonged contraction to occur.",
+   "Block acetylcholinesterase at the neuromuscular junction to allow acetylcholine to function longer.",
+   "Decrease the refractory period.",
+   "Stimulate more motor units."
+  ],
+  "answer": 3,
+  "explain": "**徵召更多運動單位**。",
+  "tags": [],
+  "zh": "要拿比鉛筆重的東西，肌肉怎麼做？"
+ },
+ {
+  "id": "ms-16-8",
+  "source": "考古（105 年）",
+  "num": 8,
+  "stem": "The first means by which ATP is produced at the onset of contractile activity is：",
+  "options": [
+   "Transfer of energy and phosphate from creatine phosphate to ADP",
+   "Oxidative phosphorylation",
+   "Glycolysis",
+   "Degradation of myoglobin"
+  ],
+  "answer": 0,
+  "explain": "**磷酸肌酸**把磷酸交給 ADP。再來糖解，最後有氧。",
+  "tags": [],
+  "zh": "開始收縮時，最先靠什麼產生 ATP？"
+ },
+ {
+  "id": "ms-16-10",
+  "source": "考古（105 年）",
+  "num": 10,
+  "stem": "Which of the following is a characteristic of isometric muscle contraction？",
+  "options": [
+   "They occur at constant tension.",
+   "The external muscle tension is greater than the load",
+   "They occur at constant length",
+   "The muscle shortens"
+  ],
+  "answer": 2,
+  "explain": "**長度不變**，張力變大。",
+  "tags": [],
+  "zh": "等長收縮的特徵是？"
+ },
+ {
+  "id": "ms-16-13",
+  "source": "考古（105 年）",
+  "num": 13,
+  "stem": "In the CICR model for cardiac muscle cells excitation, first“C”is from___.",
+  "options": [
+   "SR",
+   "T-tubule",
+   "T-type calcium channels",
+   "Extracellular"
+  ],
+  "answer": 3,
+  "explain": "**細胞外**，從 L 型鈣通道進來，再叫肌質網放更多鈣。",
+  "tags": [],
+  "zh": "心肌的 CICR，第一個鈣從哪裡來？"
+ },
+ {
+  "id": "ms-16-14",
+  "source": "考古（105 年）",
+  "num": 14,
+  "stem": "Statements of gap junction, which is not true？",
+  "options": [
+   "Presence of intercalated disk",
+   "Functions for diffusion of sodium ions and calcium ions between cells",
+   "Is a protein structure specific to the cardiac and skeletal muscles",
+   "Plays an critical role in cardiac functional syncytium"
+  ],
+  "answer": 2,
+  "explain": "不是心肌和骨骼肌專有；**骨骼肌反而沒有**。",
+  "tags": [],
+  "zh": "關於 gap junction，何者不正確？"
+ },
+ {
+  "id": "ms-16-15",
+  "source": "考古（105 年）",
+  "num": 15,
+  "stem": "Which of the following cardiac tissues has a rapidest transmission of action potential？",
+  "options": [
+   "Purkinje fibers",
+   "intermodal pathway",
+   "AV bundle",
+   "Right branch of bundle of His"
+  ],
+  "answer": 0,
+  "explain": "**Purkinje 纖維**。最慢的是房室結。",
+  "tags": [],
+  "zh": "心臟哪個組織傳導最快？"
+ },
+ {
+  "id": "ms-16-25",
+  "source": "考古（105 年）",
+  "num": 25,
+  "stem": "有關運動終板（motor end plate）之敘述下列何者為真？",
+  "options": [
+   "運動終板係指運動神經元（motor neuron）之軸突末梢（axon terminal）",
+   "運動終板上存在乙醯膽鹼接受器（ACh receptor）",
+   "乙醯膽鹼接受器（ACh receptor）為一種鈣通道",
+   "運動終板（motor end plate）所產生之終板電位（end plate potential, EPP）遵守全有全無定律 （all-or-none law）"
+  ],
+  "answer": 1,
+  "explain": "運動終板是**肌肉那一側**的膜，有 ACh 受體。",
+  "tags": []
+ },
+ {
+  "id": "ms-16-27",
+  "source": "考古（105 年）",
+  "num": 27,
+  "stem": "有關短跑選手及馬拉松選手大腿肌肉特性之敘述何者最恰當？",
+  "options": [
+   "前者肌細胞內粒線體（mitochondria）含量較後者豐富",
+   "前者肌纖維之直徑通常較後者小",
+   "前者之運動單位通常較後者大",
+   "前者在能量代謝所產生的乳酸（lactic acid）通常較後者少"
+  ],
+  "answer": 2,
+  "explain": "短跑靠快肌，**運動單位較大**，力量大但易累。",
+  "tags": []
+ },
+ {
+  "id": "ms-16-32",
+  "source": "考古（105 年）",
+  "num": 32,
+  "stem": "What two molecules participate in cross-bridge interactions？",
+  "options": [
+   "tropomyosin and myosin",
+   "troponin and myosin",
+   "troponin and tropomyosin",
+   "actin and myosin"
+  ],
+  "answer": 3,
+  "explain": "**Actin 和 myosin**。",
+  "tags": [],
+  "zh": "橫橋由哪兩個分子形成？"
+ },
+ {
+  "id": "ms-16-33",
+  "source": "考古（105 年）",
+  "num": 33,
+  "stem": "Muscle tension is produced internally within the ______.",
+  "options": [
+   "myosin molecules",
+   "actin molecules",
+   "sarcomeres",
+   "sarcoplasmic reticulum"
+  ],
+  "answer": 2,
+  "explain": "**肌節 sarcomere**。",
+  "tags": [],
+  "zh": "肌肉的張力在哪裡產生？"
+ },
+ {
+  "id": "ms-16-34",
+  "source": "考古（105 年）",
+  "num": 34,
+  "stem": "Which of the following statements concerning the role of Ca2+ in the contraction of skeletal muscle is TRUE？",
+  "options": [
+   "Ca2+ binding to tropomyosin causes myosin to change shape, physically moving it away from its blocking position.",
+   "Tropomyosin and troponin are often called simulation proteins because of their role in covering or exposing the binding sites for cross-bridge interaction between actin and myosin.",
+   "Hoth the thin and thick filaments change length during muscle fiber shortening.",
+   "Muscles that produce precise, delicate movements have fewer muscle fibers in their motor units compared to muscles made for powerful movements."
+  ],
+  "answer": 3,
+  "explain": "做**精細動作**的肌肉，每個運動單位的肌纖維很少（眼外肌約 10 條）。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "ms-16-35",
+  "source": "考古（105 年）",
+  "num": 35,
+  "stem": "ATP in muscle contraction is needed for：",
+  "options": [
+   "Attachment of myosin cross bridges to actin.",
+   "Release of myosin cross bridges from actin.",
+   "Pumping of Ca2+ back into the sarcoplasmic reticulum.",
+   "All the choices are correct."
+  ],
+  "answer": 3,
+  "explain": "用力、分開橫橋、把鈣打回去，**全部都要**。",
+  "tags": [],
+  "zh": "肌肉收縮哪裡需要 ATP？"
+ },
+ {
+  "id": "ms-16-42",
+  "source": "考古（105 年）",
+  "num": 42,
+  "stem": "Which of the following is due to spontaneous release of acetylcholine from nerve in neuromuscular junction？",
+  "options": [
+   "End-plate potential",
+   "Miniature end-plate potential",
+   "Muscle action potential",
+   "Nerve action potential"
+  ],
+  "answer": 1,
+  "explain": "**小終板電位 MEPP**，一個囊泡的量，不會引發動作電位。",
+  "tags": [],
+  "zh": "神經肌肉接頭自發釋放 ACh，會產生什麼？"
+ },
+ {
+  "id": "ms-16-43",
+  "source": "考古（105 年）",
+  "num": 43,
+  "stem": "Which of the following statements about muscle contraction is TRUE for smooth muscle？",
+  "options": [
+   "All cells have pacemaker potential.",
+   "The strength of contraction is correlated with the degree of phosphorylation of the myosin light chains.",
+   "The strength of contraction is increased by recruiting more motor units.",
+   "All muscle cells have a high myosin ATPase velocity and therefore a rapid contraction."
+  ],
+  "answer": 1,
+  "explain": "力量和 **myosin 磷酸化的程度**有關。",
+  "tags": [],
+  "zh": "關於平滑肌收縮，何者正確？"
+ },
+ {
+  "id": "ms-16-44",
+  "source": "考古（105 年）",
+  "num": 44,
+  "stem": "Which type of muscle fiber can contract in a Ca2+-free physiological solution？",
+  "options": [
+   "Skeletal muscle",
+   "Single unit smooth muscle",
+   "Multi-unit smooth muscle",
+   "Cardiac muscle"
+  ],
+  "answer": 0,
+  "explain": "**骨骼肌**。",
+  "tags": [],
+  "zh": "哪種肌纖維在無鈣溶液中也能收縮？"
+ }
+]

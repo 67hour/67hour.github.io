@@ -1,0 +1,221 @@
+[
+ {
+  "id": "ms-13-14",
+  "source": "考古（109 年期末）",
+  "num": 14,
+  "stem": "The Na+ - K+pump is responsible for _________",
+  "options": [
+   "rapid repolarization phase of an action potential",
+   "the generation of graded potentials in neurons",
+   "establishing concentration gradients of Na+ and K+",
+   "More than one of above answers are correct."
+  ],
+  "answer": 2,
+  "explain": "**建立鈉和鉀的濃度差**。動作電位的再極化不是靠它，是靠鉀流出去。",
+  "tags": [],
+  "zh": "鈉鉀幫浦負責什麼？"
+ },
+ {
+  "id": "ms-13-15",
+  "source": "考古（109 年期末）",
+  "num": 15,
+  "stem": "The negative potential of the intracellular membrane at rest is due to _________",
+  "options": [
+   "Na+ flow into cell",
+   "Cl- flow into cell",
+   "K+ flow out of the cell"
+  ],
+  "answer": 2,
+  "explain": "**鉀從漏通道流出去**，留下負電。",
+  "tags": [],
+  "zh": "靜止時細胞內是負的，為什麼？"
+ },
+ {
+  "id": "ms-13-18",
+  "source": "考古（109 年期末）",
+  "num": 18,
+  "stem": "In a myelinated axon, Na+ channels are?",
+  "options": [
+   "Along the whole length of the axon",
+   "Located only at the axon hillock",
+   "Concentrated in the nodes of Ranvier",
+   "Less numerous in the nodes of Ranvier"
+  ],
+  "answer": 2,
+  "explain": "集中在**蘭氏結**，所以電是用跳的。",
+  "tags": [],
+  "zh": "有髓鞘的軸突，鈉通道在哪裡？"
+ },
+ {
+  "id": "ms-13-20",
+  "source": "考古（109 年期末）",
+  "num": 20,
+  "stem": "What is the mechanism of after hyperpolarization during an action potential?",
+  "options": [
+   "Na+-K+ pump is highly active",
+   "Na+-K+ pump is inhibited",
+   "PK+ is higher than its rest level",
+   "PNa+ is lower than its rest level"
+  ],
+  "answer": 2,
+  "explain": "鉀通道**關得慢**，對鉀的通透比平常高。",
+  "tags": [],
+  "zh": "動作電位後為什麼會過極化？"
+ },
+ {
+  "id": "ms-13-21",
+  "source": "考古（109 年期末）",
+  "num": 21,
+  "stem": "Slow EPSP or IPSP in the central neurous system are mediated by?",
+  "options": [
+   "Voltage-gated ion channels",
+   "Ligand-gated ion channels",
+   "Active transporters",
+   "G protein-couple receptor"
+  ],
+  "answer": 3,
+  "explain": "**GPCR**，要經過第二傳訊者。",
+  "tags": [],
+  "zh": "中樞的慢 EPSP 和 IPSP 靠什麼受體？"
+ },
+ {
+  "id": "ms-13-22",
+  "source": "考古（109 年期末）",
+  "num": 22,
+  "stem": "During the relative refractory period,",
+  "options": [
+   "All voltage-gated potassium channels are inactivated",
+   "All voltage-gated sodium channels are inactivated",
+   "The permeability of potassium is high",
+   "The permeability of sodium is high"
+  ],
+  "answer": 2,
+  "explain": "**鉀的通透還很高**，部分鈉通道剛恢復，所以要更大的刺激。",
+  "tags": [],
+  "zh": "相對不反應期的狀況是？"
+ },
+ {
+  "id": "ms-13-23",
+  "source": "考古（109 年期末）",
+  "num": 23,
+  "stem": "What is the major neurotransmitter mediating fast IPSP in the central nervous system?",
+  "options": [
+   "Epinephrine",
+   "Glutamate",
+   "GABA",
+   "Acetylcholine"
+  ],
+  "answer": 2,
+  "explain": "**GABA**。脊髓和腦幹還有 glycine。",
+  "tags": [],
+  "zh": "中樞主要的快速 IPSP 傳導物質是？"
+ },
+ {
+  "id": "ms-13-24",
+  "source": "考古（109 年期末）",
+  "num": 24,
+  "stem": "When voltage gated sodium channel is at rest state?",
+  "options": [
+   "the inactivation gate is open and activation gate is closed",
+   "the inactivation gate is closed and activation gate is open",
+   "both of the inactivation gate and activation gate are open",
+   "both of the inactivation gate and activation gate are closed"
+  ],
+  "answer": 0,
+  "explain": "**不活化門開、活化門關**。",
+  "tags": [],
+  "zh": "鈉通道靜止時是什麼狀態？"
+ },
+ {
+  "id": "ms-13-25",
+  "source": "考古（109 年期末）",
+  "num": 25,
+  "stem": "The equilibrium potential for a cation (an ion carrying positive charge) is -20 mV. Which of the following statements is true when a cell is at the resting membrane potential (-90 mV) ?",
+  "options": [
+   "Both the chemical and electrical forces are directed into the cell",
+   "The chemical force is directed into the cell and the electrical force is directed out of the cell",
+   "The chemical force is directed out of the cell and the electrical force is directed into the cell.",
+   "Both the chemical force and the electrical force are directed out of the cell."
+  ],
+  "answer": 2,
+  "explain": "裡面是負的，電力把陽離子**往內**拉，所以化學力一定**往外**，兩力抵消。",
+  "tags": [],
+  "zh": "某陽離子的平衡電位是 −20 mV，在這個電位時何者正確？"
+ },
+ {
+  "id": "ms-15-8",
+  "source": "考古（103 年生理期中）",
+  "num": 8,
+  "stem": "Which of the following statements concerning the “pacemaker activity” is correct？",
+  "options": [
+   "It is characteristic of smooth muscle but not found in any other muscle type",
+   "It refers to the spike potential stimulated by norepinephrine in smooth muscle",
+   "it occurs when calcium ions rapidly outflux into extracellular fluid in cardiac muscle",
+   "it refers to spontaneous depolarization of the cell membrane"
+  ],
+  "answer": 3,
+  "explain": "細胞膜**自己慢慢去極化**到閾值，不用神經叫。",
+  "tags": [],
+  "zh": "關於節律點活性，何者正確？"
+ },
+ {
+  "id": "ms-15-9",
+  "source": "考古（103 年生理期中）",
+  "num": 9,
+  "stem": "漸進電位（graded potentials）與動作電位（action potentials）的差異，下列何者正確？",
+  "options": [
+   "動作電位可以累積，直到閥值就不可以再累積",
+   "動作電位為無所謂不反映期，所以可以持續傳導",
+   "漸進電為不可以累積，所以訊號會漸漸消逝",
+   "漸進電為與膜電位的起伏大小不一，會隨著傳導距離而遞減"
+  ],
+  "answer": 3,
+  "explain": "漸進電位**大小不一、會衰減**，沒有閾值；動作電位全有全無。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-10",
+  "source": "考古（103 年生理期中）",
+  "num": 10,
+  "stem": "以下關於突觸的描述何者為非？",
+  "options": [
+   "一個神經只會接受一種類型的突觸刺激，所以維持一定的興奮性突觸後電位（EPSP）或抑制 性突觸後電位（IPSP）",
+   "可直接傳遞電流產生電位",
+   "興奮性突觸受到活化時，產生動作電位的可能性增大，或動作電位發生頻率變高",
+   "抑制性突觸受到活化時，產生動作電位的可能性減少，或動作電位發生頻率變低"
+  ],
+  "answer": 0,
+  "explain": "一個神經元會同時收到**很多種**突觸，興奮和抑制加總後才決定。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-11",
+  "source": "考古（103 年生理期中）",
+  "num": 11,
+  "stem": "鈉離子以不同的濃度分布於細胞兩側，此時驅使鈉離子一單純擴散（simple diffusion）作用由高濃 度之一側向低濃度一側移動之能量是屬於一種？",
+  "options": [
+   "熱能",
+   "化學能",
+   "電位能",
+   "機械能"
+  ],
+  "answer": 1,
+  "explain": "濃度差造成的力是**化學力**。",
+  "tags": []
+ },
+ {
+  "id": "ms-15-13",
+  "source": "考古（103 年生理期中）",
+  "num": 13,
+  "stem": "有關神經細胞膜產生動作電位之敘述，下列何者不正確？",
+  "options": [
+   "骨骼肌細胞上之鈉離子通道在胞膜去極化後，進入去活化狀態",
+   "動作電位反應期部分是由鈉離子孔道之啟閉狀態（gating status）所決定",
+   "動作電位之後過極化期主要是由鈉離子孔道之啟閉狀態所決定",
+   "鈉離子孔道之啟閉狀態會受到神細胞膜靜止膜電位之影響"
+  ],
+  "answer": 2,
+  "explain": "過極化是**鉀通道**關得慢，跟鈉無關。",
+  "tags": []
+ }
+]

@@ -1,0 +1,598 @@
+[
+ {
+  "id": "ms-0-1",
+  "source": "考古（解剖彙整）",
+  "num": 1,
+  "stem": "Which of the followings is not attached by ligamentum nuchae or origins from ligamentum nuchae?",
+  "options": [
+   "external occipital protuberance",
+   "inferior nuchal line",
+   "spinous process of cervical vertebrae",
+   "splenius capitis muscle",
+   "trapezius"
+  ],
+  "answer": 1,
+  "explain": "項韌帶上到**枕外隆凸**，下到 C7 棘突，斜方肌和頭夾肌都從它起始。下項線在旁邊，沒有接到。",
+  "tags": [],
+  "zh": "何者沒有接在項韌帶上，也不是從項韌帶起始？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-3",
+  "source": "考古（解剖彙整）",
+  "num": 3,
+  "stem": "In spinous process of vertebra prominent fracture, which of the followings is not affected?",
+  "options": [
+   "ligament flavum",
+   "ligamentum nuchae",
+   "splenius capitis",
+   "semispinalis cervicis",
+   "vertebral artery（椎動脈）"
+  ],
+  "answer": 4,
+  "explain": "**椎動脈**走 C1–C6 的橫突孔，離 C7 棘突很遠。",
+  "tags": [],
+  "zh": "隆椎（C7）棘突骨折，何者不受影響？"
+ },
+ {
+  "id": "ms-0-5",
+  "source": "考古（解剖彙整）",
+  "num": 5,
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "The superior meningeal artery passes through the foramen spinosum and distributes the inside of the pterion.",
+   "The superior alveolar vessels and nerve pierce into the mandibular foramen.",
+   "The spinal nerves（脊神經）pass through the intervertebral foramen to innervate the muscles.",
+   "The internal carotid artery（頭內動脈）pierces the foramen ovale into the middle cranial fossa.",
+   "The internal jugular vein（頭內靜脈）passes through the internal acoustic meatus in the petrous region."
+  ],
+  "answer": 2,
+  "explain": "脊神經從**椎間孔**出來。走棘孔的是中腦膜動脈；頸內動脈走頸動脈管；頸內靜脈走頸靜脈孔。",
+  "tags": [],
+  "zh": "下列敘述何者正確？"
+ },
+ {
+  "id": "ms-0-9",
+  "source": "考古（解剖彙整）",
+  "num": 9,
+  "stem": "The vertebrae artery（椎動脈）pass through most of cervical vertebrae by?",
+  "options": [
+   "Dens",
+   "Intervertebral foramen",
+   "Transverse foramen",
+   "Vertebral foramen",
+   "Sacral foramen"
+  ],
+  "answer": 2,
+  "explain": "**橫突孔**，C1–C6。C7 的橫突孔通常只有靜脈。",
+  "tags": [],
+  "zh": "椎動脈經由什麼穿過大部分頸椎？"
+ },
+ {
+  "id": "ms-0-16",
+  "source": "考古（解剖彙整）",
+  "num": 16,
+  "stem": "Which of the following in not part of the pelvic inlet?",
+  "options": [
+   "Anterior sacral foramen",
+   "Arcuate line of ilium",
+   "Pectineal line",
+   "Pubic crest"
+  ],
+  "answer": 0,
+  "explain": "入口的界線：薦岬、弓狀線、恥骨梳、恥骨嵴。**前薦孔**在骨盆裡面。",
+  "tags": [],
+  "zh": "何者不是骨盆入口的一部分？"
+ },
+ {
+  "id": "ms-0-20",
+  "source": "考古（解剖彙整）",
+  "num": 20,
+  "stem": "The sternal angle is near the 2nd intercostals space; it is level between which vertebrae?",
+  "options": [
+   "T1 and T2",
+   "T2 and T3",
+   "T4 and T5",
+   "T5 and T6"
+  ],
+  "answer": 2,
+  "explain": "**T4 和 T5** 之間，前面對第二肋。這也是上下縱膈的分界。",
+  "tags": [],
+  "zh": "胸骨角的高度在哪兩節胸椎之間？"
+ },
+ {
+  "id": "ms-0-21",
+  "source": "考古（解剖彙整）",
+  "num": 21,
+  "stem": "The lateral sacral crest develops from fused of S1－S5.",
+  "options": [
+   "Body",
+   "Lamina",
+   "Ribs",
+   "Spinal processes",
+   "Transverse processes"
+  ],
+  "answer": 4,
+  "explain": "**橫突**。棘突合成正中薦嵴，關節突合成中間薦嵴。",
+  "tags": [],
+  "zh": "外側薦嵴由什麼癒合而成？"
+ },
+ {
+  "id": "ms-0-36",
+  "source": "考古（解剖彙整）",
+  "num": 36,
+  "stem": "Which of the following structures is not in the ilium?",
+  "options": [
+   "Ala",
+   "Anterior superior iliac spine",
+   "Arcuate line",
+   "Inferior gluteal line",
+   "Lesser sciatic notch"
+  ],
+  "answer": 4,
+  "explain": "**小坐骨切跡**在坐骨。大坐骨切跡才跟髂骨有關。",
+  "tags": [],
+  "zh": "何者不在髂骨？"
+ },
+ {
+  "id": "ms-0-37",
+  "source": "考古（解剖彙整）",
+  "num": 37,
+  "stem": "Which of the following characterizations of vertebrae, sternum and rib is correct?",
+  "options": [
+   "All ribs jointed with sternum by costal cartilage",
+   "Fused transverse processes formed medial sacral crest",
+   "Missing body of atlas forms superior articular processes of axis",
+   "The sternal angle is at the level of intervertebral disc between T4 and T5 vertebrae",
+   "Tubercles of ribs articulate with transverse processes of all thoracic vertebra"
+  ],
+  "answer": 3,
+  "explain": "胸骨角對 **T4/5 椎間盤**。11、12 肋是浮肋；正中薦嵴由棘突合成。",
+  "tags": [],
+  "zh": "關於脊椎、胸骨、肋骨，何者正確？"
+ },
+ {
+  "id": "ms-0-42",
+  "source": "考古（解剖彙整）",
+  "num": 42,
+  "stem": "Which of the following characterizations of pelvis is correct?",
+  "options": [
+   "Bony pelvis contains a sacrum, a coccyx, and a hip bone",
+   "Greater and lesser sciatic foramen formed by sacrospinous and sacroiliac ligaments",
+   "Pectineal line of pelvic inlet is lateral to pubic crest",
+   "Pubic arch is inferior to pubic symphysis, the angle of arch in male usually larger than female",
+   "True pelvic is between pelvic inlet and iliac crest"
+  ],
+  "answer": 2,
+  "explain": "從中間往外：恥骨嵴 → 恥骨結節 → **恥骨梳**。",
+  "tags": [],
+  "zh": "關於骨盆，何者正確？"
+ },
+ {
+  "id": "ms-0-45",
+  "source": "考古（解剖彙整）",
+  "num": 45,
+  "stem": "Which of the following structures is the useful site for caudal epidural steroid injection?",
+  "options": [
+   "Anterior sacral foramen",
+   "Intervertebral foramen between L3 and L4",
+   "Posterior sacral foramen",
+   "Sacral hiatus",
+   "Vertebral foramen between L3 and L4"
+  ],
+  "answer": 3,
+  "explain": "**薦裂孔**，S5 椎板沒長好的地方。",
+  "tags": [],
+  "zh": "尾椎硬膜外注射從哪裡打？"
+ },
+ {
+  "id": "ms-0-48",
+  "source": "考古（解剖彙整）",
+  "num": 48,
+  "stem": "Which of the followings is not a unique characterization to discriminate between different vertebrae?",
+  "options": [
+   "3-4 fused coccygeal vertebrae in the coccyx",
+   "Costal facet of transverse process in all thoracic vertebrae",
+   "Fused vertebral foramens become sacral canal in the sacrum",
+   "Horizontal spinous process in all lumbar vertebrae",
+   "Transverse foramens in all cervical vertebrae"
+  ],
+  "answer": 1,
+  "explain": "T11、T12 的橫突**沒有肋凹**，所以不是每塊胸椎都有。",
+  "tags": [],
+  "zh": "何者不能拿來分辨不同椎骨？"
+ },
+ {
+  "id": "ms-0-56",
+  "source": "考古（解剖彙整）",
+  "num": 56,
+  "stem": "In clinic, which of followings is correct?",
+  "options": [
+   "Humerus fracture usually appear in distal end",
+   "Intervertebral foramen between L3 and L4 is the usual site for cerebrospinal fluid extracting",
+   "Palatine canal is a marker which discriminates between cleft lip and palate",
+   "Periodontitis（牙周炎）may result in meningitis by palatovaginal canal and foramen rotundum",
+   "Sacral hiatus is the usual site for caudal epidural steroid injection"
+  ],
+  "answer": 4,
+  "explain": "**薦裂孔**打硬膜外。肱骨最常斷的是近端的外科頸；抽腦脊髓液從 L3–L5 的椎板間進去。",
+  "tags": [],
+  "zh": "臨床應用，何者正確？"
+ },
+ {
+  "id": "ms-0-60",
+  "source": "考古（解剖彙整）",
+  "num": 60,
+  "stem": "Which of the following statements about sex difference between the female and male pelvis is correct?",
+  "options": [
+   "Female angle of pubic arch usually less than 60°",
+   "Female greater sciatic notch is usually deep, narrow and U-shaped",
+   "Female obturator foramen is larger and oval",
+   "Female pelvic inlet is narrow and heart shaped",
+   "Female pelvis has less prominent muscle markings"
+  ],
+  "answer": 4,
+  "explain": "女性**肌肉痕跡較不明顯**、較輕、入口較圓、恥骨下角較大（約 90 度）。",
+  "tags": [],
+  "zh": "男女骨盆的差異，何者正確？"
+ },
+ {
+  "id": "ms-0-63",
+  "source": "考古（解剖彙整）",
+  "num": 63,
+  "stem": "Which of the following ligaments is in the tip of spinous process?",
+  "options": [
+   "Interspinous ligament",
+   "Ligamentum flava",
+   "Ligamentum nuchae",
+   "Longitudinal ligament",
+   "Transverse ligament"
+  ],
+  "answer": 2,
+  "explain": "**項韌帶**，是棘上韌帶在脖子的那一段。",
+  "tags": [],
+  "zh": "哪條韌帶在棘突的尖端？"
+ },
+ {
+  "id": "ms-0-69",
+  "source": "考古（解剖彙整）",
+  "num": 69,
+  "stem": "Which of the following characteristics of sacrum is wrong?",
+  "options": [
+   "Ala is a fusion from ribs.",
+   "Anterior and posterior sacral foramina are arisen from intervertebral foramina.",
+   "Arcuate line in sacrum is a part of linea terminalis.",
+   "Sacral hiatus is between sacral cornu and coccygeal cornu.",
+   "The fusion of spinous process forms median sacral crest."
+  ],
+  "answer": 2,
+  "explain": "弓狀線在**髂骨**，不在薦骨。",
+  "tags": [],
+  "zh": "關於薦骨，何者錯誤？"
+ },
+ {
+  "id": "ms-0-71",
+  "source": "考古（解剖彙整）",
+  "num": 71,
+  "stem": "Which of the followings is a bone marker in the ilium?",
+  "options": [
+   "inferior gluteal line",
+   "ischial spine",
+   "lesser sciatic notch",
+   "promontory",
+   "ramus"
+  ],
+  "answer": 0,
+  "explain": "**下臀線**在髂骨外面，臀肌的起點靠它分區。",
+  "tags": [],
+  "zh": "何者是髂骨上的標記？"
+ },
+ {
+  "id": "ms-0-83",
+  "source": "考古（解剖彙整）",
+  "num": 83,
+  "stem": "____converts the greater sciatic notch to foramen.",
+  "options": [
+   "Longitudinal ligament",
+   "Pubic ligament",
+   "Sacroiliac ligament",
+   "Sacrospinous ligament",
+   "Sacrotuberous ligament"
+  ],
+  "answer": 3,
+  "explain": "**薦棘韌帶**。薦結節韌帶再圍出小坐骨孔。",
+  "tags": [],
+  "zh": "什麼把大坐骨切跡變成大坐骨孔？"
+ },
+ {
+  "id": "ms-0-84",
+  "source": "考古（解剖彙整）",
+  "num": 84,
+  "stem": "Ribs ____",
+  "options": [
+   "attach sternum by single costal cartilage in all ribs",
+   "contain costal groove for intercostal vessels and nerve",
+   "contain tubercle in all ribs",
+   "have head and neck in the ribs expect 11th and 12th rib",
+   "have smooth and thin border superior"
+  ],
+  "answer": 1,
+  "explain": "肋溝裡由上到下是**靜脈、動脈、神經**，所以胸腔穿刺要從肋骨上緣進去。",
+  "tags": [],
+  "zh": "關於肋骨，何者正確？"
+ },
+ {
+  "id": "ms-0-92",
+  "source": "考古（解剖彙整）",
+  "num": 92,
+  "stem": "Which of the following regions of vertebrae convex anteriorly?",
+  "options": [
+   "Cervical and lumber",
+   "Cervical and thoracic",
+   "Cervical and sacrum",
+   "Thoracic and lumber",
+   "Thoracic and sacrum"
+  ],
+  "answer": 0,
+  "explain": "**頸椎、腰椎**，出生後抬頭、站立才形成。胸椎、薦椎往後凸，生下來就有。",
+  "tags": [],
+  "zh": "脊柱哪些部位往前凸？"
+ },
+ {
+  "id": "ms-0-95",
+  "source": "考古（解剖彙整）",
+  "num": 95,
+  "stem": "Which of the followings is inferior to the pubic symphysis and helps distinguish male from female pelvis?（下列何者在恥骨聯合下方，可幫助分辨是男性抑或是女性骨盆？）",
+  "options": [
+   "pubic angle（恥骨角）",
+   "subpubic angle（恥骨下角）",
+   "subpubic arch（恥骨下弓）",
+   "pubic angle and subpubic arch（恥骨角和恥骨下弓）"
+  ],
+  "answer": 1,
+  "explain": "恥骨下角：男性小於 60–70 度，女性約 **90 度**。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-103",
+  "source": "考古（解剖彙整）",
+  "num": 103,
+  "stem": "Which of the followings does not belong to a representative vertebra?",
+  "options": [
+   "the spinous process（脊突）",
+   "the transverse process（橫突）",
+   "the vertebral head（脊椎的頭）",
+   "the vertebral foramen（椎孔）"
+  ],
+  "answer": 2,
+  "explain": "椎骨有椎體、椎弓、椎孔和 7 個突起，**沒有「頭」**。",
+  "tags": [],
+  "zh": "何者不是典型椎骨的構造？"
+ },
+ {
+  "id": "ms-0-105",
+  "source": "考古（解剖彙整）",
+  "num": 105,
+  "stem": "On the dorsal surface of the body, floating ribs attach to ____?（在背側，浮肋與何構造相接？）",
+  "options": [
+   "腰椎（lumbar vertebrae）",
+   "胸椎（thoracic vertebrae）",
+   "胸骨（sternum）",
+   "第七肋骨（no.7 rib）"
+  ],
+  "answer": 1,
+  "explain": "所有肋骨後面都接**胸椎**。浮肋只是前面沒有接到。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-107",
+  "source": "考古（解剖彙整）",
+  "num": 107,
+  "stem": "Which of the followings articulate(s) at the sternal angle?（下列何者與胸骨角相接？）",
+  "options": [
+   "1st rib",
+   "2nd rib",
+   "3rd rib",
+   "4th rib"
+  ],
+  "answer": 1,
+  "explain": "**第二肋**。摸到胸骨角就能開始數肋骨。",
+  "tags": []
+ },
+ {
+  "id": "ms-0-109",
+  "source": "考古（解剖彙整）",
+  "num": 109,
+  "stem": "Which structure of the rib articulates with the transverse process of the vertebrae?（椎骨的橫突與 肋骨在肋骨的哪個部位形成關節）",
+  "options": [
+   "頭（head）",
+   "結節（tubercle）",
+   "肋骨角（costal angle）",
+   "肋骨體（shaft）"
+  ],
+  "answer": 1,
+  "explain": "**結節**接橫突，頭接椎體。",
+  "tags": []
+ },
+ {
+  "id": "ms-1-3",
+  "source": "考古（課堂 Zuvio）",
+  "num": 3,
+  "stem": "Which of the following about thoracic cage is correct?",
+  "options": [
+   "Costal groove is in the inferior border of costal cartilage.",
+   "It consists of thoracic vertebra, ribs, and sternum.",
+   "The head of 10th rib articulates with body of T9 and T10.",
+   "The latest ossification of sternum is manubrium.",
+   "The superior costotransverse ligament fixed transverse process of T9 and tubercle of 10th rib."
+  ],
+  "answer": 4,
+  "explain": "**上肋橫突韌帶**把肋骨固定在上一節橫突。肋溝在肋骨**下緣**。",
+  "tags": [],
+  "zh": "關於胸廓，何者正確？"
+ },
+ {
+  "id": "ms-2-12",
+  "source": "考古（107 年期中）",
+  "num": 12,
+  "stem": "Which of the following is not true regarding the vertebral canal?",
+  "options": [
+   "It encloses the spinal cord.",
+   "It is formed by vertebral foramina of successive vertebrae.",
+   "The anterior border is the vertebral body.",
+   "It is found only in cervical and thoracic vertebrae."
+  ],
+  "answer": 3,
+  "explain": "椎管從頸椎一直到薦骨**都有**。",
+  "tags": [],
+  "zh": "關於椎管，何者不正確？"
+ },
+ {
+  "id": "ms-2-13",
+  "source": "考古（107 年期中）",
+  "num": 13,
+  "stem": "Thoracic vertebrae can be distinguished from other vertebrae by the presence of",
+  "options": [
+   "transverse processes.",
+   "transverse foramina.",
+   "facets for the articulation of ribs.",
+   "notched spinous processes."
+  ],
+  "answer": 2,
+  "explain": "椎體和橫突上有**肋凹**，用來接肋骨。",
+  "tags": [],
+  "zh": "胸椎靠什麼和其他椎骨區分？"
+ },
+ {
+  "id": "ms-2-14",
+  "source": "考古（107 年期中）",
+  "num": 14,
+  "stem": "The distinguishing feature of a cervical vertebra is the",
+  "options": [
+   "costal facet.",
+   "vertebral arch.",
+   "transverse foramen.",
+   "spinous process."
+  ],
+  "answer": 2,
+  "explain": "**橫突孔**，其他椎骨都沒有。",
+  "tags": [],
+  "zh": "頸椎的特徵是？"
+ },
+ {
+  "id": "ms-2-15",
+  "source": "考古（107 年期中）",
+  "num": 15,
+  "stem": "The spinous processes of the sacral vertebrae fuse to form the",
+  "options": [
+   "median sacral crest.",
+   "lateral sacral crest.",
+   "sacral hiatus.",
+   "sacral tuberosity."
+  ],
+  "answer": 0,
+  "explain": "**正中薦嵴**。",
+  "tags": [],
+  "zh": "薦椎的棘突癒合成什麼？"
+ },
+ {
+  "id": "ms-2-17",
+  "source": "考古（107 年期中）",
+  "num": 17,
+  "stem": "Which of the following is not correct?",
+  "options": [
+   "The vertebral column contains 12 thoracic vertebrae.",
+   "The vertebral arch is formed by the pedicles and the lamina.",
+   "The part of the vertebrae that transfers weight along the axis of the vertebral column is the vertebral arch.",
+   "The dens process is found on the axis."
+  ],
+  "answer": 2,
+  "explain": "把體重往下傳的是**椎體**，不是椎弓。",
+  "tags": [],
+  "zh": "何者不正確？"
+ },
+ {
+  "id": "ms-2-23",
+  "source": "考古（107 年期中）",
+  "num": 23,
+  "stem": "Which of the following is not a characteristic of the male pelvis?",
+  "options": [
+   "heavy, rough textured bone",
+   "heart-shaped pelvic inlet",
+   "angle of pubic arch greater than 100 degrees",
+   "relatively deep iliac fossa"
+  ],
+  "answer": 2,
+  "explain": "恥骨弓大於 100 度是**女性**。",
+  "tags": [],
+  "zh": "何者不是男性骨盆的特徵？"
+ },
+ {
+  "id": "ms-2-24",
+  "source": "考古（107 年期中）",
+  "num": 24,
+  "stem": "Which of the following is located closest to the jugular notch?",
+  "options": [
+   "medial end of scapula",
+   "medial end of clavicle",
+   "lateral end of scapula",
+   "xiphoid process"
+  ],
+  "answer": 1,
+  "explain": "**鎖骨內側端**，就在胸骨柄兩旁。",
+  "tags": [],
+  "zh": "最靠近頸靜脈切跡的是？"
+ },
+ {
+  "id": "ms-3-4",
+  "source": "考古（課堂前測）",
+  "num": 4,
+  "stem": "下列骨骼上的構造與其相關的韌帶或腺體構造的相關敘述的組合，何者錯誤？（Which of the following pairs of bone marker and ligament or gland is wrong？）",
+  "options": [
+   "External occipital protuberance－ligamentum nuchae",
+   "Granular foveola－arachnoid granulation（Villus）",
+   "Hypophyseal fossa－pituitary gland",
+   "Sublingual fossa－sublingual gland",
+   "Transverse process－ligamentum flava"
+  ],
+  "answer": 4,
+  "explain": "**黃韌帶**連接上下兩片**椎板**，不接橫突。",
+  "tags": []
+ },
+ {
+  "id": "ms-4-6",
+  "source": "考古（109 年期中）",
+  "num": 6,
+  "stem": "Which of the following does not form the pelvic inlet?",
+  "options": [
+   "arcuate line",
+   "margin of ala",
+   "ischial tuberosity",
+   "iliac crest",
+   "promontory"
+  ],
+  "answer": 2,
+  "explain": "**坐骨粗隆**在骨盆出口。",
+  "tags": [],
+  "zh": "何者不構成骨盆入口？"
+ },
+ {
+  "id": "ms-4-25",
+  "source": "考古（109 年期中）",
+  "num": 25,
+  "stem": "Which is the location of caudal epidural steroid injection?",
+  "options": [
+   "intervertebral foramen of L3-L4",
+   "vertebral foramen of L3-L4",
+   "anterior sacral foramen",
+   "posterior sacral foramen",
+   "sacral hiatus"
+  ],
+  "answer": 4,
+  "explain": "**薦裂孔**。",
+  "tags": [],
+  "zh": "尾椎硬膜外注射打在哪裡？"
+ }
+]

@@ -1,0 +1,255 @@
+[
+ {
+  "id": "ms-6-5",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 5,
+  "stem": "Which of the following structures classifies to loose connective tissue?",
+  "options": [
+   "Cartilage",
+   "Endomysium",
+   "Hair",
+   "Nail",
+   "Perichondrium"
+  ],
+  "answer": 1,
+  "explain": "**肌內膜 endomysium** 很薄，包著每條肌纖維。肌外膜是緻密的。",
+  "tags": [],
+  "zh": "何者是疏鬆結締組織？"
+ },
+ {
+  "id": "ms-6-6",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 6,
+  "stem": "Which of the following descriptions about triad and dyad is wrong?",
+  "options": [
+   "are in the skeletal and cardiac muscles, separately",
+   "both are in the Z-disc",
+   "both compound of T tubule and terminal cisterna",
+   "both transmit nerve stimulation to myofibrils",
+   "T tubule is deep invaginations of the sarcolemma"
+  ],
+  "answer": 1,
+  "explain": "骨骼肌的 triad 在 **A-I 交界**，心肌的 dyad 在 **Z 線**，不是都在 Z 線。",
+  "tags": [],
+  "zh": "關於 triad 和 dyad，何者錯誤？"
+ },
+ {
+  "id": "ms-6-10",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 10,
+  "stem": "(1) A band (2) I band (3) H band (4) sarcomere (5) M line (6) Z disc Which of the above structures shorten or disappear when muscle contracted?",
+  "options": [
+   "(1)(2)(3)(4)(5)(6)",
+   "(1)(3)(4)",
+   "(2)(3)(4)(5)",
+   "(2)(4)(5)(6)",
+   "(2)(3)(4)"
+  ],
+  "answer": 4,
+  "explain": "**I 帶、H 帶、肌節**變短。A 帶就是粗肌絲的長度，不變。",
+  "tags": [],
+  "zh": "肌肉收縮時，哪些會變短或消失？"
+ },
+ {
+  "id": "ms-6-12",
+  "source": "考古（骨骼與肌肉 01）",
+  "num": 12,
+  "stem": "Which of the following descriptions about epidermis is correct?",
+  "options": [
+   "Hair and duct of sweat gland lack in the thick skin",
+   "Keratinocyte of stratum lucidum contains lamellar granules that protect dehydration",
+   "Langerhans cell is antigen-presenting cell and usually appears stratum spinosum and granulosum",
+   "Melanocytes produce and storage melanin in stratum basale",
+   "Merkel cell derives from monocyte and contains neurosecretory granules"
+  ],
+  "answer": 3,
+  "explain": "**黑色素細胞**在基底層。",
+  "tags": [],
+  "zh": "關於表皮，何者正確？"
+ },
+ {
+  "id": "ms-9-12",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 12,
+  "stem": "Which of the following statement about three types of muscle cells is true?",
+  "options": [
+   "All types of muscle cells have Z discs that are vertical with myofilaments",
+   "All types of muscle cells display cross-striation.",
+   "All types of muscle cells contain thick and thin filaments.",
+   "All types of muscle cells have gap junctions to contact other muscles.",
+   "All types of muscle cells have many nuclei"
+  ],
+  "answer": 2,
+  "explain": "三種都有**粗、細肌絲**。平滑肌沒有 Z 盤和橫紋；骨骼肌沒有 gap junction。",
+  "tags": [],
+  "zh": "關於三種肌肉，何者正確？"
+ },
+ {
+  "id": "ms-9-20",
+  "source": "考古（骨骼與肌肉 05）",
+  "num": 20,
+  "stem": "Which of the following is the area among Z disc, actin, and titin?",
+  "options": [
+   "A band",
+   "I band",
+   "H zone",
+   "M line",
+   "Triad"
+  ],
+  "answer": 1,
+  "explain": "**I 帶**：只有細肌絲，中間是 Z 盤。",
+  "tags": [],
+  "zh": "Z 盤、actin、titin 所在的是哪個帶？"
+ },
+ {
+  "id": "ms-10-9",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 9,
+  "stem": "Which of the following about three types of muscle cells is true?",
+  "options": [
+   "All types of muscle fibers are surround by endomysium.",
+   "The smooth muscle is the spindle-shaped cell containing Z disc, actin and myosin, like skeletal muscle.",
+   "The skeletal muscle fiber consists of many skeletal muscle cells that contact each other by intercalated discs.",
+   "There are prominent glucose aggregates and Golgi apparatus near the nucleus of cardiac muscle cell.",
+   "Triad of skeletal muscles is located in Z disc."
+  ],
+  "answer": 0,
+  "explain": "三種肌纖維外面都有**肌內膜**。",
+  "tags": [],
+  "zh": "關於三種肌肉，何者正確？"
+ },
+ {
+  "id": "ms-10-10",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 10,
+  "stem": "Which of the following structures links a myosin to one another in the skeletal muscles?",
+  "options": [
+   "A band",
+   "H zone",
+   "I band",
+   "M line",
+   "Z disc"
+  ],
+  "answer": 3,
+  "explain": "**M 線**。Z 盤抓的是細肌絲。",
+  "tags": [],
+  "zh": "哪個構造把粗肌絲彼此連在一起？"
+ },
+ {
+  "id": "ms-10-11",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 11,
+  "stem": "Which of the following is dense irregular connective tissue surrounding a muscle fascicle?",
+  "options": [
+   "Endomysium",
+   "Epimysium",
+   "Perichondrium",
+   "Perimysium",
+   "Periosteum"
+  ],
+  "answer": 3,
+  "explain": "**Perimysium 肌束膜**。endo 包一條，peri 包一束，epi 包整塊。",
+  "tags": [],
+  "zh": "包著一束肌纖維的緻密結締組織是？"
+ },
+ {
+  "id": "ms-13-27",
+  "source": "考古（109 年期末）",
+  "num": 27,
+  "stem": "Which of the followings is not classified as dense irregular connective tissue?",
+  "options": [
+   "endosteum",
+   "epimysium",
+   "perimysium",
+   "perichondrium",
+   "periosteum"
+  ],
+  "answer": 0,
+  "explain": "**骨內膜 endosteum** 只是薄薄一層。骨膜、肌外膜、真皮才是。",
+  "tags": [],
+  "zh": "何者不是緻密不規則結締組織？"
+ },
+ {
+  "id": "ms-13-31",
+  "source": "考古（109 年期末）",
+  "num": 31,
+  "stem": "Which of the following statements about cardiac muscle and skeletal muscle is wrong?",
+  "options": [
+   "both contain endomysium",
+   "both contain one T tubule and two terminal cisternae",
+   "Skeletal muscle is multinucleated; cardiac muscle is mononucleated or binucleated"
+  ],
+  "answer": 1,
+  "explain": "心肌一條 T 小管只配**一個**終池，叫 dyad。",
+  "tags": [],
+  "zh": "心肌和骨骼肌的比較，何者錯誤？"
+ },
+ {
+  "id": "ms-13-36",
+  "source": "考古（109 年期末）",
+  "num": 36,
+  "stem": "Which of the following is correct?",
+  "options": [
+   "White muscle fiber SDH stain (+)",
+   "Type II muscle fiber ATPase stain (+)",
+   "Red muscle fiber contain high content of myoglobin",
+   "Type I muscle fiber have less mitochondrion then type II muscle fiber",
+   "Red muscle fiber have stronger contraction"
+  ],
+  "answer": 2,
+  "explain": "**紅肌的肌紅素多**，所以才紅。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "ms-13-37",
+  "source": "考古（109 年期末）",
+  "num": 37,
+  "stem": "Which of the following in smooth muscle is correct?",
+  "options": [
+   "Nucleus becomes wavy when muscle contracting",
+   "Fascicle of smooth muscle is surrounded by perimysium",
+   "Tight junction is between smooth muscle"
+  ],
+  "answer": 0,
+  "explain": "收縮時**核變成波浪狀或螺旋狀**。",
+  "tags": [],
+  "zh": "關於平滑肌，何者正確？"
+ },
+ {
+  "id": "ms-14-9",
+  "source": "考古（110 年期末）",
+  "num": 9,
+  "stem": "Which of the following is correct?",
+  "options": [
+   "Cardiac muscle is the branched cell that attaches with the other one by intercalated disc, that consists of fasciae adherens, desmosome, and tight junction.",
+   "Triad of cardiac muscle is in the AI junction, and diad of the skeletal muscle is the Z disc.",
+   "The smooth muscle contains many dense bodies that anchor myosin.",
+   "Type I skeletal muscle contains most mitochondria than other type and is SDH(+).",
+   "When skeletal muscle cells contract, I band, H band, and M line disappeared."
+  ],
+  "answer": 2,
+  "explain": "平滑肌用**緻密體**抓住肌絲，功能像 Z 盤。",
+  "tags": [],
+  "zh": "下列何者正確？"
+ },
+ {
+  "id": "ms-15-21",
+  "source": "考古（103 年生理期中）",
+  "num": 21,
+  "stem": "During isotonic contraction of a skeletal-muscle fiber the？",
+  "options": [
+   "H zone shorten.",
+   "A bands shorten.",
+   "Thick filaments shorten.",
+   "Thin filaments shorten."
+  ],
+  "answer": 0,
+  "explain": "**H 帶**和 I 帶。",
+  "tags": [],
+  "zh": "等張收縮時什麼會變短？",
+  "rep": [
+   "105 年與他系"
+  ]
+ }
+]

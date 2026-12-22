@@ -1,0 +1,302 @@
+[
+ {
+  "id": "ms-0-74",
+  "source": "考古（解剖彙整）",
+  "num": 74,
+  "stem": "Which of the followings does not attach the angle of mandible?",
+  "options": [
+   "Masseter",
+   "Medial pterygoid muscle",
+   "Sphenomandibular ligament",
+   "Stylomandibular ligament"
+  ],
+  "answer": 2,
+  "explain": "**蝶下頷韌帶**接到下頷小舌。莖下頷韌帶、咬肌、翼內肌才接下頷角。",
+  "tags": [],
+  "zh": "何者沒有接在下頷角？"
+ },
+ {
+  "id": "ms-0-75",
+  "source": "考古（解剖彙整）",
+  "num": 75,
+  "stem": "Which of the followings couples does not innervate by the same nerve?",
+  "options": [
+   "Anterior belly of digastric muscle and temporalis",
+   "Geniohyoid and genioglossus muscles",
+   "Mylohyoid and lateral pterygoid muscles",
+   "Palatoglossus and styloglossus muscles",
+   "Stylohyoid and procerus muscles"
+  ],
+  "answer": 3,
+  "explain": "**顎舌肌是 CN X**，其他舌肌都是 CN XII。",
+  "tags": [],
+  "zh": "哪一對肌肉不是同一條神經支配？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-76",
+  "source": "考古（解剖彙整）",
+  "num": 76,
+  "stem": "Which of the followings muscles raises hyoid bone but cannot retract mandible?",
+  "options": [
+   "Digastric muscle",
+   "Geniohyoid muscle",
+   "Hyoglossus muscle",
+   "Mylohyoid muscle",
+   "Stylohyoid muscle"
+  ],
+  "answer": 4,
+  "explain": "**莖突舌骨肌**從莖突到舌骨，沒有接下頷骨。",
+  "tags": [],
+  "zh": "哪條肌肉抬舌骨，但不能動下頷？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-77",
+  "source": "考古（解剖彙整）",
+  "num": 77,
+  "stem": "Which of the following muscle depresses soft palate?",
+  "options": [
+   "Digastric muscle",
+   "Genioglossus muscle",
+   "Hyoglossus muscle",
+   "Palatoglossus muscle",
+   "Styloglossus muscle"
+  ],
+  "answer": 3,
+  "explain": "**顎舌肌**，一頭接軟顎、一頭接舌頭。提顎帆肌往上。",
+  "tags": [],
+  "zh": "哪條肌肉把軟顎往下拉？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-0-90",
+  "source": "考古（解剖彙整）",
+  "num": 90,
+  "stem": "Which of the followings is wrong?",
+  "options": [
+   "The duct of parotid gland（耳下腺）pierces buccinator muscle and opens into the oral cavity near the 2nd upper molar tooth.",
+   "The temporalis, masseter, medial pterygoid and lateral pterygoid muscles insert the parts (structures) of mandible.",
+   "The cartilage part of nasal septum is pulled down by depressor septi nasi and nasalis.",
+   "Most extrinsic eye muscles originate from common tendinous ring around optic nerve that passes optic foramen into orbit.",
+   "Zygomatic arch consists of zygomatic process of temporal bone and temporal process of zygomatic bone."
+  ],
+  "answer": 2,
+  "explain": "鼻中隔的軟骨是由**降鼻中隔肌**往下拉。",
+  "tags": [],
+  "zh": "下列何者錯誤？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-8",
+  "source": "考古（109 年期中）",
+  "num": 8,
+  "stem": "The brachial plexus, subclavian artery and phrenic nerve pass between?",
+  "options": [
+   "Sternocleidomastoid and anterior scalene muscles",
+   "Anterior and middle scalene muscle",
+   "Anterior and posterior scalene muscle",
+   "Middle and posterior scalene muscle",
+   "Posterior scalene muscle and trapezius"
+  ],
+  "answer": 1,
+  "explain": "**前、中斜角肌之間**。膈神經走前斜角肌的表面。",
+  "tags": [],
+  "zh": "臂神經叢和鎖骨下動脈從哪裡穿過？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-9",
+  "source": "考古（109 年期中）",
+  "num": 9,
+  "stem": "何者下壓軟顎（soft palate）",
+  "options": [
+   "levator veli palatine",
+   "palatoglossus",
+   "posterior belly of digastric",
+   "superior pharyngeal constructor",
+   "Tensor veil palatini"
+  ],
+  "answer": 1,
+  "explain": "**顎舌肌**往下拉軟顎。",
+  "tags": [],
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-13",
+  "source": "考古（109 年期中）",
+  "num": 13,
+  "stem": "Which of the followings is passed by cranial nerve that innervates posterior belly of digastric muscle?",
+  "options": [
+   "foramen ovale",
+   "foramen rotundum",
+   "hypoglossal foramen",
+   "internal acoustic",
+   "jugular foramen"
+  ],
+  "answer": 3,
+  "explain": "後腹是第 2 咽弓，**CN VII**，走內聽道。前腹是第 1 弓，V3。",
+  "tags": [],
+  "zh": "支配二腹肌後腹的腦神經，會經過哪裡？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-17",
+  "source": "考古（109 年期中）",
+  "num": 17,
+  "stem": "Which of the following muscle can retract and close mandible when it contract?",
+  "options": [
+   "Superficial part of masseter",
+   "Geniohyoid",
+   "Medial pterygoid",
+   "Mylohyoid",
+   "Temporalis"
+  ],
+  "answer": 4,
+  "explain": "**顳肌**的後部纖維。咬肌往前上，翼外肌張嘴、往前。",
+  "tags": [],
+  "zh": "哪條肌肉收縮時閉嘴並把下頷往後拉？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-21",
+  "source": "考古（109 年期中）",
+  "num": 21,
+  "stem": "When CN V3 is injured, which of the following is not affected?",
+  "options": [
+   "Anterior belly of digastric muscle",
+   "Genioglossus muscle",
+   "Masseter",
+   "Medial pterygoid muscle",
+   "Mylohyoid muscle"
+  ],
+  "answer": 1,
+  "explain": "**頦舌肌**由 CN XII。V3 管咀嚼肌、二腹肌前腹、下頷舌骨肌、張顎帆肌、張鼓膜肌。",
+  "tags": [],
+  "zh": "V3 受傷，何者不受影響？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-22",
+  "source": "考古（109 年期中）",
+  "num": 22,
+  "stem": "承上題，上題的肌肉的功能為何？",
+  "options": [
+   "protract tongue",
+   "protract mandible",
+   "retract mandible"
+  ],
+  "answer": 0,
+  "explain": "把舌頭**往前伸**。XII 受傷時伸舌會歪向**患側**。",
+  "tags": [],
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-27",
+  "source": "考古（109 年期中）",
+  "num": 27,
+  "stem": "下列肌肉是以transverse process為origin？ ○1 Levator scapulae ○2 Longissimus capitis ○3 Rotatores Spinalis",
+  "options": [
+   "○1",
+   "○2",
+   "○1 ○3",
+   "○2 ○3",
+   "○1 ○2 ○3"
+  ],
+  "answer": 4,
+  "explain": "三個都是：**提肩胛肌、頭最長肌、迴旋肌**。",
+  "tags": [],
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-31",
+  "source": "考古（109 年期中）",
+  "num": 31,
+  "stem": "Which of the following triangles is made up of masternocleidomastoid muscle, omohyoid muscle and posterior belly of digastric muscle?",
+  "options": [
+   "Carotid",
+   "Occipital",
+   "Submandibular",
+   "Suboccipital",
+   "Muscular"
+  ],
+  "answer": 0,
+  "explain": "**頸動脈三角**，摸脈搏的地方。",
+  "tags": [],
+  "zh": "胸鎖乳突肌、肩胛舌骨肌、二腹肌後腹圍成哪個三角？"
+ },
+ {
+  "id": "ms-4-32",
+  "source": "考古（109 年期中）",
+  "num": 32,
+  "stem": "The patient had problem in his trochlear nerve, so his ________ muscle got hurt, and he cannot ________.",
+  "options": [
+   "lateral rectus；look laterally",
+   "Superior oblique；look downward after looking medially",
+   "Superior oblique；look downward after looking laterally",
+   "Superior rectus；look downward after looking medially",
+   "Superior rectus；look downward after looking laterally"
+  ],
+  "answer": 1,
+  "explain": "**上斜肌**。眼睛往內看時不能往下看，下樓梯會有複視。",
+  "tags": [],
+  "zh": "滑車神經受傷，哪條肌肉有問題？動作有何困難？",
+  "rep": [
+   "期中肌肉範圍"
+  ]
+ },
+ {
+  "id": "ms-4-33",
+  "source": "考古（109 年期中）",
+  "num": 33,
+  "stem": "Which of the following muscle contracts to face contralaterally?",
+  "options": [
+   "Longissimus capitis",
+   "Semispinalis capitis",
+   "Spinalis capitis",
+   "Splenius capitis"
+  ],
+  "answer": 1,
+  "explain": "**頭半棘肌**。胸鎖乳突肌也是轉向對側；夾肌轉向同側。",
+  "tags": [],
+  "zh": "單側收縮時讓臉轉向對側的是？"
+ },
+ {
+  "id": "ms-10-15",
+  "source": "考古（骨骼與肌肉 06）",
+  "num": 15,
+  "stem": "A nursing infant develops a powerful sucking muscle that adults also use for whistling. What is the muscle called?",
+  "options": [
+   "platysma",
+   "masseter",
+   "zygomatics",
+   "buccinators"
+  ],
+  "answer": 3,
+  "explain": "**頰肌 buccinator**，CN VII。它也把食物推回牙齒之間。",
+  "tags": [],
+  "zh": "嬰兒吸奶、大人吹口哨用哪條肌肉？"
+ }
+]
