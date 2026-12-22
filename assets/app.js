@@ -36,7 +36,7 @@ let packs=[],IX;
 let BASE;
 const loadPacks=async()=>{try{packs=await tx("readonly",s=>s.getAll())}catch{packs=[]}
   IX.subjects=[...BASE];packs.forEach(p=>(p.subjects||[]).forEach(s=>{if(!IX.subjects.some(x=>x.id===s.id))IX.subjects.push({en:"",chapters:[],...s})}))};
-const get=async(u,json)=>{const r=await fetch(u);if(!r.ok)throw Error("讀不到 "+u);return json?r.json():r.text()};
+const get=async(u,json)=>{let r;for(let i=0;i<3;i++){r=await fetch(u);if(r.status<500&&r.status!==429)break;await new Promise(k=>setTimeout(k,500*(i+1)))}if(!r.ok)throw Error("讀不到 "+u);return json?r.json():r.text()};
 
 /* 期中、期末：章節標 exam，科目標 now（預設看哪一段） */
 const partOf=s=>{const c=s.chapters.map(x=>x.exam).filter(Boolean);if(!c.length)return "all";const p=S.part[s.id]??s.now??"all";return p==="all"||c.includes(p)?p:"all"};
