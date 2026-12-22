@@ -620,14 +620,14 @@ const V={
       el("h2",{},"題型"),bars([["一般選正確",k.plain],["否定題",k.neg],["情境題",k.case],["組合題",k.combo]].map(([a,n])=>[a,n,`${n} 題，${pc(n)}`]))];
   },
   async topic(id,t){const k=decodeURIComponent(t||""),{s,qs}=await bank(id),l=spread(qs.filter(q=>(q.tags||[]).includes(k)),30);return [el("p",{class:"mut"},el("a",{href:"#/analysis/"+id},s.title+"考題分析")),el("h1",{},k),l.length?drill(l.map(q=>({q}))):el("p",{},"沒有這個主題的題目。")]},
-  async set(id,k){const {s,qs}=await bank(id),t=(s.sets||[]).find(x=>x.key===k),l=t&&SETS[k]?qs.filter(SETS[k]):[];if(k==="rep")l.sort((a,b)=>b.rep.length-a.rep.length);
+  async set(id,k){const {s,qs}=await bank(id,partOf(subject(id))),t=(s.sets||[]).find(x=>x.key===k),l=t&&SETS[k]?qs.filter(SETS[k]):[];if(k==="rep")l.sort((a,b)=>b.rep.length-a.rep.length);
     return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},t?t.title:"找不到這組題目"),t?el("p",{},t.note):null,l.length?drill(l.map(q=>({q}))):el("p",{},"目前選的範圍沒有這組題目。")]},
-  async mix(id){const {s,qs}=await bank(id);return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"暖身"),drill(spread(qs,20).map(q=>({q})))]},
+  async mix(id){const {s,qs}=await bank(id,partOf(subject(id)));return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"暖身"),drill(spread(qs,20).map(q=>({q})))]},
   async weak(id){
-    const {s,qs}=await bank(id),t=topics(qs).slice(0,3).map(x=>x.k),l=shuffle(qs.filter(q=>(q.tags||[]).some(k=>t.includes(k)))).sort((a,b)=>(S.q[a.key]?.l??-1)-(S.q[b.key]?.l??-1)).slice(0,20);
+    const {s,qs}=await bank(id,partOf(subject(id))),t=topics(qs).slice(0,3).map(x=>x.k),l=shuffle(qs.filter(q=>(q.tags||[]).some(k=>t.includes(k)))).sort((a,b)=>(S.q[a.key]?.l??-1)-(S.q[b.key]?.l??-1)).slice(0,20);
     return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"優先補強"),el("p",{},"主題："+t.join("、")),l.length?drill(l.map(q=>({q}))):null];
   },
-  async fav(id){const {s,qs}=await bank(id),l=qs.filter(q=>S.fav[q.key]);return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"收藏的題目"),l.length?drill(l.map(q=>({q}))):el("p",{},"還沒有收藏。做題時按「收藏」，題目就會放在這裡。")]},
+  async fav(id){const {s,qs}=await bank(id,partOf(subject(id))),l=qs.filter(q=>S.fav[q.key]);return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"收藏的題目"),l.length?drill(l.map(q=>({q}))):el("p",{},"還沒有收藏。做題時按「收藏」，題目就會放在這裡。")]},
   async chapter(s,cid,tab){
     const c=chapters(s).find(x=>x.id===cid);if(!c)return V.none();
     const d=await chapter(s.id,cid),k=s.id+"/"+cid,base="#/"+k,calm=S.mode==="calm";
