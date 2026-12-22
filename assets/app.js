@@ -137,7 +137,7 @@ function drill(items,done){
     const conf=multi?el("button",{class:"pri",onclick:()=>sel.size&&check()},"確認"):null;
     const fav=el("button",{class:"fav","aria-pressed":String(!!S.fav[x.key]),onclick(){S.fav[x.key]?delete S.fav[x.key]:S.fav[x.key]=1;save();this.setAttribute("aria-pressed",String(!!S.fav[x.key]));this.textContent=S.fav[x.key]?"★ 已收藏":"☆ 收藏"}},S.fav[x.key]?"★ 已收藏":"☆ 收藏");
     box.replaceChildren(bar,el("div",{class:"qcard"},el("div",{class:"meta"},x.source?el("span",{class:isPast(x)?"tagp":null},isNat(x)?x.source:isPast(x)?"考古":x.source):null,x.rep?.length?el("span",{class:"tagr"},x.slide?"114 期末考過":`出現 ${x.rep.length+1} 次`):null,(x.tags||[]).slice(0,1).map(t=>el("span",{},t)),fav,zhbtn(x)),
-      el("p",{class:"stem"},x.stem+(multi?"（複選）":""),zhq(x)),x.image?el("img",{src:x.image,alt:"題目附圖",style:"max-width:100%"}):"",...opts,conf||"",out));
+      el("p",{class:"stem"},x.stem+(multi?"（複選）":""),zhq(x)),x.image?PIC(x):"",...opts,conf||"",out));
     keys=e=>{const i=Math.max("1234567".indexOf(e.key),"abcdefg".indexOf(e.key.toLowerCase()));if(i>=0&&opts[i]){e.preventDefault();opts[i].click()}else if(e.key==="Enter"&&multi&&sel.size){e.preventDefault();check()}};
     function check(){
       const ok=right(x,[...sel]);
@@ -160,7 +160,7 @@ function drill(items,done){
   function typed(it,x,bar){
     const nz=t=>t.toLowerCase().replace(/[\s.,()（）·・-]/g,""),inp=el("input",{type:"text",id:"ty",autocomplete:"off",spellcheck:"false"}),out=el("div",{"aria-live":"polite"});
     const end=(ok,first)=>{ok?hit++:miss++;tally();grade(x.key,ok,it.seen!=null);back(it,ok);save()};
-    box.replaceChildren(bar,el("div",{class:"qcard"},el("p",{class:"stem"},x.stem),x.image?el("img",{src:x.image,alt:"題目附圖",style:"max-width:100%"}):"",el("form",{onsubmit(e){e.preventDefault();if(!inp.value.trim())return;const ok=x.accept.some(a=>nz(a)===nz(inp.value));inp.disabled=true;
+    box.replaceChildren(bar,el("div",{class:"qcard"},el("p",{class:"stem"},x.stem),x.image?PIC(x):"",el("form",{onsubmit(e){e.preventDefault();if(!inp.value.trim())return;const ok=x.accept.some(a=>nz(a)===nz(inp.value));inp.disabled=true;
       const n=el("button",{class:"pri",type:"button",onclick(){end(ok);next()}},"下一題");out.replaceChildren(el("div",{class:"ex"},inl("p",(ok?"答對。":"正確答案："+x.accept[0]+"。")+(x.explain||"")),...extra(x)),el("div",{class:"tabs"},n,ok?null:el("button",{type:"button",onclick(){end(true);next()}},"我其實答對了")));n.focus()}},el("label",{for:"ty"},"輸入名稱"),inp,el("button",{class:"pri"},"送出")),out));
     keys=()=>{};inp.focus();
   }
@@ -184,7 +184,7 @@ function quiz(qs,after,fin){
   qs.forEach((q,i)=>{
     const multi=isMulti(q);
     box.append(el("fieldset",{},el("legend",{},`${i+1}. ${q.stem}`+(multi?"（複選）":""),zhq(q)),
-      q.image?el("img",{src:q.image,alt:"題目附圖",style:"max-width:100%"}):null,
+      q.image?PIC(q):null,
       q.options.map((o,k)=>el("label",{class:"opt"},el("input",{type:multi?"checkbox":"radio",name:"q"+i,value:k}),el("span",{class:"ltr"},"ABCDEFGH"[k]),el("span",{},opt(q,k)))),
       el("div",{class:"ex",hidden:true})));
   });
@@ -308,10 +308,12 @@ function mode(m){
 }
 
 /* 平時模式：每章五步 */
-const STEP=[["teach","上課",""],["read","讀重點",""],["flow","看圖解","/flow"],["cards","必背卡","/cards"],["fig","認圖","/fig"],["quiz","做題","/quiz"]];
+const STEP=[["teach","上課",""],["read","讀重點",""],["flow","看圖解","/flow"],["cards","必背卡","/cards"],["fig","認圖","/fig"],["pics","真實圖","/pics"],["quiz","做題","/quiz"]];
+/* 真實顯微圖：直接連到 CDC DPDx，沒有網路時看不到 */
+const pics=d=>d.qs.filter(q=>q.photo),PIC=(q,a)=>el("img",{src:q.image,alt:a||"題目附圖",loading:"lazy",class:q.photo?"ph":null,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}});
 /* 有「上課」的章節：第一頁是上課，重點移到 /read，圖解已經放在課文裡 */
 const TSTEP=STEP.filter(x=>x[0]!=="flow").map(x=>x[0]==="read"?["read","讀重點","/read"]:x);
-const stepsOf=d=>(d.teach?TSTEP:STEP).filter(([k])=>k==="teach"?d.teach:k==="read"?d.notes:k==="flow"?d.flow:k==="cards"?d.cards.length:k==="fig"?d.figs.length:d.qs.length);
+const stepsOf=d=>(d.teach?TSTEP:STEP).filter(([k])=>k==="teach"?d.teach:k==="read"?d.notes:k==="flow"?d.flow:k==="cards"?d.cards.length:k==="fig"?d.figs.length:k==="pics"?pics(d).length:d.qs.length);
 const mark=(k,step)=>{(S.step[k]||={})[step]=Date.now();save()};
 const ticks=(k,d)=>el("ol",{class:"path"},stepsOf(d).map(([id,t,u])=>{const ok=S.step[k]?.[id];return el("li",{class:ok?"done":null},el("a",{href:"#/"+k+u},t,ok?el("span",{class:"sr"},"（已完成）"):null))}));
 
@@ -652,8 +654,8 @@ const V={
     if(c.nat||c.notes===false){location.replace("#/practice/"+k);return head}
     const g=await Guide.load(s),kn=g?g.know.filter(x=>x.ch.includes(cid)):[],les=g?g.lessons.map((l,i)=>[l,i]).filter(([l])=>l.ch.includes(cid)):[],aim=["aim",`考點 ${kn.length}`,kn.length];
     const past=d.qs.filter(isPast),qs=calm||!past.length?d.qs:past,short=calm?"":condense(d.notes);
-    const tabs=(calm?[...(d.teach?[["","上課",1],["read","重點",d.notes]]:[["","重點",d.notes],["flow","圖解",d.flow]]),aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
-      :[["","考點速讀",d.notes],["flow","圖解",d.flow],aim,["cards",`必背卡 ${d.cards.length}`,d.cards.length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
+    const tabs=(calm?[...(d.teach?[["","上課",1],["read","重點",d.notes]]:[["","重點",d.notes],["flow","圖解",d.flow]]),aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length}`,d.figs.length],["pics",`真實圖 ${pics(d).length}`,pics(d).length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
+      :[["","考點速讀",d.notes],["flow","圖解",d.flow],aim,["cards",`必背卡 ${d.cards.length}`,d.cards.length],["pics",`真實圖 ${pics(d).length}`,pics(d).length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
     const nav=el("div",{class:"tabs"},tabs.map(t=>el("a",{class:"btn",href:base+(t[0]&&"/"+t[0]),"aria-current":(tab||"")===t[0]?"page":null},t[1])));
     const step=stepsOf(d),nx=id=>{const i=step.findIndex(x=>x[0]===id),n=step[i+1];return n?el("a",{class:"btn pri",href:base+n[2]},"下一步："+n[1]):el("a",{class:"btn pri",href:"#/"},"這章讀完了，回首頁")};
     let body;
@@ -662,8 +664,9 @@ const V={
     else if(tab==="aim")body=[Guide.cards(s,kn)];
     else if(tab==="cards"){const w=el("div");body=[drill(shuffle(d.cards).map(card=>({card})),()=>{mark(k,"cards");if(calm)w.append(nx("cards"))}),w]}
     else if(tab==="fig"){const w=el("div");body=[...d.figs.map(f=>figure(f,()=>{mark(k,"fig");w.replaceChildren(nx("fig"))})),w]}
+    else if(tab==="pics"){const w=el("div"),l=pics(d),show=()=>w.replaceChildren(el("div",{class:"tabs"},el("button",{class:"pri",onclick:test},"考考自己"),),Guide.photos(l)),test=()=>w.replaceChildren(el("p",{},el("button",{onclick:show},"回圖鑑")),drill(shuffle(l).map(q=>({q})),()=>mark(k,"pics")));show();body=[w,el("p",{class:"mut"},"圖片來源：",el("a",{href:"https://www.cdc.gov/dpdx/",target:"_blank",rel:"noopener"},"CDC DPDx"),"。")]}
     else if(tab==="quiz")body=calm?quiz(d.qs,null,()=>mark(k,"quiz")):[drill(spread(qs,qs.length).map(q=>({q})))];
-    else if(calm&&d.teach&&!tab){const w=el("p",{style:"margin-top:40px"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"))}},"這章聽懂了"));body=[Guide.teach(d.teach,g,d.flow),w]}
+    else if(calm&&d.teach&&!tab){const w=el("p",{style:"margin-top:40px"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"))}},"這章聽懂了"));body=[Guide.teach(d.teach,g,d.flow,d.qs),w]}
     else body=calm?[md(d.notes),el("p",{style:"margin-top:40px"},el("button",{class:"pri",onclick(){mark(k,"read");this.replaceWith(nx("read"))}},"我讀完了"))]
       :[short?md(short):el("p",{},"這一章的重點還沒有標記【必背】等標籤，先看完整版。"),short?el("details",{},el("summary",{},"看完整重點"),md(d.notes)):md(d.notes)];
     return [...head,nav,...body];

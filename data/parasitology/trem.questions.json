@@ -833,5 +833,265 @@
 "tags": [
 "吸蟲"
 ]
+},
+{
+"id": "ph26",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/clonorchiasis/images/1/Clonorchis_egg2.jpg",
+"stem": "糞便裡很小的蟲卵，有卵蓋和「肩膀」。是哪一種？",
+"options": [
+"鞭蟲卵 Trichuris trichiura",
+"肝蛭卵 Fasciola hepatica",
+"肺吸蟲卵 Paragonimus westermani",
+"中華肝吸蟲卵 Clonorchis sinensis"
+],
+"answer": 3,
+"explain": "**中華肝吸蟲卵 Clonorchis sinensis**。很小（約 30 µm），像燈泡或西瓜子。**卵蓋兩側有肩峰，另一端有小突起**。",
+"name": "中華肝吸蟲卵 Clonorchis sinensis",
+"how": "很小（約 30 µm），像燈泡或西瓜子。**卵蓋兩側有肩峰，另一端有小突起**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph27",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/clonorchiasis/images/2/Clonorchis_adult_web.jpg",
+"stem": "膽管裡的成蟲，是哪一種？",
+"options": [
+"中華肝吸蟲 Clonorchis sinensis",
+"肝蛭 Fasciola hepatica",
+"衛氏肺吸蟲 Paragonimus westermani",
+"薑片蟲 Fasciolopsis buski"
+],
+"answer": 0,
+"explain": "**中華肝吸蟲 Clonorchis sinensis**。柳葉狀、扁平透明，約 1–2 cm。**後段有兩個分枝狀睪丸**，前後排列。",
+"name": "中華肝吸蟲 Clonorchis sinensis",
+"how": "柳葉狀、扁平透明，約 1–2 cm。**後段有兩個分枝狀睪丸**，前後排列。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph28",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/opisthorchiasis/images/1/O_viverrini_egg_wtmt_BAM1.jpg",
+"stem": "泰國東北部居民糞便裡的小型有蓋蟲卵，和中華肝吸蟲幾乎分不出來。最可能是？",
+"options": [
+"薑片蟲卵 Fasciolopsis buski",
+"日本血吸蟲卵 Schistosoma japonicum",
+"裂頭絛蟲卵 Diphyllobothrium latum",
+"泰國肝吸蟲卵 Opisthorchis viverrini"
+],
+"answer": 3,
+"explain": "**泰國肝吸蟲卵 Opisthorchis viverrini**。卵很小、有卵蓋。單看卵很難和中華肝吸蟲分，要靠地區和成蟲。同樣和**膽管癌**有關。",
+"name": "泰國肝吸蟲卵 Opisthorchis viverrini",
+"how": "卵很小、有卵蓋。單看卵很難和中華肝吸蟲分，要靠地區和成蟲。同樣和**膽管癌**有關。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph29",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/fascioliasis/images/1/F_hepatica_egg_wtmt_HB1.jpg",
+"stem": "糞便裡很大的蟲卵（約 130–150 µm），有不明顯的卵蓋。最可能是？",
+"options": [
+"肝蛭卵 Fasciola hepatica（和薑片蟲卵很難分）",
+"曼氏血吸蟲卵 Schistosoma mansoni",
+"鉤蟲卵 hookworm",
+"中華肝吸蟲卵 Clonorchis sinensis"
+],
+"answer": 0,
+"explain": "**肝蛭卵 Fasciola hepatica（和薑片蟲卵很難分）**。**最大型的卵，薄殼、橢圓、小卵蓋**。肝蛭和薑片蟲的卵看不出差別，要靠成蟲或病史。",
+"name": "肝蛭卵 Fasciola hepatica（和薑片蟲卵很難分）",
+"how": "**最大型的卵，薄殼、橢圓、小卵蓋**。肝蛭和薑片蟲的卵看不出差別，要靠成蟲或病史。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph30",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/fascioliasis/images/2/F_hepatica_adult_stained_BAM.jpg",
+"stem": "膽管裡的成蟲，前端有錐狀突起和「肩膀」。是哪一種？",
+"options": [
+"薑片蟲 Fasciolopsis buski",
+"中華肝吸蟲 Clonorchis sinensis",
+"衛氏肺吸蟲 Paragonimus westermani",
+"肝蛭 Fasciola hepatica"
+],
+"answer": 3,
+"explain": "**肝蛭 Fasciola hepatica**。葉狀，**前端頭錐＋寬肩膀**，內部構造高度分枝。薑片蟲沒有頭錐。",
+"name": "肝蛭 Fasciola hepatica",
+"how": "葉狀，**前端頭錐＋寬肩膀**，內部構造高度分枝。薑片蟲沒有頭錐。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph31",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/fasciolopsiasis/images/2/F_buski_unstained_adult1.jpg",
+"stem": "小腸裡肥厚、像薑片的大型吸蟲。是哪一種？",
+"options": [
+"橫川吸蟲 Metagonimus yokogawai",
+"異形吸蟲 Heterophyes heterophyes",
+"肝蛭 Fasciola hepatica",
+"薑片蟲 Fasciolopsis buski"
+],
+"answer": 3,
+"explain": "**薑片蟲 Fasciolopsis buski**。人體**最大的吸蟲**，2–7.5 cm，沒有頭錐和肩膀。吃生菱角、荸薺得到。",
+"name": "薑片蟲 Fasciolopsis buski",
+"how": "人體**最大的吸蟲**，2–7.5 cm，沒有頭錐和肩膀。吃生菱角、荸薺得到。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph32",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/paragonimiasis/images/1/Paragonimus_egg_wtmt.jpg",
+"stem": "咳血病人的痰裡看到這種蟲卵。是哪一種？",
+"options": [
+"蛔蟲未受精卵 Ascaris lumbricoides",
+"中華肝吸蟲卵 Clonorchis sinensis",
+"衛氏肺吸蟲卵 Paragonimus westermani",
+"裂頭絛蟲卵 Diphyllobothrium latum"
+],
+"answer": 2,
+"explain": "**衛氏肺吸蟲卵 Paragonimus westermani**。金黃褐色，**卵蓋那端較平較寬，另一端殼變厚**，常左右不對稱。痰和糞便都找得到。",
+"name": "衛氏肺吸蟲卵 Paragonimus westermani",
+"how": "金黃褐色，**卵蓋那端較平較寬，另一端殼變厚**，常左右不對稱。痰和糞便都找得到。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph33",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/paragonimiasis/images/4/Paragonimus_adult_hematoxylin.jpg",
+"stem": "染色的吸蟲成蟲，肥厚像咖啡豆，寄生在肺。是哪一種？",
+"options": [
+"肝蛭 Fasciola hepatica",
+"中華肝吸蟲 Clonorchis sinensis",
+"衛氏肺吸蟲 Paragonimus westermani",
+"日本血吸蟲 Schistosoma japonicum"
+],
+"answer": 2,
+"explain": "**衛氏肺吸蟲 Paragonimus westermani**。**厚而橢圓像咖啡豆**，口吸盤和腹吸盤差不多大。",
+"name": "衛氏肺吸蟲 Paragonimus westermani",
+"how": "**厚而橢圓像咖啡豆**，口吸盤和腹吸盤差不多大。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph34",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/metagonimiasis/images/1/M_yokogawi_adult_BAM.jpg",
+"stem": "小腸裡不到 3 mm 的吸蟲，腹吸盤偏一邊。是哪一種？",
+"options": [
+"橫川吸蟲 Metagonimus yokogawai",
+"中華肝吸蟲 Clonorchis sinensis",
+"肝蛭 Fasciola hepatica",
+"薑片蟲 Fasciolopsis buski"
+],
+"answer": 0,
+"explain": "**橫川吸蟲 Metagonimus yokogawai**。很小的腸道吸蟲，**腹吸盤偏側邊**。吃生的淡水魚（香魚）得到。",
+"name": "橫川吸蟲 Metagonimus yokogawai",
+"how": "很小的腸道吸蟲，**腹吸盤偏側邊**。吃生的淡水魚（香魚）得到。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph35",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/schistosomiasis/images/1/S_mansoni_egg_2X21.jpg",
+"stem": "糞便裡的蟲卵，側面有一根明顯的刺。是哪一種？",
+"options": [
+"埃及血吸蟲卵 S. haematobium",
+"肝蛭卵 Fasciola hepatica",
+"日本血吸蟲卵 S. japonicum",
+"曼氏血吸蟲卵 Schistosoma mansoni"
+],
+"answer": 3,
+"explain": "**曼氏血吸蟲卵 Schistosoma mansoni**。**側面一根大刺**，沒有卵蓋。",
+"name": "曼氏血吸蟲卵 Schistosoma mansoni",
+"how": "**側面一根大刺**，沒有卵蓋。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph36",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/schistosomiasis/images/2/S_haematobium_egg_HB1.jpg",
+"stem": "血尿病人的尿液裡看到這種蟲卵。是哪一種？",
+"options": [
+"曼氏血吸蟲卵 S. mansoni",
+"日本血吸蟲卵 S. japonicum",
+"鞭蟲卵 Trichuris trichiura",
+"埃及血吸蟲卵 Schistosoma haematobium"
+],
+"answer": 3,
+"explain": "**埃及血吸蟲卵 Schistosoma haematobium**。**末端一根刺**，驗尿找到。和膀胱癌有關。",
+"name": "埃及血吸蟲卵 Schistosoma haematobium",
+"how": "**末端一根刺**，驗尿找到。和膀胱癌有關。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph37",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/schistosomiasis/images/3/S_japonicum_egg_2X2a.jpg",
+"stem": "糞便裡較圓的蟲卵，刺很小、不明顯。是哪一種？",
+"options": [
+"埃及血吸蟲卵 S. haematobium",
+"鉤蟲卵 hookworm",
+"日本血吸蟲卵 Schistosoma japonicum",
+"曼氏血吸蟲卵 S. mansoni"
+],
+"answer": 2,
+"explain": "**日本血吸蟲卵 Schistosoma japonicum**。較圓，**側邊只有一個小突起**，常看不到。裡面有纖毛幼蟲。",
+"name": "日本血吸蟲卵 Schistosoma japonicum",
+"how": "較圓，**側邊只有一個小突起**，常看不到。裡面有纖毛幼蟲。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "ph38",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/schistosomiasis/images/7/S_mansoni_adult_Lammie1.jpg",
+"stem": "細的雌蟲躺在粗的雄蟲溝裡。這是哪一類吸蟲？",
+"options": [
+"肝蛭 Fasciola",
+"肺吸蟲 Paragonimus",
+"薑片蟲 Fasciolopsis",
+"血吸蟲 Schistosoma"
+],
+"answer": 3,
+"explain": "**血吸蟲 Schistosoma**。吸蟲裡唯一**雌雄異體**的。雄蟲身上的溝叫抱雌溝（gynecophoral canal）。",
+"name": "血吸蟲 Schistosoma",
+"how": "吸蟲裡唯一**雌雄異體**的。雄蟲身上的溝叫抱雌溝（gynecophoral canal）。",
+"tags": [
+"吸蟲"
+]
 }
 ]

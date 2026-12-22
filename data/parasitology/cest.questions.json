@@ -539,5 +539,285 @@
 "絛蟲"
 ],
 "zh": "45 歲男性吃了沒煮熟的魚後頭暈、胃痛、嘔吐，後來貧血，紅血球變大（大球性）。糞便有蟲卵。最可能是哪一種？"
+},
+{
+"id": "ph39",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/taeniasis/images/1/Taenia_egg.jpg",
+"stem": "糞便裡的圓形蟲卵，殼厚、有放射狀條紋。是哪一類？",
+"options": [
+"裂頭絛蟲卵 Diphyllobothrium latum",
+"蛔蟲受精卵 Ascaris lumbricoides",
+"帶絛蟲卵 Taenia sp.",
+"短小絛蟲卵 Hymenolepis nana"
+],
+"answer": 2,
+"explain": "**帶絛蟲卵 Taenia sp.**。**厚殼有放射狀條紋，裡面有 6 個小鉤**。有鉤、無鉤、包生絛蟲的卵都長這樣，分不出種。",
+"name": "帶絛蟲卵 Taenia sp.",
+"how": "**厚殼有放射狀條紋，裡面有 6 個小鉤**。有鉤、無鉤、包生絛蟲的卵都長這樣，分不出種。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph40",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/taeniasis/images/2/Taenia_solium_scolex1.jpg",
+"stem": "這個頭節有四個吸盤，頂端還有兩圈鉤。是哪一種？",
+"options": [
+"無鉤絛蟲 Taenia saginata",
+"有鉤絛蟲 Taenia solium",
+"犬複殖器絛蟲 Dipylidium caninum",
+"廣節裂頭絛蟲 Diphyllobothrium latum"
+],
+"answer": 1,
+"explain": "**有鉤絛蟲 Taenia solium**。**4 個吸盤＋額嘴有 2 圈鉤**。",
+"name": "有鉤絛蟲 Taenia solium",
+"how": "**4 個吸盤＋額嘴有 2 圈鉤**。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph41",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/taeniasis/images/2/Taenia_saginata_scolex.jpg",
+"stem": "這個頭節只有四個吸盤，沒有鉤。是哪一種？",
+"options": [
+"短小絛蟲 Hymenolepis nana",
+"廣節裂頭絛蟲 Diphyllobothrium latum",
+"有鉤絛蟲 Taenia solium",
+"無鉤絛蟲 Taenia saginata"
+],
+"answer": 3,
+"explain": "**無鉤絛蟲 Taenia saginata**。**4 個吸盤、沒有額嘴也沒有鉤**。吃牛肉得到。",
+"name": "無鉤絛蟲 Taenia saginata",
+"how": "**4 個吸盤、沒有額嘴也沒有鉤**。吃牛肉得到。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph42",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/taeniasis/images/5/Taenia_saginata_adult1.jpg",
+"stem": "這條長約 4 公尺、分節的蟲是？",
+"options": [
+"無鉤絛蟲成蟲 Taenia saginata",
+"蛔蟲 Ascaris lumbricoides",
+"薑片蟲 Fasciolopsis buski",
+"短小絛蟲 Hymenolepis nana"
+],
+"answer": 0,
+"explain": "**無鉤絛蟲成蟲 Taenia saginata**。帶狀、分很多節，愈後面的節愈大愈成熟。數公尺長。",
+"name": "無鉤絛蟲成蟲 Taenia saginata",
+"how": "帶狀、分很多節，愈後面的節愈大愈成熟。數公尺長。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph43",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/diphyllobothriasis/images/1/Dlatum_egg_wtmt2.jpg",
+"stem": "吃生魚的人糞便裡有這種有卵蓋的蟲卵。是哪一種絛蟲？",
+"options": [
+"帶絛蟲卵 Taenia sp.",
+"短小絛蟲卵 Hymenolepis nana",
+"廣節裂頭絛蟲卵 Diphyllobothrium latum",
+"縮小絛蟲卵 Hymenolepis diminuta"
+],
+"answer": 2,
+"explain": "**廣節裂頭絛蟲卵 Diphyllobothrium latum**。**唯一有卵蓋的絛蟲卵**，另一端有小突起。容易和肺吸蟲卵搞混。",
+"name": "廣節裂頭絛蟲卵 Diphyllobothrium latum",
+"how": "**唯一有卵蓋的絛蟲卵**，另一端有小突起。容易和肺吸蟲卵搞混。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph44",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/diphyllobothriasis/images/3/Diph_proglottids.jpg",
+"stem": "染色後，每一節中央有玫瑰花狀的構造。是哪一種絛蟲？",
+"options": [
+"無鉤絛蟲 Taenia saginata",
+"犬複殖器絛蟲 Dipylidium caninum",
+"廣節裂頭絛蟲 Diphyllobothrium latum",
+"有鉤絛蟲 Taenia solium"
+],
+"answer": 2,
+"explain": "**廣節裂頭絛蟲 Diphyllobothrium latum**。**節片寬大於長，子宮在中央像玫瑰花**。帶絛蟲的子宮是樹枝狀分支。",
+"name": "廣節裂頭絛蟲 Diphyllobothrium latum",
+"how": "**節片寬大於長，子宮在中央像玫瑰花**。帶絛蟲的子宮是樹枝狀分支。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph45",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/diphyllobothriasis/images/3/Diph_scolex.jpg",
+"stem": "這個頭節細長，沒有圓形吸盤，只有兩條溝。是哪一種？",
+"options": [
+"短小絛蟲 Hymenolepis nana",
+"有鉤絛蟲 Taenia solium",
+"廣節裂頭絛蟲 Diphyllobothrium latum",
+"無鉤絛蟲 Taenia saginata"
+],
+"answer": 2,
+"explain": "**廣節裂頭絛蟲 Diphyllobothrium latum**。用**吸溝（bothria）**附著，不是吸盤。",
+"name": "廣節裂頭絛蟲 Diphyllobothrium latum",
+"how": "用**吸溝（bothria）**附著，不是吸盤。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph46",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hymenolepiasis/images/2/H_nana_egg_wtmt1.jpg",
+"stem": "糞便裡的小型蟲卵，內外膜之間有絲狀物。是哪一種？",
+"options": [
+"縮小絛蟲卵 Hymenolepis diminuta",
+"帶絛蟲卵 Taenia sp.",
+"犬複殖器絛蟲卵 Dipylidium caninum",
+"短小絛蟲卵 Hymenolepis nana"
+],
+"answer": 3,
+"explain": "**短小絛蟲卵 Hymenolepis nana**。兩層膜，**內膜兩極有絲（polar filaments）**伸到空隙裡，6 個小鉤。",
+"name": "短小絛蟲卵 Hymenolepis nana",
+"how": "兩層膜，**內膜兩極有絲（polar filaments）**伸到空隙裡，6 個小鉤。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph47",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hymenolepiasis/images/1/H_diminuta_eggs_BAM2.jpg",
+"stem": "比短小絛蟲卵大、內外膜之間沒有絲狀物。是哪一種？",
+"options": [
+"鉤蟲卵 hookworm",
+"短小絛蟲卵 Hymenolepis nana",
+"縮小絛蟲卵 Hymenolepis diminuta",
+"帶絛蟲卵 Taenia sp."
+],
+"answer": 2,
+"explain": "**縮小絛蟲卵 Hymenolepis diminuta**。較大、圓、黃褐，**沒有極絲**。本來是老鼠的蟲。",
+"name": "縮小絛蟲卵 Hymenolepis diminuta",
+"how": "較大、圓、黃褐，**沒有極絲**。本來是老鼠的蟲。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph48",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/dipylidium/images/1/Dcaninum_eggpk_wtmt.jpg",
+"stem": "很多顆卵包在同一個囊裡。是哪一種？",
+"options": [
+"短小絛蟲 Hymenolepis nana",
+"包生絛蟲 Echinococcus granulosus",
+"犬複殖器絛蟲 Dipylidium caninum",
+"帶絛蟲 Taenia sp."
+],
+"answer": 2,
+"explain": "**犬複殖器絛蟲 Dipylidium caninum**。**一個卵囊裡有好幾顆卵（egg packet）**。誤食狗貓身上的跳蚤得到。",
+"name": "犬複殖器絛蟲 Dipylidium caninum",
+"how": "**一個卵囊裡有好幾顆卵（egg packet）**。誤食狗貓身上的跳蚤得到。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph49",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/dipylidium/images/3/Dcaninum_proglottid2.jpg",
+"stem": "小孩尿布上像黃瓜子的節片。是哪一種絛蟲？",
+"options": [
+"短小絛蟲 Hymenolepis nana",
+"廣節裂頭絛蟲 Diphyllobothrium latum",
+"犬複殖器絛蟲 Dipylidium caninum",
+"無鉤絛蟲 Taenia saginata"
+],
+"answer": 2,
+"explain": "**犬複殖器絛蟲 Dipylidium caninum**。節片像**黃瓜子或米粒**，左右兩邊各有一個生殖孔。",
+"name": "犬複殖器絛蟲 Dipylidium caninum",
+"how": "節片像**黃瓜子或米粒**，左右兩邊各有一個生殖孔。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph50",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/echinococcosis/images/5/Eg_adult_labels.jpg",
+"stem": "這條成蟲只有三到五節，住在狗的腸子裡。是哪一種？",
+"options": [
+"短小絛蟲 Hymenolepis nana",
+"單胞絛蟲 Echinococcus granulosus",
+"犬複殖器絛蟲 Dipylidium caninum",
+"有鉤絛蟲 Taenia solium"
+],
+"answer": 1,
+"explain": "**單胞絛蟲 Echinococcus granulosus**。全長只有幾 mm，**頭節加 3–4 節**。人體裡看到的是囊，不是成蟲。",
+"name": "單胞絛蟲 Echinococcus granulosus",
+"how": "全長只有幾 mm，**頭節加 3–4 節**。人體裡看到的是囊，不是成蟲。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph51",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/echinococcosis/images/1/Echinococcus_hydatidsand_B.jpg",
+"stem": "從肝臟囊腫抽出的液體裡看到這些構造。是？",
+"options": [
+"有鉤絛蟲囊尾幼蟲 Taenia solium",
+"阿米巴囊體 Entamoeba histolytica",
+"包蟲囊的原頭節 Echinococcus granulosus protoscolex",
+"日本血吸蟲卵 Schistosoma japonicum"
+],
+"answer": 2,
+"explain": "**包蟲囊的原頭節 Echinococcus granulosus protoscolex**。囊液裡的「**包蟲砂（hydatid sand）**」。抽吸時漏出會過敏性休克。",
+"name": "包蟲囊的原頭節 Echinococcus granulosus protoscolex",
+"how": "囊液裡的「**包蟲砂（hydatid sand）**」。抽吸時漏出會過敏性休克。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "ph52",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/cysticercosis/images/1/Cysticercus_A.jpg",
+"stem": "癲癇病人的腦組織切片，有一個帶頭節的囊。是？",
+"options": [
+"廣東住血線蟲 Angiostrongylus cantonensis",
+"有鉤絛蟲囊尾幼蟲 Taenia solium cysticercus",
+"弓蟲囊 Toxoplasma gondii",
+"單胞絛蟲包蟲囊 Echinococcus granulosus"
+],
+"answer": 1,
+"explain": "**有鉤絛蟲囊尾幼蟲 Taenia solium cysticercus**。囊裡有**一個內翻的頭節**。吃到人糞裡的蟲卵造成，不是吃豬肉。",
+"name": "有鉤絛蟲囊尾幼蟲 Taenia solium cysticercus",
+"how": "囊裡有**一個內翻的頭節**。吃到人糞裡的蟲卵造成，不是吃豬肉。",
+"tags": [
+"絛蟲"
+]
 }
 ]

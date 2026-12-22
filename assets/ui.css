@@ -201,3 +201,10 @@ html[data-mode][data-theme]{
   & .scs:not(.one){grid-template-columns:1fr 1fr;gap:10px}& .scs:not(.one) .sc{padding:15px 15px}& .scs:not(.one) .sc b{font-size:18px}& .scs:not(.one) .sc span{font-size:14px;line-height:1.45}
 }}
 html[data-mode][data-theme] .scs.one{margin-top:16px}
+
+/* 真實顯微圖 */
+html[data-mode][data-theme]{
+  & .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:18px 0 26px}& .photos figure{margin:0;background:var(--card);border-radius:18px;box-shadow:var(--sh);overflow:hidden}& .photos img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff}& .photos figcaption{padding:12px 15px 15px;font-size:15px;line-height:1.55}& .photos figcaption>b{display:block;font-size:16px;margin-bottom:4px}
+  & .qcard img{max-width:100%}& .qcard img.ph{display:block;width:min(100%,340px);border-radius:14px;margin:6px 0 16px;background:#fff}
+}
+@media(max-width:760px){html[data-mode][data-theme] .photos{grid-template-columns:1fr 1fr;gap:10px}}

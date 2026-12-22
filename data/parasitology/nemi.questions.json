@@ -594,5 +594,325 @@
 "tags": [
 "腸道線蟲"
 ]
+},
+{
+"id": "ph1",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/ascariasis/images/2/Ascaris_egg_fert_200x.jpg",
+"stem": "糞便中的蟲卵，是哪一種？",
+"options": [
+"鉤蟲卵 hookworm",
+"鞭蟲卵 Trichuris trichiura",
+"蟯蟲卵 Enterobius vermicularis",
+"蛔蟲受精卵 Ascaris lumbricoides"
+],
+"answer": 3,
+"explain": "**蛔蟲受精卵 Ascaris lumbricoides**。圓形、殼厚，外面一層**凹凸不平的蛋白質膜**，被膽汁染成黃褐色。",
+"name": "蛔蟲受精卵 Ascaris lumbricoides",
+"how": "圓形、殼厚，外面一層**凹凸不平的蛋白質膜**，被膽汁染成黃褐色。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph2",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/ascariasis/images/1/Ascaris_egg_unfert.jpg",
+"stem": "糞便中的蟲卵，是哪一種？",
+"options": [
+"肝蛭卵 Fasciola hepatica",
+"裂頭絛蟲卵 Diphyllobothrium latum",
+"蛔蟲未受精卵 Ascaris lumbricoides",
+"肺吸蟲卵 Paragonimus westermani"
+],
+"answer": 2,
+"explain": "**蛔蟲未受精卵 Ascaris lumbricoides**。比受精卵**長、殼薄**，外膜粗糙，裡面一團不規則顆粒。沒有卵蓋，這點和吸蟲不同。",
+"name": "蛔蟲未受精卵 Ascaris lumbricoides",
+"how": "比受精卵**長、殼薄**，外膜粗糙，裡面一團不規則顆粒。沒有卵蓋，這點和吸蟲不同。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph3",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/ascariasis/images/3/Ascaris_egg_fert_decort_200x.jpg",
+"stem": "外層蛋白膜掉了，這是哪一種蟲卵？",
+"options": [
+"去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides",
+"蟯蟲卵 Enterobius vermicularis",
+"鉤蟲卵 hookworm",
+"短小絛蟲卵 Hymenolepis nana"
+],
+"answer": 0,
+"explain": "**去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides**。少了凹凸外膜，容易當成鉤蟲卵。看殼：**蛔蟲殼厚，鉤蟲殼薄**。",
+"name": "去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides",
+"how": "少了凹凸外膜，容易當成鉤蟲卵。看殼：**蛔蟲殼厚，鉤蟲殼薄**。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph4",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/ascariasis/images/5/Ascaris_female.jpg",
+"stem": "這條成蟲是？",
+"options": [
+"蛔蟲雌蟲 Ascaris lumbricoides",
+"蟯蟲 Enterobius vermicularis",
+"鞭蟲 Trichuris trichiura",
+"無鉤絛蟲 Taenia saginata"
+],
+"answer": 0,
+"explain": "**蛔蟲雌蟲 Ascaris lumbricoides**。像蚯蚓的大型線蟲，雌蟲 20–35 cm，尾巴是直的。雄蟲較小、尾巴捲曲。",
+"name": "蛔蟲雌蟲 Ascaris lumbricoides",
+"how": "像蚯蚓的大型線蟲，雌蟲 20–35 cm，尾巴是直的。雄蟲較小、尾巴捲曲。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph5",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trichuriasis/images/1/Trichuris_trichiura_egg2.jpg",
+"stem": "糞便中的蟲卵，是哪一種？",
+"options": [
+"蛔蟲卵 Ascaris lumbricoides",
+"中華肝吸蟲卵 Clonorchis sinensis",
+"鞭蟲卵 Trichuris trichiura",
+"菲律賓毛線蟲卵 Capillaria philippinensis"
+],
+"answer": 2,
+"explain": "**鞭蟲卵 Trichuris trichiura**。桶狀，**兩端有透明凸出的塞子（polar plug）**，像托盤或檸檬。",
+"name": "鞭蟲卵 Trichuris trichiura",
+"how": "桶狀，**兩端有透明凸出的塞子（polar plug）**，像托盤或檸檬。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph6",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trichuriasis/images/4/T_trichiura_adult_HB1.jpg",
+"stem": "這條成蟲是？",
+"options": [
+"蛔蟲 Ascaris lumbricoides",
+"蟯蟲 Enterobius vermicularis",
+"鞭蟲 Trichuris trichiura",
+"鉤蟲 hookworm"
+],
+"answer": 2,
+"explain": "**鞭蟲 Trichuris trichiura**。前面細長像鞭繩，後面粗像鞭柄。**細的那端是頭**，插在大腸黏膜裡。",
+"name": "鞭蟲 Trichuris trichiura",
+"how": "前面細長像鞭繩，後面粗像鞭柄。**細的那端是頭**，插在大腸黏膜裡。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph7",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hookworm/images/1/Hookworm_egg_wtmt.jpg",
+"stem": "糞便中的蟲卵，是哪一種？",
+"options": [
+"鉤蟲卵 hookworm",
+"蛔蟲受精卵 Ascaris lumbricoides",
+"日本血吸蟲卵 Schistosoma japonicum",
+"鞭蟲卵 Trichuris trichiura"
+],
+"answer": 0,
+"explain": "**鉤蟲卵 hookworm**。橢圓、**殼很薄**，裡面 4–8 個卵細胞，和殼之間有一圈空隙。兩種鉤蟲的卵分不出來。",
+"name": "鉤蟲卵 hookworm",
+"how": "橢圓、**殼很薄**，裡面 4–8 個卵細胞，和殼之間有一圈空隙。兩種鉤蟲的卵分不出來。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph8",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hookworm/images/2/Hookworm_rhabditiform.jpg",
+"stem": "放置過的糞便裡出現這種幼蟲，**口腔長**。是哪一種？",
+"options": [
+"班氏微絲蚴 Wuchereria bancrofti",
+"鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+"旋毛蟲幼蟲 Trichinella spiralis",
+"糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis"
+],
+"answer": 1,
+"explain": "**鉤蟲桿狀幼蟲 hookworm rhabditiform larva**。鉤蟲桿狀幼蟲**口腔長、生殖原基小**；糞小桿線蟲正好相反。新鮮糞便裡通常只看到鉤蟲的卵。",
+"name": "鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+"how": "鉤蟲桿狀幼蟲**口腔長、生殖原基小**；糞小桿線蟲正好相反。新鮮糞便裡通常只看到鉤蟲的卵。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph9",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hookworm/images/3/Hookworm_filariform_A.jpg",
+"stem": "這隻有感染力、尾端尖、食道約占體長 1/4 的幼蟲是？",
+"options": [
+"糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
+"鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+"蛔蟲幼蟲 Ascaris lumbricoides",
+"鉤蟲絲狀幼蟲 hookworm filariform larva"
+],
+"answer": 3,
+"explain": "**鉤蟲絲狀幼蟲 hookworm filariform larva**。**尾尖、食道短（約 1/4）、有鞘**是鉤蟲。糞小桿線蟲尾端分叉、食道占一半。",
+"name": "鉤蟲絲狀幼蟲 hookworm filariform larva",
+"how": "**尾尖、食道短（約 1/4）、有鞘**是鉤蟲。糞小桿線蟲尾端分叉、食道占一半。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph10",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hookworm/images/4/Aduodenale_head_A.jpg",
+"stem": "從口部構造判斷，這是哪一種鉤蟲？",
+"options": [
+"廣東住血線蟲 Angiostrongylus cantonensis",
+"美洲鉤蟲 Necator americanus",
+"棘顎口線蟲 Gnathostoma spinigerum",
+"十二指腸鉤蟲 Ancylostoma duodenale"
+],
+"answer": 3,
+"explain": "**十二指腸鉤蟲 Ancylostoma duodenale**。口囊裡有**兩對尖牙**。口訣：十二指腸長牙齒。",
+"name": "十二指腸鉤蟲 Ancylostoma duodenale",
+"how": "口囊裡有**兩對尖牙**。口訣：十二指腸長牙齒。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph11",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/hookworm/images/4/Namericanus_head_B.jpg",
+"stem": "從口部構造判斷，這是哪一種鉤蟲？",
+"options": [
+"美洲鉤蟲 Necator americanus",
+"十二指腸鉤蟲 Ancylostoma duodenale",
+"鞭蟲 Trichuris trichiura",
+"海獸胃線蟲 Anisakis"
+],
+"answer": 0,
+"explain": "**美洲鉤蟲 Necator americanus**。口囊是一對**切板（cutting plates）**，沒有牙。口訣：美國人用刀板。",
+"name": "美洲鉤蟲 Necator americanus",
+"how": "口囊是一對**切板（cutting plates）**，沒有牙。口訣：美國人用刀板。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph12",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/enterobiasis/images/1/Enterobius_cellulosetape.jpg",
+"stem": "用膠帶貼肛門周圍，看到這些卵。是哪一種？",
+"options": [
+"帶絛蟲卵 Taenia sp.",
+"鞭蟲卵 Trichuris trichiura",
+"蟯蟲卵 Enterobius vermicularis",
+"鉤蟲卵 hookworm"
+],
+"answer": 2,
+"explain": "**蟯蟲卵 Enterobius vermicularis**。**一邊平、一邊凸，像柿子核或 D 形**，透明，裡面常看得到幼蟲。",
+"name": "蟯蟲卵 Enterobius vermicularis",
+"how": "**一邊平、一邊凸，像柿子核或 D 形**，透明，裡面常看得到幼蟲。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph13",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/enterobiasis/images/2/Ent_f.jpg",
+"stem": "這條小蟲旁邊有大量蟲卵，是？",
+"options": [
+"蟯蟲雌蟲 Enterobius vermicularis",
+"鞭蟲 Trichuris trichiura",
+"糞小桿線蟲 Strongyloides stercoralis",
+"鉤蟲 hookworm"
+],
+"answer": 0,
+"explain": "**蟯蟲雌蟲 Enterobius vermicularis**。白色、約 1 cm，**尾巴又長又尖像針**，所以叫 pinworm。",
+"name": "蟯蟲雌蟲 Enterobius vermicularis",
+"how": "白色、約 1 cm，**尾巴又長又尖像針**，所以叫 pinworm。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph14",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/strongyloidiasis/images/1/S_stercoralis_rhabditoid_BAM1.jpg",
+"stem": "新鮮糞便裡沒有卵，只看到這種**口腔很短**的幼蟲。是哪一種？",
+"options": [
+"鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+"糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis",
+"蟯蟲幼蟲 Enterobius vermicularis",
+"旋毛蟲幼蟲 Trichinella spiralis"
+],
+"answer": 1,
+"explain": "**糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis**。**口腔短、生殖原基大**。糞便裡直接看到幼蟲，先想它。",
+"name": "糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis",
+"how": "**口腔短、生殖原基大**。糞便裡直接看到幼蟲，先想它。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph15",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/strongyloidiasis/images/2/S_stercoralis_filariform_BAM1.jpg",
+"stem": "這隻幼蟲的食道約占體長一半，是哪一種？",
+"options": [
+"廣東住血線蟲幼蟲 Angiostrongylus cantonensis",
+"鉤蟲絲狀幼蟲 hookworm filariform larva",
+"糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
+"班氏微絲蚴 Wuchereria bancrofti"
+],
+"answer": 2,
+"explain": "**糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis**。**食道長（約一半）、尾端有缺口、沒有鞘**。",
+"name": "糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
+"how": "**食道長（約一半）、尾端有缺口、沒有鞘**。",
+"tags": [
+"腸道線蟲"
+]
+},
+{
+"id": "ph16",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/intestinalcapillariasis/images/1/C_philippinensis_egg1.jpg",
+"stem": "吃生魚後嚴重水瀉，糞便有這種卵。是哪一種？",
+"options": [
+"橫川吸蟲卵 Metagonimus yokogawai",
+"鞭蟲卵 Trichuris trichiura",
+"鉤蟲卵 hookworm",
+"菲律賓毛線蟲卵 Capillaria philippinensis"
+],
+"answer": 3,
+"explain": "**菲律賓毛線蟲卵 Capillaria philippinensis**。像鞭蟲卵，但**兩端的塞子扁平不突出**，殼上有條紋，較像花生。",
+"name": "菲律賓毛線蟲卵 Capillaria philippinensis",
+"how": "像鞭蟲卵，但**兩端的塞子扁平不突出**，殼上有條紋，較像花生。",
+"tags": [
+"腸道線蟲"
+]
 }
 ]

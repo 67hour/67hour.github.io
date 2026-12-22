@@ -517,49 +517,57 @@
      "id": "intr",
      "title": "寄生蟲總論",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "nemi",
      "title": "腸道線蟲",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "nemt",
      "title": "組織線蟲與絲蟲",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "trem",
      "title": "吸蟲",
      "ready": true,
-     "exam": "期中"
+     "exam": "期中",
+     "teach": true
     },
     {
      "id": "cest",
      "title": "絛蟲",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "intp",
      "title": "腸道與自由生活原蟲",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "blop",
      "title": "血液與組織原蟲",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "arth",
      "title": "節肢動物",
      "ready": true,
-     "exam": "期末"
+     "exam": "期末",
+     "teach": true
     },
     {
      "id": "nat",

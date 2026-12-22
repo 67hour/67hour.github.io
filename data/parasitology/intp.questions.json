@@ -443,5 +443,205 @@
 "用自來水洗鼻很安全",
 "感染型是卵囊"
 ]
+},
+{
+"id": "ph53",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/amebiasis/images/1/E_histodispar_2x2_A.jpg",
+"stem": "糞便裡的囊體，有鈍圓的棒狀構造。是哪一種？",
+"options": [
+"痢疾阿米巴囊體 Entamoeba histolytica／dispar",
+"大腸阿米巴囊體 Entamoeba coli",
+"梨形鞭毛蟲囊體 Giardia duodenalis",
+"隱孢子蟲卵囊 Cryptosporidium"
+],
+"answer": 0,
+"explain": "**痢疾阿米巴囊體 Entamoeba histolytica／dispar**。最多 4 核，**類染色質體兩端鈍圓**。大腸阿米巴的像碎木片。",
+"name": "痢疾阿米巴囊體 Entamoeba histolytica／dispar",
+"how": "最多 4 核，**類染色質體兩端鈍圓**。大腸阿米巴的像碎木片。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph54",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/amebiasis/images/6/Ehisto_troph_tric4.jpg",
+"stem": "滋養體的細胞質裡有吞進去的紅血球。是哪一種？",
+"options": [
+"大腸阿米巴 Entamoeba coli",
+"梨形鞭毛蟲 Giardia duodenalis",
+"痢疾阿米巴 Entamoeba histolytica",
+"雙核阿米巴 Dientamoeba fragilis"
+],
+"answer": 2,
+"explain": "**痢疾阿米巴 Entamoeba histolytica**。**吞紅血球**就是致病的證據。核仁在中央、染色質細而均勻。",
+"name": "痢疾阿米巴 Entamoeba histolytica",
+"how": "**吞紅血球**就是致病的證據。核仁在中央、染色質細而均勻。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph55",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/intestinalamebae/images/4/Ecoli_cyst_wtmt.jpg",
+"stem": "這個囊體數得到超過 4 個核。是哪一種？",
+"options": [
+"棘阿米巴囊體 Acanthamoeba",
+"痢疾阿米巴囊體 Entamoeba histolytica",
+"梨形鞭毛蟲囊體 Giardia duodenalis",
+"大腸阿米巴囊體 Entamoeba coli"
+],
+"answer": 3,
+"explain": "**大腸阿米巴囊體 Entamoeba coli**。成熟有 **8 核**。看到超過 4 核就不是痢疾阿米巴，不用治療。",
+"name": "大腸阿米巴囊體 Entamoeba coli",
+"how": "成熟有 **8 核**。看到超過 4 核就不是痢疾阿米巴，不用治療。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph56",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/giardiasis/images/5/Giardia_troph_tric3.jpg",
+"stem": "像一張臉、有兩個核的滋養體。是哪一種？",
+"options": [
+"梨形鞭毛蟲 Giardia duodenalis",
+"陰道滴蟲 Trichomonas vaginalis",
+"大腸纖毛蟲 Balantidium coli",
+"雙核阿米巴 Dientamoeba fragilis"
+],
+"answer": 0,
+"explain": "**梨形鞭毛蟲 Giardia duodenalis**。梨形、**兩個核像眼睛**，左右對稱，用腹面吸盤貼在小腸。",
+"name": "梨形鞭毛蟲 Giardia duodenalis",
+"how": "梨形、**兩個核像眼睛**，左右對稱，用腹面吸盤貼在小腸。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph57",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/giardiasis/images/3/Giardia_cyst_tric.jpg",
+"stem": "脂肪瀉病人糞便裡的橢圓形囊體。是哪一種？",
+"options": [
+"隱孢子蟲卵囊 Cryptosporidium",
+"梨形鞭毛蟲囊體 Giardia duodenalis",
+"大腸阿米巴囊體 Entamoeba coli",
+"痢疾阿米巴囊體 Entamoeba histolytica"
+],
+"answer": 1,
+"explain": "**梨形鞭毛蟲囊體 Giardia duodenalis**。**橢圓、4 核偏一端、中間有軸絲**，細胞質常和壁分開。阿米巴囊體是圓的。",
+"name": "梨形鞭毛蟲囊體 Giardia duodenalis",
+"how": "**橢圓、4 核偏一端、中間有軸絲**，細胞質常和壁分開。阿米巴囊體是圓的。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph58",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trichomoniasis/images/T_vaginalis_troph_BAM1.jpg",
+"stem": "陰道分泌物抹片。是哪一種？",
+"options": [
+"梨形鞭毛蟲 Giardia duodenalis",
+"利什曼原蟲 Leishmania",
+"雙核阿米巴 Dientamoeba fragilis",
+"陰道滴蟲 Trichomonas vaginalis"
+],
+"answer": 3,
+"explain": "**陰道滴蟲 Trichomonas vaginalis**。梨形、**一個核、前端 4 根鞭毛、軸柱從尾端突出**。沒有囊體。",
+"name": "陰道滴蟲 Trichomonas vaginalis",
+"how": "梨形、**一個核、前端 4 根鞭毛、軸柱從尾端突出**。沒有囊體。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph59",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/balantidiasis/images/1/Bcoli_cyst_wtmt3.jpg",
+"stem": "非常大的囊體（約 50–70 µm），裡面有腎形的大核。是哪一種？",
+"options": [
+"梨形鞭毛蟲 Giardia duodenalis",
+"大腸阿米巴 Entamoeba coli",
+"環孢子蟲 Cyclospora cayetanensis",
+"大腸纖毛蟲 Balantidium coli"
+],
+"answer": 3,
+"explain": "**大腸纖毛蟲 Balantidium coli**。人體**最大的原蟲**，也是唯一會致病的纖毛蟲。和豬有關。",
+"name": "大腸纖毛蟲 Balantidium coli",
+"how": "人體**最大的原蟲**，也是唯一會致病的纖毛蟲。和豬有關。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph60",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/dientamoeba/images/2/D_fragilis_trichrome.jpg",
+"stem": "滋養體常有兩個核，核仁像幾顆碎粒。是哪一種？",
+"options": [
+"大腸阿米巴 Entamoeba coli",
+"雙核阿米巴 Dientamoeba fragilis",
+"梨形鞭毛蟲 Giardia duodenalis",
+"痢疾阿米巴 Entamoeba histolytica"
+],
+"answer": 1,
+"explain": "**雙核阿米巴 Dientamoeba fragilis**。名字叫阿米巴，其實和滴蟲較近。**兩核、核仁碎成幾顆**。",
+"name": "雙核阿米巴 Dientamoeba fragilis",
+"how": "名字叫阿米巴，其實和滴蟲較近。**兩核、核仁碎成幾顆**。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph61",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/cryptosporidiosis/images/4/Crypto_acidfast2_100x_annot.jpg",
+"stem": "AIDS 病人水瀉，抗酸染色看到 4–6 µm 的紅色圓球。是哪一種？",
+"options": [
+"貝氏囊孢子蟲 Cystoisospora belli",
+"隱孢子蟲卵囊 Cryptosporidium",
+"酵母菌 yeast",
+"環孢子蟲卵囊 Cyclospora cayetanensis"
+],
+"answer": 1,
+"explain": "**隱孢子蟲卵囊 Cryptosporidium**。**小（4–6 µm）、抗酸陽性**。環孢子蟲大一倍（8–10 µm）、染色深淺不一。酵母菌不染紅。",
+"name": "隱孢子蟲卵囊 Cryptosporidium",
+"how": "**小（4–6 µm）、抗酸陽性**。環孢子蟲大一倍（8–10 µm）、染色深淺不一。酵母菌不染紅。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "ph62",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/cystoisosporiasis/images/1/C_belli_spore_wtmt1.jpg",
+"stem": "大型、長橢圓的卵囊。是哪一種？",
+"options": [
+"鉤蟲卵 hookworm",
+"隱孢子蟲 Cryptosporidium",
+"貝氏囊孢子蟲 Cystoisospora belli",
+"環孢子蟲 Cyclospora cayetanensis"
+],
+"answer": 2,
+"explain": "**貝氏囊孢子蟲 Cystoisospora belli**。**長橢圓、約 25–30 µm**，比其他兩種孢子蟲大很多。",
+"name": "貝氏囊孢子蟲 Cystoisospora belli",
+"how": "**長橢圓、約 25–30 µm**，比其他兩種孢子蟲大很多。",
+"tags": [
+"腸道與自由生活原蟲"
+]
 }
 ]

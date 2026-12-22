@@ -415,5 +415,125 @@
 "tags": [
 "節肢動物"
 ]
+},
+{
+"id": "ph75",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trypanosomiasisamerican/images/7/Triatomine_B.jpg",
+"stem": "這種昆蟲傳播哪一種病？",
+"options": [
+"采采蠅，傳播昏睡病",
+"白蛉，傳播利什曼病",
+"錐蝽，傳播查加斯氏病 Chagas disease",
+"臭蟲，不傳播疾病"
+],
+"answer": 2,
+"explain": "**錐蝽，傳播查加斯氏病 Chagas disease**。**錐蝽（triatomine）**，頭長、腹部邊緣有條紋。病原在**糞便**裡，抓癢時揉進傷口。",
+"name": "錐蝽，傳播查加斯氏病 Chagas disease",
+"how": "**錐蝽（triatomine）**，頭長、腹部邊緣有條紋。病原在**糞便**裡，抓癢時揉進傷口。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "ph76",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/scabies/images/1/Sarcoptes_scabiei_BAM1.jpg",
+"stem": "從手指縫的皮屑看到這隻蟲。是？",
+"options": [
+"體蝨 Pediculus humanus",
+"疥蟎 Sarcoptes scabiei",
+"恙蟎 chigger",
+"硬蜱 Ixodes"
+],
+"answer": 1,
+"explain": "**疥蟎 Sarcoptes scabiei**。圓胖、腿很短，在角質層挖隧道。夜間劇癢，**不傳播其他病**。",
+"name": "疥蟎 Sarcoptes scabiei",
+"how": "圓胖、腿很短，在角質層挖隧道。夜間劇癢，**不傳播其他病**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "ph77",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/pediculosis/images/1/P_h_capitis_adult1.jpg",
+"stem": "頭髮上找到的蟲，身體細長、腿差不多粗。是？",
+"options": [
+"臭蟲 Cimex lectularius",
+"頭蝨 Pediculus humanus capitis",
+"陰蝨 Pthirus pubis",
+"鼠蚤 Xenopsylla cheopis"
+],
+"answer": 1,
+"explain": "**頭蝨 Pediculus humanus capitis**。身體**長**，三對腿大小相近。陰蝨又短又寬像螃蟹。",
+"name": "頭蝨 Pediculus humanus capitis",
+"how": "身體**長**，三對腿大小相近。陰蝨又短又寬像螃蟹。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "ph78",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/pthiriasis/images/1/Phthirus_pubis_female.jpg",
+"stem": "身體短寬、後腳像蟹螯。是？",
+"options": [
+"陰蝨 Pthirus pubis",
+"疥蟎 Sarcoptes scabiei",
+"硬蜱 Ixodes",
+"頭蝨 Pediculus humanus capitis"
+],
+"answer": 0,
+"explain": "**陰蝨 Pthirus pubis**。像**小螃蟹**，後兩對腳特別粗，用來夾陰毛。性接觸傳染。",
+"name": "陰蝨 Pthirus pubis",
+"how": "像**小螃蟹**，後兩對腳特別粗，用來夾陰毛。性接觸傳染。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "ph79",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/fleas/images/3/X_cheopis_BAM2.jpg",
+"stem": "這種昆蟲傳播鼠疫和地方性斑疹傷寒。是？",
+"options": [
+"鼠蚤 Xenopsylla cheopis",
+"白蛉 sandfly",
+"臭蟲 Cimex lectularius",
+"體蝨 Pediculus humanus"
+],
+"answer": 0,
+"explain": "**鼠蚤 Xenopsylla cheopis**。**側面扁平、沒有翅膀、後腳很長會跳**。",
+"name": "鼠蚤 Xenopsylla cheopis",
+"how": "**側面扁平、沒有翅膀、後腳很長會跳**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "ph80",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/bedbugs/images/1/C_lectularius_dorsal_BAM.jpg",
+"stem": "藏在床墊縫裡、扁平橢圓的紅褐色昆蟲。是？",
+"options": [
+"體蝨 Pediculus humanus",
+"錐蝽 triatomine",
+"硬蜱 Ixodes",
+"臭蟲 Cimex lectularius"
+],
+"answer": 3,
+"explain": "**臭蟲 Cimex lectularius**。**上下扁平、橢圓、沒有翅膀**，六隻腳。咬人會癢，但一般不傳播疾病。",
+"name": "臭蟲 Cimex lectularius",
+"how": "**上下扁平、橢圓、沒有翅膀**，六隻腳。咬人會癢，但一般不傳播疾病。",
+"tags": [
+"節肢動物"
+]
 }
 ]

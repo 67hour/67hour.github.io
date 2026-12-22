@@ -581,5 +581,245 @@
 "接觸有蟲卵的土",
 "吃生的醃豬肉"
 ]
+},
+{
+"id": "ph63",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/malaria/images/1/Pf_rings_thinA.jpg",
+"stem": "薄層抹片看到很細的環，一顆紅血球裡可有好幾個。是哪一種？",
+"options": [
+"間日瘧 P. vivax",
+"惡性瘧 Plasmodium falciparum",
+"巴貝氏原蟲 Babesia",
+"三日瘧 P. malariae"
+],
+"answer": 1,
+"explain": "**惡性瘧 Plasmodium falciparum**。**細環、多重感染、貼在邊緣，紅血球不變大**。",
+"name": "惡性瘧 Plasmodium falciparum",
+"how": "**細環、多重感染、貼在邊緣，紅血球不變大**。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph64",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/malaria/images/4/Pf_gametocyte_thinA.jpg",
+"stem": "抹片裡這個香蕉形的構造是？",
+"options": [
+"錐蟲 Trypanosoma",
+"惡性瘧配子體 Plasmodium falciparum",
+"三日瘧配子體 P. malariae",
+"間日瘧配子體 P. vivax"
+],
+"answer": 1,
+"explain": "**惡性瘧配子體 Plasmodium falciparum**。**香蕉形或新月形**配子體，只有惡性瘧有，看到就能診斷。",
+"name": "惡性瘧配子體 Plasmodium falciparum",
+"how": "**香蕉形或新月形**配子體，只有惡性瘧有，看到就能診斷。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph65",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/malaria/images/21/Pv_troph_thinA.jpg",
+"stem": "被感染的紅血球變大，滋養體像阿米巴不規則。是哪一種？",
+"options": [
+"間日瘧 Plasmodium vivax",
+"三日瘧 P. malariae",
+"惡性瘧 P. falciparum",
+"巴貝氏原蟲 Babesia"
+],
+"answer": 0,
+"explain": "**間日瘧 Plasmodium vivax**。**紅血球變大、有 Schüffner 點、滋養體不規則**。有休眠體，要加 primaquine。",
+"name": "間日瘧 Plasmodium vivax",
+"how": "**紅血球變大、有 Schüffner 點、滋養體不規則**。有休眠體，要加 primaquine。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph66",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/malaria/images/12/Pm_bandA.jpg",
+"stem": "滋養體橫跨整顆紅血球成一條帶。是哪一種？",
+"options": [
+"卵形瘧 P. ovale",
+"惡性瘧 P. falciparum",
+"間日瘧 P. vivax",
+"三日瘧 Plasmodium malariae"
+],
+"answer": 3,
+"explain": "**三日瘧 Plasmodium malariae**。**帶狀滋養體（band form）**，紅血球不變大。和腎病症候群有關。",
+"name": "三日瘧 Plasmodium malariae",
+"how": "**帶狀滋養體（band form）**，紅血球不變大。和腎病症候群有關。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph67",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/babesiosis/images/5/Bmicroti_thin_giemsa.jpg",
+"stem": "被硬蜱咬後發燒，紅血球裡有小環，沒有色素。是哪一種？",
+"options": [
+"利什曼原蟲 Leishmania",
+"巴貝氏原蟲 Babesia microti",
+"弓蟲 Toxoplasma gondii",
+"惡性瘧 Plasmodium falciparum"
+],
+"answer": 1,
+"explain": "**巴貝氏原蟲 Babesia microti**。像惡性瘧的環，但**沒有瘧色素、沒有配子體**，偶爾看到四個排成十字。",
+"name": "巴貝氏原蟲 Babesia microti",
+"how": "像惡性瘧的環，但**沒有瘧色素、沒有配子體**，偶爾看到四個排成十字。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph68",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/toxoplasmosis/images/1/T_gondii_tachy.jpg",
+"stem": "弓形的小蟲，急性期快速分裂的型態。是？",
+"options": [
+"利什曼原蟲無鞭毛體 Leishmania amastigote",
+"惡性瘧配子體 Plasmodium falciparum",
+"弓蟲速殖子 Toxoplasma gondii tachyzoite",
+"枯西氏錐蟲 Trypanosoma cruzi"
+],
+"answer": 2,
+"explain": "**弓蟲速殖子 Toxoplasma gondii tachyzoite**。**新月形、一端尖、核在中間**。急性期，可以過胎盤。",
+"name": "弓蟲速殖子 Toxoplasma gondii tachyzoite",
+"how": "**新月形、一端尖、核在中間**。急性期，可以過胎盤。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph69",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/toxoplasmosis/images/2/T_gondii_cyst_brain.jpg",
+"stem": "腦組織切片，一個囊裡塞滿小蟲。是？",
+"options": [
+"棘阿米巴囊體 Acanthamoeba",
+"有鉤絛蟲囊尾幼蟲 Taenia solium",
+"弓蟲組織囊（緩殖子） Toxoplasma gondii bradyzoite",
+"包蟲囊 Echinococcus"
+],
+"answer": 2,
+"explain": "**弓蟲組織囊（緩殖子） Toxoplasma gondii bradyzoite**。**一個囊裡有上百個緩殖子**，慢性潛伏。免疫下降時再活化。",
+"name": "弓蟲組織囊（緩殖子） Toxoplasma gondii bradyzoite",
+"how": "**一個囊裡有上百個緩殖子**，慢性潛伏。免疫下降時再活化。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph70",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/leishmaniasis/images/1/Leish_amasti2.jpg",
+"stem": "巨噬細胞裡有許多小圓點，每顆有核和一根短桿。是？",
+"options": [
+"利什曼原蟲無鞭毛體 Leishmania amastigote",
+"弓蟲 Toxoplasma gondii",
+"組織胞漿菌 Histoplasma",
+"惡性瘧 Plasmodium falciparum"
+],
+"answer": 0,
+"explain": "**利什曼原蟲無鞭毛體 Leishmania amastigote**。巨噬細胞內，**核旁邊多一根短桿（kinetoplast）**。組織胞漿菌沒有這根桿。",
+"name": "利什曼原蟲無鞭毛體 Leishmania amastigote",
+"how": "巨噬細胞內，**核旁邊多一根短桿（kinetoplast）**。組織胞漿菌沒有這根桿。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph71",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/leishmaniasis/images/4/Leish_epimasti_mn.jpg",
+"stem": "培養或白蛉體內看到的長梭形、前端有鞭毛的型態。是？",
+"options": [
+"陰道滴蟲 Trichomonas vaginalis",
+"利什曼原蟲無鞭毛體 Leishmania amastigote",
+"非洲錐蟲 Trypanosoma brucei",
+"利什曼原蟲前鞭毛體 Leishmania promastigote"
+],
+"answer": 3,
+"explain": "**利什曼原蟲前鞭毛體 Leishmania promastigote**。**前鞭毛體在白蛉體內，是感染型**；進到人的巨噬細胞才變成無鞭毛體。",
+"name": "利什曼原蟲前鞭毛體 Leishmania promastigote",
+"how": "**前鞭毛體在白蛉體內，是感染型**；進到人的巨噬細胞才變成無鞭毛體。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph72",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trypanosomiasisafrican/images/1/Figure-C.jpg",
+"stem": "血液抹片裡細長有波動膜的蟲，尾端的 kinetoplast 很小。是哪一種？",
+"options": [
+"利什曼原蟲 Leishmania",
+"班氏微絲蚴 Wuchereria bancrofti",
+"非洲錐蟲 Trypanosoma brucei",
+"枯西氏錐蟲 Trypanosoma cruzi"
+],
+"answer": 2,
+"explain": "**非洲錐蟲 Trypanosoma brucei**。細長、波動膜明顯，**kinetoplast 小**。采采蠅傳播，造成昏睡病。",
+"name": "非洲錐蟲 Trypanosoma brucei",
+"how": "細長、波動膜明顯，**kinetoplast 小**。采采蠅傳播，造成昏睡病。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph73",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trypanosomiasisamerican/images/2/Tcruzi_thin_giemsa.jpg",
+"stem": "血液抹片裡呈 C 形的錐鞭毛體，kinetoplast 很大。是哪一種？",
+"options": [
+"利什曼原蟲 Leishmania",
+"非洲錐蟲 Trypanosoma brucei",
+"馬來絲蟲 Brugia malayi",
+"枯西氏錐蟲 Trypanosoma cruzi"
+],
+"answer": 3,
+"explain": "**枯西氏錐蟲 Trypanosoma cruzi**。**C 形或 U 形，後端 kinetoplast 大**。美洲錐蟲症（查加斯氏病）。",
+"name": "枯西氏錐蟲 Trypanosoma cruzi",
+"how": "**C 形或 U 形，後端 kinetoplast 大**。美洲錐蟲症（查加斯氏病）。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "ph74",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trypanosomiasisamerican/images/5/Tcruzi_tissue_he_zoom.jpg",
+"stem": "心肌切片裡一團小圓形的蟲。是？",
+"options": [
+"弓蟲組織囊 Toxoplasma gondii",
+"非洲錐蟲 Trypanosoma brucei",
+"枯西氏錐蟲無鞭毛體 Trypanosoma cruzi amastigote",
+"旋毛蟲 Trichinella spiralis"
+],
+"answer": 2,
+"explain": "**枯西氏錐蟲無鞭毛體 Trypanosoma cruzi amastigote**。**在心肌細胞裡分裂**，所以慢性期會心臟擴大。非洲錐蟲不進細胞，沒有這個型態。",
+"name": "枯西氏錐蟲無鞭毛體 Trypanosoma cruzi amastigote",
+"how": "**在心肌細胞裡分裂**，所以慢性期會心臟擴大。非洲錐蟲不進細胞，沒有這個型態。",
+"tags": [
+"血液與組織原蟲"
+]
 }
 ]

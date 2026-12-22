@@ -882,5 +882,185 @@
 "tags": [
 "組織線蟲與絲蟲"
 ]
+},
+{
+"id": "ph17",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/trichinellosis/images/1/Trichinella_BAM1.jpg",
+"stem": "肌肉切片看到捲曲的幼蟲包在囊裡。是哪一種？",
+"options": [
+"旋毛蟲 Trichinella spiralis",
+"有鉤絛蟲囊尾幼蟲 Taenia solium",
+"棘顎口線蟲 Gnathostoma spinigerum",
+"犬蛔蟲幼蟲 Toxocara canis"
+],
+"answer": 0,
+"explain": "**旋毛蟲 Trichinella spiralis**。**橫紋肌裡的螺旋狀幼蟲**，外面是被改造的肌細胞（nurse cell）。",
+"name": "旋毛蟲 Trichinella spiralis",
+"how": "**橫紋肌裡的螺旋狀幼蟲**，外面是被改造的肌細胞（nurse cell）。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph18",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/lymphaticfilariasis/images/1/W_bancrofti_whole_BAM1.jpg",
+"stem": "夜間抽血，厚層抹片看到這種微絲蚴。尾端沒有核，是哪一種？",
+"options": [
+"班氏絲蟲 Wuchereria bancrofti",
+"馬來絲蟲 Brugia malayi",
+"羅阿絲蟲 Loa loa",
+"蟠尾絲蟲 Onchocerca volvulus"
+],
+"answer": 0,
+"explain": "**班氏絲蟲 Wuchereria bancrofti**。有鞘、曲線平滑、**核排列鬆而整齊，尾端沒有核**。",
+"name": "班氏絲蟲 Wuchereria bancrofti",
+"how": "有鞘、曲線平滑、**核排列鬆而整齊，尾端沒有核**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph19",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/lymphaticfilariasis/images/3/Brugia_malayi.jpg",
+"stem": "血液抹片的微絲蚴，尾端有兩顆分開的核。是哪一種？",
+"options": [
+"蟠尾絲蟲 Onchocerca volvulus",
+"馬來絲蟲 Brugia malayi",
+"羅阿絲蟲 Loa loa",
+"班氏絲蟲 Wuchereria bancrofti"
+],
+"answer": 1,
+"explain": "**馬來絲蟲 Brugia malayi**。有鞘、彎曲不自然、核擠在一起，**尾端有兩顆分開的核**。",
+"name": "馬來絲蟲 Brugia malayi",
+"how": "有鞘、彎曲不自然、核擠在一起，**尾端有兩顆分開的核**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph20",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/loiasis/images/1/L_loa_whole_HBb.jpg",
+"stem": "白天抽血看到的微絲蚴，核一路排到尾尖。是哪一種？",
+"options": [
+"蟠尾絲蟲 Onchocerca volvulus",
+"馬來絲蟲 Brugia malayi",
+"羅阿絲蟲 Loa loa",
+"班氏絲蟲 Wuchereria bancrofti"
+],
+"answer": 2,
+"explain": "**羅阿絲蟲 Loa loa**。有鞘，**核連續排到尾尖**。成蟲會爬過眼結膜下。",
+"name": "羅阿絲蟲 Loa loa",
+"how": "有鞘，**核連續排到尾尖**。成蟲會爬過眼結膜下。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph21",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/onchocerciasis/images/1/O_volvulus_adult_HB.jpg",
+"stem": "皮下結節切片，蟲體子宮裡有很多微絲蚴。最可能是？",
+"options": [
+"犬蛔蟲 Toxocara canis",
+"蟠尾絲蟲 Onchocerca volvulus",
+"曼森裂頭絛蟲幼蟲 sparganum",
+"旋毛蟲 Trichinella spiralis"
+],
+"answer": 1,
+"explain": "**蟠尾絲蟲 Onchocerca volvulus**。成蟲住在**皮下結節**。微絲蚴在皮膚和眼睛，所以要剪皮膚驗，不抽血。",
+"name": "蟠尾絲蟲 Onchocerca volvulus",
+"how": "成蟲住在**皮下結節**。微絲蚴在皮膚和眼睛，所以要剪皮膚驗，不抽血。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph22",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/angiostrongyliasis_can/images/2.1/L5_male.jpg",
+"stem": "從嗜酸性腦膜炎病人的腦脊髓液找到這條蟲。是哪一種？",
+"options": [
+"棘顎口線蟲 Gnathostoma spinigerum",
+"廣東住血線蟲 Angiostrongylus cantonensis",
+"糞小桿線蟲 Strongyloides stercoralis",
+"旋毛蟲 Trichinella spiralis"
+],
+"answer": 1,
+"explain": "**廣東住血線蟲 Angiostrongylus cantonensis**。腦脊髓液＋嗜酸性球＋吃過生螺，先想它。雄蟲尾端有交接囊和**很長的交合刺**。",
+"name": "廣東住血線蟲 Angiostrongylus cantonensis",
+"how": "腦脊髓液＋嗜酸性球＋吃過生螺，先想它。雄蟲尾端有交接囊和**很長的交合刺**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph23",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/anisakiasis/images/3/Pseudoterranova_whole1.jpg",
+"stem": "吃生魚後劇烈胃痛，胃鏡夾出這條幼蟲。屬於哪一類？",
+"options": [
+"海獸胃線蟲類 anisakid",
+"蛔蟲 Ascaris lumbricoides",
+"棘顎口線蟲 Gnathostoma spinigerum",
+"廣節裂頭絛蟲 Diphyllobothrium latum"
+],
+"answer": 0,
+"explain": "**海獸胃線蟲類 anisakid**。幾公分長的線蟲第三期幼蟲，人是意外宿主，長不到成蟲。治療就是**夾出來**。",
+"name": "海獸胃線蟲類 anisakid",
+"how": "幾公分長的線蟲第三期幼蟲，人是意外宿主，長不到成蟲。治療就是**夾出來**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph24",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/toxocariasis/images/1/Toxocara_egg_wtmt4_AK.jpg",
+"stem": "狗大便裡的卵，表面有細小凹點。是哪一種？",
+"options": [
+"包生絛蟲卵 Echinococcus granulosus",
+"人蛔蟲卵 Ascaris lumbricoides",
+"犬、貓蛔蟲卵 Toxocara sp.",
+"鉤蟲卵 hookworm"
+],
+"answer": 2,
+"explain": "**犬、貓蛔蟲卵 Toxocara sp.**。圓、殼厚、**表面像高爾夫球有小凹點**。人的糞便看不到它，因為在人體長不到成蟲。",
+"name": "犬、貓蛔蟲卵 Toxocara sp.",
+"how": "圓、殼厚、**表面像高爾夫球有小凹點**。人的糞便看不到它，因為在人體長不到成蟲。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "ph25",
+"source": "CDC 圖庫認圖",
+"photo": 1,
+"image": "https://www.cdc.gov/dpdx/gnathostomiasis/images/1/gnathostoma1.jpg",
+"stem": "這個頭部膨大、有一圈圈小鉤的構造，屬於哪一種蟲？",
+"options": [
+"十二指腸鉤蟲 Ancylostoma duodenale",
+"包生絛蟲 Echinococcus granulosus",
+"棘顎口線蟲 Gnathostoma spinigerum",
+"有鉤絛蟲 Taenia solium"
+],
+"answer": 2,
+"explain": "**棘顎口線蟲 Gnathostoma spinigerum**。**頭球（cephalic bulb）**上有好幾排小鉤。臨床是游走性皮下腫。",
+"name": "棘顎口線蟲 Gnathostoma spinigerum",
+"how": "**頭球（cephalic bulb）**上有好幾排小鉤。臨床是游走性皮下腫。",
+"tags": [
+"組織線蟲與絲蟲"
+]
 }
 ]
