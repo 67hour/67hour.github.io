@@ -694,7 +694,7 @@ async function landed(){
   const m=location.hash.match(/^#move=([\w-]+)$/);if(!m)return;
   history.replaceState(null,"",location.pathname+"#/");
   try{const b=Uint8Array.from(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0)),j=JSON.parse(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).text());
-    if(j.s&&typeof j.s==="object")S={...S,...Cloud.merge(S,j.s)};for(const k of j.p||[])if(!checkPack(k))await tx("readwrite",s=>s.put(k));save();mode()}catch(e){console.warn("搬家資料讀取失敗",e)}
+    if(j.s&&typeof j.s==="object")S={...S,...Cloud.merge(j.s,S)};for(const k of j.p||[])if(!checkPack(k))await tx("readwrite",s=>s.put(k));save();mode()}catch(e){console.warn("搬家資料讀取失敗",e)}
 }
 let turn=0;
 async function route(){
