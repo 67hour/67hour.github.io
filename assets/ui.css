@@ -1,0 +1,125 @@
+/* 介面第二版：中性底色、無框白卡、大標題、單一重點色。放在 style.css 之後 */
+:root[data-mode][data-theme=light]{--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--mut:#6a6a70;--line:#dcdce1;--band:#ececf0;--fill:#e8e8ed;--vein:#1a6b4d;--veinbg:#e3f1ea;--acc:#1a6b4d;--onacc:#fff;--art:#c02b22;--artbg:#fdeceb;--ok:#1a6b4d;--okbg:#e3f3ea;--glass:rgba(250,250,252,.8);--sh:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05);--sh2:0 2px 4px rgba(0,0,0,.05),0 18px 40px rgba(0,0,0,.12);--thumb:#fff}
+:root[data-mode][data-theme=dark]{--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--mut:#a1a1a6;--line:#38383c;--band:#2a2a2d;--fill:#2c2c2f;--vein:#6fd3a6;--veinbg:#16362a;--acc:#2f8f68;--onacc:#fff;--art:#ff8a80;--artbg:#3a1b1a;--ok:#6fd3a6;--okbg:#14352a;--glass:rgba(22,22,24,.78);--sh:none;--sh2:0 18px 44px rgba(0,0,0,.7);--thumb:#5a5a5f}
+:root[data-mode=sprint][data-mode][data-theme]{color-scheme:dark;--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--mut:#a1a1a6;--line:#38383c;--band:#2a2a2d;--fill:#2c2c2f;--vein:#ffb340;--veinbg:#3a2a0c;--acc:#ff9f0a;--onacc:#1d1200;--art:#ff9f0a;--artbg:#3a2508;--ok:#6fd37f;--okbg:#14361d;--glass:rgba(22,22,24,.78);--sh:none;--sh2:0 18px 44px rgba(0,0,0,.7);--thumb:#5a5a5f}
+html[data-mode][data-theme]{
+  & body{background:var(--bg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  & main{max-width:980px;padding:40px 22px 96px}
+  & h1{font-size:clamp(30px,4.6vw,44px);font-weight:700;line-height:1.16;letter-spacing:-.022em;margin:4px 0 14px;text-wrap:balance}
+  & h2{font-size:24px;font-weight:700;letter-spacing:-.012em;line-height:1.3;margin:52px 0 16px}
+  & h3{font-size:19px;font-weight:650;margin:30px 0 8px}
+  & .mut{font-size:15px;color:var(--mut)}
+  & main>p>a:first-child:last-child{text-decoration:none;font-size:15px}
+  /* 頁首：毛玻璃 */
+  & header{background:none;border:0;box-shadow:0 .5px 0 var(--line);padding:6px 22px;min-height:52px}
+  /* 毛玻璃放在偽元素，header 本身不能有 backdrop-filter，否則手機的底部選單會被困在頁首裡 */
+  & header::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+  & .brand{font:700 19px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.02em}
+  & #links{gap:4px}
+  & #links a{color:var(--ink);opacity:.78;font-size:15px;padding:6px 11px;background:none;border-radius:999px;transition:opacity .2s}
+  & #links a:hover{opacity:1}
+  & #links [aria-current]{opacity:1;font-weight:600;background:none;color:var(--acc)}
+  &[data-mode=sprint] #links [aria-current],&[data-theme=dark] #links [aria-current]{color:var(--vein)}
+  /* 分段切換 */
+  & #mode,& .seg3{border:0;background:var(--fill);border-radius:10px;padding:2px;gap:0}
+  & #mode button,& .seg3 button{border-radius:8px;min-height:32px;padding:4px 16px;font-size:15px;color:var(--ink);background:none;box-shadow:none;transition:background .22s,box-shadow .22s}
+  & .seg3 button{min-height:36px;padding:4px 24px}
+  & #mode [aria-pressed=true],& .seg3 [aria-pressed=true]{background:var(--thumb);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 .5px rgba(0,0,0,.05)}
+  & #sbtn{background:var(--fill);border:0;border-radius:10px!important;min-height:36px;font-size:15px}
+  & #sbtn kbd{border:0;background:none;color:var(--mut)}
+  /* 按鈕：膠囊 */
+  & main button:where(:not(.fn,.lab,.hello,.lnk,.key button,.chip button,.grid2 button)),& main .btn,& dialog button{border:0;border-radius:999px;background:var(--fill);color:var(--ink);font-size:16px;font-weight:500;padding:9px 20px;min-height:44px;box-shadow:none}
+  & main .btn{display:inline-flex;align-items:center;justify-content:center}
+  & main button:where(:not(.fn,.lab,.hello,.lnk,.key button,.chip button,.grid2 button)):hover,& main .btn:hover{filter:brightness(.97)}
+  & main button.pri,& main .btn.pri,& main a.pri,& main .btn.hot,& main .go,& dialog button.pri{background:var(--acc);color:var(--onacc);font-weight:600}
+  & main button.pri:hover,& main .btn.pri:hover{filter:brightness(1.08)}
+  & main button kbd{background:none;border:0;color:inherit;opacity:.6}
+  & main button:disabled{opacity:1}
+  /* 頁內分頁 */
+  & main .tabs{gap:8px;margin:18px 0 26px}
+  & main .tabs [aria-current],& main button:where(:not(.fn,.lab,.ans,.fav,.seg3 button,.terms button))[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+  & main .tabs.terms button{background:none;color:var(--mut);padding:6px 14px;min-height:38px}
+  & main .tabs.terms [aria-pressed=true]{background:var(--fill);color:var(--ink);font-weight:600}
+  /* 卡片 */
+  & .todo>div,& .sc,& .qcard,& .tiles a,& .flash,& .start,& .adm li{background:var(--card);border:0;border-radius:20px;box-shadow:var(--sh)}
+  & .todo{gap:14px;margin:8px 0}
+  & .todo>div{padding:24px 26px;gap:16px 20px}
+  & .todo p b{font-size:21px;letter-spacing:-.01em;line-height:1.35}
+  & .path{gap:8px}& .path li{border-top:3px solid var(--fill);border-radius:0;font-size:14px}
+  & .path .done{border-color:var(--acc)}& .path .done a{color:var(--vein)}
+  & .tiles{gap:14px}& .tiles a{padding:20px 22px;gap:18px}& .tiles b{font-size:18px;font-weight:600}
+  & .tiles a:hover,& .sc:hover{border:0}
+  & .ring{width:50px;height:50px;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--fill) 0)}
+  & .ring span{width:41px;height:41px;font-size:12px;color:var(--mut)}
+  & .scs{gap:14px}& .sc{padding:20px 22px;gap:4px}& .sc b{font-size:20px;letter-spacing:-.01em}& .sc small{font-size:13px;font-weight:600}
+  & .sc.main{background:var(--acc);color:var(--onacc)}& .sc.main small,& .sc.main span{color:inherit;opacity:.85}
+  & .nums{border:0;background:var(--card);border-radius:20px;box-shadow:var(--sh);padding:6px 10px;margin:22px 0}
+  & .nums div{padding:16px}& .nums div+div{border-left:1px solid var(--line)}
+  & .nums dd{font-size:30px;font-weight:650;letter-spacing:-.02em}& .nums dt{font-size:13px}
+  /* 清單：一整塊白底，細線分隔 */
+  & .rows{border:0;background:var(--card);border-radius:20px;box-shadow:var(--sh);overflow:hidden;padding:0 22px}
+  & .rows li{border-bottom:1px solid var(--line)}& .rows li:last-child{border-bottom:0}
+  & .rows a{padding:16px 0}& .rows>li>a:hover{background:none;color:var(--vein)}
+  & .lesson .path{padding:0}
+  /* 首頁那句話：不裝框 */
+  & .hello{display:grid;grid-template-columns:auto 1fr;background:none!important;box-shadow:none!important;border:0;padding:6px 0 10px;margin:0 0 26px;border-radius:20px}
+  & .hello .qt{font-size:clamp(20px,3vw,27px);font-weight:650;letter-spacing:-.015em}
+  & .hello .cell{width:88px}& .hello.sm .cell{width:60px}& .hello .mut{font-size:14px;font-weight:400}
+  /* 做題 */
+  & .qcard{padding:28px 30px 30px}
+  & .stem{font-size:21px;font-weight:650;line-height:1.5;letter-spacing:-.008em;margin:18px 0 22px}
+  & main .ans{border-radius:14px;background:var(--bg);padding:14px 16px;margin:10px 0;font-size:17px;font-weight:400;color:var(--ink);line-height:1.55;justify-content:flex-start;text-align:left}
+  &[data-theme=dark] main .ans,&[data-mode=sprint] main .ans{background:var(--band)}
+  & main .ans[aria-pressed=true]{background:var(--veinbg);color:var(--ink);box-shadow:inset 0 0 0 2px var(--acc)}
+  & main .ans.ok{background:var(--okbg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ok)}
+  & main .ans.no{background:var(--artbg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--art)}
+  & .ltr{border-radius:50%;background:var(--card);color:var(--mut);font-size:14px;font-weight:600}
+  & .ans.ok .ltr{background:var(--ok);color:var(--card)}& .ans.no .ltr{background:var(--art);color:var(--card)}
+  & .meta>span{border:0;background:var(--fill);font-size:13px;padding:3px 11px;color:var(--mut)}& .meta .tagp{background:var(--veinbg);color:var(--vein)}
+  & main .fav,& main .fav[aria-pressed=true]{background:none;font-size:15px;padding:4px 8px;min-height:40px;color:var(--mut)}& main .fav[aria-pressed=true]{color:var(--vein)}
+  & .segs i{border-radius:4px}
+  & .ex{font-size:16.5px;line-height:1.7;color:var(--ink)}& .ex .mut{font-size:14px}
+  & .fn{border-radius:14px}& .grid2 button{border:0;border-radius:10px;background:var(--fill);padding:0;min-height:40px}& .grid2 .did{background:var(--ink);color:var(--bg)}& .grid2 .flag{box-shadow:inset 0 0 0 2px var(--art)}& .grid2 [aria-current]{outline:2px solid var(--acc);outline-offset:2px}& .rep2{color:var(--vein)}
+  & main .lnk{background:none;padding:6px 0;min-height:36px;color:var(--mut);font-size:15px;font-weight:400}
+  /* 重點筆記：只留字色，不鋪底 */
+  & .md{font-size:18px;line-height:1.85}
+  & mark{background:none;color:var(--vein);font-weight:650;padding:0}
+  & .md blockquote{background:var(--fill);border:0;border-radius:14px;padding:14px 18px;color:var(--mut)}
+  & .md th,& .md td{border:0;border-bottom:1px solid var(--line);padding:12px 14px}& .md th{background:none;color:var(--mut);font-size:14px;font-weight:600}
+  & .md .tw,& .tw.md{background:var(--card);border-radius:18px;box-shadow:var(--sh);padding:4px 8px}& .md tr:last-child td{border-bottom:0}
+  & .flash{padding:44px 34px;font-size:22px;line-height:1.7;min-height:200px}
+  & .k{border-radius:6px;font-size:13px;font-weight:600;padding:2px 7px;background:var(--fill);color:var(--mut)}& .k.r{background:var(--veinbg);color:var(--vein)}& .k.b{background:var(--fill);color:var(--ink)}
+  & .rows .stick{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:14px 0}& .rows .stick button{margin-left:auto}
+  & main .rep{font-size:15px;margin:0;color:var(--mut)}
+  /* 表單 */
+  & .start{padding:26px 28px}& .fld{gap:8px}
+  & main select,& main input:not([type=checkbox]):not([type=radio]):not([type=file]){border:0;background:var(--fill);border-radius:12px;min-height:46px;padding:8px 14px;color:var(--ink);font-size:16px}
+  & main .start .seg3{justify-self:start}
+  & footer{border-top:1px solid var(--line);max-width:980px;color:var(--mut);font-size:14px}& footer a{text-decoration:none}& footer a:hover{text-decoration:underline}
+  & .pets select{border:0;background:var(--fill);font-size:14px;padding:3px 8px}
+  & .pop{border:0;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(24px);backdrop-filter:saturate(180%) blur(24px);box-shadow:var(--sh2);border-radius:18px}
+  & .fbox,& .edit{border:0;border-radius:22px;box-shadow:var(--sh2)}
+  & .find::backdrop,& dialog::backdrop{background:rgba(0,0,0,.32)}& .fbox .pri{background:var(--acc);color:var(--onacc);border:0;border-radius:999px}
+  & .stick{background:var(--glass);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-top:1px solid var(--line)}
+  /* 浮起 */
+  & .lift.on{box-shadow:var(--sh2)!important;border-color:transparent}& .hello.lift.on{box-shadow:none!important}
+  & main .tabs button:hover,& main button.pri:hover,& main .btn:hover{box-shadow:none;transform:none}
+  & main .ans:not(:disabled):hover{transform:none;box-shadow:inset 0 0 0 1.5px var(--line)}
+  & main button:active,& main .btn:active{transform:scale(.97)}
+  & :focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 55%,transparent);outline-offset:2px}
+}
+@media(max-width:760px){html[data-mode][data-theme]{
+  & main{padding:22px 18px 90px}& h2{margin:38px 0 12px;font-size:21px}
+  & header{padding:5px 12px;gap:6px}
+  & #links{background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border:0;box-shadow:0 -.5px 0 var(--line);gap:0}
+  & #links a{font-size:11px;padding:5px 2px;background:none;opacity:.62}& #links [aria-current]{opacity:1}
+  & #mode button{padding:3px 11px;font-size:14px;min-height:30px}
+  & #sbtn{background:none}
+  & .qcard{padding:20px 18px 22px;border-radius:18px}& .stem{font-size:19px}
+  & .todo>div{padding:20px;grid-template-columns:1fr}& .start{padding:20px}
+  & .nums div:nth-child(odd){border-left:0}& .nums div{padding:12px 14px}& .nums div:nth-child(n+3){border-top:1px solid var(--line)}
+  & main .tabs:has(>[aria-current]){flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding:2px 18px}& main .tabs button,& main .tabs .btn{flex:none;padding:8px 17px}& main .tabs.terms{gap:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding:2px 12px}
+  & .rows .stick{gap:4px 12px}& .rows{padding:0 18px}& .flash{padding:32px 22px;font-size:20px}
+  & .seg3 button{padding:4px 18px}
+}}
+@media(max-width:380px){html[data-mode][data-theme]{& .tool button,& .tool #acc{min-width:33px}& #mode button{padding:3px 8px}& .brand{font-size:17px}}}

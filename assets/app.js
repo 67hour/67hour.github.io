@@ -315,7 +315,7 @@ function activity(){
 /* 科目頁的數字與捷徑 */
 function stats(cs,qs){const x=score(qs),m=cs.filter(c=>!c.nat);return el("dl",{class:"nums"},[[qs.length,"題目"],[m.filter(c=>c.ready).length+" / "+m.length,"章節"],[x.done,"已做"],[x.first==null?"—":x.first+"%","首答正確率"]].map(([n,t])=>el("div",{},el("dt",{},t),el("dd",{},""+n))))}
 async function shortcuts(s,qs){
-  let next=null;for(const c of chapters(s))if(c.ready&&!c.nat&&c.notes!==false){const k=s.id+"/"+c.id,m=stepsOf(await chapter(s.id,c.id)).find(([id])=>!S.step[k]?.[id]);if(m){next={c,k,m};break}}
+  let next=null;for(const c of inPart(s,chapters(s)))if(c.ready&&!c.nat&&c.notes!==false){const k=s.id+"/"+c.id,m=stepsOf(await chapter(s.id,c.id)).find(([id])=>!S.step[k]?.[id]);if(m){next={c,k,m};break}}
   const top=topics(qs)[0],fav=qs.filter(q=>S.fav[q.key]).length,card=(cls,h,t,d,go)=>el("a",{class:"sc "+cls,href:h},el("small",{},t),el("b",{},d),el("span",{},go));
   return el("div",{class:"scs"},next?card("main","#/"+next.k+next.m[2],"接著讀",next.c.title,"下一步："+next.m[1]):null,
     qs.length?card("","#/mix/"+s.id,"暖身",`隨機 ${Math.min(20,qs.length)} 題`,"考古優先，各主題輪流"):null,
@@ -359,7 +359,7 @@ const mocksOf=sid=>packs.flatMap(p=>p.mocks||[]).concat(IX.mocks||[]).filter(m=>
 const inSec=(sid,x)=>q=>(!x.chapters||x.chapters.some(c=>c==="nat"?isNat(q):q.key.startsWith(sid+"/"+c+"/")))&&(!x.tags||x.tags.some(t=>(q.tags||[]).includes(t)));
 async function starter(){
   const ready=IX.subjects.filter(s=>chapters(s).some(c=>c.ready)),qn={};for(const s of ready)qn[s.id]=(await questions(s)).length;
-  const can=ready.filter(s=>qn[s.id]);if(!can.length)return el("p",{},"還沒有題目可以衝刺。",el("a",{href:"#/data"},"匯入教材包"));
+  const T=S.term||IX.now,rk=s=>(S.exam[s.id]>Date.now()?0:s.term===T?1:2),can=ready.filter(s=>qn[s.id]).sort((a,b)=>rk(a)-rk(b));if(!can.length)return el("p",{},"還沒有題目可以衝刺。",el("a",{href:"#/data"},"匯入教材包"));
   let mins=60;const c=S.cram;
   const pick=el("select",{id:"cs",onchange:fill},can.map(s=>el("option",{value:s.id},`${s.title}（${qn[s.id]} 題）`)));
   const ex=el("input",{type:"datetime-local",id:"ce"}),pad=n=>String(n).padStart(2,"0");
