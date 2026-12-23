@@ -107,8 +107,27 @@ const runs=()=>{S.runs||=[];if(S.run){const R=S.run;delete S.run;S.runs.push({ba
 const lastRun=()=>runs().filter(x=>!x.done&&x.first.n).sort((a,b)=>b.t-a.t)[0];
 const keyOf=x=>x.q?x.q.key:x.card.key,runUnit=R=>R.q.concat(R.cur||[]).some(x=>x.k.includes("/#"))?"張":"題";
 const runName=l=>{const s=[...new Set(l.map(x=>keyOf(x).split("/")[0]))],c=[...new Set(l.map(x=>keyOf(x).split("/").slice(0,2).join("/")))];return s.length>1?s.length+" 科綜合":subject(s[0]).title+"："+(c.length>1?c.length+" 章綜合":subject(s[0]).chapters.find(y=>y.id===c[0].split("/")[1])?.title||"練習")};
+/* 開始做題時記下正在看哪一段：按鈕旁邊的段落（沒有就用畫面最上面的），和它離頂端多遠。回來時對準同一段，圖片晚載入也不會跑掉 */
+let HERE=null,SPOT=null,TAP=null;addEventListener("click",e=>TAP=e.target,true);const PARA="h2,h3,p,li,figure,tr,summary",flat=h=>h.replace(/\/s\d+$/,"");
+const paras=()=>[...main.querySelectorAll(PARA)].filter(e=>!e.closest("aside,nav,.secbar,.retbar,.chmeta"));
+/* 做完題目後，課文裡的題目會多出 ✓ 這類記號，比對時不看 */
+const plainT=e=>e.textContent.replace(/[✓✔✗✕×○●\s]/g,"").slice(0,60),folds=()=>[...main.querySelectorAll("details")].filter(e=>!e.closest("aside"));
+function reading(){
+  if(!HERE||/^#\/(run|go|power)?(\/|$)/.test(HERE))return null;const top=($("header")?.getBoundingClientRect().bottom||0)+4,l=paras(),ty=TAP&&main.contains(TAP)?TAP.getBoundingClientRect().top:0;let i=l.findIndex(e=>{const b=e.getBoundingClientRect();return b.height&&b.bottom>top});if(ty>top)l.forEach((e,j)=>{const b=e.getBoundingClientRect();if(b.height&&b.top<=ty)i=j});
+  return{h:HERE,y:Math.round(scrollY),i,t:i<0?"":plainT(l[i]),o:i<0?0:Math.round(l[i].getBoundingClientRect().top),d:folds().flatMap((e,j)=>e.open?[j]:[])};
+}
+function land(p){
+  /* 只展開他原本就展開的，收著的題目不能打開 */
+  const F=folds();(p.d||[]).forEach(j=>{if(F[j])F[j].open=true});
+  const l=paras(),e=p.t?l[p.i]&&plainT(l[p.i])===p.t?l[p.i]:l.find(x=>plainT(x)===p.t):null;if(!e){scrollTo(0,p.y);return}
+  let off=false;const stop=()=>off=true,put=()=>{if(!off&&e.isConnected){const d=Math.round(e.getBoundingClientRect().top-p.o);if(d)scrollBy({top:d,behavior:"instant"})}},ev=["wheel","touchstart","pointerdown","keydown"];
+  put();ev.forEach(x=>addEventListener(x,stop,{once:true,passive:true}));[60,160,400,900,1800].forEach(t=>setTimeout(put,t));setTimeout(()=>ev.forEach(x=>removeEventListener(x,stop)),1900);
+}
+/* 這組題目是從哪一頁開始的，而且要回的就是那一頁，才對準原本的位置 */
+const origin=R=>R.at&&R.back&&flat(R.at.h)===flat(R.back[0])?R.at:null;
+const backA=(R,cls,name)=>{const p=origin(R);return el("a",{class:cls,href:p?p.h:R.back?.[0]||"#/",onclick:()=>{SPOT=p}},name||(p&&/^回(這一節|教材)$/.test(R.back[1])?"回到剛才讀的地方":R.back?.[1]||"回首頁"))};
 function newRun(items,o){
-  const R={id:Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36),title:o.title||runName(items),back:o.back||["#/","首頁"],note:o.note||"",after:o.after||null,total:items.length,cleared:0,hit:0,miss:0,first:{ok:0,n:0},ms:0,t:Date.now(),bad:[],cur:null,q:items.map(x=>({k:keyOf(x),need:1,flip:x.flip}))};
+  const R={id:Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36),title:o.title||runName(items),back:o.back||["#/","首頁"],note:o.note||"",after:o.after||null,at:reading(),total:items.length,cleared:0,hit:0,miss:0,first:{ok:0,n:0},ms:0,t:Date.now(),bad:[],cur:null,q:items.map(x=>({k:keyOf(x),need:1,flip:x.flip}))};
   S.runs=[...runs().filter(x=>!x.done).sort((a,b)=>b.t-a.t).slice(0,7),R];save();return R.id;
 }
 /* 按鈕用 goRun（會多一筆瀏覽紀錄）；整頁就是一組題目時用 openRun（把網址換成題組的） */
@@ -466,8 +485,8 @@ async function runEnd(R){
   return [el("section",{class:"runend"},el("p",{class:"endn"},el("b",{},`${R.first.ok} / ${n}`),` ${u}第一次就答對`),
     bad.length?el("p",{},`錯過的 ${bad.length} 題後來都補對兩次，所以現在會 ${n} / ${n}。第一次的成績不會改，那才接近考場。`+(l.length>1?"這幾節還要再看：":"")):el("p",{},R.bad.length?"忘記的卡片後來都記得了，過幾天會再出現確認。":"這組沒有錯。過幾天會再出幾題，確認你還記得。"),
     l.length>1?el("ul",{class:"wrongs"},l.map(x=>el("li",{},el("div",{},el("b",{},x.t),el("small",{},`錯過 ${x.n} 題`)),x.k?el("a",{class:"lnk",href:"#/"+x.k},"讀這節"):null))):null,
-    el("div",{class:"cta"},first?el("a",{class:"btn pri",href:"#/"+first.k},"回去讀「"+first.t+"」"):el("a",{class:"btn pri",href:nx?nx[0]:R.back?.[0]||"#/"},nx?nx[1]:R.back?.[1]||"回首頁"),
-      first&&R.back?.[0]!=="#/"+first.k?el("a",{class:"lnk",href:R.back?.[0]||"#/"},R.back?.[1]||"回首頁"):null)),window.Cell?.score(R.first.ok/Math.max(1,n))||""];
+    el("div",{class:"cta"},origin(R)&&/^回(這一節|教材)$/.test(R.back[1])?[backA(R,"btn pri"),first?el("a",{class:"lnk",href:"#/"+first.k},"從頭重讀「"+first.t+"」"):null]
+      :[first?el("a",{class:"btn pri",href:"#/"+first.k},"回去讀「"+first.t+"」"):nx?el("a",{class:"btn pri",href:nx[0]},nx[1]):backA(R,"btn pri"),first&&R.back?.[0]!=="#/"+first.k?backA(R,"lnk"):null])),window.Cell?.score(R.first.ok/Math.max(1,n))||""];
 }
 /* 錯題本：最近一次答錯的題目，答對就自動離開 */
 const wrongs=sid=>Object.keys(S.q).filter(k=>S.q[k].l===0&&(!sid||k.startsWith(sid+"/")));
@@ -766,7 +785,7 @@ const V={
   async run(id){
     const R=runs().find(x=>x.id===id);if(!R)return [el("h1",{},"這組題目已經收掉了"),el("p",{},"做過的紀錄都還在，錯題在錯題本裡。"),el("p",{},el("a",{class:"btn pri",href:"#/practice"},"去練習"))];
     const get1=async x=>{const [a,b]=x.k.split("/");if(!subject(a))return null;const d=await chapter(a,b).catch(()=>null);if(!d)return null;const more={need:x.need,...(x.seen==null?{}:{seen:x.seen}),flip:x.flip};if(x.k.includes("/#")){const card=d.cards.find(c=>c.key===x.k);return card?{card,...more}:null}const q=d.all.find(q=>q.key===x.k);return q&&usable(q)?{q,...more}:null};
-    const head=[el("p",{class:"mut"},el("a",{href:R.back?.[0]||"#/"},R.back?.[1]||"首頁")),el("h1",{class:"runh"},R.title),R.note?el("p",{class:"mut"},R.note):null].filter(Boolean);
+    const head=[el("p",{class:"mut"},backA(R)),el("h1",{class:"runh"},R.title),R.note?el("p",{class:"mut"},R.note):null].filter(Boolean);
     if(R.done)return [...head,...await runEnd(R)];R.open=(R.open||0)+1;
     const l=(await Promise.all(R.q.map(get1))).filter(Boolean);let cur=null;if(R.cur){cur=await get1(R.cur);if(cur?.q){cur.pick=R.cur.pick;const i=l.findIndex(x=>keyOf(x)===R.cur.k);if(i>=0){cur=l[i];cur.pick=R.cur.pick}if(GOTO==null)GOTO=R.cur.y}else cur=null}
     if(!l.length&&!cur)return [...head,el("p",{},"這組題目已經不在題庫裡了。")];
@@ -1005,7 +1024,7 @@ history.scrollRestoration="manual";let POS={},HI=0,BACKY=null;try{POS=JSON.parse
 const stamp=()=>{const i=history.state?.i;if(i!=null){HI=i;return POS[i]??0}HI=Math.max(0,...Object.keys(POS).map(Number),HI)+1;POS[HI]=0;history.replaceState({...history.state,i:HI},"");return null};
 let HOLD=false;addEventListener("scroll",()=>{if(!HOLD)POS[HI]=Math.round(scrollY)},{passive:true});
 addEventListener("pagehide",()=>{LEAVE?.();try{sessionStorage.setItem("pos",JSON.stringify(POS))}catch{}});
-async function visit(){LEAVE?.();LEAVE=null;GOTO=null;HOLD=true;BACKY=stamp();await route();const y=GOTO??BACKY??0;scrollTo(0,y);requestAnimationFrame(()=>{scrollTo(0,y);HOLD=false;POS[HI]=Math.round(scrollY)});GOTO=null}
+async function visit(){const p=SPOT?.h===location.hash?SPOT:null;SPOT=null;LEAVE?.();LEAVE=null;GOTO=null;HOLD=true;BACKY=stamp();if(p)BACKY=p.y;await route();HERE=location.hash;const y=GOTO??BACKY??0;scrollTo(0,y);if(p)land(p);requestAnimationFrame(()=>{p?land(p):scrollTo(0,y);HOLD=false;POS[HI]=Math.round(scrollY)});GOTO=null}
 addEventListener("hashchange",()=>{visit().then(()=>{main.focus({preventScroll:true});Find.land()})});
 /* 板塊跟著游標傾斜，越寬的板塊角度越小 */
 {const Q=".tiles a,.sc,.hello,.todo>div,.flash,form.start";let cur=null;const off=()=>{if(cur){cur.classList.remove("on");cur=null}};
