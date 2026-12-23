@@ -796,5 +796,65 @@
   "explain": "內囊後肢 → 大腦腳 → **延腦錐體**，在這裡交叉。",
   "tags": [],
   "zh": "皮質脊髓徑穿過哪裡？"
+ },
+ {
+  "id": "d-neu-motor-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "帕金森病人用 levodopa 而不是直接給 dopamine，因為？",
+  "options": [
+   "dopamine 太貴",
+   "dopamine 過不了血腦障壁",
+   "dopamine 會被胃酸破壞",
+   "levodopa 不會有副作用"
+  ],
+  "answer": 1,
+  "explain": "**L-dopa 有運輸蛋白**帶它進去，再變成 dopamine。加 carbidopa 是不讓它在外面就先變掉，避免噁心。",
+  "tags": []
+ },
+ {
+  "id": "d-neu-motor-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "病人手一伸去拿杯子就抖得更厲害，靜止不抖，病灶在？",
+  "options": [
+   "視丘下核",
+   "小腦半球",
+   "運動皮質",
+   "黑質"
+  ],
+  "answer": 1,
+  "explain": "**意向性震顫**是小腦。帕金森是靜止時抖、動了反而好。",
+  "tags": []
+ },
+ {
+  "id": "d-neu-motor-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "突然一側手腳大幅度甩動，壞在對側的？",
+  "options": [
+   "尾狀核",
+   "黑質",
+   "視丘下核",
+   "小腦"
+  ],
+  "answer": 2,
+  "explain": "**Hemiballismus**。視丘下核踩住煞車，壞了動作就停不住。尾狀核壞是舞蹈症。",
+  "tags": []
+ },
+ {
+  "id": "d-neu-motor-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "肌肉萎縮、抽動，同時反射又很強，最要想到？",
+  "options": [
+   "多發性硬化",
+   "ALS",
+   "重症肌無力",
+   "周邊神經病變"
+  ],
+  "answer": 1,
+  "explain": "**上下運動神經元一起壞**，只有 ALS 這樣，而且感覺正常。",
+  "tags": []
  }
 ]
