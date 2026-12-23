@@ -1,0 +1,1284 @@
+[
+ {
+  "id": "dg-3-1",
+  "source": "考古（生理一）",
+  "num": 1,
+  "stem": "The major factor that protects the duodenal mucosa from damage by gastric acid is .",
+  "options": [
+   "The endogenous mucosal barrier of the duodenum",
+   "Duodenal bicarbonate secretion",
+   "Bicarbonate in bile",
+   "Pancreatic bicarbonate secretion",
+   "Hepatic bicarbonate secretion"
+  ],
+  "answer": 3,
+  "explain": "**胰臟分泌的 HCO₃⁻**。量最大，由 secretin 叫出來。Brunner 腺和膽汁是幫手。",
+  "tags": [],
+  "zh": "保護十二指腸不被胃酸傷害，最主要靠什麼？"
+ },
+ {
+  "id": "dg-3-2",
+  "source": "考古（生理一）",
+  "num": 2,
+  "stem": "The origin of electrical slow wave activity in gastrointestinal tract smooth muscle is .",
+  "options": [
+   "The myenteric plexus",
+   "The smooth muscle of the circular muscle layer",
+   "The smooth muscle of the longitudinal muscle layer",
+   "The smooth muscle of the muscularis mucosa",
+   "The interstitial cells of Cajal"
+  ],
+  "answer": 4,
+  "explain": "**Cajal 間質細胞（ICC）**，消化道的節律器。",
+  "tags": [],
+  "zh": "消化道平滑肌的慢波從哪裡來？",
+  "rep": [
+   "生理二",
+   "106 年"
+  ]
+ },
+ {
+  "id": "dg-3-3",
+  "source": "考古（生理一）",
+  "num": 3,
+  "stem": "Which one of the following statements about the process of vitamin B12 absorption is correct?",
+  "options": [
+   "In humans, intrinsic factor is secreted from chief cells of the gastric gland",
+   "Absorption may be reduced in patient with gastrectomy.",
+   "Absorption occurs via passive diffusion into the enterocyte.",
+   "Mal-absorption may cause microcytic anemia",
+   "In adult, vitamin B12 absorption occurs along the length of the small intestine."
+  ],
+  "answer": 1,
+  "explain": "**切胃會減少吸收**，因為壁細胞沒了，沒有內在因子。它在迴腸末端靠受體吸收，缺了是大球性貧血。",
+  "tags": [],
+  "zh": "關於維生素 B12 吸收，哪個正確？",
+  "rep": [
+   "生理三"
+  ]
+ },
+ {
+  "id": "dg-3-5",
+  "source": "考古（生理一）",
+  "num": 5,
+  "stem": "Which gastrointestinal motor activity is most affected by vagotomy?",
+  "options": [
+   "Distention-induced intestinal segmentation",
+   "Esophageal peristalsis",
+   "Orad region of (proximal) stomach accommodation",
+   "Caudal (distal) stomach peristalsis",
+   "Migrating motility complex"
+  ],
+  "answer": 2,
+  "explain": "**近端胃的容受性放鬆**。它靠迷走迷走反射，其他運動 ENS 自己做得來。",
+  "tags": [],
+  "zh": "迷走神經切斷後，哪個動作受影響最大？"
+ },
+ {
+  "id": "dg-3-7",
+  "source": "考古（生理一）",
+  "num": 7,
+  "stem": "Atrophy of the pancreatic acinar cells occur in response to .",
+  "options": [
+   "Increased gastrin secretion",
+   "Decreased sympathetic stimulation",
+   "Decreased cholecystokinin secretion",
+   "Increased secretin secretion",
+   "Decreased parasympathetic stimulation"
+  ],
+  "answer": 2,
+  "explain": "**CCK 減少**。CCK 不只叫它分泌，也是它的生長因子。",
+  "tags": [],
+  "zh": "什麼情況會讓胰臟腺泡萎縮？"
+ },
+ {
+  "id": "dg-3-8",
+  "source": "考古（生理一）",
+  "num": 8,
+  "stem": "Which of the following regarding the secretion of HCl in the stomach is incorrect?",
+  "options": [
+   "In apical membrane, H +−K+ − ATPase antiport is the primary active transport.",
+   "In apical membrane, Cl− transportation is facilitative diffusion.",
+   "In basement membrane, HCO3–− Cl–− ATPase antiport is the primary active transport.",
+   "Hydrogen ions in parietal cells pump into lumen, resulting from hydrolysis of water."
+  ],
+  "answer": 2,
+  "explain": "基底側的 **Cl⁻/HCO₃⁻ 交換不直接用 ATP**，靠濃度差。真正吃 ATP 的是頂側的 H⁺/K⁺-ATPase。",
+  "tags": [],
+  "zh": "關於胃酸分泌，哪個錯誤？"
+ },
+ {
+  "id": "dg-3-9",
+  "source": "考古（生理一）",
+  "num": 9,
+  "stem": "The majority of hydrolysis of disaccharides occur by the actions of enzyme is found .",
+  "options": [
+   "In the pancreatic juice",
+   "In the brush border of the small intestine",
+   "In saliva",
+   "In the gastric mucosa",
+   "In the lumen of the small intestine"
+  ],
+  "answer": 1,
+  "explain": "**小腸刷狀緣**。乳糖酶、蔗糖酶、麥芽糖酶都嵌在那裡。",
+  "tags": [],
+  "zh": "雙醣主要在哪裡被水解？"
+ },
+ {
+  "id": "dg-3-10",
+  "source": "考古（生理一）",
+  "num": 10,
+  "stem": "Which one of the following is the putative inhibitory neurotransmitter responsible for relaxation of gastrointestinal smooth muscle?",
+  "options": [
+   "Acetylcholine",
+   "Substance P",
+   "Somatostatin",
+   "Vasoactive intestinal peptide (VIP)",
+   "Dopamine"
+  ],
+  "answer": 3,
+  "explain": "**VIP**（還有 NO）。收縮的是 ACh 和 substance P。",
+  "tags": [],
+  "zh": "讓消化道平滑肌放鬆的抑制性神經傳導物是？",
+  "rep": [
+   "生理三"
+  ]
+ },
+ {
+  "id": "dg-3-11",
+  "source": "考古（生理一）",
+  "num": 11,
+  "stem": "Regarding iron absorption, which of the statements below is incorrect? （有點不確定答案跟選項的實際句子）",
+  "options": [
+   "Vitamin C helps in iron absorption.",
+   "Iron absorption is conducted through transport by certain transporters.",
+   "Iron mainly stored and transfer in the plasma in the form of ferric (Fe3+).",
+   "Iron mainly absorbed in the form of ferric (Fe3+)."
+  ],
+  "answer": 3,
+  "explain": "鐵以 **Fe²⁺ 或血基質**吸收，不是 Fe³⁺。維生素 C 和胃酸幫它還原。",
+  "tags": []
+ },
+ {
+  "id": "dg-3-12",
+  "source": "考古（生理一）",
+  "num": 12,
+  "stem": "Cholera toxin causes diarrhea by activating .（有點忘記詳細選項）",
+  "options": [
+   "electrogenic Na+ absorption from the colon",
+   "cAMP-activated intestinal Cl–secretion",
+   "Na+ − glucose coupled absorption from the small intestine",
+   "Na+/ H+ exchange in the small intestine"
+  ],
+  "answer": 1,
+  "explain": "**cAMP 打開 Cl⁻ 通道**。Cl⁻ 出去，Na⁺ 和水跟著出去。",
+  "tags": []
+ },
+ {
+  "id": "dg-3-13",
+  "source": "考古（生理一）",
+  "num": 13,
+  "stem": "Dietary fat, after being processed, is extruded from the mucosal cells of the gastrointestinal tract into the lymphatic ducts in the form of .",
+  "options": [
+   "Monoglycerides",
+   "diglycerides",
+   "triglycerides",
+   "chylomicrons",
+   "free fatty acids"
+  ],
+  "answer": 3,
+  "explain": "**乳糜微粒（chylomicron）**。太大進不了微血管，只能走乳糜管。",
+  "tags": [],
+  "zh": "脂肪處理完後，以什麼形式從小腸細胞進淋巴？",
+  "rep": [
+   "生理四"
+  ]
+ },
+ {
+  "id": "dg-3-14",
+  "source": "考古（生理一）",
+  "num": 14,
+  "stem": "Removal of the terminal ileum will result in .",
+  "options": [
+   "a decrease in absorption of amino acids",
+   "an increase in the absorption of iron",
+   "an increase in the concentration of bile acid in the enterohepatic circulation",
+   "a decrease in the fat content of the feces",
+   "an increase in the water content of the feces"
+  ],
+  "answer": 4,
+  "explain": "**糞便水分增加**。膽鹽收不回來，掉到大腸刺激分泌；脂肪也吸收不好。",
+  "tags": [],
+  "zh": "切掉末端迴腸會怎樣？",
+  "rep": [
+   "生理四"
+  ]
+ },
+ {
+  "id": "dg-3-15",
+  "source": "考古（生理一）",
+  "num": 15,
+  "stem": "Which one of the following statements about the colon is correct?",
+  "options": [
+   "Net absorption of Na+ occurs in the colon.",
+   "選項遺失",
+   "Net absorption of HCO3–occurs in the colon.",
+   "Net absorption of K+ occurs in the colon."
+  ],
+  "answer": 0,
+  "explain": "**淨吸收 Na⁺**，淨分泌 K⁺ 和 HCO₃⁻。所以腹瀉會低血鉀、代謝性酸中毒。",
+  "tags": [],
+  "zh": "關於大腸，哪個正確？"
+ },
+ {
+  "id": "dg-4-1",
+  "source": "考古（生理二）",
+  "num": 1,
+  "stem": "下列關於鐵的吸收之敘述，何者正確？ Regarding iron absorption, which of the statements below is correct?",
+  "options": [
+   "食物中的鐵離子可百分之百的被吸收。 100% of iron ions from food can be absorbed",
+   "以載體運輸的方式被吸收。 Iron absorption is conducted through transport by certain transporters.",
+   "主要以 Fe3+的形式吸收 Iron mainly absorbed in the form of Fe3+.",
+   "酸性環境抑制鐵的吸收。（維生素C可以把三價鐵變成二價鐵）"
+  ],
+  "answer": 1,
+  "explain": "鐵靠**運輸蛋白**進細胞（DMT1、血基質載體）。只吸收約一成；以 Fe²⁺ 為主；酸性幫助吸收。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-2",
+  "source": "考古（生理二）",
+  "num": 2,
+  "stem": "下列何者完全經過促進性擴散吸收？ Which of the sugars below is entirely absorbed through facilitated diffusion?",
+  "options": [
+   "果糖（Fructose）",
+   "半乳糖（Galactose）",
+   "葡萄糖（Glucose）",
+   "乳糖（Lactose）"
+  ],
+  "answer": 0,
+  "explain": "**果糖**走 GLUT5，全程促進性擴散。葡萄糖和半乳糖在頂側要靠 SGLT1。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-3",
+  "source": "考古（生理二）",
+  "num": 3,
+  "stem": "As compared to long-chain fatty acids, medium-chain fatty acids .",
+  "options": [
+   "are also packaged as chylomicrons",
+   "can be used as a source of calories in patients with malabsorption disease",
+   "are more abundant in the diet",
+   "are less water-soluble",
+   "are also returned to the circulation via the lymph"
+  ],
+  "answer": 1,
+  "explain": "**可以給吸收不良的病人當熱量**。它比較水溶，不用膽鹽、不用乳糜微粒，直接進門靜脈。",
+  "tags": [],
+  "zh": "和長鏈脂肪酸相比，中鏈脂肪酸？"
+ },
+ {
+  "id": "dg-4-4",
+  "source": "考古（生理二）",
+  "num": 4,
+  "stem": "Short-chain fatty acid absorption occurs almost exclusively from the .",
+  "options": [
+   "Stomach",
+   "Duodenum",
+   "Jejunum",
+   "Ileum",
+   "Colon"
+  ],
+  "answer": 4,
+  "explain": "**大腸**。細菌發酵纖維做出來的，丁酸還是大腸細胞的主食。",
+  "tags": [],
+  "zh": "短鏈脂肪酸幾乎只在哪裡吸收？",
+  "rep": [
+   "生理四"
+  ]
+ },
+ {
+  "id": "dg-4-5",
+  "source": "考古（生理二）",
+  "num": 5,
+  "stem": "有關消化液的敘述，下列何者錯誤？ Regarding the digestive juice, which of the statements below is incorrect?",
+  "options": [
+   "肝分泌膽汁由總膽管進入膽囊儲存。 Bile secreted by the liver enters the gallbladder through the common bile duct for storage.",
+   "胰液可經由歐迪氏括約肌進入小腸。 Pancreatic juice can enter the small intestine by passing through the sphincter of Oddi.",
+   "胰液每天分泌約 1500 ml。 Daily secretion of pancreatic juice is around 1500 ml.",
+   "膽汁主要功用是協助消化脂肪。 The main function of bile is to aid in the digestion of lipids."
+  ],
+  "answer": 0,
+  "explain": "肝的膽汁經**總肝管、膽囊管**進膽囊。總膽管是出膽囊之後的路。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-7",
+  "source": "考古（生理二）",
+  "num": 7,
+  "stem": "下列何者最可能與胃的淋巴瘤有關？ Which of the pathogens below has the highest possibility of being involved in causing gastric lymphoma?",
+  "options": [
+   "EB 病毒（Epstein-Barr Virus）",
+   "人類 T 細胞白血病病毒（Human T-Cell Leukemia Virus）",
+   "B 型肝炎病毒（Hepatitis B Virus）",
+   "幽門螺旋桿菌（Helicobacter pylori）"
+  ],
+  "answer": 3,
+  "explain": "**幽門螺旋桿菌**。慢性刺激長出 MALT 淋巴瘤，早期只要除菌就可能消失。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-13",
+  "source": "考古（生理二）",
+  "num": 13,
+  "stem": "小腸上皮細胞外高濃度鈉離子可促進葡萄糖吸收的原因為何？",
+  "options": [
+   "葡萄糖運送蛋白 GLUT-2 為一種鈉離子通道",
+   "葡萄糖和鈉離子共用運送蛋白 SGLT-1",
+   "葡萄糖以鈉離子依賴性的促進性擴散（Facilitated diffusion）方式被吸收",
+   "葡萄糖須先與鈉離子結合成錯化合物才能被吸收"
+  ],
+  "answer": 1,
+  "explain": "**SGLT1 一次帶 2 個 Na⁺ 和 1 個葡萄糖**。口服電解液加糖就是這個道理。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-14",
+  "source": "考古（生理二）",
+  "num": 14,
+  "stem": "下列何者最易導致糞脂症（Steatorrhea）？",
+  "options": [
+   "胃分泌過多脂肪酶（Lipase）",
+   "十二指腸內 pH 值偏鹼",
+   "胰臟脂肪酶（Lipase）分泌不足",
+   "胃部分切除（Partial gastrectomy）手術後"
+  ],
+  "answer": 2,
+  "explain": "**胰脂肪酶不足**。脂肪不能水解就不能吸收，糞便油亮、浮水。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-15",
+  "source": "考古（生理二）",
+  "num": 15,
+  "stem": "一位 75 歲的陳先生患有嚴重關節炎而長期服用鎮痛劑，日前因排出黑便而入院檢查，結果發現 胃壁有 3 公分潰瘍及幽門螺旋桿菌（Helicobacter pylori）感染。陳先生胃潰瘍主因較可能是：",
+  "options": [
+   "胃黏膜障壁（Mucosa barrier）受破壞",
+   "胃排空（Gastric empty）太慢",
+   "鎮痛劑直接侵蝕胃壁",
+   "螺旋桿菌引起胃蛋白酶大量分泌"
+  ],
+  "answer": 0,
+  "explain": "**黏膜障壁破壞**。止痛藥擋掉前列腺素，加上幽門桿菌，防守變弱。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-16",
+  "source": "考古（生理二）",
+  "num": 16,
+  "stem": "承 15 題，若使用的鎮痛劑為前列腺素合成抑制劑類藥物。常有何種腸胃副作用？",
+  "options": [
+   "抑制胃黏液（Mucus）分泌",
+   "抑制胃蛋白酶（Pepsin）分泌",
+   "抑制胃酸（Gastric acid）分泌",
+   "抑制 H+/ K+ ATPase 活性"
+  ],
+  "answer": 0,
+  "explain": "**黏液分泌減少**。PGE₂ 平常增加黏液、HCO₃⁻ 和血流，還會壓低胃酸。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-17",
+  "source": "考古（生理二）",
+  "num": 17,
+  "stem": "承 15 題，下列何種情況最可能加劇陳先生的病情？",
+  "options": [
+   "服用抗生素",
+   "服用組織胺 H2 受器拮抗劑",
+   "服用 H+/ K+ ATPase 抑制劑",
+   "膽汁逆流至胃部"
+  ],
+  "answer": 3,
+  "explain": "**膽汁逆流**。膽鹽是清潔劑，會把黏膜的脂質洗掉。其他三個都是治療。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-18",
+  "source": "考古（生理二）",
+  "num": 18,
+  "stem": "下列哪一種葡萄糖轉運子（Glucose transporter, GLUT）是負責運送葡萄糖進入胰臟 β cell？",
+  "options": [
+   "GLUT-1",
+   "GLUT-2",
+   "GLUT-3",
+   "GLUT-4"
+  ],
+  "answer": 1,
+  "explain": "**GLUT2**，親和力低、容量大，所以血糖愈高進得愈多，剛好當血糖感測器。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-21",
+  "source": "考古（生理二）",
+  "num": 21,
+  "stem": "下列何者在進食後分泌受到抑制？",
+  "options": [
+   "膽囊收縮素 Cholecystokinin",
+   "胃泌素 Gastrin",
+   "運動素 Motilin",
+   "胰泌素 Secretin"
+  ],
+  "answer": 2,
+  "explain": "**Motilin**。它負責空腹時的大掃除（MMC），一吃東西就停。",
+  "tags": []
+ },
+ {
+  "id": "dg-4-22",
+  "source": "考古（生理二）",
+  "num": 22,
+  "stem": "各種消化平滑肌收縮模式中，那一個是大腸特有的平滑肌收縮？",
+  "options": [
+   "Peristaltic wave",
+   "Segmentation contraction",
+   "Tonic contraction",
+   "Mass action contraction"
+  ],
+  "answer": 3,
+  "explain": "**團塊運動（mass movement）**，一天 1–3 次，多在飯後。",
+  "tags": []
+ },
+ {
+  "id": "dg-5-1",
+  "source": "考古（生理三）",
+  "num": 1,
+  "stem": "Which one of the following statements is correct?",
+  "options": [
+   "Pepsin is inactivated at a pH of 3 and below",
+   "Enterooxyntin is a small intestinal hormone inhibitory to gastric acid secretion",
+   "Gastric acid secretion is greatest during the cephalic phase of digestion",
+   "Somatostatin increases antral G cell gastrin release",
+   "Maximal acid output may be increased in a patient with duodenal ulcer disease"
+  ],
+  "answer": 4,
+  "explain": "**十二指腸潰瘍的人最大胃酸量可能增加**。胃蛋白酶在 pH 3 以下最活躍；胃期分泌最多；somatostatin 抑制 G 細胞。",
+  "tags": [],
+  "zh": "哪個正確？"
+ },
+ {
+  "id": "dg-5-3",
+  "source": "考古（生理三）",
+  "num": 3,
+  "stem": "Bicarbonate absorption from the upper small intestine is closely coupled with",
+  "options": [
+   "Na+-glucose absorption",
+   "Neutral NaCl absorption",
+   "Na+／H+ exchange",
+   "Electrogenic Na+ absorption",
+   "Na+-vitamin B12 absorption"
+  ],
+  "answer": 2,
+  "explain": "**Na⁺/H⁺ 交換**。H⁺ 出去和 HCO₃⁻ 變成 CO₂，擴散進細胞再變回來，和近曲小管一模一樣。",
+  "tags": [],
+  "zh": "小腸上段的 HCO₃⁻ 吸收和什麼綁在一起？"
+ },
+ {
+  "id": "dg-5-4",
+  "source": "考古（生理三）",
+  "num": 4,
+  "stem": "Which one of the following statements about bile acids is correct?",
+  "options": [
+   "Conjugation with glycine enhances passive absorption of bile acids",
+   "Bile acids constitute approximately 80% of the total solutes in bile",
+   "Deoxycholic acid and lithocholic acid are examples of primary bile acids",
+   "Bile acid synthesis is catalyzed by the microsomal enzyme 7α-hydroxylase",
+   "Bile acids are essentially water-insoluble"
+  ],
+  "answer": 3,
+  "explain": "合成的關鍵酵素是**微粒體的 7α-hydroxylase**。Deoxycholic 和 lithocholic 是細菌做的次級膽酸。",
+  "tags": [],
+  "zh": "關於膽酸，哪個正確？"
+ },
+ {
+  "id": "dg-5-5",
+  "source": "考古（生理三）",
+  "num": 5,
+  "stem": "Withdrawal from chronic administration of an antisecretory compound is followed by rebound gastric acid hypersecretion. Which drug could account for the observed result?",
+  "options": [
+   "A H1 receptor antagonist",
+   "A proton pump inhibitor",
+   "A cholinergic receptor antagonist",
+   "An antacid",
+   "A CCK receptor antagonist"
+  ],
+  "answer": 1,
+  "explain": "**氫離子幫浦抑制劑**。胃長期不酸，gastrin 一直高，ECL 細胞增生；一停藥就爆量。",
+  "tags": [],
+  "zh": "長期吃哪種藥，停藥後胃酸會反彈？"
+ },
+ {
+  "id": "dg-5-6",
+  "source": "考古（生理三）",
+  "num": 6,
+  "stem": "The migrating motor complex in humans",
+  "options": [
+   "Occurs only in the small intestine",
+   "Requires an intact intrinsic nervous system for coordinated propagation",
+   "Is the result of food-mediated distension of the small intestine",
+   "Mixes intestinal contents with bile and the digestive enzymes",
+   "Is correlated with periodic increases in plasma gastrin levels"
+  ],
+  "answer": 1,
+  "explain": "**需要完整的腸神經系統**才能一路傳下去。它在空腹時出現，由 motilin 啟動。",
+  "tags": [],
+  "zh": "關於人類的 MMC，哪個正確？"
+ },
+ {
+  "id": "dg-5-7",
+  "source": "考古（生理三）",
+  "num": 7,
+  "stem": "The delivery of chyme into the proximal small intestine will",
+  "options": [
+   "Increase gastric acid secretion",
+   "Decrease pancreatic bicarbonate secretion",
+   "Increase gastric emptying of solids",
+   "Decrease circulating CCK levels",
+   "Increase small intestine segmentation"
+  ],
+  "answer": 4,
+  "explain": "**增加分節運動**。同時胃酸、胃排空下降，CCK 和 HCO₃⁻ 上升。",
+  "tags": [],
+  "zh": "食糜進入近端小腸會？"
+ },
+ {
+  "id": "dg-5-15",
+  "source": "考古（生理三）",
+  "num": 15,
+  "stem": "Which of following statement about glucose-dependent insulinotropic peptide (GIP) is incorrect?",
+  "options": [
+   "Similar to increasing glucose level in blood, it potentiates insulin release and increase anabolic activity.",
+   "Secrete from K cells in duodenum and jejunum.",
+   "Inhibit emptying of the stomach when large amount of amino acids are present.",
+   "It belongs to one member of enterogastrones.",
+   "None of these answers"
+  ],
+  "answer": 2,
+  "explain": "刺激 GIP 的是**葡萄糖和脂肪**。選項講的是大量胺基酸，所以錯。",
+  "tags": [],
+  "zh": "關於 GIP，哪個錯誤？"
+ },
+ {
+  "id": "dg-5-21",
+  "source": "考古（生理三）",
+  "num": 21,
+  "stem": "A person is found to have increased basal and maximal acid outputs, decreased serum calcium levels, and microcytic anemi Inflammation in which area of the gastrointestinal tract would explain these findings?",
+  "options": [
+   "Colon",
+   "Jejunum",
+   "Duodenum",
+   "Gallbladder",
+   "Stomach"
+  ],
+  "answer": 2,
+  "explain": "**十二指腸**。鈣和鐵主要在這裡吸收，抑制胃酸的 secretin、CCK、GIP 也從這裡來。",
+  "tags": [],
+  "zh": "病人胃酸高、血鈣低、小球性貧血，切掉了哪一段？"
+ },
+ {
+  "id": "dg-5-22",
+  "source": "考古（生理三）",
+  "num": 22,
+  "stem": "Which one of the following statements best describes water and electrolyte absorption in the Gastro- intestinal tract?",
+  "options": [
+   "Most water and electrolytes derive from the oral intake of fluids",
+   "The small and large intestines have similar absorptive capacities",
+   "Net secretion of potassium occurs from the ileum",
+   "Osmotic equilibration of chyme occurs in the duodenum",
+   "Cholera toxin inhibits sodium-coupled nutrient transport"
+  ],
+  "answer": 3,
+  "explain": "食糜在**十二指腸達到滲透平衡**。水大多來自自己的分泌液；小腸吸收力遠大於大腸。",
+  "tags": [],
+  "zh": "關於水和電解質吸收，哪個正確？"
+ },
+ {
+  "id": "dg-5-24",
+  "source": "考古（生理三）",
+  "num": 24,
+  "stem": "The metabolic effects of insulin include",
+  "options": [
+   "Decreased glucose utilization",
+   "Increased proteolysis",
+   "Increased ketogenesis",
+   "Decreased lipolysis",
+   "Increased gluconeogenesis"
+  ],
+  "answer": 3,
+  "explain": "**減少脂肪分解**。胰島素是存東西的荷爾蒙：促進用糖，抑制蛋白質分解、生酮、糖質新生。",
+  "tags": [],
+  "zh": "胰島素的代謝作用包括？"
+ },
+ {
+  "id": "dg-5-25",
+  "source": "考古（生理三）",
+  "num": 25,
+  "stem": "In contrast to secretory diarrhea, osmotic diarrhea",
+  "options": [
+   "Is characterized by an increase in stool osmolarity",
+   "Is the result of increased crypt cell secretion",
+   "Is the result of decreased electroneutral sodium absorption",
+   "Is caused by bacterial toxins",
+   "Occurs only in the colon"
+  ],
+  "answer": 0,
+  "explain": "**糞便裡有吸收不了的溶質，滲透壓差變大**。禁食就會停；分泌性腹瀉禁食也不停。",
+  "tags": [],
+  "zh": "和分泌性腹瀉比，滲透性腹瀉的特徵是？"
+ },
+ {
+  "id": "dg-6-2",
+  "source": "考古（生理四）",
+  "num": 2,
+  "stem": "The macrolide antibiotic erythromycin is associated with gastrointestinal disturbances related to increased motility. The antibiotic works by binding to receptors on nerves and smooth muscle that recognize the gastrointestinal hormone is:",
+  "options": [
+   "Gastrin",
+   "Motilin",
+   "Secretin",
+   "Cholecystokinin",
+   "Enteroglucagon"
+  ],
+  "answer": 1,
+  "explain": "**Motilin 受體**。所以它也能拿來治胃輕癱。",
+  "tags": [],
+  "zh": "紅黴素引起腸胃不適，是因為刺激了哪個受體？"
+ },
+ {
+  "id": "dg-6-3",
+  "source": "考古（生理四）",
+  "num": 3,
+  "stem": "The transport protein responsible for entry of glucose into the intestinal enterocyte is called:",
+  "options": [
+   "GLUT-2",
+   "GLUT-5",
+   "SGLT-1",
+   "SGLT-2",
+   "SGLT-5"
+  ],
+  "answer": 2,
+  "explain": "**SGLT1**。出去才是 GLUT2。",
+  "tags": [],
+  "zh": "葡萄糖進小腸細胞用哪個運輸蛋白？"
+ },
+ {
+  "id": "dg-6-5",
+  "source": "考古（生理四）",
+  "num": 5,
+  "stem": "Which one of the following statements about medium-chain fatty acids is correct?",
+  "options": [
+   "They are more water-soluble than long-chain fatty acids",
+   "Within the enterocyte, they are used for triglyceride resynthesis",
+   "They are packaged into chylomicrons",
+   "They are transported in the lymph",
+   "They require emulsification prior to enterocyte uptake"
+  ],
+  "answer": 0,
+  "explain": "**比長鏈更水溶**，所以直接進門靜脈。",
+  "tags": [],
+  "zh": "關於中鏈脂肪酸，哪個正確？"
+ },
+ {
+  "id": "dg-6-7",
+  "source": "考古（生理四）",
+  "num": 7,
+  "stem": "Cholera toxin causes diarrhea by inhibiting:",
+  "options": [
+   "Neutral NaCl absorption in the small intestine",
+   "Electrogenic Na absorption from the small intestine",
+   "Na-glucose coupled absorption from the small intestine",
+   "Na+／H+ exchange in the small intestine",
+   "Electrogenic Na absorption from the colon"
+  ],
+  "answer": 0,
+  "explain": "**中性的 NaCl 吸收**。cAMP 關掉 Na⁺/H⁺ 交換。Na⁺-葡萄糖共同運輸不受影響，所以口服補液有效。",
+  "tags": [],
+  "zh": "霍亂毒素抑制了哪一種吸收而加重腹瀉？"
+ },
+ {
+  "id": "dg-6-9",
+  "source": "考古（生理四）",
+  "num": 9,
+  "stem": "The principal paracrine secretion involved in the inhibitory feedback regulation of gastric acid secretion is:",
+  "options": [
+   "Gastrin",
+   "Somatostatin",
+   "Histamine",
+   "Enterogastrone",
+   "Acetylcholine"
+  ],
+  "answer": 1,
+  "explain": "**Somatostatin**，由 D 細胞分泌，胃一酸就出來踩煞車。",
+  "tags": [],
+  "zh": "抑制胃酸的主要旁泌物質是？"
+ },
+ {
+  "id": "dg-6-10",
+  "source": "考古（生理四）",
+  "num": 10,
+  "stem": "Vitamin B12 is absorbed primarily in the:",
+  "options": [
+   "Stomach",
+   "Duodenum",
+   "Jejunum",
+   "Ileum",
+   "Colon"
+  ],
+  "answer": 3,
+  "explain": "**迴腸末端**。",
+  "tags": [],
+  "zh": "B12 主要在哪裡吸收？"
+ },
+ {
+  "id": "dg-6-12",
+  "source": "考古（生理四）",
+  "num": 12,
+  "stem": "Removal of proximal segments of the small intestine results in a decrease in:",
+  "options": [
+   "Basal acid output",
+   "Maximal acid output",
+   "Gastric emptying of liquids",
+   "Gastric emptying of solids",
+   "Pancreatic enzyme secretion"
+  ],
+  "answer": 4,
+  "explain": "**胰臟酵素分泌**。I 細胞沒了，CCK 就少了。",
+  "tags": [],
+  "zh": "切掉近端小腸，什麼會減少？"
+ },
+ {
+  "id": "dg-6-13",
+  "source": "考古（生理四）",
+  "num": 13,
+  "stem": "Pharmacological blockade of histamine H2 receptors in the gastric mucosa:",
+  "options": [
+   "Inhibits both gastrin- and acetylcholine-mediated secretion of acid",
+   "Inhibits gastrin-induced but not meal-stimulated secretion of acid",
+   "Has no effect on either gastrin-induced or meal-stimulated secretion of acid",
+   "Prevents activation of adenylyl cyclase by gastrin",
+   "Causes an increase in potassium transport by gastric parietal (oxyntic) cells"
+  ],
+  "answer": 0,
+  "explain": "**gastrin 和 ACh 引起的胃酸也一起變少**。三條路互相加強，拿掉一條，另外兩條也變弱。",
+  "tags": [],
+  "zh": "擋住胃的 H2 受體會？"
+ },
+ {
+  "id": "dg-6-14",
+  "source": "考古（生理四）",
+  "num": 14,
+  "stem": "The major mechanism for absorption of sodium from the small intestine is:",
+  "options": [
+   "Na+／H+ exchange",
+   "Cotransport with potassium",
+   "Electrogenic transport",
+   "Neutral NaCl absorption",
+   "Solvent drag"
+  ],
+  "answer": 3,
+  "explain": "**中性 NaCl 吸收**：Na⁺/H⁺ 和 Cl⁻/HCO₃⁻ 兩個交換一起動。",
+  "tags": [],
+  "zh": "小腸吸收鈉的主要機制是？"
+ },
+ {
+  "id": "dg-6-16",
+  "source": "考古（生理四）",
+  "num": 16,
+  "stem": "Which one of the following processes applies to the proximal stomach?",
+  "options": [
+   "Accommodation",
+   "Peristalsis",
+   "Retropulsion",
+   "Segmentation",
+   "Trituration"
+  ],
+  "answer": 0,
+  "explain": "**容納（accommodation）**。磨碎、往回推都在遠端的胃竇。",
+  "tags": [],
+  "zh": "近端胃負責哪個動作？"
+ },
+ {
+  "id": "dg-6-17",
+  "source": "考古（生理四）",
+  "num": 17,
+  "stem": "Basal acid output is increased by:",
+  "options": [
+   "Acidification of the antrum",
+   "Vagotomy",
+   "Acidification of the duodenum",
+   "Administration of an H2 receptor antagonist",
+   "Alkalization of the antrum"
+  ],
+  "answer": 4,
+  "explain": "**胃竇變鹼**。沒有酸就沒有 somatostatin，G 細胞放開來分泌 gastrin。",
+  "tags": [],
+  "zh": "什麼會讓基礎胃酸分泌增加？"
+ },
+ {
+  "id": "dg-6-18",
+  "source": "考古（生理四）",
+  "num": 18,
+  "stem": "The rate of gastric emptying increases with an increase in:",
+  "options": [
+   "Intragastric volume",
+   "Intraduodenal volume",
+   "Fat content of duodenum",
+   "Osmolality of duodenum",
+   "Acidity of duodenum"
+  ],
+  "answer": 0,
+  "explain": "**胃裡的量**。十二指腸裡的脂肪、酸、高滲、體積都叫它慢一點。",
+  "tags": [],
+  "zh": "什麼增加會讓胃排空變快？"
+ },
+ {
+  "id": "dg-6-19",
+  "source": "考古（生理四）",
+  "num": 19,
+  "stem": "The hormone involved in the initiation of the migrating motor complex is:",
+  "options": [
+   "Gastrin",
+   "Motilin",
+   "Secretin",
+   "Cholecystokinin",
+   "Enterogastrone"
+  ],
+  "answer": 1,
+  "explain": "**Motilin**。",
+  "tags": [],
+  "zh": "啟動 MMC 的荷爾蒙是？"
+ },
+ {
+  "id": "dg-6-20",
+  "source": "考古（生理四）",
+  "num": 20,
+  "stem": "Hypokalemic(低血鉀)metabolic acidosis can occur with excess fluid loss from the",
+  "options": [
+   "Stomach",
+   "Ileum",
+   "Colon",
+   "Pancreas",
+   "Liver"
+  ],
+  "answer": 2,
+  "explain": "**大腸**：分泌 K⁺ 和 HCO₃⁻。吐掉胃液相反，是代謝性鹼中毒。",
+  "tags": [],
+  "zh": "哪裡大量流失液體會造成低血鉀代謝性酸中毒？"
+ },
+ {
+  "id": "dg-6-23",
+  "source": "考古（生理四）",
+  "num": 23,
+  "stem": "Gas within the colon is primarily derived from which of the following sources?",
+  "options": [
+   "CO2 liberated by the interaction of HCO3–and H+",
+   "Diffusion from the blood",
+   "Fermentation of undigested oligosaccharides by bacteria",
+   "Swallowed atmospheric air",
+   "Air pockets within food stuffs"
+  ],
+  "answer": 2,
+  "explain": "**細菌發酵沒消化的寡醣**。豆子裡的棉子糖就是這樣。",
+  "tags": [],
+  "zh": "大腸裡的氣體主要從哪裡來？"
+ },
+ {
+  "id": "dg-6-24",
+  "source": "考古（生理四）",
+  "num": 24,
+  "stem": "Removal of the pyloric sphincter is associated with:",
+  "options": [
+   "A decrease in gastric compliance",
+   "An increase in maximal output of acid",
+   "An increase in basal output of acid",
+   "An increase in the rate of gastric emptying of solids",
+   "An increase in the serum gastrin level"
+  ],
+  "answer": 3,
+  "explain": "**固體排空變快**。幽門平常只放小於 2 mm 的碎塊過去。",
+  "tags": [],
+  "zh": "拿掉幽門括約肌會？"
+ },
+ {
+  "id": "dg-6-27",
+  "source": "考古（生理四）",
+  "num": 27,
+  "stem": "Which one of the following statements about the colon is correct?",
+  "options": [
+   "Absorption of Na+ in the colon is under hormonal (aldosterone) control",
+   "Bile acids enhance absorption of water from the colon",
+   "Net absorption of HCO3– occurs in the colon",
+   "Net absorption of K+ occurs in the colon",
+   "The luminal potential in the colon is positive"
+  ],
+  "answer": 0,
+  "explain": "**Na⁺ 吸收受醛固酮控制**，和集尿管一樣用 ENaC。HCO₃⁻ 和 K⁺ 是分泌。",
+  "tags": [],
+  "zh": "關於大腸，哪個正確？"
+ },
+ {
+  "id": "dg-6-28",
+  "source": "考古（生理四）",
+  "num": 28,
+  "stem": "Contraction of the gallbladder is correctly described by which of the following statements?",
+  "options": [
+   "It is inhibited by a fat rich meal",
+   "It is inhibited by the presence of amino acids in the duodenum",
+   "It is stimulated by atropine",
+   "It occurs in response to cholecystokinin",
+   "It occurs simultaneously with the contraction of the sphincter of Oddi"
+  ],
+  "answer": 3,
+  "explain": "**CCK 叫它收縮**，同時叫 Oddi 括約肌放鬆。脂肪和胺基酸會刺激 CCK。",
+  "tags": [],
+  "zh": "關於膽囊收縮，哪個正確？"
+ },
+ {
+  "id": "dg-6-29",
+  "source": "考古（生理四）",
+  "num": 29,
+  "stem": "Acidification of the duodenum will:",
+  "options": [
+   "Decrease pancreatic secretion of bicarbonate",
+   "Increase secretion of gastric acid",
+   "Decrease gastric emptying",
+   "Increase contraction of the gallbladder",
+   "Increase contraction of the sphincter of Oddi"
+  ],
+  "answer": 2,
+  "explain": "**減慢胃排空**。同時 secretin 上升，胰臟 HCO₃⁻ 增加，胃酸減少。",
+  "tags": [],
+  "zh": "十二指腸變酸會？"
+ },
+ {
+  "id": "dg-7-10",
+  "source": "考古（105 年）",
+  "num": 10,
+  "stem": "The first line of defense in the stomach against damaging acid and pepsin is",
+  "options": [
+   "tight junctions of epithelial cells",
+   "rapid rate of epithelial cells replacement",
+   "adherent layer of mucus",
+   "release of gastrin"
+  ],
+  "answer": 2,
+  "explain": "**黏著的黏液層**，裡面鎖著 HCO₃⁻，表面 pH 1–2，貼著細胞的地方接近 7。",
+  "tags": [],
+  "zh": "胃對抗酸和胃蛋白酶的第一道防線是？"
+ },
+ {
+  "id": "dg-7-9",
+  "source": "考古（105 年）",
+  "num": 9,
+  "stem": "The ________ of the stomach and intestine secrete histamine and serotonin.",
+  "options": [
+   "G cells",
+   "parietal cells",
+   "enterochromaffin-like (ECL) cells",
+   "chief cells"
+  ],
+  "answer": 2,
+  "explain": "**ECL 細胞**。Gastrin 和 ACh 叫它放組織胺，再去推壁細胞。",
+  "tags": [],
+  "zh": "胃腸哪種細胞分泌組織胺？",
+  "rep": [
+   "106 年"
+  ]
+ },
+ {
+  "id": "dg-8-3",
+  "source": "考古（106 年）",
+  "num": 3,
+  "stem": "Which is NOT true about receptors that mediate digestive reflexes?",
+  "options": [
+   "They are located in the gastrointestinal tract wall",
+   "They include chemoreceptors, osmoreceptors, and mechanoreceptors",
+   "They may relay information to integrative centers in the CNS, or to the enteric plexuses",
+   "They may be endocrine cell",
+   "They only activate feedforward pathways"
+  ],
+  "answer": 4,
+  "explain": "它們**不只做前饋，也做回饋**。例如十二指腸偵測到酸，回頭叫胃慢下來。",
+  "tags": [],
+  "zh": "關於消化反射的受器，哪個不對？"
+ },
+ {
+  "id": "dg-8-4",
+  "source": "考古（106 年）",
+  "num": 4,
+  "stem": "During fasting, ketones produced by the liver:",
+  "options": [
+   "are a waste product of amino acid metabolism that the kidneys must excrete",
+   "can be used by the brain as an energy source",
+   "are a by-product of anaerobic metabolism",
+   "are converted to fatty acids and released into the blood",
+   "are used to synthesize glucose by gluconeogenesis"
+  ],
+  "answer": 1,
+  "explain": "**可以給腦當燃料**。肝自己不能用，因為缺 thiophorase。",
+  "tags": [],
+  "zh": "禁食時，肝做的酮體？"
+ },
+ {
+  "id": "dg-8-2",
+  "source": "考古（106 年）",
+  "num": 2,
+  "stem": "Which of the followings is not similar to the action of incretins?",
+  "options": [
+   "GLP2",
+   "GIP",
+   "increased intestinal glucose",
+   "secretin"
+  ],
+  "answer": 3,
+  "explain": "**Secretin** 管的是 HCO₃⁻。GIP 和 GLP-1 才會放大胰島素。",
+  "tags": [],
+  "zh": "哪個和腸泌素（incretin）的作用不像？"
+ },
+ {
+  "id": "dg-8-34",
+  "source": "考古（106 年）",
+  "num": 34,
+  "stem": "Which of the following alimentary segments has NO digestive function?",
+  "options": [
+   "cardial region of the stomach",
+   "pyloric region of the stomach",
+   "mouth",
+   "esophagus"
+  ],
+  "answer": 3,
+  "explain": "**食道**，只負責運送。",
+  "tags": [],
+  "zh": "消化道哪一段沒有消化功能？"
+ },
+ {
+  "id": "dg-9-1",
+  "source": "考古（107 年）",
+  "num": 1,
+  "stem": "Which of the followings can affect arcuate nucleus to increase appetite?",
+  "options": [
+   "Leptin",
+   "Insulin",
+   "Ghrelin",
+   "Polypeptide Y-Y（PYY）"
+  ],
+  "answer": 2,
+  "explain": "**Ghrelin**，胃空的時候分泌。Leptin、胰島素、PYY、CCK 都是飽的訊號。",
+  "tags": [],
+  "zh": "哪個作用在弓狀核增加食慾？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-9-8",
+  "source": "考古（107 年）",
+  "num": 8,
+  "stem": "Which of the following nerves decrease GI motility and gastric juice secretion?",
+  "options": [
+   "Enteric nervous system",
+   "Vagus nerve",
+   "Sacral（S2-4）nerves",
+   "T5-L2 nerve"
+  ],
+  "answer": 3,
+  "explain": "**T5–L2 交感神經**。迷走和 S2–4 是促進。",
+  "tags": [],
+  "zh": "哪些神經會減少腸胃蠕動和胃液？"
+ },
+ {
+  "id": "dg-10-37",
+  "source": "考古（110 年）",
+  "num": 37,
+  "stem": "Primary saliva",
+  "options": [
+   "is formed in the lumina of striated ducts.",
+   "is modified by serous demilunes.",
+   "is formed in the lumina of the intercalated ducts.",
+   "is manufactured by acinar cells of the secretory acinus."
+  ],
+  "answer": 3,
+  "explain": "由**腺泡細胞**製造，接近等張。流過紋狀管時收回 Na⁺、Cl⁻，水過不來，變成低張。",
+  "tags": [],
+  "zh": "關於初級唾液？"
+ },
+ {
+  "id": "dg-8-42",
+  "source": "考古（106 年）",
+  "num": 42,
+  "stem": "Bile is formed by the _____.",
+  "options": [
+   "Spleen",
+   "Liver",
+   "Gallbladder",
+   "Pancreas"
+  ],
+  "answer": 1,
+  "explain": "**肝臟**。膽囊只負責存和濃縮。",
+  "tags": [],
+  "zh": "膽汁由誰製造？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-10-35",
+  "source": "考古（110 年）",
+  "num": 35,
+  "stem": "Which is NOT true regarding the conjugated bilirubin?",
+  "options": [
+   "it is not water soluble",
+   "it is produced in the liver",
+   "bilirubin is combines with glucuronic acid",
+   "it is converted into urobilinogen in the intestine"
+  ],
+  "answer": 0,
+  "explain": "它是**水溶性**。接上葡萄糖醛酸就溶於水，才能從膽汁和尿排掉。",
+  "tags": [],
+  "zh": "關於結合型膽紅素，哪個錯誤？"
+ },
+ {
+  "id": "dg-6-15",
+  "source": "考古（生理四）",
+  "num": 15,
+  "stem": "After secretion of trypsinogen into the duodenum, the enzyme is converted into its active form, trypsin, by",
+  "options": [
+   "Enteropeptidase",
+   "Procarboxypeptidase",
+   "Pancreatic lipase",
+   "Previously secreted trypsin",
+   "An alkaline pH"
+  ],
+  "answer": 0,
+  "explain": "**腸激酶（enteropeptidase）**，嵌在刷狀緣。胰蛋白酶出來後也會切同伴，但第一刀一定是腸激酶。",
+  "tags": [],
+  "zh": "胰蛋白酶原到十二指腸後，被什麼變成有活性的胰蛋白酶？"
+ },
+ {
+  "id": "h-gp1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人反覆潰瘍、腹瀉，血中 gastrin 很高，注射 secretin 後 gastrin 反而更高。診斷是？",
+  "options": [
+   "幽門桿菌感染",
+   "胃泌素瘤（Zollinger–Ellison）",
+   "惡性貧血",
+   "VIP 瘤"
+  ],
+  "answer": 1,
+  "explain": "**胃泌素瘤**。正常 G 細胞遇到 secretin 會被壓下去，腫瘤細胞卻被它刺激。酸太多，把脂肪酶弄失活，所以還會腹瀉。",
+  "tags": []
+ },
+ {
+  "id": "h-gp2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "惡性貧血的病人，血中 gastrin 會怎樣？",
+  "options": [
+   "下降，因為壁細胞少了",
+   "上升，因為胃不酸、D 細胞不踩煞車",
+   "不變",
+   "先升後降"
+  ],
+  "answer": 1,
+  "explain": "壁細胞被抗體毀掉，**沒有酸就沒有 somatostatin**，G 細胞一直分泌。這題把「酸的負回饋」考得最徹底。",
+  "tags": []
+ },
+ {
+  "id": "h-gp3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "口服葡萄糖引起的胰島素分泌，比靜脈注射同量葡萄糖多，原因是？",
+  "options": [
+   "口服的吸收比較快",
+   "腸道放出 GIP 和 GLP-1",
+   "肝臟分泌胰島素",
+   "胃泌素上升"
+  ],
+  "answer": 1,
+  "explain": "這叫**腸泌素效應**。GLP-1 還會減慢胃排空、降低食慾，所以 GLP-1 促效劑能治糖尿病和肥胖。",
+  "tags": []
+ },
+ {
+  "id": "h-gp4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "病人切除 100 公分的末端迴腸後長期腹瀉，還容易得什麼？",
+  "options": [
+   "膽固醇膽結石和草酸腎結石",
+   "胰臟炎",
+   "胃潰瘍",
+   "乳糖不耐"
+  ],
+  "answer": 0,
+  "explain": "膽鹽流失，膽汁裡膽固醇溶不住，形成**膽固醇結石**。沒吸收的脂肪抓走鈣，草酸沒人綁就被大腸吸收，形成**草酸鈣腎結石**。還會缺 B12。",
+  "tags": []
+ },
+ {
+  "id": "h-gp5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "病人嚴重嘔吐三天，血液最可能是？",
+  "options": [
+   "低血鉀、代謝性鹼中毒",
+   "高血鉀、代謝性酸中毒",
+   "低血鉀、代謝性酸中毒",
+   "高血鉀、代謝性鹼中毒"
+  ],
+  "answer": 0,
+  "explain": "吐掉 **H⁺ 和 Cl⁻**，壁細胞每做一個酸就送一個 HCO₃⁻ 進血。體液少又叫出醛固酮，腎臟再把 K⁺ 排掉。腹瀉則是低血鉀配酸中毒。",
+  "tags": []
+ },
+ {
+  "id": "h-gp6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "賁門失弛症（achalasia）的病人吞不下去，下食道括約肌張力很高。少了哪種神經？",
+  "options": [
+   "分泌 ACh 的神經元",
+   "分泌 NO 和 VIP 的抑制性神經元",
+   "交感節後神經",
+   "體感覺神經"
+  ],
+  "answer": 1,
+  "explain": "下食道括約肌平常就關著，要靠 **NO 和 VIP** 才打開。Auerbach 神經叢的抑制性神經元沒了，就開不了，食道也不會蠕動。",
+  "tags": []
+ },
+ {
+  "id": "h-gp7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "乳糖不耐的人喝牛奶後脹氣腹瀉，禁食就好。這是哪種腹瀉？",
+  "options": [
+   "分泌性",
+   "滲透性",
+   "發炎性",
+   "運動性"
+  ],
+  "answer": 1,
+  "explain": "乳糖沒切開就吸收不了，**把水留在腸腔**，到大腸又被細菌發酵成氣體和酸。禁食後溶質沒了，就停。霍亂禁食也不會停。",
+  "tags": []
+ },
+ {
+  "id": "h-gp8",
+  "source": "本站練習",
+  "num": 8,
+  "stem": "膽管被結石完全塞住，下列哪個不會發生？",
+  "options": [
+   "大便變白",
+   "尿液變深",
+   "糞便脂肪增加",
+   "尿中尿膽素原增加"
+  ],
+  "answer": 3,
+  "explain": "膽紅素進不了腸，細菌就做不出**尿膽素原**，尿裡反而沒有。尿變深是因為**結合型膽紅素**溶於水，從腎漏出來。",
+  "tags": []
+ }
+]

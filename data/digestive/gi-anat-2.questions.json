@@ -1,0 +1,969 @@
+[
+ {
+  "id": "dg-7-41",
+  "source": "考古（105 年）",
+  "num": 41,
+  "stem": "下列何者不位於骨盆腔範圍?",
+  "options": [
+   "迴腸",
+   "輸精管",
+   "肛管",
+   "交感神經灰交通枝"
+  ],
+  "answer": 0,
+  "explain": "**迴腸**主要在腹腔右下。其他三個都固定在骨盆壁或骨盆底。",
+  "tags": []
+ },
+ {
+  "id": "dg-0-15",
+  "source": "考古（解剖組織）",
+  "num": 15,
+  "stem": "Which structure is located in the right upper quadrant?",
+  "options": [
+   "Rectum",
+   "Descending colon",
+   "Liver",
+   "Cecum"
+  ],
+  "answer": 2,
+  "explain": "**肝**。膽囊、十二指腸、膽管、胰頭也在這裡。",
+  "tags": [],
+  "zh": "哪個器官在右上腹？"
+ },
+ {
+  "id": "dg-0-16",
+  "source": "考古（解剖組織）",
+  "num": 16,
+  "stem": "Which structure can be found below the anterior inferiorly margin of the right liver?",
+  "options": [
+   "Fundus of gallbladder",
+   "Neck of gallbladder",
+   "Body of gallbladder",
+   "Cervix of gallbladder"
+  ],
+  "answer": 0,
+  "explain": "**膽囊底（fundus）**，約在右側第 9 肋軟骨。急性膽囊炎按這裡會痛到停止吸氣（Murphy sign）。",
+  "tags": [],
+  "zh": "肝右葉前下緣摸得到的是膽囊的哪一部分？"
+ },
+ {
+  "id": "dg-0-13",
+  "source": "考古（解剖組織）",
+  "num": 13,
+  "stem": "Which statement of the rectum is incorrect?",
+  "options": [
+   "Lack teniae coli",
+   "Has column（Longitudinal mucosa fold）inside the lumen",
+   "Retroperitoneal organ",
+   "Has three transverse folds"
+  ],
+  "answer": 1,
+  "explain": "縱走的**肛柱在肛管**，不在直腸。直腸裡是三個橫褶，外面沒有結腸帶。",
+  "tags": [],
+  "zh": "關於直腸，哪個錯誤？"
+ },
+ {
+  "id": "dg-0-18",
+  "source": "考古（解剖組織）",
+  "num": 18,
+  "stem": "The head of the pancreas is located anteriorly between which site of the vertebra?",
+  "options": [
+   "T1-T2",
+   "T4-T5",
+   "Ll-L3",
+   "L4-L5"
+  ],
+  "answer": 2,
+  "explain": "**L1–L3**，跟十二指腸的 C 字一樣高，因為它就卡在 C 裡面。",
+  "tags": [],
+  "zh": "胰頭在哪幾節脊椎前面？"
+ },
+ {
+  "id": "dg-1-9",
+  "source": "考古（解剖與皮膚）",
+  "num": 9,
+  "stem": "Which structure is located in the right lower quadrant of the abdomen?",
+  "options": [
+   "Stomach",
+   "Descending colon",
+   "Liver",
+   "Cecum"
+  ],
+  "answer": 3,
+  "explain": "**盲腸**。闌尾接在它後面，所以闌尾炎痛在右下腹。",
+  "tags": [],
+  "zh": "哪個在右下腹？"
+ },
+ {
+  "id": "dg-1-11",
+  "source": "考古（解剖與皮膚）",
+  "num": 11,
+  "stem": "Which structure is not characteristic of the small intestine?",
+  "options": [
+   "Lacteal",
+   "Plica circularis",
+   "Microvilli",
+   "Epiploic appendages"
+  ],
+  "answer": 3,
+  "explain": "**脂肪垂**是大腸的。大腸外觀三寶：結腸帶、結腸袋、脂肪垂。",
+  "tags": [],
+  "zh": "哪個不是小腸的特徵？"
+ },
+ {
+  "id": "dg-1-12",
+  "source": "考古（解剖與皮膚）",
+  "num": 12,
+  "stem": "Which one of the following is a false statement about the rectum?",
+  "options": [
+   "It does not have villi.",
+   "There are many goblet cell in the mucos",
+   "There are teniae coli.",
+   "The mucosal epithelium is simple columnar."
+  ],
+  "answer": 2,
+  "explain": "**直腸沒有結腸帶**。三條帶子到直腸散開，變成完整一圈縱走肌。",
+  "tags": [],
+  "zh": "關於直腸，哪個錯誤？"
+ },
+ {
+  "id": "dg-1-21",
+  "source": "考古（解剖與皮膚）",
+  "num": 21,
+  "stem": "The related vertebral level of the transverse pyloric orifice plane is",
+  "options": [
+   "T5-T6",
+   "T10-T12",
+   "L1-L2",
+   "L4-L5"
+  ],
+  "answer": 2,
+  "explain": "**L1–L2**（一般說 L1 下緣的 transpyloric plane）。同一平面還有胰頸、膽囊底、腎門。",
+  "tags": [],
+  "zh": "通過幽門的水平面大約在哪？"
+ },
+ {
+  "id": "dg-1-23",
+  "source": "考古（解剖與皮膚）",
+  "num": 23,
+  "stem": "Which one of the following is a true statement about the small intestine?",
+  "options": [
+   "It locates central and superior part of abdominal cavity.",
+   "Circular folds are transverse ridges of mucosa and submucos",
+   "Jejunum is in the inferior left part of coiled intestinal mass.",
+   "Duodenum is in the left upper quadrant."
+  ],
+  "answer": 1,
+  "explain": "**環狀皺褶是黏膜加黏膜下層一起折起來的**，所以肉眼看得到，撐開也不會消失。空腸在左上。",
+  "tags": [],
+  "zh": "關於小腸，哪個正確？"
+ },
+ {
+  "id": "dg-2-2",
+  "source": "考古（胚胎組織）",
+  "num": 2,
+  "stem": "The outer longitudinal muscular layer congregates in three thick longitudinal bands in the large intestine in?",
+  "options": [
+   "circular fold",
+   "teniae coli",
+   "omental appendices",
+   "haustra"
+  ],
+  "answer": 1,
+  "explain": "**結腸帶（teniae coli）**，三條在闌尾根部會合，開刀順著它就找得到闌尾。",
+  "tags": [],
+  "zh": "大腸外層縱走肌集中成三條，叫什麼？"
+ },
+ {
+  "id": "dg-2-5",
+  "source": "考古（胚胎組織）",
+  "num": 5,
+  "stem": "Ligamentum teres is the remnant of",
+  "options": [
+   "Ductus arteriosum",
+   "Ductus venus",
+   "Umbilical vein",
+   "Umbilical artery"
+  ],
+  "answer": 2,
+  "explain": "**臍靜脈**。靜脈韌帶則是靜脈導管的遺跡。",
+  "tags": [],
+  "zh": "肝圓韌帶是胎兒哪個構造的遺跡？"
+ },
+ {
+  "id": "dg-2-7",
+  "source": "考古（胚胎組織）",
+  "num": 7,
+  "stem": "Falciform ligament comes from which part of the septum transversum?",
+  "options": [
+   "cranial part of the septum transversum",
+   "central mesenchyme of the septum transversum",
+   "caudal part of the septum transversum",
+   "visceral mesentery"
+  ],
+  "answer": 2,
+  "explain": "**尾側**。這一段變成腹側腸繫膜，再變成鐮狀韌帶和小網膜。",
+  "tags": [],
+  "zh": "鐮狀韌帶來自橫膈的哪一部分？"
+ },
+ {
+  "id": "dg-2-8",
+  "source": "考古（胚胎組織）",
+  "num": 8,
+  "stem": "Along a longitudinal axis, stomach rotates 90° clockwise. After this, which side of the body will the greater curvature be at",
+  "options": [
+   "Ventral side",
+   "Dorsal side",
+   "Left side",
+   "Right side"
+  ],
+  "answer": 2,
+  "explain": "**左邊**。大彎原本朝背側，轉過去到左邊；小彎從腹側到右邊。",
+  "tags": [],
+  "zh": "胃沿長軸順時針轉 90 度後，大彎朝向哪裡？"
+ },
+ {
+  "id": "dg-2-9",
+  "source": "考古（胚胎組織）",
+  "num": 9,
+  "stem": "Which structure of the GI tract is not derived from visceral mesoderm of lateral plate mesoderm?",
+  "options": [
+   "Intestinal gland",
+   "Muscle",
+   "Connective tissue",
+   "Mesentery"
+  ],
+  "answer": 0,
+  "explain": "**腸腺**是上皮，來自內胚層。肌肉、結締組織、繫膜才是中胚層。",
+  "tags": [],
+  "zh": "哪個不是來自臟壁中胚層？"
+ },
+ {
+  "id": "dg-2-10",
+  "source": "考古（胚胎組織）",
+  "num": 10,
+  "stem": "Which structure does not develop from the endoderm of duodenum?",
+  "options": [
+   "Liver bud",
+   "Hematopoietic tissue",
+   "Cystic duct",
+   "Common bile duct",
+   "Gallbladder"
+  ],
+  "answer": 1,
+  "explain": "**造血組織**來自橫膈的中胚層。肝芽、膽囊、膽管都是內胚層。",
+  "tags": [],
+  "zh": "哪個不是十二指腸內胚層長出來的？"
+ },
+ {
+  "id": "dg-2-11",
+  "source": "考古（胚胎組織）",
+  "num": 11,
+  "stem": "Which structure comes from the cranial portion of midgut?",
+  "options": [
+   "Cecum",
+   "Transverse colon",
+   "Descending part of duodenum",
+   "Jejunum"
+  ],
+  "answer": 3,
+  "explain": "**空腸**。頭側段：十二指腸下段、空腸、大部分迴腸。尾側段：迴腸末端到橫結腸前 2/3。",
+  "tags": [],
+  "zh": "哪個來自中腸迴圈的頭側段？"
+ },
+ {
+  "id": "dg-2-12",
+  "source": "考古（胚胎組織）",
+  "num": 12,
+  "stem": "When does liver start to produce bile salt?",
+  "options": [
+   "Week 6",
+   "Week 8",
+   "Week 10",
+   "Week 12"
+  ],
+  "answer": 3,
+  "explain": "**第 12 週**。",
+  "tags": [],
+  "zh": "肝臟第幾週開始製造膽汁？"
+ },
+ {
+  "id": "dg-2-13",
+  "source": "考古（胚胎組織）",
+  "num": 13,
+  "stem": "When does the proctodeum membrane rupture?",
+  "options": [
+   "Week 6",
+   "Week 8",
+   "Week 10",
+   "Week 12"
+  ],
+  "answer": 1,
+  "explain": "**第 8 週**。沒破就是肛門閉鎖。",
+  "tags": [],
+  "zh": "肛膜第幾週破掉？"
+ },
+ {
+  "id": "dg-2-14",
+  "source": "考古（胚胎組織）",
+  "num": 14,
+  "stem": "When does physiological umbilical herniation of intestinal loop occur?",
+  "options": [
+   "Week 6",
+   "Week 8",
+   "Week 10",
+   "Week 12"
+  ],
+  "answer": 0,
+  "explain": "**第 6 週**出去，第 10 週回來。原因是肝和中腎太大，肚子裝不下。",
+  "tags": [],
+  "zh": "生理性臍疝氣在第幾週發生？"
+ },
+ {
+  "id": "dg-7-17",
+  "source": "考古（105 年）",
+  "num": 17,
+  "stem": "下列器官，何者為腹膜後(retroperitoneal)構造?",
+  "options": [
+   "咽(pharynx)",
+   "胃(stomach)",
+   "升結腸(ascending colon)",
+   "迴腸(ileum)"
+  ],
+  "answer": 2,
+  "explain": "**升結腸**。大腸由頭到尾是「內、後、內、後、內、後」：盲腸內、升後、橫內、降後、乙狀內、直腸後。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-18",
+  "source": "考古（105 年）",
+  "num": 18,
+  "stem": "下列何者不是由腹膜特化而成的?",
+  "options": [
+   "腸繫膜",
+   "大網膜",
+   "結腸帶",
+   "肝鐮韌帶"
+  ],
+  "answer": 2,
+  "explain": "**結腸帶是平滑肌**，不是腹膜。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-16",
+  "source": "考古（105 年）",
+  "num": 16,
+  "stem": "肝臟由何構造發育而來?",
+  "options": [
+   "前腸",
+   "中腸",
+   "後腸",
+   "前腸及中腸"
+  ],
+  "answer": 0,
+  "explain": "肝來自**前腸**尾端。膽囊、膽管、胰臟也在這裡長出來。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-29",
+  "source": "考古（105 年）",
+  "num": 29,
+  "stem": "位於肝臟右葉與尾葉間的結構為?",
+  "options": [
+   "静脈韌带",
+   "下腔静脈",
+   "膽囊",
+   "肝鐮韌带"
+  ],
+  "answer": 1,
+  "explain": "**下腔靜脈**。右葉和方葉之間是膽囊；左葉和尾葉之間是靜脈韌帶。四樣東西排成一個 H。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-30",
+  "source": "考古（105 年）",
+  "num": 30,
+  "stem": "肝臟裸區(bare area)的形成與下列何者相關?",
+  "options": [
+   "病變造成",
+   "胃貼近此處",
+   "膽囊貼近此處",
+   "横膈貼近此處"
+  ],
+  "answer": 3,
+  "explain": "肝往上頂到**橫膈**，那一塊沒有腹膜，就是裸區。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-39",
+  "source": "考古（105 年）",
+  "num": 39,
+  "stem": "選出正確敘述:",
+  "options": [
+   "直腸外觀上有 appendices epiploicae 附著",
+   "闌尾基部即三條結腸會集處",
+   "橫結腸與胰臟間的腹膜是大網膜的一部分",
+   "結腸內壁上有許多環形瓣膜"
+  ],
+  "answer": 1,
+  "explain": "三條結腸帶在**闌尾根部**會合。直腸沒有脂肪垂；橫結腸繫膜不是大網膜。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-42",
+  "source": "考古（105 年）",
+  "num": 42,
+  "stem": "下列構造中，與胸橫隔(thoracic diaphragm)的發育無關的是?",
+  "options": [
+   "Mesentery of esophagus",
+   "Septum transversum",
+   "Mesentery of duodenum",
+   "Pleuroperitoneal membrane"
+  ],
+  "answer": 2,
+  "explain": "橫膈來自**橫膈中隔、胸腹膜、食道繫膜、體壁肌肉**四塊。十二指腸繫膜不參與。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-43",
+  "source": "考古（105 年）",
+  "num": 43,
+  "stem": "下列何者衍生成為肛管下 1/3?",
+  "options": [
+   "Proctodeum",
+   "Rectum",
+   "Urogenital",
+   "Cloaca"
+  ],
+  "answer": 0,
+  "explain": "**原肛（proctodeum，外胚層）**。所以下段會痛，淋巴走腹股溝；上段來自後腸，不痛。",
+  "tags": []
+ },
+ {
+  "id": "dg-8-32",
+  "source": "考古（106 年）",
+  "num": 32,
+  "stem": "Which of the following characteristic about colon is correct?",
+  "options": [
+   "Omental appendices",
+   "Teniae coli",
+   "Haustra",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "脂肪垂、結腸帶、結腸袋**三個都是**。",
+  "tags": [],
+  "zh": "哪個是結腸的特徵？"
+ },
+ {
+  "id": "dg-8-35",
+  "source": "考古（106 年）",
+  "num": 35,
+  "stem": "Hepatic diverticulum develop to?",
+  "options": [
+   "Hepatocyte",
+   "Hepatic cord",
+   "Kupffer cells",
+   "Cystic duct"
+  ],
+  "answer": 3,
+  "explain": "**肝憩室的膽囊芽變成膽囊和膽囊管**。Kupffer 細胞來自橫膈，不是它。",
+  "tags": [],
+  "zh": "肝憩室會發育成什麼？"
+ },
+ {
+  "id": "dg-11-1",
+  "source": "國考練習（系上整理）",
+  "num": 1,
+  "stem": "下列關於十二指腸之敘述，何者為正確？",
+  "options": [
+   "膽管由其第二部分進入",
+   "第一部分完全位於後腹壁",
+   "其動脈血液供應全來自上腸系膜動脈",
+   "第四部份的淋巴匯入腹淋巴結"
+  ],
+  "answer": 0,
+  "explain": "膽管開在**第二段**的大乳突。第一段前半在腹膜內；血供上半來自腹腔幹、下半來自上腸繫膜。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-5",
+  "source": "國考練習（系上整理）",
+  "num": 5,
+  "stem": "下列何者不適合作為分辨空腸（jejunum）及迴腸（ileum）之差異？",
+  "options": [
+   "其動脈分布在腸系膜內形成特殊分支之型態",
+   "在腸壁上三束縱走肌肉之排列",
+   "其腸系膜根部附著在後腹壁之位置",
+   "腸壁內之環狀皺褶（plicae circulares）"
+  ],
+  "answer": 1,
+  "explain": "**三束縱走肌是結腸帶**，空腸迴腸都沒有。空腸皺褶多、動脈弓少而直血管長；迴腸相反。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-25",
+  "source": "國考練習（系上整理）",
+  "num": 25,
+  "stem": "中腸環約於胚胎發育何時開始縮回腹腔？",
+  "options": [
+   "第八週",
+   "第十週",
+   "第四個月",
+   "第五個月"
+  ],
+  "answer": 1,
+  "explain": "**第 10 週**中腸縮回腹腔。沒回來就是臍膨出（omphalocele）。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-27",
+  "source": "國考練習（系上整理）",
+  "num": 27,
+  "stem": "位於肝臟右葉與尾狀葉之間的結構為：",
+  "options": [
+   "靜脈韌帶",
+   "膽囊",
+   "下腔靜脈",
+   "肝鐮韌帶"
+  ],
+  "answer": 2,
+  "explain": "**下腔靜脈**在右葉和尾葉之間。膽囊在右葉和方葉之間。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-28",
+  "source": "國考練習（系上整理）",
+  "num": 28,
+  "stem": "下列關於肛管下半段（lower half of anal canal）黏膜的敘述，何項錯誤？",
+  "options": [
+   "神經支配來自直腸下神經（inferior rectal n.）",
+   "血液供應為直腸下動脈",
+   "淋巴引流至腸繫膜下淋巴結（inferior mesenteric node）",
+   "其源自外胚層"
+  ],
+  "answer": 2,
+  "explain": "齒狀線以下的淋巴到**淺腹股溝淋巴結**。以上才走內髂和腸繫膜下。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-34",
+  "source": "國考練習（系上整理）",
+  "num": 34,
+  "stem": "下列器官，何者為腹膜後（Retroperitoneal）的構造？",
+  "options": [
+   "胃（Stomach）",
+   "咽（Pharynx）",
+   "升結腸（Ascending colon）",
+   "迴腸（Ileum）"
+  ],
+  "answer": 2,
+  "explain": "**升結腸**，次發性腹膜後器官。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-36",
+  "source": "國考練習（系上整理）",
+  "num": 36,
+  "stem": "中腸的旋轉（從前面觀察）是：",
+  "options": [
+   "繞著腸繫膜上動脈沿著逆時針方向旋轉 270 度",
+   "繞著腹腔動脈沿著順時針方向旋轉 270 度",
+   "繞著腸繫膜上動脈沿著順時針方向旋轉 270 度",
+   "繞著腹腔動脈沿著逆時針方向旋轉 270 度"
+  ],
+  "answer": 0,
+  "explain": "中腸繞**上腸繫膜動脈逆時針轉 270 度**：出去時 90，回來時 180。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-37",
+  "source": "國考練習（系上整理）",
+  "num": 37,
+  "stem": "下列何者不參與組成肛直腸環（anorectal ring）？",
+  "options": [
+   "恥骨直腸肌（puborectalis muscle）",
+   "肛門外括約肌深層部",
+   "肛門內括約肌",
+   "肛門外括約肌淺層部"
+  ],
+  "answer": 3,
+  "explain": "**外括約肌淺層**不參與。肛直腸環＝恥骨直腸肌＋外括約肌深層＋內括約肌，斷了就會大便失禁。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-39",
+  "source": "國考練習（系上整理）",
+  "num": 39,
+  "stem": "橫結腸繫膜（transverse mesocolon）附著於下列何構造之後方？",
+  "options": [
+   "胃結腸韌帶（gastrocolic ligament）",
+   "十二指腸之第二段",
+   "胰",
+   "肝十二指腸韌帶（hepatoduodenal ligament）"
+  ],
+  "answer": 2,
+  "explain": "橫結腸繫膜的根貼在**胰臟前緣**。所以胰臟炎會順著它波及橫結腸。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-40",
+  "source": "國考練習（系上整理）",
+  "num": 40,
+  "stem": "結腸中動脈（middle colic artery）經行於下列何者？",
+  "options": [
+   "小網膜",
+   "胃結腸韌帶",
+   "脾腎韌帶",
+   "橫結腸繫膜"
+  ],
+  "answer": 3,
+  "explain": "中結腸動脈從 SMA 出來，走進**橫結腸繫膜**。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-42",
+  "source": "國考練習（系上整理）",
+  "num": 42,
+  "stem": "消化系統發育過程中，中腸（midgut）以下列何構造為軸進行旋轉（rotation）？",
+  "options": [
+   "腹腔動脈",
+   "腸繫膜下動脈",
+   "腸繫膜上動脈",
+   "腎動脈"
+  ],
+  "answer": 2,
+  "explain": "**上腸繫膜動脈**是軸心。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-46",
+  "source": "國考練習（系上整理）",
+  "num": 46,
+  "stem": "大十二指腸乳頭（Greater duodenal papilla）為下列何種管的終點？",
+  "options": [
+   "副胰管（accessory pancreatic duct）",
+   "總膽管（common bile duct）",
+   "以上皆是",
+   "膽囊管（cystic duct）"
+  ],
+  "answer": 1,
+  "explain": "**總膽管**（和主胰管一起）。副胰管開在上方 2.5 公分的小乳突。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-47",
+  "source": "國考練習（系上整理）",
+  "num": 47,
+  "stem": "中腸（midgut）於生理性臍疝（physiological umbilical herniation）後，下列何者最先回到腹腔？",
+  "options": [
+   "盲腸",
+   "迴腸",
+   "闌尾",
+   "空腸近側端"
+  ],
+  "answer": 3,
+  "explain": "**空腸近端**最先回來，先占左邊；盲腸最後回來，落在右邊。順序決定了成人腸子的位置。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-54",
+  "source": "國考練習（系上整理）",
+  "num": 54,
+  "stem": "胰臟發育過程中，腹胰芽（ventral pancreatic bud）如何和背胰芽（dorsal pancreatic bud）融合？",
+  "options": [
+   "向右旋轉 90 度",
+   "向右旋轉 180 度",
+   "向左旋轉 180 度",
+   "向左旋轉 90 度"
+  ],
+  "answer": 1,
+  "explain": "腹胰芽跟著十二指腸**向右轉 180 度**繞到背後，和背胰芽貼合。轉錯方向就變成環狀胰，把十二指腸勒住。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-56",
+  "source": "國考練習（系上整理）",
+  "num": 56,
+  "stem": "胃脾網膜（gastrosplenic omentum）包含下列何結構？",
+  "options": [
+   "脾動脈",
+   "左腎上線",
+   "胃短動脈",
+   "左胃動脈"
+  ],
+  "answer": 2,
+  "explain": "**胃短動脈**和左胃網膜動脈走在胃脾韌帶。脾動脈走在脾腎韌帶。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-68",
+  "source": "國考練習（系上整理）",
+  "num": 68,
+  "stem": "下列何者經行於橫結腸繫膜（transverse mesocolon）？",
+  "options": [
+   "上腸繫膜動脈",
+   "肝動脈",
+   "右結腸動脈",
+   "中結腸動脈"
+  ],
+  "answer": 3,
+  "explain": "**中結腸動脈**。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-69",
+  "source": "國考練習（系上整理）",
+  "num": 69,
+  "stem": "關於直腸（rectum），下列敘述何者正確？",
+  "options": [
+   "腹膜（peritoneum）只覆蓋到乙狀結腸（sigmoid colon），並未覆蓋到直腸",
+   "肛管直腸彎曲（anorectal flexure）大略成 80°，這主要是由 U 字型的尾骨肌（coccygeus）所造 成",
+   "直腸的黏膜非常平滑，沒有任何皺褶",
+   "提肛肌（levator ani）及肛尾韌帶（anococcygeal ligament）協助維持直腸與鄰近構造間的關係"
+  ],
+  "answer": 3,
+  "explain": "**提肛肌和肛尾韌帶撐住直腸**。直腸上 1/3 前面和兩側有腹膜；肛直腸角是恥骨直腸肌拉的，不是尾骨肌。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-78",
+  "source": "國考練習（系上整理）",
+  "num": 78,
+  "stem": "有關直腸（rectum）血液供應敘述，何者正確？",
+  "options": [
+   "直腸上動脈來自髂內動脈（internal iliac ）",
+   "直腸下動脈來自陰部內動脈（internal pudendal ）",
+   "直腸中動脈來自臀下動脈（inferior gluteal ）",
+   "直腸上動脈來自膀胱下動脈（inferior vesical ）"
+  ],
+  "answer": 1,
+  "explain": "**直腸下動脈來自陰部內動脈**。上：腸繫膜下動脈；中：髂內動脈。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-79",
+  "source": "國考練習（系上整理）",
+  "num": 79,
+  "stem": "下列關於肝臟（liver）發育之敘述，何者正確？",
+  "options": [
+   "肝索（hepatic cord）由中胚層衍生而來",
+   "胚胎發育第六週開始有造血活動",
+   "由中腸（midgut）衍生而來",
+   "庫弗氏細胞（Kupffer cell）由內胚層衍生而來"
+  ],
+  "answer": 1,
+  "explain": "**第 6 週開始造血**。肝索來自前腸內胚層，Kupffer 細胞來自中胚層。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-81",
+  "source": "國考練習（系上整理）",
+  "num": 81,
+  "stem": "下列關於胰臟發育之敘述，何者正確？",
+  "options": [
+   "大部分由背胰芽（dorsal pancreatic bud）衍生而來",
+   "腹胰芽（ventral pancreatic bud）發育較背胰芽早",
+   "背胰芽轉至腹面與腹胰芽癒合",
+   "由前腸（foregut）及中腸（midgut）共同衍生而來"
+  ],
+  "answer": 0,
+  "explain": "胰臟**大部分來自背胰芽**；腹胰芽只做鉤突和主胰管。背胰芽比較早長、比較大。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-82",
+  "source": "國考練習（系上整理）",
+  "num": 82,
+  "stem": "下列關於生理性臍疝氣（physiological umbilical herniation）的描述，何者正確？",
+  "options": [
+   "中腸於第 4 周開始進入臍帶",
+   "由盲腸率先回到腹腔",
+   "中腸於臍帶中，逆時針旋轉 180 度",
+   "與肝臟和腎臟的發育有密切的關係"
+  ],
+  "answer": 3,
+  "explain": "**肝和中腎太大**把腸子擠出去。第 6 週出去，臍帶裡轉 90 度，空腸先回來。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-94",
+  "source": "國考練習（系上整理）",
+  "num": 94,
+  "stem": "Ligament of Treitz 是檢查消化道是否發生異常的標記，其拉提著下列何處？",
+  "options": [
+   "整條十二指腸",
+   "十二指腸與胃幽門的交界處",
+   "十二指腸空腸彎曲",
+   "十二指腸的上段（superior part）與下行段（descending part）間"
+  ],
+  "answer": 2,
+  "explain": "**十二指腸空腸彎曲**。這條韌帶是上、下消化道出血的分界。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-96",
+  "source": "國考練習（系上整理）",
+  "num": 96,
+  "stem": "成人的副胰管（accessory pancreatic duct）源於胚胎時期的：",
+  "options": [
+   "腹側胰芽的管道",
+   "腹側胰芽管道的近側部",
+   "背側胰芽管道的近側部",
+   "背側胰芽管道的遠側部"
+  ],
+  "answer": 2,
+  "explain": "副胰管＝**背胰管的近端**。主胰管＝腹胰管＋背胰管的遠端。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-97",
+  "source": "國考練習（系上整理）",
+  "num": 97,
+  "stem": "介於膽囊、肝門及肝圓韌帶三項構造之間的肝臟部分稱之為：",
+  "options": [
+   "肝尾葉",
+   "肝方葉",
+   "肝左葉",
+   "肝右葉"
+  ],
+  "answer": 1,
+  "explain": "**方葉**。肝門後面的是尾葉。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-99",
+  "source": "國考練習（系上整理）",
+  "num": 99,
+  "stem": "肝裸區（bare area of liver）為下列何者所界定？",
+  "options": [
+   "肝腎韌帶",
+   "冠狀韌帶",
+   "肝圓韌帶",
+   "左、右三角韌帶"
+  ],
+  "answer": 1,
+  "explain": "**冠狀韌帶**圍出裸區，兩端收成三角韌帶。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-100",
+  "source": "國考練習（系上整理）",
+  "num": 100,
+  "stem": "膽囊不接觸到肝臟的：",
+  "options": [
+   "尾葉",
+   "右葉",
+   "右葉與方形葉",
+   "方形"
+  ],
+  "answer": 0,
+  "explain": "**尾葉**在肝門後上方，碰不到膽囊。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-74",
+  "source": "國考練習（系上整理）",
+  "num": 74,
+  "stem": "肝癌的治療可以經由血管打入藥物造成栓塞以殺死腫瘤細胞，臨床上最適合的路徑是把藥物打 入：",
+  "options": [
+   "門靜脈",
+   "主動脈",
+   "肝動脈",
+   "肝靜脈"
+  ],
+  "answer": 2,
+  "explain": "**肝動脈**。肝癌幾乎只吃肝動脈的血，正常肝細胞主要靠門靜脈，所以塞動脈餓死的是腫瘤。",
+  "tags": []
+ },
+ {
+  "id": "h-gb1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "闌尾炎一開始痛在肚臍周圍，之後移到右下腹。為什麼？",
+  "options": [
+   "闌尾移動了",
+   "先是內臟痛（T10），發炎碰到壁層腹膜後變體神經痛",
+   "先發炎的是小腸",
+   "痛覺神經再生"
+  ],
+  "answer": 1,
+  "explain": "闌尾是中腸，內臟傳入回 **T10**，大腦以為是肚臍痛。等**壁層腹膜**也發炎，體神經報得很準，就固定在 McBurney 點。",
+  "tags": []
+ },
+ {
+  "id": "h-gb2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "肝硬化病人吐血，最可能是哪裡的門體靜脈吻合破掉？",
+  "options": [
+   "食道下段",
+   "直腸",
+   "肚臍周圍",
+   "後腹腔"
+  ],
+  "answer": 0,
+  "explain": "**左胃靜脈和食道靜脈**的吻合。門脈血過不了肝，改走這裡，薄壁靜脈被撐成曲張。直腸和肚臍是另外兩處。",
+  "tags": []
+ },
+ {
+  "id": "h-gb3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "腹主動脈手術後，結腸最容易缺血的是哪一段？",
+  "options": [
+   "升結腸",
+   "脾曲附近",
+   "盲腸",
+   "直腸下段"
+  ],
+  "answer": 1,
+  "explain": "**脾曲（Griffith 點）**是 SMA 和 IMA 的交界，兩邊水源的末端，血壓一掉就先枯。",
+  "tags": []
+ },
+ {
+  "id": "h-gb4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "新生兒不停吐出綠色膽汁，影像看到十二指腸被纏住、小腸全在右側。胚胎期哪裡出錯？",
+  "options": [
+   "胰芽沒轉",
+   "中腸旋轉不全",
+   "十二指腸沒有再通",
+   "卵黃管沒退化"
+  ],
+  "answer": 1,
+  "explain": "**中腸旋轉不良**：盲腸停在上腹，Ladd 帶勒住十二指腸，繫膜根太窄會扭轉，是急症。",
+  "tags": []
+ },
+ {
+  "id": "h-gb5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "臍膨出（omphalocele）和腹裂（gastroschisis）怎麼分？",
+  "options": [
+   "臍膨出外面有膜包著，腹裂沒有",
+   "腹裂外面有膜包著，臍膨出沒有",
+   "兩者都有膜",
+   "兩者都從肚臍出來"
+  ],
+  "answer": 0,
+  "explain": "**臍膨出是該回來沒回來**，外面有腹膜和羊膜包著，常合併其他畸形。**腹裂是體壁沒關好**，在肚臍右邊，腸子直接泡羊水。",
+  "tags": []
+ },
+ {
+  "id": "h-gb6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "內痔不痛、外痔很痛，分界是什麼？",
+  "options": [
+   "白線",
+   "齒狀線",
+   "肛直腸環",
+   "恥骨直腸肌"
+  ],
+  "answer": 1,
+  "explain": "**齒狀線**。以上來自後腸，自主神經；以下來自外胚層，直腸下神經（體神經）。",
+  "tags": []
+ }
+]

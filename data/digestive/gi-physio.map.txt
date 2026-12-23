@@ -1,0 +1,32 @@
+消化生理
+  節拍
+    ICC：慢波
+    Ca²⁺：收縮
+    MMC：motilin
+  蠕動
+    後縮：ACh
+    前鬆：NO、VIP
+  胃酸
+    ACh、gastrin、組織胺
+    煞車：somatostatin
+    PPI 停藥反彈
+  荷爾蒙
+    CCK：脂肪
+    Secretin：酸
+    GIP、GLP-1：糖
+  胃排空
+    胃多：快
+    十二指腸：叫慢
+  膽汁
+    7α-hydroxylase
+    迴腸末端回收
+  吸收
+    SGLT1、GLUT5、GLUT2
+    長鏈：淋巴
+    中鏈：門靜脈
+    鐵鈣：十二指腸
+    B12：迴腸
+  腹瀉
+    霍亂：cAMP
+    禁食停：滲透性
+    酸中毒、低血鉀

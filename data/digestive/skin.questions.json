@@ -1,0 +1,280 @@
+[
+ {
+  "id": "dg-1-1",
+  "source": "考古（解剖與皮膚）",
+  "num": 1,
+  "stem": "Stretch marks of the skin means that［皮膚］",
+  "options": [
+   "Some melanin are accumulated",
+   "Some collagen fibers are torn",
+   "Causing by the UV light radiation",
+   "Some capillaries are broken"
+  ],
+  "answer": 1,
+  "explain": "**真皮的膠原纖維斷了**。皮膚撐得太快，網狀層的 Type I collagen 和彈性纖維跟不上，修補後留下紋路。",
+  "tags": [],
+  "zh": "皮膚的妊娠紋（擴張紋）代表什麼？"
+ },
+ {
+  "id": "dg-1-10",
+  "source": "考古（解剖與皮膚）",
+  "num": 10,
+  "stem": "Which structure does not contain bundle of collagen fibers?",
+  "options": [
+   "Sharpey’s fibers",
+   "Dermal reticularis",
+   "Dermal papilla",
+   "Cleavage lines of skin"
+  ],
+  "answer": 2,
+  "explain": "**真皮乳頭**是疏鬆結締組織，纖維細而散。Sharpey 纖維、網狀層、Langer 線都是成束的膠原。",
+  "tags": [],
+  "zh": "哪個構造沒有一束一束的膠原纖維？"
+ },
+ {
+  "id": "dg-1-13",
+  "source": "考古（解剖與皮膚）",
+  "num": 13,
+  "stem": "The layer of squamous epithelium that forms by seventh week of development to give rise to the integument is［皮膚］",
+  "options": [
+   "Mesenchyme",
+   "Periderm",
+   "Basal layer",
+   "Sebaceous layer"
+  ],
+  "answer": 1,
+  "explain": "**Periderm（周皮）**。它蓋在基底層外面，之後脫落混進胎脂。",
+  "tags": [],
+  "zh": "第七週時形成、之後發育成皮膚的那層扁平上皮叫什麼？"
+ },
+ {
+  "id": "dg-1-15",
+  "source": "考古（解剖與皮膚）",
+  "num": 15,
+  "stem": "Which one of the following statement is correct? ［皮膚］",
+  "options": [
+   "More numerous of Merkel cells are in the stratum spinosum of the plantar skin.",
+   "Tonofilaments are increased and concentrated in the keratinocyte of the stratum basale.",
+   "Langerhans cells are mesodermal origin.",
+   "Melanocytes have many short branching cytoplasmic processes."
+  ],
+  "answer": 2,
+  "explain": "**Langerhans 細胞來自骨髓，屬中胚層**。Merkel 細胞在基底層；張力絲愈往上愈粗；黑色素細胞的突起很長。",
+  "tags": [],
+  "zh": "關於皮膚的細胞，哪個正確？"
+ },
+ {
+  "id": "dg-1-16",
+  "source": "考古（解剖與皮膚）",
+  "num": 16,
+  "stem": "Which one of the following statement is incorrect? ［皮膚］",
+  "options": [
+   "The sebum is secreted directly onto the epidermal surface in the lips.",
+   "The capillaries within the epidermal ridge have an important role in regulating body temperature.",
+   "Cleavage lines in the skin represent the predominant orientation of collage bundles.",
+   "Nail matrix is formed by the thickened nail bed at the nail root."
+  ],
+  "answer": 1,
+  "explain": "**表皮沒有血管**，所以表皮嵴裡不會有微血管。負責散熱的微血管在真皮乳頭。",
+  "tags": [],
+  "zh": "關於皮膚，哪個錯誤？"
+ },
+ {
+  "id": "dg-10-4",
+  "source": "考古（110 年）",
+  "num": 4,
+  "stem": "Cells of the stratum spinosum are attached to each other by",
+  "options": [
+   "zonulae adherentes",
+   "hemidesmosomes",
+   "zonulae occludentes",
+   "desmosomes"
+  ],
+  "answer": 3,
+  "explain": "**橋粒（desmosome）**。切片時細胞縮水，只剩橋粒還拉著，看起來像刺。半橋粒是基底層接基底膜用的。",
+  "tags": [],
+  "zh": "棘狀層的細胞靠什麼彼此相連？"
+ },
+ {
+  "id": "dg-10-13",
+  "source": "考古（110 年）",
+  "num": 13,
+  "stem": "Melanocytes are located in which of the following layers of the epidermis",
+  "options": [
+   "stratum granulosum",
+   "stratum corneum",
+   "stratum basale",
+   "stratum spinosum"
+  ],
+  "answer": 2,
+  "explain": "**基底層**。它把黑色素顆粒交給上面的角質細胞，蓋在細胞核上方擋紫外線。",
+  "tags": [],
+  "zh": "黑色素細胞在表皮的哪一層？"
+ },
+ {
+  "id": "dg-10-25",
+  "source": "考古（110 年）",
+  "num": 25,
+  "stem": "Sebaceous glands are classified as",
+  "options": [
+   "apocrine glands",
+   "simple coiled tubular glands",
+   "holocrine glands",
+   "compound glands"
+  ],
+  "answer": 2,
+  "explain": "**全泌腺（holocrine）**：整顆細胞裝滿油後破掉，連細胞一起排出去。",
+  "tags": [],
+  "zh": "皮脂腺屬於哪一種腺體？"
+ },
+ {
+  "id": "dg-11-49",
+  "source": "國考練習（系上整理）",
+  "num": 49,
+  "stem": "分泌物質自腺體細胞釋出至細胞外之後，分泌物質仍有細胞膜（plasma membrane）包覆的是屬 於：",
+  "options": [
+   "局泌腺（merocrine gland）",
+   "內分泌腺（endocrine gland）",
+   "全泌腺（holocrine gland）",
+   "頂泌腺（apocrine gland）"
+  ],
+  "answer": 3,
+  "explain": "**頂泌腺**：分泌物包著一小塊細胞膜離開。局泌只吐內容物；全泌是整顆細胞破掉。",
+  "tags": []
+ },
+ {
+  "id": "h-sk1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "只有厚皮膚才有的是哪一層？",
+  "options": [
+   "角質層",
+   "透明層",
+   "顆粒層",
+   "棘狀層"
+  ],
+  "answer": 1,
+  "explain": "**透明層**只在手掌、腳掌。薄皮膚四層、厚皮膚五層；厚皮膚沒有毛囊和皮脂腺，但有很多外泌汗腺。",
+  "tags": []
+ },
+ {
+  "id": "h-sk2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "皮膚的防水層（water barrier）主要由什麼構成？",
+  "options": [
+   "顆粒層細胞吐出的脂質",
+   "基底層的膠原",
+   "黑色素",
+   "皮脂腺的油"
+  ],
+  "answer": 0,
+  "explain": "顆粒層的**板層體把脂質吐到細胞間隙**，神經醯胺占一半。皮脂只是表面的一層油，擋水的主力不是它。",
+  "tags": []
+ },
+ {
+  "id": "h-sk3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "下列哪個細胞和它的來源配錯了？",
+  "options": [
+   "黑色素細胞 — 神經嵴",
+   "角質細胞 — 外胚層",
+   "Langerhans 細胞 — 骨髓",
+   "Merkel 細胞 — 骨髓"
+  ],
+  "answer": 3,
+  "explain": "**Merkel 細胞來自表皮（外胚層）**。只有 Langerhans 細胞是骨髓來的外來客。",
+  "tags": []
+ },
+ {
+  "id": "h-sk4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "病人自體抗體攻擊橋粒的 desmoglein，水泡會出現在哪裡？",
+  "options": [
+   "表皮裡面，棘細胞彼此分開",
+   "表皮和真皮之間",
+   "真皮網狀層",
+   "皮下組織"
+  ],
+  "answer": 0,
+  "explain": "**尋常型天疱瘡**：細胞之間的橋粒壞了，裂縫在表皮內，水泡鬆軟易破。如果攻擊的是半橋粒（類天疱瘡），整片表皮掀起來，水泡在表皮下、又緊又硬。",
+  "tags": []
+ },
+ {
+  "id": "h-sk5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "穿上衣服的一瞬間有感覺，過幾秒就不覺得了。這是哪種受器？",
+  "options": [
+   "Merkel disk",
+   "Meissner 小體",
+   "Ruffini 末梢",
+   "游離神經末梢"
+  ],
+  "answer": 1,
+  "explain": "**Meissner 小體**在真皮乳頭，快適應，只報告「變化」。Merkel 和 Ruffini 是慢適應，會一直報告。",
+  "tags": []
+ },
+ {
+  "id": "h-sk6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "關於頂漿汗腺，哪個正確？",
+  "options": [
+   "遍布全身，負責散熱",
+   "開口在毛囊，青春期後才活躍",
+   "沒有肌上皮細胞",
+   "由副交感支配"
+  ],
+  "answer": 1,
+  "explain": "**頂漿汗腺開在毛囊**，集中在腋下、乳暈、會陰。真正散熱的是外泌汗腺，受交感的**膽鹼性**纖維支配。",
+  "tags": []
+ },
+ {
+  "id": "h-sk7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "手術切口順著 Langer 線，疤痕比較小，為什麼？",
+  "options": [
+   "那裡沒有血管",
+   "順著膠原束的方向切，傷口張力小",
+   "那裡沒有神經",
+   "表皮比較薄"
+  ],
+  "answer": 1,
+  "explain": "網狀層的膠原束有固定走向。**順著切只是把束分開**，橫著切會把束切斷，兩端往回拉，疤就寬。",
+  "tags": []
+ },
+ {
+  "id": "h-sk8",
+  "source": "本站練習",
+  "num": 8,
+  "stem": "黑人和白人的膚色差異，主要因為什麼？",
+  "options": [
+   "黑色素細胞的數量",
+   "黑色素顆粒的大小、種類和被分解的速度",
+   "真皮厚度",
+   "胡蘿蔔素"
+  ],
+  "answer": 1,
+  "explain": "**黑色素細胞的數量差不多**。差別在顆粒大不大、黑不黑、在角質細胞裡能撐多久。",
+  "tags": []
+ },
+ {
+  "id": "h-sk9",
+  "source": "本站練習",
+  "num": 9,
+  "stem": "燒傷病人表皮和真皮上半都沒了，但傷口還能自己長回來，表皮從哪裡來？",
+  "options": [
+   "皮下脂肪",
+   "毛囊和汗腺的上皮",
+   "真皮纖維母細胞",
+   "微血管內皮"
+  ],
+  "answer": 1,
+  "explain": "**附屬器官的上皮深入真皮**，是備用的幹細胞庫。連它們都燒掉（全層燒傷），就只能植皮。",
+  "tags": []
+ }
+]

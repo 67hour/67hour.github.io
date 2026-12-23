@@ -1,0 +1,818 @@
+[
+ {
+  "id": "dg-0-1",
+  "source": "考古（解剖組織）",
+  "num": 1,
+  "stem": "Which one of the following statements is correct?",
+  "options": [
+   "The parotid duct runs along the zygomatic arch and penetrates the buccinator muscle.",
+   "CN Ⅺ stimulates submandibular gland secretion.",
+   "Myoepithelial cells exist in the basement membrane of all the ductal system of glan"
+  ],
+  "answer": 0,
+  "explain": "**腮腺管**平行顴弓往前，越過嚼肌，**穿過頰肌**進口腔。頷下腺由 VII 管；肌上皮細胞只在腺泡和前段小管，不是全部管道都有。",
+  "tags": [],
+  "zh": "哪個敘述正確？"
+ },
+ {
+  "id": "dg-0-5",
+  "source": "考古（解剖組織）",
+  "num": 5,
+  "stem": "Which nerve innervates the submandibular gland & the sublingual gland?",
+  "options": [
+   "Trigeminal nerve",
+   "Facial nerve",
+   "Glossopharyngeal nerve",
+   "Vagus nerve"
+  ],
+  "answer": 1,
+  "explain": "**顏面神經（VII）**，走鼓索神經，在頷下神經節換站。腮腺才是舌咽神經（IX）。",
+  "tags": [],
+  "zh": "頷下腺和舌下腺由哪條神經支配？"
+ },
+ {
+  "id": "dg-0-7",
+  "source": "考古（解剖組織）",
+  "num": 7,
+  "stem": "In four-quadrant pattern of the abdomen, a transumbilical plane passing through the umbilicus and the intervertebral discs between vertebrae ?",
+  "options": [
+   "L Ⅰ and L Ⅱ",
+   "L Ⅱ and L Ⅲ",
+   "L Ⅲ and L Ⅳ",
+   "L Ⅳ and L Ⅴ"
+  ],
+  "answer": 2,
+  "explain": "**L3 和 L4 之間**。",
+  "tags": [],
+  "zh": "四象限分法裡，經過肚臍的水平面在哪個椎間盤？"
+ },
+ {
+  "id": "dg-0-8",
+  "source": "考古（解剖組織）",
+  "num": 8,
+  "stem": "Retroperitoneal organ are ? (a：cecum, b：pancreas, c：transverse colon, d：descending colon, e：rectum, f：vermiform appendix)",
+  "options": [
+   "a, b, e",
+   "c, d, e",
+   "b, d, e",
+   "d, e, f"
+  ],
+  "answer": 2,
+  "explain": "**胰、降結腸、直腸**。盲腸、橫結腸、闌尾有繫膜或整個被包住，是腹膜內。",
+  "tags": [],
+  "zh": "哪些是腹膜後器官？（a 盲腸、b 胰、c 橫結腸、d 降結腸、e 直腸、f 闌尾）"
+ },
+ {
+  "id": "dg-0-9",
+  "source": "考古（解剖組織）",
+  "num": 9,
+  "stem": "Which structure is not included in periodontium?",
+  "options": [
+   "Cementum",
+   "Periodontal ligament",
+   "Dental pulp",
+   "Gingivae"
+  ],
+  "answer": 2,
+  "explain": "**牙髓**在牙齒裡面。牙周是牙齒外面固定它的東西：牙骨質、牙周韌帶、齒槽骨、牙齦。",
+  "tags": [],
+  "zh": "哪個不屬於牙周（periodontium）？"
+ },
+ {
+  "id": "dg-0-10",
+  "source": "考古（解剖組織）",
+  "num": 10,
+  "stem": "Serosa is the same as?",
+  "options": [
+   "Parietal peritoneum",
+   "Septum transversum",
+   "Mesentery proper",
+   "Visceral peritoneum"
+  ],
+  "answer": 3,
+  "explain": "**臟層腹膜**。組織學叫漿膜，解剖學叫臟層腹膜，是同一層。",
+  "tags": [],
+  "zh": "漿膜（serosa）就是什麼？"
+ },
+ {
+  "id": "dg-1-4",
+  "source": "考古（解剖與皮膚）",
+  "num": 4,
+  "stem": "Which one of the following statements is correct?",
+  "options": [
+   "The parotid duct runs along the zygomatic arch and penetrates the masseter muscle.",
+   "CN IX stimulates submandibular gland secretion.",
+   "Submandibular duct opens lateral to the lingual frenulum.",
+   "Myoepithelial cells exist in the basement membrane of all the ductal system of glan"
+  ],
+  "answer": 2,
+  "explain": "**頷下腺管開在舌繫帶兩旁**。腮腺管穿的是頰肌，不是嚼肌；頷下腺由 VII 管。",
+  "tags": [],
+  "zh": "哪個敘述正確？"
+ },
+ {
+  "id": "dg-1-14",
+  "source": "考古（解剖與皮膚）",
+  "num": 14,
+  "stem": "The taste sensation of anterior two-thirds of the tongue is received by",
+  "options": [
+   "hypoglossal nerve",
+   "facial nerve",
+   "mandibular nerve",
+   "glossopharyngeal nerve"
+  ],
+  "answer": 1,
+  "explain": "**顏面神經（鼓索神經）**。同一塊舌頭的觸痛覺是 V3，後 1/3 全部是 IX。",
+  "tags": [],
+  "zh": "舌前 2/3 的味覺由哪條神經傳？"
+ },
+ {
+  "id": "dg-1-18",
+  "source": "考古（解剖與皮膚）",
+  "num": 18,
+  "stem": "Which extrinsic muscle of the tongue is innervated by the vagus nerve?",
+  "options": [
+   "Palatoglossus",
+   "styloglossus",
+   "hyoglossus",
+   "genioglossus"
+  ],
+  "answer": 0,
+  "explain": "**顎舌肌（palatoglossus）**。名字有 glossus，但它其實是顎的肌肉，所以跟著 X。其他舌肌都是 XII。",
+  "tags": [],
+  "zh": "哪條舌外在肌由迷走神經支配？"
+ },
+ {
+  "id": "dg-1-19",
+  "source": "考古（解剖與皮膚）",
+  "num": 19,
+  "stem": "Which structure has the highest mineralized content in the human body?",
+  "options": [
+   "Bone",
+   "Dentin",
+   "Enamel",
+   "Cementum"
+  ],
+  "answer": 2,
+  "explain": "**琺瑯質**，96% 是羥磷灰石。硬度：琺瑯質＞象牙質＞骨。",
+  "tags": [],
+  "zh": "人體礦化程度最高的構造是？"
+ },
+ {
+  "id": "dg-1-20",
+  "source": "考古（解剖與皮膚）",
+  "num": 20,
+  "stem": "Which mesentery does not anchor the digestive organs to the posterior abdominal wall?",
+  "options": [
+   "greater omentum",
+   "falciform ligament",
+   "mesentery proper",
+   "sigmoid mesocolon"
+  ],
+  "answer": 1,
+  "explain": "**鐮狀韌帶**把肝接到**前**腹壁。",
+  "tags": [],
+  "zh": "哪個腹膜構造不是把消化器官掛到後腹壁？"
+ },
+ {
+  "id": "dg-2-3",
+  "source": "考古（胚胎組織）",
+  "num": 3,
+  "stem": "The major component of a tooth is",
+  "options": [
+   "Enamel",
+   "Dentin",
+   "Cementum",
+   "dental pulp"
+  ],
+  "answer": 1,
+  "explain": "**象牙質（dentin）**。琺瑯質只蓋牙冠，牙骨質只包牙根，象牙質從頭到尾都有。",
+  "tags": [],
+  "zh": "牙齒的主體是哪一種組織？"
+ },
+ {
+  "id": "dg-8-16",
+  "source": "考古（106 年）",
+  "num": 16,
+  "stem": "Palatine raphe is",
+  "options": [
+   "Masticatory mucosa",
+   "Gingivae",
+   "Lining mucosa",
+   "Specialized mucosa"
+  ],
+  "answer": 0,
+  "explain": "**咀嚼黏膜**：硬顎和牙齦天天被磨，所以角質化。",
+  "tags": [],
+  "zh": "顎中線（palatine raphe）屬於哪一種黏膜？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-8-18",
+  "source": "考古（106 年）",
+  "num": 18,
+  "stem": "Parotid duct",
+  "options": [
+   "parallel to the zygomatic arch",
+   "pierces the buccinator muscle",
+   "opening opposite to 2nd upper molar tooth",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "平行顴弓、穿頰肌、開在**上排第二大臼齒**對面，三個都對。",
+  "tags": [],
+  "zh": "關於腮腺管？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-8-20",
+  "source": "考古（106 年）",
+  "num": 20,
+  "stem": "Which of the following structures have Sharpey’s fibers",
+  "options": [
+   "Enamel",
+   "Dentin",
+   "Periodontal ligament",
+   "Dental papilla"
+  ],
+  "answer": 2,
+  "explain": "**牙周韌帶**。成束的膠原一頭插進牙骨質，一頭插進齒槽骨。",
+  "tags": [],
+  "zh": "哪個構造有 Sharpey 纖維？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-8-21",
+  "source": "考古（106 年）",
+  "num": 21,
+  "stem": "Which accessory digestive organ is situated retroperitoneal",
+  "options": [
+   "Liver",
+   "Gallbladder",
+   "Pancreas",
+   "Duodenum"
+  ],
+  "answer": 2,
+  "explain": "**胰臟**。肝、膽囊有腹膜包，唾腺不在腹腔。",
+  "tags": [],
+  "zh": "哪個消化附屬器官在腹膜後？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-8-22",
+  "source": "考古（106 年）",
+  "num": 22,
+  "stem": "Which of the following have hepatoduodenal ligaments",
+  "options": [
+   "Falciform ligament",
+   "Coronary ligament",
+   "Lesser omentum",
+   "Greater omentum"
+  ],
+  "answer": 2,
+  "explain": "**小網膜**。它的游離緣包著膽管、肝固有動脈、門靜脈。",
+  "tags": [],
+  "zh": "肝十二指腸韌帶屬於哪個腹膜構造？"
+ },
+ {
+  "id": "dg-8-44",
+  "source": "考古（106 年）",
+  "num": 44,
+  "stem": "The number of baby teeth a child has is",
+  "options": [
+   "12",
+   "20",
+   "28",
+   "32"
+  ],
+  "answer": 1,
+  "explain": "**20 顆**。恆齒 32 顆。",
+  "tags": [],
+  "zh": "乳牙總共幾顆？"
+ },
+ {
+  "id": "dg-8-45",
+  "source": "考古（106 年）",
+  "num": 45,
+  "stem": "The fold of mucous membrane that secures the tongue to the floor of the mouth and limits its posterior movements is called the?",
+  "options": [
+   "Lingual frenulum",
+   "Uvula",
+   "Submandibular salivary gland",
+   "Periodontal membrane"
+  ],
+  "answer": 0,
+  "explain": "**舌繫帶（lingual frenulum）**。太短就是大舌頭（ankyloglossia）。",
+  "tags": [],
+  "zh": "把舌頭接到口腔底、限制它往後退的黏膜皺褶是？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "dg-10-3",
+  "source": "考古（110 年）",
+  "num": 3,
+  "stem": "The area in the mouth contained by the teeth is known as",
+  "options": [
+   "oral cavity proper",
+   "vestibule",
+   "uvula",
+   "labia"
+  ],
+  "answer": 0,
+  "explain": "**固有口腔（oral cavity proper）**。牙齒和唇頰之間是口腔前庭。",
+  "tags": [],
+  "zh": "牙齒以內的口腔空間叫什麼？"
+ },
+ {
+  "id": "dg-10-32",
+  "source": "考古（110 年）",
+  "num": 32,
+  "stem": "The portion of the tooth embedded in the jawbone is the",
+  "options": [
+   "neck",
+   "crown",
+   "root",
+   "enamel"
+  ],
+  "answer": 2,
+  "explain": "**牙根（root）**，外面包牙骨質。",
+  "tags": [],
+  "zh": "牙齒埋在齒槽骨裡的部分叫？"
+ },
+ {
+  "id": "dg-11-2",
+  "source": "國考練習（系上整理）",
+  "num": 2,
+  "stem": "下列何者不是網膜孔（epiploic foramen）的周界？",
+  "options": [
+   "十二指腸第一部",
+   "肝尾狀葉",
+   "腹主動脈",
+   "下腔靜脈"
+  ],
+  "answer": 2,
+  "explain": "**腹主動脈不是**。網膜孔：前是肝十二指腸韌帶，後是**下腔靜脈**，上是肝尾葉，下是十二指腸第一段。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-3",
+  "source": "國考練習（系上整理）",
+  "num": 3,
+  "stem": "下列有關耳下腺的敘述，何者是錯誤的？",
+  "options": [
+   "顏面神經穿過耳下腺，將它分成表淺部和深部",
+   "下頷後靜脈形成耳下腺內",
+   "下頷後靜脈形成耳下腺口腔",
+   "腺體分泌是由顏面神經支配"
+  ],
+  "answer": 3,
+  "explain": "**腮腺分泌由 IX 管**。顏面神經只是穿過它，把它分成深淺兩部，不管它的分泌。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-6",
+  "source": "國考練習（系上整理）",
+  "num": 6,
+  "stem": "下列有關鐮狀韌帶（falciform ligament）的敘述，何者錯誤？",
+  "options": [
+   "連接肝與前腹壁",
+   "由壁層腹膜（parietal peritoneum）構成",
+   "將肝分為左、右兩大葉",
+   "下端包圍肝圓韌帶"
+  ],
+  "answer": 1,
+  "explain": "鐮狀韌帶是**兩層臟層腹膜**貼起來的，來自腹側腸繫膜。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-8",
+  "source": "國考練習（系上整理）",
+  "num": 8,
+  "stem": "下列何肌肉不由舌下神經（hypoglossal nerve）支配？",
+  "options": [
+   "腭舌肌（palatoglossus）",
+   "頦舌肌（genioglossus）",
+   "舌骨舌肌（hyoglossus）",
+   "莖突舌肌（styloglossus）"
+  ],
+  "answer": 0,
+  "explain": "**顎舌肌**由迷走神經支配，是舌肌裡唯一的例外。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-12",
+  "source": "國考練習（系上整理）",
+  "num": 12,
+  "stem": "琺瑯質是由下列何種細胞產生的？",
+  "options": [
+   "骨細胞（osteocytes）",
+   "堊質細胞（cementocytes）",
+   "釉質母細胞（ameloblasts）",
+   "齒質母細胞（odontoblasts）"
+  ],
+  "answer": 2,
+  "explain": "**釉質母細胞**做琺瑯質；齒質母細胞做象牙質；牙骨質母細胞做牙骨質。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-15",
+  "source": "國考練習（系上整理）",
+  "num": 15,
+  "stem": "下列何者屬於腹膜外（extraperitoneal）器官？",
+  "options": [
+   "橫結腸",
+   "腎",
+   "脾",
+   "肝"
+  ],
+  "answer": 1,
+  "explain": "**腎**一開始就長在腹膜後面，是原發性腹膜後器官。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-19",
+  "source": "國考練習（系上整理）",
+  "num": 19,
+  "stem": "不屬於腹膜後（Retroperitoneal）器官的是：",
+  "options": [
+   "橫結腸",
+   "輸尿管",
+   "胰臟",
+   "腎臟"
+  ],
+  "answer": 0,
+  "explain": "**橫結腸**有橫結腸繫膜掛著，是腹膜內器官。輸尿管、胰、腎都在腹膜後。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-23",
+  "source": "國考練習（系上整理）",
+  "num": 23,
+  "stem": "有關牙齒之齒堊質（cementum），選出正確的敘述：",
+  "options": [
+   "為全身最硬之結構",
+   "與齒周韌帶（periodontal ligament）結構相似",
+   "類似骨組織，但無哈氏系統及血管",
+   "為個體最先礦物化的結構"
+  ],
+  "answer": 2,
+  "explain": "牙骨質**像骨頭，但沒有血管和哈氏系統**，靠牙周韌帶餵。全身最硬的是琺瑯質。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-24",
+  "source": "國考練習（系上整理）",
+  "num": 24,
+  "stem": "咬合黏膜（masticatory mucosa）的上皮是屬於下列何者？",
+  "options": [
+   "角化複層鱗狀上皮",
+   "角化複層鱗狀上皮但缺少透明層（stratum lucidum）",
+   "非角化複層鱗狀上皮",
+   "非角化複層鱗狀上皮但具備透明層（stratum lucidum）"
+  ],
+  "answer": 1,
+  "explain": "咀嚼黏膜角質化，但**沒有透明層**。透明層只有手掌腳掌的厚皮膚才有。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-31",
+  "source": "國考練習（系上整理）",
+  "num": 31,
+  "stem": "何氏鞘（epithelial sheath of Hertwig）出現於：",
+  "options": [
+   "眼球",
+   "發育中的牙齒",
+   "毛髮",
+   "皮膚"
+  ],
+  "answer": 1,
+  "explain": "**Hertwig 上皮根鞘**由內外釉質上皮往下長，決定牙根的形狀和數目。",
+  "tags": [],
+  "zh": "Hertwig 上皮根鞘出現在哪裡？"
+ },
+ {
+  "id": "dg-11-52",
+  "source": "國考練習（系上整理）",
+  "num": 52,
+  "stem": "手術摘除耳下腺時，最不可能傷害下列何者",
+  "options": [
+   "面橫動脈（transverse facial ）",
+   "面神經（facial nerve）",
+   "鼓索神經（chorda tympani n.）",
+   "耳後動脈（posterior auricular artery）"
+  ],
+  "answer": 2,
+  "explain": "**鼓索神經**在中耳就離開了顏面神經主幹，不經過腮腺。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-58",
+  "source": "國考練習（系上整理）",
+  "num": 58,
+  "stem": "由腹膜所圍成的腹膜小囊（lesser peritoneal sac）經何者與腹膜大囊（greater peritoneal sac）相通？",
+  "options": [
+   "大網膜孔（epiploic foramen）",
+   "肝下隱窩（subhepatic recess）",
+   "食道裂孔（esophageal hiatus）",
+   "腔靜脈孔（vena caval foramen）"
+  ],
+  "answer": 0,
+  "explain": "小囊和大囊唯一的通道是**網膜孔**。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-60",
+  "source": "國考練習（系上整理）",
+  "num": 60,
+  "stem": "下列哪一構造是屬於大網膜（greater omentum）之組成成分？",
+  "options": [
+   "肝十二指腸韌帶（hepatoduodenal ligament）",
+   "肝胃韌帶（hepatogastric ligament）",
+   "胃脾韌帶（gastrosplenic ligament）",
+   "鐮狀韌帶（falciform ligament）"
+  ],
+  "answer": 2,
+  "explain": "**胃脾韌帶**來自背側胃繫膜，和大網膜同源。肝胃、肝十二指腸韌帶是小網膜。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-61",
+  "source": "國考練習（系上整理）",
+  "num": 61,
+  "stem": "食道在下列哪一構造之高度穿經過橫膈而進入胸腔？",
+  "options": [
+   "T6",
+   "T10",
+   "T12",
+   "T8"
+  ],
+  "answer": 1,
+  "explain": "**食道裂孔 T10**，和迷走神經一起過。下腔靜脈 T8，主動脈 T12。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-64",
+  "source": "國考練習（系上整理）",
+  "num": 64,
+  "stem": "下列何者非網膜孔（epiploic foramen）的界限之一？",
+  "options": [
+   "下腔靜脈",
+   "十二指腸第一部",
+   "肝尾狀葉",
+   "肝鐮韌帶"
+  ],
+  "answer": 3,
+  "explain": "**鐮狀韌帶**在肝前面，和網膜孔無關。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-72",
+  "source": "國考練習（系上整理）",
+  "num": 72,
+  "stem": "下列有關腹腔臟器之敘述，何者錯誤？",
+  "options": [
+   "短胃動脈（short gastric arteries）供血到胃底部（fundus）",
+   "支配胃前面的前迷走神經幹源自右迷走神經",
+   "腸系膜下靜脈（inferior mesenteric vein）匯入脾靜脈",
+   "右胃靜脈（right gastric vein）匯入肝門靜脈（portal vein）"
+  ],
+  "answer": 1,
+  "explain": "胃前面的迷走神經幹主要來自**左迷走**。胃轉了 90 度，左轉到前面，右轉到後面。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-75",
+  "source": "國考練習（系上整理）",
+  "num": 75,
+  "stem": "下列有關牙齒之敘述，何者正確？",
+  "options": [
+   "體內最堅硬的物質是琺瑯質（enamel）",
+   "下齒齦（lower gingivae）的感覺由上頜神經（maxillary n.）支配",
+   "齒質母細胞（odontoblast）在出牙（tooth eruption）後便死亡",
+   "琺瑯質的胚胎起源是中胚層（mesoderm）"
+  ],
+  "answer": 0,
+  "explain": "**最硬的是琺瑯質**。下牙齦是 V3；齒質母細胞活一輩子；琺瑯質來自外胚層。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-76",
+  "source": "國考練習（系上整理）",
+  "num": 76,
+  "stem": "下列何者不受顏面神經支配？",
+  "options": [
+   "舌下腺（sublingual gland）",
+   "腮腺（parotid gland）",
+   "下頷下腺（submandibular gland）",
+   "淚腺（lacrimal gland）"
+  ],
+  "answer": 1,
+  "explain": "**腮腺是 IX**。淚腺、頷下腺、舌下腺都是 VII。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-85",
+  "source": "國考練習（系上整理）",
+  "num": 85,
+  "stem": "供應胃大彎上部的血管為下列何者的直接分支？",
+  "options": [
+   "腹腔動脈（celiac）",
+   "胃十二指腸動脈（gastroduodenal）",
+   "肝動脈（hepatic）",
+   "脾動脈（splenic）"
+  ],
+  "answer": 3,
+  "explain": "胃大彎上部靠**胃短動脈和左胃網膜動脈**，都從**脾動脈**分出來。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-86",
+  "source": "國考練習（系上整理）",
+  "num": 86,
+  "stem": "舌頭後方的盲孔（foramen caecum）與下列何者的發育有關？",
+  "options": [
+   "甲狀腺",
+   "副甲狀腺",
+   "腦下腺",
+   "胸腺"
+  ],
+  "answer": 0,
+  "explain": "**甲狀腺**從盲孔往下掉，走過的路是甲狀舌管。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-87",
+  "source": "國考練習（系上整理）",
+  "num": 87,
+  "stem": "一般而言，食道之起始點約在下列何構造之高度？",
+  "options": [
+   "環狀軟骨下緣",
+   "舌骨（hyoid bone）",
+   "頸靜脈切跡（jugular notch）",
+   "甲狀軟骨下緣"
+  ],
+  "answer": 0,
+  "explain": "食道從**環狀軟骨下緣（C6）**開始，這裡也是最窄的一段。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-88",
+  "source": "國考練習（系上整理）",
+  "num": 88,
+  "stem": "腮腺切除時為了保留顏面神經，須將腮腺之深、淺葉分開，常和腮腺分泌管（parotid duct）併行的 顏面神經分支是：",
+  "options": [
+   "頸支（cervical branch）",
+   "頰支（buccal branch）",
+   "顴支（zygomatic branch）",
+   "下頷緣支（marginal mandibular branch）"
+  ],
+  "answer": 1,
+  "explain": "**頰支**和腮腺管並排往前，開刀時要小心。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-89",
+  "source": "國考練習（系上整理）",
+  "num": 89,
+  "stem": "下列各結構，除何者外均位於小網膜（lesser omentum）內？",
+  "options": [
+   "膽管",
+   "門靜脈",
+   "肝動脈",
+   "肝靜脈"
+  ],
+  "answer": 3,
+  "explain": "**肝靜脈**從肝的後上方直接進下腔靜脈，不走肝門，也不在小網膜裡。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-95",
+  "source": "國考練習（系上整理）",
+  "num": 95,
+  "stem": "耳下腺導管穿過下列何肌而進入口腔前庭？",
+  "options": [
+   "顳肌（temporalis）",
+   "笑肌（risorius）",
+   "嚼肌（masseter）",
+   "頰肌（buccinator）"
+  ],
+  "answer": 3,
+  "explain": "腮腺管**越過嚼肌、穿過頰肌**。題目問「穿過」，答案是頰肌。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-98",
+  "source": "國考練習（系上整理）",
+  "num": 98,
+  "stem": "下列關於網膜孔（epiploic foramen）之敘述，何項正確？",
+  "options": [
+   "其為腹小囊（lesser sac）與腹膜大囊之連通道",
+   "其上方邊界為小網膜（lesser omentum）之游離緣",
+   "其前方邊界為肝尾葉",
+   "其後方邊界為十二指腸之第一段"
+  ],
+  "answer": 0,
+  "explain": "網膜孔連接大囊和小囊。它的**前方**是小網膜游離緣，**上方**是肝尾葉。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-21",
+  "source": "國考練習（系上整理）",
+  "num": 21,
+  "stem": "下列何神經受損時會造成甜味覺喪失？",
+  "options": [
+   "第十二對腦神經",
+   "第九對腦神經",
+   "第五對腦神經",
+   "第七對腦神經"
+  ],
+  "answer": 3,
+  "explain": "**第七對**（鼓索神經）。甜味在舌尖最明顯，屬於前 2/3。",
+  "tags": []
+ },
+ {
+  "id": "h-ga1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人腮腺腫瘤，同側臉逐漸歪斜。最合理的解釋是？",
+  "options": [
+   "腫瘤侵犯舌咽神經",
+   "腫瘤侵犯穿過腮腺的顏面神經",
+   "腫瘤壓到三叉神經運動支",
+   "腮腺管阻塞"
+  ],
+  "answer": 1,
+  "explain": "**顏面神經穿過腮腺**，但不管腮腺的分泌。良性瘤很少弄壞神經，所以**腮腺腫塊加臉癱要先想惡性**。",
+  "tags": []
+ },
+ {
+  "id": "h-ga2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "十二指腸球部後壁潰瘍大出血，最可能侵蝕到哪條動脈？",
+  "options": [
+   "胃十二指腸動脈",
+   "脾動脈",
+   "左胃動脈",
+   "上腸繫膜動脈"
+  ],
+  "answer": 0,
+  "explain": "**胃十二指腸動脈**就貼在第一段後面。前壁沒有大血管，所以前壁潰瘍是**穿孔**，後壁潰瘍是**出血**。",
+  "tags": []
+ },
+ {
+  "id": "h-ga3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "胃後壁穿孔，胃液最先流到哪裡？",
+  "options": [
+   "右側膈下",
+   "網膜囊（小囊）",
+   "骨盆腔",
+   "左結腸旁溝"
+  ],
+  "answer": 1,
+  "explain": "胃的後面就是**網膜囊**。它只有網膜孔一個出口，所以液體先積在這裡。",
+  "tags": []
+ },
+ {
+  "id": "h-ga4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "開刀時肝臟大出血，醫師把手指伸進網膜孔，夾住前面的構造止血。夾到的是？",
+  "options": [
+   "下腔靜脈和主動脈",
+   "肝固有動脈、門靜脈、膽管",
+   "腹腔動脈幹",
+   "肝靜脈"
+  ],
+  "answer": 1,
+  "explain": "**Pringle 手法**：夾住肝十二指腸韌帶，肝的兩條進血都停。夾了還在流，表示血來自**肝靜脈或下腔靜脈**。",
+  "tags": []
+ },
+ {
+  "id": "h-ga5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "蛀牙剛到琺瑯質不痛，一到象牙質就痛，為什麼？",
+  "options": [
+   "琺瑯質太硬",
+   "象牙小管裡有液體和神經末梢",
+   "象牙質有血管",
+   "牙髓移動了"
+  ],
+  "answer": 1,
+  "explain": "**象牙小管**直通牙髓，冷熱讓裡面的液體流動，刺激神經。琺瑯質沒有細胞也沒有神經。",
+  "tags": []
+ }
+]

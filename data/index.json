@@ -1055,23 +1055,33 @@
    "chapters": [
     {
      "id": "skin",
-     "title": "皮膚"
+     "title": "皮膚",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "gi-anat-1",
-     "title": "消化系統解剖（一）"
+     "title": "消化系統解剖（一）",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "gi-anat-2",
-     "title": "消化系統解剖（二）"
+     "title": "消化系統解剖（二）",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "gi-histo",
-     "title": "消化系統組織"
+     "title": "消化系統組織",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "gi-physio",
-     "title": "消化生理"
+     "title": "消化生理",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "nat",
@@ -1080,7 +1090,8 @@
      "nat": true
     }
    ],
-   "term": "2-2"
+   "term": "2-2",
+   "know": true
   },
   {
    "id": "renal-endo-repro",

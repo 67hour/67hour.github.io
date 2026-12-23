@@ -1,0 +1,175 @@
+#### 皮膚的層與細胞 | skin | dg-10-4,dg-10-13,dg-1-15,dg-1-16,h-sk1,h-sk3 | epidermis|stratum|melanocyte|Langerhans|Merkel|皮膚|表皮 | 考過
+|細胞|來源|位置|
+|角質|外胚層|全部|
+|黑色素|神經嵴|基底層|
+|Langerhans|骨髓|棘狀層|
+|Merkel|外胚層|基底層|
+1 橋粒接細胞，半橋粒接基底膜。
+x 表皮沒有血管。透明層只有厚皮膚有。
+m 角透顆棘基，外到內。
+#### 皮膚的腺體與分泌方式 | skin | dg-10-25,dg-11-49,h-sk6 | sebaceous|sweat gland|holocrine|apocrine|頂泌|汗腺 | 考過
+|腺體|分泌法|
+|外泌汗腺|局泌|
+|頂漿汗腺|開在毛囊|
+|皮脂腺|全泌|
+1 全泌是整顆細胞破掉一起排。
+x 散熱的是外泌汗腺，靠交感膽鹼性纖維。
+m 皮脂全毀。
+#### 舌頭的神經 | gi-anat-1 | dg-1-14,dg-1-18,dg-11-21,dg-11-8 | tongue|舌|taste|palatoglossus | 考過多次
+|部位|觸痛|味覺|
+|前 2/3|V3|VII|
+|後 1/3|IX|IX|
+1 舌肌都是 XII。
+x 顎舌肌例外，是 X。
+m 前三七，後九九。
+#### 三大唾腺 | gi-anat-1 | dg-0-1,dg-1-4,dg-8-18,dg-0-5,dg-11-3,dg-11-76,dg-11-95 | parotid|submandibular|sublingual|唾腺|耳下腺|腮腺 | 考過多次
+|腺|神經|開口|
+|腮腺|IX|上排第二大臼齒|
+|頷下腺|VII|舌繫帶旁|
+|舌下腺|VII|口腔底一排|
+1 腮腺管越過嚼肌、穿過頰肌。
+x 顏面神經穿過腮腺，但不支配它。
+m 腮九，其他七。
+#### 牙齒的硬組織 | gi-anat-1 | dg-1-19,dg-2-3,dg-0-9,dg-8-20,dg-11-12,dg-11-23,dg-11-75 | tooth|enamel|dentin|cementum|牙|琺瑯|Sharpey|periodont | 考過多次
+|組織|誰做的|特徵|
+|琺瑯質|釉質母細胞|最硬，不再生|
+|象牙質|齒質母細胞|主體，一輩子長|
+|牙骨質|牙骨質母細胞|像骨，沒血管|
+1 牙周：牙骨質、牙周韌帶、齒槽骨、牙齦。
+x 牙髓不算牙周。
+m 釉死質活。
+#### 腹膜內還是腹膜後 | gi-anat-1 | dg-0-8,dg-7-17,dg-8-21,dg-11-15,dg-11-19,dg-11-34 | retroperitoneal|腹膜後|腹膜外|intraperitoneal | 考過多次
+|腹膜後|備註|
+|胰|尾巴除外|
+|十二指腸|2–4 段|
+|升、降結腸|後來才貼上|
+|腎、輸尿管|一開始就在|
+1 大腸由頭到尾：內後內後內後。
+x 橫結腸、乙狀結腸在腹膜內。
+m 有繫膜就在內。
+#### 小網膜與網膜孔 | gi-anat-1 | dg-8-22,dg-11-2,dg-11-58,dg-11-64,dg-11-89,dg-11-98 | omentum|epiploic|網膜|lesser sac | 考過多次
+|網膜孔|邊界|
+|前|肝十二指腸韌帶|
+|後|下腔靜脈|
+|上|肝尾葉|
+|下|十二指腸第一段|
+1 游離緣有膽管、肝固有動脈、門靜脈。
+x 主動脈和鐮狀韌帶都不是邊界。
+m 前三寶，後腔靜。
+#### 大腸的外觀 | gi-anat-2 | dg-8-32,dg-2-2,dg-1-11,dg-1-12,dg-7-39,dg-0-13 | teniae|haustra|epiploic append|結腸帶|rectum|直腸 | 考過多次
+1 三寶：結腸帶、結腸袋、脂肪垂。
+1 三條帶子在闌尾根部會合。
+x 直腸沒有三寶；肛柱在肛管。
+m 帶袋垂。
+#### 齒狀線上下 | gi-anat-2 | dg-7-43,dg-11-28,dg-11-78,dg-11-37,h-gb6 | anal|pectinate|proctodeum|肛管|hemorrhoid | 考過多次
+|線|上|下|
+|來源|後腸|外胚層|
+|神經|自主，不痛|體神經，痛|
+|靜脈|門脈|體循環|
+|淋巴|內髂|淺腹股溝|
+1 直腸下動脈來自陰部內動脈，上動脈來自 IMA。
+x 內痔不痛，外痔很痛。
+m 上內下外，下面會痛。
+#### 肝臟的 H 字 | gi-anat-2 | dg-7-29,dg-7-30,dg-11-27,dg-11-97,dg-11-99,dg-2-5 | liver lobe|caudate|quadrate|bare area|裸區|ligamentum | 考過多次
+|位置|構造|
+|右前|膽囊|
+|右後|下腔靜脈|
+|左前|肝圓韌帶（臍靜脈）|
+|左後|靜脈韌帶（靜脈導管）|
+1 前方葉、後尾葉，中間是肝門。
+x 裸區由冠狀韌帶圍出來。
+m 前膽後腔。
+#### 中腸旋轉 | gi-anat-2 | dg-2-14,dg-11-25,dg-11-36,dg-11-42,dg-11-47,dg-11-82 | midgut|herniation|rotation|中腸|臍疝 | 考過多次
+|週|發生什麼|
+|6|擠進臍帶，轉 90 度|
+|10|回腹腔，再轉 180 度|
+1 軸是 SMA，逆時針共 270 度。空腸先回，盲腸最後。
+x 胃是順時針 90 度，別搞混。
+m 六出十回。
+#### 前腸長出的器官 | gi-anat-2 | dg-7-16,dg-2-10,dg-8-35,dg-11-79,dg-11-81,dg-11-96,dg-11-54 | septum transversum|liver bud|pancreatic bud|Kupffer|肝芽|胰芽 | 考過多次
+|東西|來源|
+|肝細胞、膽道|內胚層|
+|Kupffer、造血|橫膈中胚層|
+|鉤突、主胰管|腹胰芽|
+|胰體尾、副胰管|背胰芽|
+1 第 6 週造血，第 12 週做膽汁。
+x Kupffer 不是內胚層。
+m 腹主背副。
+#### 哪一段腸子 | gi-histo | dg-1-3,dg-7-36,dg-11-11,dg-0-11,dg-8-29,dg-7-37,dg-7-40,dg-7-33 | Brunner|Peyer|ileum|duodenum|goblet|迴腸|杯狀 | 考過多次
+|段|認它|
+|十二指腸|Brunner 腺|
+|迴腸|Peyer 氏斑|
+|大腸|沒絨毛、杯狀細胞多|
+1 腺體到黏膜下層的只有食道和十二指腸。
+x Peyer 氏斑沒有被膜。
+m 十 B 迴 P。
+#### 增加面積的三招 | gi-histo | dg-0-14,dg-1-5,dg-0-12,dg-8-26,dg-8-41,dg-7-32 | plicae|villi|microvilli|striated border|微絨毛|circular fold | 考過多次
+|構造|倍數|包含|
+|環狀皺褶|3|黏膜＋黏膜下層|
+|絨毛|10|黏膜|
+|微絨毛|20|細胞膜|
+1 三個相乘，面積放大 600 倍。
+x 肉眼只看得到環狀皺褶。
+m 三十二十。
+#### 胃腺的細胞 | gi-histo | dg-3-16,dg-1-22,dg-7-25,dg-7-26,dg-10-30,dg-11-50 | parietal|chief cell|gastric gland|pyloric gland|壁細胞|胃腺 | 考過多次
+|細胞|分泌|
+|表面黏液|黏液、HCO₃⁻|
+|壁細胞|HCl、內在因子|
+|主細胞|胃蛋白酶原|
+|G / D|gastrin / somatostatin|
+1 壁細胞粒線體多所以紅，主細胞 RER 多所以藍。
+x 幽門腺是黏液腺。胃沒有杯狀細胞。
+m 壁紅主藍。
+#### 唾腺和胰臟怎麼分 | gi-histo | dg-0-4,dg-7-23,dg-7-24,dg-7-31,dg-8-24,dg-8-19,dg-7-45 | striated duct|centroacinar|serous demilune|intercalated|紋管 | 考過多次
+|構造|唾腺|胰臟|
+|紋狀管|有|沒有|
+|腺泡中心細胞|沒有|有|
+|肌上皮|有|沒有|
+1 紋狀管頷下腺最長，閏管腮腺最長。
+x 漿液半月是固定造成的假象。
+m 看到中心就是胰。
+#### 肝小葉的細胞與流向 | gi-histo | dg-7-27,dg-7-28,dg-8-31,dg-11-55,dg-11-90,dg-11-92 | canaliculi|portal triad|Kupffer|Disse|膽小管|肝竇 | 考過多次
+|細胞|在哪|做什麼|
+|Kupffer|肝竇|吞噬|
+|星狀|狄氏間隙|存維生素 A，纖維化|
+1 血往中央靜脈，膽汁往外。
+x 膽小管的壁就是肝細胞膜。
+m 血進膽出。
+#### 慢波與 MMC | gi-physio | dg-3-2,dg-5-6,dg-6-19,dg-4-21,dg-6-2,dg-4-22 | slow wave|Cajal|migrating|motilin|慢波 | 考過多次
+1 ICC 做慢波，Ca²⁺ 進來才收縮。
+1 MMC 空腹每 90 分鐘一次，motilin 啟動。
+x 慢波本身不等於收縮。
+m 餓才掃地。
+#### 誰推壁細胞 | gi-physio | dg-3-8,dg-7-9,dg-6-13,dg-6-9,dg-6-17,dg-5-5 | HCl|gastric acid|histamine|somatostatin|proton pump|胃酸 | 考過多次
+|訊號|路徑|
+|ACh|M3，Ca²⁺|
+|Gastrin|直接＋經 ECL|
+|組織胺|H2，cAMP|
+|Somatostatin、PGE₂|煞車|
+1 胃不酸，gastrin 就升高。
+x Cl⁻/HCO₃⁻ 交換不直接用 ATP。
+m 三油門一煞車。
+#### 腸道荷爾蒙 | gi-physio | dg-6-28,dg-5-15,dg-3-7,dg-3-1,dg-6-29,dg-9-1 | cholecystokinin|secretin|GIP|incretin|ghrelin|CCK | 考過多次
+|荷爾蒙|誰叫它|做什麼|
+|CCK|脂肪、胺基酸|膽囊縮、胰酵素|
+|Secretin|酸|HCO₃⁻|
+|GIP|葡萄糖、脂肪|胰島素|
+1 CCK 少了，胰臟腺泡會萎縮。
+x GIP 不是胺基酸叫出來的。
+m I 油 S 酸 K 糖。
+#### 誰在哪裡吸收 | gi-physio | dg-6-3,dg-4-2,dg-6-10,dg-3-3,dg-5-21,dg-3-13,dg-4-3 | absorption|SGLT|GLUT|vitamin B12|chylomicron|吸收 | 考過多次
+|東西|怎麼進去|
+|葡萄糖、半乳糖|SGLT1|
+|果糖|GLUT5|
+|長鏈脂肪酸|乳糜微粒，淋巴|
+|中鏈脂肪酸|門靜脈|
+1 十二指腸收鐵鈣，迴腸末端收 B12 和膽鹽。
+x 鐵要變 Fe²⁺ 才進得去。
+m 頂五底二。
+#### 腹瀉與電解質 | gi-physio | dg-3-12,dg-3-14,dg-3-15,dg-6-7,dg-6-20,dg-5-25,h-gp5 | diarrhea|cholera|colon|terminal ileum|霍亂 | 考過多次
+|情況|血液|
+|嘔吐|代謝性鹼、低血鉀|
+|腹瀉|代謝性酸、低血鉀|
+1 霍亂：cAMP 開 Cl⁻ 通道。SGLT1 沒壞，所以口服補液有效。
+x 大腸淨分泌 K⁺ 和 HCO₃⁻。
+m 吐鹼拉酸。

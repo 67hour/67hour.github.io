@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "dg-0-2",
+  "source": "考古（解剖組織）",
+  "num": 2,
+  "stem": "Which one of the followings is covered by non-keratinized stratified squamous epithelium?",
+  "options": [
+   "Outside of the lip",
+   "Uvula",
+   "Dorsum of the tongue",
+   "Salivary glands"
+  ],
+  "answer": 1,
+  "explain": "**懸壅垂**。唇的外面是皮膚；舌背是特殊黏膜；唾腺不是這種上皮。",
+  "tags": [],
+  "zh": "哪個蓋著非角質化複層鱗狀上皮？",
+  "rep": [
+   "解剖與皮膚"
+  ]
+ },
+ {
+  "id": "dg-0-3",
+  "source": "考古（解剖組織）",
+  "num": 3,
+  "stem": "The major distribution of the fungiform papillae of the tongue is ?",
+  "options": [
+   "Tip",
+   "Root",
+   "Body",
+   "Lateral"
+  ],
+  "answer": 0,
+  "explain": "**舌尖**。輪廓乳頭排在界溝前面，葉狀在舌側緣，絲狀到處都有。",
+  "tags": [],
+  "zh": "蕈狀乳頭主要分布在舌頭哪裡？",
+  "rep": [
+   "解剖與皮膚"
+  ]
+ },
+ {
+  "id": "dg-0-4",
+  "source": "考古（解剖組織）",
+  "num": 4,
+  "stem": "In the human, striated ducts are easily observed in the ?",
+  "options": [
+   "Parotid gland",
+   "Submandibular gland",
+   "Sublingual gland",
+   "Labial gland"
+  ],
+  "answer": 1,
+  "explain": "**頷下腺**，紋狀管最長。腮腺是閏管最長，舌下腺兩種都短。",
+  "tags": [],
+  "zh": "人體哪裡最容易看到紋狀管？",
+  "rep": [
+   "胚胎組織"
+  ]
+ },
+ {
+  "id": "dg-0-11",
+  "source": "考古（解剖組織）",
+  "num": 11,
+  "stem": "Peyer’s patches are found mostly in the：",
+  "options": [
+   "Stomach",
+   "Duodenum",
+   "Jejunum",
+   "Ileum",
+   "Colon"
+  ],
+  "answer": 3,
+  "explain": "**迴腸**。愈靠近大腸細菌愈多，免疫駐軍也愈多。",
+  "tags": [],
+  "zh": "Peyer 氏斑最多在哪裡？"
+ },
+ {
+  "id": "dg-0-12",
+  "source": "考古（解剖組織）",
+  "num": 12,
+  "stem": "Which structure protrudes only from the mucosa?",
+  "options": [
+   "Gastric rugae",
+   "Villus",
+   "Circular folds",
+   "Microvilli"
+  ],
+  "answer": 1,
+  "explain": "**絨毛**。環狀皺褶和胃皺褶都連黏膜下層一起折。",
+  "tags": [],
+  "zh": "哪個只由黏膜突出來形成？"
+ },
+ {
+  "id": "dg-0-14",
+  "source": "考古（解剖組織）",
+  "num": 14,
+  "stem": "How many fold does striated border increase?",
+  "options": [
+   "3-fold",
+   "10-fold",
+   "20-fold",
+   "30-fold"
+  ],
+  "answer": 2,
+  "explain": "**20 倍**。環狀皺褶 3 倍、絨毛 10 倍、微絨毛 20 倍，乘起來 600 倍。",
+  "tags": [],
+  "zh": "刷狀緣（微絨毛）讓吸收面積增加幾倍？"
+ },
+ {
+  "id": "dg-1-3",
+  "source": "考古（解剖與皮膚）",
+  "num": 3,
+  "stem": "In the tunica of submucosa of GI tract, you can find out （a: Brunner gland, b: intestinal crypt, c: esophageal gland, d: cardiac gland, e: duodenal gland）",
+  "options": [
+   "a, b, c",
+   "a, c, d",
+   "a, c, e",
+   "a, d, e"
+  ],
+  "answer": 2,
+  "explain": "**a、c、e**。全消化道只有食道和十二指腸的腺體長到黏膜下層。",
+  "tags": [],
+  "zh": "消化道的黏膜下層看得到哪些？（a Brunner 腺、b 腸腺、c 食道腺、d 胃腺、e Meissner 神經叢）"
+ },
+ {
+  "id": "dg-1-5",
+  "source": "考古（解剖與皮膚）",
+  "num": 5,
+  "stem": "Which structure can be seen with the naked eye?",
+  "options": [
+   "Circular folds",
+   "Villi",
+   "Intestinal glands",
+   "Striated border"
+  ],
+  "answer": 0,
+  "explain": "**環狀皺褶**。絨毛約 1 mm 要放大，微絨毛要電子顯微鏡。",
+  "tags": [],
+  "zh": "哪個肉眼看得到？"
+ },
+ {
+  "id": "dg-1-7",
+  "source": "考古（解剖與皮膚）",
+  "num": 7,
+  "stem": "Which structure does not belong to the smooth muscle?",
+  "options": [
+   "Arrector pili muscle",
+   "Muscularis mucosa",
+   "Muscularis in the first third of the esophagus",
+   "Muscularis in the wall of blood vessel"
+  ],
+  "answer": 2,
+  "explain": "**食道上 1/3 的肌肉層是骨骼肌**，因為來自咽弓。中間混合，下面全是平滑肌。",
+  "tags": [],
+  "zh": "哪個不是平滑肌？"
+ },
+ {
+  "id": "dg-1-17",
+  "source": "考古（解剖與皮膚）",
+  "num": 17,
+  "stem": "Which one of the following is false statement about the oral cavity?",
+  "options": [
+   "Outside surface of the lip is a thin skin.",
+   "Inside surface of the lip has seromucous glands in the dermis.",
+   "Filiform papillae are covered by the highly keratinized stratified squamous epithelium.",
+   "Vallate papillae possess the taste buds at their lateral side."
+  ],
+  "answer": 1,
+  "explain": "唇內側是黏膜，腺體在**固有層或黏膜下層**。「真皮」是皮膚才有的說法。",
+  "tags": [],
+  "zh": "關於口腔，哪個錯誤？"
+ },
+ {
+  "id": "dg-1-22",
+  "source": "考古（解剖與皮膚）",
+  "num": 22,
+  "stem": "Which cell of the gastric gland exhibits the feature of acidophilic cytoplasm?",
+  "options": [
+   "mucous neck cell",
+   "parietal cell",
+   "chief cell",
+   "enteroendocrine cell"
+  ],
+  "answer": 1,
+  "explain": "**壁細胞**。粒線體非常多，所以染成粉紅，像荷包蛋。主細胞 RER 多，染藍紫。",
+  "tags": [],
+  "zh": "胃腺裡哪種細胞的細胞質嗜酸性？"
+ },
+ {
+  "id": "dg-2-1",
+  "source": "考古（胚胎組織）",
+  "num": 1,
+  "stem": "Where can you find the Auerbach's plexus in the intestines?",
+  "options": [
+   "Mucosa",
+   "Submucosa",
+   "Muscularis",
+   "Serosa (or adventitia)"
+  ],
+  "answer": 2,
+  "explain": "**肌肉層**，夾在內環肌和外縱肌之間。Meissner 在黏膜下層。",
+  "tags": [],
+  "zh": "腸道的 Auerbach 神經叢在哪裡？"
+ },
+ {
+  "id": "dg-3-16",
+  "source": "考古（生理一）",
+  "num": 16,
+  "stem": "Which cells secrete mucin onto the gastric luminal surface to prevent ulceration of the lining wall?",
+  "options": [
+   "Superficial mucous cells",
+   "Mucous neck cells",
+   "Parietal cells",
+   "Enteroendocrine cells"
+  ],
+  "answer": 0,
+  "explain": "**表面黏液細胞**。它的黏液又厚又鹼，還含 HCO₃⁻。",
+  "tags": [],
+  "zh": "哪種細胞分泌黏液到胃表面防止潰瘍？"
+ },
+ {
+  "id": "dg-3-19",
+  "source": "考古（生理一）",
+  "num": 19,
+  "stem": "What is the function of Paneth cell?",
+  "options": [
+   "Undergo mitosis.",
+   "選項遺失",
+   "Secrete lysozyme and antibacterial agents."
+  ],
+  "answer": 2,
+  "explain": "分泌**溶菌酶和抗菌胜肽**，守在腸腺底部保護旁邊的幹細胞。",
+  "tags": [],
+  "zh": "Paneth 細胞做什麼？"
+ },
+ {
+  "id": "dg-7-21",
+  "source": "考古（105 年）",
+  "num": 21,
+  "stem": "分泌漿液性的腺體 von Ebner’s gland 位於何處?",
+  "options": [
+   "食道",
+   "十二指腸",
+   "舌頭",
+   "牙齦"
+  ],
+  "answer": 2,
+  "explain": "**舌頭**，輪廓乳頭的溝底。它像沖水馬桶，把舊味道沖掉才嘗得到新味道。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-22",
+  "source": "考古（105 年）",
+  "num": 22,
+  "stem": "牙齒構造中，為身體器官中最硬，且不具有生命的部分是?",
+  "options": [
+   "釉質(enamel)",
+   "牙本質(dentin)",
+   "牙骨質(cementum)",
+   "牙周膜(periodontal membrane)"
+  ],
+  "answer": 0,
+  "explain": "**琺瑯質**。做它的細胞在長牙時就死了，所以蛀掉不會再長。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-23",
+  "source": "考古（105 年）",
+  "num": 23,
+  "stem": "唾液腺中之橫紋管(striated duct)的特徵是?",
+  "options": [
+   "因介於腺泡(acinus)和間管(intercalated duct)之間而得名",
+   "細胞基部胞膜向內摺入(infolding)，基部並有許多粒線體",
+   "屬於小葉間管(interlobular)",
+   "舌下腺最明顯"
+  ],
+  "answer": 1,
+  "explain": "**基底膜內摺＋一排粒線體**，看起來像條紋。它要大量主動運輸，把 Na⁺、Cl⁻ 收回來。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-24",
+  "source": "考古（105 年）",
+  "num": 24,
+  "stem": "下列何者不在舌下腺中?",
+  "options": [
+   "漿細胞",
+   "黏液細胞",
+   "排管細胞",
+   "腺泡中央細胞"
+  ],
+  "answer": 3,
+  "explain": "**腺泡中心細胞只有胰臟有**。看到它就知道不是唾腺。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-25",
+  "source": "考古（105 年）",
+  "num": 25,
+  "stem": "下列何者不為胃壁細胞(parietal cell)之特徵?",
+  "options": [
+   "具有胞內小管(intracellular canaliculus)",
+   "分泌胃蛋白酶原(pepsinogen)",
+   "分泌鹽酸",
+   "分泌 intrinsic factor"
+  ],
+  "answer": 1,
+  "explain": "胃蛋白酶原由**主細胞**分泌。壁細胞分泌 HCl 和內在因子。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-26",
+  "source": "考古（105 年）",
+  "num": 26,
+  "stem": "幽門腺(pyloric gland)主要含有下列何種細胞",
+  "options": [
+   "黏液細胞(mucous cell)",
+   "主細胞(chief cell)",
+   "杯狀細胞(goblet cell)",
+   "壁細胞(parietal cell)"
+  ],
+  "answer": 0,
+  "explain": "**黏液細胞**。幽門腺另外還有 G 細胞和 D 細胞。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-27",
+  "source": "考古（105 年）",
+  "num": 27,
+  "stem": "肝臟所製造的膽汁，需經由輸送小管(canaliculi)輪流輸送，其管壁構造由何形成?",
+  "options": [
+   "肝細胞的細胞膜",
+   "內皮細胞(endothelial cell)",
+   "纖維母細胞(fibroblast)",
+   "方形上皮細胞(cuboid epithelial cell)"
+  ],
+  "answer": 0,
+  "explain": "**肝細胞自己的細胞膜**。兩顆肝細胞各凹一半，靠緊密接合封起來，所以膽小管沒有自己的上皮。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-28",
+  "source": "考古（105 年）",
+  "num": 28,
+  "stem": "Portal triad 是指?",
+  "options": [
+   "膽管、肝静脈、肝動脈",
+   "膽管、門静脈、肝動脈",
+   "膽管、門静脈、肝静脈",
+   "中央静脈、門静脈、肝静脈"
+  ],
+  "answer": 1,
+  "explain": "**膽管、門靜脈、肝動脈**。血往中央靜脈流，膽汁往外流。",
+  "tags": [],
+  "zh": "門脈三合體是指哪三個？"
+ },
+ {
+  "id": "dg-7-31",
+  "source": "考古（105 年）",
+  "num": 31,
+  "stem": "胰臟的特性為：",
+  "options": [
+   "外分泌腺有紋管(striated ducts)",
+   "外分泌腺部分有漿液性腺泡(serous acini)",
+   "內分泌腺部分為蘇木素與伊紅(H&E)深染之胰島(islets of Langerhans)",
+   "胰島中分泌升糖素(glucagon)者為β細胞"
+  ],
+  "answer": 1,
+  "explain": "**漿液性腺泡**。胰臟沒有紋狀管，但有腺泡中心細胞。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-32",
+  "source": "考古（105 年）",
+  "num": 32,
+  "stem": "小腸上皮細胞(epithelial cell)頂表面上的 striated border 由何者形成?",
+  "options": [
+   "Cilia",
+   "Stereocilia",
+   "Microvilli",
+   "Surface folds"
+  ],
+  "answer": 2,
+  "explain": "**微絨毛**。裡面有肌動蛋白撐著，表面嵌著雙醣酶、腸激酶。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-33",
+  "source": "考古（105 年）",
+  "num": 33,
+  "stem": "有關 Peyer's patch 的敘逑，何者錯誤?",
+  "options": [
+   "有明顯的 capsule 包裹在外",
+   "是聚集的淋巴構造",
+   "分布在迴腸",
+   "Germinal center 有大而明顯的 B 淋巴球"
+  ],
+  "answer": 0,
+  "explain": "Peyer 氏斑**沒有被膜**，是散在的淋巴組織，不是淋巴器官。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-34",
+  "source": "考古（105 年）",
+  "num": 34,
+  "stem": "下列何種細胞同時存在於胃壁及腸壁?",
+  "options": [
+   "Enteroendocrine cell",
+   "Goblet cell",
+   "Parietal cell",
+   "Paneth cell"
+  ],
+  "answer": 0,
+  "explain": "**腸內分泌細胞**，從胃到大腸都有。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-35",
+  "source": "考古（105 年）",
+  "num": 35,
+  "stem": "下列何者 Paneth cell 數量最多?",
+  "options": [
+   "食道",
+   "胃",
+   "十二指腸",
+   "結腸"
+  ],
+  "answer": 2,
+  "explain": "**十二指腸**（四個選項裡只有它是小腸）。食道、胃沒有，正常結腸也幾乎沒有。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-36",
+  "source": "考古（105 年）",
+  "num": 36,
+  "stem": "下列有關腸壁構造的敘述中，何者錯誤?",
+  "options": [
+   "Brunner’s gland 位於 mucosa",
+   "Goblet cell 位於 epithelium 間",
+   "Peyer’s patches 是聚集的淋巴組織",
+   "Paneth cell 內含有許多酵素原顆粒"
+  ],
+  "answer": 0,
+  "explain": "Brunner 腺在**黏膜下層**。這是認出十二指腸的關鍵。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-37",
+  "source": "考古（105 年）",
+  "num": 37,
+  "stem": "空腸與迴腸的比較，下列何者為迴腸的特徵?",
+  "options": [
+   "管腔大且管壁厚",
+   "Plicae circulars",
+   "Peyer’s patches",
+   "Appendices epiploicae"
+  ],
+  "answer": 2,
+  "explain": "**Peyer 氏斑**。空腸的特徵是環狀皺褶又高又密。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-38",
+  "source": "考古（105 年）",
+  "num": 38,
+  "stem": "小腸具有下列何特徵?",
+  "options": [
+   "Plicae circularis",
+   "Teniae coli",
+   "Appendices epiploicae",
+   "由腸繫膜下動脈供應血液"
+  ],
+  "answer": 0,
+  "explain": "**環狀皺褶（plicae circulares）**。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-40",
+  "source": "考古（105 年）",
+  "num": 40,
+  "stem": "下列何者是結腸的組織特徵?",
+  "options": [
+   "有 plicae circularis",
+   "有絨毛",
+   "有中央乳糜管",
+   "有很多杯狀細胞"
+  ],
+  "answer": 3,
+  "explain": "**很多杯狀細胞**，沒有絨毛。水被吸乾了，要靠黏液潤滑。",
+  "tags": []
+ },
+ {
+  "id": "dg-7-45",
+  "source": "考古（105 年）",
+  "num": 45,
+  "stem": "Intercalated duct 在下列何者最不易被發現?",
+  "options": [
+   "胰臟",
+   "耳下腺",
+   "舌下腺",
+   "頷下腺"
+  ],
+  "answer": 2,
+  "explain": "**舌下腺**幾乎全是黏液腺泡，閏管很短。",
+  "tags": []
+ },
+ {
+  "id": "dg-8-17",
+  "source": "考古（106 年）",
+  "num": 17,
+  "stem": "Which of the following papillae does not contain taste bud",
+  "options": [
+   "Fungiform papillae",
+   "Filiform papillae",
+   "Circumvallate papillae",
+   "Foliate papillae"
+  ],
+  "answer": 1,
+  "explain": "**絲狀乳頭**。它角質化，負責磨擦。",
+  "tags": [],
+  "zh": "哪種舌乳頭沒有味蕾？"
+ },
+ {
+  "id": "dg-8-19",
+  "source": "考古（106 年）",
+  "num": 19,
+  "stem": "Serous demilune",
+  "options": [
+   "in mixed units",
+   "serous cells are in peripheral",
+   "crescent-shaped groups",
+   "all of the above"
+  ],
+  "answer": 3,
+  "explain": "在混合腺、漿液細胞在外圍、呈月牙形，**都對**。它其實是固定造成的假象。",
+  "tags": [],
+  "zh": "關於漿液半月（serous demilune）？"
+ },
+ {
+  "id": "dg-8-23",
+  "source": "考古（106 年）",
+  "num": 23,
+  "stem": "The innermost layer of the alimentary canal is referred to as the",
+  "options": [
+   "Serosa",
+   "Submucosa",
+   "Mucosa",
+   "Muscularis externa"
+  ],
+  "answer": 2,
+  "explain": "**黏膜（mucosa）**。由內往外：黏膜、黏膜下層、肌肉層、漿膜或外膜。",
+  "tags": [],
+  "zh": "消化道最內層叫什麼？"
+ },
+ {
+  "id": "dg-8-24",
+  "source": "考古（106 年）",
+  "num": 24,
+  "stem": "Which of the following cell is NOT in the sublingual gland",
+  "options": [
+   "Serous cells",
+   "Mucous cells",
+   "Myoepithelial cells",
+   "Centroacinar cells"
+  ],
+  "answer": 3,
+  "explain": "**腺泡中心細胞**，胰臟專屬。",
+  "tags": [],
+  "zh": "哪種細胞不在舌下腺？"
+ },
+ {
+  "id": "dg-8-25",
+  "source": "考古（106 年）",
+  "num": 25,
+  "stem": "Which of the following description is incorrect",
+  "options": [
+   "parietal cells have canaliculi",
+   "Mucus-secreting cells predominant in cardiac glands",
+   "Chief cells are the source of the digestive enzymes pepsin and lipase",
+   "Pyloric glands have serous-secreting cells but they also contain neuroendocrine cells"
+  ],
+  "answer": 3,
+  "explain": "**幽門腺分泌黏液，不是漿液**。其他三個都對。",
+  "tags": [],
+  "zh": "哪個敘述錯誤？"
+ },
+ {
+  "id": "dg-8-26",
+  "source": "考古（106 年）",
+  "num": 26,
+  "stem": "Deep folds of both mucosa and submucosa in the small intestine that increase surface are known as",
+  "options": [
+   "Circular folds (plicae circulares)",
+   "Microvilli",
+   "Haustra",
+   "Villi"
+  ],
+  "answer": 0,
+  "explain": "**環狀皺褶（plicae circulares）**。",
+  "tags": [],
+  "zh": "小腸裡黏膜加黏膜下層的深褶叫什麼？"
+ },
+ {
+  "id": "dg-8-27",
+  "source": "考古（106 年）",
+  "num": 27,
+  "stem": "Cell abundant within the large intestine that produce large amounts of lubricating mucus to aid in the passage of feces to the end of the digestive tract are called",
+  "options": [
+   "Parietal cells",
+   "Chief cells",
+   "Goblet cells",
+   "Enteroendocrine cells"
+  ],
+  "answer": 2,
+  "explain": "**杯狀細胞**。",
+  "tags": [],
+  "zh": "大腸裡大量分泌黏液幫糞便通過的細胞是？"
+ },
+ {
+  "id": "dg-8-28",
+  "source": "考古（106 年）",
+  "num": 28,
+  "stem": "Paneth’s cells",
+  "options": [
+   "are present in the crypts of Lieberkühn of the colon",
+   "are antigen-presenting cells",
+   "manufacture and release chondroitin sulfate",
+   "manufacture and release lysozymes"
+  ],
+  "answer": 3,
+  "explain": "**製造並釋放溶菌酶**，在小腸腺底部，顆粒嗜酸性，染成鮮紅。",
+  "tags": [],
+  "zh": "Paneth 細胞？"
+ },
+ {
+  "id": "dg-8-29",
+  "source": "考古（106 年）",
+  "num": 29,
+  "stem": "The ileum is easily recognizable because",
+  "options": [
+   "it has glands in the submucosa",
+   "it has very few goblet cells",
+   "it has Peyer patches",
+   "its crypts of Lieberkühn extend halfway to the muscularis mucosae"
+  ],
+  "answer": 2,
+  "explain": "**Peyer 氏斑**。",
+  "tags": [],
+  "zh": "迴腸好認，是因為有？"
+ },
+ {
+  "id": "dg-8-30",
+  "source": "考古（106 年）",
+  "num": 30,
+  "stem": "Which of the following structure compose the canaliculi of liver",
+  "options": [
+   "cell membrane of hepatocytes",
+   "endothelial cells",
+   "fibroblasts",
+   "cuboid epithelial cells"
+  ],
+  "answer": 0,
+  "explain": "**肝細胞的細胞膜**。",
+  "tags": [],
+  "zh": "膽小管的壁是什麼？"
+ },
+ {
+  "id": "dg-8-31",
+  "source": "考古（106 年）",
+  "num": 31,
+  "stem": "Portal triad",
+  "options": [
+   "Bile duct, portal vein, hepatic artery",
+   "Bile duct, hepatic vein, hepatic artery",
+   "Bile duct, portal vein, portal artery",
+   "Central vein, portal vein, portal artery"
+  ],
+  "answer": 0,
+  "explain": "**膽管、門靜脈、肝動脈**。",
+  "tags": [],
+  "zh": "門脈三合體是？"
+ },
+ {
+  "id": "dg-8-33",
+  "source": "考古（106 年）",
+  "num": 33,
+  "stem": "Which of the following depiction is correct?",
+  "options": [
+   "Brunner’s glands are limited to the submucosa of the duodenum",
+   "Goblet cells are most numerous in the distal small intestine",
+   "The duodenum is in the upper abdomen and is mostly retroperitoneal",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "Brunner 腺只在十二指腸黏膜下層；杯狀細胞往小腸尾端愈來愈多；十二指腸大多在腹膜後。**都對**。",
+  "tags": [],
+  "zh": "哪個敘述正確？"
+ },
+ {
+  "id": "dg-8-38",
+  "source": "考古（106 年）",
+  "num": 38,
+  "stem": "Which of the following depiction is incorrect?",
+  "options": [
+   "triated ducts elongated granules are enclosed in the infoldings",
+   "The striated ducts are located between a secretory acinus and a larger duct",
+   "Excretory ducts, which are the larger ducts that empty into the oral cavity",
+   "Mucous cells have a pyramidal shape, with a relatively wide basal surface facing the basal lamina and a small apical surface facing the lumen of the acinus"
+  ],
+  "answer": 3,
+  "explain": "**錐狀是漿液細胞**。黏液細胞偏柱狀，核被壓扁在底部。",
+  "tags": [],
+  "zh": "哪個敘述錯誤？"
+ },
+ {
+  "id": "dg-8-40",
+  "source": "考古（106 年）",
+  "num": 40,
+  "stem": "Which of the following depiction is correct?",
+  "options": [
+   "Muscularis mucosae forms the boundary between epithelium and submucosa",
+   "The circular skeletal muscle layer forms superior esophageal sphincter",
+   "Serosa is continuous with both the mesentery and the lining of abdominal cavity",
+   "Lamina propria composed of smooth muscle"
+  ],
+  "answer": 2,
+  "explain": "**漿膜和繫膜、壁層腹膜是連續的一片**。黏膜肌層隔開黏膜和黏膜下層；固有層是疏鬆結締組織。",
+  "tags": [],
+  "zh": "哪個敘述正確？"
+ },
+ {
+  "id": "dg-8-41",
+  "source": "考古（106 年）",
+  "num": 41,
+  "stem": "The fingerlike projections of the small intestine increase the surface area and are known as _____.",
+  "options": [
+   "Haustra",
+   "Cilia",
+   "Villi",
+   "Regae"
+  ],
+  "answer": 2,
+  "explain": "**絨毛（villi）**。",
+  "tags": [],
+  "zh": "小腸增加表面積的指狀突起叫？"
+ },
+ {
+  "id": "dg-10-28",
+  "source": "考古（110 年）",
+  "num": 28,
+  "stem": "Which of the following possesses specialized mucosa?",
+  "options": [
+   "ventral surface of the tongue",
+   "attached gingiva",
+   "dorsal surface of the tongue",
+   "buccal mucosa"
+  ],
+  "answer": 2,
+  "explain": "**舌背**，因為有味蕾。",
+  "tags": [],
+  "zh": "哪裡是特殊黏膜？"
+ },
+ {
+  "id": "dg-10-30",
+  "source": "考古（110 年）",
+  "num": 30,
+  "stem": "Which of the followings depiction is incorrect",
+  "options": [
+   "Chief cells are the source of the digestive enzymes pepsin and lipase",
+   "Parietal cells have canaliculi",
+   "Pyloric glands have serous-secreting cells but they also contain neuroendocrine cells",
+   "Mucus-secreting cells predominate in cardiac glands"
+  ],
+  "answer": 2,
+  "explain": "幽門腺是**黏液腺**，不是漿液腺。",
+  "tags": [],
+  "zh": "哪個敘述錯誤？"
+ },
+ {
+  "id": "dg-10-19",
+  "source": "考古（110 年）",
+  "num": 19,
+  "stem": "Which of the following cells is present in the mucosa of the stomach and manufactures visible mucus?",
+  "options": [
+   "chief cells",
+   "mucous neck cells",
+   "surface lining cells",
+   "parietal cells (oxyntic cells)"
+  ],
+  "answer": 1,
+  "explain": "**黏液頸細胞**。表面黏液細胞分泌的是厚厚一層凝膠。",
+  "tags": [],
+  "zh": "胃黏膜裡哪種細胞分泌可溶性黏液？"
+ },
+ {
+  "id": "dg-11-4",
+  "source": "國考練習（系上整理）",
+  "num": 4,
+  "stem": "下列有關皮氏結（Peyer's patch）的敘述，何者錯誤？",
+  "options": [
+   "增殖中心（Germinal center）有大而明顯的 B 淋巴球",
+   "分布在迴腸",
+   "有明顯的被膜（capsule）包裹在外",
+   "是聚集的淋巴構造"
+  ],
+  "answer": 2,
+  "explain": "Peyer 氏斑**沒有被膜**。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-7",
+  "source": "國考練習（系上整理）",
+  "num": 7,
+  "stem": "下列哪一種舌乳突（papillae）內沒有味蕾？",
+  "options": [
+   "葉狀乳突",
+   "絲狀乳突",
+   "輪廓狀乳突",
+   "蕈狀乳突"
+  ],
+  "answer": 1,
+  "explain": "**絲狀乳突**沒有味蕾。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-9",
+  "source": "國考練習（系上整理）",
+  "num": 9,
+  "stem": "關於肝臟，選出錯誤之敘述：",
+  "options": [
+   "門脈三合體（portal triads）包括門靜脈、肝動脈及膽管",
+   "庫氏細胞（Kupffer's cell）位狄氏間隙（space of Disse）內",
+   "膽微管（bile canaliculi）是由相鄰肝細胞膜圍成之管狀空隙",
+   "肝竇（liver sinusoid）具不連續而穿孔之內皮細胞"
+  ],
+  "answer": 1,
+  "explain": "**Kupffer 細胞在肝竇裡**，貼著內皮。狄氏間隙裡的是貯脂（星狀）細胞。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-11",
+  "source": "國考練習（系上整理）",
+  "num": 11,
+  "stem": "消化道中，分泌腺位於黏膜下層（submucosa）的是：",
+  "options": [
+   "胃",
+   "迴腸",
+   "十二指腸",
+   "空腸"
+  ],
+  "answer": 2,
+  "explain": "**十二指腸的 Brunner 腺**。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-14",
+  "source": "國考練習（系上整理）",
+  "num": 14,
+  "stem": "下列關於舌面乳突（papillae）的敘述，何者正確？",
+  "options": [
+   "輪廓乳突（circumvallate papillae）外圍圓形溝，舌腺的導管開口於此",
+   "葉狀乳突（foliate papillae）於舌後呈 V 形分佈",
+   "絲狀乳突（filiform papillae）角質化，具味蕾（taste buds）",
+   "蕈狀乳突（fungiform papillae）的數目最多，集中分佈於舌根"
+  ],
+  "answer": 0,
+  "explain": "**輪廓乳突的溝底有 von Ebner 腺**。絲狀沒有味蕾而且最多；蕈狀集中在舌尖。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-16",
+  "source": "國考練習（系上整理）",
+  "num": 16,
+  "stem": "大腸組織中，下列何者最少？",
+  "options": [
+   "潘氏細胞（Paneth cells）",
+   "腸內分泌細胞（enteroendocrine cells）",
+   "杯狀細胞（goblet cells）",
+   "黏膜上皮細胞（epithelial cells of mucosa）"
+  ],
+  "answer": 0,
+  "explain": "**Paneth 細胞**。正常大腸幾乎沒有，出現代表慢性發炎。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-29",
+  "source": "國考練習（系上整理）",
+  "num": 29,
+  "stem": "胰臟之腺泡中央細胞（centroacinar cells）的來源是什麼？",
+  "options": [
+   "小葉間管（interlobular duct）細胞",
+   "蘭氏小島（islet of Langerhans）細胞",
+   "產酵素細胞（zymogenic cells）",
+   "閨管（intercalated duct）細胞"
+  ],
+  "answer": 3,
+  "explain": "**閏管**伸進腺泡裡的那一段，就是腺泡中心細胞。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-38",
+  "source": "國考練習（系上整理）",
+  "num": 38,
+  "stem": "腸道哪一部份的管壁含最多的杯狀細胞（Goblet cells）？",
+  "options": [
+   "空腸（Jejunum）",
+   "十二指腸（Duodenum）",
+   "結腸（Colon）",
+   "迴腸（Ileum）"
+  ],
+  "answer": 2,
+  "explain": "**結腸**。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-50",
+  "source": "國考練習（系上整理）",
+  "num": 50,
+  "stem": "在胃內具有\"荷包蛋（fried egg）\"外觀和細胞內小管（intracellular canaliculi）並可分泌鹽酸的細胞 是：",
+  "options": [
+   "潘氏細胞（paneth cell）",
+   "腸內分泌細胞（enteroendocrine cells）",
+   "主細胞（chief cells）",
+   "壁細胞（parietal cells）"
+  ],
+  "answer": 3,
+  "explain": "**壁細胞**。胞內小管一打開，表面積大增，氫離子幫浦就搬到表面去泵酸。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-51",
+  "source": "國考練習（系上整理）",
+  "num": 51,
+  "stem": "有關梅氏神經叢（Meissner's plexus）的敘述，何者正確？",
+  "options": [
+   "分布在消化道肌肉層中",
+   "調節黏膜層蠕動與腺體之分泌",
+   "類似交感神經有刺激括約肌的功能",
+   "在漿膜層常見"
+  ],
+  "answer": 1,
+  "explain": "**調節黏膜的動作和腺體分泌**。Meissner 管分泌，Auerbach 管運動。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-53",
+  "source": "國考練習（系上整理）",
+  "num": 53,
+  "stem": "\"不存在\"於肝臟之狄氏空間（space of disse）內的構造是：",
+  "options": [
+   "網狀纖維（reticular fiber）",
+   "肝細胞的微絨毛（Microvilli of Hepatic cells）",
+   "紅血球",
+   "脂肪貯藏細胞（Fat-storing cells, Lipocytes）"
+  ],
+  "answer": 2,
+  "explain": "**紅血球**進不去。內皮的孔讓血漿通過，血球太大留在肝竇。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-55",
+  "source": "國考練習（系上整理）",
+  "num": 55,
+  "stem": "肝臟中具吞噬作用的細胞是何種細胞？",
+  "options": [
+   "庫氏細胞（Kupffer cells）",
+   "貯脂細胞（fat-storing cells）",
+   "肝細胞（hepatocytes）",
+   "肝竇內襯細胞（sinusoidal lining cells）"
+  ],
+  "answer": 0,
+  "explain": "**Kupffer 細胞**，肝裡的巨噬細胞。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-57",
+  "source": "國考練習（系上整理）",
+  "num": 57,
+  "stem": "下列何種腺體屬於完全漿液腺（pure serous gland）？",
+  "options": [
+   "布隆納氏腺（Brunner's gland）",
+   "耳下腺（parotid gland）",
+   "頷下腺（submandibular gland）",
+   "舌下腺（sublingual gland）"
+  ],
+  "answer": 1,
+  "explain": "**腮腺**，純漿液性。舌下腺以黏液為主，頷下腺混合。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-65",
+  "source": "國考練習（系上整理）",
+  "num": 65,
+  "stem": "下列何者是結腸的組織特徵？",
+  "options": [
+   "有環狀皺襞",
+   "含有許多杯狀細胞",
+   "有絨毛",
+   "有中央乳糜管"
+  ],
+  "answer": 1,
+  "explain": "**含有許多杯狀細胞**。環狀皺襞、絨毛、乳糜管都是小腸的。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-73",
+  "source": "國考練習（系上整理）",
+  "num": 73,
+  "stem": "唾腺中之橫紋管（striated duct）的特徵是：",
+  "options": [
+   "因界於腺泡（acinus）和閨管（intercalated duct）之間而得名",
+   "在舌下腺（sublingual gland）最明顯",
+   "屬於小葉間管（interlobular duct）",
+   "細胞基部胞膜下內摺入（infoldings），基部並有許多粒腺體"
+  ],
+  "answer": 3,
+  "explain": "**基部胞膜內摺，加上許多粒線體**。它在頷下腺最明顯，屬於小葉內管。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-83",
+  "source": "國考練習（系上整理）",
+  "num": 83,
+  "stem": "下列有關膽囊之敘述，何者錯誤？",
+  "options": [
+   "具有單層柱狀上皮",
+   "黏膜之固有層（lamina propria）含豐富的微血管網",
+   "有發達的黏膜肌層（muscularis mucosae）",
+   "濃縮膽汁時，上皮細胞之間隙會擴大"
+  ],
+  "answer": 2,
+  "explain": "膽囊**沒有黏膜肌層，也沒有黏膜下層**。濃縮時水往細胞間隙走，所以間隙會變寬，那句是對的。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-90",
+  "source": "國考練習（系上整理）",
+  "num": 90,
+  "stem": "肝臟中，具有攝取和貯存維生素 A（vitaimn A）功能的細胞是：",
+  "options": [
+   "肝細胞（hepatic cell）",
+   "肝巨噬（庫氏）細胞（Hepatic macrophages of Kupffer cells）",
+   "肝竇內皮細胞（endothelial cells of hepatic sinusoid）",
+   "肝貯脂細胞（Fat-storing cells or lipocytes）"
+  ],
+  "answer": 3,
+  "explain": "**貯脂細胞（Ito、星狀細胞）**。平常存維生素 A，慢性發炎時變成肌纖維母細胞，造成肝硬化。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-91",
+  "source": "國考練習（系上整理）",
+  "num": 91,
+  "stem": "下列有關奧氏叢（Auerbach's plexus）的敘述，選擇錯誤的敘述：",
+  "options": [
+   "其內所含的神經細胞主要是副交感神經元",
+   "位於腸壁黏膜下層（submucosa）",
+   "與黏液腺的分泌無關",
+   "與平滑肌收縮有關"
+  ],
+  "answer": 1,
+  "explain": "Auerbach 神經叢在**肌肉層中間**，不在黏膜下層。",
+  "tags": []
+ },
+ {
+  "id": "dg-11-92",
+  "source": "國考練習（系上整理）",
+  "num": 92,
+  "stem": "下列何者構造不在肝門管（portal canal）內？",
+  "options": [
+   "肝靜脈分支（Br. of hepatic vein）",
+   "肝動脈分支（Br. of hepatic artery）",
+   "淋巴管（Lymph vessels）",
+   "肝門脈分支（Br. of portal vein）"
+  ],
+  "answer": 0,
+  "explain": "**肝靜脈**不在肝門管裡。血從中央靜脈收進肝靜脈，走另一條路。",
+  "tags": []
+ },
+ {
+  "id": "h-gh1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "休克時，肝小葉最先壞死的是哪一區？",
+  "options": [
+   "第 1 區",
+   "第 2 區",
+   "第 3 區",
+   "三區一起"
+  ],
+  "answer": 2,
+  "explain": "**第 3 區**靠中央靜脈，拿到的是最後的血，氧最少。acetaminophen 中毒也先壞這裡，因為 CYP450 最多。第 1 區則先遇到毒素和病毒性肝炎。",
+  "tags": []
+ },
+ {
+  "id": "h-gh2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "長期胃食道逆流的病人，食道下段切片看到柱狀上皮和杯狀細胞。這叫什麼？",
+  "options": [
+   "Barrett 食道",
+   "賁門腺異位",
+   "食道靜脈曲張",
+   "正常交界"
+  ],
+  "answer": 0,
+  "explain": "**Barrett 食道**：鱗狀上皮受不了酸，換成腸型柱狀上皮，屬於化生。胃本來沒有杯狀細胞，所以看到它就是「腸化生」，會增加腺癌風險。",
+  "tags": []
+ },
+ {
+  "id": "h-gh3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "Hirschsprung 病的嬰兒大便出不來，切片缺了什麼？",
+  "options": [
+   "杯狀細胞",
+   "Meissner 和 Auerbach 神經叢的神經節細胞",
+   "平滑肌",
+   "Cajal 細胞"
+  ],
+  "answer": 1,
+  "explain": "**神經嵴細胞沒有走到腸子尾端**。沒有神經節，那一段放鬆不了，一直縮著；真正脹大的是它上游的正常腸。",
+  "tags": []
+ },
+ {
+  "id": "h-gh4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "乳糜瀉（celiac disease）的小腸切片會看到？",
+  "options": [
+   "絨毛變平、腺窩變深",
+   "Brunner 腺消失",
+   "Paneth 細胞全部不見",
+   "肌肉層變厚"
+  ],
+  "answer": 0,
+  "explain": "麩質引發的免疫反應把**絨毛削平**，腺窩拚命補細胞所以變深。絨毛沒了，吸收面積驟減，缺鐵、脂肪便跟著來。",
+  "tags": []
+ },
+ {
+  "id": "h-gh5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "長期喝酒的人肝臟變硬，製造膠原的是哪個細胞？",
+  "options": [
+   "肝細胞",
+   "Kupffer 細胞",
+   "星狀細胞（貯脂細胞）",
+   "膽管上皮"
+  ],
+  "answer": 2,
+  "explain": "**星狀細胞**平常在狄氏間隙存維生素 A。Kupffer 細胞放出 TGF-β，它就變成肌纖維母細胞，把間隙塞滿膠原。",
+  "tags": []
+ }
+]
