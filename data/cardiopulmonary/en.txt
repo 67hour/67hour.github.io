@@ -1,0 +1,139 @@
+arteries/cp-9-15	The ophthalmic artery is a branch of which of the following?
+arteries/cp-9-16	Into which of the following does the anterior intercostal vein drain?
+arteries/cp-9-17	Which of the following is NOT a branch of the superior mesenteric artery?
+arteries/cp-9-18	Which of the following drains into the inferior vena cava?
+arteries/cp-11-4	Which vessel gives off no branches in the neck?
+arteries/cp-11-5	Which dural sinus has nerves and vessels passing through it?
+arteries/cp-11-7	Which of the following is NOT supplied by the splenic artery?
+arteries/cp-11-10	Which of the following sends no branch to the scapular region?
+arteries/cp-11-12	The blood supply of the posterior thigh comes from branches of which of the following?
+arteries/cp-11-14	Which of the following does NOT arise directly from the aorta?
+arteries/cp-11-21	Through which of the following does the femoral artery enter the popliteal fossa?
+arteries/cp-11-22	Which of the following drains into the popliteal vein?
+arteries/d-car-arteries-1	Why does X-ray show notching of the lower borders of the ribs in coarctation of the aorta?	Intercostal arteries enlarge as collaterals	Osteoporosis	Tumor erosion	Healing rib fractures
+arteries/d-car-arteries-2	What does the Allen test confirm before a radial artery line is placed at the wrist?	The nerves are normal	The veins are patent	The ulnar artery alone can supply the whole hand	The radial artery is not severed
+arteries/d-car-arteries-3	Both internal iliac arteries are ligated to stop bleeding in pelvic surgery, yet the organs do not necrose. Why?	The external iliac artery is inside	The organs need no blood	Veins supply blood by backflow	There are many collaterals, such as the lumbar and superior rectal arteries
+blood/d-car-blood-1	Why is thrombosis more likely during the first two days of warfarin therapy?	Platelets increase	Protein C has a short half-life and falls first	Fibrinogen increases	Factor II increases
+blood/d-car-blood-2	What do nucleated red cells and many reticulocytes on a blood smear indicate?	The bone marrow is working hard to compensate	Splenectomy	Bone marrow failure	B12 deficiency
+blood/d-car-blood-3	Why are people with sickle cell trait relatively resistant to falciparum malaria?	The parasite cannot obtain glucose	Infected red cells sickle easily and are cleared by the spleen	Too much hemoglobin	Lack of the Duffy antigen
+cardiac-cycle/cp-6-22	=	=	=	(option missing)	=
+cardiac-cycle/cc-01	Which statement about the left ventricle during isovolumetric contraction is correct?	Mitral valve open, aortic valve closed	Mitral valve closed, aortic valve open	Both valves closed; volume equals EDV	Both valves closed; volume equals ESV
+cardiac-cycle/cc-02	What directly causes the aortic valve to open?	Ventricular pressure exceeds aortic pressure	Papillary muscle contraction	Vagal stimulation	Atrial pressure exceeds ventricular pressure
+cardiac-cycle/cc-03	Which time point does the second heart sound (S2) mark?	Start of isovolumetric contraction	Start of rapid ejection	Start of rapid filling	Start of isovolumetric relaxation
+cardiac-cycle/cc-04	A patient has a left ventricular EDV of 150 mL, an ESV of 90 mL and a heart rate of 80 beats/min. What are the cardiac output and ejection fraction?
+cardiac-cycle/cc-05	In which mechanical phase is the ventricle when the T wave appears?	Isovolumetric contraction	Reduced ejection	Rapid filling	Atrial contraction
+cardiac-cycle/cc-06	Which part of the cardiac cycle shortens the most in tachycardia?	Isovolumetric contraction	Rapid ejection	Diastole	Systole and diastole shorten proportionally
+cardiac-cycle/cc-07	Which of the following is absent in a patient with atrial fibrillation?
+cardiac-cycle/cc-08	What does the dicrotic notch on the aortic pressure curve correspond to?	Mitral valve closure	Aortic valve closure	Mitral valve opening	Aortic valve opening
+cardiac-cycle/cc-09	At normal rest, when does most of the blood enter the ventricle?	Atrial contraction	Isovolumetric relaxation	Rapid filling in early diastole	Reduced filling
+cardiac-cycle/cc-10	What is the most typical change in the left atrial pressure curve in severe mitral regurgitation?	Loss of the a wave	Enlarged v wave	Deeper dicrotic notch	Loss of the c wave
+cardiac-cycle/d-car-cardiac-cycle-1	On a pressure–volume loop, left ventricular end-systolic volume falls and stroke volume rises while end-diastolic volume is unchanged. What is the most likely cause?	Increased contractility	Decreased heart rate	Increased afterload	Increased preload
+cardiac-cycle/d-car-cardiac-cycle-2	An elderly person feels dizzy on standing, but the pulse does not increase at all. Where is the problem?	Autonomic arm of the baroreflex	Blood loss	Anemia	Myocardial infarction
+cardiac-cycle/d-car-cardiac-cycle-3	What happens to pulse pressure in aortic regurgitation?	Unchanged	Absent	Narrows	Widens
+cardiac-cycle/d-car-cardiac-cycle-4	What is the first step by which a large intravenous saline infusion increases cardiac output?	Increased end-diastolic volume	Increased peripheral resistance	Increased heart rate	Activation of contractility receptors
+cv-embryo/cp-12-8	From which of the following is the smooth posterior wall of the right atrium derived?
+cv-embryo/cp-12-10	Which structure receives the umbilical, vitelline and common cardinal veins?
+cv-embryo/cp-12-11	Which of the following appears first in the formation of the interatrial septum?
+cv-embryo/cp-12-12	Which vessel does not develop in humans?
+cv-embryo/h-ce1	Which single error accounts for all four abnormalities of tetralogy of Fallot?	Defective atrial septum	Anterior displacement of the aorticopulmonary septum	Failure to incorporate the sinus venosus	Premature regression of the sixth arch
+cv-embryo/h-ce2	What results if the aorticopulmonary septum fails to spiral?	Patent ductus arteriosus	Transposition of the great vessels	Atrial septal defect	Aortic stenosis
+cv-embryo/d-car-cv-embryo-1	Which drug helps close a patent ductus arteriosus in a premature infant?	=	Prostaglandin E1	Epinephrine	Nitroglycerin
+cv-embryo/d-car-cv-embryo-2	What directly closes the foramen ovale after birth?	Constriction of the umbilical vein	Left atrial pressure exceeds right atrial pressure	Fall in prostaglandins	Rising oxygen tension contracts muscle
+cv-embryo/d-car-cv-embryo-3	What is the most typical heart defect in infants with Down syndrome?	Tetralogy of Fallot	Aortic stenosis	Transposition of the great vessels	Endocardial cushion defect (atrioventricular septal defect)
+cv-histo/cp-22-1	Which statement about muscular arteries is correct?	The tunica adventitia is the thinnest layer of the wall	The tunica media consists mainly of elastic lamellae	The tunica intima consists of multiple layers of flat endothelial cells and connective tissue	There is a distinct, wavy internal elastic membrane
+cv-histo/cp-22-2	Which structure is NOT composed mainly of collagenous tissue?	Aortic valve	Valves of medium-sized veins	Chordae tendineae	Purkinje fibers
+cv-histo/cp-22-3	Which of the following is NOT an elastic artery?	Aorta	Brachiocephalic artery	Pulmonary trunk	Brachial artery
+cv-histo/cp-22-4	From which cell are the Purkinje fibers of the conducting system specialized?	Cardiac muscle cell	Nerve cell	Fibroblast	Endothelial cell
+cv-histo/cp-22-5	Which statement about von Willebrand factor is INCORRECT?	It is produced mainly by vascular smooth muscle cells	It binds platelets when the vessel wall is damaged	It can directly activate platelets	It can regulate factor VIII
+cv-histo/d-car-cv-histo-1	What is the greatest difference between brain capillaries and liver sinusoids?	Blood flows more slowly in the brain	Brain capillaries are continuous with tight junctions; liver sinusoids have large gaps and lack a complete basement membrane	The liver has astrocytes	The brain has no endothelium
+cv-histo/d-car-cv-histo-2	Why do the vegetations of endocarditis grow on the valves rather than the atrial wall?	There is no blood in the atria	The valves are hotter	Turbulent flow injures valve endothelium, and valves are avascular, so immune cells cannot reach them	The valves have no endothelium
+cv-histo/d-car-cv-histo-3	Why do Purkinje fibers look paler and larger in sections?	Few myofibrils and much glycogen	Filled with fat	They are nerve cells	They have no nucleus
+heart-anat/cp-14-12	Which statement about the pericardium is INCORRECT?	It is divided into the fibrous and serous pericardium	The pericardial cavity lies between the fibrous and serous pericardium	The pericardial cavity contains serous fluid	It helps prevent overfilling of the heart
+heart-anat/cp-14-13	What is the function of the papillary muscles?	Contract to open the passage between atrium and ventricle	Contract to close off the passage between atrium and ventricle	Contract to open the passage between ventricle and great vessels	Contract to close off the passage between ventricle and great vessels
+heart-anat/cp-22-7	Between which two vessels does the ligamentum arteriosum lie?	Aorta and pulmonary artery	Pulmonary artery and superior vena cava	Aorta and superior vena cava	Aorta and pulmonary vein
+heart-anat/h-ha1	From which artery does the posterior interventricular branch (PDA) arise in most people?	Left anterior descending artery	Left circumflex artery	Right coronary artery	Left main coronary artery
+heart-anat/h-ha2	Where is the mitral valve auscultated?	Right 2nd intercostal space	Left 2nd intercostal space	Left lower sternal border	Left 5th intercostal space, midclavicular line
+heart-anat/d-car-heart-anat-1	Failure of which papillary muscle most often causes a flail mitral valve?	Posteromedial	Anterior	Septal	Anterolateral
+heart-anat/d-car-heart-anat-2	Where is the tip of the ventricular lead of a pacemaker usually placed?	Left atrium	Aortic root	Left ventricle	Apex of the right ventricle
+heart-anat/d-car-heart-anat-3	Which chamber is seen most clearly on transesophageal echocardiography?	Left atrium	Right ventricle	Apex of the left ventricle	Right atrium
+lymphatic/cp-1-19	Which structure collects lymph from the small intestine?
+lymphatic/cp-1-21	Which of the following is NOT found in the white pulp of the spleen?
+lymphatic/d-car-lymphatic-1	Why do diuretics not relieve arm swelling after breast cancer surgery?	The kidneys have failed	Lymph contains protein; what cannot be drained is protein, not water	The veins are blocked	Blood pressure is too high
+lymphatic/d-car-lymphatic-2	Which region of the lymph node is empty in DiGeorge syndrome?	Germinal center	Follicle	Medulla	Paracortex
+lymphatic/d-car-lymphatic-3	Where does lymph from a tumor in the right abdomen finally return to the blood?	Right lymphatic duct	Azygos vein	Thoracic duct, into the left venous angle	Portal vein
+resp-anat/d-car-resp-anat-1	A patient with an apical lung tumor has ptosis, a small pupil and medial hand numbness on the same side. What has been invaded?	Phrenic and vagus nerves	Stellate ganglion and lower trunk of the brachial plexus	Recurrent laryngeal and hypoglossal nerves	Trigeminal nerve
+resp-anat/d-car-resp-anat-2	Where is the fastest and most superficial site for an emergency surgical airway?	Cricothyroid membrane	Above the hyoid bone	2nd–3rd tracheal rings	Midline of the thyroid cartilage
+resp-anat/d-car-resp-anat-3	A chest tube is usually placed in the 5th intercostal space at the midaxillary line. The needle or tube should pass close to the?	Anywhere is fine	Upper border of the rib	Lower border of the rib	Side of the sternum
+resp-control/cp-3-5	Which cranial nerve innervates the carotid body?
+resp-control/cp-3-13	In a patient with respiratory acidosis, which chemoreceptors detect hydrogen ions? (1) Carotid and aortic bodies (2) Respiratory center in the medulla (3) Respiratory center in the pons (4) Respiratory center in the cerebellum
+resp-control/cp-3-14	Which of the following is the correct method for measuring tidal volume?	Spirometer	Atmospheric pressure method	Forced breathing method	Forced inspiration method
+resp-control/cp-3-17	Which chemoreceptors detect the partial pressure of oxygen? (1) Carotid body (2) Aortic body (3) Respiratory center in the medulla (4) Respiratory center in the pons
+resp-control/cp-3-30	Which statement about the control of breathing is INCORRECT?	Chemoreceptors detect blood PCO2, PO2 and pH to regulate breathing	Peripheral chemoreceptors are located in the aortic and carotid bodies	Central chemoreceptors are located in the pons and medulla	Both the pons and medulla contain nuclei that regulate breathing
+resp-control/cp-3-36	Which chemoreceptors detect the partial pressure of carbon dioxide? (1) Carotid body (2) Aortic body (3) Respiratory center in the medulla (4) Respiratory center in the pons
+resp-control/cp-4-49	Which lung volume or capacity can be measured with a spirometer alone?	Total lung capacity (TLC)	Vital capacity (VC)	Functional residual capacity (FRC)	Residual volume (RV)
+resp-control/cp-4-50	A patient has a large bulla due to airway obstruction that does not communicate with the airway during breathing. Which statement about lung function testing is correct?	Helium dilution includes the volume of the bulla, so measured total lung capacity may be increased	Body plethysmography includes the volume of the bulla, so measured total lung capacity may be increased	Helium dilution and body plethysmography give the same total lung capacity
+resp-control/cp-4-64	When a patient has low blood oxygen, this may stimulate a rapid increase of ventilation. This reaction occurs because of which of the following receptor(s)? (1) Central chemoreceptor (2) Peripheral chemoreceptor (3) Irritant receptor (4) J receptor
+resp-control/h-rc1	How does breathing change after both vagus nerves are cut?	Shallow and rapid	Deep and slow	Stops immediately	No change
+resp-control/h-rc2	How does FEV₁/FVC change in COPD?	Decreases	Increases	No change	Increases, then decreases
+resp-control/d-car-resp-control-1	When does the carotid body strongly stimulate breathing?	PaO₂ below 100	Low hemoglobin	PaO₂ below 60	CO poisoning
+resp-control/d-car-resp-control-2	FEV₁/FVC is 80% and FVC is only half of the predicted value. Which pattern is this?	Mixed	Obstructive	Restrictive	Normal
+resp-control/d-car-resp-control-3	Which of the following cannot be measured by spirometry?	Vital capacity	Tidal volume	Residual volume	Inspiratory reserve volume
+resp-histo/cp-0-15	Which of the following does NOT belong to the conducting portion?
+resp-histo/cp-0-31	From which of the following does the respiratory diverticulum develop?
+resp-histo/d-car-resp-histo-1	What is destroyed in emphysema?	Pleura	Goblet cells	Bronchial cartilage	Walls and elastic fibers distal to the respiratory bronchioles
+resp-histo/d-car-resp-histo-2	What do iron-laden macrophages (heart failure cells) in the alveoli indicate?	Chronic pulmonary congestion with leakage of red cells into the alveoli	Smoking	Tuberculosis	Silicosis
+resp-histo/d-car-resp-histo-3	What is the fundamental reason for the thick mucus in cystic fibrosis?	Cl⁻ cannot leave, too much Na⁺ is absorbed, and water follows	Cilia lack dynein	Too many goblet cells	Too much surfactant
+resp-physio/cp-3-2	After living at the summit of Yushan for a while, the oxygen–hemoglobin dissociation curve shifts to the right. What does this indicate about the affinity of hemoglobin for oxygen?	Increased	Decreased	Unchanged	Increased, then decreased
+resp-physio/cp-3-3	How is blood distributed in the lungs?	More in the upper part than the lower part	Less in the upper part than the lower part	Equal in the upper and lower parts	More in the middle than in the upper and lower parts
+resp-physio/cp-3-4	Which factor increases the ability of red cells to bind oxygen?	Increased PCO2	Decreased PCO2	Increased temperature	Decreased pH
+resp-physio/cp-3-6	When breathing air, how does alveolar PCO2 change as ventilation increases?	Unchanged	Increases	Decreases	Increases, then decreases
+resp-physio/cp-3-7	Ms. Dong's lungs have very high compliance. This means her lungs:	Expand easily	Expand with difficulty	Have high airway resistance	Have low airway resistance
+resp-physio/cp-3-8	Let Palv be alveolar pressure, Pip intrapleural pressure and Ptp transpulmonary pressure. For a given change in lung volume, lung compliance is inversely proportional to the change in which pressure?
+resp-physio/cp-3-9	With the glottis open, a man's intrapleural pressure is −5 cmH2O before and −7.5 cmH2O after inhaling 0.5 L of air. What is his lung compliance in L/cmH2O?
+resp-physio/cp-3-10	Which factor has the greatest effect on airway resistance?	Flow velocity	Airway diameter	Airway length	Airway compliance
+resp-physio/cp-3-11	If ventilation is unchanged, what happens to alveolar ventilation as dead space increases?	Increases	Decreases	Unchanged	Increases, then decreases
+resp-physio/cp-3-12	How does compliance change when the lungs are filled with saline instead of air?	Unchanged	Increases	Decreases	Increases, then decreases
+resp-physio/cp-3-16	Let S be the stretchability of lung tissue and T the surface tension at the alveolar surface. In which situation is lung compliance lowest?	S decreases and T increases	S increases and T decreases	Both S and T increase	Both S and T decrease
+resp-physio/cp-3-18	When a seated person takes a breath from functional residual capacity, where does most of the gas go?	Evenly throughout the lungs	Upper part	Middle part	Lower part
+resp-physio/cp-3-19	What are the proportions of the forms in which carbon dioxide is transported in blood?
+resp-physio/cp-3-20	Which of the following shifts the oxygen–hemoglobin dissociation curve to the right?	Decreased blood CO2	Decreased body temperature	Increased 2,3-bisphosphoglycerate (2,3-BPG)	Increased OH− ions
+resp-physio/cp-3-21	Let Palv be alveolar pressure, Pip intrapleural pressure and Patm atmospheric pressure. If airway resistance is constant, airflow is proportional to which of the following?
+resp-physio/cp-3-22	What is the main factor affecting the diffusion capacity of the lung for carbon monoxide (CO)?	Alveolar partial pressure of CO	Diffusion area of the lung	Concentration of CO	Alveolar partial pressure of oxygen
+resp-physio/cp-3-24	What is the most reasonable tidal volume (mL) for a healthy adult?
+resp-physio/cp-3-26	How do alveolar sizes compare at functional residual capacity?	Larger in the upper part than the lower part	Smaller in the upper part than the lower part	Equal in the upper and lower parts	Larger in the middle than in the upper and lower parts
+resp-physio/cp-3-27	Which combination of airway resistance and lung compliance most easily causes dyspnea?	Both increase	Resistance increases, compliance decreases	Resistance decreases, compliance increases	Both decrease
+resp-physio/cp-3-29	When breathing air, at which ventilation/perfusion (V/Q) ratio is alveolar PO2 highest?	=	=	=	Infinity
+resp-physio/cp-3-31	By which mechanism does oxygen move from the alveoli into pulmonary capillary blood?	Active transport	Secondary active transport	Filtration	Diffusion
+resp-physio/cp-3-32	How does the solubility of carbon dioxide in water compare with that of oxygen?	Higher	Lower	The same	It depends
+resp-physio/cp-3-33	How is the partial pressure of oxygen distributed in the lungs?	Higher at the top than at the bottom	Lower at the top than at the bottom	Equal at the top and bottom	Higher in the middle than at the top and bottom
+resp-physio/cp-3-34	Which statements about oxygen and hemoglobin are correct? (1) Each hemoglobin molecule can bind 4 oxygen molecules (2) Binding of the first oxygen increases the affinity for the second (3) The higher the PO2, the higher the hemoglobin saturation (4) At a PO2 of 100 mmHg, hemoglobin saturation is about 75% to 80%
+resp-physio/cp-3-35	How does contraction of airway smooth muscle change the forced expiratory volume in 1 second (FEV1)?	Increases	Decreases	Unchanged	Increases, then decreases
+resp-physio/cp-3-37	How does lung compliance at high volume compare with that at low volume?	Increases	Decreases	Unchanged	Increases, then decreases
+resp-physio/cp-4-51	A thrombus lodges in a branch of a small pulmonary artery, leaving capillaries beside the alveoli without blood supply. What is the resulting problem called?
+resp-physio/cp-4-53	During the spontaneous breathing cycle, when is intrapleural pressure most negative?	End of expiration, before inspiration	Mid-inspiration	End of inspiration, before expiration	Mid-expiration
+resp-physio/cp-4-54	Which statement about transairway pressure is most accurate?	It overcomes airway resistance	It overcomes alveolar elasticity	=	=
+resp-physio/cp-4-56	Which statement about surfactant is correct?	It is secreted by type I alveolar cells	It is the source of surface tension	It accelerates alveolar collapse	Insufficient secretion in premature infants leads to respiratory distress syndrome
+resp-physio/cp-4-57	With respect to the effect of lung volume on airway resistance, at which volume or capacity is airway resistance lowest?	=	=	=	All the same
+resp-physio/cp-4-58	According to Fick's law, which factor reduces gas diffusion in pulmonary edema?	Thickening of the alveolar wall	Reduced alveolar surface area	Reduced gas pressure difference between alveoli and capillaries	Change in the diffusion constant
+resp-physio/cp-4-59	Which statements about gas exchange across the alveolar–capillary membrane are correct? (1) The exchange system consists of type II alveolar cells and capillaries (2) Normal transit time at rest is 1.5 seconds (3) At rest, gas exchange is complete by 1/3 of the way along the membrane (4) At rest, the system operates at low pressure and low resistance (5) In pulmonary edema, blood flows too fast for effective gas exchange, causing dyspnea
+resp-physio/cp-4-60	In an upright person, the lung is divided from top to bottom into Zones 1, 2 and 3. Which relationship among pulmonary arterial (Pa), pulmonary venous (Pv) and alveolar (PA) pressures is correct for Zone 1?
+resp-physio/cp-4-61	The upright lung is divided from top to bottom into apex, middle and base. Which statement about the V/Q ratios is INCORRECT?	V/Q is highest at the apex	V/Q in the middle is closest to 1	Perfusion is greatest at the base	V/Q at the base is greater than 1
+resp-physio/cp-4-62	Which statement about arterial oxygen content (CaO2) is correct? (Hb, hemoglobin; SaO2, oxygen saturation; PaO2, oxygen partial pressure)
+resp-physio/cp-4-63	Which statements about the oxygen–hemoglobin dissociation curve are correct? (1) The curve is S-shaped (2) The slope is flat at PaO2 10–60 mmHg (3) The slope is steep at PaO2 60–100 mmHg (4) At PaO2 60 mmHg, SaO2 is about 90%
+resp-physio/cp-4-65	When blood carbon dioxide increases, the affinity of hemoglobin for oxygen decreases. Which statement is most accurate?	This is the Bohr effect	This is the Haldane effect	It occurs mainly in the pulmonary circulation	None of the above
+resp-physio/cp-4-66	In which type of hypoxia does PvO2 (mixed venous oxygen partial pressure) increase?	Anemic hypoxia	Hypoperfusion hypoxia	Histotoxic hypoxia	Hypoxemic hypoxia
+resp-physio/cp-4-67	When the lungs exhale from TLC and stop at FRC, Pip (intrapleural pressure) is:	Greater than 0	Less than 0	Equal to 0	Any of these is possible
+resp-physio/cp-4-68	When the lungs inhale from RV and stop at FRC, Palv (alveolar pressure) is:	Greater than 0	Less than 0	Equal to 0	Any of these is possible
+resp-physio/cp-4-69	While lung volume is changing from RV to FRC, Palv (alveolar pressure) is:	Greater than 0	Less than 0	Equal to 0	Any of these is possible
+resp-physio/cp-4-70	During the process of lung volume FRC turning into RV, the lung vascular resistance:	Increases	Decreases	Is unchanged	Any of these is possible
+resp-physio/cp-4-71	During the process of lung volume TLC turning into RV, the airway resistance:	Increases	Decreases	Is unchanged	Any of these is possible
+resp-physio/cp-4-72	Which statement about the pulmonary circulation is true?	It supplies blood to the conducting zone of the airways	Its pressure is close to that of the systemic circulation	Its blood flow is close to that of the systemic circulation	Two of the above are correct
+resp-physio/cp-4-74	When an alveolus is hypoxic, the adjacent microvessels:	Constrict, to reduce blood flow to the hypoxic alveolus	Constrict, to provide more blood to nourish the hypoxic alveolus	Dilate, to reduce blood flow to the hypoxic alveolus	None of the above
+resp-physio/cp-4-75	The Bohr effect means that:	A rise in PCO2 makes hemoglobin release oxygen more readily	A fall in PCO2 makes hemoglobin release carbon dioxide more readily	A rise in PO2 makes hemoglobin release carbon dioxide more readily	Two of the above are correct
+resp-physio/cp-4-76	Which type of hypoxia is carbon monoxide poisoning?	Anemic hypoxia	Hypoperfusion hypoxia	Histotoxic hypoxia	Hypoxemic hypoxia
+resp-physio/cp-4-80	Which layer of the blood–gas interface thickens most easily in pulmonary edema?
+resp-physio/cp-4-82	A person has a respiratory rate of 18 breaths/min, a VT of 500 mL and a dead space of 150 mL. What is the alveolar ventilation (mL/min)?	=	=	=	None of the above
+resp-physio/d-car-resp-physio-1	Using the alveolar gas equation at sea level, breathing air with a PaCO₂ of 80, what is the approximate alveolar PO₂?
+resp-physio/d-car-resp-physio-2	A patient has low PaO₂ with a normal A–a gradient. What is the most likely cause?	Hypoventilation from drug overdose	Interstitial lung disease	Pulmonary embolism	Pulmonary edema
+resp-physio/d-car-resp-physio-3	What happens to PaO₂ and oxygen saturation in anemia?	Both fall	PaO₂ falls, saturation normal	PaO₂ normal, saturation falls	Both normal, but oxygen content falls
+resp-physio/d-car-resp-physio-4	Which situation shifts the oxygen dissociation curve to the right so that tissues receive more oxygen?	CO poisoning	Increased CO₂	Decreased body temperature	Fetal hemoglobin
