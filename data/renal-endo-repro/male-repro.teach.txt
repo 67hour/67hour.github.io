@@ -1,7 +1,10 @@
 > 男性生殖只有兩條主線：**精子從哪裡走到哪裡**，和**哪個細胞聽哪個激素**。解剖題是第一條，生理和胚胎題是第二條。
 依據：泌內生共筆第 4、8 冊（108 學年，男性系統、生殖生理）與第 3 冊（111 學年，男性胚胎）；歷年考古與系上整理的國考練習。
+::story 鼠蹊管[[musculoskeletal/trunk]]、減數分裂[[intro-human/gamete-week12]]。||睪丸為什麼要在外面，誰在指揮它？||對照女性[[female-repro]]，上游在[[endo-physio]]。
+::because 精子怕熱，所以睪丸要下降到體外 > 下降時帶著血管和神經，形成 spermatic cord > FSH 管 Sertoli cell，LH 管 Leydig cell > testosterone 在睪丸裡要很濃，精子才做得出來，所以靠 ABP 留住 > testosterone 和 inhibin 回頭告訴垂體「夠了」 > 所以外加 testosterone，反而讓自己的精子變少
 ## 1. 精子的路
 ::flow 細精管|製造 > 直管、睪丸網 > **輸出小管**|鋸齒狀，有纖毛 > **副睪**|成熟、儲存、去獲能 > **輸精管**|縱環縱，最厚 > 射精管|加入儲精囊 > 尿道
+::img 2801|1280x1385|男性生殖系統側面|順著精子走：testis → epididymis → ductus deferens → ejaculatory duct → urethra。前列腺包住尿道，所以腫大會尿不出來。
 ::q re-4-33,re-4-3,re-4-19,re-8-8,re-4-29
 輸精管走精索、腹股溝管，跨過輸尿管，到膀胱後面膨大成**壺腹**，在儲精囊**內側**。
 ::q re-12-20
@@ -20,6 +23,7 @@
 ::q re-25-29
 ## 3. 細精管裡：由外往內愈來愈成熟
 ::flow 精原細胞|2n，貼**基底板** > 初級精母|最大，減數一 > 次級精母|很快就分裂 > 精細胞|1n，圓的 > 精子|變形完成
+::img 28-01-03|743x686|睪丸|精子的路：seminiferous tubules → straight tubule → rete testis → efferent ductules → epididymis。要到 epididymis 才學會游。
 ::q re-7-19,re-11-3,re-7-22,re-12-11
 三個很像的英文：
 ::vs 整個過程|**Spermatogenesis**：約 74 天 || 其中兩步|**Spermiogenesis**：精細胞變形;**Spermiation**：放進管腔
@@ -28,6 +32,7 @@
 ::q re-4-28,re-4-15,re-4-14,re-11-5
 ## 4. 兩個細胞，兩個老闆
 ::vs Sertoli（FSH）|**血睪障壁**、餵精子、吃殘體;**ABP、inhibin、AMH** || Leydig（LH）|在間質，紅色，Reinke 結晶;**睪固酮**
+::img 28-01-07|1280x860|兩個老闆兩種細胞|LH 找 Leydig cell 做 testosterone，FSH 找 Sertoli cell 養精子、放 inhibin。inhibin 只煞 FSH。
 ::q re-4-4,re-7-21,re-4-32,re-18-45,re-18-46,re-7-26,re-4-20
 ::flow GnRH → LH → Leydig → **睪固酮**|回頭壓 GnRH 和 LH > GnRH → FSH → Sertoli → **inhibin**|只壓 FSH
 ::q re-25-11
@@ -48,6 +53,7 @@ ABP 把睪固酮鎖在細精管裡，濃度是血中的幾十倍，精子才做�
 ::q re-4-25
 ## 6. 陰莖：三根海綿
 兩根**陰莖海綿體**（背側，根部是陰莖腳），一根**尿道海綿體**（腹側，根部是球、前端是**龜頭**）。
+::img 28-01-06|781x718|勃起|動脈放鬆，血灌進 corpora cavernosa，撐大之後把旁邊的靜脈壓扁，血出不去。corpus spongiosum 不會太硬，才不會壓住尿道。
 ::q re-4-22,re-9-36,re-12-13,re-7-12
 ## 7. 勃起和射精
 ::flow 副交感 S2–4 → **NO** → cGMP → 平滑肌鬆|血灌進海綿體 > 靜脈被壓扁|出不去 > 交感 L1–L2 → 射精
@@ -67,3 +73,7 @@ ABP 把睪固酮鎖在細精管裡，濃度是血中的幾十倍，精子才做�
 ::q h-rm4
 睪丸縱隔在睪丸**後緣**，管子、血管從這裡進出。
 ::q re-4-31
+## 9. 國考還會問
+- 左邊精索靜脈曲張較多，因為左 testicular vein 直角接到 **left renal vein**。
+- blood–testis barrier 是 **Sertoli cell** 之間的 tight junction。
+- 勃起靠副交感（S2–S4）和 **NO → cGMP**；射精靠交感。

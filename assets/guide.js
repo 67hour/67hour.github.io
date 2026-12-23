@@ -21,10 +21,14 @@ window.Guide=(()=>{
   const cards=(s,l)=>l.length?el("div",{},l.map(k=>card(s,k))):null;
   /* 上課：data/<科目>/<章>.teach.txt。::flow 流程、::vs 對照、::fig 課.圖、::main 這章的圖解、::pic 真實圖編號、::ask 想一想 */
   const photos=l=>el("div",{class:"photos"},l.map(q=>el("figure",{},PIC(q,q.name),el("figcaption",{},el("b",{},q.name),bold(q.how)))));
-  function teach(src,g,flow,qs){
+  /* [[章]] 或 [[科目/章]] 變成連結 */
+  const lnk=t=>{const d=el("span");t.split(/(\[\[[^\]]+\]\])/).forEach(p=>{const m=/^\[\[(.+)\]\]$/.exec(p);if(!m)return p&&d.append(bold(p));const a=m[1].split("/"),s=a[1]?subject(a[0]):IX.subjects.find(s=>s.id===Guide.sid)||null,S1=s?.chapters.some(c=>c.id===a[a.length-1])?s:IX.subjects.find(s=>s.chapters.some(c=>c.id===a[a.length-1])),c=S1?.chapters.find(c=>c.id===a[a.length-1]);if(c)d.append("「",el("a",{href:`#/${S1.id}/${c.id}`},c.title),"」")});return d};
+  function teach(src,g,flow,qs,nat){
     const box=el("article",{class:"teach"}),heads=[];let buf=[];const st=Object.fromEntries(secStats(qs||[]).map(x=>[x.k.split("/s").pop(),x]));
+    /* 國考題是用文字比對對到這一節的，所以說「可能相關」 */
+    const natbar=i=>{const l=nat?.["s"+i];if(l)box.lastElementChild.append(el("button",{type:"button",class:"lnk",onclick:async()=>{const it=[];for(const k of l){const q=await find(k);q&&usable(q)&&it.push({q})}goRun(it,{title:"國考：這一節",back:[location.hash,"回教材"],note:"和這一節可能相關的國考題。"})}},`國考可能相關 ${l.length} 題`))};
     /* 每一節讀完，接著練這一節的題目 */
-    const close=()=>{const x=st[heads.length];if(x?.past>=3)heads[heads.length-1].dataset.p=`考古 ${x.past} 題`;if(!x||heads[heads.length-1].textContent.includes("想深一層"))return;box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"這一節考過什麼"),el("span",{},(x.past?`考古 ${x.past} 題`:`練習 ${x.qs.length} 題`)+"，"+(x.done?`現在會 ${x.good} / ${x.done}`:"你還沒測過"))),el("a",{class:"btn",href:"#/sec/"+x.k},`練 ${Math.min(10,x.qs.length)} 題`)))};
+    const close=()=>{const x=st[heads.length];if(x?.past>=3)heads[heads.length-1].dataset.p=`考古 ${x.past} 題`;if(!x||heads[heads.length-1].textContent.includes("想深一層")){if(nat?.["s"+heads.length]){box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"國考考過這一節"))));natbar(heads.length)}return}box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"這一節考過什麼"),el("span",{},(x.past?`考古 ${x.past} 題`:`練習 ${x.qs.length} 題`)+"，"+(x.done?`現在會 ${x.good} / ${x.done}`:"你還沒測過"))),el("a",{class:"btn",href:"#/sec/"+x.k},`練 ${Math.min(10,x.qs.length)} 題`)));natbar(heads.length)};
     const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
     const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#|-].*)$/gm,"$1\n")))};
     for(const l of src.split("\n")){
@@ -39,6 +43,9 @@ window.Guide=(()=>{
       else if(k==="pic"&&qs)box.append(photos(x.split(",").map(n=>qs.find(q=>q.id==="ph"+n.trim())).filter(Boolean)));
       else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},l.every(q=>q.source==="本站練習")?"自己練練看":l.some(q=>q.source==="本站練習")?"考古與練習":"考古這樣考"),l.slice(0,l.length>3?2:3).map(pastq),l.length>3?el("button",{type:"button",class:"moreq",onclick(e){e.currentTarget.replaceWith(...l.slice(2).map(pastq))}},`再看 ${l.length-2} 題`):null))}
       else if(k==="main"&&flow)box.append(flowFigure(flow,el));
+      else if(k==="img"){const [f,wh,h,...r]=x.split("|"),[w,z]=wh.split("x");box.append(el("figure",{class:"ax"+(w/z<.85?" tall":w/z>1.7?" wide":"")},el("a",{href:`assets/ax/${f}.webp`,target:"_blank",rel:"noopener","aria-label":"放大看「"+h+"」"},el("img",{src:`assets/ax/${f}.webp`,width:w,height:z,loading:"lazy",decoding:"async",alt:h+"。"+r.join("|")})),el("figcaption",{},el("b",{},h),el("span",{},r.join("|")),el("small",{},"圖：OpenStax《Anatomy and Physiology 2e》，",el("a",{href:"https://creativecommons.org/licenses/by-nc-sa/4.0/",target:"_blank",rel:"noopener"},"CC BY-NC-SA 4.0")))))}
+      else if(k==="story"){const [a,b,c]=x.split("||");box.append(el("section",{class:"story"},el("h3",{},"來龍去脈"),el("p",{class:"ask1"},b),el("p",{},el("b",{},"先會這個"),lnk(a)),el("p",{},el("b",{},"接著去"),lnk(c))))}
+      else if(k==="because"){const w=box.querySelector(".story")||box;w.querySelector(".ask1")?.after(el("ol",{class:"because"},x.split(" > ").map(t=>el("li",{},bold(t)))))}
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }
     flush();close();

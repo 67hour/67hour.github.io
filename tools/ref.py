@@ -11,6 +11,7 @@ def words(t):
 def text(q):
     a = q.get("answer"); a = a if isinstance(a, list) else [a] if a is not None else []; o = q.get("options", [])
     return " ".join([q["stem"], q.get("zh") or "", *[o[i] for i in a if i < len(o)] * 2, q.get("explain") or ""])
+SEC = {}  # 只對到整章的國考題，最接近的那一節（給「國考可能相關」用）
 def build():
     idx = json.loads((R/"index.json").read_text(encoding="utf-8")); S = []; direct = {}; TT = {(s["id"], c["id"]): c["title"] for s in idx["subjects"] for c in s["chapters"]}
     for s in idx["subjects"]:
@@ -44,7 +45,7 @@ def build():
                 to = TO.get(cid) or ([q["b"]] if q.get("b") in BODY else BODY)
                 if cid in ("path", "pharm"): to = BODY+["micro-immuno"]
                 k, r, sc = best(q, lambda k: k[0] in to)
-                if r < (.75 if cid in ("path", "pharm") else TH) or sc < SC: k = (k[0], k[1], 0, TT[k[:2]]) if k and cid not in ("path", "pharm", "micro") and r > .27 and sc > 14 else None
+                if r < (.75 if cid in ("path", "pharm") else TH) or sc < SC: SEC[q["id"]] = k and k[2]; k = (k[0], k[1], 0, TT[k[:2]]) if k and cid not in ("path", "pharm", "micro") and r > .27 and sc > 14 else None
             elif not k: k = best(q, lambda k: k[:2] == (sid, cid))[0]
             if k: out[(sid, q["id"])] = [f"{k[0]}/{k[1]}"+(f"/s{k[2]}" if k[2] else ""), k[3]]
     return out

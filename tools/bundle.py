@@ -12,6 +12,17 @@ def updated(f):
     g = lambda *a: subprocess.run(["git", *a, "--", str(f)], cwd=R.parent, capture_output=True, text=True).stdout.strip()
     return datetime.date.today().isoformat() if g("status", "--porcelain") else g("log", "-1", "--format=%cs")
 
+NAT = {}
+def nat(sid):
+    """國考題對到這一科哪一節：{章:{節:[題號…]}}。是用文字比對的，畫面會寫「可能相關」"""
+    if not NAT:
+        for (s, i), (path, _) in REF().items():
+            if s != "nat-1": continue
+            a = path.split("/")
+            if len(a) > 1: NAT.setdefault(a[0], {}).setdefault(a[1], {}).setdefault(a[2] if len(a) > 2 else f"s{ref.SEC[i]}" if ref.SEC.get(i) else "", []).append(NK[i])
+    return NAT.get(sid, {})
+NK = {q["id"]: f"nat-1/{f.name.split('.')[0]}/{q['id']}" for f in sorted((R / "nat-1").glob("*.questions.json")) for q in json.loads(f.read_text(encoding="utf-8"))}
+
 def build(d):
     out = {}
     L = LANG()[0].get(d.name, {})
@@ -25,6 +36,7 @@ def build(d):
                 q["lk"] = "x" if lang.kind(q) == "mx" and lang.stem_en(q) else lang.kind(q)
                 q.update(L.get(f"{f.name.split('.')[0]}/{q['id']}", {}))
                 if (d.name, q["id"]) in REF(): q["r"] = REF()[(d.name, q["id"])]
+    if nat(d.name): out["~nat"] = nat(d.name)
     out["~upd"] = {f.name.split(".")[0]: updated(f) for f in sorted(d.glob("*.teach.txt"))}
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 

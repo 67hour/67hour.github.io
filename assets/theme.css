@@ -378,3 +378,13 @@ html[data-mode][data-theme]{
 html[data-mode][data-theme] .hotlist a{min-height:var(--tap);display:inline-flex;align-items:center}
 html[data-mode][data-theme] #links a{opacity:1;color:var(--mut)}html[data-mode][data-theme] #links [aria-current]{color:var(--vein);font-weight:700}
 @media(max-width:760px){html[data-mode][data-theme] .subtop .todo2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0 18px;border-top:1px solid var(--line)}html[data-mode][data-theme] .subtop .todo2 li{border:0}}
+
+/* ---------- 11. 教材：來龍去脈、開放授權圖 ---------- */
+html[data-mode][data-theme]{
+  & .story{margin:26px 0 8px;padding:20px 0 22px;border-block:2px solid var(--rule)}& .story h3{margin:0;font:600 15px/1.4 var(--f-body);color:var(--subc)}& .story .ask1{font:var(--w-head) 23px/1.5 var(--f-head);margin:6px 0 16px;text-wrap:balance}& .story>p:not(.ask1){margin:8px 0 0;font-size:16px;line-height:1.75}& .story>p>b{color:var(--mut);font-weight:600;margin-right:12px}
+  & .because{list-style:none;counter-reset:b;margin:0 0 18px;padding:0}& .because li{counter-increment:b;position:relative;padding:0 0 15px 38px;font-size:17px;line-height:1.75}& .because li::before{content:counter(b);position:absolute;left:0;top:4px;width:23px;height:23px;border:1.5px solid var(--subc);color:var(--subc);border-radius:52% 48% 55% 45%/47% 54% 46% 53%;font:600 13px/21px var(--f-body);text-align:center;background:var(--bg)}& .because li:not(:last-child)::after{content:"";position:absolute;left:11.500px;top:31px;bottom:-2px;border-left:1.5px dashed color-mix(in srgb,var(--subc) 55%,transparent)}
+  & .ax{margin:22px 0 26px}& .ax>a{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r-chip);padding:12px}& .ax img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;margin:0 auto}& .ax.tall img{max-width:470px}& .ax figcaption{margin-top:10px;font-size:16px;line-height:1.75}& .ax figcaption b{margin-right:10px}& .ax figcaption small{display:block;font-size:13.500px;color:var(--mut);margin-top:3px}& .ax small a{color:inherit;text-decoration:underline}
+  & main button.exgo{width:100%;background:none;border:0;border-radius:0;text-align:left;font-weight:400}
+}
+html[data-theme=dark] .ax>a,html[data-mode=sprint] .ax>a{background:#f6f4ee}
+@media(max-width:760px){html[data-mode][data-theme]{& .story .ask1{font-size:20px}& .ax>a{padding:6px;margin-inline:-8px}}}

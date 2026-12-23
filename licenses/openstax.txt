@@ -1,0 +1,7 @@
+assets/ax/ 裡的圖片來自 OpenStax《Anatomy and Physiology 2e》（Rice University）。
+原書：https://openstax.org/details/books/anatomy-and-physiology-2e
+圖檔取自：https://github.com/openstax/osbooks-anatomy-physiology
+授權：Creative Commons Attribution-NonCommercial-ShareAlike 4.0（CC BY-NC-SA 4.0）
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+改動：只縮小尺寸並轉成 WebP，內容沒有改。檔名是原書的圖號。原書另外標示第三方版權（©）的圖沒有收錄。
+這些圖片只能用在非營利用途；改作後要用同樣的授權。圖片下方的中文說明由 67Hour 撰寫。

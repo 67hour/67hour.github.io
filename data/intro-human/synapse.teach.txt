@@ -1,5 +1,7 @@
 > 電走到神經末端就停了。這章看它怎麼**換成化學，再換回電**。老師喜歡拿講義的圖挖空，所以流程要能自己畫一遍。
 依據：人體概論共筆第 2 冊（突觸與神經傳導物質）、103–106 年考古。
+::story 細胞膜電位[[musculoskeletal/membrane]]。||電傳到盡頭就沒路了，訊號怎麼過去？||用在肌肉[[musculoskeletal/muscle-physio]]、自主神經[[neuroscience/ans]]。
+::because 末梢去極化，電壓門控的鈣通道打開 > 鈣進來，囊泡才能和膜融合，沒有鈣就不會放 > 放出來的分子接到受體，開 Na⁺ 就興奮，開 Cl⁻ 就抑制 > 一個突觸不夠力，要很多個加起來才過閾值 > 用完要馬上收掉或分解，不然訊號停不下來 > 擋住回收或分解的藥，就等於讓訊號變強
 ## 1. 靜止時：鉀想出去，鈉想進來
 膜上平常開著的多半是漏鉀的洞，所以膜電位停在靠近鉀的平衡電位，約 −70 mV。
 ::q hx-7,hx-8
@@ -13,6 +15,7 @@
 ::vs 囊泡上（v-SNARE）|synaptobrevin（VAMP） || 細胞膜上（t-SNARE）|syntaxin、SNAP-25
 **Synaptotagmin** 是感應鈣的開關，也在囊泡上。拉鍊扣緊放出的能量把兩片膜拉在一起；之後 NSF 花 ATP 把拉鍊拆開重用。
 共筆特別註明 SNARE 那張圖以前考過挖空。
+::img 1225|1005x930|化學突觸|動作電位到末梢，囊泡把神經傳導物質倒進 synaptic cleft，再接到對面的受體。訊號只能單向，因為囊泡只在突觸前。
 ::q h-sy1,h-sy2
 ::ask 肉毒毒素和破傷風毒素都剪 SNARE，為什麼一個癱軟、一個僵硬？ || 剪的地方不同。肉毒在肌肉接頭，乙醯膽鹼放不出來 → 軟。破傷風跑到脊髓的抑制神經元，GABA、glycine 放不出來 → 一直收縮。
 ## 4. 小分子和大分子
@@ -22,6 +25,7 @@
 ::vs Ionotropic|受體自己就是通道;快;例：nicotinic、GABA-A || Metabotropic|GPCR，再叫別人開;慢;例：muscarinic、胜肽
 ::flow Glutamate|鈉進多於鉀出 → EPSP > GABA、glycine|**氯進來** → IPSP > 加總|在軸丘，過 −55 mV 才放動作電位
 EPSP、IPSP 大小不一、會衰減、可以加總；**只有動作電位是全有全無**。
+::img 1226|985x1210|兩種受體，兩種速度|上圖 ionotropic：受體本身就是門，馬上開。下圖 metabotropic：要經過 G protein 和第二信使，慢，但是會放大。
 ::q hx-9,h3-11,h3-13,hx-11,h3-17
 ## 6. 收拾乾淨
 再回收（最主要）、酵素分解（ACh）、星狀膠細胞吸走、擴散。
@@ -32,3 +36,8 @@ EPSP、IPSP 大小不一、會衰減、可以加總；**只有動作電位是全
 ::ask 同樣是 ACh，為什麼讓骨骼肌收縮、讓心跳變慢？ || 決定結果的是**受體**，不是傳導物。骨骼肌是 N 受體（離子通道，鈉進來）；心臟是 M2（Gi，打開鉀通道，過極化）。背傳導物時要一起背受體，單獨背沒有意義。
 用這幾題確認你真的懂：
 ::q d-int-synapse-1,d-int-synapse-2,d-int-synapse-3
+## 8. 國考還會問
+- **glycine** 是脊髓和腦幹主要的抑制性傳導物質，**GABA** 是大腦主要的。benzodiazepine 讓 GABA-A 開得更頻繁。
+- catecholamine 是 dopamine、norepinephrine、epinephrine；**histamine 和 serotonin 不是**。
+- NMDA 受體在靜止時被 **Mg²⁺** 堵住，要同時有 glutamate 和去極化才開。
+- MAO inhibitor 讓 monoamine 變多；SSRI 擋的是 serotonin 的回收。
