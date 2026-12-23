@@ -24,7 +24,7 @@ window.Guide=(()=>{
   function teach(src,g,flow,qs){
     const box=el("article",{class:"teach"}),heads=[];let buf=[];
     const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
-    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#-].*)$/gm,"$1\n")))};
+    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#|-].*)$/gm,"$1\n")))};
     for(const l of src.split("\n")){
       const m=/^::(\w+) ?(.*)$/.exec(l);
       if(l.startsWith("## ")){flush();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
@@ -35,7 +35,7 @@ window.Guide=(()=>{
       else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},a),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
       else if(k==="fig"&&g){const [a,b]=x.split(".");box.append(fig(g.lessons[a-1].f[b-1]))}
       else if(k==="pic"&&qs)box.append(photos(x.split(",").map(n=>qs.find(q=>q.id==="ph"+n.trim())).filter(Boolean)));
-      else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},"考古這樣考"),l.map(pastq)))}
+      else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},"考古這樣考"),l.slice(0,l.length>3?2:3).map(pastq),l.length>3?el("button",{type:"button",class:"moreq",onclick(e){e.currentTarget.replaceWith(...l.slice(2).map(pastq))}},`再看 ${l.length-2} 題`):null))}
       else if(k==="main"&&flow)box.append(flowFigure(flow,el));
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }

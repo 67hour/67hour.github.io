@@ -1,0 +1,30 @@
+內分泌生理
+  訊號
+    膜：胜肽
+    核：固醇、T3
+    cAMP：多數促素
+    JAK：GH、PRL
+  找兇手
+    腺低垂體高：腺體壞
+    兩低：垂體壞
+    兩高：垂體瘤
+  GH
+    IGF-1
+    Laron：受體壞
+  乳汁
+    PRL：做，被 dopamine 壓
+    Oxytocin：擠
+  甲狀腺
+    NIS、TPO
+    T3 有活性
+    Graves：TSI
+  腎上腺
+    Cushing：太多
+    Addison：變黑、高鉀
+  血糖
+    GLUT4：肌肉脂肪
+    DKA：血鉀陷阱
+  血鈣
+    PTH：升鈣降磷
+    D：升鈣升磷
+    腎衰竭：次發性

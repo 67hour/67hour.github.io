@@ -1,0 +1,638 @@
+[
+ {
+  "id": "re-13-1",
+  "source": "考古（內分泌解剖）",
+  "num": 1,
+  "stem": "The pituitary gland is located:",
+  "options": [
+   "Anterior to the optic chiasma",
+   "Posterior to the midbrain",
+   "Ventral to the hypothalamus",
+   "At the level of middle nasal concha",
+   "Within the greater wing of the sphenoid bone"
+  ],
+  "answer": 2,
+  "explain": "**下視丘腹側**，坐在蝶鞍裡，視交叉在它前上方。所以垂體瘤會壓出雙顳側偏盲。",
+  "tags": [],
+  "zh": "腦下垂體在哪裡？"
+ },
+ {
+  "id": "re-13-2",
+  "source": "考古（內分泌解剖）",
+  "num": 2,
+  "stem": "Which one of the following does not contain neuroendocrine cells?",
+  "options": [
+   "adrenal medulla",
+   "pars nervosa of the pituitary gland",
+   "paraventricular nucleus of the hypothalamus",
+   "supraoptic nucleus of the hypothalamus",
+   "arcuate nucleus of the hypothalamus"
+  ],
+  "answer": 1,
+  "explain": "**垂體神經部（後葉）**只有軸突末端和膠細胞，細胞本體在下視丘。",
+  "tags": [],
+  "zh": "哪裡沒有神經內分泌細胞？",
+  "rep": [
+   "104 年"
+  ]
+ },
+ {
+  "id": "re-13-3",
+  "source": "考古（內分泌解剖）",
+  "num": 3,
+  "stem": "Hassall’s corpuscle can be found in the?",
+  "options": [
+   "Medulla of the thymus",
+   "Cortex of the thymus",
+   "Capsule of the thymus",
+   "Septa of the thymus",
+   "All of the above"
+  ],
+  "answer": 0,
+  "explain": "**胸腺髓質**。",
+  "tags": [],
+  "zh": "Hassall 小體在哪裡？",
+  "rep": [
+   "內分泌解剖"
+  ]
+ },
+ {
+  "id": "re-13-4",
+  "source": "考古（內分泌解剖）",
+  "num": 4,
+  "stem": "Which one of the following contains microvilli?",
+  "options": [
+   "Pinealocyte",
+   "Oxyphil cells",
+   "Chromaffin cells",
+   "Follicular cells",
+   "Pituicyte"
+  ],
+  "answer": 3,
+  "explain": "**甲狀腺濾泡細胞**，朝向膠體那面，方便把甲狀腺球蛋白撈回來。",
+  "tags": [],
+  "zh": "哪個有微絨毛？",
+  "rep": [
+   "104 年"
+  ]
+ },
+ {
+  "id": "re-13-5",
+  "source": "考古（內分泌解剖）",
+  "num": 5,
+  "stem": "當下視丘與腦下垂體的連結受損時，下列哪一種賀爾蒙的分泌最慢受到影響?",
+  "options": [
+   "ADH",
+   "ACTH",
+   "GH",
+   "LH"
+  ],
+  "answer": 0,
+  "explain": "**ADH**。它在下視丘做，柄斷了還能從上端漏進血裡；前葉激素少了門脈就立刻沒指令。",
+  "tags": [],
+  "rep": [
+   "內分泌生理"
+  ]
+ },
+ {
+  "id": "re-13-6",
+  "source": "考古（內分泌解剖）",
+  "num": 6,
+  "stem": "The middle suprarenal artery originated from?",
+  "options": [
+   "Renal a.",
+   "Abdominal aorta",
+   "Inferior phrenic a.",
+   "Superior mesenteric a.",
+   "Celiac trunk"
+  ],
+  "answer": 1,
+  "explain": "**腹主動脈**。上：下橫膈動脈；下：腎動脈。",
+  "tags": [],
+  "zh": "中腎上腺動脈從哪裡來？"
+ },
+ {
+  "id": "re-13-8",
+  "source": "考古（內分泌解剖）",
+  "num": 8,
+  "stem": "Which one of the following does not present in the posterior lobe of the pituitary gland?",
+  "options": [
+   "Herring body",
+   "Mast cell",
+   "Chromophobe",
+   "Fibroblast",
+   "Pituicyte"
+  ],
+  "answer": 2,
+  "explain": "**嫌色細胞**，那是前葉的。後葉認 Herring body 和 pituicyte。",
+  "tags": [],
+  "zh": "後葉沒有什麼？"
+ },
+ {
+  "id": "re-13-9",
+  "source": "考古（內分泌解剖）",
+  "num": 9,
+  "stem": "Which one of the following is the embryonic origin of the adrenal cortex?",
+  "options": [
+   "the ectoderm",
+   "the ventral mass of the fourth pharyngeal arch",
+   "the endoderm",
+   "the mesoderm",
+   "the stomodeum"
+  ],
+  "answer": 3,
+  "explain": "**中胚層**。髓質是神經嵴。",
+  "tags": [],
+  "zh": "腎上腺皮質的胚胎來源是？"
+ },
+ {
+  "id": "re-13-10",
+  "source": "考古（內分泌解剖）",
+  "num": 10,
+  "stem": "Which one of the following is the embryonic origin of the thymus?",
+  "options": [
+   "The dorsal mass of the fourth pharyngeal pouch",
+   "The ventral mass of the fourth pharyngeal pouch",
+   "The dorsal mass of the third pharyngeal pouch",
+   "The ventral mass of the third pharyngeal pouch",
+   "The second pharyngeal pouch"
+  ],
+  "answer": 3,
+  "explain": "**第三咽囊腹側**。背側是下副甲狀腺，兩個一起往下走，所以下副甲狀腺常迷路到胸腔。",
+  "tags": [],
+  "zh": "胸腺來自？"
+ },
+ {
+  "id": "re-13-11",
+  "source": "考古（內分泌解剖）",
+  "num": 11,
+  "stem": "Rathke’s pouch 會進一步發育形成何種構造?",
+  "options": [
+   "Adenohypophysis",
+   "Neurohypophysis",
+   "Hypothalamus",
+   "Pineal gland"
+  ],
+  "answer": 0,
+  "explain": "**腺性垂體（前葉）**，來自口腔外胚層。殘留會變顱咽管瘤。",
+  "tags": []
+ },
+ {
+  "id": "re-13-12",
+  "source": "考古（內分泌解剖）",
+  "num": 12,
+  "stem": "舌頭的構造中，何者是 thyroid 從舌頭發育的證據，亦即發育後的遺跡?",
+  "options": [
+   "Terminal sulcus",
+   "Foramen cecum",
+   "Lingual tonsil",
+   "Circumvallate papilla"
+  ],
+  "answer": 1,
+  "explain": "**盲孔**。",
+  "tags": []
+ },
+ {
+  "id": "re-13-13",
+  "source": "考古（內分泌解剖）",
+  "num": 13,
+  "stem": "腎上腺(Adrenal gland)的構造中，何者是由 neural crest cell 演變而成?",
+  "options": [
+   "Zona glomerulosa",
+   "Zona fasciculate",
+   "Zona reticularis",
+   "Adrenal medulla"
+  ],
+  "answer": 3,
+  "explain": "**髓質**。它就是一群沒長軸突的交感節後神經元。",
+  "tags": []
+ },
+ {
+  "id": "re-13-14",
+  "source": "考古（內分泌解剖）",
+  "num": 14,
+  "stem": "下列構造中，何者不是由 pharyngeal pouches 所衍生形成?",
+  "options": [
+   "C cells of thyroid gland",
+   "Thymus",
+   "Parathyroid gland",
+   "Inner ear"
+  ],
+  "answer": 3,
+  "explain": "**內耳**來自外胚層的耳板。咽囊做中耳、扁桃體、胸腺、副甲狀腺。",
+  "tags": []
+ },
+ {
+  "id": "re-20-19",
+  "source": "考古（105 年）",
+  "num": 19,
+  "stem": "Which of the following description about pituitary gland is CORRECT?",
+  "options": [
+   "Anterior lobe of pituitary gland is derived from diencephalon（間腦）.",
+   "Hypothalamus controls the posterior lobe of pituitary gland by hypophyseal portal system.",
+   "The basophil cells in anterior lobe of pituitary gland secret prolactin or growth hormone.",
+   "The neurons of paraventricular nucleus in hypothalamus release oxytocin from posterior lobe of pituitary gland."
+  ],
+  "answer": 3,
+  "explain": "**室旁核的神經元把 oxytocin 從後葉放出來**。前葉來自口腔外胚層，靠門脈指揮。",
+  "tags": [],
+  "zh": "關於腦下垂體，哪個正確？"
+ },
+ {
+  "id": "re-20-20",
+  "source": "考古（105 年）",
+  "num": 20,
+  "stem": "Superior parathyroid gland and both are developed from the 4th pharyngeal pouch?",
+  "options": [
+   "下副甲狀腺（inferior parathyroid gland）",
+   "甲狀腺濾泡旁細胞（parafollicular cell of thyroid gland）",
+   "顎扁桃體（palatine tonsil）",
+   "胸腺（thymus）"
+  ],
+  "answer": 1,
+  "explain": "**C 細胞（濾泡旁細胞）**。",
+  "tags": [],
+  "zh": "上副甲狀腺和誰都來自第四咽囊？"
+ },
+ {
+  "id": "re-20-23",
+  "source": "考古（105 年）",
+  "num": 23,
+  "stem": "Which organ is well-developed during puberty, and then rapidly replaced by adipose tissue?",
+  "options": [
+   "thyroid gland",
+   "parathyroid gland",
+   "thymus",
+   "adrenal gland"
+  ],
+  "answer": 2,
+  "explain": "**胸腺**。",
+  "tags": [],
+  "zh": "哪個器官青春期最大、之後被脂肪取代？"
+ },
+ {
+  "id": "re-20-25",
+  "source": "考古（105 年）",
+  "num": 25,
+  "stem": "Erythropoietin (EPO) is secreted by cell of , and precursor of vitamin D is produced by cell of .",
+  "options": [
+   "Kidney / skin",
+   "heart / skin",
+   "kidney / heart",
+   "heart / kidney"
+  ],
+  "answer": 0,
+  "explain": "**腎臟、皮膚**。",
+  "tags": [],
+  "zh": "EPO 和維生素 D 前驅物分別由誰做？"
+ },
+ {
+  "id": "re-20-26",
+  "source": "考古（105 年）",
+  "num": 26,
+  "stem": "The cells of pancreatic islet secrete insulin, and the cells of pancreatic islet secrete glucagon.",
+  "options": [
+   "α, β",
+   "β, α",
+   "δ, α",
+   "β, δ"
+  ],
+  "answer": 1,
+  "explain": "**β、α**。β 在中間占七成，α 在外圈。",
+  "tags": [],
+  "zh": "胰島素和升糖素分別由哪種細胞分泌？"
+ },
+ {
+  "id": "re-21-16",
+  "source": "考古（106 年內分泌）",
+  "num": 16,
+  "stem": "下列有關胸腺（thymus）之敘述，哪些正確？ (1)組織切片上可清楚分辨皮質（cortex）與髓質（medulla） (2)皮質具有較高的細胞密度 (3)皮質主要聚集已分化成熟的 T 細胞 (4)髓質為 T 細胞分化成熟過程中正選擇（positive selection）之作用處",
+  "options": [
+   "1",
+   "12",
+   "123",
+   "1234"
+  ],
+  "answer": 1,
+  "explain": "**皮質和髓質分得清楚、皮質細胞密**。成熟的 T 細胞在髓質。",
+  "tags": []
+ },
+ {
+  "id": "re-22-26",
+  "source": "考古（107 年內分泌）",
+  "num": 26,
+  "stem": "Pancreatic polypeptide 是由哪裡分泌？",
+  "options": [
+   "Delta (δ) cells",
+   "α cells",
+   "F (PP) cells",
+   "β cells"
+  ],
+  "answer": 2,
+  "explain": "**F（PP）細胞**，多在胰頭。",
+  "tags": []
+ },
+ {
+  "id": "re-22-27",
+  "source": "考古（107 年內分泌）",
+  "num": 27,
+  "stem": "供應腦下垂體 stalk 血液的血管是？",
+  "options": [
+   "Superior hypophyseal arteries",
+   "Inferior hypophyseal arteries",
+   "Hypophyseal portal veins",
+   "Hypothalamo-hypophyseal portal system"
+  ],
+  "answer": 0,
+  "explain": "**上垂體動脈**，再變成門脈系統。",
+  "tags": []
+ },
+ {
+  "id": "re-22-30",
+  "source": "考古（107 年內分泌）",
+  "num": 30,
+  "stem": "Inferior parathyroid gland 在胚胎時期是由____pharyngeal pouch 發育而來的？",
+  "options": [
+   "2 nd",
+   "3 rd",
+   "4 th",
+   "5 th"
+  ],
+  "answer": 1,
+  "explain": "**第三咽囊**。上面的反而來自第四咽囊，因為下面那顆跟著胸腺走過頭了。",
+  "tags": []
+ },
+ {
+  "id": "re-22-32",
+  "source": "考古（107 年內分泌）",
+  "num": 32,
+  "stem": "腎上腺皮質什麼時候才發育完成？",
+  "options": [
+   "5 個月大的胎兒",
+   "出生時",
+   "青春期",
+   "25 歲"
+  ],
+  "answer": 2,
+  "explain": "**青春期**。出生時大半是胎兒皮質，之後退掉。",
+  "tags": []
+ },
+ {
+  "id": "re-22-33",
+  "source": "考古（107 年內分泌）",
+  "num": 33,
+  "stem": "下列何者的前驅物不是 proopiomelanocortin (POMC)？",
+  "options": [
+   "MSH",
+   "DHEA",
+   "ACTH",
+   "β-lipotropin"
+  ],
+  "answer": 1,
+  "explain": "**DHEA** 是固醇。ACTH、MSH、β-lipotropin 都從 POMC 切出來。",
+  "tags": []
+ },
+ {
+  "id": "re-22-34",
+  "source": "考古（107 年內分泌）",
+  "num": 34,
+  "stem": "Rathke’s pouch 形成____。",
+  "options": [
+   "adenohypophysis",
+   "neurohypophysis",
+   "infundibulum",
+   "hypothalamus"
+  ],
+  "answer": 0,
+  "explain": "**腺性垂體**。",
+  "tags": [],
+  "zh": "Rathke 囊會變成什麼？"
+ },
+ {
+  "id": "re-25-12",
+  "source": "國考練習（系上整理）",
+  "num": 12,
+  "stem": "下列何者的細胞內含有大量的脂肪小滴（lipid droplets），且可分泌糖皮質素（glucocorticoid）？",
+  "options": [
+   "腎上腺皮質（adrenal cortex）的球小帶（zona glomerulosa）",
+   "腎上腺皮質（adrenal cortex）的束狀帶（zona fasciculata）",
+   "腎上腺皮質（adrenal cortex）的網狀帶（zona reticularis）",
+   "腎上腺髓質（adrenal medulla）"
+  ],
+  "answer": 1,
+  "explain": "**束狀帶**，裝滿油滴，看起來像海綿。",
+  "tags": []
+ },
+ {
+  "id": "re-25-13",
+  "source": "國考練習（系上整理）",
+  "num": 13,
+  "stem": "關於腦下腺的生長激素細胞（somatotropes）之敘述，下列何者正確？",
+  "options": [
+   "位於腦下腺後葉",
+   "在腦下腺的內分泌細胞中的數目比例最高",
+   "細胞質內含有許多嗜鹼性囊泡（basophilic vesicles），屬於嗜鹼性細胞",
+   "屬於厭色性細胞（chromophobes）"
+  ],
+  "answer": 1,
+  "explain": "**數目最多，約五成**，嗜酸性，在前葉。",
+  "tags": []
+ },
+ {
+  "id": "re-25-14",
+  "source": "國考練習（系上整理）",
+  "num": 14,
+  "stem": "腦下垂體不具有下列何種組織構造？",
+  "options": [
+   "閏管（intercalated duct）",
+   "竇狀微血管（sinusoidal capillaries）",
+   "嫌色細胞（chromophobes）",
+   "嗜色細胞（chromophils）"
+  ],
+  "answer": 0,
+  "explain": "**閏管**。內分泌腺沒有管子。",
+  "tags": []
+ },
+ {
+  "id": "re-25-15",
+  "source": "國考練習（系上整理）",
+  "num": 15,
+  "stem": "下列內分泌腺（endocrine gland）與細胞或構造之配對，何者錯誤？",
+  "options": [
+   "腎上腺絲球帶（zona glomerulosa）：糖皮質素分泌細胞（glucocorticoid secreting cell）",
+   "腎上腺髓質（adrenal medulla）：嗜鉻細胞（chromaffin cell）",
+   "腦上腺（epiphysis cerebri）：腦砂（brain sand）",
+   "腦下腺神經部（pars nervosa of hypophysis）：赫氏小體（Herring body）"
+  ],
+  "answer": 0,
+  "explain": "絲球帶分泌的是**礦物皮質素**。",
+  "tags": []
+ },
+ {
+  "id": "re-25-16",
+  "source": "國考練習（系上整理）",
+  "num": 16,
+  "stem": "下列何種細胞與交感神經元同源？",
+  "options": [
+   "腎上腺嗜鉻細胞（chromaffin cells）",
+   "腎上腺皮質細胞（adrenocortical cells）",
+   "副甲狀腺主細胞（parathyroid chief cells）",
+   "甲狀腺濾泡細胞（thyroid follicular cells）"
+  ],
+  "answer": 0,
+  "explain": "**嗜鉻細胞**，都來自神經嵴。",
+  "tags": []
+ },
+ {
+  "id": "re-25-17",
+  "source": "國考練習（系上整理）",
+  "num": 17,
+  "stem": "腎上腺皮質細胞不含下列何項構造？",
+  "options": [
+   "脂肪滴",
+   "分泌顆粒",
+   "粒線體",
+   "平滑內質網"
+  ],
+  "answer": 1,
+  "explain": "**分泌顆粒**。固醇是脂溶的，做好就直接擴散出去，存不起來。",
+  "tags": []
+ },
+ {
+  "id": "re-25-18",
+  "source": "國考練習（系上整理）",
+  "num": 18,
+  "stem": "分布於腎上腺髓質內的交感神經末梢，主要是分泌下列何項神經傳導物質？",
+  "options": [
+   "epinephrine",
+   "acetylcholine",
+   "calcitonin gene-related peptide",
+   "gamma-aminobutyric acid"
+  ],
+  "answer": 1,
+  "explain": "**乙醯膽鹼**。那是交感**節前**纖維。",
+  "tags": []
+ },
+ {
+  "id": "re-25-19",
+  "source": "國考練習（系上整理）",
+  "num": 19,
+  "stem": "腎上腺髓質（adrenal medulla）的細胞，因接受下列那一神經的刺激而釋放腎上腺素？",
+  "options": [
+   "postganglionic sympathetic neuron",
+   "postganglionic parasympathetic neuron",
+   "preganglionic sympathetic neuron",
+   "preganglionic parasympathetic neuron"
+  ],
+  "answer": 2,
+  "explain": "**交感節前神經元**。",
+  "tags": []
+ },
+ {
+  "id": "re-25-21",
+  "source": "國考練習（系上整理）",
+  "num": 21,
+  "stem": "可被鉻鹽溶液染上的細胞是：",
+  "options": [
+   "腎上腺皮質細胞（adrenocortical cells）",
+   "腎上腺髓質細胞（adrenomedullary cells）",
+   "副甲狀腺主細胞（chief cells of parathyroid gland）",
+   "副甲狀腺嗜酸性細胞（oxyphil cells of parathyroid gland）"
+  ],
+  "answer": 1,
+  "explain": "**髓質細胞**，兒茶酚胺被鉻鹽氧化成棕色。",
+  "tags": []
+ },
+ {
+  "id": "re-25-22",
+  "source": "國考練習（系上整理）",
+  "num": 22,
+  "stem": "對於胰臟（pancreas）的內分泌部（endocrine portion）之敘述，下列何項正確？",
+  "options": [
+   "是漿液腺（serous gland）組成",
+   "是蘭氏小島（islets of Langerhans）",
+   "是泡心細胞（centroacinar cells）組成",
+   "組成細胞內部有許多嗜酸性的酶原顆粒（zymogen granules）"
+  ],
+  "answer": 1,
+  "explain": "**蘭氏小島**。",
+  "tags": []
+ },
+ {
+  "id": "re-14-21",
+  "source": "考古（內分泌生理）",
+  "num": 21,
+  "stem": "The activity of the pineal gland is under controlled by the?",
+  "options": [
+   "Steroid hormones",
+   "Catecholamine",
+   "Small peptide-based hormones",
+   "Prostaglandins",
+   "Acetylcholine"
+  ],
+  "answer": 1,
+  "explain": "**兒茶酚胺（NE）**，從上頸神經節來。光進視網膜 → SCN → 上頸節 → 松果體。",
+  "tags": [],
+  "zh": "松果體的活動受什麼控制？"
+ },
+ {
+  "id": "h-ea1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "甲狀腺手術後病人手腳抽筋、嘴角麻，最可能是？",
+  "options": [
+   "喉返神經受傷",
+   "副甲狀腺被拿掉，血鈣下降",
+   "甲狀腺風暴",
+   "氣管塌陷"
+  ],
+  "answer": 1,
+  "explain": "**低血鈣**讓神經容易放電。敲臉頰會抽（Chvostek）。聲音沙啞才是喉返神經。",
+  "tags": []
+ },
+ {
+  "id": "h-ea2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "產後大出血的婦女，之後沒有奶、月經不來、怕冷。哪裡壞了？",
+  "options": [
+   "卵巢",
+   "垂體前葉",
+   "甲狀腺",
+   "下視丘"
+  ],
+  "answer": 1,
+  "explain": "**Sheehan 症候群**。懷孕時前葉長大，但它靠低壓的門脈供血，一休克就壞死。後葉有自己的動脈，通常沒事。",
+  "tags": []
+ },
+ {
+  "id": "h-ea3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "胎兒的甲狀腺往下掉時停在舌根，切除舌根腫塊前要先確認什麼？",
+  "options": [
+   "有沒有副甲狀腺",
+   "脖子裡有沒有正常甲狀腺",
+   "有沒有胸腺",
+   "聲帶會不會動"
+  ],
+  "answer": 1,
+  "explain": "**舌甲狀腺可能是唯一的甲狀腺**，切掉就終身低下。",
+  "tags": []
+ },
+ {
+  "id": "h-ea4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "新生兒低血鈣、反覆感染、先天心臟病。哪些咽囊沒長好？",
+  "options": [
+   "第一、二咽囊",
+   "第三、四咽囊",
+   "第五、六咽弓",
+   "只有第二咽囊"
+  ],
+  "answer": 1,
+  "explain": "**DiGeorge 症候群（22q11）**：第三、四咽囊做胸腺和副甲狀腺。沒胸腺就沒 T 細胞，沒副甲狀腺就低血鈣。",
+  "tags": []
+ }
+]

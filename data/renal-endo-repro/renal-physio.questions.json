@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "re-1-1",
+  "source": "考古（腎功能二）",
+  "num": 1,
+  "stem": "Which of the following increases GFR?",
+  "options": [
+   "decrease in blood pressure",
+   "decrease in preload",
+   "decrease in plasma oncotic pressure",
+   "decrease in filtration constant"
+  ],
+  "answer": 2,
+  "explain": "**血漿膠體滲透壓下降**。蛋白質少，把水拉回血管的力量變小。",
+  "tags": [],
+  "zh": "哪個讓 GFR 上升？",
+  "rep": [
+   "107 年",
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-1-2",
+  "source": "考古（腎功能二）",
+  "num": 2,
+  "stem": "Which of the following decreases GFR?",
+  "options": [
+   "aa vasoconstriction",
+   "glomeruli vasoconstriction",
+   "ea vasoconstriction",
+   "coronary artery vasoconstriction"
+  ],
+  "answer": 0,
+  "explain": "**入球小動脈收縮**。水龍頭關小，腎絲球壓力就掉。",
+  "tags": [],
+  "zh": "哪個讓 GFR 下降？",
+  "rep": [
+   "腎功能三",
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-10-1",
+  "source": "考古（108 年）",
+  "num": 1,
+  "stem": "Which of the following increases GFR?",
+  "options": [
+   "Efferent arteriole vasoconstriction",
+   "Glomeruli vasoconstriction",
+   "Afferent arteriole vasoconstriction",
+   "Coronary artery vasoconstriction"
+  ],
+  "answer": 0,
+  "explain": "**出球小動脈收縮**。出口變小，壓力往回頂。這就是血管收縮素 II 的作用。",
+  "tags": [],
+  "zh": "哪個讓 GFR 上升？"
+ },
+ {
+  "id": "re-1-3",
+  "source": "考古（腎功能二）",
+  "num": 3,
+  "stem": "Which of the following NOT necessary for the substance measuring GFR?",
+  "options": [
+   "Completely filtrated",
+   "Almost no reabsorption",
+   "Almost no secretion",
+   "Almost no tubular treatment"
+  ],
+  "answer": 0,
+  "explain": "**不需要完全過濾**，要的是自由過濾、不吸收、不分泌。一次通過腎臟只濾掉兩成。",
+  "tags": [],
+  "zh": "量 GFR 的物質不需要哪個條件？"
+ },
+ {
+  "id": "re-1-5",
+  "source": "考古（腎功能二）",
+  "num": 5,
+  "stem": "Which of the following is used for GFR measurement?",
+  "options": [
+   "Insulin",
+   "Inulin",
+   "Insulfonin",
+   "Insulfatamine",
+   "Clearance of spironolactone"
+  ],
+  "answer": 1,
+  "explain": "**菊糖（inulin）**：濾多少就出來多少。",
+  "tags": [],
+  "zh": "量 GFR 用什麼？"
+ },
+ {
+  "id": "re-1-6",
+  "source": "考古（腎功能二）",
+  "num": 6,
+  "stem": "Which of the following is clinically used for evaluating the renal function?",
+  "options": [
+   "Clearance of urea",
+   "Clearance of glucose",
+   "Clearance of creatinine"
+  ],
+  "answer": 2,
+  "explain": "**肌酸酐清除率**。身體自己會做，不用打針。它會被分泌一點，所以稍微高估 GFR。",
+  "tags": [],
+  "zh": "臨床上評估腎功能用什麼？"
+ },
+ {
+  "id": "re-1-7",
+  "source": "考古（腎功能二）",
+  "num": 7,
+  "stem": "Which of the following is the value of renal blood flow, if the clearance of diodrast (about 75% cleared) is 600 ml / min with a haematocrit of 60?",
+  "options": [
+   "2400 ml / min",
+   "2200 ml / min",
+   "2000 ml / min",
+   "1800 ml / min"
+  ],
+  "answer": 2,
+  "explain": "先還原血漿流量：600 ÷ 0.75 ＝ **800**。再除以（1 − 血比容 0.6）得 **2000 mL/min**。",
+  "tags": [],
+  "zh": "Diodrast 清除率 600（清掉約 75%），腎血流量是多少？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-1-8",
+  "source": "考古（腎功能二）",
+  "num": 8,
+  "stem": "Which of the following substance is of a clearance higher than 125 ml / min?",
+  "options": [
+   "Glucose",
+   "Amino acid",
+   "Urea",
+   "Creatinine"
+  ],
+  "answer": 3,
+  "explain": "**肌酸酐**：除了過濾還有分泌。葡萄糖、胺基酸是 0，尿素會被吸收一半。",
+  "tags": [],
+  "zh": "哪個的清除率大於 125？",
+  "rep": [
+   "腎功能三",
+   "107 年",
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-1-14",
+  "source": "考古（腎功能二）",
+  "num": 14,
+  "stem": "Which of the following is almost zero under physiological condition?",
+  "options": [
+   "Hydrostatic pressure of glomeruli",
+   "Hydrostatic pressure of Bowman’s capsule",
+   "Oncotic pressure of glomeruli",
+   "Oncotic pressure of Bowman’s capsule"
+  ],
+  "answer": 3,
+  "explain": "**鮑氏囊的膠體滲透壓**。蛋白質過不去，囊裡就沒有。",
+  "tags": [],
+  "zh": "正常時哪個幾乎是 0？"
+ },
+ {
+  "id": "re-1-17",
+  "source": "考古（腎功能二）",
+  "num": 17,
+  "stem": "Which of the following is the baroreceptor of the kidney?",
+  "options": [
+   "Juxta-glomerular cell",
+   "Mid-glomerular cell",
+   "Distal glomerular cell",
+   "Ultra-dense glomerular cell"
+  ],
+  "answer": 0,
+  "explain": "**近腎絲球細胞（JG cell）**，血壓低就放腎素。",
+  "tags": [],
+  "zh": "腎臟的壓力感受器是？",
+  "rep": [
+   "108 年"
+  ]
+ },
+ {
+  "id": "re-1-19",
+  "source": "考古（腎功能二）",
+  "num": 19,
+  "stem": "Which of the following is the chemoreceptor of the kidney?",
+  "options": [
+   "Macula densa",
+   "Macula lutea",
+   "Macula cristae",
+   "Hakuna Matata"
+  ],
+  "answer": 0,
+  "explain": "**緻密斑**，它嘗的是 NaCl。",
+  "tags": [],
+  "zh": "腎臟的化學感受器是？"
+ },
+ {
+  "id": "re-1-18",
+  "source": "考古（腎功能二）",
+  "num": 18,
+  "stem": "Which of the following renal hormone activates angiotensinogen?",
+  "options": [
+   "Renin",
+   "Inulin",
+   "Insulin",
+   "Capsaicin"
+  ],
+  "answer": 0,
+  "explain": "**腎素**。它是酵素，也是整條 RAAS 的速率決定步驟。",
+  "tags": [],
+  "zh": "哪個腎臟激素切開血管收縮素原？"
+ },
+ {
+  "id": "re-1-20",
+  "source": "考古（腎功能二）",
+  "num": 20,
+  "stem": "Which of the following renal hormone induces synthesis of red blood cell?",
+  "options": [
+   "Renin",
+   "Angiotensin II",
+   "Angiotensin converting enzyme",
+   "Erythropoietin"
+  ],
+  "answer": 3,
+  "explain": "**紅血球生成素（EPO）**，由皮質的間質細胞做。慢性腎病會貧血就是缺它。",
+  "tags": [],
+  "zh": "哪個腎臟激素促進紅血球生成？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-1-21",
+  "source": "考古（腎功能二）",
+  "num": 21,
+  "stem": "Which of the following has the greatest volume per minute?",
+  "options": [
+   "Urine",
+   "Glomerular filtration rate",
+   "Plasma flow",
+   "Cardiac output"
+  ],
+  "answer": 3,
+  "explain": "**心輸出量 5 L**。腎血流約 1.2 L，血漿 625 mL，GFR 125 mL，尿 1 mL。",
+  "tags": [],
+  "zh": "哪個每分鐘的量最大？"
+ },
+ {
+  "id": "re-1-25",
+  "source": "考古（腎功能二）",
+  "num": 25,
+  "stem": "Which of the following is the clearance of glucose under physiological condition?",
+  "options": [
+   "0 ml / min",
+   "125 ml / min",
+   "147 ml / min",
+   "200 ml / min"
+  ],
+  "answer": 0,
+  "explain": "**0**，全部收回。血糖超過約 180–200 才會漏到尿裡。",
+  "tags": [],
+  "zh": "正常時葡萄糖的清除率是？",
+  "rep": [
+   "107 年",
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-1-26",
+  "source": "考古（腎功能二）",
+  "num": 26,
+  "stem": "Which of the following is re-absorpted by facilitated diffusion along the renal tubule?",
+  "options": [
+   "Glucose",
+   "Galactose",
+   "Lactose",
+   "Fructose"
+  ],
+  "answer": 3,
+  "explain": "**果糖**。葡萄糖和半乳糖靠 SGLT。",
+  "tags": [],
+  "zh": "哪個靠促進性擴散再吸收？",
+  "rep": [
+   "107 年"
+  ]
+ },
+ {
+  "id": "re-1-27",
+  "source": "考古（腎功能二）",
+  "num": 27,
+  "stem": "Which of the following is the mechanism that glucose is re-absorpted along the renal tubule?",
+  "options": [
+   "Sodium-dependent primary active transportation",
+   "Sodium-dependent secondary active transportation",
+   "Potassium-dependent primary active transportation",
+   "Potassium-dependent secondary active transportation"
+  ],
+  "answer": 1,
+  "explain": "**搭 Na⁺ 的次級主動運輸**。SGLT2 在前段收九成，SGLT1 在後段收剩下的。",
+  "tags": [],
+  "zh": "葡萄糖怎麼被腎小管吸收？"
+ },
+ {
+  "id": "re-0-3",
+  "source": "考古（腎功能一）",
+  "num": 3,
+  "stem": "Which of the following is the site that obligatory water reabsorption occurs? (99, 100)",
+  "options": [
+   "PCT",
+   "LOH",
+   "DCT",
+   "CD"
+  ],
+  "answer": 0,
+  "explain": "**近曲小管**，約 65–70%，不管身體缺不缺水都會收。",
+  "tags": [],
+  "zh": "義務性的水再吸收在哪裡？"
+ },
+ {
+  "id": "re-0-4",
+  "source": "考古（腎功能一）",
+  "num": 4,
+  "stem": "Which of the following will neutralize with the hydronium ions eliminated from the PCT? (99, 100)",
+  "options": [
+   "Bicarbonate",
+   "Protein buffer",
+   "Ammonia",
+   "Nitrate"
+  ],
+  "answer": 0,
+  "explain": "**HCO₃⁻**。變成 CO₂ 和水擴散進細胞，再變回 HCO₃⁻ 送回血裡。",
+  "tags": [],
+  "zh": "近曲小管分泌的 H⁺ 和什麼中和？"
+ },
+ {
+  "id": "re-0-5",
+  "source": "考古（腎功能一）",
+  "num": 5,
+  "stem": "Which of the following will occur to compensate respiratory alkalosis? (99, 100)",
+  "options": [
+   "Reduced urine acidity",
+   "Reduced pancreatic secretion",
+   "Unchanged respiratory rate",
+   "Vomiting"
+  ],
+  "answer": 0,
+  "explain": "**尿變得不那麼酸**：腎臟少排 H⁺、多排 HCO₃⁻。",
+  "tags": [],
+  "zh": "呼吸性鹼中毒時，身體怎麼代償？"
+ },
+ {
+  "id": "re-0-13",
+  "source": "考古（腎功能一）",
+  "num": 13,
+  "stem": "Which of the following has a negative tubular treatment along the renal tubule? (99, 100)",
+  "options": [
+   "Para-aminohippuric acid",
+   "Diodrast",
+   "Urea",
+   "Inulin"
+  ],
+  "answer": 2,
+  "explain": "**尿素**。PAH 和 diodrast 是分泌，菊糖是 0。",
+  "tags": [],
+  "zh": "哪個的小管處理是負的（淨吸收）？"
+ },
+ {
+  "id": "re-0-14",
+  "source": "考古（腎功能一）",
+  "num": 14,
+  "stem": "Which of the following could be either reabsorbed or secreted along renal tubule under physiological condition? (99, 100)",
+  "options": [
+   "Hydronium ions",
+   "Glucose molecule",
+   "Water",
+   "Potassium ions"
+  ],
+  "answer": 3,
+  "explain": "**鉀**。近曲和粗上升支收回，集尿管再決定要不要丟。",
+  "tags": [],
+  "zh": "哪個可以被吸收，也可以被分泌？"
+ },
+ {
+  "id": "re-0-16",
+  "source": "考古（腎功能一）",
+  "num": 16,
+  "stem": "Which of the following is not secreted by the kidney? (99, 100)",
+  "options": [
+   "Renin",
+   "Erythropoietin",
+   "1,25-dihydroxycholecalciferol",
+   "Antidiuretic hormone"
+  ],
+  "answer": 3,
+  "explain": "**ADH**，下視丘做、後葉放。",
+  "tags": [],
+  "zh": "哪個不是腎臟分泌的？"
+ },
+ {
+  "id": "re-0-17",
+  "source": "考古（腎功能一）",
+  "num": 17,
+  "stem": "Which of the following is one of the possible causes for renal hypertension? (99, 100)",
+  "options": [
+   "Renal artery stenosis",
+   "Adrenal gland hypersecretion",
+   "Renal nerve neuropathy",
+   "Adrenal medulla pheochromocytoma"
+  ],
+  "answer": 0,
+  "explain": "**腎動脈狹窄**。腎臟以為血壓低，拚命放腎素。",
+  "tags": [],
+  "zh": "腎性高血壓可能的原因是？"
+ },
+ {
+  "id": "re-0-18",
+  "source": "考古（腎功能一）",
+  "num": 18,
+  "stem": "Which of the following can be used to differentiate renal hypertension from essential hypertension? (99, 100)",
+  "options": [
+   "Captopril",
+   "Furosemide",
+   "Propylthiouracil",
+   "Prohylline"
+  ],
+  "answer": 0,
+  "explain": "**Captopril**。腎性高血壓靠 RAAS 撐著，擋掉 ACE 後血壓掉得特別多。",
+  "tags": [],
+  "zh": "什麼可以區分腎性和原發性高血壓？"
+ },
+ {
+  "id": "re-0-19",
+  "source": "考古（腎功能一）",
+  "num": 19,
+  "stem": "Which of the following will be the renal blood flow in case that glomerular filtration rate is 150, filtration ratio is 25%, and hematocrit is 50? (99, 100)",
+  "options": [
+   "600",
+   "1200",
+   "18003",
+   "2400"
+  ],
+  "answer": 1,
+  "explain": "RPF ＝ GFR ÷ 過濾比例；RBF ＝ RPF ÷（1 − 血比容）。代進去是 **1200**。",
+  "tags": [],
+  "zh": "由 GFR、過濾比例、血比容算腎血流量？"
+ },
+ {
+  "id": "re-0-22",
+  "source": "考古（腎功能一）",
+  "num": 22,
+  "stem": "Which of the following will be benefit when left ventricular failure? (99, 100)",
+  "options": [
+   "Diuretics",
+   "Vasoconstrictor",
+   "Fluid infusion",
+   "Beta-adrenergic receptor"
+  ],
+  "answer": 0,
+  "explain": "**利尿劑**：減少血液體積，肺水腫就退。",
+  "tags": [],
+  "zh": "左心衰竭時用什麼有幫助？"
+ },
+ {
+  "id": "re-1-9",
+  "source": "考古（腎功能二）",
+  "num": 9,
+  "stem": "Which of the following diuretics has a maximal pharmacological effect?",
+  "options": [
+   "Thiazide",
+   "Furosemide",
+   "Spironolactone",
+   "Acetazolamide"
+  ],
+  "answer": 1,
+  "explain": "**Furosemide**。它擋的粗上升支收 25% 的鈉，還順便毀掉髓質的濃度梯度。",
+  "tags": [],
+  "zh": "哪種利尿劑最強？",
+  "rep": [
+   "107 年"
+  ]
+ },
+ {
+  "id": "re-1-12",
+  "source": "考古（腎功能二）",
+  "num": 12,
+  "stem": "Which of the following diuretics inhibits triple ion reabsorption in the loop of Henle?",
+  "options": [
+   "Thiazide",
+   "Furosemide",
+   "Spironolactone",
+   "Acetazolamide"
+  ],
+  "answer": 1,
+  "explain": "**Furosemide**，擋 NKCC2。",
+  "tags": [],
+  "zh": "哪種利尿劑擋住三離子共同運輸？",
+  "rep": [
+   "107 年"
+  ]
+ },
+ {
+  "id": "re-1-13",
+  "source": "考古（腎功能二）",
+  "num": 13,
+  "stem": "Which of the following anti-diuretics inhibits epithelial sodium channel?",
+  "options": [
+   "propofol",
+   "triglyceride",
+   "amiloride",
+   "amiodarone"
+  ],
+  "answer": 2,
+  "explain": "**Amiloride**。鈉不進來，管腔就不帶負電，鉀也不出去，所以保鉀。",
+  "tags": [],
+  "zh": "哪種藥擋住上皮鈉通道（ENaC）？"
+ },
+ {
+  "id": "re-2-10",
+  "source": "考古（腎功能三）",
+  "num": 10,
+  "stem": "Which of the following diuretics could result in neural deafness as a side effect?",
+  "options": [
+   "Thiazide",
+   "Furosemide",
+   "Spironolactone",
+   "Amiloride"
+  ],
+  "answer": 1,
+  "explain": "**Furosemide**。內耳也有 NKCC 在做高鉀的內淋巴。",
+  "tags": [],
+  "zh": "哪種利尿劑會造成神經性耳聾？"
+ },
+ {
+  "id": "re-2-11",
+  "source": "考古（腎功能三）",
+  "num": 11,
+  "stem": "Which of the following diuretics can NOT be used in accompanied with gentamycin, a widely used antibiotics?",
+  "options": [
+   "Thiazide",
+   "Furosemide",
+   "Spironolactone",
+   "Amiloride"
+  ],
+  "answer": 1,
+  "explain": "**Furosemide**。兩個都傷內耳和腎，加在一起毒性更大。",
+  "tags": [],
+  "zh": "哪種利尿劑不能和 gentamicin 一起用？"
+ },
+ {
+  "id": "re-2-12",
+  "source": "考古（腎功能三）",
+  "num": 12,
+  "stem": "Which of the following is the side effect that possibly caused by acetazolamide?",
+  "options": [
+   "Acid-base imbalance",
+   "Urine retention",
+   "Over activation of carbonic",
+   "Increase in plasma bicarbonate anhydrase"
+  ],
+  "answer": 0,
+  "explain": "**酸鹼失衡**：HCO₃⁻ 收不回來，造成代謝性酸中毒。",
+  "tags": [],
+  "zh": "Acetazolamide 可能的副作用是？"
+ },
+ {
+  "id": "re-2-13",
+  "source": "考古（腎功能三）",
+  "num": 13,
+  "stem": "Which of the following builds the concentration gradient for facultative reabsorption of water in the kidney?",
+  "options": [
+   "PCT",
+   "LOH",
+   "DCT",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "**亨利氏環**。它把髓質弄得很鹹，ADH 再決定要不要打開集尿管讓水出去。",
+  "tags": [],
+  "zh": "誰替「可調節的水吸收」建立濃度梯度？"
+ },
+ {
+  "id": "re-2-14",
+  "source": "考古（腎功能三）",
+  "num": 14,
+  "stem": "Which of the following is the most important driving force for obligatory water reabsorption occurring in the PCT?",
+  "options": [
+   "Osmotic gradient",
+   "Counter-current concentration",
+   "Anti-diuretic",
+   "Oxytocin hormone"
+  ],
+  "answer": 0,
+  "explain": "**滲透壓梯度**。鈉先走，水跟著走。",
+  "tags": [],
+  "zh": "近曲小管義務性吸水的動力是？"
+ },
+ {
+  "id": "re-2-18",
+  "source": "考古（腎功能三）",
+  "num": 18,
+  "stem": "Which of the following secretes anti-diuretic hormone?",
+  "options": [
+   "Pineal gland",
+   "Supra-optic nucleus",
+   "Nucleus tract solitarius",
+   "Nitroglyceride"
+  ],
+  "answer": 1,
+  "explain": "**視上核**為主，室旁核也做一些。",
+  "tags": [],
+  "zh": "誰製造 ADH？"
+ },
+ {
+  "id": "re-2-21",
+  "source": "考古（腎功能三）",
+  "num": 21,
+  "stem": "Which of the following is the way that galactose can be reabsorbed by renal epithelium?",
+  "options": [
+   "Facilitated diffusion",
+   "Primary active transportation",
+   "Secondary active transportation",
+   "Phagocytosis"
+  ],
+  "answer": 2,
+  "explain": "**次級主動運輸**，和葡萄糖搭同一個 SGLT。",
+  "tags": [],
+  "zh": "半乳糖怎麼被腎小管吸收？"
+ },
+ {
+  "id": "re-2-23",
+  "source": "考古（腎功能三）",
+  "num": 23,
+  "stem": "Which of the following is the driving force for the counter current multiplier?",
+  "options": [
+   "Na+-Cl-cotransport",
+   "Na+-H+ antiport",
+   "Na+-K+-2Cl-cotransport",
+   "Na+-K+ antiport"
+  ],
+  "answer": 2,
+  "explain": "**Na⁺–K⁺–2Cl⁻ 共同運輸**，在粗上升支。它收鹽不收水。",
+  "tags": [],
+  "zh": "逆流倍增器的動力是？"
+ },
+ {
+  "id": "re-2-24",
+  "source": "考古（腎功能三）",
+  "num": 24,
+  "stem": "Which of the following can be accelerated by circulatory aldosterone?",
+  "options": [
+   "Na+-Cl-cotransport",
+   "Na+-H+ antiport",
+   "Na+-K+-2Cl-cotransport",
+   "Na+channel"
+  ],
+  "answer": 1,
+  "explain": "**Na⁺/H⁺ 交換**（以及 Na⁺ 進、K⁺ 出）。所以醛固酮太多會低血鉀加代謝性鹼中毒。",
+  "tags": [],
+  "zh": "醛固酮會加速哪一個？"
+ },
+ {
+  "id": "re-2-25",
+  "source": "考古（腎功能三）",
+  "num": 25,
+  "stem": "Which of the following can be secondarily slow down by acetazolamide?",
+  "options": [
+   "Na+-Cl-cotransport",
+   "Na+-H+ antiport",
+   "Na+-K+-2Cl-cotransport",
+   "Na+-K+ antiport"
+  ],
+  "answer": 1,
+  "explain": "**Na⁺/H⁺ 交換**。碳酸酐酶停了，細胞裡就沒有 H⁺ 可以換。",
+  "tags": [],
+  "zh": "Acetazolamide 會間接讓什麼變慢？",
+  "rep": [
+   "腎功能四"
+  ]
+ },
+ {
+  "id": "re-3-12",
+  "source": "考古（腎功能四）",
+  "num": 12,
+  "stem": "Which of the following is the intracellular pathway mediating the effect of anti-diuretic hormone in renal epithelium? (99,100)",
+  "options": [
+   "V2∕Gs∕AC∕cAMP",
+   "V2∕Gq∕IP3∕Ca2＋",
+   "ADHR1∕mTOR∕IP3∕Ca2＋",
+   "ADHR2∕mTOR∕IP3∕Ca2＋"
+  ],
+  "answer": 0,
+  "explain": "**V2 → Gs → cAMP → PKA → AQP2 上膜**。血管上的 V1 走 Gq。",
+  "tags": [],
+  "zh": "ADH 在腎小管的訊息路徑是？"
+ },
+ {
+  "id": "re-3-13",
+  "source": "考古（腎功能四）",
+  "num": 13,
+  "stem": "Which of the following substances are secreted by renal tubules? a. glucose b. lactate c. creatinine d. K＋",
+  "options": [
+   "a＋b",
+   "b＋c",
+   "c＋d",
+   "b＋c＋d"
+  ],
+  "answer": 2,
+  "explain": "**肌酸酐和 K⁺**。葡萄糖和乳酸是吸收。",
+  "tags": [],
+  "zh": "哪些由腎小管分泌？"
+ },
+ {
+  "id": "re-3-14",
+  "source": "考古（腎功能四）",
+  "num": 14,
+  "stem": "Sodium reabsorption in the thick ascending loop of Henle is via",
+  "options": [
+   "Na＋－K＋pump",
+   "Na＋－K＋－2 Cl－ cotransport",
+   "Na＋－Cl－ cotransport",
+   "Na＋channel"
+  ],
+  "answer": 1,
+  "explain": "**Na⁺–K⁺–2Cl⁻ 共同運輸**。",
+  "tags": [],
+  "zh": "粗上升支怎麼吸收鈉？"
+ },
+ {
+  "id": "re-3-15",
+  "source": "考古（腎功能四）",
+  "num": 15,
+  "stem": "Which of the following conditions increase ADH secretion? a.↑plasma osmolarity b. drinking alcohol c.↑blood volume d.↑blood pressure",
+  "options": [
+   "a",
+   "b＋c",
+   "c＋d",
+   "b＋c＋d"
+  ],
+  "answer": 0,
+  "explain": "**血漿滲透壓上升**，最敏感，1% 就反應。喝酒、血量增加會壓低 ADH。",
+  "tags": [],
+  "zh": "什麼增加 ADH 分泌？"
+ },
+ {
+  "id": "re-3-16",
+  "source": "考古（腎功能四）",
+  "num": 16,
+  "stem": "Which of the following is not the function of aldosterone on renal tubule?",
+  "options": [
+   "↑Na＋reabsorption",
+   "↑H2O reabsorption",
+   "↑K＋secretion",
+   "↑Ca2＋reabsorption"
+  ],
+  "answer": 3,
+  "explain": "**增加 Ca²⁺ 吸收**是副甲狀腺素做的。",
+  "tags": [],
+  "zh": "哪個不是醛固酮的作用？"
+ },
+ {
+  "id": "re-3-18",
+  "source": "考古（腎功能四）",
+  "num": 18,
+  "stem": "Which of the following conditions will increase GFR (glomerular filtration rate)? a.↑glomerular hydrostatic pressure b.↑tubular hydrostatic pressure c.↑glomerular capillary filtration coefficient d. urinary tract obstruction",
+  "options": [
+   "a＋c",
+   "b＋c",
+   "b＋d",
+   "a＋c＋d"
+  ],
+  "answer": 0,
+  "explain": "腎絲球靜水壓上升、血漿膠體滲透壓下降。**尿路阻塞和蛋白質增加都會降低它**。",
+  "tags": [],
+  "zh": "哪些會增加 GFR？"
+ },
+ {
+  "id": "re-3-19",
+  "source": "考古（腎功能四）",
+  "num": 19,
+  "stem": "An increased effective circulation volume will cause a.↑renin b.↑angiotensin II c.↑Na＋secretion d.↓ADH",
+  "options": [
+   "a＋b",
+   "b＋c＋d",
+   "a＋c",
+   "c＋d"
+  ],
+  "answer": 3,
+  "explain": "**排鈉增加、ADH 減少**，RAAS 也被壓下去。身體想把多的水和鹽丟掉。",
+  "tags": [],
+  "zh": "有效循環血量增加會怎樣？"
+ },
+ {
+  "id": "re-3-20",
+  "source": "考古（腎功能四）",
+  "num": 20,
+  "stem": "Which of the following will happen in severe chronic acidosis (respiratory or metabolic)?",
+  "options": [
+   "Decrease PCO2 in tubular cell",
+   "Increased filtration of bicarbonate ions",
+   "Increase in the production of NH4＋",
+   "Increased excretion of bicarbonate ions"
+  ],
+  "answer": 2,
+  "explain": "**NH₄⁺ 製造增加**。這是腎臟排酸最有彈性的一招，要好幾天才會全開。",
+  "tags": [],
+  "zh": "嚴重慢性酸中毒時會？"
+ },
+ {
+  "id": "re-3-21",
+  "source": "考古（腎功能四）",
+  "num": 21,
+  "stem": "Persistent hyperventilation may cause",
+  "options": [
+   "Metabolic alkalosis",
+   "Respiratory alkalosis",
+   "Respiratory acidosis",
+   "Metabolic acidosis"
+  ],
+  "answer": 1,
+  "explain": "**呼吸性鹼中毒**，CO₂ 被吹掉了。",
+  "tags": [],
+  "zh": "持續過度換氣會造成？"
+ },
+ {
+  "id": "re-3-22",
+  "source": "考古（腎功能四）",
+  "num": 22,
+  "stem": "Under high levels of plasma ADH, which of the following tubular segment will contain fluid of the greatest osmolarity?",
+  "options": [
+   "Proximal tubule",
+   "Thin ascending limb of LOH",
+   "Distal tubule",
+   "Macula densa"
+  ],
+  "answer": 1,
+  "explain": "**細上升支（環底）**。到粗上升支和緻密斑反而最稀，那裡叫稀釋段。",
+  "tags": [],
+  "zh": "ADH 很高時，哪一段的滲透壓最高？"
+ },
+ {
+  "id": "re-9-13",
+  "source": "考古（107 年）",
+  "num": 13,
+  "stem": "Which of the following diuretics blocks H+ elimination along renal tubules?",
+  "options": [
+   "thiazide",
+   "furosemide",
+   "spironolactone",
+   "acetazolamide"
+  ],
+  "answer": 3,
+  "explain": "**Acetazolamide**。",
+  "tags": [],
+  "zh": "哪種利尿劑擋住腎小管排 H⁺？"
+ },
+ {
+  "id": "re-9-20",
+  "source": "考古（107 年）",
+  "num": 20,
+  "stem": "Which of the followings is a diuretic hormone secreted by the heart?",
+  "options": [
+   "anti-diuretic hormone",
+   "angiotensin converting enzyme",
+   "atrial natri-diuretic hormone",
+   "erythropoitining"
+  ],
+  "answer": 2,
+  "explain": "**心房利鈉胜肽（ANP）**。心房被撐大就放出來，叫腎臟排鈉。",
+  "tags": [],
+  "zh": "心臟分泌的利尿激素是？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-9-18",
+  "source": "考古（107 年）",
+  "num": 18,
+  "stem": "Which of the followings regulating the permeability of water along the distal convoluted tubule collecting duct?",
+  "options": [
+   "anti-diuretic hormone",
+   "angiotensin converting enzyme",
+   "atrial natri-diuretic hormone",
+   "erythropoitining"
+  ],
+  "answer": 0,
+  "explain": "**ADH**，把 AQP2 裝上膜。",
+  "tags": [],
+  "zh": "誰調節集尿管對水的通透性？"
+ },
+ {
+  "id": "h-rp1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "血液 pH 7.30、PCO₂ 28、HCO₃⁻ 14，這是？",
+  "options": [
+   "呼吸性酸中毒",
+   "代謝性酸中毒，加上呼吸代償",
+   "呼吸性鹼中毒",
+   "代謝性鹼中毒"
+  ],
+  "answer": 1,
+  "explain": "先看 pH：**酸**。再看誰造成：HCO₃⁻ 低會變酸，PCO₂ 低會變鹼，所以兇手是 HCO₃⁻。PCO₂ 低是肺在幫忙吹掉酸。",
+  "tags": []
+ },
+ {
+  "id": "h-rp2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "pH 7.48、PCO₂ 47、HCO₃⁻ 34，病人最可能發生什麼事？",
+  "options": [
+   "拉肚子好幾天",
+   "一直嘔吐",
+   "恐慌發作",
+   "慢性阻塞性肺病"
+  ],
+  "answer": 1,
+  "explain": "**代謝性鹼中毒**，肺用慢呼吸留住一點 CO₂。嘔吐丟掉 H⁺ 和 Cl⁻。拉肚子是酸中毒，恐慌是呼吸性鹼中毒。",
+  "tags": []
+ },
+ {
+  "id": "h-rp3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "慢性阻塞性肺病的病人 PCO₂ 60，但 pH 接近正常，HCO₃⁻ 會怎樣？",
+  "options": [
+   "下降",
+   "上升，因為腎臟花了幾天留住它",
+   "不變",
+   "先升後降"
+  ],
+  "answer": 1,
+  "explain": "**慢性呼吸性酸中毒**：腎臟多排 H⁺、多做 HCO₃⁻，要 3–5 天。急性發作時來不及，pH 就會很低。",
+  "tags": []
+ },
+ {
+  "id": "h-rp4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "ACE 抑制劑用在「兩側」腎動脈狹窄的病人，會發生什麼？",
+  "options": [
+   "血壓上升",
+   "GFR 突然下降、急性腎損傷",
+   "尿量大增",
+   "沒有影響"
+  ],
+  "answer": 1,
+  "explain": "狹窄的腎靠**血管收縮素 II 夾緊出球小動脈**撐住 GFR。藥把它放鬆，壓力就垮了。",
+  "tags": []
+ },
+ {
+  "id": "h-rp5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "糖尿病早期用 ACE 抑制劑保護腎臟，原理是？",
+  "options": [
+   "提高腎絲球壓力",
+   "放鬆出球小動脈，降低腎絲球壓力",
+   "增加葡萄糖再吸收",
+   "擋住 SGLT2"
+  ],
+  "answer": 1,
+  "explain": "糖尿病早期腎絲球**過度過濾**，壓力大會磨壞足細胞。放鬆出口，壓力就降。同一個作用，對健康灌流是保護，對兩側狹窄是災難。",
+  "tags": []
+ },
+ {
+  "id": "h-rp6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "Furosemide 為什麼會讓人低血鉀又鹼中毒？",
+  "options": [
+   "直接擋住鉀通道",
+   "更多鈉衝到集尿管，加上醛固酮，拿 K⁺ 和 H⁺ 去換",
+   "抑制碳酸酐酶",
+   "破壞腎絲球"
+  ],
+  "answer": 1,
+  "explain": "前段沒收的鈉**全部湧到集尿管**，ENaC 收鈉就把 K⁺ 和 H⁺ 擠出去。體液變少又叫出醛固酮，加重一次。",
+  "tags": []
+ },
+ {
+  "id": "h-rp7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "腎因性尿崩症的病人，注射 ADH 後會怎樣？",
+  "options": [
+   "尿變濃",
+   "尿還是很稀",
+   "無尿",
+   "血鈉下降"
+  ],
+  "answer": 1,
+  "explain": "**腎因性**：V2 受體或 AQP2 壞了，給再多 ADH 都沒用。中樞性才是缺 ADH，一打就好。",
+  "tags": []
+ },
+ {
+  "id": "h-rp8",
+  "source": "本站練習",
+  "num": 8,
+  "stem": "喝下一大杯純水後，尿怎麼變稀？",
+  "options": [
+   "GFR 大增",
+   "ADH 下降，集尿管不透水，稀釋段的稀尿直接流走",
+   "醛固酮上升",
+   "近曲小管停止吸水"
+  ],
+  "answer": 1,
+  "explain": "粗上升支本來就把鹽拿掉、把水留在管裡，做出**稀尿**。ADH 沒來，集尿管就是一根防水的管子，原封不動排掉。",
+  "tags": []
+ }
+]

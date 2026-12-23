@@ -1,0 +1,764 @@
+[
+ {
+  "id": "re-5-1",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 1,
+  "stem": "Which of the following lies between the renal fascia and the peritoneum?",
+  "options": [
+   "Kidney",
+   "Fibrous capsule",
+   "Perinephric fat",
+   "Transversalis fascia",
+   "Paranephric fat"
+  ],
+  "answer": 4,
+  "explain": "**腎旁脂肪**。由內往外：腎被囊 → 腎周圍脂肪 → 腎筋膜 → 腎旁脂肪。筋膜裡面的叫「周圍」，外面的叫「旁」。",
+  "tags": [],
+  "zh": "腎筋膜和腹膜之間是什麼？"
+ },
+ {
+  "id": "re-5-9",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 9,
+  "stem": "Which of the following may the shortest?",
+  "options": [
+   "Left testicular artery",
+   "Left renal artery",
+   "Right renal vein",
+   "Right renal artery"
+  ],
+  "answer": 2,
+  "explain": "**右腎靜脈**。下腔靜脈偏右，右腎一出來就接上。所以捐腎多取左腎，靜脈長比較好縫。",
+  "tags": [],
+  "zh": "哪一條最短？"
+ },
+ {
+  "id": "re-5-14",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 14,
+  "stem": "Which of the following structures lies external and mostly posterior to the renal fascia?",
+  "options": [
+   "renal capsule",
+   "peritoneum",
+   "perirenal fat capsule",
+   "pararenal fat",
+   "transversalis fascia"
+  ],
+  "answer": 3,
+  "explain": "**腎旁脂肪（pararenal fat）**。",
+  "tags": [],
+  "zh": "腎筋膜外面、大多在腎臟後方的是？"
+ },
+ {
+  "id": "re-5-15",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 15,
+  "stem": "Which of the following structures enters the renal hilum and lies within the renal sinus?",
+  "options": [
+   "interlobar artery",
+   "segmental artery",
+   "renal artery",
+   "ureter",
+   "arcuate artery"
+  ],
+  "answer": 1,
+  "explain": "**節段動脈**。葉間動脈已經走進腎柱，弓狀動脈在皮髓交界。",
+  "tags": [],
+  "zh": "哪個構造進了腎門，位在腎竇裡？"
+ },
+ {
+  "id": "re-5-22",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 22,
+  "stem": "The serosa layer is present at:",
+  "options": [
+   "inferior surfaces of urinary bladder",
+   "superior surface of urinary bladder",
+   "posterior surface of ureter",
+   "posterior surface of female urinary bladder",
+   "trigone of urinary bladder"
+  ],
+  "answer": 1,
+  "explain": "**膀胱上表面**。只有這裡蓋著腹膜，其他面都是外膜。",
+  "tags": [],
+  "zh": "哪裡有漿膜？"
+ },
+ {
+  "id": "re-5-23",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 23,
+  "stem": "Which of the followings does no contact with the right kidney?",
+  "options": [
+   "psoas major",
+   "aponeurotic tendon of rectus abdominis",
+   "diaphragm",
+   "quadratus lumborum",
+   "aponeurotic tendon of transversus abdominis"
+  ],
+  "answer": 1,
+  "explain": "**腹直肌**在前腹壁。腎後面由內到外是腰大肌、腰方肌、腹橫肌，上面是橫膈。",
+  "tags": [],
+  "zh": "哪個不接觸右腎？"
+ },
+ {
+  "id": "re-5-25",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 25,
+  "stem": "Which of the following is located immediately inferior to the urinary bladder? (99,100)",
+  "options": [
+   "Uterus",
+   "Vagina",
+   "Rectum",
+   "Prostate"
+  ],
+  "answer": 3,
+  "explain": "**前列腺**（男性）。所以前列腺肥大會堵住尿道出口。",
+  "tags": [],
+  "zh": "緊貼在膀胱下方的是？"
+ },
+ {
+  "id": "re-5-26",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 26,
+  "stem": "The external urethral sphincter is located within: (99,100)",
+  "options": [
+   "Neck of urinary bladder",
+   "Membranous urethra",
+   "Prostatic urethra",
+   "Spongy urethra"
+  ],
+  "answer": 1,
+  "explain": "**膜部尿道**，穿過泌尿生殖橫膈，是骨骼肌，陰部神經管。",
+  "tags": [],
+  "zh": "尿道外括約肌在哪一段？"
+ },
+ {
+  "id": "re-5-27",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 27,
+  "stem": "Which of the following can stimulate contraction of the detrusor muscle? (99,100)",
+  "options": [
+   "Sympathetic nerve",
+   "Parasympathetic nerve",
+   "Pudendal nerve",
+   "Ilioinguinal nerve"
+  ],
+  "answer": 1,
+  "explain": "**副交感神經（S2–S4）**，ACh 作用在 M3 受體。",
+  "tags": [],
+  "zh": "什麼讓逼尿肌收縮？"
+ },
+ {
+  "id": "re-6-1",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 1,
+  "stem": "Muscles of the posterior wall relative to the kidney from MEDIAL TO LATERAL are:",
+  "options": [
+   "psoas major, quadratus lumborum, transversus abdominis",
+   "transversus abdominis, quadratus lumborum, psoas major",
+   "quadratus lumborum, transversus abdominis, psoas major",
+   "transversus abdominis, psoas major, quadratus lumborum",
+   "psoas major, transversus abdominis, quadratus lumborum"
+  ],
+  "answer": 0,
+  "explain": "**腰大肌、腰方肌、腹橫肌**。",
+  "tags": [],
+  "zh": "腎臟後面的肌肉，由內往外是？"
+ },
+ {
+  "id": "re-6-3",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 3,
+  "stem": "Which of following descriptions about trigone of urinary bladder is correct?",
+  "options": [
+   "at the inferior surface of urinary bladder",
+   "mucosa of this area protrudes as rugae",
+   "same embryonic origin with the rest of urinary bladder",
+   "triangular region defined by openings of ureters and urethra",
+   "remnant of allantois"
+  ],
+  "answer": 3,
+  "explain": "**兩個輸尿管開口和尿道內口圍成的三角形**。它光滑沒有皺褶，因為胚胎來源和其他地方不同。",
+  "tags": [],
+  "zh": "關於膀胱三角，哪個正確？"
+ },
+ {
+  "id": "re-6-4",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 4,
+  "stem": "Inferior angle of urinary bladder contacts with:",
+  "options": [
+   "apex of prostate",
+   "urogenital diaphragm",
+   "rectum",
+   "base of prostate",
+   "pubic symphysis"
+  ],
+  "answer": 3,
+  "explain": "**前列腺底部**。",
+  "tags": [],
+  "zh": "膀胱的下角接觸什麼？"
+ },
+ {
+  "id": "re-6-5",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 5,
+  "stem": "All of the followings empty into male urethra, EXCEPT:",
+  "options": [
+   "seminal vesicle",
+   "prostate",
+   "Cowper’s gland",
+   "Littre gland",
+   "intraepithelial gland"
+  ],
+  "answer": 0,
+  "explain": "**儲精囊**先和輸精管合成射精管，再開進尿道。",
+  "tags": [],
+  "zh": "哪個不直接開到男性尿道？"
+ },
+ {
+  "id": "re-6-6",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 6,
+  "stem": "Which of the followings occupies both abdominal and pelvic cavities?",
+  "options": [
+   "kidney",
+   "ureter",
+   "urethra",
+   "emptied urinary bladder",
+   "inferior vena cava"
+  ],
+  "answer": 1,
+  "explain": "**輸尿管**，從 L2 一路走到膀胱。",
+  "tags": [],
+  "zh": "哪個同時在腹腔和骨盆腔？"
+ },
+ {
+  "id": "re-6-7",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 7,
+  "stem": "The cortex structure inward extends into medulla of kidney is:",
+  "options": [
+   "renal pyramid",
+   "renal papilla",
+   "renal column",
+   "minor calyx",
+   "renal sinus"
+  ],
+  "answer": 2,
+  "explain": "**腎柱（renal column）**，裡面走葉間動脈。",
+  "tags": [],
+  "zh": "皮質往髓質伸進去的部分叫？"
+ },
+ {
+  "id": "re-6-9",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 9,
+  "stem": "Which of the followings structures is the closed remnant of urachus?",
+  "options": [
+   "medial umbilical ligament",
+   "left intermediate umbilical ligament",
+   "right intermediate umbilical ligament",
+   "median umbilical ligament",
+   "lateral intermediate umbilical ligament"
+  ],
+  "answer": 3,
+  "explain": "**臍正中韌帶（median）**。旁邊兩條「內側（medial）」是臍動脈的遺跡，差一個字母。",
+  "tags": [],
+  "zh": "臍尿管閉鎖後變成什麼？"
+ },
+ {
+  "id": "re-6-10",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 10,
+  "stem": "Which one will not contact right kidney?",
+  "options": [
+   "descending duodenum",
+   "jejunum",
+   "right colic flexure",
+   "liver"
+  ],
+  "answer": 1,
+  "explain": "**空腸**在左邊。右腎前面是肝、十二指腸、結腸肝曲。",
+  "tags": [],
+  "zh": "哪個不接觸右腎？"
+ },
+ {
+  "id": "re-6-11",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 11,
+  "stem": "Which description is wrong?",
+  "options": [
+   "right renal artery is longer than left one",
+   "renal vein is anterior to renal artery",
+   "right renal vein posterior to superior mesenteric artery",
+   "left kidney is higher"
+  ],
+  "answer": 2,
+  "explain": "從 SMA 後面鑽過去的是**左**腎靜脈。被夾住就是胡桃鉗症候群，會血尿、左側精索靜脈曲張。",
+  "tags": [],
+  "zh": "哪個敘述錯誤？"
+ },
+ {
+  "id": "re-6-12",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 12,
+  "stem": "is located in the renal column.",
+  "options": [
+   "segmental artery",
+   "arcuate artery",
+   "peritubular capillary",
+   "interlobar artery"
+  ],
+  "answer": 3,
+  "explain": "**葉間動脈（interlobar）**。走在皮髓交界的是弓狀，走在皮質裡的是小葉間。",
+  "tags": [],
+  "zh": "哪條動脈走在腎柱裡？"
+ },
+ {
+  "id": "re-6-13",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 13,
+  "stem": "Which one is not participate in micturition?",
+  "options": [
+   "pelvic splanchnic nerve",
+   "sacral splanchnic nerve",
+   "pontine micturition center",
+   "thoracic splanchnic nerve"
+  ],
+  "answer": 3,
+  "explain": "**胸內臟神經**。排尿靠骨盆內臟神經（副交感）、腹下神經（交感）、陰部神經（體神經）。",
+  "tags": [],
+  "zh": "哪個不參與排尿？"
+ },
+ {
+  "id": "re-6-14",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 14,
+  "stem": "Which artery cross the ureter in female pelvic cavity?",
+  "options": [
+   "uterine",
+   "ovary",
+   "superior vesical",
+   "obturator artery"
+  ],
+  "answer": 0,
+  "explain": "**子宮動脈**。「水在橋下」：輸尿管在下面。切子宮時很容易誤傷它。",
+  "tags": [],
+  "zh": "女性骨盆裡，哪條動脈跨過輸尿管？"
+ },
+ {
+  "id": "re-6-15",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 15,
+  "stem": "Which one is not in the urogenital diaphragm?",
+  "options": [
+   "paraurethral gland",
+   "external urethral sphincter",
+   "bulbourethral gland",
+   "deep perineal pouch"
+  ],
+  "answer": 0,
+  "explain": "**尿道旁腺（Skene）**在女性尿道口旁，和前列腺同源。",
+  "tags": [],
+  "zh": "哪個不在泌尿生殖橫膈裡？"
+ },
+ {
+  "id": "re-6-19",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 19,
+  "stem": "Which one is not the margin of perineum?",
+  "options": [
+   "pubic symphysis",
+   "coccyx",
+   "ischial tuberosity",
+   "sacrospinous ligament"
+  ],
+  "answer": 3,
+  "explain": "**薦棘韌帶**。會陰是菱形：恥骨聯合、兩側坐骨粗隆、尾骨，後面兩邊是薦**粗隆**韌帶。",
+  "tags": [],
+  "zh": "哪個不是會陰的邊界？"
+ },
+ {
+  "id": "re-6-20",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 20,
+  "stem": "The medial wall of ischio-anal fossa is:",
+  "options": [
+   "obturator internus",
+   "levator ani",
+   "deep perineal pouch",
+   "ischium Urinary system：解剖組織"
+  ],
+  "answer": 1,
+  "explain": "**提肛肌**。外側壁是閉孔內肌，上面有陰部管。",
+  "tags": [],
+  "zh": "坐骨肛門窩的內側壁是？"
+ },
+ {
+  "id": "re-7-3",
+  "source": "國考練習（系上整理）",
+  "num": 3,
+  "stem": "關於骨盆腔的自主神經（autonomic nerve），下列敘述何者錯誤？",
+  "options": [
+   "上下腹神經叢（superior hypogastric plexus）往下進入骨盆腔，分成右及左下腹神經（right and left hypogastric nerves）",
+   "下下腹神經叢（inferior hypogastric plexus）包含交感以及副交感神經纖維（sympathetic and parasympathetic fibers）",
+   "骨盆內臟神經（pelvic splanchnic nerves）起始於第二至第四薦神經（S2-S4 spinal nerves），含 副交感神經纖維",
+   "支配骨盆腔內臟的交感神經纖維全由薦交感神經幹（sacral sympathetic trunks）發出"
+  ],
+  "answer": 3,
+  "explain": "骨盆的交感**主要從 T10–L2 經上下腹神經叢下來**，不是全由薦交感幹發出。",
+  "tags": []
+ },
+ {
+  "id": "re-7-11",
+  "source": "國考練習（系上整理）",
+  "num": 11,
+  "stem": "下列何者不進入骨盆腔？",
+  "options": [
+   "輸尿管（ureter）",
+   "薦正中動脈（medial sacral artery）",
+   "下直腸動脈（inferior rectal artery）",
+   "卵巢動脈（ovarian artery）"
+  ],
+  "answer": 2,
+  "explain": "**直腸下動脈**在會陰的坐骨肛門窩，提肛肌下面，不進骨盆腔。",
+  "tags": []
+ },
+ {
+  "id": "re-7-13",
+  "source": "國考練習（系上整理）",
+  "num": 13,
+  "stem": "下列何者不位於坐骨肛門窩（ischioanal fossa）的外側？",
+  "options": [
+   "提肛肌（levator ani muscle）",
+   "陰部管（pudendal canal）",
+   "陰部神經（pudendal nerve）",
+   "閉孔內肌（obturator internus muscle）"
+  ],
+  "answer": 0,
+  "explain": "**提肛肌是內側壁**。外側壁是閉孔內肌和陰部管。",
+  "tags": []
+ },
+ {
+  "id": "re-7-15",
+  "source": "國考練習（系上整理）",
+  "num": 15,
+  "stem": "下列有關膀胱（urinary bladder）的敘述，何者錯誤？",
+  "options": [
+   "內襯上皮的胚胎起源是內胚層（endoderm）",
+   "膀胱三角（trigone）起源於後腎管（metanephric duct）",
+   "六歲時進入大骨盆（greater pelvis）",
+   "在胚胎時期與尿囊（allantois）相連"
+  ],
+  "answer": 1,
+  "explain": "膀胱三角來自**中腎管**末端，不是後腎管。後來上皮又被內胚層蓋過去。",
+  "tags": []
+ },
+ {
+  "id": "re-8-4",
+  "source": "考古（106 年）",
+  "num": 4,
+  "stem": "The anterior angle of urinary bladder is connected to the umbilicus by a fibrous band, which is covered by:",
+  "options": [
+   "Medium umbilical ligament",
+   "Allantois",
+   "Medium umbilical fold",
+   "Inguinal ligament"
+  ],
+  "answer": 2,
+  "explain": "**臍正中皺褶**，是腹膜蓋在臍正中韌帶上形成的。",
+  "tags": [],
+  "zh": "膀胱前角連到肚臍的纖維帶，外面蓋著什麼？"
+ },
+ {
+  "id": "re-9-29",
+  "source": "考古（107 年）",
+  "num": 29,
+  "stem": "Which structure cannot be found in the sinus of kidney?",
+  "options": [
+   "minor calyx",
+   "segmental a.",
+   "pararenal fat",
+   "perirenal fat"
+  ],
+  "answer": 2,
+  "explain": "**腎旁脂肪**在最外面。腎竇裡有腎盂、血管、神經和一點脂肪。",
+  "tags": [],
+  "zh": "腎竇裡找不到什麼？",
+  "rep": [
+   "110 年"
+  ]
+ },
+ {
+  "id": "re-9-30",
+  "source": "考古（107 年）",
+  "num": 30,
+  "stem": "Left renal vein is in front of",
+  "options": [
+   "superior mesenteric a.",
+   "celiac trunk",
+   "abdominal aorta",
+   "suprarenal gland"
+  ],
+  "answer": 2,
+  "explain": "**腹主動脈前面、SMA 後面**。",
+  "tags": [],
+  "zh": "左腎靜脈在什麼前面？"
+ },
+ {
+  "id": "re-9-31",
+  "source": "考古（107 年）",
+  "num": 31,
+  "stem": "The pelvic splanchnic n. is",
+  "options": [
+   "sympathetic n.",
+   "parasympathetic n.",
+   "somatic n.",
+   "sacral splanchnic n."
+  ],
+  "answer": 1,
+  "explain": "**副交感（S2–S4）**。名字叫 splanchnic 的大多是交感，只有它例外。",
+  "tags": [],
+  "zh": "骨盆內臟神經是哪一種？"
+ },
+ {
+  "id": "re-9-32",
+  "source": "考古（107 年）",
+  "num": 32,
+  "stem": "Accordance to the direction of blood flow, arrange the following structure: 1. segmental arteries 2. Efferent arterioles 3. Interlobar arteries 4. Arcuate arteries",
+  "options": [
+   "1234",
+   "2314",
+   "1342",
+   "2143"
+  ],
+  "answer": 2,
+  "explain": "**節段動脈 → 葉間 → 弓狀 → 小葉間 → 入球 → 腎絲球 → 出球**。",
+  "tags": [],
+  "zh": "依血流方向，正確的順序是？"
+ },
+ {
+  "id": "re-9-34",
+  "source": "考古（107 年）",
+  "num": 34,
+  "stem": "Which statement about ureter is wrong?",
+  "options": [
+   "in front of psoas major m.",
+   "has constriction at pelvic Inlet",
+   "blood supplied by gonadal a.",
+   "blood supplied by external iliac a."
+  ],
+  "answer": 3,
+  "explain": "血液來自腎動脈、性腺動脈、**髂總和髂內**的分支，不是髂外。",
+  "tags": [],
+  "zh": "關於輸尿管，哪個錯誤？"
+ },
+ {
+  "id": "re-9-37",
+  "source": "考古（107 年）",
+  "num": 37,
+  "stem": "Which structure form lateral wall of ischio-anal fossa?",
+  "options": [
+   "obturator internus",
+   "levator ani",
+   "deep perineal pouch",
+   "perineal body"
+  ],
+  "answer": 0,
+  "explain": "**閉孔內肌**。",
+  "tags": [],
+  "zh": "坐骨肛門窩的外側壁是？"
+ },
+ {
+  "id": "re-11-1",
+  "source": "考古（109 年）",
+  "num": 1,
+  "stem": "There is no________segmental artery in the kidney.",
+  "options": [
+   "Anterior superior",
+   "Inferior",
+   "Superior",
+   "Anterior inferior",
+   "Posterior superior"
+  ],
+  "answer": 4,
+  "explain": "**沒有「後上」**。五條：上、前上、前下、下、後。",
+  "tags": [],
+  "zh": "腎臟沒有哪一條節段動脈？"
+ },
+ {
+  "id": "re-11-7",
+  "source": "考古（109 年）",
+  "num": 7,
+  "stem": "During micturition:",
+  "options": [
+   "Urination is delayed.",
+   "The parasympathetic pathway is stimulated that causes relaxation of the urinary bladder.",
+   "Efferent impulse from stretch receptor of the urinary bladder wall is sent to the pons.",
+   "The sympathetic pathway is stimulated that causes relaxation of the internal urethral sphincter.",
+   "The pudendal nerve is inhibited."
+  ],
+  "answer": 4,
+  "explain": "**陰部神經被抑制**，外括約肌放鬆。同時副交感讓逼尿肌收縮，交感被關掉。",
+  "tags": [],
+  "zh": "排尿時會發生什麼？"
+ },
+ {
+  "id": "re-11-8",
+  "source": "考古（109 年）",
+  "num": 8,
+  "stem": "The ureter is a continuation of the renal pelvis. It begins at the level of .",
+  "options": [
+   "T12",
+   "L4",
+   "L2",
+   "L1",
+   "L3"
+  ],
+  "answer": 2,
+  "explain": "**L2**，腎盂往下接的地方。",
+  "tags": [],
+  "zh": "輸尿管從哪個高度開始？"
+ },
+ {
+  "id": "re-11-6",
+  "source": "考古（109 年）",
+  "num": 6,
+  "stem": "Which of the following statements about the female urethra is correct?",
+  "options": [
+   "It acquires the internal urethral sphincter when passing through the urogenital diaphragm.",
+   "It courses inferiorly and slightly anteriorly from the superior angle of the urinary bladder.",
+   "It is superior to the opening of vagina and inferior to the glans of the clitoris.",
+   "It has a consistent epithelium.",
+   "It is anterior to the anus and posterior to the glans of the clitoris."
+  ],
+  "answer": 4,
+  "explain": "它在**陰蒂後面、陰道和肛門前面**。只有 4 公分，所以容易膀胱炎。",
+  "tags": [],
+  "zh": "關於女性尿道，哪個正確？"
+ },
+ {
+  "id": "re-12-4",
+  "source": "考古（110 年）",
+  "num": 4,
+  "stem": "Which part of urinary bladder is covered by peritoneum?",
+  "options": [
+   "posterior surface",
+   "inferolateral surface",
+   "superior surface",
+   "neck of urinary bladder"
+  ],
+  "answer": 2,
+  "explain": "**上表面**。膀胱脹滿時往上頂，把腹膜推開，所以恥骨上穿刺不會進腹腔。",
+  "tags": [],
+  "zh": "膀胱哪一面有腹膜？"
+ },
+ {
+  "id": "re-12-6",
+  "source": "考古（110 年）",
+  "num": 6,
+  "stem": "Which nerve excite the detrusor muscle of urinary bladder?",
+  "options": [
+   "sympathetic nerve",
+   "vagus nerve",
+   "pudendal nerve",
+   "pelvic splanchnic nerve"
+  ],
+  "answer": 3,
+  "explain": "**骨盆內臟神經**。",
+  "tags": [],
+  "zh": "哪條神經刺激逼尿肌？"
+ },
+ {
+  "id": "re-12-10",
+  "source": "考古（110 年）",
+  "num": 10,
+  "stem": "Left renal vein is posterior to",
+  "options": [
+   "superior mesenteric a.",
+   "celiac trunk",
+   "abdominal aorta",
+   "suprarenal gland"
+  ],
+  "answer": 0,
+  "explain": "**上腸繫膜動脈**。",
+  "tags": [],
+  "zh": "左腎靜脈在什麼後面？"
+ },
+ {
+  "id": "h-ra1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "輸尿管結石最常卡住的地方，不包括哪裡？",
+  "options": [
+   "腎盂和輸尿管交界",
+   "跨過髂血管、進骨盆的地方",
+   "穿進膀胱壁的地方",
+   "輸尿管中段 L3 前面"
+  ],
+  "answer": 3,
+  "explain": "**三個狹窄處**：腎盂交界、骨盆入口、膀胱壁內（最窄）。中段沒有特別窄。",
+  "tags": []
+ },
+ {
+  "id": "h-ra2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "輸尿管結石的痛從腰部往下跑到鼠蹊和睪丸，為什麼？",
+  "options": [
+   "石頭直接壓到睪丸",
+   "輸尿管和睪丸的感覺都回到 T11–L2",
+   "陰部神經受刺激",
+   "膀胱收縮"
+  ],
+  "answer": 1,
+  "explain": "**轉移痛**：輸尿管的內臟傳入和睪丸、鼠蹊皮膚的感覺進同一段脊髓，大腦分不清。石頭往下走，痛也跟著往下移。",
+  "tags": []
+ },
+ {
+  "id": "h-ra3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "左側精索靜脈曲張突然出現在中年男性，最該擔心什麼？",
+  "options": [
+   "攝護腺肥大",
+   "左腎腫瘤長進左腎靜脈",
+   "膀胱結石",
+   "腹股溝疝氣"
+  ],
+  "answer": 1,
+  "explain": "**左睪丸靜脈直角接進左腎靜脈**。腎靜脈被腫瘤或栓子堵住，血就回灌。右側直接回下腔靜脈，所以少見。",
+  "tags": []
+ },
+ {
+  "id": "h-ra4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "馬蹄腎停在 L3 附近升不上去，是被哪條血管卡住？",
+  "options": [
+   "上腸繫膜動脈",
+   "下腸繫膜動脈",
+   "腎動脈",
+   "髂總動脈"
+  ],
+  "answer": 1,
+  "explain": "兩顆腎的下極黏在一起，往上爬時**被下腸繫膜動脈鉤住**。腎功能通常正常，但容易阻塞和結石。",
+  "tags": []
+ },
+ {
+  "id": "h-ra5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "脊髓在 T6 完全斷掉，急性期過後膀胱會怎樣？",
+  "options": [
+   "永遠鬆弛、滿了就漏",
+   "一滿就自己反射性排空",
+   "完全正常",
+   "不能裝尿"
+  ],
+  "answer": 1,
+  "explain": "薦髓的反射弧還在，只是大腦管不到，變成**反射性（痙攣性）膀胱**。如果壞的是 S2–S4 或馬尾，才是鬆弛膀胱、溢流性尿失禁。",
+  "tags": []
+ }
+]

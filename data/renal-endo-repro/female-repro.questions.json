@@ -1,0 +1,1475 @@
+[
+ {
+  "id": "re-15-1",
+  "source": "考古（女性生殖一）",
+  "num": 1,
+  "stem": "Which of the following contains a Balbiani body?",
+  "options": [
+   "Mature follicle",
+   "Secondary follicle",
+   "Late primary follicle",
+   "Vesicular follicle",
+   "Primordial follicle"
+  ],
+  "answer": 4,
+  "explain": "**原始濾泡**的卵。它是一團粒線體和高基氏體。",
+  "tags": [],
+  "zh": "哪個有 Balbiani body？"
+ },
+ {
+  "id": "re-15-2",
+  "source": "考古（女性生殖一）",
+  "num": 2,
+  "stem": "The perivitelline space is a space between:",
+  "options": [
+   "Oocyte & sperm",
+   "Oocyte & granulosa cell",
+   "Oocyte & zona pellucida",
+   "Zona pellucida & granulosa cell",
+   "Granulosa cell"
+  ],
+  "answer": 2,
+  "explain": "**卵和透明帶**之間。皮質顆粒的東西就倒在這裡。",
+  "tags": [],
+  "zh": "卵周隙（perivitelline space）在哪兩者之間？"
+ },
+ {
+  "id": "re-15-3",
+  "source": "考古（女性生殖一）",
+  "num": 3,
+  "stem": "The stromal cells surrounding the ovarian follicle form:",
+  "options": [
+   "Theca folliculi",
+   "Zona pellucida",
+   "Stratum granulosum",
+   "Corona radiata",
+   "Glassy membrane"
+  ],
+  "answer": 0,
+  "explain": "**濾泡鞘（theca folliculi）**。",
+  "tags": [],
+  "zh": "包圍濾泡的間質細胞形成什麼？"
+ },
+ {
+  "id": "re-15-5",
+  "source": "考古（女性生殖一）",
+  "num": 5,
+  "stem": "Which of the following statements for the uterine tube is correct?",
+  "options": [
+   "Infundibulum is the longest part",
+   "Progesterone increases the number of ciliated cells",
+   "The mucosal folds are most numerous and complex in the ampulla",
+   "Ciliary movements and peristaltic muscular activity are involved in the movements of the sperm",
+   "The boundary between two muscle layers is distinct"
+  ],
+  "answer": 2,
+  "explain": "**壺腹的皺褶最多最複雜**，也是最長的一段。增加纖毛的是雌激素。",
+  "tags": [],
+  "zh": "關於輸卵管，哪個正確？"
+ },
+ {
+  "id": "re-15-6",
+  "source": "考古（女性生殖一）",
+  "num": 6,
+  "stem": "The mammary glands:",
+  "options": [
+   "Some of the fibrous bands in the stroma, called suspensory ligaments connect glands with the epidermis",
+   "The terminal end of TDLUs becomes in the active state during secretory phase of menstrual cycle",
+   "Myoid cells lie deep within the epithelium between the epithelial cells and the basal lamina",
+   "Intralobular tissue is denser than extralobular tissue",
+   "Epithelial cells of the lactiferous duct in the tip of nipple are stratified squamous"
+  ],
+  "answer": 4,
+  "explain": "**乳頭端的輸乳管是複層鱗狀上皮**。",
+  "tags": [],
+  "zh": "關於乳腺，哪個正確？"
+ },
+ {
+  "id": "re-15-12",
+  "source": "考古（女性生殖一）",
+  "num": 12,
+  "stem": "Which of the following structures accumulates intercellular hyaline substance among the degenerating cells?",
+  "options": [
+   "Corpus luteum",
+   "Corpus albicans",
+   "Atretic follicles",
+   "Mature follicles",
+   "Secondary follicles"
+  ],
+  "answer": 1,
+  "explain": "**白體（corpus albicans）**，黃體死後的疤。",
+  "tags": [],
+  "zh": "哪個構造的退化細胞之間堆積透明物質？"
+ },
+ {
+  "id": "re-15-13",
+  "source": "考古（女性生殖一）",
+  "num": 13,
+  "stem": "Which of the following is responsible for the actual release of the oocyte from the Graafian follicle?",
+  "options": [
+   "Corona radiata",
+   "Call-Exner body",
+   "Theca externa",
+   "Zona pellucida",
+   "Theca interna"
+  ],
+  "answer": 2,
+  "explain": "**外濾泡鞘**，裡面有平滑肌樣細胞。",
+  "tags": [],
+  "zh": "誰負責把卵從成熟濾泡擠出來？",
+  "rep": [
+   "生殖生理"
+  ]
+ },
+ {
+  "id": "re-15-15",
+  "source": "考古（女性生殖一）",
+  "num": 15,
+  "stem": "Which of the followings carries the ovarian vessels and attaches the ovary to the lateral pelvic wall?",
+  "options": [
+   "Broad ligament",
+   "Suspensory ligament",
+   "Cardinal ligament",
+   "Mesosalpinx",
+   "Mesovarium"
+  ],
+  "answer": 1,
+  "explain": "**卵巢懸韌帶**。拆卵巢前要先綁它，而且輸尿管就在旁邊。",
+  "tags": [],
+  "zh": "帶著卵巢血管、把卵巢接到骨盆側壁的是？"
+ },
+ {
+  "id": "re-15-16",
+  "source": "考古（女性生殖一）",
+  "num": 16,
+  "stem": "Which of the followings is with an outer adventitial layer?",
+  "options": [
+   "Oviduct",
+   "Ovary",
+   "Uterus",
+   "Vagina",
+   "Mons pubis"
+  ],
+  "answer": 3,
+  "explain": "**陰道**。子宮、輸卵管外面是漿膜。",
+  "tags": [],
+  "zh": "哪個最外層是外膜？"
+ },
+ {
+  "id": "re-15-18",
+  "source": "考古（女性生殖一）",
+  "num": 18,
+  "stem": "A thin layer of smooth muscle is observed in the subcutaneous tissue of:",
+  "options": [
+   "Mons pubis",
+   "Labia majora",
+   "Labia minora",
+   "Greater vestibular glands",
+   "Lesser vestibular glands"
+  ],
+  "answer": 1,
+  "explain": "**大陰唇**，相當於陰囊的肉膜。",
+  "tags": [],
+  "zh": "皮下有一層薄平滑肌的是？"
+ },
+ {
+  "id": "re-15-19",
+  "source": "考古（女性生殖一）",
+  "num": 19,
+  "stem": "In the ovary follicle, the cells immediately surround the oocyte and remain with it at ovulation are referred as:",
+  "options": [
+   "Corona radiata",
+   "Cumulus oophorus",
+   "Zona pellucida",
+   "Polar bodies",
+   "Theca interna"
+  ],
+  "answer": 0,
+  "explain": "**放射冠（corona radiata）**。",
+  "tags": [],
+  "zh": "緊貼著卵、排卵時一起出去的細胞叫？"
+ },
+ {
+  "id": "re-15-22",
+  "source": "考古（女性生殖一）",
+  "num": 22,
+  "stem": "The inferior portion of the vagina comes from:",
+  "options": [
+   "Paramesonephric duct",
+   "Urogenital sinus",
+   "Genital tubercle",
+   "Urogenital fold",
+   "Labioscrotal swelling"
+  ],
+  "answer": 1,
+  "explain": "**泌尿生殖竇**。上段來自副中腎管。",
+  "tags": [],
+  "zh": "陰道下段來自？",
+  "rep": [
+   "女性生殖胚胎"
+  ]
+ },
+ {
+  "id": "re-15-23",
+  "source": "考古（女性生殖一）",
+  "num": 23,
+  "stem": "All of the followings are the peritoneum in nature, except",
+  "options": [
+   "Suspensory ligament of ovary",
+   "Broad ligament",
+   "Uterovesical fold",
+   "Cardinal ligament",
+   "Perimetrium"
+  ],
+  "answer": 3,
+  "explain": "**主韌帶（cardinal ligament）**是筋膜，也是撐住子宮最重要的一條。",
+  "tags": [],
+  "zh": "哪個不是腹膜？",
+  "rep": [
+   "生殖生理"
+  ]
+ },
+ {
+  "id": "re-15-24",
+  "source": "考古（女性生殖一）",
+  "num": 24,
+  "stem": "Which of the following parts of the ovary faces the posterior leaf of the broad ligament and contains the mesovarium?",
+  "options": [
+   "The anterior border",
+   "The medial surface",
+   "The posterior border",
+   "The lateral border",
+   "The superior extremity"
+  ],
+  "answer": 0,
+  "explain": "**前緣**，血管從這裡進去。",
+  "tags": [],
+  "zh": "卵巢哪一邊接卵巢繫膜？"
+ },
+ {
+  "id": "re-15-25",
+  "source": "考古（女性生殖一）",
+  "num": 25,
+  "stem": "The epithelium superior to the transformation zone of the cervical canal is:",
+  "options": [
+   "Simple cuboidal",
+   "Simple squamous",
+   "Simple columnar",
+   "Stratified squamous",
+   "Striated cuboidal"
+  ],
+  "answer": 2,
+  "explain": "**單層柱狀**。轉化區是子宮頸癌最常發生的地方，抹片就刮這裡。",
+  "tags": [],
+  "zh": "子宮頸轉化區上方的上皮是？"
+ },
+ {
+  "id": "re-15-26",
+  "source": "考古（女性生殖一）",
+  "num": 26,
+  "stem": "Which of the following statements about cortical granules is correct?",
+  "options": [
+   "Specialized secretory vesicle in the oocyte of the primordial follicle.",
+   "Release the contents leading to capacitation.",
+   "The contents are acidophilic and called Call-Exner body.",
+   "Contain calcium and propagate a cortical reaction wave.",
+   "The contents are released into the perivitelline space."
+  ],
+  "answer": 4,
+  "explain": "內容物**倒進卵周隙**，把透明帶變硬，第二隻精子就進不來。",
+  "tags": [],
+  "zh": "關於皮質顆粒，哪個正確？"
+ },
+ {
+  "id": "re-15-30",
+  "source": "考古（女性生殖一）",
+  "num": 30,
+  "stem": "Which of the followings gets extensive structural modification during capacitation?",
+  "options": [
+   "cell membrane",
+   "mitochondria",
+   "Golgi complex",
+   "Centriole",
+   "sER"
+  ],
+  "answer": 0,
+  "explain": "**細胞膜**：膽固醇被拿掉，膜變軟，Ca²⁺ 進得來。",
+  "tags": [],
+  "zh": "獲能時，精子哪裡改變最多？"
+ },
+ {
+  "id": "re-15-31",
+  "source": "考古（女性生殖一）",
+  "num": 31,
+  "stem": "Which of the following is not included in the TDLU?",
+  "options": [
+   "Alveolus (acinus)",
+   "Terminal ductules",
+   "Intralobular collecting duct",
+   "Intralobular stroma",
+   "Lactiferous duct"
+  ],
+  "answer": 4,
+  "explain": "**輸乳管**。TDLU 是乳腺末端的功能單位，乳癌大多從這裡來。",
+  "tags": [],
+  "zh": "哪個不屬於 TDLU？"
+ },
+ {
+  "id": "re-15-33",
+  "source": "考古（女性生殖一）",
+  "num": 33,
+  "stem": "Which of the following passes through the inguinal canal?",
+  "options": [
+   "Round ligament",
+   "Cardinal ligament",
+   "Suspensory ligament",
+   "Broad ligament",
+   "Pubocervical ligament"
+  ],
+  "answer": 0,
+  "explain": "**子宮圓韌帶**，到大陰唇。",
+  "tags": [],
+  "zh": "哪個穿過腹股溝管？"
+ },
+ {
+  "id": "re-16-1",
+  "source": "考古（女性生殖二）",
+  "num": 1,
+  "stem": "子宮動脈會經過下列何者？",
+  "options": [
+   "闊韌帶（broad ligament）",
+   "懸韌帶（suspensory ligament）",
+   "子宮圓韌帶（round ligament of uterus）",
+   "子宮薦韌帶（uterosacral ligament）",
+   "卵巢韌帶（ovarian ligament）"
+  ],
+  "answer": 0,
+  "explain": "**闊韌帶**的基部，走在輸尿管上面。",
+  "tags": []
+ },
+ {
+  "id": "re-16-2",
+  "source": "考古（女性生殖二）",
+  "num": 2,
+  "stem": "大前庭腺（greater vestibular glands）位於：",
+  "options": [
+   "骨盆腔（pelvic cavity）",
+   "骨盆橫膈（pelvic diagram）",
+   "前庭球後面（posterior to vestibular bulb）",
+   "尿道兩側（lateral to urethra）",
+   "陰蒂兩側（lateral to clitoris）"
+  ],
+  "answer": 2,
+  "explain": "**前庭球後面**，也就是 Bartholin 腺。堵住會腫成囊腫。",
+  "tags": []
+ },
+ {
+  "id": "re-16-5",
+  "source": "考古（女性生殖二）",
+  "num": 5,
+  "stem": "月經週期中，子宮腺（uterine gland）變得非常捲曲（coiled）且充滿分泌物質，此時應對應卵 巢周期的：",
+  "options": [
+   "增殖期（proliferative phase）",
+   "分泌期（secretory phase）",
+   "濾泡期（follicular phase）",
+   "排卵期（ovulation）",
+   "黃體期（luteal phase）"
+  ],
+  "answer": 4,
+  "explain": "**黃體期**。黃體素讓子宮腺捲曲、分泌肝醣，等胚胎來住。",
+  "tags": []
+ },
+ {
+  "id": "re-16-7",
+  "source": "考古（女性生殖二）",
+  "num": 7,
+  "stem": "下列何者位於闊韌帶（broad ligament）內的最上緣？",
+  "options": [
+   "膀胱（urinary bladder）",
+   "輸卵管（oviduct）",
+   "卵巢（ovary）",
+   "子宮圓韌帶（round ligament）",
+   "卵巢韌帶（ovarian ligament）"
+  ],
+  "answer": 1,
+  "explain": "**輸卵管**，沿著闊韌帶的上緣。",
+  "tags": []
+ },
+ {
+  "id": "re-16-8",
+  "source": "考古（女性生殖二）",
+  "num": 8,
+  "stem": "女性腹膜腔最低的地方在？",
+  "options": [
+   "膀胱前緣和恥骨聯合後面之間",
+   "膀胱底部和子宮體前面之間",
+   "陰道後穹窿後面與直腸前面之間",
+   "直腸後面與薦椎前面之間",
+   "陰道測穹窿外側與骨盆腔側壁之間"
+  ],
+  "answer": 2,
+  "explain": "**Douglas 陷凹**，在直腸和子宮之間。積血、積膿都沉在這裡，從陰道後穹窿就抽得到。",
+  "tags": []
+ },
+ {
+  "id": "re-16-9",
+  "source": "考古（女性生殖二）",
+  "num": 9,
+  "stem": "關於女性生殖系統的濾泡（follicle）成熟的過程，下列敘述何者正確？",
+  "options": [
+   "放射冠（corona radiata）是由顆粒細胞（granulosa cell）所衍化產生",
+   "透明區（zona pellucida）最早出現在次級濾泡（secondary follicle）",
+   "濾泡的發育不需要有濾泡刺激素（FSH）",
+   "theca externa 的細胞之細胞質含有很多 sER 及脂肪滴",
+   "閉鎖濾泡（atretic follicles）中，卵細胞持續到最後才消失"
+  ],
+  "answer": 0,
+  "explain": "**放射冠來自顆粒細胞**。透明帶在初級濾泡就出現；做固醇的是內鞘。",
+  "tags": []
+ },
+ {
+  "id": "re-16-10",
+  "source": "考古（女性生殖二）",
+  "num": 10,
+  "stem": "子宮前曲（anteflexed）是指：",
+  "options": [
+   "子宮體長軸與陰道長軸成 120 度角",
+   "子宮體長軸與子宮頸長軸成 120 度角",
+   "子宮頸長軸與陰道成 90 度角",
+   "子宮頸長軸與陰道成 120 度角",
+   "子宮體長軸與子宮頸長軸成 90 度角"
+  ],
+  "answer": 1,
+  "explain": "**子宮體和子宮頸的夾角**，叫前屈。前傾則是子宮頸和陰道的夾角。",
+  "tags": []
+ },
+ {
+  "id": "re-16-12",
+  "source": "考古（女性生殖二）",
+  "num": 12,
+  "stem": "關於女性生殖系統的的敘述，何者不正確？",
+  "options": [
+   "大前庭腺（greater vestibular gland）當於男性的尿道球腺",
+   "陰阜（mons pubis）之皮膚下具有豐富的脂肪組織",
+   "小陰唇的皮膚不具有毛髮",
+   "小前庭腺（lesser vestibular gland）是屬於漿液性腺體（serous gland）"
+  ],
+  "answer": 3,
+  "explain": "小前庭腺是**黏液腺**。",
+  "tags": []
+ },
+ {
+  "id": "re-16-13",
+  "source": "考古（女性生殖二）",
+  "num": 13,
+  "stem": "下列有關女性卵巢的敘述，何者正確？",
+  "options": [
+   "卵巢凹窩（ovarian fossa）在內髂動脈（internal iliac artery）分叉處",
+   "卵巢在卵巢凹窩（ovarian fossa）內是位在輸尿管前面",
+   "最外層是腹膜形成的白鞘（tunica albuginea）",
+   "靜脈回流直接匯入下腔靜脈（inferior vena cava）",
+   "卵巢下降到骨盆腔是因為卵巢引帶（gubernaculum）附著於卵巢前緣將其拉下來"
+  ],
+  "answer": 1,
+  "explain": "**卵巢窩裡，輸尿管就在卵巢後面**。左卵巢靜脈回左腎靜脈，不是直接進下腔靜脈。",
+  "tags": []
+ },
+ {
+  "id": "re-16-14",
+  "source": "考古（女性生殖二）",
+  "num": 14,
+  "stem": "下列何者可以同時觀察到子宮動脈分支而來的直小動脈（straight arteriole）及螺旋小動脈 （spiral arteriole）？",
+  "options": [
+   "基底層（stratum basalis）",
+   "功能層（stratum functionalis）",
+   "子宮基層（myometrium）",
+   "子宮外膜層（perimetrium）",
+   "闊韌帶（broad ligament）內"
+  ],
+  "answer": 0,
+  "explain": "**基底層**，兩種動脈都看得到。功能層只有螺旋動脈。",
+  "tags": []
+ },
+ {
+  "id": "re-16-16",
+  "source": "考古（女性生殖二）",
+  "num": 16,
+  "stem": "關於會陰的敘述,何者正確？",
+  "options": [
+   "為一菱形的區域",
+   "後面頂點為薦椎",
+   "兩側的頂點在坐骨棘",
+   "左、右大陰唇位於後面及兩側頂點所形成的空間",
+   "兩側頂點連線的中間特別堅韌是為小陰唇的後面聯合"
+  ],
+  "answer": 0,
+  "explain": "**菱形**。頂點是恥骨聯合、尾骨、兩側坐骨粗隆。",
+  "tags": []
+ },
+ {
+  "id": "re-17-1",
+  "source": "考古（女性生殖胚胎）",
+  "num": 1,
+  "stem": "Which of the following structures is derived from both mesoderm and endoderm?",
+  "options": [
+   "Uterus",
+   "Uterine tube",
+   "Vagina",
+   "Labia minora",
+   "Labia majora"
+  ],
+  "answer": 2,
+  "explain": "**陰道**：上段副中腎管（中胚層），下段泌尿生殖竇（內胚層）。",
+  "tags": [],
+  "zh": "哪個同時來自中胚層和內胚層？"
+ },
+ {
+  "id": "re-17-2",
+  "source": "考古（女性生殖胚胎）",
+  "num": 2,
+  "stem": "The primordial germinal cells migrate from：",
+  "options": [
+   "Yolk sac",
+   "Dorsal mesentery",
+   "Germinal epithelium",
+   "Gonadal cord",
+   "Urogenital ridge"
+  ],
+  "answer": 0,
+  "explain": "**卵黃囊**，沿著背側腸繫膜走到生殖脊。走錯路停在半路，就可能長成生殖細胞瘤。",
+  "tags": [],
+  "zh": "原始生殖細胞從哪裡遷移來？"
+ },
+ {
+  "id": "re-17-3",
+  "source": "考古（女性生殖胚胎）",
+  "num": 3,
+  "stem": "Which of the followings derived from the genital tubercle?",
+  "options": [
+   "Mons pubis",
+   "Labia majora",
+   "Labia minora",
+   "Clitoris",
+   "External urethral orifice"
+  ],
+  "answer": 3,
+  "explain": "**陰蒂**。",
+  "tags": [],
+  "zh": "生殖結節在女性變成？"
+ },
+ {
+  "id": "re-17-4",
+  "source": "考古（女性生殖胚胎）",
+  "num": 4,
+  "stem": "The mammary glands of female are derived from：",
+  "options": [
+   "Sebaceous gland",
+   "Mesenchymal tissue",
+   "Endoderm",
+   "Sweat gland",
+   "Dermis"
+  ],
+  "answer": 3,
+  "explain": "**汗腺**，頂漿型的。",
+  "tags": [],
+  "zh": "乳腺由什麼演化來？"
+ },
+ {
+  "id": "re-17-10",
+  "source": "考古（女性生殖胚胎）",
+  "num": 10,
+  "stem": "The male homologue of the female theca cells is?",
+  "options": [
+   "Sertoli cells",
+   "Granulosa cells",
+   "Leydig cells",
+   "Spermatogenic cell"
+  ],
+  "answer": 2,
+  "explain": "**Leydig 細胞**：都聽 LH，都做雄性素。",
+  "tags": [],
+  "zh": "女性濾泡鞘細胞在男性的對應細胞是？"
+ },
+ {
+  "id": "re-17-11",
+  "source": "考古（女性生殖胚胎）",
+  "num": 11,
+  "stem": "女性之小陰唇（labia minora）為下列何者衍生而成？",
+  "options": [
+   "肛門生殖竇（urogenital sinus）",
+   "生殖結節（genital tubercle）",
+   "生殖隆起（genital swelling）",
+   "肛門褶（anal fold）",
+   "尿道褶（urethral fold）"
+  ],
+  "answer": 4,
+  "explain": "**尿道褶**。男性癒合成陰莖腹側，女性不癒合。",
+  "tags": []
+ },
+ {
+  "id": "re-17-13",
+  "source": "考古（女性生殖胚胎）",
+  "num": 13,
+  "stem": "下列有關於副中腎管（paramesonephric duct）的敘述,何者不正確？",
+  "options": [
+   "兩側副中腎管遠端匯合在一起",
+   "形成整條輸卵管（oviduct）",
+   "形成整個子宮（uterus）",
+   "形成整個陰道（vagina）",
+   "由中間中胚層（intermediate mesoderm）演化而來"
+  ],
+  "answer": 3,
+  "explain": "副中腎管只做到**陰道上段**。",
+  "tags": []
+ },
+ {
+  "id": "re-18-5",
+  "source": "考古（生殖生理）",
+  "num": 5,
+  "stem": "下列哪一種賀爾蒙對於人體排卵影響最小?",
+  "options": [
+   "Prolactin",
+   "LH",
+   "Estrogen",
+   "Progesterone"
+  ],
+  "answer": 3,
+  "explain": "**黃體素**在排卵後才上升。",
+  "tags": []
+ },
+ {
+  "id": "re-18-8",
+  "source": "考古（生殖生理）",
+  "num": 8,
+  "stem": "有關人類 Progesterone 的敘述,下列何者錯誤? ① 在排卵期前有分泌上升的現象 ② 在懷孕後期有分泌上升的現象 ③ 可促進排乳現象 ④ 可增加體溫",
+  "options": [
+   "1,2 only",
+   "2,3 only",
+   "1,3 only",
+   "3,4 only"
+  ],
+  "answer": 2,
+  "explain": "黃體素**排卵前不高，也不促進排乳**。它讓體溫上升半度。",
+  "tags": []
+ },
+ {
+  "id": "re-18-15",
+  "source": "考古（生殖生理）",
+  "num": 15,
+  "stem": "在人類排卵前(before ovulation),下列哪些物質會有明顯分泌增加的現象?",
+  "options": [
+   "Kisspeptin, Progesterone",
+   "LH, Proteolytic enzymes",
+   "GnRH, Inhibin",
+   "Estrogen, Prolactin"
+  ],
+  "answer": 1,
+  "explain": "**LH 和蛋白分解酶**。酵素把濾泡壁溶出一個洞。",
+  "tags": []
+ },
+ {
+  "id": "re-18-19",
+  "source": "考古（生殖生理）",
+  "num": 19,
+  "stem": "下列有關 Progesterone 的敘述,下列何者錯誤?",
+  "options": [
+   "在排卵前期有分泌上升的現象",
+   "在懷孕後期有分泌上升的現象",
+   "可促進乳房腺泡的生長",
+   "可增加體溫"
+  ],
+  "answer": 0,
+  "explain": "**排卵前不會上升**，那時還沒有黃體。",
+  "tags": []
+ },
+ {
+  "id": "re-18-22",
+  "source": "考古（生殖生理）",
+  "num": 22,
+  "stem": "列有關人類 Estrogen 之敘述,何者錯誤?",
+  "options": [
+   "可促進乳房發育",
+   "可引發 LH Surge",
+   "在 Luteal phase 時血液中濃度最低",
+   "其製造是 Androgen 由於 Aromatase 作用轉變而來"
+  ],
+  "answer": 2,
+  "explain": "黃體期雌激素有**第二個高峰**，不是最低。最低在月經來的時候。",
+  "tags": []
+ },
+ {
+  "id": "re-18-24",
+  "source": "考古（生殖生理）",
+  "num": 24,
+  "stem": "The fast block to polyspermy is created by ________.",
+  "options": [
+   "Corona radiate",
+   "Zona pellucida",
+   "Cell membrane of oocyte",
+   "Cortical granules",
+   "Impregnated sperm"
+  ],
+  "answer": 2,
+  "explain": "**卵的細胞膜去極化**，只撐幾分鐘。慢速的是皮質反應。",
+  "tags": [],
+  "zh": "快速阻擋多重受精靠什麼？"
+ },
+ {
+  "id": "re-18-25",
+  "source": "考古（生殖生理）",
+  "num": 25,
+  "stem": "Hyperactivation of the spermatozoa is cause by ________.",
+  "options": [
+   "Energy produced by mitochondria in middle piece",
+   "Guide by manchette",
+   "Release of Ca2+ from the ooplasmic stores",
+   "Release of seminal fluid glycoconjugates from surface of the head of the sperm",
+   "Sudden influx of Ca2+ into the tail of sperm"
+  ],
+  "answer": 4,
+  "explain": "**Ca²⁺ 湧進尾巴**（CatSper 通道）。",
+  "tags": [],
+  "zh": "精子為什麼會突然甩得很用力？"
+ },
+ {
+  "id": "re-18-28",
+  "source": "考古（生殖生理）",
+  "num": 28,
+  "stem": "Number of non-ciliated(peg)cells of the uterine tube are increased at ________.",
+  "options": [
+   "Menstrual phase",
+   "Proliferation phase",
+   "Secretory phase",
+   "Fetal period",
+   "Ovulation"
+  ],
+  "answer": 2,
+  "explain": "**分泌期**，黃體素作用。雌激素則讓纖毛細胞變多。",
+  "tags": [],
+  "zh": "輸卵管的 peg cell 什麼時候變多？"
+ },
+ {
+  "id": "re-18-29",
+  "source": "考古（生殖生理）",
+  "num": 29,
+  "stem": "The vestibular bulbs of the female are homologous to the ________.",
+  "options": [
+   "Corpus spongiosum",
+   "Bulbospongiosus",
+   "Corpus cavernosum",
+   "Glans of penis",
+   "Bulbourethral gland"
+  ],
+  "answer": 0,
+  "explain": "**尿道海綿體**。",
+  "tags": [],
+  "zh": "前庭球和男性的什麼同源？"
+ },
+ {
+  "id": "re-18-32",
+  "source": "考古（生殖生理）",
+  "num": 32,
+  "stem": "Which of the followings undergoes degeneration and regeneration with each menstrual cycle?",
+  "options": [
+   "Ovary artery",
+   "Arcuate artery",
+   "Straight artery",
+   "Spiral artery",
+   "Uterine artery"
+  ],
+  "answer": 3,
+  "explain": "**螺旋動脈**。黃體素一掉，它先痙攣，功能層缺血壞死，就是月經。",
+  "tags": [],
+  "zh": "哪條動脈每個月退化再生？"
+ },
+ {
+  "id": "re-18-37",
+  "source": "考古（生殖生理）",
+  "num": 37,
+  "stem": "Which is correct regarding the effects of LH?",
+  "options": [
+   "Stimulates growth of corpus luteum",
+   "Stimulates the secretion of estrogen",
+   "Triggers ovulation",
+   "All of the above is correct"
+  ],
+  "answer": 3,
+  "explain": "**都對**：促黃體生長、促雌激素、引發排卵。",
+  "tags": [],
+  "zh": "關於 LH，哪個正確？"
+ },
+ {
+  "id": "re-18-39",
+  "source": "考古（生殖生理）",
+  "num": 39,
+  "stem": "Regarding progesterone, which is incorrect?",
+  "options": [
+   "Originates from the cells of the corpus luteum",
+   "Can increase core body temperature",
+   "Has a function of stabilizing the uterus",
+   "Promotes the dilution of the cervical mucus"
+  ],
+  "answer": 3,
+  "explain": "它讓子宮頸黏液變**濃**，擋住精子。排卵前的雌激素才讓它變稀、能牽絲。",
+  "tags": [],
+  "zh": "關於黃體素，哪個錯誤？"
+ },
+ {
+  "id": "re-18-40",
+  "source": "考古（生殖生理）",
+  "num": 40,
+  "stem": "In which of the target organs will estradiol(E2 雌二醇)and progesterone express antagonism(拮抗) to one another’s effects?",
+  "options": [
+   "CNS",
+   "Mammary gland",
+   "Uterine muscle",
+   "Oviduct"
+  ],
+  "answer": 2,
+  "explain": "**子宮肌肉**：雌激素讓它愛收縮，黃體素讓它安靜。",
+  "tags": [],
+  "zh": "雌激素和黃體素在哪裡互相拮抗？"
+ },
+ {
+  "id": "re-18-42",
+  "source": "考古（生殖生理）",
+  "num": 42,
+  "stem": "Regarding reproductive hormones, which is incorrect?",
+  "options": [
+   "For females, E3 and LH possess a negative feedback relationship and positive feedback mechanisms.",
+   "Negative feedback occurs before and after ovulation; positive feedback occurs prior to ovulation.",
+   "The goal of negative feedback is to regulate the menstrual cycle.",
+   "Oral contraceptives(避孕藥)provides its effects through the positive feedback mechanism."
+  ],
+  "answer": 3,
+  "explain": "避孕藥靠**負回饋**壓住 FSH 和 LH，不是正回饋。",
+  "tags": [],
+  "zh": "關於生殖激素，哪個錯誤？"
+ },
+ {
+  "id": "re-18-49",
+  "source": "考古（生殖生理）",
+  "num": 49,
+  "stem": "Which of the following statements is correct? (89)",
+  "options": [
+   "FSH stimulates Theca cells to synthesize androgens in the ovary.",
+   "FSH stimulates Granulosa cells to synthesize androgens in the ovary.",
+   "LH stimulates Theca cells to synthesize androgens in the ovary.",
+   "LH stimulates Granulosa cells to synthesize androgens in the ovary."
+  ],
+  "answer": 2,
+  "explain": "**LH 刺激鞘細胞做雄性素**，FSH 刺激顆粒細胞用 aromatase 變成雌激素。",
+  "tags": [],
+  "zh": "哪個正確？"
+ },
+ {
+  "id": "re-18-51",
+  "source": "考古（生殖生理）",
+  "num": 51,
+  "stem": "Which of the following cells in the ovary secretes estrogen, small amounts of progesterone just before ovulation? (89)",
+  "options": [
+   "Theca cells",
+   "Granulosa cells",
+   "Oocyte",
+   "Interstitial cells"
+  ],
+  "answer": 1,
+  "explain": "**顆粒細胞**。",
+  "tags": [],
+  "zh": "排卵前分泌雌激素和一點黃體素的是？"
+ },
+ {
+  "id": "re-18-53",
+  "source": "考古（生殖生理）",
+  "num": 53,
+  "stem": "Which of the following hormones in the urine will make the pregnancy test paper show positive result?",
+  "options": [
+   "HCS",
+   "HCT",
+   "HCG",
+   "Progesterone"
+  ],
+  "answer": 2,
+  "explain": "**hCG**，合體滋養層做的，接在 LH 受體上保住黃體。",
+  "tags": [],
+  "zh": "哪個激素讓驗孕棒呈陽性？"
+ },
+ {
+  "id": "re-20-2",
+  "source": "考古（105 年）",
+  "num": 2,
+  "stem": "Which structure form the prepuce of clitoris?",
+  "options": [
+   "Labia majora",
+   "Labia minora",
+   "Fourchette",
+   "Hymen"
+  ],
+  "answer": 1,
+  "explain": "**小陰唇**往前的外側皺褶。",
+  "tags": [],
+  "zh": "陰蒂包皮由什麼形成？"
+ },
+ {
+  "id": "re-20-3",
+  "source": "考古（105 年）",
+  "num": 3,
+  "stem": "Which structure doesn’t contribute to the stabilization of uterus?",
+  "options": [
+   "Pubocervical ligament",
+   "Cardinal ligament",
+   "Perineal body",
+   "Suspensory ligament"
+  ],
+  "answer": 3,
+  "explain": "**卵巢懸韌帶**固定的是卵巢。",
+  "tags": [],
+  "zh": "哪個不幫忙固定子宮？"
+ },
+ {
+  "id": "re-20-4",
+  "source": "考古（105 年）",
+  "num": 4,
+  "stem": "Which one is the remnant of gubernaculum?",
+  "options": [
+   "Ligament of ovary",
+   "Broad ligament",
+   "Suspensory ligament",
+   "Transverse ligament"
+  ],
+  "answer": 0,
+  "explain": "**卵巢韌帶**（和子宮圓韌帶）。",
+  "tags": [],
+  "zh": "哪個是引帶的遺跡？"
+ },
+ {
+  "id": "re-20-5",
+  "source": "考古（105 年）",
+  "num": 5,
+  "stem": "The fertilization of an egg is usually occurred at ?",
+  "options": [
+   "Infundibulum of uterine tube",
+   "Isthmus of uterine",
+   "Uterus",
+   "Ampulla of uterine tube"
+  ],
+  "answer": 3,
+  "explain": "**輸卵管壺腹**。子宮外孕也最常卡在這裡。",
+  "tags": [],
+  "zh": "受精通常在哪裡？"
+ },
+ {
+  "id": "re-20-6",
+  "source": "考古（105 年）",
+  "num": 6,
+  "stem": "Which nerve innervate the female bulbospongiosus muscle?",
+  "options": [
+   "Inferior rectal nerve",
+   "Perineal nerve",
+   "Dorsal nerve of clitoris",
+   "Dorsal nerve of penis"
+  ],
+  "answer": 1,
+  "explain": "**會陰神經**，陰部神經的分支。",
+  "tags": [],
+  "zh": "女性球海綿體肌由哪條神經支配？"
+ },
+ {
+  "id": "re-20-7",
+  "source": "考古（105 年）",
+  "num": 7,
+  "stem": "The lymph from lateral and superior part of breast drains into lymph node",
+  "options": [
+   "Axilla",
+   "Parasternal",
+   "Abdominal",
+   "Internal thoracic"
+  ],
+  "answer": 0,
+  "explain": "**腋下淋巴結**。乳癌多長在外上，所以先查腋下。",
+  "tags": [],
+  "zh": "乳房外上方的淋巴流到？"
+ },
+ {
+  "id": "re-20-8",
+  "source": "考古（105 年）",
+  "num": 8,
+  "stem": "You cannot see through a speculum",
+  "options": [
+   "Vaginal fornix",
+   "External os",
+   "Cervical canal",
+   "Internal os"
+  ],
+  "answer": 3,
+  "explain": "**子宮頸內口**在裡面。",
+  "tags": [],
+  "zh": "用鴨嘴看不到哪裡？"
+ },
+ {
+  "id": "re-20-9",
+  "source": "考古（105 年）",
+  "num": 9,
+  "stem": "Which structure is nearest to the egg?",
+  "options": [
+   "Theca interna",
+   "Zona pellucida",
+   "Theca externa",
+   "Granulosa layer"
+  ],
+  "answer": 1,
+  "explain": "**透明帶**，接著才是放射冠。",
+  "tags": [],
+  "zh": "離卵最近的是？"
+ },
+ {
+  "id": "re-20-12",
+  "source": "考古（105 年）",
+  "num": 12,
+  "stem": "The Papanicolaou stain is used to observe the cell of .",
+  "options": [
+   "Vagina",
+   "Cervix",
+   "Uterus",
+   "Ovary"
+  ],
+  "answer": 1,
+  "explain": "**子宮頸**。",
+  "tags": [],
+  "zh": "抹片（Pap）看哪裡的細胞？"
+ },
+ {
+  "id": "re-20-13",
+  "source": "考古（105 年）",
+  "num": 13,
+  "stem": "The pH of vagina is about",
+  "options": [
+   "4-4.5",
+   "7-7.5",
+   "8-8.5",
+   "10-1.5"
+  ],
+  "answer": 0,
+  "explain": "**4–4.5**。乳酸桿菌把肝醣變成乳酸。停經後肝醣少，酸度掉，容易感染。",
+  "tags": [],
+  "zh": "陰道的 pH 大約是？"
+ },
+ {
+  "id": "re-20-15",
+  "source": "考古（105 年）",
+  "num": 15,
+  "stem": "Hymen is developed from",
+  "options": [
+   "Uterine canal",
+   "Mesonephric duct",
+   "Urogenital sinus",
+   "Paramesonephric duct"
+  ],
+  "answer": 2,
+  "explain": "**泌尿生殖竇**。",
+  "tags": [],
+  "zh": "處女膜來自？"
+ },
+ {
+  "id": "re-20-16",
+  "source": "考古（105 年）",
+  "num": 16,
+  "stem": "Epoophoron is the remnant of",
+  "options": [
+   "Paramesonephric duct",
+   "Mesonephric duct",
+   "Uterine canal",
+   "Urogenital sinus"
+  ],
+  "answer": 1,
+  "explain": "**中腎管系統**。",
+  "tags": [],
+  "zh": "卵巢冠（epoophoron）是什麼的遺跡？"
+ },
+ {
+  "id": "re-20-17",
+  "source": "考古（105 年）",
+  "num": 17,
+  "stem": "formed in secondary follicle",
+  "options": [
+   "Cuboidal follicular cell",
+   "Stratified follicular epithelium",
+   "Cumulus oophorus",
+   "Antrum"
+  ],
+  "answer": 3,
+  "explain": "**濾泡腔（antrum）**。",
+  "tags": [],
+  "zh": "次級濾泡才出現的是？"
+ },
+ {
+  "id": "re-21-10",
+  "source": "考古（106 年內分泌）",
+  "num": 10,
+  "stem": "Which of the followings is not a structure derived from follicle cells?",
+  "options": [
+   "Cumulus oophorus",
+   "Corona radiata",
+   "Granulosa lutein cells",
+   "Theca interna",
+   "Granulosa cells"
+  ],
+  "answer": 3,
+  "explain": "**內濾泡鞘**來自卵巢間質。",
+  "tags": [],
+  "zh": "哪個不是濾泡細胞變成的？"
+ },
+ {
+  "id": "re-21-11",
+  "source": "考古（106 年內分泌）",
+  "num": 11,
+  "stem": "Which of the following parts constitutes about two thirds length of the oviduct?",
+  "options": [
+   "Infundibulum",
+   "Ampulla",
+   "Isthmus",
+   "Intramural"
+  ],
+  "answer": 1,
+  "explain": "**壺腹**，約三分之二。",
+  "tags": [],
+  "zh": "輸卵管最長的一段是？"
+ },
+ {
+  "id": "re-21-13",
+  "source": "考古（106 年內分泌）",
+  "num": 13,
+  "stem": "The uterus comes from:",
+  "options": [
+   "mullerian duct",
+   "wolffian duct",
+   "mesonephric duct",
+   "urogenital sinus"
+  ],
+  "answer": 0,
+  "explain": "**副中腎管（穆勒氏管）**。沒合好就是雙角子宮或雙子宮。",
+  "tags": [],
+  "zh": "子宮來自？"
+ },
+ {
+  "id": "re-22-35",
+  "source": "考古（107 年內分泌）",
+  "num": 35,
+  "stem": "包覆 bulb of vestibule 的肌肉是？",
+  "options": [
+   "Ischiocavernosus m.",
+   "Bulbospongiosus m.",
+   "Superior transverse perineal m.",
+   "Perineal body"
+  ],
+  "answer": 1,
+  "explain": "**球海綿體肌**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-39",
+  "source": "考古（107 年內分泌）",
+  "num": 39,
+  "stem": "Pudendal nerve 受損對下列何者的影響最小？",
+  "options": [
+   "尿道",
+   "子宮",
+   "陰道",
+   "肛管"
+  ],
+  "answer": 1,
+  "explain": "**子宮**由自主神經管。所以陰部神經阻斷術只麻外面，子宮收縮照樣痛。",
+  "tags": []
+ },
+ {
+  "id": "re-22-40",
+  "source": "考古（107 年內分泌）",
+  "num": 40,
+  "stem": "下列何者不直接與子宮相連？",
+  "options": [
+   "Broad ligament",
+   "Suspensory ligament of ovary",
+   "Ligament of ovary",
+   "Round ligament of uterus"
+  ],
+  "answer": 1,
+  "explain": "**卵巢懸韌帶**接的是骨盆壁和卵巢。",
+  "tags": []
+ },
+ {
+  "id": "re-22-43",
+  "source": "考古（107 年內分泌）",
+  "num": 43,
+  "stem": "有關女性生殖系統之排卵過程，下列敘述何者錯誤？",
+  "options": [
+   "排卵前會有 LH 之大量釋放（LH surge）",
+   "排出後的卵不含 corona radiate",
+   "卵的第一次 meiosis 在排卵前完成",
+   "卵的第二次 meiosis 在卵受精時完成"
+  ],
+  "answer": 1,
+  "explain": "**排出來的卵帶著放射冠**。第一次減數分裂在排卵前完成，第二次等受精。",
+  "tags": []
+ },
+ {
+  "id": "re-22-44",
+  "source": "考古（107 年內分泌）",
+  "num": 44,
+  "stem": "子宮 exocervical mucosa 的上皮組織是？",
+  "options": [
+   "單層柱狀上皮",
+   "複層扁平上皮",
+   "複層柱狀上皮",
+   "偽複層柱狀上皮"
+  ],
+  "answer": 1,
+  "explain": "**複層扁平**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-45",
+  "source": "考古（107 年內分泌）",
+  "num": 45,
+  "stem": "什麼情況下人的乳腺細胞最發達？",
+  "options": [
+   "胸部大的人",
+   "剛進入青春期的女性",
+   "懷孕的女性",
+   "哺乳的女性"
+  ],
+  "answer": 3,
+  "explain": "**哺乳中的女性**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-50",
+  "source": "考古（107 年內分泌）",
+  "num": 50,
+  "stem": "關於陰道的發育，下列何者說明為對？",
+  "options": [
+   "由 uterine canal 發育而來",
+   "由 sinovaginal bulb 發育而來",
+   "上半部由 uterine canal，下半部由 sinovaginal bulb 發育而來",
+   "vaginal plate 將陰道與 urogenital sinus 隔開"
+  ],
+  "answer": 2,
+  "explain": "**上段子宮管、下段竇陰道球**。",
+  "tags": []
+ },
+ {
+  "id": "re-23-4",
+  "source": "考古（108 年內分泌）",
+  "num": 4,
+  "stem": "Each ovary lies against the lateral wall of the true pelvis, at the bifurcation of the common iliac vessels and in front of the .",
+  "options": [
+   "Ovarian ligament",
+   "Uterus",
+   "Uterine artery",
+   "Lumbosacral joint",
+   "Ureter"
+  ],
+  "answer": 4,
+  "explain": "**輸尿管**，就在髂總動脈分岔處。",
+  "tags": [],
+  "zh": "卵巢後面緊鄰的是？"
+ },
+ {
+  "id": "re-23-9",
+  "source": "考古（108 年內分泌）",
+  "num": 9,
+  "stem": "During the uterine artery travels to the uterus, it passes anterior to the .",
+  "options": [
+   "uterus",
+   "rectum",
+   "ureter",
+   "obturator artery",
+   "external iliac artery"
+  ],
+  "answer": 2,
+  "explain": "**輸尿管**。",
+  "tags": [],
+  "zh": "子宮動脈走在什麼前面？"
+ },
+ {
+  "id": "re-25-1",
+  "source": "國考練習（系上整理）",
+  "num": 1,
+  "stem": "子宮頸外口（external os. of the cervix）位於：",
+  "options": [
+   "子宮頸管（cervical canal）和子宮腔（uterine cavity）之間",
+   "子宮底（fundus）和子宮體（body）之間",
+   "子宮底（fundus）和子宮腔（uterine cavity）之間",
+   "子宮頸管（cervical canal）和陰道腔（vaginal cavity）之間"
+  ],
+  "answer": 3,
+  "explain": "**子宮頸管和陰道之間**。",
+  "tags": []
+ },
+ {
+  "id": "re-25-2",
+  "source": "國考練習（系上整理）",
+  "num": 2,
+  "stem": "下列何者不連接於子宮體的兩側？",
+  "options": [
+   "卵巢韌帶（ovary ligament）",
+   "子宮圓韌帶（round ligament of the uterus）",
+   "闊韌帶（broad ligament）",
+   "主韌帶（cardinal ligament）"
+  ],
+  "answer": 3,
+  "explain": "**主韌帶接在子宮頸**，不是子宮體。",
+  "tags": []
+ },
+ {
+  "id": "re-25-3",
+  "source": "國考練習（系上整理）",
+  "num": 3,
+  "stem": "下列子宮內那一層組織在月經期會脫落？",
+  "options": [
+   "子宮肌膜（myometrium）",
+   "子宮內膜基層（stratum basale）",
+   "子宮內膜功能層（stratum functionale）",
+   "子宮外膜（perimetrium）"
+  ],
+  "answer": 2,
+  "explain": "**功能層**。基底層留著長新的。",
+  "tags": []
+ },
+ {
+  "id": "re-25-5",
+  "source": "國考練習（系上整理）",
+  "num": 5,
+  "stem": "下列四者中，何者之淋巴回流途徑與其他三者不同？",
+  "options": [
+   "陰囊（scrotum）",
+   "陰道前庭（vestibule of vagina）",
+   "卵巢（ovary）",
+   "大前庭腺（greater vestibular gland）"
+  ],
+  "answer": 2,
+  "explain": "**卵巢**的淋巴回到主動脈旁淋巴結，因為它是從那裡掉下來的。外陰的都到腹股溝。",
+  "tags": []
+ },
+ {
+  "id": "re-25-7",
+  "source": "國考練習（系上整理）",
+  "num": 7,
+  "stem": "在人類卵巢濾泡（follicle）成熟過程中，於何階段出現 cumulus oophorus？",
+  "options": [
+   "primary follicle",
+   "mature follicle",
+   "preantral follicle",
+   "early antral follicle"
+  ],
+  "answer": 1,
+  "explain": "**成熟濾泡**。",
+  "tags": []
+ },
+ {
+  "id": "re-25-8",
+  "source": "國考練習（系上整理）",
+  "num": 8,
+  "stem": "基底膜（basement membrane）變厚，形成波浪狀透明的玻璃膜（glassy membrane），是下列何種濾 泡的顯著特徵？",
+  "options": [
+   "原始濾泡（primordial follicle）",
+   "閉鎖濾泡（atretic follicle）",
+   "次級濾泡（secondary follicle）",
+   "成熟濾泡（mature follicle）"
+  ],
+  "answer": 1,
+  "explain": "**閉鎖濾泡**。99% 以上的濾泡都走這條路。",
+  "tags": []
+ },
+ {
+  "id": "re-23-10",
+  "source": "考古（108 年內分泌）",
+  "num": 10,
+  "stem": "The mucosal folds are most numerous and complex in the .",
+  "options": [
+   "fimbriae",
+   "infundibulum",
+   "ampulla",
+   "uterine part",
+   "isthmus"
+  ],
+  "answer": 2,
+  "explain": "**壺腹**。皺褶像迷宮，把卵留在這裡等精子。",
+  "tags": [],
+  "zh": "輸卵管哪裡的皺褶最多最複雜？"
+ },
+ {
+  "id": "h-rf1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "排卵的扳機是 LH surge。它是怎麼來的？",
+  "options": [
+   "黃體素的負回饋",
+   "雌激素高到一個程度並持續約兩天，負回饋翻成正回饋",
+   "FSH 直接刺激",
+   "hCG 刺激"
+  ],
+  "answer": 1,
+  "explain": "雌激素**低的時候壓、高而持久的時候推**。這是全身少見的正回饋。避孕藥給低而穩定的量，就永遠翻不過去。",
+  "tags": []
+ },
+ {
+  "id": "h-rf2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "多囊性卵巢症候群的病人不排卵，子宮內膜癌風險上升，為什麼？",
+  "options": [
+   "黃體素太多",
+   "只有雌激素，沒有黃體素來煞車",
+   "FSH 太高",
+   "子宮沒有受體"
+  ],
+  "answer": 1,
+  "explain": "沒排卵就沒有黃體，**沒有黃體素**。雌激素一直叫內膜長，沒人叫它成熟和剝落，長太久就容易癌化。",
+  "tags": []
+ },
+ {
+  "id": "h-rf3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "懷孕第 6 週黃體被切除會流產，第 12 週切除卻沒事。為什麼？",
+  "options": [
+   "第 12 週 hCG 消失",
+   "胎盤已經自己做黃體素",
+   "子宮不需要黃體素",
+   "胎兒自己做"
+  ],
+  "answer": 1,
+  "explain": "前 8–10 週靠黃體，之後**胎盤接手**，叫黃體胎盤轉換。所以早期孕吐和 hCG 的高峰也在這時候。",
+  "tags": []
+ },
+ {
+  "id": "h-rf4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "停經後的婦女，血中激素會是？",
+  "options": [
+   "FSH 高、雌激素低",
+   "FSH 低、雌激素低",
+   "FSH 低、雌激素高",
+   "全部正常"
+  ],
+  "answer": 0,
+  "explain": "卵泡用完了，沒有雌激素和 inhibin 去踩煞車，**FSH 大幅上升**。",
+  "tags": []
+ },
+ {
+  "id": "h-rf5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "孕婦羊水太少，嬰兒出生後尿道後瓣膜阻塞。羊水後期主要來自什麼？",
+  "options": [
+   "母親血漿",
+   "胎兒的尿",
+   "胎盤分泌",
+   "胎兒唾液"
+  ],
+  "answer": 1,
+  "explain": "**胎兒的尿**。尿出不來羊水就少，胸腔被壓住，肺長不開。羊水太多則常因為胎兒吞不下去（食道閉鎖）。",
+  "tags": []
+ }
+]

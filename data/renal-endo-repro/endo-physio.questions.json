@@ -1,0 +1,1185 @@
+[
+ {
+  "id": "re-14-1",
+  "source": "考古（內分泌生理）",
+  "num": 1,
+  "stem": "The hormone that is antagonistic to the secretory product of parafollicular cell is?",
+  "options": [
+   "Oxytocin",
+   "Thyroxine",
+   "Parathyroid hormone",
+   "Aldosterone",
+   "Thymosin"
+  ],
+  "answer": 2,
+  "explain": "**副甲狀腺素**。降鈣素把鈣存進骨頭，PTH 拿出來。",
+  "tags": [],
+  "zh": "和濾泡旁細胞的產物作用相反的是？"
+ },
+ {
+  "id": "re-14-3",
+  "source": "考古（內分泌生理）",
+  "num": 3,
+  "stem": "Secretion of the aldosterone is not influenced by the hormone?",
+  "options": [
+   "Blood pressure",
+   "Adrenocorticotropic",
+   "Blood sodium level",
+   "Angiotensin",
+   "Blood volume"
+  ],
+  "answer": 1,
+  "explain": "**ACTH**，影響很小。主要聽血管收縮素 II 和血鉀。所以垂體壞掉時，醛固酮還正常。",
+  "tags": [],
+  "zh": "醛固酮的分泌最不受哪個影響？"
+ },
+ {
+  "id": "re-14-4",
+  "source": "考古（內分泌生理）",
+  "num": 4,
+  "stem": "In the pancreas, the hormone that can stimulate cellular uptake of glucose is secreted by the?",
+  "options": [
+   "δ cell",
+   "F cell",
+   "β cell",
+   "α cell",
+   "EC cell"
+  ],
+  "answer": 2,
+  "explain": "**β 細胞**，胰島素。",
+  "tags": [],
+  "zh": "胰島哪種細胞的激素促進細胞吸收葡萄糖？"
+ },
+ {
+  "id": "re-14-7",
+  "source": "考古（內分泌生理）",
+  "num": 7,
+  "stem": "何者不是 Glucagon 的主要作用？ ① Increases of glycogen formation ② Increases of protein synthesis ③ Increases of fat deposition ④ Increases of gluconeogenesis",
+  "options": [
+   "1,2 only",
+   "3,4 only",
+   "1,2,3 only",
+   "2,3,4 only"
+  ],
+  "answer": 2,
+  "explain": "升糖素是**拆東西**的激素，不促進肝醣、蛋白質、脂肪合成。",
+  "tags": []
+ },
+ {
+  "id": "re-14-8",
+  "source": "考古（內分泌生理）",
+  "num": 8,
+  "stem": "下列何者對促進小腸鈣離子的吸收影響最小？",
+  "options": [
+   "Parathyroid hormone",
+   "Calcitonin",
+   "Vitamin D",
+   "Calbindin D-28K"
+  ],
+  "answer": 1,
+  "explain": "**降鈣素**。活性維生素 D 直接促進，PTH 透過維生素 D 間接促進。",
+  "tags": []
+ },
+ {
+  "id": "re-14-10",
+  "source": "考古（內分泌生理）",
+  "num": 10,
+  "stem": "下列哪一賀爾蒙的 Receptor 不會進到細胞核內產生生理作用？ ① T3 ②Estrogen ③FSH ④ TSH",
+  "options": [
+   "1,2 only",
+   "1,3 only",
+   "3,4 only",
+   "1,3,4 only"
+  ],
+  "answer": 2,
+  "explain": "**FSH 和 TSH** 是胜肽，受體在細胞膜。T3 和雌激素的受體在核裡。",
+  "tags": []
+ },
+ {
+  "id": "re-14-12",
+  "source": "考古（內分泌生理）",
+  "num": 12,
+  "stem": "下列何者是第一型糖尿病的特徵？ ① Metabolic acidosis ② Osmotic diuresis ③ Hypoventilation ④ Decreased blood fatty acid levels",
+  "options": [
+   "1,2 only",
+   "1,3 only",
+   "2,4 only",
+   "1,2,3,4"
+  ],
+  "answer": 0,
+  "explain": "**代謝性酸中毒和滲透性利尿**。呼吸是變深變快（Kussmaul），脂肪酸是上升。",
+  "tags": []
+ },
+ {
+  "id": "re-14-13",
+  "source": "考古（內分泌生理）",
+  "num": 13,
+  "stem": "下列何者會抑制副甲狀腺的分泌？ ① 血鈣濃度上升 ②Calcium sensor receptor 的活化 ③ 血中 Calcitonin 的濃度上升④ Vitamin D 缺乏",
+  "options": [
+   "1 only",
+   "1,2 only",
+   "3,4 only",
+   "1,2,3,4"
+  ],
+  "answer": 1,
+  "explain": "**血鈣上升、鈣感測受體活化**。維生素 D 缺乏反而會刺激它。",
+  "tags": []
+ },
+ {
+  "id": "re-14-14",
+  "source": "考古（內分泌生理）",
+  "num": 14,
+  "stem": "Insulin 缺乏時，哪些細胞對 Glucose 吸收不易受到影響？ ① Skeletal muscle cells ② Adipocytes ③ Intestinal epithelial cells ④ Neurons",
+  "options": [
+   "1 only",
+   "4 only",
+   "2, 4 only",
+   "3, 4 only"
+  ],
+  "answer": 3,
+  "explain": "**腸上皮（SGLT1）和神經（GLUT3）**。要靠胰島素的是 GLUT4：肌肉和脂肪。",
+  "tags": []
+ },
+ {
+  "id": "re-14-16",
+  "source": "考古（內分泌生理）",
+  "num": 16,
+  "stem": "下列何者是治療 Laron syndrome 的方法？ ①給予 GH ②給予 Insulin-like growth factor-1 ③ 給予 Thyroid hormone",
+  "options": [
+   "1 only",
+   "2 only",
+   "1, 2 only",
+   "1, 2,"
+  ],
+  "answer": 1,
+  "explain": "**給 IGF-1**。GH 受體壞了，打再多 GH 都沒用。",
+  "tags": []
+ },
+ {
+  "id": "re-14-18",
+  "source": "考古（內分泌生理）",
+  "num": 18,
+  "stem": "下列何者具有最強的生理活性？",
+  "options": [
+   "3,5,3’-Triiodotyrosine",
+   "2,5,5’-Triiodotyrosine",
+   "2,5,3’-Triiodotyrosine",
+   "3,5,5’-Triiodotyrosine"
+  ],
+  "answer": 0,
+  "explain": "**T3（3,5,3′）**。T4 是庫存，到組織才脫一個碘變 T3。",
+  "tags": []
+ },
+ {
+  "id": "re-14-23",
+  "source": "考古（內分泌生理）",
+  "num": 23,
+  "stem": "下列由下視丘所製造的物質，何者不是靠門脈循環（Portal system）將其送至其作用的細胞？",
+  "options": [
+   "GnRH",
+   "CRH",
+   "TRH",
+   "ADH"
+  ],
+  "answer": 3,
+  "explain": "**ADH** 走神經到後葉，不走門脈。",
+  "tags": []
+ },
+ {
+  "id": "re-14-24",
+  "source": "考古（內分泌生理）",
+  "num": 24,
+  "stem": "下列有關 Oxytocin 的敘述何者正確？",
+  "options": [
+   "主要在腦下垂體後葉（Posterior lobe of pituitary gland）製造",
+   "其 Receptor 主要存在子宮頸的肌肉細胞（Muscle cell of uterine cervix）",
+   "其分娩（Parturition）前有分泌增加的現象",
+   "可促進乳汁分泌"
+  ],
+  "answer": 2,
+  "explain": "**分娩前分泌增加**。子宮頸被撐開 → 更多 oxytocin → 縮得更用力，正回饋。",
+  "tags": []
+ },
+ {
+  "id": "re-14-26",
+  "source": "考古（內分泌生理）",
+  "num": 26,
+  "stem": "Vitamin D 增加血鈣（Calcium）的最主要機制是？",
+  "options": [
+   "促進小腸（Small intestines）對鈣離子的吸收",
+   "促進鈣離子在腎小管（Renal tubule）的再吸收",
+   "增加 bone deposition",
+   "抑制 bone deposition"
+  ],
+  "answer": 0,
+  "explain": "**促進小腸吸收鈣**，叫細胞做 calbindin。",
+  "tags": []
+ },
+ {
+  "id": "re-14-27",
+  "source": "考古（內分泌生理）",
+  "num": 27,
+  "stem": "下列有關副甲狀腺素（Parathyroid hormone）的作用之敘述，何者正確？",
+  "options": [
+   "可刺激 Osteoblast 的活性",
+   "可刺激 Osteoclast 的活性",
+   "可刺激 bone deposition",
+   "可抑制 bone resorption"
+  ],
+  "answer": 1,
+  "explain": "**刺激蝕骨細胞**，而且是透過造骨細胞放 RANKL 間接叫的。",
+  "tags": []
+ },
+ {
+  "id": "re-14-28",
+  "source": "考古（內分泌生理）",
+  "num": 28,
+  "stem": "下列有關荷爾蒙分泌不正常與所引發疾病之間的配對，何者正確？",
+  "options": [
+   "Insulin: Diabetes insipidus",
+   "Growth hormone: Laron syndrome",
+   "Thyroid hormone: Cretinism",
+   "Parathyroid hormone: Rickets"
+  ],
+  "answer": 2,
+  "explain": "**甲狀腺素 — 呆小症**。胎兒和嬰兒缺它，腦和骨頭都長不好。",
+  "tags": []
+ },
+ {
+  "id": "re-14-30",
+  "source": "考古（內分泌生理）",
+  "num": 30,
+  "stem": "有關 Water channel 的敘述，下列何者錯誤？",
+  "options": [
+   "主要作用是讓水分由腎小管（Renal tubule）進入體間液（Interstitial fluid）",
+   "腎小管上的分布主要存在遠曲小管與集尿管",
+   "在腎小管的 Apical membrane 上主要為 AQP4",
+   "其合成受 Vasopressin 的調控"
+  ],
+  "answer": 2,
+  "explain": "頂側是 **AQP2**。基底側才是 AQP3、AQP4。",
+  "tags": []
+ },
+ {
+  "id": "re-14-32",
+  "source": "考古（內分泌生理）",
+  "num": 32,
+  "stem": "下列何者會抑制副甲狀腺（Parathyroid gland）的分泌？",
+  "options": [
+   "血鈣濃度上升",
+   "抑制 Calcium sensor receptor 的活化",
+   "Vitamin D 缺乏",
+   "血中 Calcitonin 濃度下降"
+  ],
+  "answer": 0,
+  "explain": "**血鈣上升**。",
+  "tags": []
+ },
+ {
+  "id": "re-14-34",
+  "source": "考古（內分泌生理）",
+  "num": 34,
+  "stem": "下列何者與食物中碘缺乏 Iodine deficiency 最無關？",
+  "options": [
+   "Graves’ disease",
+   "Hypothyroidism",
+   "Goiter",
+   "TSH 分泌增加"
+  ],
+  "answer": 0,
+  "explain": "**Graves 病**是自體抗體，和缺碘無關。",
+  "tags": []
+ },
+ {
+  "id": "re-14-35",
+  "source": "考古（內分泌生理）",
+  "num": 35,
+  "stem": "對於生長激素（Growth hormone）分泌的影響，下列何者與其他三者的作用最不相同？",
+  "options": [
+   "Sex hormones",
+   "Somatostatin",
+   "Stage Ⅲ and Ⅳ sleep",
+   "Exercise"
+  ],
+  "answer": 1,
+  "explain": "**Somatostatin 抑制 GH**，其他三個都促進。",
+  "tags": []
+ },
+ {
+  "id": "re-14-37",
+  "source": "考古（內分泌生理）",
+  "num": 37,
+  "stem": "下列有關 Graves’ disease 的敘述，何者正確？",
+  "options": [
+   "Thyroid-stimulating hormone immunoglobulin 分泌增加所造成",
+   "會造成 Thyroxine-binding protein 分泌增加",
+   "TSH receptor 產生基因突變所造成",
+   "血中 T4 濃度減少為其主要特徵"
+  ],
+  "answer": 0,
+  "explain": "**TSH 受體抗體（TSI）增加**。它假裝成 TSH，而且不聽負回饋。",
+  "tags": []
+ },
+ {
+  "id": "re-14-38",
+  "source": "考古（內分泌生理）",
+  "num": 38,
+  "stem": "下列何者具有最強的生理活性？",
+  "options": [
+   "2,24-dihydroxycholecaliferol",
+   "2,25-dihydroxycholecaliferol",
+   "1,24-dihydroxycholecaliferol",
+   "1,25-dihydroxycholecaliferol"
+  ],
+  "answer": 3,
+  "explain": "**1,25-(OH)₂-D3**。肝做 25，腎做 1。",
+  "tags": []
+ },
+ {
+  "id": "re-14-40",
+  "source": "考古（內分泌生理）",
+  "num": 40,
+  "stem": "Regarding each respective hormone’s mechanism of action, which pair is correct?",
+  "options": [
+   "ACTH / Phospholipase C",
+   "Estrogen / Tyrosine Kinase",
+   "LH / Adenylyl Cyclase",
+   "TRH / Guanylate Cyclase"
+  ],
+  "answer": 2,
+  "explain": "**LH — adenylyl cyclase**。FSH、LH、TSH、ACTH、PTH、升糖素都用 cAMP。TRH、GnRH、oxytocin 用 Gq。",
+  "tags": [],
+  "zh": "哪個配對正確？"
+ },
+ {
+  "id": "re-18-9",
+  "source": "考古（生殖生理）",
+  "num": 9,
+  "stem": "有關生殖內分泌的調控順序,下列何者正確?",
+  "options": [
+   "Leptin, Kisspeptin, GnRH, LH",
+   "Leptin, GnRH, Kisspeptin, LH",
+   "Kisspeptin, Leptin, GnRH, LH",
+   "GnRH, Leptin, Kisspeptin, LH"
+  ],
+  "answer": 0,
+  "explain": "**Leptin → kisspeptin → GnRH → LH**。脂肪夠了，身體才准你生小孩。所以太瘦會停經。",
+  "tags": [],
+  "rep": [
+   "生殖生理"
+  ]
+ },
+ {
+  "id": "re-18-11",
+  "source": "考古（生殖生理）",
+  "num": 11,
+  "stem": "下列有關受體的表現位置之敘述,何者錯誤?",
+  "options": [
+   "Oxytocin receptor 在乳腺肌上皮細胞(Myoepithelial cell of mammary gland)有表現",
+   "ADH V2 receptor 在主動脈之平滑肌細胞(Smooth muscle cell of aorta)有表現",
+   "Prolactin receptor 在乳腺上皮細胞(Epithelial cell of mammary gland)有表現",
+   "Calcium receptor 在副甲狀腺細胞(Chief cell of parathyroid gland)有表現"
+  ],
+  "answer": 1,
+  "explain": "**V2 在腎小管**。血管平滑肌是 V1。",
+  "tags": []
+ },
+ {
+  "id": "re-18-14",
+  "source": "考古（生殖生理）",
+  "num": 14,
+  "stem": "下列有關 Prolactin 的敘述,何者正確?",
+  "options": [
+   "懷孕後期(Late pregnancy)Prolactin 分泌增加是由 Progesterone 刺激所造成",
+   "授乳期間(during lactation)Prolactin 分泌增加主要是由 Estrogen 所調控",
+   "阻斷(Block)下視丘對腦下垂體的調控時,血液中的 Prolactin 濃度會減少",
+   "授乳期間不易受孕的主要原因是血中的 Prolactin 濃度增加所造成"
+  ],
+  "answer": 3,
+  "explain": "**授乳時泌乳素高，壓住 GnRH**，所以不易受孕。它平常被 dopamine 壓著，斷了柄反而上升。",
+  "tags": []
+ },
+ {
+  "id": "re-18-44",
+  "source": "考古（生殖生理）",
+  "num": 44,
+  "stem": "下列哪一證據最能顯示催產激素(Oxytocin)在懷孕過程中具有與分娩相關的生理意義?",
+  "options": [
+   "注射 Oxytocin 可加速分娩",
+   "抑制 Oxytocin 的作用可減緩分娩",
+   "分娩前血中 Oxytocin 的濃度增加",
+   "分娩後血中 Oxytocin 的濃度降低"
+  ],
+  "answer": 0,
+  "explain": "**打 oxytocin 可以加速分娩**，是直接證據。",
+  "tags": []
+ },
+ {
+  "id": "re-19-2",
+  "source": "考古（104 年）",
+  "num": 2,
+  "stem": "下列何者在靜脈血液中最不易測得？",
+  "options": [
+   "GH",
+   "TSH",
+   "GnRH",
+   "Prolactin"
+  ],
+  "answer": 2,
+  "explain": "**GnRH** 只在門脈裡濃，到全身就稀釋光了。",
+  "tags": []
+ },
+ {
+  "id": "re-19-4",
+  "source": "考古（104 年）",
+  "num": 4,
+  "stem": "有「Starvation hormone」之稱的是下列何者？",
+  "options": [
+   "Insulin",
+   "Thyroid hormone",
+   "Growth hormone",
+   "Glucagon"
+  ],
+  "answer": 3,
+  "explain": "**升糖素**。",
+  "tags": []
+ },
+ {
+  "id": "re-19-7",
+  "source": "考古（104 年）",
+  "num": 7,
+  "stem": "有關胰島素（insulin）的敘述下列何者錯誤？",
+  "options": [
+   "其分泌主要是受血糖濃度來調控",
+   "其調控血糖濃度主要是當作糖分子的攜帶體（carrier）使血糖進入細胞內",
+   "在 Type I 糖尿病病患的治療以補充胰島素為主",
+   "胰島素缺乏會造成代謝性酸中毒"
+  ],
+  "answer": 1,
+  "explain": "胰島素**不是搬運葡萄糖的車子**，它是叫細胞把 GLUT4 裝上膜的訊號。",
+  "tags": []
+ },
+ {
+  "id": "re-19-8",
+  "source": "考古（104 年）",
+  "num": 8,
+  "stem": "Glucose 進入下列哪一種細胞受 insulin 的影響最大？",
+  "options": [
+   "神經細胞",
+   "腎小管進側彎管的上皮細胞",
+   "小腸上皮細胞",
+   "心肌細胞"
+  ],
+  "answer": 3,
+  "explain": "**心肌**，用 GLUT4。",
+  "tags": []
+ },
+ {
+  "id": "re-19-9",
+  "source": "考古（104 年）",
+  "num": 9,
+  "stem": "下列何者不是 insulin 的主要作用？",
+  "options": [
+   "增加 protein synthesis",
+   "增加 glycogenolysis",
+   "增加 fat deposition",
+   "增加 glucose uptake into cells"
+  ],
+  "answer": 1,
+  "explain": "**肝醣分解**是升糖素做的。",
+  "tags": []
+ },
+ {
+  "id": "re-19-11",
+  "source": "考古（104 年）",
+  "num": 11,
+  "stem": "下列何者與造成更年期婦女骨質疏鬆（Osteoporosis）最有關？（interleukin = IL）",
+  "options": [
+   "增加 IL-1 分泌",
+   "增加 IL-2 分泌",
+   "增加 IL-8 分泌",
+   "增加 IL-10 分泌"
+  ],
+  "answer": 0,
+  "explain": "**IL-1 增加**。雌激素平常壓住 IL-1 和 RANKL，沒了它，蝕骨細胞就失控。",
+  "tags": []
+ },
+ {
+  "id": "re-19-13",
+  "source": "考古（104 年）",
+  "num": 13,
+  "stem": "婦女授乳期間，下列何者的分泌不會明顯下降？",
+  "options": [
+   "GnRH",
+   "Oxytocin",
+   "LH",
+   "Dopamine"
+  ],
+  "answer": 1,
+  "explain": "**Oxytocin** 被吸吮刺激上升，負責排乳。GnRH、LH 和 dopamine 都下降。",
+  "tags": []
+ },
+ {
+  "id": "re-19-14",
+  "source": "考古（104 年）",
+  "num": 14,
+  "stem": "Pendred syndrome 的病人，下列何種荷爾蒙的分泌會有明顯的不足？",
+  "options": [
+   "Thyroid hormone",
+   "Glucagon",
+   "Insulin",
+   "Growth hormone"
+  ],
+  "answer": 0,
+  "explain": "**甲狀腺素**。Pendrin 把碘送進膠體，內耳也用它，所以還會耳聾。",
+  "tags": []
+ },
+ {
+  "id": "re-19-15",
+  "source": "考古（104 年）",
+  "num": 15,
+  "stem": "下列何種荷爾蒙要依賴輸送體（transporter）將其帶入細胞內而產生作用？",
+  "options": [
+   "Insulin",
+   "Estrogen",
+   "Thyroid hormone",
+   "Glucocorticoid"
+  ],
+  "answer": 2,
+  "explain": "**甲狀腺素**。它雖然怕水，還是要 MCT8 等運輸蛋白帶進去。",
+  "tags": []
+ },
+ {
+  "id": "re-19-16",
+  "source": "考古（104 年）",
+  "num": 16,
+  "stem": "下列關於生長激素（Growth hormone）的敘述，何者錯誤？",
+  "options": [
+   "可以增加蛋白質的合成",
+   "夜間比白天分泌旺盛",
+   "可以刺激肝臟分泌 somatostatin",
+   "Sex hormone 可促進其分泌"
+  ],
+  "answer": 2,
+  "explain": "GH 刺激肝做的是 **IGF-1（somatomedin C）**，不是 somatostatin。",
+  "tags": []
+ },
+ {
+  "id": "re-19-18",
+  "source": "考古（104 年）",
+  "num": 18,
+  "stem": "懷孕後期，能抑制排乳的主要荷爾蒙為下列何者？",
+  "options": [
+   "Estrogen",
+   "Progesterone",
+   "Oxytocin",
+   "Prolactin"
+  ],
+  "answer": 1,
+  "explain": "**黃體素**（和雌激素）。胎盤一出來，兩個都掉，才開始泌乳。",
+  "tags": []
+ },
+ {
+  "id": "re-20-28",
+  "source": "考古（105 年）",
+  "num": 28,
+  "stem": "下列有關於 prolactin 的敘述，何者錯誤？",
+  "options": [
+   "Dopamine 可抑制其分泌",
+   "Estrogen 可促進其分泌",
+   "可抑制生殖系統的功能",
+   "可促進排乳"
+  ],
+  "answer": 3,
+  "explain": "**排乳是 oxytocin**。Prolactin 只負責製造。",
+  "tags": []
+ },
+ {
+  "id": "re-20-31",
+  "source": "考古（105 年）",
+  "num": 31,
+  "stem": "下列有關 oxytocin 的敘述，何者錯誤？",
+  "options": [
+   "是在腦下垂體後葉（posterior pituitary gland）製造",
+   "其受器（receptor）可發現於乳腺肌上皮細胞（myoepithelial cells）",
+   "可促進乳汁的排放（milk ejection）",
+   "在分娩（labor）前有分泌增加的現象"
+  ],
+  "answer": 0,
+  "explain": "Oxytocin 在**下視丘製造**，後葉只是倉庫。",
+  "tags": []
+ },
+ {
+  "id": "re-20-32",
+  "source": "考古（105 年）",
+  "num": 32,
+  "stem": "懷孕後期，造成母體血液中 prolactin 濃度增高的主要原因是？",
+  "options": [
+   "Oxytocin 分泌增加",
+   "Relaxin 分泌增加",
+   "Estrogen 分泌增加",
+   "Progesterone 分泌減少"
+  ],
+  "answer": 2,
+  "explain": "**雌激素增加**，讓泌乳細胞長大變多。",
+  "tags": [],
+  "rep": [
+   "107 年內分泌"
+  ]
+ },
+ {
+  "id": "re-20-35",
+  "source": "考古（105 年）",
+  "num": 35,
+  "stem": "有關抗利尿激素（ADH）的敘述下列何者正確？",
+  "options": [
+   "主要作用於腎小管之近側彎管（proximal tubules）",
+   "腎型尿崩症（nephrogenic diabetes insipidus）的病患血中 ADH 的濃度往往較正常人低",
+   "其抗利尿作用機轉為促進腎小管的鈉離子再吸收而引起水分的再吸收",
+   "具增加血壓的作用"
+  ],
+  "answer": 3,
+  "explain": "ADH 會**升血壓**（V1）。",
+  "tags": []
+ },
+ {
+  "id": "re-20-37",
+  "source": "考古（105 年）",
+  "num": 37,
+  "stem": "下列敘述何者錯誤？",
+  "options": [
+   "Aromatase 可將 testosterone 轉換成 estradiol",
+   "5α-reductase 可將 testosterone 轉換成 dihydrotestosterone",
+   "LH 可刺激 Theca cells 分泌 estrogen",
+   "LH 可刺激 Leydig cells 分泌 androgen"
+  ],
+  "answer": 2,
+  "explain": "**LH 叫鞘細胞做雄性素**，不是雌激素。",
+  "tags": []
+ },
+ {
+  "id": "re-20-38",
+  "source": "考古（105 年）",
+  "num": 38,
+  "stem": "下列何者不是 progesterone 的作用？",
+  "options": [
+   "Thermogenic action",
+   "Increase of milk ejection",
+   "Stimulation of the development of breast lobules and alveoli",
+   "Progestational changes in the endometrium"
+  ],
+  "answer": 1,
+  "explain": "黃體素**不促進排乳**。",
+  "tags": []
+ },
+ {
+  "id": "re-20-39",
+  "source": "考古（105 年）",
+  "num": 39,
+  "stem": "下列關於甲狀腺激素（Thyroid hormone）的敘述，何者錯誤？",
+  "options": [
+   "活性最強的是 3,5,3-Triioxydotyrosine",
+   "分泌最多的是 thyroxine",
+   "其受器（receptor）主要存在於細胞核",
+   "青春期時分泌不足會造成 Cretinism"
+  ],
+  "answer": 3,
+  "explain": "呆小症是**胎兒和嬰兒期**缺乏。青春期之後缺叫黏液水腫或只是低下。",
+  "tags": []
+ },
+ {
+  "id": "re-20-42",
+  "source": "考古（105 年）",
+  "num": 42,
+  "stem": "有關生長激素（Growth hormone）的敘述，下列何者錯誤？",
+  "options": [
+   "可刺激肝臟分泌 insulin-like growth factor-1",
+   "投予生長激素可以改善 Laron syndrome 的症狀",
+   "在夜間分泌較日間旺盛",
+   "可增加蛋白質的合成"
+  ],
+  "answer": 1,
+  "explain": "**Laron 症候群是 GH 受體壞掉**，要給 IGF-1。",
+  "tags": []
+ },
+ {
+  "id": "re-20-46",
+  "source": "考古（105 年）",
+  "num": 46,
+  "stem": "下列關於 Calcitonin 的敘述，何者正確？",
+  "options": [
+   "由副甲狀腺所分泌",
+   "其分泌主要受血鈣濃度來調控",
+   "具升高血鈣的作用",
+   "可增加 osteoclast 的生成"
+  ],
+  "answer": 1,
+  "explain": "**看血鈣**。血鈣高就分泌。",
+  "tags": []
+ },
+ {
+  "id": "re-20-48",
+  "source": "考古（105 年）",
+  "num": 48,
+  "stem": "下列何種現象與糖尿病患者的病症最有關？",
+  "options": [
+   "呼吸性酸中毒",
+   "降低糖質新生（gluconeogenesis）",
+   "降低血中脂肪酸濃度",
+   "體重下降"
+  ],
+  "answer": 3,
+  "explain": "**體重下降**。糖用不了，只好燒脂肪和肌肉。",
+  "tags": []
+ },
+ {
+  "id": "re-20-50",
+  "source": "考古（105 年）",
+  "num": 50,
+  "stem": "ADH 的 V2 receptor 是利用下列何物當作 second messenger？",
+  "options": [
+   "cAMP",
+   "cGMP",
+   "IP3",
+   "Ca2+"
+  ],
+  "answer": 0,
+  "explain": "**cAMP**。V1 是 IP3 和 Ca²⁺。",
+  "tags": []
+ },
+ {
+  "id": "re-21-1",
+  "source": "考古（106 年內分泌）",
+  "num": 1,
+  "stem": "下列有關 oxytocin 的敘述哪些正確？ (1)主要分佈在腦下垂體後葉 (2)其 receptor 主要存在子宮頸的平滑肌細胞 (3)在分娩前有分泌增加的現象 (4)可以促進乳汁的分泌",
+  "options": [
+   "13",
+   "24",
+   "34",
+   "123"
+  ],
+  "answer": 0,
+  "explain": "**在後葉、分娩前增加**。受體在子宮平滑肌，它管排乳不管泌乳。",
+  "tags": []
+ },
+ {
+  "id": "re-21-2",
+  "source": "考古（106 年內分泌）",
+  "num": 2,
+  "stem": "有關於副甲狀腺激素（parathyroid hormone）之敘述，下列哪些正確？ (1)可刺激 osteoclast 的活性 (2)可以活化 1α-hydroxylase (3)可以促進 bone deposition (4)活化 calcium sensor receptor 可促進分泌",
+  "options": [
+   "12",
+   "23",
+   "34",
+   "134"
+  ],
+  "answer": 0,
+  "explain": "**刺激蝕骨細胞、活化 1α-hydroxylase**。它把骨頭拆掉，不是沉積。",
+  "tags": []
+ },
+ {
+  "id": "re-21-5",
+  "source": "考古（106 年內分泌）",
+  "num": 5,
+  "stem": "下列哪些是第一型糖尿病的特徵？ (1)Metabolic acidosis (2) Decreased blood fatty acid levels (3) Hypoventilation (4) Osmotic diuresis",
+  "options": [
+   "12",
+   "14",
+   "24",
+   "134"
+  ],
+  "answer": 1,
+  "explain": "**代謝性酸中毒、滲透性利尿**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-1",
+  "source": "考古（107 年內分泌）",
+  "num": 1,
+  "stem": "下列有關受器（receptor）的存在位置之敘述，何者錯誤？",
+  "options": [
+   "Oxytocin receptor 存在子宮體平滑肌細胞（Uterine smooth muscle cells）",
+   "ADH V2 receptor 存在主動脈（Aorta）之平滑肌肉細胞（smooth muscle cells）",
+   "Calcium receptor 存在副甲狀腺（Parathyroid gland）的主細胞（Chief cells）",
+   "Prolactin receptor 存在肺泡上皮細胞（Alveolar epithelial cells）"
+  ],
+  "answer": 1,
+  "explain": "**V2 不在主動脈**，在集尿管。",
+  "tags": []
+ },
+ {
+  "id": "re-22-6",
+  "source": "考古（107 年內分泌）",
+  "num": 6,
+  "stem": "下列有關 Oxytocin 的敘述，何者是正確的？",
+  "options": [
+   "是在腦下垂體後葉（Posterior pituitary gland）製造",
+   "其受器（Receptor）可發現於乳腺肺泡上皮細胞（Alveolar epithelial cells）",
+   "可促進乳汁的分泌（Milk secretion）",
+   "其分泌在腦下垂體後葉最多"
+  ],
+  "answer": 3,
+  "explain": "Oxytocin **從後葉釋放**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-11",
+  "source": "考古（107 年內分泌）",
+  "num": 11,
+  "stem": "下列敘述何者正確？",
+  "options": [
+   "Aromatase 可將 Estradiol 轉換成 Androgen",
+   "5α-reductase 可將 Testosterone 轉換成 Dihydrotestosterone",
+   "LH 可刺激 Theca cells 分泌 Estrogen",
+   "FSH 可刺激 Leydig cells 分泌 Androgen"
+  ],
+  "answer": 1,
+  "explain": "**5α-reductase 做 DHT**。Aromatase 是把雄性素變雌激素，不是反過來。",
+  "tags": []
+ },
+ {
+  "id": "re-22-14",
+  "source": "考古（107 年內分泌）",
+  "num": 14,
+  "stem": "Hypothyroidism 不可能發生在下列哪種疾病？",
+  "options": [
+   "Cretinism",
+   "Goiter",
+   "Hashimoto’s thyroiditis",
+   "Grave’s disease"
+  ],
+  "answer": 3,
+  "explain": "**Graves 病是亢進**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-16",
+  "source": "考古（107 年內分泌）",
+  "num": 16,
+  "stem": "有關生長激素（Growth hormone）的敘述，下列何者正確？",
+  "options": [
+   "可刺激肝臟分泌 Somatostatin",
+   "投予生長激素可以改善 Laron syndrome 的症狀",
+   "在夜間分泌較日間旺盛",
+   "有降低血糖的作用"
+  ],
+  "answer": 2,
+  "explain": "**夜間分泌比較多**，在深睡期。它會升高血糖。",
+  "tags": []
+ },
+ {
+  "id": "re-22-18",
+  "source": "考古（107 年內分泌）",
+  "num": 18,
+  "stem": "有關胰島素（Insulin）的敘述，下列何者正確？",
+  "options": [
+   "Type II 糖尿病病患主要是其胰島素（Insulin）分泌不足",
+   "其調控血糖濃度主要是當作糖分子的攜帶體（Carrier）使血糖進入細胞",
+   "缺乏 Insulin 會造成呼吸性酸中毒（Respiratory acidosis）",
+   "可促進 Glucose transporter 從細胞質轉移至細胞膜（Membrane translocation）"
+  ],
+  "answer": 3,
+  "explain": "**把 GLUT4 搬到細胞膜**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-21",
+  "source": "考古（107 年內分泌）",
+  "num": 21,
+  "stem": "下列關於 Calcitonin 的敘述，何者錯誤？",
+  "options": [
+   "由甲狀腺所分泌",
+   "其分泌主要受血鈣濃度來調控",
+   "具降血鈣的作用",
+   "可增加 Osteoclasts 的生成"
+  ],
+  "answer": 3,
+  "explain": "降鈣素**抑制蝕骨細胞**。",
+  "tags": []
+ },
+ {
+  "id": "re-22-22",
+  "source": "考古（107 年內分泌）",
+  "num": 22,
+  "stem": "胰島素（Insulin）缺乏時，下列哪一種細胞對葡萄糖（Glucose）的吸收受影響最大？",
+  "options": [
+   "神經細胞（Neurons）",
+   "骨骼肌細胞（Skeletal muscle cells）",
+   "小腸上皮細胞（Intestinal epithelial cells）",
+   "胰臟 β 細胞（Pancreatic β cells）"
+  ],
+  "answer": 1,
+  "explain": "**骨骼肌**，全身最大的葡萄糖用戶。",
+  "tags": []
+ },
+ {
+  "id": "re-22-23",
+  "source": "考古（107 年內分泌）",
+  "num": 23,
+  "stem": "下列何種現象與糖尿病的症狀最無關？",
+  "options": [
+   "呼吸加速",
+   "增加血鉀濃度（Hyperkalemia）",
+   "降低血中脂肪酸濃度",
+   "體重下降"
+  ],
+  "answer": 2,
+  "explain": "糖尿病的脂肪酸是**上升**，沒有胰島素就擋不住脂肪分解。",
+  "tags": []
+ },
+ {
+  "id": "re-22-24",
+  "source": "考古（107 年內分泌）",
+  "num": 24,
+  "stem": "ADH 的 V1 receptor 是利用下列何物當作 second messenger？",
+  "options": [
+   "cAMP",
+   "cGMP",
+   "IP3",
+   "IP3 / Ca2+"
+  ],
+  "answer": 3,
+  "explain": "**IP3／Ca²⁺**（Gq）。",
+  "tags": []
+ },
+ {
+  "id": "re-22-25",
+  "source": "考古（107 年內分泌）",
+  "num": 25,
+  "stem": "Cortisol 是由哪裡分泌？",
+  "options": [
+   "Zona fasciculata and zona reticularis",
+   "Zona fasciculata and zona glomerulosa",
+   "Chromaffin cells",
+   "Chief cells"
+  ],
+  "answer": 0,
+  "explain": "**束狀帶和網狀帶**，主力是束狀帶。",
+  "tags": []
+ },
+ {
+  "id": "re-23-14",
+  "source": "考古（108 年內分泌）",
+  "num": 14,
+  "stem": "胰島素（Insulin）缺乏時，下列哪些細胞對葡萄糖（Glucose）的吸收不受影響？",
+  "options": [
+   "骨骼肌細胞（Skeletal muscle cells）及脂肪細胞（Adipocytes）",
+   "神經細胞（Neurons）及小腸上皮細胞（Epithelial cells of small intestine）",
+   "心肌細胞（Cardiomyocytes）及神經細胞（Neurons）",
+   "小腸上皮細胞（Epithelial cells of small intestine）及骨骼肌細胞（Skeletal muscle cells）"
+  ],
+  "answer": 1,
+  "explain": "**神經（GLUT3）和小腸上皮（SGLT1）**。",
+  "tags": []
+ },
+ {
+  "id": "re-23-16",
+  "source": "考古（108 年內分泌）",
+  "num": 16,
+  "stem": "下列何者在血液中的濃度最低？",
+  "options": [
+   "Estrogen",
+   "GnRH",
+   "Prolactin",
+   "LH"
+  ],
+  "answer": 1,
+  "explain": "**GnRH**。",
+  "tags": []
+ },
+ {
+  "id": "re-23-18",
+  "source": "考古（108 年內分泌）",
+  "num": 18,
+  "stem": "授乳期間 hormones 的濃度變化，下列何者正確？",
+  "options": [
+   "↑ Prolactin，↑ LH",
+   "↑ Estrogen，↑ LH",
+   "↑ Prolactin，↓ GnRH",
+   "↓ GnRH，↑ Estrogen"
+  ],
+  "answer": 2,
+  "explain": "**泌乳素上升、GnRH 下降**。",
+  "tags": []
+ },
+ {
+  "id": "re-23-19",
+  "source": "考古（108 年內分泌）",
+  "num": 19,
+  "stem": "懷孕後期，有關母體血液中 hormones 的濃度變化，下列何者正確？",
+  "options": [
+   "↑ Estrogen，↓ Progesterone，↑ Prolactin",
+   "↓ Estrogen，↓ Progesterone，↑ Prolactin",
+   "↑ Estrogen，↑ Progesterone，↓ Prolactin",
+   "↑ Estrogen，↑ Progesterone，↑ Prolactin"
+  ],
+  "answer": 3,
+  "explain": "**三個都上升**。",
+  "tags": []
+ },
+ {
+  "id": "re-23-20",
+  "source": "考古（108 年內分泌）",
+  "num": 20,
+  "stem": "下列何者對於小腸上皮細胞的鈣離子（calcium）吸收有直接或間接的促進作用？",
+  "options": [
+   "Calbindin D-28K 及 1,25dihydroxycholecalciferol",
+   "Calcitonin 及 calbindin D-28K",
+   "1,25-dihydroxycholecalciferol 及 thyroid hormone",
+   "Parathyroid hormone 及 calcitonin"
+  ],
+  "answer": 0,
+  "explain": "**Calbindin 和活性維生素 D**。",
+  "tags": []
+ },
+ {
+  "id": "re-24-6",
+  "source": "考古（108 年內分泌二）",
+  "num": 6,
+  "stem": "有關 Glucagon 的敘述，下列何者錯誤？",
+  "options": [
+   "有 Hormone of starvation 之稱",
+   "可促進肝醣分解（Glycogenolysis）",
+   "其分泌主要受血鈣濃度來調控",
+   "其主要作用的位置為肝臟細胞"
+  ],
+  "answer": 2,
+  "explain": "升糖素看的是**血糖**，不是血鈣。",
+  "tags": []
+ },
+ {
+  "id": "re-24-7",
+  "source": "考古（108 年內分泌二）",
+  "num": 7,
+  "stem": "下列何種是糖尿病（Diabetes mellitus）的病症？",
+  "options": [
+   "↑ Protein degradation in muscle ↑ Hepatic glucose output ↑ Ventilation",
+   "↓ Protein degradation in muscle ↓ Hepatic glucose output ↑ Ventilation",
+   "↑ Protein degradation in muscle ↓ Hepatic glucose output ↑ Ventilation",
+   "↑ Protein degradation in muscle ↑ Hepatic glucose output ↓ Ventilation"
+  ],
+  "answer": 0,
+  "explain": "**肌肉分解增加、肝放糖增加**。沒有胰島素時，身體以為自己在挨餓。",
+  "tags": []
+ },
+ {
+  "id": "h-ep1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人皮膚變黑、低血壓、低血鈉、高血鉀。原因是？",
+  "options": [
+   "垂體長瘤分泌 ACTH",
+   "腎上腺皮質壞掉（Addison）",
+   "長期吃類固醇",
+   "嗜鉻細胞瘤"
+  ],
+  "answer": 1,
+  "explain": "**原發性腎上腺不全**：沒有皮質醇，ACTH 狂飆，POMC 切出很多 MSH，皮膚變黑。醛固酮也沒了，所以鈉低鉀高。如果是垂體壞掉，ACTH 低，**不會變黑，血鉀也正常**。",
+  "tags": []
+ },
+ {
+  "id": "h-ep2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "大量吃類固醇的病人突然停藥會有危險，為什麼？",
+  "options": [
+   "藥物殘留中毒",
+   "長期被負回饋壓住，自己的腎上腺已經萎縮",
+   "血糖太高",
+   "甲狀腺亢進"
+  ],
+  "answer": 1,
+  "explain": "外來的類固醇壓住 CRH 和 ACTH，**束狀帶萎縮**。一停藥沒人做皮質醇，會休克，所以要慢慢減。",
+  "tags": []
+ },
+ {
+  "id": "h-ep3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "TSH 很低、T4 很高，診斷方向是？",
+  "options": [
+   "垂體 TSH 瘤",
+   "甲狀腺自己亢進（例如 Graves）",
+   "下視丘病變",
+   "缺碘"
+  ],
+  "answer": 1,
+  "explain": "T4 高把 TSH 壓下去，表示**問題在甲狀腺**。如果是垂體瘤，TSH 和 T4 會**同時高**。看激素永遠要上下游一起看。",
+  "tags": []
+ },
+ {
+  "id": "h-ep4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "慢性腎病的病人為什麼會骨頭變差、PTH 上升？",
+  "options": [
+   "腎臟漏鈣",
+   "腎做不出活性維生素 D，磷又排不掉，血鈣下降逼出 PTH",
+   "副甲狀腺長癌",
+   "吃太多鈣"
+  ],
+  "answer": 1,
+  "explain": "**次發性副甲狀腺亢進**：缺 1α-hydroxylase、磷滯留，兩件事都讓血鈣掉。PTH 只好一直拆骨頭。",
+  "tags": []
+ },
+ {
+  "id": "h-ep5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "副甲狀腺素讓血鈣上升，血磷卻下降，為什麼？",
+  "options": [
+   "骨頭只放鈣不放磷",
+   "PTH 叫腎臟把磷丟掉",
+   "小腸不吸收磷",
+   "磷進了細胞"
+  ],
+  "answer": 1,
+  "explain": "拆骨頭會同時放出鈣和磷。如果磷也留著，會和鈣結合沉澱，白忙一場。所以 PTH **叫近曲小管排磷**。維生素 D 則兩個都收。",
+  "tags": []
+ },
+ {
+  "id": "h-ep6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "C-peptide 很低但胰島素很高，病人低血糖昏倒。最可能是？",
+  "options": [
+   "胰島素瘤",
+   "自己或別人打了胰島素",
+   "吃了磺醯尿素類藥",
+   "升糖素瘤"
+  ],
+  "answer": 1,
+  "explain": "自己做的胰島素會**附帶一份 C-peptide**。只有胰島素高，代表是從外面打進去的。胰島素瘤和磺醯尿素則兩個都高。",
+  "tags": []
+ },
+ {
+  "id": "h-ep7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "糖尿病酮酸中毒的病人血鉀正常甚至偏高，治療時卻要補鉀，為什麼？",
+  "options": [
+   "胰島素會破壞鉀",
+   "全身的鉀早就從尿流失，胰島素一打又把鉀趕進細胞",
+   "鉀會降血糖",
+   "腎臟無法排鉀"
+  ],
+  "answer": 1,
+  "explain": "酸中毒和缺胰島素把鉀**趕出細胞**，血中看起來夠，其實總量已經空了。胰島素一打，鉀衝回細胞，心臟就危險。",
+  "tags": []
+ },
+ {
+  "id": "h-ep8",
+  "source": "本站練習",
+  "num": 8,
+  "stem": "垂體柄被切斷後，血中哪個激素反而上升？",
+  "options": [
+   "GH",
+   "ACTH",
+   "Prolactin",
+   "TSH"
+  ],
+  "answer": 2,
+  "explain": "**泌乳素平常被 dopamine 壓著**。煞車線斷了，它就上升，其他全都少了指令而下降。",
+  "tags": []
+ }
+]

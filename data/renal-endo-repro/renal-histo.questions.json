@@ -1,0 +1,588 @@
+[
+ {
+  "id": "re-5-11",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 11,
+  "stem": "Which of the following are positioned same as pericytes and are believed to be clean the glomerular basement membrane?",
+  "options": [
+   "Mesangial cells",
+   "Podocytes",
+   "JG cells",
+   "Endothelial cells",
+   "Visceral afferent"
+  ],
+  "answer": 0,
+  "explain": "**環間膜細胞（mesangial cell）**。它吞噬、支撐、還能收縮。IgA 腎病變的抗體就堆在這裡。",
+  "tags": [],
+  "zh": "位置像周細胞，會清理腎絲球基底膜的是？"
+ },
+ {
+  "id": "re-5-16",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 16,
+  "stem": "Which of the following structures is NOT a component of the nephron?",
+  "options": [
+   "Glomerulus",
+   "proximal convoluted tubule",
+   "loop of Henle",
+   "vasa recta",
+   "distal convoluted tubule"
+  ],
+  "answer": 3,
+  "explain": "**直血管（vasa recta）**是血管。腎元＝腎小體＋腎小管。",
+  "tags": [],
+  "zh": "哪個不屬於腎元？"
+ },
+ {
+  "id": "re-5-17",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 17,
+  "stem": "Which of the following structures is located within the inner medulla?",
+  "options": [
+   "thick descending segment of Henle’s loop",
+   "peritubular capillaries",
+   "arched collecting tubule",
+   "arcuate artery",
+   "thin segment of Henle’s loop"
+  ],
+  "answer": 4,
+  "explain": "**亨利氏環的細段**。粗段只到外髓質。",
+  "tags": [],
+  "zh": "哪個在內髓質？"
+ },
+ {
+  "id": "re-5-18",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 18,
+  "stem": "The epithelium of the urinary passages is consistent, except:",
+  "options": [
+   "major calyx",
+   "renal pelvis",
+   "urethra",
+   "ureter",
+   "urinary bladder"
+  ],
+  "answer": 2,
+  "explain": "**尿道**。前面是移形上皮，後來變柱狀，出口是鱗狀。",
+  "tags": [],
+  "zh": "泌尿道的上皮都一致，除了？"
+ },
+ {
+  "id": "re-5-21",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 21,
+  "stem": "Which of the followings does not involve in the architecture of the filtration slit diaphragm?",
+  "options": [
+   "Actin",
+   "Nephrin",
+   "P-cadherin",
+   "FAT1",
+   "GBM (glomerular basement membrane)"
+  ],
+  "answer": 4,
+  "explain": "**腎絲球基底膜**是另外一層。縫隙膜由 nephrin、podocin 等蛋白組成。",
+  "tags": [],
+  "zh": "哪個不參與過濾縫隙膜？"
+ },
+ {
+  "id": "re-5-24",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 24,
+  "stem": "Which of the following descriptions is NOT true:",
+  "options": [
+   "The intercalated cells of collecting duct gradually decreases in number as they approach the renal papilla.",
+   "The area cribrosa is created by the opening of papillary ducts.",
+   "The macula densa are distal renal tubule cells that they are narrower and taller.",
+   "The interstitial tissue of the kidney increases in amount from cortex to the medulla.",
+   "Dark cells of collecting duct possess a single primary cilium."
+  ],
+  "answer": 4,
+  "explain": "有單根纖毛的是**淡色的主細胞**。深色的間細胞有微絨毛和很多粒線體，負責酸鹼。",
+  "tags": [],
+  "zh": "哪個敘述錯誤？"
+ },
+ {
+  "id": "re-5-28",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 28,
+  "stem": "The brush border of PCT is formed by: (99,100)",
+  "options": [
+   "Flagella",
+   "Cilia",
+   "Stereocilia",
+   "Microvilli"
+  ],
+  "answer": 3,
+  "explain": "**微絨毛**。它要收回六七成的濾液，表面積愈大愈好。",
+  "tags": [],
+  "zh": "近曲小管的刷狀緣由什麼形成？"
+ },
+ {
+  "id": "re-5-29",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 29,
+  "stem": "Which of the following statement is not true? (99,100)",
+  "options": [
+   "右腎臟較左腎低",
+   "輸尿管斜斜進入膀胱壁（距離約 2 公分），形成生理性的狹窄；當膀胱充滿時會壓迫輸尿管，防止 尿液逆流",
+   "腎竇（renal sinus）指輸尿管上端的膨大處",
+   "腎乳頭（renal papilla）為腎錐體（renal pyramid）的尖端"
+  ],
+  "answer": 2,
+  "explain": "輸尿管上端膨大的是**腎盂**。腎竇是裝腎盂和血管的那個空腔。",
+  "tags": [],
+  "zh": "哪個敘述錯誤？"
+ },
+ {
+  "id": "re-5-30",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 30,
+  "stem": "Which of the following not present at the medullary ray? (99,100)",
+  "options": [
+   "papillary duct",
+   "colleting duct",
+   "thin descending limb of Henle’s loop",
+   "thick ascending limb of Henle’s loop"
+  ],
+  "answer": 0,
+  "explain": "**乳頭管**在髓質最深處。髓放線雖然叫髓，其實在皮質裡。",
+  "tags": [],
+  "zh": "哪個不在髓放線（medullary ray）？"
+ },
+ {
+  "id": "re-5-31",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 31,
+  "stem": "近絲球細胞（juxtaglomerular cell）是由下列何者特化而來？(99,100)",
+  "options": [
+   "近曲小管（proximal convoluted tubule）的上皮細胞",
+   "足細胞（podocyte）",
+   "入絲球小動脈（afferent arteriole）的平滑肌細胞",
+   "鮑氏囊的壁層（parietal layer of Bowman’s capsule）"
+  ],
+  "answer": 2,
+  "explain": "**入球小動脈的平滑肌**。它從收縮改行做內分泌，肚子裡裝滿腎素。",
+  "tags": []
+ },
+ {
+  "id": "re-5-32",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 32,
+  "stem": "Which of the following with the epithelium differ from the others? (99,100)",
+  "options": [
+   "renal pelvis",
+   "urinary bladder",
+   "penile urethra",
+   "ureter"
+  ],
+  "answer": 2,
+  "explain": "**陰莖部尿道**，偽複層或複層柱狀。其他都是移形上皮。",
+  "tags": [],
+  "zh": "哪個的上皮和其他三個不同？"
+ },
+ {
+  "id": "re-5-33",
+  "source": "考古（泌尿解剖組織二）",
+  "num": 33,
+  "stem": "足細胞（podocyte）是指：(99,100)",
+  "options": [
+   "膀胱（urinary bladder）內襯的細胞",
+   "鮑氏囊（Bowman's capsule）的臟層細胞",
+   "遠曲小管（distal convoluted tubule）的管壁細胞",
+   "入絲球小動脈（afferent arteriole）的內皮細胞 Urinarysystem：解剖組織"
+  ],
+  "answer": 1,
+  "explain": "**鮑氏囊的臟層細胞**。足突交錯，中間留下過濾縫。",
+  "tags": [],
+  "zh": "足細胞是指哪一種細胞？"
+ },
+ {
+  "id": "re-6-2",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 2,
+  "stem": "Choose the structure with epithelium DIFFERS from the others?",
+  "options": [
+   "distal convoluted tubule",
+   "proximal convoluted tubule",
+   "descending straight tubule",
+   "parietal layer of Bowman’s capsule",
+   "ascending straight tubule"
+  ],
+  "answer": 3,
+  "explain": "**鮑氏囊壁層是單層扁平**。",
+  "tags": [],
+  "zh": "哪個的上皮和其他不同？"
+ },
+ {
+  "id": "re-6-16",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 16,
+  "stem": "Which one is not involved in the filtration barrier?",
+  "options": [
+   "endothelium",
+   "parietal layer of Bowman’s capsule",
+   "glomerular basement membrane",
+   "filtration slit"
+  ],
+  "answer": 1,
+  "explain": "**鮑氏囊壁層**。三層是：有孔內皮、基底膜、足細胞。",
+  "tags": [],
+  "zh": "哪個不參與過濾障壁？"
+ },
+ {
+  "id": "re-6-17",
+  "source": "考古（泌尿解剖組織三）",
+  "num": 17,
+  "stem": "has brush border morphology.",
+  "options": [
+   "renal corpuscle",
+   "proximal convoluted tubule",
+   "nephron loop",
+   "distal convoluted tubule"
+  ],
+  "answer": 1,
+  "explain": "**近曲小管**。",
+  "tags": [],
+  "zh": "哪一段有刷狀緣？"
+ },
+ {
+  "id": "re-7-1",
+  "source": "國考練習（系上整理）",
+  "num": 1,
+  "stem": "下列何者參與形成近腎絲球器（juxtaglomerular apparatus）的構造？",
+  "options": [
+   "輸入小動脈的內皮細胞（endothelial cell of afferent arteriole）",
+   "緻密斑（macula densa）",
+   "近曲小管（proximal convoluted tubule）的特化上皮細胞",
+   "絲球體內的繫膜細胞（mesangial cell）"
+  ],
+  "answer": 1,
+  "explain": "**緻密斑**。近腎絲球器三個成員：緻密斑、JG 細胞、球外環間膜細胞。",
+  "tags": []
+ },
+ {
+  "id": "re-7-2",
+  "source": "國考練習（系上整理）",
+  "num": 2,
+  "stem": "下列有關腎臟（kidney）組織結構之敘述，何者錯誤？",
+  "options": [
+   "腎絲球微血管（glomerular capillary）之內皮（endothelial cell）屬於穿孔型（fenestrated type）",
+   "緻密斑（macula densa）是由近直小管（proximal straight tubule）的上皮細胞所特化",
+   "近腎絲球細胞（juxtaglomerular cell）主要是由入球小動脈（afferent arteriole）之管壁平滑肌細 胞（smooth muscle cell）所特化",
+   "皮質和髓質交界處有弓形動脈（arcuate artery）"
+  ],
+  "answer": 1,
+  "explain": "緻密斑是**粗上升支接遠曲小管**的地方特化的，不是近直小管。",
+  "tags": []
+ },
+ {
+  "id": "re-7-5",
+  "source": "國考練習（系上整理）",
+  "num": 5,
+  "stem": "下列哪一構造位於腎髓質（renel medulla）",
+  "options": [
+   "遠曲小管（distal convoluted tubule）",
+   "緻密斑（macula densa）",
+   "亨利氏環的細段（thin limb of loop of Henle）",
+   "腎小體（renal corpuscle）"
+  ],
+  "answer": 2,
+  "explain": "**亨利氏環的細段**在髓質。",
+  "tags": []
+ },
+ {
+  "id": "re-7-6",
+  "source": "國考練習（系上整理）",
+  "num": 6,
+  "stem": "下列有關腎臟的遠曲小管和近曲小管（distal/proximal convoluted tubule）的上皮比較，何項正確？",
+  "options": [
+   "遠曲小管的上皮細胞內有許多的溶酶體（lysosomes），細胞質較濃染",
+   "遠曲小管上皮細胞的細胞核（nucleus）較靠近管腔（lumen）表面",
+   "兩者上皮細胞之間的界線均很明顯",
+   "兩者上皮細胞表面均有很多纖毛（cilia）"
+  ],
+  "answer": 1,
+  "explain": "**遠曲小管的核靠近管腔**，管腔乾淨、細胞小而多。近曲小管核少、顏色紅、管腔毛茸茸。",
+  "tags": []
+ },
+ {
+  "id": "re-7-7",
+  "source": "國考練習（系上整理）",
+  "num": 7,
+  "stem": "下列何種構造的上皮，不是移形上皮（transitional epithelium）？",
+  "options": [
+   "腎盂（renal pelvis）",
+   "尿道近端（proximal part of the urethra）",
+   "膀胱（urinary bladder）",
+   "尿道外口（external urethral orifice）"
+  ],
+  "answer": 3,
+  "explain": "**尿道外口是複層鱗狀**。",
+  "tags": []
+ },
+ {
+  "id": "re-7-16",
+  "source": "國考練習（系上整理）",
+  "num": 16,
+  "stem": "下列何者由輸尿管芽（ureteric bud）形成？",
+  "options": [
+   "鮑氏囊（Bowman's capsule）",
+   "近曲小管（proximal convoluted tubule）",
+   "絲球體（glomerulus）",
+   "集尿小管（collecting tubule）"
+  ],
+  "answer": 3,
+  "explain": "**集尿管**。輸尿管芽往上長：輸尿管、腎盂、腎盞、集尿管。",
+  "tags": []
+ },
+ {
+  "id": "re-7-17",
+  "source": "國考練習（系上整理）",
+  "num": 17,
+  "stem": "輸尿管（ureter）的胚胎起源為何？",
+  "options": [
+   "後腎中胚層（metanephric mesoderm）",
+   "原腎（pronephros）",
+   "中腎（mesonephros）",
+   "後腎憩室（metanephric diverticulum）"
+  ],
+  "answer": 3,
+  "explain": "**後腎憩室**（就是輸尿管芽），從中腎管長出來。",
+  "tags": []
+ },
+ {
+  "id": "re-7-18",
+  "source": "國考練習（系上整理）",
+  "num": 18,
+  "stem": "下列何者由後腎中胚層（metanephric mesoderm）形成？",
+  "options": [
+   "輸尿管（ureter）",
+   "集尿管（collecting duct）",
+   "近曲小管（proximal convoluted tubule）",
+   "小腎盞（minor calyx）"
+  ],
+  "answer": 2,
+  "explain": "**近曲小管**。後腎中胚層做腎元，從鮑氏囊到遠曲小管。",
+  "tags": []
+ },
+ {
+  "id": "re-8-1",
+  "source": "考古（106 年）",
+  "num": 1,
+  "stem": "Which of the following structures comes from mesonephric duct?",
+  "options": [
+   "Bowman's capsule",
+   "Nephron loop",
+   "Glomerus",
+   "Collecting tubule"
+  ],
+  "answer": 3,
+  "explain": "**集尿管**，經由輸尿管芽。其他三個都是後腎中胚層。",
+  "tags": [],
+  "zh": "哪個來自中腎管？"
+ },
+ {
+  "id": "re-8-2",
+  "source": "考古（106 年）",
+  "num": 2,
+  "stem": "Nephron loop is not observed in:",
+  "options": [
+   "Cortex",
+   "Outer medulla",
+   "Medullary ray",
+   "Cortical labyrinth"
+  ],
+  "answer": 3,
+  "explain": "**皮質迷路**，裡面只有腎小體和曲小管。",
+  "tags": [],
+  "zh": "哪裡看不到亨利氏環？"
+ },
+ {
+  "id": "re-8-3",
+  "source": "考古（106 年）",
+  "num": 3,
+  "stem": "Which of the following structures is extended between foot processes (pedicles) of podocytes?",
+  "options": [
+   "Basement membrane",
+   "Filtration slit diaphragm",
+   "Microvilli",
+   "Filtration membrane"
+  ],
+  "answer": 1,
+  "explain": "**過濾縫隙膜**。先天少了 nephrin，一出生就嚴重蛋白尿。",
+  "tags": [],
+  "zh": "足細胞的足突之間拉著什麼？"
+ },
+ {
+  "id": "re-9-33",
+  "source": "考古（107 年）",
+  "num": 33,
+  "stem": "Which statement about the granular cell in juxtaglomerular apparatus is wrong?",
+  "options": [
+   "has angiotensin converting enzyme",
+   "secrete renin",
+   "is modified smooth m.",
+   "expressed in afferent arteriole"
+  ],
+  "answer": 0,
+  "explain": "它分泌**腎素**，不是 ACE。ACE 主要在肺的內皮。",
+  "tags": [],
+  "zh": "關於近腎絲球器的顆粒細胞，哪個錯誤？"
+ },
+ {
+  "id": "re-9-41",
+  "source": "考古（107 年）",
+  "num": 41,
+  "stem": "Which is not the feature of cell of proximal convoluted tubule?",
+  "options": [
+   "brush border",
+   "many vesicles",
+   "many mitochondria",
+   "big cell nucleus"
+  ],
+  "answer": 3,
+  "explain": "**核特別大**。它有刷狀緣、很多囊泡和粒線體。",
+  "tags": [],
+  "zh": "哪個不是近曲小管細胞的特徵？"
+ },
+ {
+  "id": "re-9-42",
+  "source": "考古（107 年）",
+  "num": 42,
+  "stem": "Which statement is wrong for the urothelium in an empty urinary bladder?",
+  "options": [
+   "bulbous umbrella cell",
+   "more columnar cells",
+   "flatter umbrella cell",
+   "highly folded"
+  ],
+  "answer": 2,
+  "explain": "空的時候傘細胞是**圓鼓鼓的**，撐開才變扁。",
+  "tags": [],
+  "zh": "膀胱空的時候，移形上皮哪個敘述錯誤？"
+ },
+ {
+  "id": "re-9-49",
+  "source": "考古（107 年）",
+  "num": 49,
+  "stem": "Which part of urogenital sinus develop to urinary bladder?",
+  "options": [
+   "pelvic part",
+   "upper part",
+   "phallic part"
+  ],
+  "answer": 1,
+  "explain": "**上部**。中段變前列腺和膜部尿道，下段變陰莖部尿道。",
+  "tags": [],
+  "zh": "泌尿生殖竇的哪一部分變成膀胱？"
+ },
+ {
+  "id": "re-9-50",
+  "source": "考古（107 年）",
+  "num": 50,
+  "stem": "The formation of trigon is the incorporation of mesonephric duct and .",
+  "options": [
+   "Ureter",
+   "Urethra",
+   "Ejaculatory duct",
+   "Urachus"
+  ],
+  "answer": 0,
+  "explain": "**輸尿管**。",
+  "tags": [],
+  "zh": "膀胱三角由中腎管和什麼併入形成？"
+ },
+ {
+  "id": "re-11-2",
+  "source": "考古（109 年）",
+  "num": 2,
+  "stem": "Which of the followings is responsible for maintaining the structure and function of the glomerular filtration barrier?",
+  "options": [
+   "Fibroblast",
+   "Macrophage",
+   "Podocyte",
+   "Mesangial cell",
+   "Endothelial cell"
+  ],
+  "answer": 2,
+  "explain": "**足細胞**。它不會分裂，掉一顆少一顆，所以糖尿病腎病變很難回頭。",
+  "tags": [],
+  "zh": "誰負責維持腎絲球過濾膜？"
+ },
+ {
+  "id": "re-12-3",
+  "source": "考古（110 年）",
+  "num": 3,
+  "stem": "In fetus, ureter is developed from _______",
+  "options": [
+   "metanephric mesoderm",
+   "pronephros",
+   "mesonephros",
+   "ureteric bud"
+  ],
+  "answer": 3,
+  "explain": "**輸尿管芽**。",
+  "tags": [],
+  "zh": "胎兒的輸尿管從什麼發育來？"
+ },
+ {
+  "id": "h-rh1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "小孩突然全身浮腫、大量蛋白尿，光學顯微鏡看起來正常，電顯看到什麼？",
+  "options": [
+   "基底膜裂開",
+   "足突融平",
+   "環間膜抗體沉積",
+   "內皮下沉積"
+  ],
+  "answer": 1,
+  "explain": "**微小變化病**：足突抹平，負電荷屏障沒了，白蛋白大量漏出。類固醇反應很好。",
+  "tags": []
+ },
+ {
+  "id": "h-rh2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "為什麼白蛋白的大小差一點就過得去，正常人尿裡卻幾乎沒有？",
+  "options": [
+   "被近曲小管全部吃掉",
+   "過濾膜帶負電，把它推開",
+   "白蛋白太重",
+   "白蛋白被分解"
+  ],
+  "answer": 1,
+  "explain": "**電荷屏障**：基底膜的硫酸乙醯肝素帶負電，白蛋白也帶負電。漏過去的一點點才由近曲小管回收。",
+  "tags": []
+ },
+ {
+  "id": "h-rh3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "Goodpasture 症候群的抗體攻擊基底膜的第四型膠原，為什麼會咳血又血尿？",
+  "options": [
+   "肺泡和腎絲球的基底膜用同一種膠原",
+   "抗體先攻擊血小板",
+   "血栓跑到肺",
+   "高血壓造成"
+  ],
+  "answer": 0,
+  "explain": "**肺泡和腎絲球的基底膜都有 α3 鏈的 Type IV 膠原**。同一把鑰匙開兩扇門。",
+  "tags": []
+ },
+ {
+  "id": "h-rh4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "一側輸尿管芽沒有長出來，結果是？",
+  "options": [
+   "腎臟長在骨盆",
+   "那一側沒有腎臟也沒有輸尿管",
+   "多囊腎",
+   "馬蹄腎"
+  ],
+  "answer": 1,
+  "explain": "輸尿管芽和後腎中胚層要**互相誘導**。芽沒來，中胚層就不會變成腎元，整顆腎缺席。兩側都沒有，羊水就太少，肺也長不好（Potter 序列）。",
+  "tags": []
+ }
+]

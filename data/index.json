@@ -1100,31 +1100,45 @@
    "chapters": [
     {
      "id": "renal-anat",
-     "title": "泌尿系統解剖"
+     "title": "泌尿系統解剖",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "renal-histo",
-     "title": "泌尿系統組織與胚胎"
+     "title": "泌尿系統組織與胚胎",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "renal-physio",
-     "title": "腎臟生理"
+     "title": "腎臟生理",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "male-repro",
-     "title": "男性生殖系統"
+     "title": "男性生殖系統",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "female-repro",
-     "title": "女性生殖系統"
+     "title": "女性生殖系統",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "endo-anat",
-     "title": "內分泌腺體解剖、組織與胚胎"
+     "title": "內分泌腺體解剖、組織與胚胎",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "endo-physio",
-     "title": "內分泌生理"
+     "title": "內分泌生理",
+     "teach": true,
+     "ready": true
     },
     {
      "id": "nat",
@@ -1133,7 +1147,8 @@
      "nat": true
     }
    ],
-   "term": "2-2"
+   "term": "2-2",
+   "know": true
   },
   {
    "id": "gi-disease",

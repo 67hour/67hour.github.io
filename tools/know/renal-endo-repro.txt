@@ -1,0 +1,270 @@
+#### 腎臟包了幾層、後面是誰 | renal-anat | re-5-1,re-5-14,re-6-1,re-5-23,re-6-10 | perirenal|pararenal|renal fascia|psoas|contact.*kidney | 考過多次
+|由內到外|位置|
+|腎被囊|貼著腎|
+|腎周圍脂肪|筋膜內|
+|腎筋膜|下面沒封口|
+|腎旁脂肪|筋膜外|
+1 後面由內往外：腰大肌、腰方肌、腹橫肌。
+x 腹直肌和腎沒關係。
+m 周在內，旁在外。
+#### 腎臟血管六站 | renal-anat | re-9-32,re-6-12,re-5-15,re-11-1,re-5-9,re-6-11,re-12-10 | interlobar|arcuate|segmental|renal vein|renal artery | 考過多次
+|動脈|走在|
+|葉間|腎柱|
+|弓狀|皮髓交界|
+|小葉間|皮質|
+1 左腎靜脈：主動脈前、SMA 後。右腎靜脈最短。
+x 沒有「後上」節段動脈。
+m 葉柱弓界小皮。
+#### 誰管排尿 | renal-anat | re-5-27,re-9-31,re-6-13,re-11-7,re-12-6,re-5-26 | micturition|detrusor|urethral sphincter|pelvic splanchnic | 考過多次
+|神經|作用|
+|副交感 S2–4|逼尿肌縮|
+|交感|憋尿|
+|陰部神經|外括約肌|
+1 排尿時陰部神經被抑制。外括約肌在膜部。
+x 骨盆內臟神經是副交感，不是交感。
+m 副放交收。
+#### 臍尿管與膀胱的角 | renal-anat | re-6-9,re-8-4,re-6-4,re-12-4,re-6-3,re-7-15 | urachus|umbilical ligament|trigone|urinary bladder | 考過多次
+|構造|遺跡|
+|臍正中韌帶|臍尿管|
+|臍內側韌帶|臍動脈|
+1 只有膀胱上表面有腹膜。三角來自中腎管，光滑。
+x 臍外側皺褶裡是還在流的腹壁下動脈。
+m 中尿側動。
+#### 會陰與坐骨肛門窩 | renal-anat | re-6-19,re-6-20,re-9-37,re-7-13,re-7-11 | ischio-?anal|perineum|坐骨肛門|levator ani | 考過多次
+|壁|構造|
+|內側|提肛肌|
+|外側|閉孔內肌、陰部管|
+1 菱形四角：恥骨聯合、尾骨、兩側坐骨粗隆。
+x 後界是薦粗隆韌帶，不是薦棘韌帶。
+m 內提外閉。
+#### 過濾障壁 | renal-histo | re-6-16,re-5-21,re-8-3,re-5-33,re-11-2,re-5-11 | filtration|podocyte|slit|mesangial|足細胞 | 考過多次
+|層|擋|
+|有孔內皮|血球|
+|基底膜|大蛋白、負電|
+|足細胞|中型蛋白|
+1 環間膜細胞撐架子、吞垃圾。
+x 鮑氏囊壁層不參與過濾。
+m 孔膜足。
+#### 近曲、遠曲、集尿管 | renal-histo | re-5-28,re-6-17,re-7-6,re-9-41,re-5-24,re-5-30 | proximal convoluted|brush border|collecting duct|medullary ray|近曲|遠曲 | 考過多次
+|管|長相|
+|近曲|紅、刷狀緣|
+|遠曲|淡、核靠管腔|
+|集尿管主細胞|淡、單纖毛|
+|間細胞|深、微絨毛|
+1 髓放線在皮質。
+x 深色的間細胞沒有單根纖毛。
+m 近毛遠淨。
+#### 近腎絲球器 | renal-histo | re-7-1,re-7-2,re-5-31,re-9-33,re-1-17,re-1-19 | juxtaglomerular|macula densa|granular cell|緻密斑|近絲球 | 考過多次
+|細胞|感受|
+|緻密斑|NaCl（化學）|
+|JG 細胞|壓力，放腎素|
+1 JG 是入球小動脈平滑肌變的。
+x 緻密斑不是近曲小管。ACE 在肺。
+m 斑嘗鹽，球量壓。
+#### 腎臟的兩個胚胎來源 | renal-histo | re-7-16,re-7-17,re-7-18,re-8-1,re-12-3,re-9-49 | ureteric bud|metanephric|mesonephric duct|輸尿管芽|後腎 | 考過多次
+|來源|做什麼|
+|輸尿管芽|輸尿管到集尿管|
+|後腎中胚層|鮑氏囊到遠曲|
+|泌尿生殖竇上段|膀胱|
+x 集尿管不是腎元，是芽來的。
+1 兩邊要互相誘導才長得出來。
+m 芽收後做。
+#### GFR 誰升誰降 | renal-physio | re-1-1,re-1-2,re-10-1,re-3-18,re-1-14 | GFR|filtration rate|afferent|efferent|oncotic | 考過多次
+|變化|GFR|
+|入球收縮|降|
+|出球收縮|升|
+|膠體滲透壓降|升|
+|尿路阻塞|降|
+1 囊內的膠體滲透壓幾乎是 0。
+x 出球收縮時血流量反而下降。
+m 入關出升。
+#### 清除率當尺 | renal-physio | re-1-5,re-1-6,re-1-8,re-1-25,re-1-3,re-1-7,re-0-13 | clearance|inulin|creatinine|diodrast | 考過多次
+|物質|清除率|
+|葡萄糖|0|
+|尿素|小於 125|
+|菊糖|125|
+|肌酸酐|略大於 125|
+|PAH|接近血漿流量|
+1 血流 ＝ 血漿流量 ÷（1 − 血比容）。
+x 量 GFR 要「自由過濾」，不是「完全過濾」。
+m 糖零菊等酐超。
+#### 利尿劑作用點 | renal-physio | re-1-9,re-1-12,re-1-13,re-2-10,re-2-11,re-2-12,re-9-13 | diuretic|furosemide|spironolactone|amiloride|acetazolamide | 考過多次
+|藥|位置|副作用|
+|Acetazolamide|近曲|酸中毒|
+|Furosemide|粗上升支|低血鉀、耳毒|
+|Thiazide|遠曲|高血鈣|
+|Spironolactone|集尿管|高血鉀|
+1 Furosemide 最強，不要配 gentamicin。
+x 保鉀的只有擋集尿管的那兩種。
+m 近乙粗呋遠噻集螺。
+#### 濃縮尿與 ADH | renal-physio | re-2-13,re-2-23,re-3-12,re-3-15,re-3-22,re-9-18,re-2-18 | antidiuretic|ADH|counter ?current|vasopressin|loop of Henle | 考過多次
+1 粗上升支打鹽不讓水跟，做出髓質的鹹度。
+1 ADH：V2 → Gs → cAMP → AQP2 上膜。
+x 視上核製造，後葉只放出來。喝酒會壓低 ADH。
+m 環做鹹，激素開門。
+#### 判讀酸鹼 | renal-physio | h-rp1,h-rp2,h-rp3,re-3-20,re-3-21,re-0-5 | acidosis|alkalosis|respiratory|NH4|酸中毒|鹼中毒 | 考過
+|狀況|起因|
+|代謝性酸|HCO₃⁻ 降|
+|代謝性鹼|HCO₃⁻ 升|
+|呼吸性酸|PCO₂ 升|
+|呼吸性鹼|PCO₂ 降|
+1 肺幾分鐘代償，腎要幾天，靠 NH₄⁺ 加班。
+x 代償不會過頭。
+m 同代反呼。
+#### Sertoli 和 Leydig | male-repro | re-4-4,re-4-10,re-4-20,re-7-21,re-7-26,re-18-45,re-18-46,re-19-23 | Sertoli|Leydig|androgen.binding|支持細胞|萊迪 | 考過多次
+|細胞|聽誰|做什麼|
+|Sertoli|FSH|AMH、inhibin、ABP、障壁|
+|Leydig|LH|睪固酮|
+1 血睪障壁在 Sertoli 之間。
+x ABP 是 Sertoli 做的。Sertoli 不做雄性素。
+m L 對 L，S 對 S。
+#### 精索與疝氣 | male-repro | re-4-2,re-4-23,re-4-34,re-7-9,re-4-12,re-7-10,h-rm1 | spermatic|cremaster|inguinal|精索|疝氣|tunica vaginalis | 考過多次
+|腹壁|變成|
+|外斜肌腱膜|外精索筋膜|
+|內斜肌|提睪肌|
+|腹橫筋膜|內精索筋膜|
+|腹膜|鞘膜|
+1 間接疝氣在腹壁下動脈外側，直接在內側。
+x 腹橫肌沒有參與。
+m 內側直接。
+#### 精子怎麼做出來 | male-repro | re-4-5,re-7-19,re-7-22,re-7-24,re-4-28,re-4-15,re-11-5 | spermatogenesis|spermiogenesis|spermatocyte|精子|middle piece | 考過多次
+|步驟|意思|
+|Spermatogenesis|全部，約 74 天|
+|Spermiogenesis|變形|
+|Spermiation|放進管腔|
+1 中段是粒線體。殘體被 Sertoli 吃掉。
+x 次級精母細胞很快就分裂，切片難找。
+m o 是出生，io 是整形。
+#### 前列腺與射精管 | male-repro | re-4-25,re-4-27,re-7-8,re-7-25,re-9-46,re-4-21 | prostate|ejaculatory duct|前列腺|攝護腺 | 考過多次
+|區|病|
+|過渡區|良性肥大|
+|周邊區（70%）|癌|
+1 射精管開在精阜。
+x 前列腺沒有自己的肌肉層。
+m 過肥周癌。
+#### 勃起和射精 | male-repro | re-11-13,re-18-6,re-18-16,re-19-19,re-7-14 | erection|ejaculation|勃起|nitric oxide | 考過多次
+|動作|神經|
+|勃起|副交感，NO → cGMP|
+|射精|交感|
+1 威而鋼擋 PDE5，留住 cGMP。
+x 交感活化不會勃起。
+m Point and Shoot。
+#### 骨盆韌帶裡裝什麼 | female-repro | re-15-15,re-20-4,re-15-33,re-16-7,re-15-23,re-16-1,re-23-9 | ligament|韌帶|uterine artery|子宮動脈 | 考過多次
+|韌帶|重點|
+|卵巢懸韌帶|卵巢血管|
+|圓韌帶|走腹股溝管|
+|主韌帶|撐子宮頸，不是腹膜|
+|闊韌帶|上緣是輸卵管|
+1 輸尿管在子宮動脈下面。
+x 懸韌帶不是引帶的遺跡。
+m 水在橋下。
+#### 濾泡的階段 | female-repro | re-15-1,re-16-9,re-20-17,re-25-7,re-15-19,re-25-8,re-22-43 | follicle|oocyte|corona radiata|zona pellucida|濾泡 | 考過多次
+|階段|新出現|
+|初級|透明帶|
+|次級|濾泡腔|
+|成熟|卵丘、放射冠|
+|閉鎖|玻璃膜|
+1 減數一在排卵前完成，減數二等受精。
+x 排出來的卵帶著放射冠。
+m 初透次腔熟冠。
+#### 兩個細胞做雌激素 | female-repro | re-18-49,re-18-51,re-17-10,re-21-10,re-20-37 | theca|granulosa|aromatase|estrogen | 考過多次
+|細胞|聽誰|做什麼|
+|鞘|LH|雄性素|
+|顆粒|FSH|用 aromatase 變雌激素|
+x LH 不會直接叫鞘細胞做雌激素。
+1 鞘細胞對應男性的 Leydig。
+m 鞘雄顆雌。
+#### 排卵前後的激素 | female-repro | re-18-5,re-18-15,re-18-19,re-18-22,re-16-5,re-18-39,re-18-53 | ovulation|progesterone|luteal|排卵|LH surge | 考過多次
+|時間|誰高|
+|排卵前|雌激素、LH、GnRH|
+|排卵後|黃體素，雌激素第二峰|
+|懷孕|hCG 保黃體|
+x 黃體素排卵前不升。它讓黏液變濃。
+1 雌激素高而持久才翻成正回饋。
+m 雌前黃後。
+#### 受精的兩道門 | female-repro | re-18-24,re-15-26,re-15-30,re-20-5,re-15-2 | polyspermy|cortical|capacitation|fertiliz|受精 | 考過多次
+|阻擋|靠什麼|
+|快速|卵膜去極化|
+|慢速|皮質顆粒，透明帶變硬|
+1 地點在壺腹。獲能改變精子的細胞膜。
+x 去獲能在副睪，獲能在女性體內。
+m 先電後殼。
+#### 男女同源與胚胎來源 | female-repro | re-17-3,re-17-11,re-18-29,re-15-18,re-17-1,re-17-13,re-21-13,re-15-22 | homolog|derived from|paramesonephric|urogenital sinus|同源|副中腎管 | 考過多次
+|胚胎|男|女|
+|生殖結節|龜頭|陰蒂|
+|尿道褶|陰莖腹側|小陰唇|
+|生殖隆起|陰囊|大陰唇|
+|副中腎管|退化|子宮、陰道上段|
+x 陰道下段來自泌尿生殖竇。
+1 尿道海綿體對應前庭球。
+m 結蒂褶小隆大。
+#### 垂體前後葉 | endo-anat | re-13-1,re-13-2,re-13-8,re-13-11,re-22-34,re-20-19,re-25-13 | pituitary|hypophys|Rathke|腦下 | 考過多次
+|葉|來源|認它|
+|前|口腔外胚層|紅藍細胞|
+|後|間腦|Herring 小體|
+1 GH 細胞最多，嗜酸。後葉只是倉庫。
+x 嫌色細胞只在前葉。
+m 前口後腦。
+#### 咽囊的反轉 | endo-anat | re-13-10,re-22-30,re-20-20,re-13-14,re-13-12 | pharyngeal pouch|parathyroid|thymus|foramen cecum|胸腺|副甲狀腺 | 考過多次
+|咽囊|做什麼|
+|第三|下副甲狀腺、胸腺|
+|第四|上副甲狀腺、C 細胞|
+1 甲狀腺從盲孔掉下來。
+x 內耳來自外胚層，不是咽囊。
+m 三下四上。
+#### 腎上腺皮質與髓質 | endo-anat | re-13-9,re-13-13,re-25-12,re-25-15,re-25-16,re-25-17,re-25-19 | adrenal|chromaffin|zona|腎上腺|嗜鉻 | 考過多次
+|層|產物|
+|絲球帶|醛固酮|
+|束狀帶|皮質醇|
+|網狀帶|DHEA|
+|髓質|腎上腺素|
+1 皮質中胚層，髓質神經嵴。
+x 皮質沒有分泌顆粒。髓質由節前交感叫。
+m 鹽糖性，愈深愈甜。
+#### 血鈣三兄弟 | endo-physio | re-14-1,re-14-13,re-14-26,re-14-27,re-21-2,re-22-21,h-ep5 | calcium|parathyroid hormone|calcitonin|vitamin D|血鈣|副甲狀腺 | 考過多次
+|激素|鈣|磷|
+|PTH|升|降|
+|維生素 D|升|升|
+|降鈣素|降|降|
+1 PTH 開腎臟的 1α-hydroxylase。血鈣升高就停。
+x PTH 透過造骨細胞叫蝕骨細胞。
+m P 丟磷，D 都收。
+#### 哪些細胞要胰島素 | endo-physio | re-14-14,re-19-7,re-19-8,re-22-18,re-22-22,re-23-14 | insulin|glucose|GLUT|胰島素 | 考過多次
+|要|不要|
+|骨骼肌、心肌、脂肪（GLUT4）|腦、腸、腎小管、紅血球|
+1 胰島素叫 GLUT4 上膜。
+x 胰島素不是搬糖的車子。
+m 肉和油才要。
+#### 糖尿病的連鎖 | endo-physio | re-14-12,re-21-5,re-20-48,re-22-23,re-24-7,h-ep7 | diabetes|糖尿病|ketone | 考過多次
+1 缺胰島素 → 脂肪酸升 → 酮體 → 代謝性酸中毒。
+1 血糖漏進尿 → 滲透性利尿 → 脫水、體重降。
+x 呼吸是變深變快，脂肪酸是上升。血鉀正常不代表不缺。
+m 以為在挨餓。
+#### 乳汁的兩個激素 | endo-physio | re-18-14,re-20-28,re-19-13,re-20-31,re-22-6,re-19-18,re-23-18 | prolactin|oxytocin|lactation|授乳|泌乳 | 考過多次
+|激素|做什麼|
+|Prolactin|製造，被 dopamine 壓|
+|Oxytocin|擠出、子宮收縮|
+1 懷孕時黃體素擋住泌乳。授乳時 GnRH 低。
+x Oxytocin 在下視丘做，不是後葉做。
+m P 產 O 出。
+#### 生長激素與 Laron | endo-physio | re-14-16,re-14-35,re-19-16,re-20-42,re-22-16 | growth hormone|Laron|somato|生長激素 | 考過多次
+1 GH → 肝 → IGF-1。深睡分泌最多，升血糖。
+1 Laron 是 GH 受體壞，給 IGF-1。
+x Somatostatin 壓 GH。肝做的是 somatomedin，不是 somatostatin。
+m 受體壞，給下游。
+#### 甲狀腺高低 | endo-physio | re-14-18,re-14-34,re-14-37,re-14-28,re-22-14,re-20-39,re-19-14 | thyroid|Graves|cretinism|iodine|甲狀腺 | 考過多次
+|病|原因|
+|Graves|TSI 假裝 TSH|
+|呆小症|胎兒嬰兒期缺|
+|Pendred|碘送不進膠體，耳聾|
+1 T3 活性最強，T4 量最多。
+x Graves 和缺碘無關。
+m 三活四庫。
+#### 受體與第二訊號 | endo-physio | re-14-10,re-14-40,re-20-50,re-22-24,re-18-11,re-19-15 | receptor|second messenger|cAMP|受體|受器 | 考過多次
+|訊號|激素|
+|cAMP|FSH、LH、TSH、ACTH、PTH、V2|
+|IP3|GnRH、TRH、oxytocin、V1|
+|核受體|固醇、T3、維生素 D|
+1 V2 在集尿管，V1 在血管。
+x 甲狀腺素要靠運輸蛋白進細胞。
+m 促素走環磷。

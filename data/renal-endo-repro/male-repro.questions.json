@@ -1,0 +1,1148 @@
+[
+ {
+  "id": "re-4-1",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 1,
+  "stem": "Which of the following is embedded in a dense fibromuscular stroma?",
+  "options": [
+   "Testes",
+   "Prostate",
+   "Seminal vesicle",
+   "Bulbourethral gland",
+   "Rete testes"
+  ],
+  "answer": 1,
+  "explain": "**前列腺**。射精時基質收縮，把液體擠出來。",
+  "tags": [],
+  "zh": "哪個腺體埋在緻密的纖維肌肉基質裡？"
+ },
+ {
+  "id": "re-4-2",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 2,
+  "stem": "Which of the following not involved in the covering of spermatic cord?",
+  "options": [
+   "Transversalis fascia",
+   "Transversus abdominis muscle",
+   "External oblique muscle",
+   "Internal oblique muscle",
+   "Cremaster muscle"
+  ],
+  "answer": 1,
+  "explain": "**腹橫肌**在那裡沒有附著，沒被拉下來。包膜來自腹外斜肌腱膜、腹內斜肌、腹橫**筋膜**。",
+  "tags": [],
+  "zh": "哪個不參與精索的包膜？"
+ },
+ {
+  "id": "re-4-3",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 3,
+  "stem": "Decapacitation takes place at ________.",
+  "options": [
+   "Testes",
+   "Vagina",
+   "Uterus",
+   "Prostate",
+   "Epididymis"
+  ],
+  "answer": 4,
+  "explain": "**副睪**。先把精子鎖起來，到女性生殖道才解鎖（獲能）。",
+  "tags": [],
+  "zh": "去獲能（decapacitation）在哪裡發生？"
+ },
+ {
+  "id": "re-4-4",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 4,
+  "stem": "The blood-testis barrier is the cell junction between ________.",
+  "options": [
+   "Sertoli cells",
+   "Sertoli cell and basal lamina",
+   "Sertoli cell and spermatid",
+   "Sertoli cell and sperm",
+   "Sertoli cell and primary spermatocyte"
+  ],
+  "answer": 0,
+  "explain": "**相鄰的 Sertoli 細胞**。青春期後的精細胞是單套，免疫系統沒看過，要藏好。",
+  "tags": [],
+  "zh": "血睪障壁是哪兩種細胞之間的接合？"
+ },
+ {
+  "id": "re-4-5",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 5,
+  "stem": "The process of the newly formed spermatids differentiates to anatomically mature spermatozoa called ________.",
+  "options": [
+   "Decapacitation",
+   "Capacitation",
+   "Spermatogenesis",
+   "Spermiogenesis",
+   "Acrosomal reaction"
+  ],
+  "answer": 3,
+  "explain": "**Spermiogenesis**，只變形、不分裂。整個流程叫 spermatogenesis，放進管腔叫 spermiation。",
+  "tags": [],
+  "zh": "精細胞變成精子的過程叫什麼？"
+ },
+ {
+  "id": "re-4-7",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 7,
+  "stem": "The bulbourethral glands ________.",
+  "options": [
+   "Located within pelvic diaphragm",
+   "On each side of membranous urethra",
+   "Ducts project into prostatic urethra",
+   "Secret milky fluid",
+   "The mucus lubricates ejaculatory ducts"
+  ],
+  "answer": 1,
+  "explain": "**膜部尿道兩側**，埋在泌尿生殖橫膈，但開口在陰莖部尿道。",
+  "tags": [],
+  "zh": "尿道球腺在哪裡？"
+ },
+ {
+  "id": "re-4-10",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 10,
+  "stem": "Müllerian inhibiting factor (MIF) is produced by the ________.",
+  "options": [
+   "primordial germ cells",
+   "Leydig cells",
+   "Sertoli cells",
+   "mesodermal epithelium",
+   "mesonephric duct"
+  ],
+  "answer": 2,
+  "explain": "**Sertoli 細胞**。",
+  "tags": [],
+  "zh": "抗穆勒氏管激素由誰分泌？"
+ },
+ {
+  "id": "re-4-12",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 12,
+  "stem": "Which of the followings is derived from the peritoneum?",
+  "options": [
+   "internal spermatic fascia",
+   "external spermatic fascia",
+   "cremasteric fascia",
+   "tunica vaginalis",
+   "tunica albuginea"
+  ],
+  "answer": 3,
+  "explain": "**睪丸鞘膜（tunica vaginalis）**。沒封起來就是陰囊水腫或間接疝氣的通道。",
+  "tags": [],
+  "zh": "哪個來自腹膜？"
+ },
+ {
+  "id": "re-4-13",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 13,
+  "stem": "Which of the following statements is true?",
+  "options": [
+   "the superficial inguinal ring is the medial opening of the inguinal canal",
+   "the superior part of the spermatic cord lies in the scrotum",
+   "the inguinal canal is the free inferior margin of the aponeurosis of the external oblique muscle",
+   "the inferior part of the spermatic cord runs through the inguinal canal to enter the pelvic cavity",
+   "the spermatic cord contains the ductus deferens, testicular vessels and pudendal nerves"
+  ],
+  "answer": 0,
+  "explain": "**腹股溝淺環是腹股溝管的內側開口**。深環在外側，在腹橫筋膜上。",
+  "tags": [],
+  "zh": "哪個敘述正確？"
+ },
+ {
+  "id": "re-4-14",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 14,
+  "stem": "Which of the following parts contain the fibrous sheath?",
+  "options": [
+   "Head",
+   "Neck",
+   "middle piece",
+   "end piece",
+   "principal piece"
+  ],
+  "answer": 4,
+  "explain": "**主段（principal piece）**。",
+  "tags": [],
+  "zh": "精子哪一段有纖維鞘？"
+ },
+ {
+  "id": "re-4-15",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 15,
+  "stem": "Which of the following parts provides the energy for movement of the tail?",
+  "options": [
+   "Head",
+   "principal piece",
+   "middle piece",
+   "end piece",
+   "neck"
+  ],
+  "answer": 2,
+  "explain": "**中段**，粒線體螺旋纏在上面。",
+  "tags": [],
+  "zh": "精子哪一段供應游動的能量？"
+ },
+ {
+  "id": "re-4-19",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 19,
+  "stem": "The lumen of the ductus deferens appears to be thrown into deep longitudinal folds, probably because of ________.",
+  "options": [
+   "contraction of the muscular layer",
+   "basal cells interspersed among the columnar cells",
+   "contraction of the mucosal layer",
+   "contraction of the submucosal layer",
+   "contraction of the muscularis mucosa"
+  ],
+  "answer": 0,
+  "explain": "**肌肉層收縮**造成的。它的肌肉是全身最厚的管子之一。",
+  "tags": [],
+  "zh": "輸精管的管腔為什麼有深深的縱褶？"
+ },
+ {
+  "id": "re-4-20",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 20,
+  "stem": "Which of the following statements about Leydig cells is NOT true?",
+  "options": [
+   "They are large, polygonal, eosinophilic cells.",
+   "They contain crystals of Reinke.",
+   "They contain lipid droplets.",
+   "They produce androgen-binding protein.",
+   "They are contained in a connective tissue stroma between the seminiferous tubules."
+  ],
+  "answer": 3,
+  "explain": "**雄性素結合蛋白是 Sertoli 細胞做的**。Leydig 做睪固酮，裡面有 Reinke 結晶。",
+  "tags": [],
+  "zh": "關於 Leydig 細胞，哪個錯誤？"
+ },
+ {
+  "id": "re-4-21",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 21,
+  "stem": "Which of the following organs does NOT possess a muscular layer?",
+  "options": [
+   "Efferent Ductules",
+   "Epididymis",
+   "Ampulla of Ductus Deferens",
+   "Seminal Vesicles",
+   "Prostate"
+  ],
+  "answer": 4,
+  "explain": "**前列腺**。它的平滑肌散在基質裡，不成一層。",
+  "tags": [],
+  "zh": "哪個沒有肌肉層？"
+ },
+ {
+  "id": "re-4-22",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 22,
+  "stem": "The tissue of glans penis is ________.",
+  "options": [
+   "corpus spongiosum",
+   "bulb of vestibule",
+   "corpus cavernosum",
+   "crus of penis"
+  ],
+  "answer": 0,
+  "explain": "**尿道海綿體**的膨大。",
+  "tags": [],
+  "zh": "龜頭是什麼組織？"
+ },
+ {
+  "id": "re-4-23",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 23,
+  "stem": "Cremasteric fascia is developed from ________.",
+  "options": [
+   "external oblique aponeurosis",
+   "internal oblique muscle",
+   "transversalis abdominis muscle",
+   "peritoneum"
+  ],
+  "answer": 1,
+  "explain": "**腹內斜肌**。",
+  "tags": [],
+  "zh": "提睪肌筋膜從哪裡來？"
+ },
+ {
+  "id": "re-4-24",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 24,
+  "stem": "_______ is the branch of pudendal nerve leaving pudendal canal and coursing into ischio-anal fossa.",
+  "options": [
+   "Perineal nerve",
+   "Middle rectal nerve",
+   "Inferior rectal nerve",
+   "Dorsal nerve of penis"
+  ],
+  "answer": 2,
+  "explain": "**直腸下神經**，管外肛門括約肌。",
+  "tags": [],
+  "zh": "陰部神經離開陰部管、進坐骨肛門窩的分支是？"
+ },
+ {
+  "id": "re-4-25",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 25,
+  "stem": "An opening of ejaculatory duct is located in ________.",
+  "options": [
+   "membranous urethra",
+   "prostate sinus",
+   "urethral crest",
+   "seminal colliculus"
+  ],
+  "answer": 3,
+  "explain": "**精阜（seminal colliculus）**。前列腺的小管則開在兩旁的前列腺竇。",
+  "tags": [],
+  "zh": "射精管開在哪裡？"
+ },
+ {
+  "id": "re-4-27",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 27,
+  "stem": "Which zone of prostate is closest to the prostate urethra?",
+  "options": [
+   "Peripheral Zone",
+   "Central Zone",
+   "Transition Zone"
+  ],
+  "answer": 2,
+  "explain": "**過渡區**。良性肥大長在這裡，所以先出現排尿困難。",
+  "tags": [],
+  "zh": "前列腺哪一區最靠近尿道？"
+ },
+ {
+  "id": "re-4-28",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 28,
+  "stem": "In the ________, the mitochondria will form the middle piece of sperm.",
+  "options": [
+   "Golgi phase",
+   "acrosome phase",
+   "cap phase",
+   "maturation phase"
+  ],
+  "answer": 1,
+  "explain": "**頂體期（acrosome phase）**。",
+  "tags": [],
+  "zh": "粒線體在哪個時期排成中段？"
+ },
+ {
+  "id": "re-4-29",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 29,
+  "stem": "Which of the following has the same arranged muscle layers?",
+  "options": [
+   "Seminal Vesicle and Prostate",
+   "Epididymis and Ejaculatory Duct",
+   "Seminal Vesicle and Ductus Deferens",
+   "Proximal End of Ureter and Urinary Bladder",
+   "Distal End of Ureter and Ductus Deferens"
+  ],
+  "answer": 4,
+  "explain": "**輸尿管遠端和輸精管**，都是縱、環、縱。",
+  "tags": [],
+  "zh": "哪兩個的肌肉排列一樣？"
+ },
+ {
+  "id": "re-4-30",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 30,
+  "stem": "Which of the following is NOT included in the spermatic cord?",
+  "options": [
+   "Testicular Artery",
+   "Gubernaculum",
+   "Ductus Deferens",
+   "Autonomic Nerves",
+   "Pampiniform Venous Plexus"
+  ],
+  "answer": 1,
+  "explain": "**睪丸引帶**在睪丸下面。精索裡有輸精管、動脈、蔓狀靜脈叢、神經、淋巴。",
+  "tags": [],
+  "zh": "哪個不在精索裡？"
+ },
+ {
+  "id": "re-4-31",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 31,
+  "stem": "Which of the following descriptions about mediastinum testis is INCORRECT?",
+  "options": [
+   "At the superior pole of testis.",
+   "With thickness of tunica albuginea.",
+   "Traversed by rete testis.",
+   "Radiating numerous incomplete septula testis toward the inner surface of testis.",
+   "A place for blood vessels to pass through as they enter or leave the testis."
+  ],
+  "answer": 0,
+  "explain": "它在睪丸**後緣**，不是上極。",
+  "tags": [],
+  "zh": "關於睪丸縱隔，哪個錯誤？"
+ },
+ {
+  "id": "re-4-32",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 32,
+  "stem": "Sertoli cells do NOT concern with ________.",
+  "options": [
+   "anti-Mullerian hormone (AMH)",
+   "androgen binding protein (ABP)",
+   "phagocytosis",
+   "blood testis barrier",
+   "desmosome junctions at the Sertoli cell basal lamina interface"
+  ],
+  "answer": 4,
+  "explain": "細胞和基底膜之間是**半橋粒**，不是橋粒。",
+  "tags": [],
+  "zh": "Sertoli 細胞和哪個無關？"
+ },
+ {
+  "id": "re-4-33",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 33,
+  "stem": "Which of the following structures gives the luminal surface a sawtooth appearance?",
+  "options": [
+   "Epididymis",
+   "Seminal Vesicle",
+   "Efferent Ductules",
+   "Ductus Deferens",
+   "Rete Testis"
+  ],
+  "answer": 2,
+  "explain": "**輸出小管**，高矮細胞交錯。高的有纖毛，把精子往前撥。",
+  "tags": [],
+  "zh": "哪個的管腔面呈鋸齒狀？"
+ },
+ {
+  "id": "re-4-34",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 34,
+  "stem": "Internal spermatic fascia comes from ________.",
+  "options": [
+   "external oblique abdominis",
+   "internal oblique abdominis",
+   "transverse abdominal muscle",
+   "transversali fascia",
+   "parietal peritoneum"
+  ],
+  "answer": 3,
+  "explain": "**腹橫筋膜**。",
+  "tags": [],
+  "zh": "內精索筋膜來自？"
+ },
+ {
+  "id": "re-4-36",
+  "source": "考古（泌尿解剖組織一）",
+  "num": 36,
+  "stem": "Smooth muscle is contained in ________.",
+  "options": [
+   "spermatic cord covering",
+   "scrotum",
+   "urogenital diaphragm",
+   "pelvic diaphragm",
+   "tunica vaginalis Urinary system：解剖組織"
+  ],
+  "answer": 1,
+  "explain": "**陰囊的肉膜（dartos）**。提睪肌是骨骼肌。",
+  "tags": [],
+  "zh": "哪裡有平滑肌？"
+ },
+ {
+  "id": "re-7-8",
+  "source": "國考練習（系上整理）",
+  "num": 8,
+  "stem": "在男性，下列何者經常經由直腸進行觸診？",
+  "options": [
+   "膀胱",
+   "前列腺",
+   "輸尿管",
+   "輸精管"
+  ],
+  "answer": 1,
+  "explain": "**前列腺**。癌多長在周邊區，靠後面，手指摸得到。",
+  "tags": []
+ },
+ {
+  "id": "re-7-9",
+  "source": "國考練習（系上整理）",
+  "num": 9,
+  "stem": "精索內筋膜（internal spermatic fascia）衍生自前腹壁的何種結構？",
+  "options": [
+   "腹外斜肌（external oblique muscle）",
+   "腹內斜肌（internal oblique muscle）",
+   "腹橫筋膜（transversalis fascia）",
+   "腹橫肌腱膜（aponeurosis of transversus abdominis）"
+  ],
+  "answer": 2,
+  "explain": "**腹橫筋膜**。",
+  "tags": []
+ },
+ {
+  "id": "re-7-10",
+  "source": "國考練習（系上整理）",
+  "num": 10,
+  "stem": "直接型腹股溝疝氣（direct inguinal hernia）好發於下列何處？",
+  "options": [
+   "腹股溝外側窩（lateral inguinal fossa）",
+   "腹股溝內側窩（medial inguinal fossa）",
+   "膀胱上窩（supravesical fossa）",
+   "鼠蹊韌帶（inguinal ligament）的下側"
+  ],
+  "answer": 1,
+  "explain": "**腹股溝內側窩**，在腹壁下動脈的內側（Hesselbach 三角）。間接型從外側的深環進去。",
+  "tags": []
+ },
+ {
+  "id": "re-7-12",
+  "source": "國考練習（系上整理）",
+  "num": 12,
+  "stem": "關於陰莖（penis），下列敘述何者正確？",
+  "options": [
+   "陰莖背動脈（dorsal artery of penis）走在陰莖背面，位於巴克氏筋膜（Buck's fascia）的淺層",
+   "陰莖海綿體（corpus cavernosum）血液的供應，主要來自陰莖背動脈（dorsal artery of penis）",
+   "陰莖深背靜脈（deep dorsal vein of penis）走在陰莖背面，位於巴克氏筋膜的深層",
+   "陰莖沒有淋巴管的分布"
+  ],
+  "answer": 2,
+  "explain": "**深背靜脈在 Buck 筋膜的深層**，背動脈和背神經也在深層。海綿體的血來自深動脈。",
+  "tags": []
+ },
+ {
+  "id": "re-7-14",
+  "source": "國考練習（系上整理）",
+  "num": 14,
+  "stem": "王老先生接受手術摘除前列腺時，外科醫師應避免傷害下列何者，以免將來出現陰莖勃起問題？",
+  "options": [
+   "陰部神經（pudendal nerve）",
+   "陰莖背神經（dorsal nerve of the penis）",
+   "腹下神經（hypogastric nerve）",
+   "骨盆內臟神經（pelvic splanchnic nerve）"
+  ],
+  "answer": 3,
+  "explain": "**骨盆內臟神經**（勃起是副交感）。它的分支海綿體神經貼著前列腺兩側走。",
+  "tags": []
+ },
+ {
+  "id": "re-7-19",
+  "source": "國考練習（系上整理）",
+  "num": 19,
+  "stem": "下列何者會與細精管的基底板（basal lamina of seminiferous tubule）相接觸？",
+  "options": [
+   "精母細胞（spermatocyte）",
+   "精原細胞（spermatogonium）",
+   "精細胞（spermatid）",
+   "精子（spermatozoa）"
+  ],
+  "answer": 1,
+  "explain": "**精原細胞**坐在基底板上，血液直接餵它。",
+  "tags": []
+ },
+ {
+  "id": "re-7-21",
+  "source": "國考練習（系上整理）",
+  "num": 21,
+  "stem": "下列關於睪丸支持細胞（Sertoli cell）的敘述，何者正確？",
+  "options": [
+   "在青春期之後具有複製能力",
+   "主要藉由黏連接合（adherens junction）形成睪丸支持細胞間接合複合體（Sertoli cell-to-Sertoli cell junctional complex）",
+   "可形成血睪障壁（blood-testis barrier）",
+   "僅具有外分泌（exocrine）功能"
+  ],
+  "answer": 2,
+  "explain": "**形成血睪障壁**。它還餵精子、吃殘體，分泌 inhibin、ABP、AMH。",
+  "tags": []
+ },
+ {
+  "id": "re-7-22",
+  "source": "國考練習（系上整理）",
+  "num": 22,
+  "stem": "精子生成（spermatogenesis）過程中，下列何者在第一次減數分裂（meiosis I）完成時產生？",
+  "options": [
+   "精原細胞（spermatogonium）",
+   "初級精母細胞（primary spermatocyte）",
+   "次級精母細胞（secondary spermatocyte）",
+   "精細胞（spermatid）"
+  ],
+  "answer": 2,
+  "explain": "**次級精母細胞**，很快又分裂，切片很難看到。",
+  "tags": []
+ },
+ {
+  "id": "re-7-24",
+  "source": "國考練習（系上整理）",
+  "num": 24,
+  "stem": "精子成型過程（spermiogenesis）是指下列何項？",
+  "options": [
+   "由精母細胞（spermatogonia）轉換為初級精母細胞（primary spermatocytes）",
+   "精原細胞脫離塞托利氏細胞（Sertoli cell）",
+   "精子在副睪（epididymis）內轉換為具有受精能力之精子（spermatozoa）",
+   "由精細胞（spermatid）轉換為成熟之精子（spermatozoa）"
+  ],
+  "answer": 3,
+  "explain": "**精細胞變成精子**。",
+  "tags": []
+ },
+ {
+  "id": "re-7-25",
+  "source": "國考練習（系上整理）",
+  "num": 25,
+  "stem": "有關男性生殖系統之組織，下列敘述何者錯誤？",
+  "options": [
+   "萊迪氏細胞腫瘤（Leydig cell tumors）大多屬良性",
+   "精子及精原細胞（spermatogenic cells）內具有特定分子，被免疫系統辨識為外來而非自身的",
+   "男性結紮手術是將輸精管（ductus deferens）分離、綁緊並切斷",
+   "良性前列腺腫大（benign prostatic hypertrophy, BPH）好發於其周圍區（peripheral zone）"
+  ],
+  "answer": 3,
+  "explain": "良性肥大長在**過渡區**。長在周邊區的是癌。",
+  "tags": []
+ },
+ {
+  "id": "re-7-26",
+  "source": "國考練習（系上整理）",
+  "num": 26,
+  "stem": "會製造睪固酮（testosterone）的細胞是：",
+  "options": [
+   "萊迪氏細胞（Leydig cell）",
+   "塞托利氏細胞（Sertoli cell）",
+   "管周邊細胞（peritubular cell）",
+   "產精細胞（spermatogenic cell）"
+  ],
+  "answer": 0,
+  "explain": "**Leydig 細胞**，受 LH 控制。",
+  "tags": []
+ },
+ {
+  "id": "re-7-27",
+  "source": "國考練習（系上整理）",
+  "num": 27,
+  "stem": "人類之精原細胞（spermatogonium）發育成為成熟的精子約需幾天？",
+  "options": [
+   "2 天",
+   "16 天",
+   "32 天",
+   "74 天"
+  ],
+  "answer": 3,
+  "explain": "約 **74 天**，再加副睪兩週。所以生活改善後，精液要等三個月才看得到變化。",
+  "tags": []
+ },
+ {
+  "id": "re-8-5",
+  "source": "考古（106 年）",
+  "num": 5,
+  "stem": "Which of the following structures contains skeletal muscle fibers?",
+  "options": [
+   "Scrotum",
+   "Covering of spermatic cord",
+   "Prostate",
+   "Vas deferens"
+  ],
+  "answer": 1,
+  "explain": "**精索的包膜**，裡面有提睪肌。",
+  "tags": [],
+  "zh": "哪個有骨骼肌？"
+ },
+ {
+  "id": "re-8-7",
+  "source": "考古（106 年）",
+  "num": 7,
+  "stem": "Which of the following structures is within the urogenital diaphragm and the sides of membranous urethra?",
+  "options": [
+   "intraepithelial gland",
+   "urethral gland",
+   "Cowper's gland",
+   "opening of bulbourethral gland"
+  ],
+  "answer": 2,
+  "explain": "**Cowper 腺（尿道球腺）**。",
+  "tags": [],
+  "zh": "在泌尿生殖橫膈裡、膜部尿道兩旁的是？"
+ },
+ {
+  "id": "re-8-8",
+  "source": "考古（106 年）",
+  "num": 8,
+  "stem": "Which of the following structures is possessed the thickest muscle layer?",
+  "options": [
+   "Epididymis",
+   "vas deferens",
+   "penis",
+   "opening of bulbourethral gland"
+  ],
+  "answer": 1,
+  "explain": "**輸精管**，摸起來像電線。",
+  "tags": [],
+  "zh": "哪個的肌肉層最厚？"
+ },
+ {
+  "id": "re-9-36",
+  "source": "考古（107 年）",
+  "num": 36,
+  "stem": "The Corpus spongiosum does not form .",
+  "options": [
+   "glans penis",
+   "crus of penis",
+   "Bulb of penis",
+   "sponge urethra"
+  ],
+  "answer": 1,
+  "explain": "**陰莖腳（crus）**來自陰莖海綿體。",
+  "tags": [],
+  "zh": "尿道海綿體不形成哪個？"
+ },
+ {
+  "id": "re-9-46",
+  "source": "考古（107 年）",
+  "num": 46,
+  "stem": "Which zone of prostate is largest?",
+  "options": [
+   "peripheral zone",
+   "central zone",
+   "transition zone"
+  ],
+  "answer": 0,
+  "explain": "**周邊區，70%**。",
+  "tags": [],
+  "zh": "前列腺哪一區最大？"
+ },
+ {
+  "id": "re-11-3",
+  "source": "考古（109 年）",
+  "num": 3,
+  "stem": "Which of the followings is located in the basal compartment of the seminiferous tubule?",
+  "options": [
+   "Early spermatid",
+   "Spermatogonia",
+   "Secondary spermatocyte",
+   "Late spermatid",
+   "Sperm"
+  ],
+  "answer": 1,
+  "explain": "**精原細胞**。",
+  "tags": [],
+  "zh": "細精管的基底隔間裡有什麼？"
+ },
+ {
+  "id": "re-11-4",
+  "source": "考古（109 年）",
+  "num": 4,
+  "stem": "Which of the following might not play a role on cooling the temperature of testis?",
+  "options": [
+   "Dartos muscle",
+   "Testicular artery",
+   "Testis descents into the scrotum",
+   "Cremaster muscle",
+   "Pampiniform plexus"
+  ],
+  "answer": 1,
+  "explain": "**睪丸動脈**帶來熱血。蔓狀靜脈叢、肉膜、提睪肌才會調溫。",
+  "tags": [],
+  "zh": "哪個不幫睪丸降溫？"
+ },
+ {
+  "id": "re-11-5",
+  "source": "考古（109 年）",
+  "num": 5,
+  "stem": "The residual body detached from spermatids is phagocytosed by",
+  "options": [
+   "Leydig cell",
+   "Sperm",
+   "Myoid cell",
+   "Macrophage",
+   "Sertoli cell"
+  ],
+  "answer": 4,
+  "explain": "**Sertoli 細胞**。",
+  "tags": [],
+  "zh": "精細胞掉下來的殘體被誰吃掉？"
+ },
+ {
+  "id": "re-11-13",
+  "source": "考古（109 年）",
+  "num": 13,
+  "stem": "Which of the following matches is correct?",
+  "options": [
+   "Erection: parasympathetic nerve and ischiocavernosus",
+   "Ejaculation: sympathetic nerve and ischiocavernosus",
+   "Erection: sympathetic nerve and ischiocavernosus",
+   "Ejaculation: parasympathetic nerve and bulbospongiosus",
+   "Erection: sympathetic nerve and bulbospongiosus"
+  ],
+  "answer": 0,
+  "explain": "**勃起：副交感＋坐骨海綿體肌**。射精：交感＋球海綿體肌。記 Point and Shoot。",
+  "tags": [],
+  "zh": "哪個配對正確？"
+ },
+ {
+  "id": "re-12-11",
+  "source": "考古（110 年）",
+  "num": 11,
+  "stem": "Primary spermatocyte is located in the of seminiferous tubule.",
+  "options": [
+   "basal compartment",
+   "adluminal compartment",
+   "lumen",
+   "basement membrane"
+  ],
+  "answer": 1,
+  "explain": "**近腔隔間**。它剛形成時在基底側，開始減數分裂後穿過障壁過去。",
+  "tags": [],
+  "zh": "初級精母細胞在細精管的哪裡？"
+ },
+ {
+  "id": "re-12-13",
+  "source": "考古（110 年）",
+  "num": 13,
+  "stem": "The _____ run in the center of each corpora cavernosa",
+  "options": [
+   "arteries of the bulb of the penis",
+   "deep arteries of the penis",
+   "dorsal arteries of the penis",
+   "external pudendal arteries"
+  ],
+  "answer": 1,
+  "explain": "**陰莖深動脈**。它的螺旋動脈一放鬆，血就灌進來。",
+  "tags": [],
+  "zh": "每條陰莖海綿體中央走什麼？"
+ },
+ {
+  "id": "re-12-14",
+  "source": "考古（110 年）",
+  "num": 14,
+  "stem": "Which secretion of the following is not found in semen?",
+  "options": [
+   "prostate gland",
+   "corpus cavernosum",
+   "bulbourethral gland",
+   "seminal vesicle"
+  ],
+  "answer": 1,
+  "explain": "**陰莖海綿體**不是腺體。儲精囊占六成，前列腺三成。",
+  "tags": [],
+  "zh": "精液裡沒有哪個的分泌物？"
+ },
+ {
+  "id": "re-12-20",
+  "source": "考古（110 年）",
+  "num": 20,
+  "stem": "Which one located at the medial side of seminal vesicle?",
+  "options": [
+   "urinary bladder",
+   "prostate",
+   "vas deferens",
+   "ejaculatory duct"
+  ],
+  "answer": 2,
+  "explain": "**輸精管壺腹**。",
+  "tags": [],
+  "zh": "儲精囊內側是什麼？"
+ },
+ {
+  "id": "re-18-6",
+  "source": "考古（生殖生理）",
+  "num": 6,
+  "stem": "下列何者可釋放 NO 而引發 Penile erection? ① Parasympathetic nerves ② Cavernous nerves ③ Endothelial cells ④ Vascular smooth muscle cells",
+  "options": [
+   "1,2 only",
+   "2,3 only",
+   "1,3 only",
+   "3,4 only"
+  ],
+  "answer": 1,
+  "explain": "**海綿體神經和內皮細胞**。",
+  "tags": []
+ },
+ {
+  "id": "re-18-16",
+  "source": "考古（生殖生理）",
+  "num": 16,
+  "stem": "Cavernous nerve 會釋放下列何物質引發 Penile erection?",
+  "options": [
+   "Acetylcholine",
+   "Epinephrine",
+   "Norepinephrine",
+   "Nitric oxide"
+  ],
+  "answer": 3,
+  "explain": "**一氧化氮（NO）** → cGMP → 平滑肌放鬆。",
+  "tags": []
+ },
+ {
+  "id": "re-18-45",
+  "source": "考古（生殖生理）",
+  "num": 45,
+  "stem": "Which of the following statements is correct? (89)",
+  "options": [
+   "FSH stimulates Sertoli cells to produce testosterone.",
+   "LH stimulates Sertoli cells to produce testosterone.",
+   "FSH stimulates Leydig cells to produce testosterone.",
+   "LH stimulates Leydig cells to produce testosterone."
+  ],
+  "answer": 3,
+  "explain": "**LH 刺激 Leydig 做睪固酮**。FSH 刺激 Sertoli。記 L 對 L、S 對 S。",
+  "tags": [],
+  "zh": "哪個正確？"
+ },
+ {
+  "id": "re-18-46",
+  "source": "考古（生殖生理）",
+  "num": 46,
+  "stem": "Which of the following statements about Sertoli cells is NOT correct? (89)",
+  "options": [
+   "Sertoli cells nourish developing sperm.",
+   "Sertoli cells secrete luminal fluid, including androgens.",
+   "Sertoli cells secrete the protein hormone inhibin.",
+   "Sertoli cells phagocytize defective sperms."
+  ],
+  "answer": 1,
+  "explain": "**它不分泌雄性素**，只分泌結合雄性素的蛋白。",
+  "tags": [],
+  "zh": "關於 Sertoli 細胞，哪個錯誤？"
+ },
+ {
+  "id": "re-18-47",
+  "source": "考古（生殖生理）",
+  "num": 47,
+  "stem": "Mullerian inhibiting substance (MIS), which causes the primordial female duct system to regress, is secreted by:(89)",
+  "options": [
+   "Leydig cells",
+   "Spermatogonia",
+   "Sertoli cells",
+   "Granulosa cells"
+  ],
+  "answer": 2,
+  "explain": "**Sertoli 細胞**。",
+  "tags": [],
+  "zh": "讓原始女性管道退化的 MIS 由誰分泌？"
+ },
+ {
+  "id": "re-19-19",
+  "source": "考古（104 年）",
+  "num": 19,
+  "stem": "下列何者與造成 Penile erection 最無關？",
+  "options": [
+   "Sympathetic nerve activation",
+   "Parasympathetic nerve activation",
+   "Increased cGMP concentrations",
+   "Increased nitric oxide release"
+  ],
+  "answer": 0,
+  "explain": "**交感活化**和勃起最無關，它讓血管收縮。",
+  "tags": []
+ },
+ {
+  "id": "re-19-23",
+  "source": "考古（104 年）",
+  "num": 23,
+  "stem": "有關 AMH 的敘述，下列何者錯誤？",
+  "options": [
+   "在男性主要是由 Leydig 分泌",
+   "在女性主要是由 Granulosa 所分泌",
+   "在男性的主要作用是防止 Müllerian ducts 轉變成 uterus",
+   "在女性的主要作用是限制 primary follicles 的形成數目"
+  ],
+  "answer": 0,
+  "explain": "AMH 在男性由 **Sertoli** 分泌。女性由顆粒細胞分泌，抽血可以看卵巢庫存。",
+  "tags": []
+ },
+ {
+  "id": "re-19-25",
+  "source": "考古（104 年）",
+  "num": 25,
+  "stem": "下列有關 testosterone 的敘述，何者錯誤？",
+  "options": [
+   "可經 5α-reductase 將其轉換成 Dihydrotestosterone",
+   "可經 Aromatase 將其轉換成 Estradiol",
+   "可以影響 Spermatogenesis",
+   "Testosterone 對 Androgen receptor 的結合能力比 Dihydrotestosterone 強"
+  ],
+  "answer": 3,
+  "explain": "**DHT 結合力比較強**。外生殖器、前列腺、鬍子、雄性禿都靠它。",
+  "tags": []
+ },
+ {
+  "id": "re-22-46",
+  "source": "考古（107 年內分泌）",
+  "num": 46,
+  "stem": "Mesonephric ducts 在男性胚胎會發育成？",
+  "options": [
+   "Appendix testis",
+   "Prostate",
+   "Testis",
+   "Epididymis"
+  ],
+  "answer": 3,
+  "explain": "**副睪**。中腎管在男性變成副睪、輸精管、儲精囊、射精管。",
+  "tags": []
+ },
+ {
+  "id": "re-25-11",
+  "source": "國考練習（系上整理）",
+  "num": 11,
+  "stem": "下列有關男性生殖的敘述，何者錯誤？",
+  "options": [
+   "testosterone 由 Leydig cell 所分泌",
+   "follicle-stimulating hormone 由 anterior pituitary 所分泌",
+   "follicle-stimulating hormone 可促進精細胞成熟（spermatid maturation）",
+   "gonadotropin-releasing hormone 由 anterior pituitary 所分泌"
+  ],
+  "answer": 3,
+  "explain": "**GnRH 由下視丘分泌**，不是腦下垂體。",
+  "tags": []
+ },
+ {
+  "id": "re-25-26",
+  "source": "國考練習（系上整理）",
+  "num": 26,
+  "stem": "以下有關性腺（gonad）分化的敘述，何者正確？",
+  "options": [
+   "性腺索（gonadal cord）在女性發育成原始濾泡（primordial follicles）",
+   "皮質索（cortical cord）在男性發育成副睪（epididymis）",
+   "性腺索（gonadal cord）在男性發育成細精管（seminiferous tubules）",
+   "皮質索（cortical cord）在女性發育成輸卵管（oviduct）"
+  ],
+  "answer": 2,
+  "explain": "**性腺索在男性變成細精管**。",
+  "tags": []
+ },
+ {
+  "id": "re-25-27",
+  "source": "國考練習（系上整理）",
+  "num": 27,
+  "stem": "下列何者分泌穆勒氏抑制物（Müllerian inhibiting substance, MIS），使副中腎管（paramesonephric duct）退化？",
+  "options": [
+   "睪丸支持細胞（Sertoli cell）",
+   "睪丸間質細胞（Leydig cell）",
+   "原始生殖細胞（primordial germ cell）",
+   "濾泡細胞（follicular cell）"
+  ],
+  "answer": 0,
+  "explain": "**Sertoli 細胞**。",
+  "tags": []
+ },
+ {
+  "id": "re-25-28",
+  "source": "國考練習（系上整理）",
+  "num": 28,
+  "stem": "左、右尿道褶（urethral fold）於胚胎發育的何時不融合便會導致尿道下裂（hypospadias）？",
+  "options": [
+   "第三個月末",
+   "第四個月末",
+   "第五個月末",
+   "第六個月末"
+  ],
+  "answer": 0,
+  "explain": "**第三個月末**。尿道褶沒從後往前拉起拉鍊，開口就留在陰莖腹側。",
+  "tags": []
+ },
+ {
+  "id": "re-25-29",
+  "source": "國考練習（系上整理）",
+  "num": 29,
+  "stem": "下列何者是參與引發睪丸下降至陰囊（testis descent）的重要因子，而此與精子生成能力密切相 關？",
+  "options": [
+   "激活素（activin）",
+   "雄性素（androgen）",
+   "沃氏管退化因子（Wolffian duct regression factor）",
+   "血管內皮生長因子（vascular endothelial growth factor）"
+  ],
+  "answer": 1,
+  "explain": "**雄性素**。睪丸不下降，太熱做不出精子，也增加癌症風險。",
+  "tags": []
+ },
+ {
+  "id": "h-rm1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "間接型腹股溝疝氣從哪裡出來？",
+  "options": [
+   "腹壁下動脈內側",
+   "腹壁下動脈外側，經深環",
+   "股管",
+   "白線"
+  ],
+  "answer": 1,
+  "explain": "**間接型從深環（外側）進**，沿著沒關好的鞘狀突走進陰囊，常見於小孩和年輕人。直接型從 Hesselbach 三角（內側）頂出來，多是老人。記 MD：Medial＝Direct。",
+  "tags": []
+ },
+ {
+  "id": "h-rm2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "睪丸癌最先轉移到哪裡的淋巴結？",
+  "options": [
+   "腹股溝淺淋巴結",
+   "主動脈旁淋巴結",
+   "髂外淋巴結",
+   "腋下淋巴結"
+  ],
+  "answer": 1,
+  "explain": "睪丸從**後腹腔 L2 附近**掉下來，淋巴照原路回去。陰囊的皮膚才走腹股溝，所以不能從陰囊切開取睪丸。",
+  "tags": []
+ },
+ {
+  "id": "h-rm3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "男性吃 5α-reductase 抑制劑（finasteride）治攝護腺肥大，體內會怎樣？",
+  "options": [
+   "睪固酮和 DHT 都下降",
+   "DHT 下降，睪固酮不變或略升",
+   "雌激素消失",
+   "LH 大增"
+  ],
+  "answer": 1,
+  "explain": "它擋住**睪固酮變成 DHT**。前列腺和毛囊靠 DHT 長，所以腺體縮小、掉髮變慢。",
+  "tags": []
+ },
+ {
+  "id": "h-rm4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "XY 個體的雄性素受體完全壞掉，外觀和內部會是？",
+  "options": [
+   "男性外觀，有子宮",
+   "女性外觀，沒有子宮，睪丸在腹腔或鼠蹊",
+   "女性外觀，有子宮和卵巢",
+   "完全正常男性"
+  ],
+  "answer": 1,
+  "explain": "**完全型雄性素不敏感**：DHT 沒用，外生殖器走女性路線。但 Sertoli 照樣分泌 **AMH**，所以沒有子宮。兩條路分開看就懂。",
+  "tags": []
+ },
+ {
+  "id": "h-rm5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "打外來睪固酮健身的人，睪丸變小、精子變少，為什麼？",
+  "options": [
+   "睪固酮直接殺死精子",
+   "負回饋壓低 LH 和 FSH，睪丸內的睪固酮反而變低",
+   "血睪障壁破掉",
+   "雌激素缺乏"
+  ],
+  "answer": 1,
+  "explain": "精子需要**睪丸裡面**極高的睪固酮（血中的幾十倍）。外來的把 LH 壓掉，Leydig 停工，局部濃度崩掉。",
+  "tags": []
+ },
+ {
+  "id": "h-rm6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "吃硝酸甘油的心臟病人為什麼不能吃威而鋼？",
+  "options": [
+   "兩個都抑制 PDE5",
+   "一個增加 cGMP，一個不讓它分解，血壓會垮掉",
+   "會造成低血糖",
+   "會抵銷藥效"
+  ],
+  "answer": 1,
+  "explain": "硝酸甘油給 NO，**cGMP 大量生成**；威而鋼擋住 PDE5，cGMP 不分解。全身血管一起放鬆，血壓可能致命地低。",
+  "tags": []
+ }
+]

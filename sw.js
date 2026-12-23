@@ -1,5 +1,5 @@
 /* 這一版的檔案存一份，之後直接用存的（不問網路）。換版只要改這裡和 index.html 的版本號 */
-const N="40",C="67h-"+N,CORE=["./","index.html","assets/style.css","assets/ui.css","assets/app.js","assets/cloud.js","assets/flow.js","data/quotes.json","data/cell.json","assets/cell.js","assets/crew.js","assets/guide.js","data/cloud.json","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/search.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","data/roots.json","manifest.webmanifest","assets/icon-192.png"];
+const N="41",C="67h-"+N,CORE=["./","index.html","assets/style.css","assets/ui.css","assets/app.js","assets/cloud.js","assets/flow.js","data/quotes.json","data/cell.json","assets/cell.js","assets/crew.js","assets/guide.js","data/cloud.json","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/search.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","data/roots.json","manifest.webmanifest","assets/icon-192.png"];
 /* GitHub Pages 偶爾會回 503，等一下再試一次 */
 const nap=ms=>new Promise(r=>setTimeout(r,ms));
 async function grab(req,n=2){for(let i=0;;i++){try{const r=await fetch(req,{cache:"no-cache"});if(r.status<500&&r.status!==429||i>=n)return r}catch(e){if(i>=n)throw e}await nap(400*(i+1)*(i+1))}}
