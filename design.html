@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-mode="calm" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>67Hour 設計系統</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/ui.css"><link rel="stylesheet" href="assets/theme.css">
+<style>.sw2{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px;padding:0;list-style:none}.sw2 i{display:block;height:58px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--line)}.sw2 b{display:block;font-size:15px}.sw2 small{color:var(--mut);font-size:14px}.demo{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0 20px}main.ds h2{border-top:1px solid var(--line);padding-top:26px}main.ds li{margin:6px 0}</style></head>
+<body><header><a class="brand" href="index.html">67Hour</a><div id="mode" role="group" aria-label="模式"><button value="calm" aria-pressed="true">平時</button><button value="sprint" aria-pressed="false">衝刺</button><button value="dark" aria-pressed="false">平時深色</button></div></header>
+<main class="ds"><h1>設計系統</h1><p>這頁直接用網站的樣式檔。切換上面的模式，下面的元件會跟著變。變數都在 <code>assets/theme.css</code>。</p>
+<h2>兩個模式的個性</h2><ul><li><b>平時</b>：醫學雜誌。大標用宋體，內文用黑體。靠字級、留白和細線分層。</li><li><b>衝刺</b>：起跑線。粗黑體、斜體數字、速度線。進場有速度，作答時安靜。</li></ul>
+<h2>顏色</h2><ul class="sw2" id="sw"></ul><ul><li>一個畫面只有一個填滿的主按鈕，用 <code>--acc</code>。</li><li>珊瑚紅 <code>--coral</code> 是小紅血球的顏色，另外只用在考試倒數。</li><li>衝刺的黃綠只給主動作、目前進度和少數重點，不拿來寫內文。</li><li>對錯一定同時有顏色和文字。</li></ul>
+<h2>字體</h2><p class="head" style="font-size:44px;line-height:1.25;margin:10px 0">疱疹、痘、腺與其他 DNA 病毒</p><p>展示標題用 <code>--f-head</code>，只裁進標題會用到的字。改了科目、章節名或首頁文案，要重跑 <code>python3 tools/font.py</code>。內文最小 14px，教材內文 17px 以上。</p>
+<h2>按鈕</h2><div class="demo"><button class="pri">主動作</button><button>次要動作</button><button aria-pressed="true">選中的選項</button><button class="lnk">文字動作</button></div><ul><li>可以點的東西至少 44px 高。</li><li>次要動作用文字加底線，不要做成第二顆填滿的按鈕。</li></ul>
+<div class="demo"><div class="seg3" role="group"><button aria-pressed="false">期中</button><button aria-pressed="true">期末</button><button aria-pressed="false">全部</button></div></div>
+<h2>卡片和細線</h2><div class="qcard"><p class="stem" style="margin:0">題目、考卷、表單用卡片，因為裡面有事要做。</p></div><p>目錄、清單、今天的進度用細線分隔，不裝框。</p>
+<h2>間距、圓角、動態</h2><ul><li>間距：4、8、12、16、24、36、56。</li><li>圓角：平時的卡片 14、按鈕 10；衝刺的卡片 8、按鈕 6。</li><li>動態：切換模式只動一次，約 0.2 秒。系統設定「減少動態」時完全不動。沒有循環動畫。</li></ul></main>
+<script>const d=document.documentElement.dataset,N={"--bg":"頁面底","--card":"卡片","--ink":"文字","--mut":"次要文字","--line":"細線","--fill":"選項底","--acc":"主動作","--vein":"重點字","--coral":"小紅血球","--ok":"答對","--art":"答錯"};
+const sw=()=>{const c=getComputedStyle(document.documentElement);document.getElementById("sw").innerHTML=Object.entries(N).map(([k,t])=>`<li><i style="background:var(${k})"></i><b>${t}</b><small>${k} ${c.getPropertyValue(k)}</small></li>`).join("")};sw();
+document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{d.mode=b.value==="sprint"?"sprint":"calm";d.theme=b.value==="calm"?"light":"dark";document.querySelectorAll("#mode button").forEach(x=>x.setAttribute("aria-pressed",x===b));sw()})</script></body></html>

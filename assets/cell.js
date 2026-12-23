@@ -12,13 +12,13 @@ window.Cell={
     this.used[ev]=[...(p.length>1?u:[]),s];return s;
   },
   /* 放在頁面裡的一句，不會浮動 */
-  quip(ev,face=0){const s=this.line(ev);return s?el("p",{class:"quip"+(this.mad()?" mad":"")},rbc(this.mad()?4+(ev.length%2):face),el("span",{},s)):null},
+  quip(ev,face=0){const s=this.line(ev);return s?el("p",{class:"quip"+(this.mad()?" mad":"")},rbc(this.mad()?(/^(bad3|low)$/.test(ev)?6:4)+(ev.length%2):face),el("span",{},s)):null},
   score(p){return this.quip(p>=.85?"high":p>=.5?"mid":"low",p>=.85?3:p>=.5?0:2)},
   busy(){return !!(document.querySelector(".exam,dialog[open]")||location.hash.startsWith("#/exam/run")||document.hidden)},
   pop(ev,face=0){
     const now=Date.now();if(this.box||this.busy()||now-this.last<this.gap)return false;
     const s=this.line(ev);if(!s)return false;this.last=now;
-    const b=this.box=el("div",{class:"pop"+(this.mad()?" mad":"")},rbc(this.mad()?4+(ev.length%2):face),el("p",{role:"status"},s),el("button",{type:"button","aria-label":"關閉",onclick:()=>{this.gap=Math.min(this.gap*2,36e5);this.hide()}},"✕"));
+    const b=this.box=el("div",{class:"pop"+(this.mad()?" mad":"")},rbc(this.mad()?(/^(bad3|low)$/.test(ev)?6:4)+(ev.length%2):face),el("p",{role:"status"},s),el("button",{type:"button","aria-label":"關閉",onclick:()=>{this.gap=Math.min(this.gap*2,36e5);this.hide()}},"✕"));
     document.body.append(b);let t=setTimeout(()=>this.hide(),7e3);
     b.onpointerenter=()=>clearTimeout(t);b.onpointerleave=()=>{clearTimeout(t);t=setTimeout(()=>this.hide(),2500)};return true;
   },
