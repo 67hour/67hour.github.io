@@ -11,11 +11,13 @@ const Cloud=(()=>{
     const last=c=>+new Date(c?.f?.last_review||0);o.cards={...b.cards};for(const k in a.cards||{})if(!o.cards[k]||last(a.cards[k])>=last(o.cards[k]))o.cards[k]=a.cards[k];
     o.step={...b.step};for(const k in a.step||{})o.step[k]={...o.step[k],...a.step[k]};
     o.day={...b.day};for(const k in a.day||{}){const x=o.day[k]||[0,0];o.day[k]=[Math.max(x[0],a.day[k][0]),Math.max(x[1],a.day[k][1])]}
-    o.fav={...b.fav,...a.fav};o.exam={...b.exam,...a.exam};
+    o.fav={...b.fav,...a.fav};o.exam={...b.exam,...a.exam};o.guess={...b.guess,...a.guess};
+    /* 考試取最後改的那份，刪除也算一次修改；護照的章取最早那天 */
+    const E={};for(const x of [...(b.exams||[]),...(a.exams||[])])if(!E[x.id]||(x.up||0)>=(E[x.id].up||0))E[x.id]=x;o.exams=Object.values(E);o.pass={...b.pass};for(const k in a.pass||{})o.pass[k]=Math.min(a.pass[k],o.pass[k]||1/0);
     const u=(x,y,f)=>[...new Map([...(y||[]),...(x||[])].map(v=>[f(v),v])).values()];
     o.log=u(a.log,b.log,v=>v[0]+v[1]).sort((x,y)=>x[1]-y[1]).slice(-5000);o.exh=u(a.exh,b.exh,v=>v.t).sort((x,y)=>y.t-x.t).slice(0,40);return o;
   }
-  const strip=s=>{const {ex,cram,run,runs,...r}=s;return r};
+  const strip=s=>{const {ex,cram,run,runs,rounds,ret,said,...r}=s;return r};
   async function pull(S){await fresh();if(!T)return null;const r=await call("/rest/v1/progress?select=state,updated_at&user_id=eq."+T.id);return r[0]?merge(S,r[0].state):null}
   async function push(S){await fresh();if(!T)return;await call("/rest/v1/progress?on_conflict=user_id",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({user_id:T.id,state:strip(S),updated_at:new Date().toISOString()})})}
   const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");

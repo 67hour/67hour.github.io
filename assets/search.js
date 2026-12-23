@@ -53,7 +53,7 @@ const Find=(()=>{
     if(isQ(x)){
       const q=x.q,out=el("div"),show=()=>{out.replaceChildren(explain(q,true,true));box.classList.add("shown");btn.hidden=true};
       const btn=el("button",{type:"button",class:"pri",onclick:show},"看答案",kbd("Enter"));
-      const box=el("div",{class:"pv q"},el("p",{class:"stem"},...lit(q.stem,v),zhq(q)),q.accept?null:el("ol",{class:"flat"},q.options.map((o,i)=>el("li",{class:q.ans.includes(i)?"key":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(q,i))))),
+      const box=el("div",{class:"pv q"},el("p",{class:"stem"},stem(q)),q.accept?null:el("ol",{class:"flat"},q.options.map((o,i)=>el("li",{class:q.ans.includes(i)?"key":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(q,i))))),
         el("div",{class:"tabs"},btn,el("a",{class:"btn",href:"#/find/one/"+encodeURIComponent(q.key),onclick:close},"做這題")),out);
       box.enter=()=>btn.hidden?null:show();return box;
     }

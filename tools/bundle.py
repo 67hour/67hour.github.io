@@ -1,9 +1,10 @@
 """把每科的小檔案包成一個 data/<科目>/all.json，網站只抓這一個。改過 data/ 就要重跑：python3 tools/bundle.py"""
 import datetime, functools, json, pathlib, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-import ref
+import ref, lang
 R = pathlib.Path(__file__).resolve().parent.parent / "data"
 
+LANG = functools.lru_cache(None)(lang.build)
 REF = functools.lru_cache(None)(ref.build)
 
 def updated(f):
@@ -13,12 +14,16 @@ def updated(f):
 
 def build(d):
     out = {}
+    L = LANG()[0].get(d.name, {})
     for f in sorted(d.iterdir()):
-        if f.name == "all.json" or f.suffix not in (".json", ".txt", ".svg"): continue
+        if f.name in ("all.json", "lang.json", "en.txt", "mx.txt") or f.suffix not in (".json", ".txt", ".svg"): continue
         t = f.read_text(encoding="utf-8")
         out[f.name] = json.loads(t) if f.suffix == ".json" else t
         if f.name.endswith(".questions.json"):
             for q in out[f.name]:
+                # lk：原題是哪一種（en 全英文、mx 中文為主、x 英文題幹配中文選項）；en、mx：補上的版本
+                q["lk"] = "x" if lang.kind(q) == "mx" and lang.stem_en(q) else lang.kind(q)
+                q.update(L.get(f"{f.name.split('.')[0]}/{q['id']}", {}))
                 if (d.name, q["id"]) in REF(): q["r"] = REF()[(d.name, q["id"])]
     out["~upd"] = {f.name.split(".")[0]: updated(f) for f in sorted(d.glob("*.teach.txt"))}
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
