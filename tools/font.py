@@ -15,6 +15,11 @@ def chars():
     for a, b in re.findall(r"/\* 首頁文案開始 \*/(.*?)/\* 首頁文案結束 \*/()", s, re.S): t += a
     # 各頁的 h1、圖解課標題
     t += "".join(re.findall(r'el\("h1",\{[^}]*\},([^\n]{0,80})', s))
+    # 實力頁和衝刺頁的標題是拼出來的，整份的中文字都收（註解除外）
+    for f in ("passport.js", "sprint.js"):
+        t += "".join(re.findall(r"[\u3400-\u9fff]", re.sub(r"/\*.*?\*/", "", (R/"assets"/f).read_text(encoding="utf-8"), flags=re.S)))
+    # 首頁的語錄也用標題字，每次隨機一句
+    t += "".join(x["t"] for x in json.loads((R/"data/lines.json").read_text(encoding="utf-8")))
     for f in R.glob("data/*/guide.json"): t += "".join(l["t"] for l in json.loads(f.read_text(encoding="utf-8")).get("lessons", []))
     for x in ix["subjects"]: t += "".join(y["title"] for y in x.get("sets") or [])
     t += "".join(map(chr, range(32, 127))) + "，。、：；？！（）「」．·—–…→−％０１２３４５６７８９一二三四五六日月年週天分題章節科學期考前後上下大中小"
