@@ -696,7 +696,7 @@ const V={
       el("div",{class:"front"+(fresh||EDIT?" one":"")},fresh||EDIT?setup():cover(next,t),fresh||EDIT?null:todaySide(n,next,t),hello(1)),
       fresh||EDIT?null:weakCh(),
       el("div",{class:"tochd"},el("h2",{},"目錄"),terms(t)),
-      el("ul",{class:"toc"},rows.map(([s,all,ready,done,nat])=>el("li",{class:ready||nat?null:"empty"},el("a",{href:"#/"+s.id},el("b",{},s.title),el("span",{},ready?(done?`讀完 ${done} / ${ready} 章`:`${ready} 章，還沒開始`):nat?"國考題庫":"待加教材"),ready&&done?el("i",{class:"track pg","aria-hidden":"true"},el("i",{style:`width:${done/ready*100}%`})):null)))),
+      el("ul",{class:"toc"},rows.map(([s,all,ready,done,nat])=>el("li",{class:ready||nat?null:"empty"},el("a",{href:"#/"+s.id},el("b",{},s.title),el("span",{},ready?(done?`讀完 ${done} / ${ready} 章`:`${ready} 章，${Object.keys(S.step).some(k=>k.startsWith(s.id+"/")&&Object.keys(S.step[k]).length)?"讀到一半":"還沒開始"}`):nat?"國考題庫":"待加教材"),ready&&done?el("i",{class:"track pg","aria-hidden":"true"},el("i",{style:`width:${done/ready*100}%`})):null)))),
       activity(),old?el("p",{class:"mut"},S.saved?"超過兩週沒有備份了。":"還沒有備份過學習紀錄。",el("a",{href:"#/data"},"下載備份")):null];
   },
   async resume(){

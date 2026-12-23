@@ -159,6 +159,6 @@ html[data-mode=sprint][data-theme]{
 @media(max-width:374px){html[data-mode][data-theme]{& header{gap:0;padding-inline:8px}& .brand{font-size:16px}& #mode button{padding-inline:7px}}html[data-mode=calm][data-theme] .toc span{white-space:normal;text-align:right}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media(max-width:760px){
-  html[data-mode=calm][data-theme] .again .rows a{display:block}html[data-mode=calm][data-theme] .again .rows small{display:block;margin-top:2px}
+  html[data-mode=calm][data-theme] .again .rows a{display:block}html[data-mode=calm][data-theme] .again .rows small{display:block;margin-top:2px;text-align:left}
   html[data-mode=sprint][data-theme] .lines path:first-child{clip-path:inset(0 0 45% 28%)}
 }
