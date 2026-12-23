@@ -381,6 +381,14 @@ function spread(qs,n){
   const g={};shuffle(qs).sort((a,b)=>isPast(b)-isPast(a)||(b.rep?.length||0)-(a.rep?.length||0)).forEach(q=>(g[q.tags?.[0]||"其他"]||=[]).push(q));
   const l=shuffle(Object.values(g)),out=[];while(out.length<n&&l.some(x=>x.length))for(const x of l)if(x.length&&out.length<n)out.push(x.shift());return shuffle(out);
 }
+/* 自己出題：各章輪流抽，題數比章數少時先輪到做得少的章；章內先沒做過、再答錯過、最後做對過 */
+const chOf=q=>q.key.split("/")[1];
+function evenly(qs,n){
+  const g={},rk=q=>!S.q[q.key]?0:S.q[q.key].l===0?1:2;for(const q of spread(qs,qs.length))(g[chOf(q)]||=[]).push(q);
+  const l=shuffle(Object.values(g)).map(x=>({x:x.sort((a,b)=>rk(a)-rk(b)),d:x.filter(q=>S.q[q.key]).length/x.length})).sort((a,b)=>a.d-b.d).map(o=>o.x),out=[];
+  while(out.length<n&&l.some(x=>x.length))for(const x of l)if(x.length&&out.length<n)out.push(x.shift());return shuffle(out);
+}
+const share=(qs,n)=>{const c=new Set(qs.map(chOf)).size;if(c<2||!n)return "";return n<c?`選了 ${c} 章但只有 ${n} 題，這次會有 ${c-n} 章抽不到，先抽你做得少的章。想每章都練到，要選 ${c} 題以上或少選幾章。`:n>=qs.length?"":`${c} 章平均分，每章約 ${Math.floor(n/c)}${n%c?" 到 "+Math.ceil(n/c):""} 題，先出沒做過和答錯過的。`};
 const left=ms=>{const m=Math.max(0,Math.ceil(ms/6e4)),d=Math.floor(m/1440),h=Math.floor(m%1440/60);return (d?d+" 天 ":"")+(h?h+" 小時 ":"")+(d?"":m%60+" 分")};
 /* 公告範圍：衝刺和模擬考共用 mocks 的 sections */
 const mocksOf=sid=>packs.flatMap(p=>p.mocks||[]).concat(IX.mocks||[]).filter(m=>m.subject===sid);
@@ -484,8 +492,9 @@ async function practice(sid,only){
       cs.length>1?el("div",{class:"fld",role:"group","aria-label":"章節"},el("span",{},"章節（可複選，不選就是全部）"),el("div",{class:"tabs"},cs.map(c=>el("button",{type:"button","aria-pressed":String(f.ch.includes(c.id)),onclick(){f.ch=f.ch.includes(c.id)?f.ch.filter(x=>x!==c.id):[...f.ch,c.id];draw()}},c.title)))):"",
       pool.some(x=>isNat(x.q))&&pool.some(x=>!isNat(x.q))?seg("來源",{all:"全部",past:"學校考古",nat:"國考",new:"練習題"},f.src,set("src")):"",
       seg("範圍",{all:"全部",new:"沒做過",bad:"答錯過",fav:"收藏"},f.st,set("st")),seg("題型",KIND,f.kind,set("kind")),
-      seg("題數",{10:"10",20:"20",50:"50",all:"全部"},f.n,set("n")),seg("作答方式",{one:"逐題看答案",set:"整組批改",flip:"翻卡"},f.how,set("how")),
-      el("div",{class:"tabs"},h.length?el("button",{class:"pri go",onclick(){const l=spread(h,n);panel.replaceWith(out);out.replaceChildren(el("p",{},el("button",{onclick:route},"回到篩選")),...(f.how==="set"?quiz(l):[drill(l.map(q=>({q,flip:f.how==="flip"})))]));scrollTo(0,0)}},`開始，${n} 題`):null,el("span",{class:"mut","aria-live":"polite",style:"align-self:center"},h.length?`符合 ${h.length} 題`:"沒有符合的題目，放寬條件試試。")))};
+      seg("題數",{5:"5",10:"10",20:"20",30:"30",50:"50",all:"全部"},f.n,set("n")),seg("作答方式",{one:"逐題看答案",set:"整組批改",flip:"翻卡"},f.how,set("how")),
+      share(h,n)?el("p",{class:"mut"},share(h,n)):"",
+      el("div",{class:"tabs"},h.length?el("button",{class:"pri go",onclick(){const l=evenly(h,n);panel.replaceWith(out);out.replaceChildren(el("p",{},el("button",{onclick:route},"回到篩選")),...(f.how==="set"?quiz(l):[drill(l.map(q=>({q,flip:f.how==="flip"})))]));scrollTo(0,0)}},`開始，${n} 題`):null,el("span",{class:"mut","aria-live":"polite",style:"align-self:center"},h.length?`符合 ${h.length} 題`:"沒有符合的題目，放寬條件試試。")))};
   const kw=el("input",{type:"search",id:"pk2",value:f.kw,placeholder:"例如：等容收縮、IgA、112-1",onchange(){f.kw=kw.value;draw()},onkeydown(e){if(e.key==="Enter"){e.preventDefault();f.kw=kw.value;draw()}}});
   const panel=el("section",{class:"filter"},el("div",{class:"fld"},el("label",{for:"pk2"},"關鍵字"),kw),body);draw();
   return [el("p",{class:"mut"},el("a",{href:"#/"+sid},s.title)),el("h1",{},"練習"),only?null:scope(s),panel];
@@ -501,6 +510,26 @@ async function mockPaper(sid,m){
   const {qs}=await bank(sid,"all",1),used=new Set(qs.filter(q=>isMulti(q)||q.accept).map(q=>q.key)),keys=[],pts=[];
   for(const x of m.sections){const [a]=[x.chapters||[]],p=qs.filter(q=>!used.has(q.key)&&(!a.length||a.some(c=>c==="nat"?isNat(q):q.key.startsWith(sid+"/"+c+"/")))&&(!x.tags||(q.tags||[]).some(t=>x.tags.includes(t))));for(const q of spread(p,x.n)){used.add(q.key);keys.push(q.key);pts.push(x.points/x.n)}}
   return startExam({title:m.title,keys,pts,min:m.minutes});
+}
+/* 自己出一份：科目 → 期中／期末 → 章節 → 來源 → 題數 */
+async function maker(ready,id){
+  const m=S.mk={sid:"",ch:{},src:"all",n:"20",...S.mk};if(id&&ready.some(([s])=>s.id===id))m.sid=id;
+  if(!ready.some(([s])=>s.id===m.sid)){const T=S.term||IX.now;m.sid=(ready.find(([s])=>s.term===T)||ready[0])[0].id}
+  const box=el("div",{class:"start filter"});
+  const draw=async()=>{const sid=m.sid,s=subject(sid),{qs}=await bank(sid,partOf(s));if(sid!==m.sid)return;save();
+    const pool=qs.filter(q=>!isMulti(q)&&!q.accept),has=new Set(pool.map(chOf)),cs=inPart(s,withNat(s,chapters(s))).filter(c=>has.has(c.id)),ch=(m.ch[sid]||[]).filter(x=>has.has(x));
+    const h=pool.filter(q=>(!ch.length||ch.includes(chOf(q)))&&(m.src==="all"||(m.src==="past"?isPast(q)&&!isNat(q):S.q[q.key]?.l!==1))),n=Math.min(+m.n,h.length),e=[...new Set(s.chapters.map(c=>c.exam).filter(Boolean))].sort((a,b)=>a==="期中"?-1:1);
+    const set=k=>v=>{m[k]=v;draw()},pt=partOf(s),name=ch.length===1?cs.find(c=>c.id===ch[0]).title:(pt==="all"?"":pt)+(ch.length?`自選 ${ch.length} 章`:"模擬考");
+    box.replaceChildren(
+      el("div",{class:"fld"},el("label",{for:"ms"},"科目"),el("select",{id:"ms",onchange(){m.sid=this.value;draw()}},ready.map(([x])=>el("option",{value:x.id,selected:x.id===sid},x.title)))),
+      e.length?el("div",{class:"fld",role:"group","aria-label":"考試範圍"},el("span",{},"考試範圍"),el("div",{class:"seg3"},[...e,"all"].map(p=>el("button",{type:"button","aria-pressed":String(pt===p),onclick(){S.part[sid]=p;m.ch[sid]=[];draw()}},p==="all"?"全部":p)))):"",
+      both(s)?natSwitch(draw):"",
+      cs.length>1?el("div",{class:"fld",role:"group","aria-label":"章節"},el("span",{},"章節（可複選，不選就是上面的整個範圍）"),el("div",{class:"tabs"},cs.map(c=>el("button",{type:"button","aria-pressed":String(ch.includes(c.id)),onclick(){m.ch[sid]=ch.includes(c.id)?ch.filter(x=>x!==c.id):[...ch,c.id];draw()}},c.title)),ch.length?el("button",{type:"button",class:"moreq",onclick(){m.ch[sid]=[];draw()}},"清除"):null)):"",
+      seg("題目",{all:"全部",past:"只要學校考古",todo:"沒做過和答錯過"},m.src,set("src")),
+      seg("題數（每題約 48 秒）",{5:"5",10:"10",20:"20",30:"30",50:"50",80:"80",100:"100"},m.n,set("n")),
+      share(h,n)?el("p",{class:"mut"},share(h,n)):"",
+      el("div",{class:"tabs"},h.length?el("button",{class:"pri go",type:"button",onclick(){const l=evenly(h,n);startExam({title:`${s.title}：${name}`,keys:l.map(q=>q.key),pts:l.map(()=>100/l.length),min:Math.max(3,Math.round(l.length*.8))})}},`開始，${n} 題`):null,el("span",{class:"mut","aria-live":"polite",style:"align-self:center"},h.length?`範圍內有 ${h.length} 題`:"這個範圍沒有符合的題目，換個條件試試。")))};
+  await draw();return box;
 }
 async function examRun(){
   const e=S.ex;if(!e)return [el("h1",{},"沒有進行中的考卷"),el("a",{class:"btn",href:"#/exam"},"選一份考卷")];
@@ -614,10 +643,9 @@ const V={
         bad.length?el("section",{},el("h2",{},`檢討錯題，${bad.length} 題`),drill(bad.map(q=>({q})))):el("p",{},"全對，沒有要檢討的題目。")]}
     const ms=packs.flatMap(p=>p.mocks||[]).concat(IX.mocks||[]).filter(m=>!subject(id)||m.subject===id),ys=[];for(let y=115;y>=110;y--)for(const t of [2,1])ys.push([y,t]);
     const ready=[];for(const s of IX.subjects)if(!subject(id)||s.id===id){const n=(await questions(s)).length;if(n>=10&&s.id!=="nat-1")ready.push([s,n])}
-    const sel=el("select",{id:"ms"},ready.map(([s,n])=>el("option",{value:s.id},`${s.title}（${n} 題）`))),num=el("select",{id:"mn2"},[20,30,50,80,100].map(n=>el("option",{value:n},n+" 題")));num.value=50;
     return [el("h1",{},"模擬考"),S.ex?el("p",{},el("a",{class:"btn hot",href:"#/exam/run"},"繼續："+S.ex.title)):null,
       ms.length?el("section",{},el("h2",{},"照公告配分"),el("ul",{class:"rows"},ms.map(m=>el("li",{},el("div",{class:"stick",style:"position:static;border:0"},el("b",{},m.title),el("span",{class:"mut"},`${m.sections.reduce((a,x)=>a+x.n,0)} 題，${m.minutes} 分鐘，滿分 ${m.sections.reduce((a,x)=>a+x.points,0)}`),el("button",{class:"pri",onclick:()=>mockPaper(m.subject,m)},"開始")))))):null,
-      ready.length?el("section",{},el("h2",{},"自己出一份"),el("form",{class:"start",onsubmit(ev){ev.preventDefault();const n=+num.value;mockPaper(sel.value,{title:subject(sel.value).title+"模擬考",minutes:Math.round(n*.8),sections:[{points:100,n}]})}},el("div",{class:"fld"},el("label",{for:"ms"},"科目"),sel),el("div",{class:"fld"},el("label",{for:"mn2"},"題數（每題約 48 秒）"),num),el("p",{},el("button",{class:"pri go"},"開始模擬考")))):null,
+      ready.length?el("section",{},el("h2",{},"自己出一份"),await maker(ready,id)):null,
       !subject(id)||id==="nat-1"?el("section",{},el("h2",{},"一階國考"),el("p",{class:"mut"},"每份 100 題、120 分鐘，時間到自動交卷。真卷的答案採用考選部公告，含更正答案。隨機卷依各學科的實際題數比例抽題。"),
         el("div",{class:"tabs"},[1,2].map(w=>el("button",{class:"pri",onclick:()=>natMix(w)},"隨機卷 "+MED[w]))),
         el("div",{class:"tw"},el("table",{class:"power"},el("thead",{},el("tr",{},["考卷",MED[1],MED[2]].map(x=>el("th",{scope:"col"},x)))),el("tbody",{},ys.map(([y,t])=>el("tr",{},el("th",{scope:"row"},`${y} 年第${t===1?"一":"二"}次`),[1,2].map(w=>el("td",{},el("button",{onclick:()=>natPaper(`${y}-${t}-${w}`)},"開始"))))))))):null,
