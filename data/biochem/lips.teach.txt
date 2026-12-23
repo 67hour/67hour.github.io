@@ -37,3 +37,7 @@ HDL 上的 apoA-I 會活化 **LCAT**，把撿到的膽固醇加上脂肪酸變�
 **PE 可以變 PC，不能倒著走**：靠 SAM（AdoMet）給三次甲基。
 常考：磷脂質多半負責結構，只有 **PI（phosphatidylinositol）** 負責傳訊息。它變成 PIP₂，被 PLC 切成 **IP₃（放出內質網的鈣）** 和 **DAG（活化 PKC）**。
 ::q b2m2-4,b2m2-14,b2m2-9,b2m2-10
+## 6. 想深一層
+::ask 為什麼吃 statin 真正降血脂的，不只是少做膽固醇？ || 細胞裡膽固醇少了，**SREBP 進核**，多做 LDL 受體，把血中的 LDL 抓進來。PCSK9 會拆這個受體，所以抗 PCSK9 能再加強。沒有受體的同合子，兩種藥都效果差。
+用這幾題確認你真的懂：
+::q d-bio-lips-1,d-bio-lips-2

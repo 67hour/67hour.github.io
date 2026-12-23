@@ -36,3 +36,7 @@
 **B12 只管兩件事**：把 homocysteine 變成 Met，和把 methylmalonyl-CoA 變成 succinyl-CoA。
 ::ask 貧血病人，怎麼分是缺葉酸還是缺 B12？ || 兩個都會 homocysteine 升高。**只有 B12 缺乏 methylmalonic acid 會高**，也才會有神經症狀。
 ::q b2m4-27,b2m4-25
+## 7. 想深一層
+::ask 肝硬化病人吃一塊大牛排或腸胃出血後會神智不清，為什麼？ || 血也是蛋白質。腸內菌把它變成**氨**，肝處理不了，又有側枝繞過肝。Lactulose 讓腸道變酸，NH₃ 變 NH₄⁺ 就吸不回去，跟著大便走。
+用這幾題確認你真的懂：
+::q d-bio-amin-1,d-bio-amin-2

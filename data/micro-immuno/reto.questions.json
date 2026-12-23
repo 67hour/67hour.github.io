@@ -1,687 +1,717 @@
 [
-{
-"id": "w9-29",
-"source": "考古 W9",
-"num": 29,
-"stem": "一位 22 歲的男性最近感到不適，並發覺自己體重驟減 30 磅，最近更發生輕微的發燒等流感症狀，並患有鵝口瘡(thrush)，伴隨嚴重而頻繁的腹瀉，此外亦有呼吸困難的現象，經肺部 X 光檢查顯示兩側有浸潤現象，在糞便檢體中測出梨形鞭毛蟲(Giardia)，此患者最可能被何病原菌感染而造成上述之病徵？(國考)",
-"options": [
-"疱疹病毒(herpesvirus)",
-"細小病毒 B19(parvovirus B19)",
-"人類免疫缺乏病毒(HIV)",
-"流行性感冒病毒(influenza virus)"
-],
-"answer": 2,
-"explain": "體重驟降、鵝口瘡、慢性腹瀉（Giardia）、雙側肺浸潤（考慮 PJP）→ 細胞免疫缺損，指向 HIV。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n17",
-"source": "原創新題",
-"stem": "HIV 感染早期，病毒主要使用的共受體為何？",
-"options": [
-"CXCR4",
-"CCR5",
-"CD28",
-"ICAM-1"
-],
-"answer": 1,
-"explain": "早期以 CCR5 (M-tropic) 為主；晚期部分病人出現用 CXCR4 (T-tropic) 的病毒。CCR5-Δ32 純合子對感染有抗性。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n18",
-"source": "原創新題",
-"stem": "Raltegravir 抑制 HIV 生命週期的哪個步驟？",
-"options": [
-"病毒套膜與細胞膜融合",
-"以 RNA 為模板合成 DNA",
-"病毒 DNA 嵌入宿主染色體",
-"多蛋白質切割與病毒成熟"
-],
-"answer": 2,
-"explain": "-tegravir 是 integrase 抑制劑。-navir 才是蛋白酶抑制劑。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n19",
-"source": "原創新題",
-"stem": "關於 HIV 蛋白酶抑制劑的作用，下列敘述何者正確？",
-"options": [
-"阻止病毒進入細胞",
-"產生的病毒顆粒無法成熟、沒有感染力",
-"使已整合的 provirus 被切除",
-"抑制宿主 RNA polymerase II"
-],
-"answer": 1,
-"explain": "Gag-Pol 多蛋白質切不開，出芽的病毒停在未成熟狀態。所有現行藥物都清不掉 provirus。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n20",
-"source": "原創新題",
-"stem": "HTLV-1 引起成人 T 細胞白血病，主要透過何者？",
-"options": [
-"攜帶 src 致癌基因",
-"Tax 蛋白活化宿主生長基因",
-"E6、E7 分解 p53 與 Rb",
-"gp120 直接裂解 T 細胞"
-],
-"answer": 1,
-"explain": "HTLV-1 不帶癌基因，靠 Tax 轉錄活化 IL-2、IL-2R 等基因，潛伏 30–50 年後約 5% 發病。帶 src 的是 Rous sarcoma virus。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n21",
-"source": "原創新題",
-"stem": "Prion 與病毒相比，下列何者為 prion 的特性？",
-"options": [
-"含有極短的 RNA 基因體",
-"可引起強烈的發炎與干擾素反應",
-"胺基酸序列改變才具有感染性",
-"由正常蛋白質改變構形而來，不含核酸"
-],
-"answer": 3,
-"explain": "PrPˢᶜ 與 PrPᶜ 的序列相同，只是 α-helix 變成 β-sheet。它不含核酸，也不引起免疫反應。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n22",
-"source": "原創新題",
-"stem": "HIV 病人 CD4 T 細胞 80 /µL，出現發燒、乾咳、低血氧，X 光呈雙側瀰漫性浸潤。最可能的病原為何？",
-"options": [
-"Streptococcus pneumoniae",
-"Pneumocystis jirovecii",
-"Mycoplasma pneumoniae",
-"Influenza A virus"
-],
-"answer": 1,
-"explain": "CD4 < 200 最具指標性的伺機感染是 PJP，表現為亞急性乾咳、低血氧、雙側間質浸潤。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n23",
-"source": "原創新題",
-"stem": "下列 HIV 蛋白與功能的配對，何者錯誤？",
-"options": [
-"gp41：膜融合",
-"Tat：促進病毒基因轉錄",
-"Nef：增加細胞表面 CD4 表現",
-"integrase：將病毒 DNA 嵌入宿主基因體"
-],
-"answer": 2,
-"explain": "Nef 會**降低**表面 CD4 與 MHC I。這樣可避免重複感染，也躲開 CTL。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "n24",
-"source": "原創新題",
-"stem": "Kuru 的傳播方式為何？",
-"options": [
-"輸血",
-"蚊蟲叮咬",
-"食用受感染的人類腦組織",
-"吸入氣膠"
-],
-"answer": 2,
-"explain": "巴布亞紐幾內亞 Fore 族的喪葬儀式食用亡者腦組織而傳播。變異型 CJD 則和食用 BSE 牛肉有關。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "f108-76",
-"source": "108 期末考古",
-"num": 76,
-"stem": "Which part of HIV facilitates its attachment to TH cells?",
-"accept": [
-"gp120",
-"gp 120"
-],
-"explain": "gp120 接 CD4 與共受體；gp41 負責融合。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "f108-77",
-"source": "108 期末考古",
-"num": 77,
-"stem": "HIV 感染骨髓系細胞（巨噬細胞）時，除了 CD4 之外主要的共受體是？",
-"accept": [
-"CCR5"
-],
-"explain": "巨噬細胞以 CCR5 為主；T 細胞在晚期可用 CXCR4。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "f108-79",
-"source": "108 期末考古",
-"num": 79,
-"stem": "Who was honoured \"The father of tumour virus\"?",
-"accept": [
-"Peyton Rous",
-"Rous"
-],
-"explain": "Rous 在 1911 年發現雞肉瘤可用無細胞濾液傳播，1966 年得諾貝爾獎。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "f108-80",
-"source": "108 期末考古",
-"num": 80,
-"stem": "Name one human prion disease (English).",
-"accept": [
-"CJD",
-"Creutzfeldt-Jakob disease",
-"Kuru",
-"vCJD",
-"GSS",
-"FFI",
-"Fatal familial insomnia"
-],
-"explain": "人類：CJD、vCJD、GSS、FFI、Kuru。動物：scrapie、BSE。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "f114-27",
-"source": "114 期末記題",
-"num": 27,
-"stem": "AIDS 的病原體屬於哪一類？",
-"options": [
-"病毒",
-"細菌",
-"原蟲",
-"立克次體"
-],
-"answer": 0,
-"explain": "AIDS（後天免疫缺乏症候群）的病原是 HIV，屬反轉錄病毒科的慢病毒屬。",
-"tags": [
-"反轉錄病毒與 prion"
-],
-"note": "題幹沒有記到，從前後題推測是問 AIDS，選項照錄。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"對。HIV 是反轉錄病毒。",
-"錯。細菌是 AIDS 之後的伺機感染，例如結核。",
-"錯。弓形蟲也是伺機感染。",
-"錯。沒有關係。"
-]
-},
-{
-"id": "f114-28",
-"source": "114 期末記題",
-"num": 28,
-"stem": "下列何者不是 HIV 的傳染途徑？",
-"options": [
-"血液",
-"性行為",
-"母子垂直",
-"親密接觸（擁抱、親吻）"
-],
-"answer": 3,
-"explain": "HIV 靠血液、性行為、母子垂直（懷孕、生產、哺乳）傳染。一般接觸不會傳染。",
-"tags": [
-"反轉錄病毒與 prion"
-],
-"note": "題幹沒有記到，由選項推測。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"會。輸血、共用針頭。",
-"會。全球最主要的途徑。",
-"會。懷孕、生產、餵母乳都可能。",
-"不會，選它。病毒在唾液很少，完整皮膚也擋得住。"
-]
-},
-{
-"id": "f114-29",
-"source": "114 期末記題",
-"num": 29,
-"stem": "關於反轉錄病毒，何者錯誤？",
-"options": [
-"有兩條單股 RNA",
-"DNA 分子會與宿主結合形成 provirus",
-"帶有 reverse transcriptase",
-"Simple retrovirus 帶有 gag、env、pol 及調節基因（tat、rev、tax、rex）"
-],
-"answer": 3,
-"explain": "簡單型只有 gag、pol、env 三個基因。tat、rev（HIV）和 tax、rex（HTLV）是複雜型才有的調節基因。",
-"tags": [
-"反轉錄病毒與 prion"
-],
-"note": "題幹沒有記到，由選項推測是問何者錯誤。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"對。兩條相同的 (+)RNA。",
-"對。嵌入後叫 provirus，跟著細胞一輩子。",
-"對。所有反轉錄病毒都帶。",
-"錯，所以選它。簡單型只有 gag、pol、env。"
-]
-},
-{
-"id": "f114-30",
-"source": "114 期末記題",
-"num": 30,
-"stem": "關於反轉錄病毒的複製，何者錯誤？",
-"options": [
-"DNA 只結合固定區域",
-"基因體為兩套 RNA",
-"以宿主 tRNA 當作引子",
-"帶有 reverse transcriptase"
-],
-"answer": 0,
-"explain": "嵌入酶把病毒 DNA 插進宿主染色體，位置大致隨機，沒有固定區域。其餘三項都對。",
-"tags": [
-"反轉錄病毒與 prion"
-],
-"note": "題幹沒有記到，由選項推測是問何者錯誤。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"錯，所以選它。嵌入位置大致隨機，偏好正在轉錄的區域。",
-"對。兩套 RNA，可以重組。",
-"對。HIV 用的是 lysine 的 tRNA。",
-"對。病毒顆粒裡就帶著。"
-]
-},
-{
-"id": "f114-31",
-"source": "114 期末記題",
-"num": 31,
-"stem": "下列關於 HIV 感染過程敘述何者錯誤？",
-"options": [
-"急性感染期時 CD8 T cell 可以有效殺死受感染的細胞",
-"HIV 感染過程不會有任何抗體產生，因此容易導致受感染細胞死亡",
-"在急性期之後，病程進入潛伏期（latent period），此時血液內病毒量下降並為無症狀時期",
-"到感染後期，CD4 T cell 量低於一個程度後無法維持 CD8 T cell 活性，病毒大量增加，最終導致免疫缺陷"
-],
-"answer": 1,
-"explain": "HIV 感染會產生抗體，篩檢就是驗抗體。問題是病毒一直突變，抗體壓不住它。",
-"tags": [
-"反轉錄病毒與 prion"
-],
-"note": "記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"對。CD8 出現後病毒量才下降。",
-"錯，所以選它。會產生抗體，篩檢就是驗它。",
-"對。沒症狀，但淋巴結裡持續複製。",
-"對。CD8 需要 CD4 幫忙。"
-]
-},
-{
-"id": "f114-32",
-"source": "114 期末記題",
-"num": 32,
-"stem": "有關 PrPᶜ 跟 PrPˢᶜ，何者錯誤？",
-"options": [
-"兩者其實只差在構型",
-"兩者皆具有 protease resistance",
-"PrPˢᶜ 會導致羊搔癢症",
-"PrPᶜ 轉換率（protein turnover）較高"
-],
-"answer": 1,
-"explain": "只有致病型 PrPˢᶜ 抗蛋白酶，正常型 PrPᶜ 會被分解。所以 PrPᶜ 更新快，PrPˢᶜ 更新慢而堆積。",
-"tags": [
-"反轉錄病毒與 prion"
-],
-"note": "原檔第四項寫成「PrPˢᶜ 轉型率較高」。照那樣寫它也是錯的，會有兩個答案，所以這裡改回 PrPᶜ。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"對。胺基酸序列相同，只是摺法不同。",
-"錯，所以選它。只有致病型才抗蛋白酶。",
-"對。羊搔癢症、狂牛症、CJD 都是。",
-"對。正常型幾小時就換掉，致病型會堆積。"
-]
-},
-{
-"id": "t21",
-"source": "依今年上課內容出的新題",
-"stem": "HIV 感染後期 CD4 T 細胞快速下降，與下列何者最有關？",
-"options": [
-"nef 缺失使 CD4 表現增加",
-"gag 突變使 capsid 更穩定",
-"pol 突變使 reverse transcriptase 失去活性",
-"env 突變使 gp120 改用 CXCR4"
-],
-"answer": 3,
-"explain": "從 CCR5（M-tropic）轉為 CXCR4（T-tropic），幾乎所有 CD4 T 都可感染。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "t22",
-"source": "依今年講義出的新題",
-"stem": "HIV 進入細胞時，主要負責促成膜融合的蛋白是？",
-"options": [
-"gp120",
-"gp41",
-"integrase",
-"p24"
-],
-"answer": 1,
-"explain": "gp120 接 CD4 與 co-receptor。gp41 是穿膜蛋白，負責 fusion。p24 是 capsid。",
-"note": "對照：講義 p12、p14",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "t23",
-"source": "依今年上課內容出的新題",
-"stem": "關於 HIV 感染者體內的抗體，下列何者正確？",
-"options": [
-"只在 AIDS 期才開始出現抗體",
-"因為 CD4 T 細胞受損，完全不會產生抗體",
-"會產生 anti-HIV 抗體，但無法清除病毒",
-"抗體出現後病毒會被完全清除"
-],
-"answer": 2,
-"explain": "抗體從早期就出現並持續存在，但 gp120 會突變、高度醣化，病毒還能細胞間傳播，所以清不掉。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "t24",
-"source": "依今年上課內容出的新題",
-"stem": "HTLV-1 的 Tax 蛋白如何促成白血病？",
-"options": [
-"把病毒自帶的 oncogene 插入宿主基因",
-"活化 IL-2 與其受體基因，並抑制 checkpoint 和 DNA repair",
-"直接溶解 CD4 T 細胞，使骨髓代償增生",
-"切斷 p24，使病毒顆粒成熟"
-],
-"answer": 1,
-"explain": "HTLV-1 不 cytolytic，也沒有自帶 oncogene，靠 Tax 間接轉形，所以潛伏期很長。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "t25",
-"source": "依今年講義出的新題",
-"stem": "下列何者是 PrPSc 的特徵（相對於 PrPC）？",
-"options": [
-"β-sheet 為主、單體、可被 protease 分解",
-"α-helix 為主、單體、抗 protease",
-"α-helix 為主、多聚體、位於細胞膜",
-"β-sheet 為主、多聚體、抗 protease"
-],
-"answer": 3,
-"explain": "PrPC 是 α-helix、單體、在細胞膜、可被分解、幾小時就更新。PrPSc 相反。",
-"note": "對照：講義 p42",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "t26",
-"source": "依今年上課內容出的新題",
-"stem": "關於 prion 病，下列何者錯誤？",
-"options": [
-"對輻射與 formaldehyde 有抗性",
-"致病物質不含核酸",
-"感染後會引起明顯的 interferon 反應",
-"潛伏期可長達數十年"
-],
-"answer": 2,
-"explain": "Prion 是宿主自己的蛋白錯摺，沒有免疫反應、interferon 或發炎。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev106",
-"source": "原創題",
-"stem": "Which feature is shared by all retroviruses but NOT by HBV?",
-"options": [
-"Reverse transcriptase",
-"Enveloped virion",
-"Integrase that inserts provirus into host chromosome",
-"Partially double-stranded DNA genome"
-],
-"answer": 2,
-"explain": "HBV 也有反轉錄酶，但沒有 integrase，不形成 provirus。Retrovirus：兩條相同 (+)ssRNA、RT＋integrase＋tRNA primer。",
-"zh": "哪個特徵是所有反轉錄病毒都有、但 HBV 沒有？",
-"ozh": [
-"",
-"有套膜的病毒顆粒",
-"把前病毒插入宿主染色體的嵌入酶",
-"部分雙股的 DNA 基因體"
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev107",
-"source": "原創題",
-"stem": "In early HIV infection, the virus mainly uses which co-receptor together with CD4?",
-"options": [
-"CXCR4",
-"CCR5",
-"CD21",
-"DC-SIGN only"
-],
-"answer": 1,
-"explain": "早期 R5（M-tropic）用 CCR5，先耗損腸道 GALT 的 CCR5⁺ 記憶 CD4 T 細胞；晚期 env 突變轉為 X4（CXCR4, T-tropic）。CD21 是 EBV 受體。",
-"zh": "HIV 感染早期，除了 CD4，主要用哪個共同受體？",
-"ozh": [
-"",
-"",
-"",
-"只有 DC-SIGN"
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev108",
-"source": "原創題",
-"stem": "Which HIV structural gene product mediates membrane fusion after gp120 binds CD4?",
-"options": [
-"gp41 (env)",
-"p24 (gag)",
-"Integrase (pol)",
-"Tat"
-],
-"answer": 0,
-"explain": "env → gp120（結合 CD4＋co-receptor）＋gp41（融合）。gag → p24 capsid、matrix；pol → protease、RT、integrase。",
-"zh": "gp120 結合 CD4 後，哪個 HIV 結構基因產物負責膜融合？",
-"ozh": [
-"",
-"",
-"",
-""
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev109",
-"source": "原創題",
-"stem": "HTLV-1 causes adult T-cell leukemia/lymphoma mainly through which mechanism?",
-"options": [
-"Insertion next to c-myc (insertional mutagenesis)",
-"Tax protein trans-activating IL-2 and IL-2R genes",
-"Carrying a v-onc gene captured from host",
-"Integrase-mediated deletion of p53"
-],
-"answer": 1,
-"explain": "HTLV-1 是 complex retrovirus，Tax 反式活化 IL-2／IL-2R → 自泌性增生。約 5% 感染者在 30–50 年後發生 ATLL（flower cells）。",
-"zh": "HTLV-1 主要經由何種機制造成成人 T 細胞白血病？",
-"ozh": [
-"插入 c-myc 旁（插入突變）",
-"Tax 蛋白活化 IL-2 和 IL-2 受體基因",
-"帶有從宿主取得的 v-onc 致癌基因",
-"嵌入酶造成 p53 缺失"
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev110",
-"source": "原創題",
-"stem": "Which statement about prions is CORRECT?",
-"options": [
-"They contain a small circular RNA",
-"They induce strong neutralizing antibody responses",
-"PrPSc is a misfolded form of host PrPC and is resistant to heat and disinfectants",
-"They are inactivated by standard autoclave and UV"
-],
-"answer": 2,
-"explain": "Prion：無核酸、無免疫反應、無發炎，PrPC→PrPSc 構形轉變並自我催化；耐熱、耐輻射、耐一般消毒，蛋白酶可降低感染性。",
-"zh": "關於普恩蛋白，何者正確？",
-"ozh": [
-"含有小型環狀 RNA",
-"會引起強烈的中和抗體反應",
-"PrPSc 是宿主 PrPC 摺疊錯誤的形式，耐熱、耐消毒劑",
-"一般高壓滅菌和紫外線即可去活化"
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev111",
-"source": "原創題",
-"stem": "Which of the following is NOT a prion disease?",
-"options": [
-"Kuru",
-"Variant CJD",
-"Fatal familial insomnia",
-"Progressive multifocal leukoencephalopathy (PML)"
-],
-"answer": 3,
-"explain": "PML 是 JC polyomavirus 在免疫低下（如 AIDS）時造成的脫髓鞘疾病。Prion：Kuru、CJD、vCJD、GSS、FFI、羊搔癢症、狂牛症。",
-"zh": "下列何者「不是」普恩蛋白疾病？",
-"ozh": [
-"",
-"新型庫賈氏病",
-"致死性家族失眠症",
-"進行性多灶性白質腦病（PML）"
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev112",
-"source": "原創題",
-"stem": "HAART usually uses two nucleoside reverse transcriptase inhibitors as a backbone. The first antiretroviral drug, zidovudine (AZT), targets:",
-"options": [
-"Protease",
-"Reverse transcriptase",
-"Integrase",
-"CCR5"
-],
-"answer": 1,
-"explain": "AZT 是 NRTI，作用在反轉錄。",
-"zh": "HAART 通常以兩種核苷類反轉錄酶抑制劑為骨幹。第一個抗反轉錄病毒藥 zidovudine（AZT）的標的是？",
-"ozh": [
-"",
-"",
-"",
-""
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev113",
-"source": "原創題",
-"stem": "Which is the most widely used marker defining progression from HIV infection to AIDS?",
-"options": [
-"Viral load > 10,000 copies/mL",
-"CD4 T cell count < 200 cells/μL or AIDS-defining illness",
-"Detection of p24 antigen",
-"Positive western blot"
-],
-"answer": 1,
-"explain": "CD4 <200/μL 或出現 AIDS 指標疾病（PCP、Kaposi sarcoma、隱球菌腦膜炎、弓形蟲腦炎、CMV 視網膜炎等）。",
-"zh": "哪個指標最常用來界定 HIV 感染進展為 AIDS？",
-"ozh": [
-"病毒量 > 10,000 copies/mL",
-"CD4 T 細胞 < 200／μL，或出現 AIDS 定義疾病",
-"驗到 p24 抗原",
-"西方墨點法陽性"
-],
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev330",
-"source": "114 同考點變化題",
-"stem": "關於 retrovirus，下列敘述何者錯誤？",
-"options": [
-"帶有反轉錄酶與 integrase",
-"基因體為兩條相同的 (+)ssRNA",
-"Simple retrovirus 帶有 tat、rev、tax、rex 等調控基因",
-"Complex retrovirus（如 HIV、HTLV）帶有額外調控基因",
-"LTR 含 promoter 與 enhancer"
-],
-"answer": 2,
-"explain": "Simple retrovirus 只有 gag、pol、env；tat/rev（HIV）、tax/rex（HTLV）是 complex retrovirus 的調控基因。",
-"note": "114 期末第 29 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev331",
-"source": "114 同考點變化題",
-"stem": "Retrovirus 的 provirus 嵌入宿主基因體的位置有何特性？",
-"options": [
-"嵌入位置大致隨機，不是固定位點",
-"只嵌入粒線體 DNA",
-"固定嵌入第 19 號染色體",
-"只嵌入 rRNA 基因",
-"不嵌入，以 episome 存在"
-],
-"answer": 0,
-"explain": "Integrase 把病毒 DNA 嵌入宿主染色體，位置沒有固定序列（HIV 偏好轉錄活躍區）；嵌入可能造成插入突變。",
-"note": "114 期末第 30 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-},
-{
-"id": "ev332",
-"source": "114 同考點變化題",
-"stem": "PrPSc 與 PrPC 的差異為何？",
-"options": [
-"胺基酸序列不同",
-"PrPSc 富含 β-sheet、抗蛋白酶",
-"PrPSc 含有核酸",
-"PrPC 會引發強烈免疫反應",
-"PrPSc 可被煮沸破壞"
-],
-"answer": 1,
-"explain": "兩者序列相同，差在構形：PrPC 以 α-helix 為主，PrPSc 以 β-sheet 為主、抗蛋白酶、會把 PrPC 轉成 PrPSc；無核酸、無免疫反應、耐熱。",
-"note": "114 期末第 32 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"反轉錄病毒與 prion"
-]
-}
+ {
+  "id": "w9-29",
+  "source": "考古 W9",
+  "num": 29,
+  "stem": "一位 22 歲的男性最近感到不適，並發覺自己體重驟減 30 磅，最近更發生輕微的發燒等流感症狀，並患有鵝口瘡(thrush)，伴隨嚴重而頻繁的腹瀉，此外亦有呼吸困難的現象，經肺部 X 光檢查顯示兩側有浸潤現象，在糞便檢體中測出梨形鞭毛蟲(Giardia)，此患者最可能被何病原菌感染而造成上述之病徵？(國考)",
+  "options": [
+   "疱疹病毒(herpesvirus)",
+   "細小病毒 B19(parvovirus B19)",
+   "人類免疫缺乏病毒(HIV)",
+   "流行性感冒病毒(influenza virus)"
+  ],
+  "answer": 2,
+  "explain": "體重驟降、鵝口瘡、慢性腹瀉（Giardia）、雙側肺浸潤（考慮 PJP）→ 細胞免疫缺損，指向 HIV。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n17",
+  "source": "原創新題",
+  "stem": "HIV 感染早期，病毒主要使用的共受體為何？",
+  "options": [
+   "CXCR4",
+   "CCR5",
+   "CD28",
+   "ICAM-1"
+  ],
+  "answer": 1,
+  "explain": "早期以 CCR5 (M-tropic) 為主；晚期部分病人出現用 CXCR4 (T-tropic) 的病毒。CCR5-Δ32 純合子對感染有抗性。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n18",
+  "source": "原創新題",
+  "stem": "Raltegravir 抑制 HIV 生命週期的哪個步驟？",
+  "options": [
+   "病毒套膜與細胞膜融合",
+   "以 RNA 為模板合成 DNA",
+   "病毒 DNA 嵌入宿主染色體",
+   "多蛋白質切割與病毒成熟"
+  ],
+  "answer": 2,
+  "explain": "-tegravir 是 integrase 抑制劑。-navir 才是蛋白酶抑制劑。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n19",
+  "source": "原創新題",
+  "stem": "關於 HIV 蛋白酶抑制劑的作用，下列敘述何者正確？",
+  "options": [
+   "阻止病毒進入細胞",
+   "產生的病毒顆粒無法成熟、沒有感染力",
+   "使已整合的 provirus 被切除",
+   "抑制宿主 RNA polymerase II"
+  ],
+  "answer": 1,
+  "explain": "Gag-Pol 多蛋白質切不開，出芽的病毒停在未成熟狀態。所有現行藥物都清不掉 provirus。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n20",
+  "source": "原創新題",
+  "stem": "HTLV-1 引起成人 T 細胞白血病，主要透過何者？",
+  "options": [
+   "攜帶 src 致癌基因",
+   "Tax 蛋白活化宿主生長基因",
+   "E6、E7 分解 p53 與 Rb",
+   "gp120 直接裂解 T 細胞"
+  ],
+  "answer": 1,
+  "explain": "HTLV-1 不帶癌基因，靠 Tax 轉錄活化 IL-2、IL-2R 等基因，潛伏 30–50 年後約 5% 發病。帶 src 的是 Rous sarcoma virus。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n21",
+  "source": "原創新題",
+  "stem": "Prion 與病毒相比，下列何者為 prion 的特性？",
+  "options": [
+   "含有極短的 RNA 基因體",
+   "可引起強烈的發炎與干擾素反應",
+   "胺基酸序列改變才具有感染性",
+   "由正常蛋白質改變構形而來，不含核酸"
+  ],
+  "answer": 3,
+  "explain": "PrPˢᶜ 與 PrPᶜ 的序列相同，只是 α-helix 變成 β-sheet。它不含核酸，也不引起免疫反應。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n22",
+  "source": "原創新題",
+  "stem": "HIV 病人 CD4 T 細胞 80 /µL，出現發燒、乾咳、低血氧，X 光呈雙側瀰漫性浸潤。最可能的病原為何？",
+  "options": [
+   "Streptococcus pneumoniae",
+   "Pneumocystis jirovecii",
+   "Mycoplasma pneumoniae",
+   "Influenza A virus"
+  ],
+  "answer": 1,
+  "explain": "CD4 < 200 最具指標性的伺機感染是 PJP，表現為亞急性乾咳、低血氧、雙側間質浸潤。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n23",
+  "source": "原創新題",
+  "stem": "下列 HIV 蛋白與功能的配對，何者錯誤？",
+  "options": [
+   "gp41：膜融合",
+   "Tat：促進病毒基因轉錄",
+   "Nef：增加細胞表面 CD4 表現",
+   "integrase：將病毒 DNA 嵌入宿主基因體"
+  ],
+  "answer": 2,
+  "explain": "Nef 會**降低**表面 CD4 與 MHC I。這樣可避免重複感染，也躲開 CTL。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "n24",
+  "source": "原創新題",
+  "stem": "Kuru 的傳播方式為何？",
+  "options": [
+   "輸血",
+   "蚊蟲叮咬",
+   "食用受感染的人類腦組織",
+   "吸入氣膠"
+  ],
+  "answer": 2,
+  "explain": "巴布亞紐幾內亞 Fore 族的喪葬儀式食用亡者腦組織而傳播。變異型 CJD 則和食用 BSE 牛肉有關。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "f108-76",
+  "source": "108 期末考古",
+  "num": 76,
+  "stem": "Which part of HIV facilitates its attachment to TH cells?",
+  "accept": [
+   "gp120",
+   "gp 120"
+  ],
+  "explain": "gp120 接 CD4 與共受體；gp41 負責融合。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "f108-77",
+  "source": "108 期末考古",
+  "num": 77,
+  "stem": "HIV 感染骨髓系細胞（巨噬細胞）時，除了 CD4 之外主要的共受體是？",
+  "accept": [
+   "CCR5"
+  ],
+  "explain": "巨噬細胞以 CCR5 為主；T 細胞在晚期可用 CXCR4。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "f108-79",
+  "source": "108 期末考古",
+  "num": 79,
+  "stem": "Who was honoured \"The father of tumour virus\"?",
+  "accept": [
+   "Peyton Rous",
+   "Rous"
+  ],
+  "explain": "Rous 在 1911 年發現雞肉瘤可用無細胞濾液傳播，1966 年得諾貝爾獎。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "f108-80",
+  "source": "108 期末考古",
+  "num": 80,
+  "stem": "Name one human prion disease (English).",
+  "accept": [
+   "CJD",
+   "Creutzfeldt-Jakob disease",
+   "Kuru",
+   "vCJD",
+   "GSS",
+   "FFI",
+   "Fatal familial insomnia"
+  ],
+  "explain": "人類：CJD、vCJD、GSS、FFI、Kuru。動物：scrapie、BSE。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "f114-27",
+  "source": "114 期末記題",
+  "num": 27,
+  "stem": "AIDS 的病原體屬於哪一類？",
+  "options": [
+   "病毒",
+   "細菌",
+   "原蟲",
+   "立克次體"
+  ],
+  "answer": 0,
+  "explain": "AIDS（後天免疫缺乏症候群）的病原是 HIV，屬反轉錄病毒科的慢病毒屬。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ],
+  "note": "題幹沒有記到，從前後題推測是問 AIDS，選項照錄。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "對。HIV 是反轉錄病毒。",
+   "錯。細菌是 AIDS 之後的伺機感染，例如結核。",
+   "錯。弓形蟲也是伺機感染。",
+   "錯。沒有關係。"
+  ]
+ },
+ {
+  "id": "f114-28",
+  "source": "114 期末記題",
+  "num": 28,
+  "stem": "下列何者不是 HIV 的傳染途徑？",
+  "options": [
+   "血液",
+   "性行為",
+   "母子垂直",
+   "親密接觸（擁抱、親吻）"
+  ],
+  "answer": 3,
+  "explain": "HIV 靠血液、性行為、母子垂直（懷孕、生產、哺乳）傳染。一般接觸不會傳染。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ],
+  "note": "題幹沒有記到，由選項推測。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "會。輸血、共用針頭。",
+   "會。全球最主要的途徑。",
+   "會。懷孕、生產、餵母乳都可能。",
+   "不會，選它。病毒在唾液很少，完整皮膚也擋得住。"
+  ]
+ },
+ {
+  "id": "f114-29",
+  "source": "114 期末記題",
+  "num": 29,
+  "stem": "關於反轉錄病毒，何者錯誤？",
+  "options": [
+   "有兩條單股 RNA",
+   "DNA 分子會與宿主結合形成 provirus",
+   "帶有 reverse transcriptase",
+   "Simple retrovirus 帶有 gag、env、pol 及調節基因（tat、rev、tax、rex）"
+  ],
+  "answer": 3,
+  "explain": "簡單型只有 gag、pol、env 三個基因。tat、rev（HIV）和 tax、rex（HTLV）是複雜型才有的調節基因。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ],
+  "note": "題幹沒有記到，由選項推測是問何者錯誤。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "對。兩條相同的 (+)RNA。",
+   "對。嵌入後叫 provirus，跟著細胞一輩子。",
+   "對。所有反轉錄病毒都帶。",
+   "錯，所以選它。簡單型只有 gag、pol、env。"
+  ]
+ },
+ {
+  "id": "f114-30",
+  "source": "114 期末記題",
+  "num": 30,
+  "stem": "關於反轉錄病毒的複製，何者錯誤？",
+  "options": [
+   "DNA 只結合固定區域",
+   "基因體為兩套 RNA",
+   "以宿主 tRNA 當作引子",
+   "帶有 reverse transcriptase"
+  ],
+  "answer": 0,
+  "explain": "嵌入酶把病毒 DNA 插進宿主染色體，位置大致隨機，沒有固定區域。其餘三項都對。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ],
+  "note": "題幹沒有記到，由選項推測是問何者錯誤。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "錯，所以選它。嵌入位置大致隨機，偏好正在轉錄的區域。",
+   "對。兩套 RNA，可以重組。",
+   "對。HIV 用的是 lysine 的 tRNA。",
+   "對。病毒顆粒裡就帶著。"
+  ]
+ },
+ {
+  "id": "f114-31",
+  "source": "114 期末記題",
+  "num": 31,
+  "stem": "下列關於 HIV 感染過程敘述何者錯誤？",
+  "options": [
+   "急性感染期時 CD8 T cell 可以有效殺死受感染的細胞",
+   "HIV 感染過程不會有任何抗體產生，因此容易導致受感染細胞死亡",
+   "在急性期之後，病程進入潛伏期（latent period），此時血液內病毒量下降並為無症狀時期",
+   "到感染後期，CD4 T cell 量低於一個程度後無法維持 CD8 T cell 活性，病毒大量增加，最終導致免疫缺陷"
+  ],
+  "answer": 1,
+  "explain": "HIV 感染會產生抗體，篩檢就是驗抗體。問題是病毒一直突變，抗體壓不住它。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ],
+  "note": "記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "對。CD8 出現後病毒量才下降。",
+   "錯，所以選它。會產生抗體，篩檢就是驗它。",
+   "對。沒症狀，但淋巴結裡持續複製。",
+   "對。CD8 需要 CD4 幫忙。"
+  ]
+ },
+ {
+  "id": "f114-32",
+  "source": "114 期末記題",
+  "num": 32,
+  "stem": "有關 PrPᶜ 跟 PrPˢᶜ，何者錯誤？",
+  "options": [
+   "兩者其實只差在構型",
+   "兩者皆具有 protease resistance",
+   "PrPˢᶜ 會導致羊搔癢症",
+   "PrPᶜ 轉換率（protein turnover）較高"
+  ],
+  "answer": 1,
+  "explain": "只有致病型 PrPˢᶜ 抗蛋白酶，正常型 PrPᶜ 會被分解。所以 PrPᶜ 更新快，PrPˢᶜ 更新慢而堆積。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ],
+  "note": "原檔第四項寫成「PrPˢᶜ 轉型率較高」。照那樣寫它也是錯的，會有兩個答案，所以這裡改回 PrPᶜ。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "對。胺基酸序列相同，只是摺法不同。",
+   "錯，所以選它。只有致病型才抗蛋白酶。",
+   "對。羊搔癢症、狂牛症、CJD 都是。",
+   "對。正常型幾小時就換掉，致病型會堆積。"
+  ]
+ },
+ {
+  "id": "t21",
+  "source": "依今年上課內容出的新題",
+  "stem": "HIV 感染後期 CD4 T 細胞快速下降，與下列何者最有關？",
+  "options": [
+   "nef 缺失使 CD4 表現增加",
+   "gag 突變使 capsid 更穩定",
+   "pol 突變使 reverse transcriptase 失去活性",
+   "env 突變使 gp120 改用 CXCR4"
+  ],
+  "answer": 3,
+  "explain": "從 CCR5（M-tropic）轉為 CXCR4（T-tropic），幾乎所有 CD4 T 都可感染。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "t22",
+  "source": "依今年講義出的新題",
+  "stem": "HIV 進入細胞時，主要負責促成膜融合的蛋白是？",
+  "options": [
+   "gp120",
+   "gp41",
+   "integrase",
+   "p24"
+  ],
+  "answer": 1,
+  "explain": "gp120 接 CD4 與 co-receptor。gp41 是穿膜蛋白，負責 fusion。p24 是 capsid。",
+  "note": "對照：講義 p12、p14",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "t23",
+  "source": "依今年上課內容出的新題",
+  "stem": "關於 HIV 感染者體內的抗體，下列何者正確？",
+  "options": [
+   "只在 AIDS 期才開始出現抗體",
+   "因為 CD4 T 細胞受損，完全不會產生抗體",
+   "會產生 anti-HIV 抗體，但無法清除病毒",
+   "抗體出現後病毒會被完全清除"
+  ],
+  "answer": 2,
+  "explain": "抗體從早期就出現並持續存在，但 gp120 會突變、高度醣化，病毒還能細胞間傳播，所以清不掉。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "t24",
+  "source": "依今年上課內容出的新題",
+  "stem": "HTLV-1 的 Tax 蛋白如何促成白血病？",
+  "options": [
+   "把病毒自帶的 oncogene 插入宿主基因",
+   "活化 IL-2 與其受體基因，並抑制 checkpoint 和 DNA repair",
+   "直接溶解 CD4 T 細胞，使骨髓代償增生",
+   "切斷 p24，使病毒顆粒成熟"
+  ],
+  "answer": 1,
+  "explain": "HTLV-1 不 cytolytic，也沒有自帶 oncogene，靠 Tax 間接轉形，所以潛伏期很長。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "t25",
+  "source": "依今年講義出的新題",
+  "stem": "下列何者是 PrPSc 的特徵（相對於 PrPC）？",
+  "options": [
+   "β-sheet 為主、單體、可被 protease 分解",
+   "α-helix 為主、單體、抗 protease",
+   "α-helix 為主、多聚體、位於細胞膜",
+   "β-sheet 為主、多聚體、抗 protease"
+  ],
+  "answer": 3,
+  "explain": "PrPC 是 α-helix、單體、在細胞膜、可被分解、幾小時就更新。PrPSc 相反。",
+  "note": "對照：講義 p42",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "t26",
+  "source": "依今年上課內容出的新題",
+  "stem": "關於 prion 病，下列何者錯誤？",
+  "options": [
+   "對輻射與 formaldehyde 有抗性",
+   "致病物質不含核酸",
+   "感染後會引起明顯的 interferon 反應",
+   "潛伏期可長達數十年"
+  ],
+  "answer": 2,
+  "explain": "Prion 是宿主自己的蛋白錯摺，沒有免疫反應、interferon 或發炎。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev106",
+  "source": "原創題",
+  "stem": "Which feature is shared by all retroviruses but NOT by HBV?",
+  "options": [
+   "Reverse transcriptase",
+   "Enveloped virion",
+   "Integrase that inserts provirus into host chromosome",
+   "Partially double-stranded DNA genome"
+  ],
+  "answer": 2,
+  "explain": "HBV 也有反轉錄酶，但沒有 integrase，不形成 provirus。Retrovirus：兩條相同 (+)ssRNA、RT＋integrase＋tRNA primer。",
+  "zh": "哪個特徵是所有反轉錄病毒都有、但 HBV 沒有？",
+  "ozh": [
+   "",
+   "有套膜的病毒顆粒",
+   "把前病毒插入宿主染色體的嵌入酶",
+   "部分雙股的 DNA 基因體"
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev107",
+  "source": "原創題",
+  "stem": "In early HIV infection, the virus mainly uses which co-receptor together with CD4?",
+  "options": [
+   "CXCR4",
+   "CCR5",
+   "CD21",
+   "DC-SIGN only"
+  ],
+  "answer": 1,
+  "explain": "早期 R5（M-tropic）用 CCR5，先耗損腸道 GALT 的 CCR5⁺ 記憶 CD4 T 細胞；晚期 env 突變轉為 X4（CXCR4, T-tropic）。CD21 是 EBV 受體。",
+  "zh": "HIV 感染早期，除了 CD4，主要用哪個共同受體？",
+  "ozh": [
+   "",
+   "",
+   "",
+   "只有 DC-SIGN"
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev108",
+  "source": "原創題",
+  "stem": "Which HIV structural gene product mediates membrane fusion after gp120 binds CD4?",
+  "options": [
+   "gp41 (env)",
+   "p24 (gag)",
+   "Integrase (pol)",
+   "Tat"
+  ],
+  "answer": 0,
+  "explain": "env → gp120（結合 CD4＋co-receptor）＋gp41（融合）。gag → p24 capsid、matrix；pol → protease、RT、integrase。",
+  "zh": "gp120 結合 CD4 後，哪個 HIV 結構基因產物負責膜融合？",
+  "ozh": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev109",
+  "source": "原創題",
+  "stem": "HTLV-1 causes adult T-cell leukemia/lymphoma mainly through which mechanism?",
+  "options": [
+   "Insertion next to c-myc (insertional mutagenesis)",
+   "Tax protein trans-activating IL-2 and IL-2R genes",
+   "Carrying a v-onc gene captured from host",
+   "Integrase-mediated deletion of p53"
+  ],
+  "answer": 1,
+  "explain": "HTLV-1 是 complex retrovirus，Tax 反式活化 IL-2／IL-2R → 自泌性增生。約 5% 感染者在 30–50 年後發生 ATLL（flower cells）。",
+  "zh": "HTLV-1 主要經由何種機制造成成人 T 細胞白血病？",
+  "ozh": [
+   "插入 c-myc 旁（插入突變）",
+   "Tax 蛋白活化 IL-2 和 IL-2 受體基因",
+   "帶有從宿主取得的 v-onc 致癌基因",
+   "嵌入酶造成 p53 缺失"
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev110",
+  "source": "原創題",
+  "stem": "Which statement about prions is CORRECT?",
+  "options": [
+   "They contain a small circular RNA",
+   "They induce strong neutralizing antibody responses",
+   "PrPSc is a misfolded form of host PrPC and is resistant to heat and disinfectants",
+   "They are inactivated by standard autoclave and UV"
+  ],
+  "answer": 2,
+  "explain": "Prion：無核酸、無免疫反應、無發炎，PrPC→PrPSc 構形轉變並自我催化；耐熱、耐輻射、耐一般消毒，蛋白酶可降低感染性。",
+  "zh": "關於普恩蛋白，何者正確？",
+  "ozh": [
+   "含有小型環狀 RNA",
+   "會引起強烈的中和抗體反應",
+   "PrPSc 是宿主 PrPC 摺疊錯誤的形式，耐熱、耐消毒劑",
+   "一般高壓滅菌和紫外線即可去活化"
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev111",
+  "source": "原創題",
+  "stem": "Which of the following is NOT a prion disease?",
+  "options": [
+   "Kuru",
+   "Variant CJD",
+   "Fatal familial insomnia",
+   "Progressive multifocal leukoencephalopathy (PML)"
+  ],
+  "answer": 3,
+  "explain": "PML 是 JC polyomavirus 在免疫低下（如 AIDS）時造成的脫髓鞘疾病。Prion：Kuru、CJD、vCJD、GSS、FFI、羊搔癢症、狂牛症。",
+  "zh": "下列何者「不是」普恩蛋白疾病？",
+  "ozh": [
+   "",
+   "新型庫賈氏病",
+   "致死性家族失眠症",
+   "進行性多灶性白質腦病（PML）"
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev112",
+  "source": "原創題",
+  "stem": "HAART usually uses two nucleoside reverse transcriptase inhibitors as a backbone. The first antiretroviral drug, zidovudine (AZT), targets:",
+  "options": [
+   "Protease",
+   "Reverse transcriptase",
+   "Integrase",
+   "CCR5"
+  ],
+  "answer": 1,
+  "explain": "AZT 是 NRTI，作用在反轉錄。",
+  "zh": "HAART 通常以兩種核苷類反轉錄酶抑制劑為骨幹。第一個抗反轉錄病毒藥 zidovudine（AZT）的標的是？",
+  "ozh": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev113",
+  "source": "原創題",
+  "stem": "Which is the most widely used marker defining progression from HIV infection to AIDS?",
+  "options": [
+   "Viral load > 10,000 copies/mL",
+   "CD4 T cell count < 200 cells/μL or AIDS-defining illness",
+   "Detection of p24 antigen",
+   "Positive western blot"
+  ],
+  "answer": 1,
+  "explain": "CD4 <200/μL 或出現 AIDS 指標疾病（PCP、Kaposi sarcoma、隱球菌腦膜炎、弓形蟲腦炎、CMV 視網膜炎等）。",
+  "zh": "哪個指標最常用來界定 HIV 感染進展為 AIDS？",
+  "ozh": [
+   "病毒量 > 10,000 copies/mL",
+   "CD4 T 細胞 < 200／μL，或出現 AIDS 定義疾病",
+   "驗到 p24 抗原",
+   "西方墨點法陽性"
+  ],
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev330",
+  "source": "114 同考點變化題",
+  "stem": "關於 retrovirus，下列敘述何者錯誤？",
+  "options": [
+   "帶有反轉錄酶與 integrase",
+   "基因體為兩條相同的 (+)ssRNA",
+   "Simple retrovirus 帶有 tat、rev、tax、rex 等調控基因",
+   "Complex retrovirus（如 HIV、HTLV）帶有額外調控基因",
+   "LTR 含 promoter 與 enhancer"
+  ],
+  "answer": 2,
+  "explain": "Simple retrovirus 只有 gag、pol、env；tat/rev（HIV）、tax/rex（HTLV）是 complex retrovirus 的調控基因。",
+  "note": "114 期末第 29 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev331",
+  "source": "114 同考點變化題",
+  "stem": "Retrovirus 的 provirus 嵌入宿主基因體的位置有何特性？",
+  "options": [
+   "嵌入位置大致隨機，不是固定位點",
+   "只嵌入粒線體 DNA",
+   "固定嵌入第 19 號染色體",
+   "只嵌入 rRNA 基因",
+   "不嵌入，以 episome 存在"
+  ],
+  "answer": 0,
+  "explain": "Integrase 把病毒 DNA 嵌入宿主染色體，位置沒有固定序列（HIV 偏好轉錄活躍區）；嵌入可能造成插入突變。",
+  "note": "114 期末第 30 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "ev332",
+  "source": "114 同考點變化題",
+  "stem": "PrPSc 與 PrPC 的差異為何？",
+  "options": [
+   "胺基酸序列不同",
+   "PrPSc 富含 β-sheet、抗蛋白酶",
+   "PrPSc 含有核酸",
+   "PrPC 會引發強烈免疫反應",
+   "PrPSc 可被煮沸破壞"
+  ],
+  "answer": 1,
+  "explain": "兩者序列相同，差在構形：PrPC 以 α-helix 為主，PrPSc 以 β-sheet 為主、抗蛋白酶、會把 PrPC 轉成 PrPSc；無核酸、無免疫反應、耐熱。",
+  "note": "114 期末第 32 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "反轉錄病毒與 prion"
+  ]
+ },
+ {
+  "id": "d-mic-reto-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "感染後兩週發燒、咽痛，HIV 抗體陰性。最該驗？",
+  "options": [
+   "再等六個月",
+   "HIV RNA 或 p24 抗原",
+   "CD4",
+   "Western blot"
+  ],
+  "answer": 1,
+  "explain": "抗體還沒出來，但**病毒量最高**，也最會傳染。第四代檢驗就加了 p24。",
+  "tags": []
+ },
+ {
+  "id": "d-mic-reto-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "開始抗病毒藥後兩週，結核突然變嚴重，是？",
+  "options": [
+   "藥物無效",
+   "抗藥性",
+   "免疫重建發炎症候群",
+   "誤診"
+  ],
+  "answer": 2,
+  "explain": "T 細胞**回來了，看到一堆敵人就開打**。多半繼續用藥，必要時加類固醇。",
+  "tags": []
+ }
 ]

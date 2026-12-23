@@ -1,184 +1,214 @@
 [
-{
-"id": "gb3-8",
-"source": "普生考古（動物組織）",
-"num": 8,
-"stem": "Which statement about standard metabolic rate (SMR) and basal metabolic rate (BMR) is correct?",
-"options": [
-"Human females have a higher BMR and lower SMR than males.",
-"Both SMR and BMR are measure in a resting, fasting, non-stressed state.",
-"SMR is a measure of metabolic rate in endotherms, and BMR is a measure of metabolic rate in ectotherms.",
-"SMR measures energy use during exercise, and BMR is measured at rest.",
-"The measurement of both SMR and BMR is temperature dependent."
-],
-"answer": 1,
-"explain": "兩者都在**休息、空腹、沒壓力**時量。BMR 給恆溫動物，SMR 給變溫動物；只有 SMR 要註明溫度。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "關於標準代謝率（SMR）與基礎代謝率（BMR），何者正確？",
-"ozh": [
-"女性 BMR 較高、SMR 較低",
-"兩者都在休息、空腹、無壓力下測量",
-"SMR 用於恆溫、BMR 用於變溫",
-"SMR 測運動時",
-"兩者都和溫度有關"
-]
-},
-{
-"id": "gb3-9",
-"source": "普生考古（動物組織）",
-"num": 9,
-"stem": "Which common event most closely resembles negative feedback?",
-"options": [
-"The chlorine level of a swimming pool decreases when the chlorinator is turned off.",
-"There is a decrease in water pressure when the faucet is slowly turned off.",
-"There is a continual buildup of moisture in a basement with a dehumidifier running.",
-"The flame size on a gas stove changes when the gas is turned off.",
-"The water shuts off when the float rises in the tank of a toilet."
-],
-"answer": 4,
-"explain": "水滿了浮球升起，自動**關水**，結果反過來抑制原因，就是負回饋。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "哪個日常事件最像負回饋？",
-"ozh": [
-"關掉加氯機後氯下降",
-"慢慢關水龍頭水壓下降",
-"開著除濕機地下室仍變潮",
-"關瓦斯火變小",
-"馬桶水箱浮球升起時停水"
-]
-},
-{
-"id": "gb3-10",
-"source": "普生考古（動物組織）",
-"num": 10,
-"stem": "Which of the following is an example of positive feedback?",
-"options": [
-"An increase in calcium concentration increases the amount of the hormone that stores calcium in bone.",
-"An increase in blood sugar concentration increases the amount of the hormone that stores sugar as glycogen.",
-"A decrease in calcium concentration increases the amount of the hormone that releases calcium from bone.",
-"A decrease in blood sugar concentration increases the amount of the hormone that convert glycogen to glucose.",
-"An infant’s suckling at the mother’s breast increases the amount of the hormone that induces the release of milk from the mammary glands."
-],
-"answer": 4,
-"explain": "吸吮 → 催產素 → 出奶 → 繼續吸，**越來越強**，是正回饋。其他都是負回饋。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "下列何者是正回饋？",
-"ozh": [
-"血鈣高 → 把鈣存進骨頭的激素增加",
-"血糖高 → 存成肝醣的激素增加",
-"血鈣低 → 放出骨鈣的激素增加",
-"血糖低 → 分解肝醣的激素增加",
-"嬰兒吸奶 → 促進排乳的激素增加"
-]
-},
-{
-"id": "gb3-11",
-"source": "普生考古（動物組織）",
-"num": 11,
-"stem": "Of the mechanisms by which organisms exchange heat with their surroundings, which one results only in loss of heat from the organism?",
-"options": [
-"convection",
-"evaporation",
-"conduction",
-"metabolism",
-"radiation"
-],
-"answer": 1,
-"explain": "**蒸發**只會帶走熱。傳導、對流、輻射都可能進也可能出。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "哪種熱交換方式只會讓生物失去熱？",
-"ozh": [
-"對流",
-"蒸發",
-"傳導",
-"代謝",
-"輻射"
-]
-},
-{
-"id": "gb3-12",
-"source": "普生考古（動物組織）",
-"num": 12,
-"stem": "Which of the following assertions about regulation of body temperature is true?",
-"options": [
-"Endotherm involves production of heat through metabolism.",
-"Ectothermic animals are cold-blooded.",
-"Mammals are always ectothermic.",
-"Most animals are endotherms.",
-"Insects are always ectothermic."
-],
-"answer": 0,
-"explain": "Endotherm 靠**自己的代謝**產熱。「冷血」不正確，有些昆蟲飛行時也會自己產熱。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "關於體溫調節，何者正確？",
-"ozh": [
-"恆溫動物靠代謝產熱",
-"外溫動物是冷血",
-"哺乳類都是外溫",
-"多數動物是恆溫",
-"昆蟲都是外溫"
-]
-},
-{
-"id": "gb4-20",
-"source": "普生考古（課本題）",
-"num": 20,
-"stem": "Which of the following best illustrates homeostasis?",
-"options": [
-"DNA stores the genetic information in a cell.",
-"The lung has a large surface for exchange of gases.",
-"All organs are composed of the same four kinds of tissue.",
-"All the cells in the body have much the same chemical composition.",
-"Elevated blood CO2 stimulates faster breathing, which rids the body of excess CO2."
-],
-"answer": 4,
-"explain": "CO₂ 高 → 呼吸變快 → CO₂ 降回來，是**恆定**。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "何者最能說明恆定（homeostasis）？",
-"ozh": [
-"DNA 儲存遺傳資訊",
-"肺的表面積大",
-"器官由四種組織構成",
-"細胞的化學組成相似",
-"血中 CO₂ 升高使呼吸加快，排出多餘 CO₂"
-]
-},
-{
-"id": "gb6-10",
-"source": "普生考古（神經）",
-"num": 10,
-"stem": "Which of the following hormones facilitates absorption of calcium from the gastrointestinal tract?",
-"options": [
-"calcitonin",
-"calcitriol",
-"glucagon",
-"aldosterone",
-"none of the above"
-],
-"answer": 1,
-"explain": "**Calcitriol**（活性維生素 D）讓腸道吸鈣。Calcitonin 是降血鈣。",
-"tags": [
-"恆定、體溫與內分泌"
-],
-"zh": "哪個激素幫助腸胃道吸收鈣？",
-"ozh": [
-"降鈣素",
-"骨化三醇（calcitriol）",
-"升糖素",
-"醛固酮",
-"以上皆非"
-]
-}
+ {
+  "id": "gb3-8",
+  "source": "普生考古（動物組織）",
+  "num": 8,
+  "stem": "Which statement about standard metabolic rate (SMR) and basal metabolic rate (BMR) is correct?",
+  "options": [
+   "Human females have a higher BMR and lower SMR than males.",
+   "Both SMR and BMR are measure in a resting, fasting, non-stressed state.",
+   "SMR is a measure of metabolic rate in endotherms, and BMR is a measure of metabolic rate in ectotherms.",
+   "SMR measures energy use during exercise, and BMR is measured at rest.",
+   "The measurement of both SMR and BMR is temperature dependent."
+  ],
+  "answer": 1,
+  "explain": "兩者都在**休息、空腹、沒壓力**時量。BMR 給恆溫動物，SMR 給變溫動物；只有 SMR 要註明溫度。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "關於標準代謝率（SMR）與基礎代謝率（BMR），何者正確？",
+  "ozh": [
+   "女性 BMR 較高、SMR 較低",
+   "兩者都在休息、空腹、無壓力下測量",
+   "SMR 用於恆溫、BMR 用於變溫",
+   "SMR 測運動時",
+   "兩者都和溫度有關"
+  ]
+ },
+ {
+  "id": "gb3-9",
+  "source": "普生考古（動物組織）",
+  "num": 9,
+  "stem": "Which common event most closely resembles negative feedback?",
+  "options": [
+   "The chlorine level of a swimming pool decreases when the chlorinator is turned off.",
+   "There is a decrease in water pressure when the faucet is slowly turned off.",
+   "There is a continual buildup of moisture in a basement with a dehumidifier running.",
+   "The flame size on a gas stove changes when the gas is turned off.",
+   "The water shuts off when the float rises in the tank of a toilet."
+  ],
+  "answer": 4,
+  "explain": "水滿了浮球升起，自動**關水**，結果反過來抑制原因，就是負回饋。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "哪個日常事件最像負回饋？",
+  "ozh": [
+   "關掉加氯機後氯下降",
+   "慢慢關水龍頭水壓下降",
+   "開著除濕機地下室仍變潮",
+   "關瓦斯火變小",
+   "馬桶水箱浮球升起時停水"
+  ]
+ },
+ {
+  "id": "gb3-10",
+  "source": "普生考古（動物組織）",
+  "num": 10,
+  "stem": "Which of the following is an example of positive feedback?",
+  "options": [
+   "An increase in calcium concentration increases the amount of the hormone that stores calcium in bone.",
+   "An increase in blood sugar concentration increases the amount of the hormone that stores sugar as glycogen.",
+   "A decrease in calcium concentration increases the amount of the hormone that releases calcium from bone.",
+   "A decrease in blood sugar concentration increases the amount of the hormone that convert glycogen to glucose.",
+   "An infant’s suckling at the mother’s breast increases the amount of the hormone that induces the release of milk from the mammary glands."
+  ],
+  "answer": 4,
+  "explain": "吸吮 → 催產素 → 出奶 → 繼續吸，**越來越強**，是正回饋。其他都是負回饋。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "下列何者是正回饋？",
+  "ozh": [
+   "血鈣高 → 把鈣存進骨頭的激素增加",
+   "血糖高 → 存成肝醣的激素增加",
+   "血鈣低 → 放出骨鈣的激素增加",
+   "血糖低 → 分解肝醣的激素增加",
+   "嬰兒吸奶 → 促進排乳的激素增加"
+  ]
+ },
+ {
+  "id": "gb3-11",
+  "source": "普生考古（動物組織）",
+  "num": 11,
+  "stem": "Of the mechanisms by which organisms exchange heat with their surroundings, which one results only in loss of heat from the organism?",
+  "options": [
+   "convection",
+   "evaporation",
+   "conduction",
+   "metabolism",
+   "radiation"
+  ],
+  "answer": 1,
+  "explain": "**蒸發**只會帶走熱。傳導、對流、輻射都可能進也可能出。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "哪種熱交換方式只會讓生物失去熱？",
+  "ozh": [
+   "對流",
+   "蒸發",
+   "傳導",
+   "代謝",
+   "輻射"
+  ]
+ },
+ {
+  "id": "gb3-12",
+  "source": "普生考古（動物組織）",
+  "num": 12,
+  "stem": "Which of the following assertions about regulation of body temperature is true?",
+  "options": [
+   "Endotherm involves production of heat through metabolism.",
+   "Ectothermic animals are cold-blooded.",
+   "Mammals are always ectothermic.",
+   "Most animals are endotherms.",
+   "Insects are always ectothermic."
+  ],
+  "answer": 0,
+  "explain": "Endotherm 靠**自己的代謝**產熱。「冷血」不正確，有些昆蟲飛行時也會自己產熱。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "關於體溫調節，何者正確？",
+  "ozh": [
+   "恆溫動物靠代謝產熱",
+   "外溫動物是冷血",
+   "哺乳類都是外溫",
+   "多數動物是恆溫",
+   "昆蟲都是外溫"
+  ]
+ },
+ {
+  "id": "gb4-20",
+  "source": "普生考古（課本題）",
+  "num": 20,
+  "stem": "Which of the following best illustrates homeostasis?",
+  "options": [
+   "DNA stores the genetic information in a cell.",
+   "The lung has a large surface for exchange of gases.",
+   "All organs are composed of the same four kinds of tissue.",
+   "All the cells in the body have much the same chemical composition.",
+   "Elevated blood CO2 stimulates faster breathing, which rids the body of excess CO2."
+  ],
+  "answer": 4,
+  "explain": "CO₂ 高 → 呼吸變快 → CO₂ 降回來，是**恆定**。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "何者最能說明恆定（homeostasis）？",
+  "ozh": [
+   "DNA 儲存遺傳資訊",
+   "肺的表面積大",
+   "器官由四種組織構成",
+   "細胞的化學組成相似",
+   "血中 CO₂ 升高使呼吸加快，排出多餘 CO₂"
+  ]
+ },
+ {
+  "id": "gb6-10",
+  "source": "普生考古（神經）",
+  "num": 10,
+  "stem": "Which of the following hormones facilitates absorption of calcium from the gastrointestinal tract?",
+  "options": [
+   "calcitonin",
+   "calcitriol",
+   "glucagon",
+   "aldosterone",
+   "none of the above"
+  ],
+  "answer": 1,
+  "explain": "**Calcitriol**（活性維生素 D）讓腸道吸鈣。Calcitonin 是降血鈣。",
+  "tags": [
+   "恆定、體溫與內分泌"
+  ],
+  "zh": "哪個激素幫助腸胃道吸收鈣？",
+  "ozh": [
+   "降鈣素",
+   "骨化三醇（calcitriol）",
+   "升糖素",
+   "醛固酮",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "d-gen-homeo-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "長期吃類固醇突然停掉會休克，因為？",
+  "options": [
+   "血糖太高",
+   "感染",
+   "下視丘和腦垂腺被壓太久，腎上腺萎縮",
+   "過敏"
+  ],
+  "answer": 2,
+  "explain": "外來的藥讓 **ACTH 停掉**，腺體要好幾個月才醒，所以要慢慢減。",
+  "tags": []
+ },
+ {
+  "id": "d-gen-homeo-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "生產時收縮愈來愈強，靠的是？",
+  "options": [
+   "反射弧",
+   "前饋",
+   "正回饋，寶寶出來才停",
+   "負回饋"
+  ],
+  "answer": 2,
+  "explain": "子宮頸被撐 → oxytocin → 更撐。**正回饋一定要有外來的終點**。",
+  "tags": []
+ }
 ]

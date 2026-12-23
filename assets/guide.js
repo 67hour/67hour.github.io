@@ -35,7 +35,7 @@ window.Guide=(()=>{
       else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},a),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
       else if(k==="fig"&&g){const [a,b]=x.split(".");box.append(fig(g.lessons[a-1].f[b-1]))}
       else if(k==="pic"&&qs)box.append(photos(x.split(",").map(n=>qs.find(q=>q.id==="ph"+n.trim())).filter(Boolean)));
-      else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},"考古這樣考"),l.slice(0,l.length>3?2:3).map(pastq),l.length>3?el("button",{type:"button",class:"moreq",onclick(e){e.currentTarget.replaceWith(...l.slice(2).map(pastq))}},`再看 ${l.length-2} 題`):null))}
+      else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},l.every(q=>q.source==="本站練習")?"自己練練看":l.some(q=>q.source==="本站練習")?"考古與練習":"考古這樣考"),l.slice(0,l.length>3?2:3).map(pastq),l.length>3?el("button",{type:"button",class:"moreq",onclick(e){e.currentTarget.replaceWith(...l.slice(2).map(pastq))}},`再看 ${l.length-2} 題`):null))}
       else if(k==="main"&&flow)box.append(flowFigure(flow,el));
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }

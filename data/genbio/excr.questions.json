@@ -1,411 +1,441 @@
 [
-{
-"id": "gb7-1",
-"source": "普生考古（滲透調節與排泄）",
-"num": 1,
-"stem": "If a person loses a large amount of water in a short time, he or she may die from dehydration. ADH can help reduce water loss through its interaction with its target cells in the",
-"options": [
-"Adrenal gland",
-"Kidney",
-"Bladder",
-"Posterior pituitary",
-"Anterior pituitary"
-],
-"answer": 1,
-"explain": "ADH 由下視丘製造、腦垂腺後葉放出，作用在**腎臟集尿管**。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "ADH 作用在哪裡來減少失水？",
-"ozh": [
-"腎上腺",
-"腎臟",
-"膀胱",
-"腦垂腺後葉",
-"腦垂腺前葉"
-]
-},
-{
-"id": "gb7-2",
-"source": "普生考古（滲透調節與排泄）",
-"num": 2,
-"stem": "Unlike an earthworm’s metanephridia, a mammalian nephron",
-"options": [
-"is intimately associated with a capillary network.",
-"forms urine by changing fluid composition inside a tubule.",
-"functions in both osmoregulation and excretion.",
-"receives filtrate from blood instead of coelomic fluid.",
-"has a transport epithelium."
-],
-"answer": 3,
-"explain": "哺乳類的腎元過濾的是**血液**；蚯蚓的後腎管收的是體腔液。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "哺乳類的腎元和蚯蚓的後腎管有什麼不同？",
-"ozh": [
-"與微血管網緊密相關",
-"在管內改變液體成分形成尿",
-"兼具滲透調節與排泄",
-"濾液來自血液而非體腔液",
-"有運輸上皮"
-]
-},
-{
-"id": "gb7-3",
-"source": "普生考古（滲透調節與排泄）",
-"num": 3,
-"stem": "Which of the following is not a normal response to increased blood osmolarity in humans?",
-"options": [
-"increased permeability of the collecting duct to water",
-"production of more dilute urine",
-"release of ADH by the pituitary gland",
-"increased thirst",
-"reduced urine production"
-],
-"answer": 1,
-"explain": "血液變濃要**留水**，所以尿應該變濃、變少。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "血液滲透壓上升時，何者不是正常反應？",
-"ozh": [
-"集尿管對水通透性增加",
-"產生更稀的尿",
-"腦垂腺放出 ADH",
-"更口渴",
-"尿量減少"
-]
-},
-{
-"id": "gb7-4",
-"source": "普生考古（滲透調節與排泄）",
-"num": 4,
-"stem": "The high osmolarity of the renal medulla is maintained by all of the following except",
-"options": [
-"diffusion of salt from the thin segment of the ascending limb of the loop of Henle.",
-"active transport of salt from the upper region of the ascending limb.",
-"the spatial arrangement of juxtamedullary nephrons.",
-"diffusion of urea from the collecting duct.",
-"diffusion of salt from the descending limb of the loop of Henle."
-],
-"answer": 4,
-"explain": "下行支**只讓水通過**，鹽不會從那裡擴散出去。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "腎髓質的高滲透壓由下列哪些維持？何者除外？",
-"ozh": [
-"鹽由上行支細段擴散出來",
-"上行支粗段主動運輸鹽",
-"近髓腎元的空間排列",
-"尿素由集尿管擴散",
-"鹽由下行支擴散出來"
-]
-},
-{
-"id": "gb7-5",
-"source": "普生考古（滲透調節與排泄）",
-"num": 5,
-"stem": "Natural selection should favor the highest proportion of juxtamedullary nephrons in which of the following species?",
-"options": [
-"a river otter",
-"a mouse species living in a tropical rain forest",
-"a mouse species living in a temperate broadleaf forest",
-"a mouse species living in the desert",
-"a beaver"
-],
-"answer": 3,
-"explain": "近髓腎元的亨利氏環長，濃縮能力強，**沙漠**動物最需要。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "哪種動物的近髓腎元比例最高？",
-"ozh": [
-"河獺",
-"熱帶雨林的鼠",
-"溫帶闊葉林的鼠",
-"沙漠的鼠",
-"河狸"
-]
-},
-{
-"id": "gb7-6",
-"source": "普生考古（滲透調節與排泄）",
-"num": 6,
-"stem": "Which process in the nephron is least selective?",
-"options": [
-"filtration",
-"reabsorption",
-"active transport",
-"secretion",
-"salt pumping by the loop of Henle"
-],
-"answer": 0,
-"explain": "**過濾**只看大小，小分子全部過去。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "腎元的哪個過程最沒有選擇性？",
-"ozh": [
-"過濾",
-"再吸收",
-"主動運輸",
-"分泌",
-"亨利氏環的鹽幫浦"
-]
-},
-{
-"id": "gb7-7",
-"source": "普生考古（滲透調節與排泄）",
-"num": 7,
-"stem": "Which of the following animals generally has the lowest volume of urine production?",
-"options": [
-"a marine shark",
-"a salmon in freshwater",
-"a marine bony fish",
-"a freshwater bony fish",
-"a shark inhabiting freshwater Lake Nicaragua"
-],
-"answer": 2,
-"explain": "**海水硬骨魚**一直失水，所以喝海水、尿量很少。鯊魚靠體內尿素留水，不缺水。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "哪種動物的尿量通常最少？",
-"ozh": [
-"海水鯊魚",
-"淡水鮭魚",
-"海水硬骨魚",
-"淡水硬骨魚",
-"淡水湖的鯊魚"
-]
-},
-{
-"id": "gb7-8",
-"source": "普生考古（滲透調節與排泄）",
-"num": 8,
-"stem": "African lungfish, which are often found in small stagnant pools of fresh water, produce urea as a nitrogenous waste. What is the advantage of this adaptation?",
-"options": [
-"Urea takes less energy to synthesize than ammonia.",
-"Small stagnant pools do not provide enough water to dilute the toxic ammonia.",
-"The highly toxic urea makes the pool uninhabitable to potential competitors.",
-"Urea forms an insoluble precipitate.",
-"Urea makes lungfish tissue hypoosmotic to the pool."
-],
-"answer": 1,
-"explain": "氨很毒，要大量水稀釋。小水池不夠水，所以改排**尿素**。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "非洲肺魚住在小水池，排尿素有什麼好處？",
-"ozh": [
-"合成尿素比較省能",
-"小水池的水不夠稀釋有毒的氨",
-"有毒的尿素趕走競爭者",
-"尿素形成不溶沉澱",
-"使組織比水池更低滲"
-]
-},
-{
-"id": "gb7-9",
-"source": "普生考古（滲透調節與排泄）",
-"num": 9,
-"stem": "What is unique about transport epithelial cells in the ascending loop of Henle in humans?",
-"options": [
-"They are the largest epithelial cells in the body.",
-"They are not in contact with interstitial fluid.",
-"Their membranes are impermeable to water.",
-"50% of their cell mass is comprised of smooth endoplasmic reticulum.",
-"They are not affected by high levels of nitrogenous wastes."
-],
-"answer": 2,
-"explain": "上行支**不透水**、只搬鹽，所以髓質變濃、管內變稀。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "亨利氏環上行支的上皮細胞有什麼特別？",
-"ozh": [
-"是體內最大的上皮細胞",
-"不接觸組織間液",
-"細胞膜不透水",
-"一半是平滑內質網",
-"不受含氮廢物影響"
-]
-},
-{
-"id": "gb7-10",
-"source": "普生考古（滲透調節與排泄）",
-"num": 10,
-"stem": "What is the typical osmolarity of human blood?",
-"options": [
-"30 mosm/L",
-"100 mosm/L",
-"200 mosm/L",
-"300 mosm/L",
-"500 mosm/L"
-],
-"answer": 3,
-"explain": "約 **300 mosm/L**。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "人類血液的滲透濃度約多少？"
-},
-{
-"id": "gb7-11",
-"source": "普生考古（滲透調節與排泄）",
-"num": 11,
-"stem": "Which one of the following, if present in a urine sample, would likely be caused by trauma?",
-"options": [
-"amino acids",
-"glucose",
-"salts",
-"erythrocytes",
-"vitamins"
-],
-"answer": 3,
-"explain": "紅血球太大，正常濾不過去。尿中出現**紅血球**要想到受傷或腎絲球疾病。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "尿液中出現哪一項，可能是外傷造成？",
-"ozh": [
-"胺基酸",
-"葡萄糖",
-"鹽",
-"紅血球",
-"維生素"
-]
-},
-{
-"id": "gb7-13",
-"source": "普生考古（滲透調節與排泄）",
-"num": 13,
-"stem": "What would account for increased urine production as a result of drinking alcoholic beverages?",
-"options": [
-"increased aldosterone production",
-"increased blood pressure",
-"inhibition of antidiuretic hormone secretion (ADH)",
-"increased reabsorption of water in the proximal tubule",
-"the osmoregulatory cells of the brain increasing their activity"
-],
-"answer": 2,
-"explain": "酒精**抑制 ADH**，水留不住，所以一直跑廁所。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "喝酒後尿量增加的原因是什麼？",
-"ozh": [
-"醛固酮增加",
-"血壓上升",
-"抑制 ADH 分泌",
-"近曲小管再吸收水增加",
-"腦部滲透調節細胞更活躍"
-]
-},
-{
-"id": "gb7-14",
-"source": "普生考古（滲透調節與排泄）",
-"num": 14,
-"stem": "In a laboratory experiment with three groups, one group of people drinks pure water, a second group drinks an equal amount of beer, and a third group drinks an equal amount of concentrated salt solution all during the same time period. Their urine production is monitored for several hours. At the end of the measurement period, which group will have produced the greatest volume of urine and which group the least?",
-"options": [
-"beer the most, salt solution the least",
-"salt solution the most, water the least",
-"water the most, beer the least",
-"beer the most, water the least",
-"There will be no significant difference between these groups."
-],
-"answer": 0,
-"explain": "啤酒抑制 ADH，尿**最多**；濃鹽水讓血液變濃，ADH 上升，尿**最少**。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "三組人分別喝等量的水、啤酒、濃鹽水，誰的尿最多、誰最少？",
-"ozh": [
-"啤酒最多、鹽水最少",
-"鹽水最多、水最少",
-"水最多、啤酒最少",
-"啤酒最多、水最少",
-"沒有明顯差別"
-]
-},
-{
-"id": "gb7-15",
-"source": "普生考古（滲透調節與排泄）",
-"num": 15,
-"stem": "Which of the following activities would initiate an osmoregulatory adjustment brought about primarily through the renin-angiotensin-aldosterone system?",
-"options": [
-"sleeping",
-"spending several hours mowing the lawn on a hot day",
-"eating a bag of potato chips",
-"eating a pizza with olives and pepperoni",
-"drinking several glasses of water"
-],
-"answer": 1,
-"explain": "大量流汗會**同時失去水和鹽**，血量下降，啟動 RAAS。只吃鹹的是滲透壓上升，主要動 ADH。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "哪個活動主要靠 RAAS 來調節？",
-"ozh": [
-"睡覺",
-"大熱天割草好幾小時",
-"吃一包洋芋片",
-"吃橄欖臘腸披薩",
-"喝好幾杯水"
-]
-},
-{
-"id": "gb7-16",
-"source": "普生考古（滲透調節與排泄）",
-"num": 16,
-"stem": "How does ADH function at the cellular level?",
-"options": [
-"ADH stimulates the reabsorption of glucose through channel proteins.",
-"It triggers the synthesis of an enzyme that makes the phospholipid bilayer more permeable to water.",
-"It causes membranes to include more phospholipids that have unsaturated fatty acids.",
-"It causes an increase in the number of aquaporin molecules of collecting duct cells.",
-"It decreases the speed at which filtrate flow through the nephron leading to increased reabsorption of water."
-],
-"answer": 3,
-"explain": "ADH 讓集尿管細胞把更多 **aquaporin-2** 插到膜上。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "ADH 在細胞層次如何作用？",
-"ozh": [
-"刺激通道蛋白再吸收葡萄糖",
-"使磷脂雙層更透水",
-"使膜含更多不飽和脂肪酸",
-"增加集尿管細胞的水通道蛋白",
-"減慢濾液流速"
-]
-},
-{
-"id": "gb7-17",
-"source": "普生考古（滲透調節與排泄）",
-"num": 17,
-"stem": "How do ADH and RAAS work together in maintaining osmoregulatory homeostasis?",
-"options": [
-"ADH monitors osmolarity of the blood and RAAS regulates blood volume.",
-"ADH monitors appropriate osmolarity by reabsorption of water, and RAAS maintains osmolarity by stimulating Na+ reabsorption.",
-"ADH an RAAS work antagonistically; ADH stimulates water reabsorption during dehydration and RAAS removal of water when it is in excess in body fluids.",
-"Both stimulate the adrenal gland to secrete aldosterone which increases both blood volume and pressure.",
-"Only when they are together in the receptor sites of proximal tubule cells, will reabsorption of essential nutrients back into the blood take place."
-],
-"answer": 1,
-"explain": "ADH 管**水**，RAAS 管**鈉**（帶著水回來、維持血量）。",
-"tags": [
-"滲透調節與排泄"
-],
-"zh": "ADH 和 RAAS 如何合作？",
-"ozh": [
-"ADH 監測滲透壓，RAAS 調血量",
-"ADH 再吸收水來調滲透壓，RAAS 刺激 Na⁺ 再吸收",
-"兩者互相拮抗",
-"都刺激腎上腺分泌醛固酮",
-"要一起出現在近曲小管受體才有效"
-]
-}
+ {
+  "id": "gb7-1",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 1,
+  "stem": "If a person loses a large amount of water in a short time, he or she may die from dehydration. ADH can help reduce water loss through its interaction with its target cells in the",
+  "options": [
+   "Adrenal gland",
+   "Kidney",
+   "Bladder",
+   "Posterior pituitary",
+   "Anterior pituitary"
+  ],
+  "answer": 1,
+  "explain": "ADH 由下視丘製造、腦垂腺後葉放出，作用在**腎臟集尿管**。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "ADH 作用在哪裡來減少失水？",
+  "ozh": [
+   "腎上腺",
+   "腎臟",
+   "膀胱",
+   "腦垂腺後葉",
+   "腦垂腺前葉"
+  ]
+ },
+ {
+  "id": "gb7-2",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 2,
+  "stem": "Unlike an earthworm’s metanephridia, a mammalian nephron",
+  "options": [
+   "is intimately associated with a capillary network.",
+   "forms urine by changing fluid composition inside a tubule.",
+   "functions in both osmoregulation and excretion.",
+   "receives filtrate from blood instead of coelomic fluid.",
+   "has a transport epithelium."
+  ],
+  "answer": 3,
+  "explain": "哺乳類的腎元過濾的是**血液**；蚯蚓的後腎管收的是體腔液。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "哺乳類的腎元和蚯蚓的後腎管有什麼不同？",
+  "ozh": [
+   "與微血管網緊密相關",
+   "在管內改變液體成分形成尿",
+   "兼具滲透調節與排泄",
+   "濾液來自血液而非體腔液",
+   "有運輸上皮"
+  ]
+ },
+ {
+  "id": "gb7-3",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 3,
+  "stem": "Which of the following is not a normal response to increased blood osmolarity in humans?",
+  "options": [
+   "increased permeability of the collecting duct to water",
+   "production of more dilute urine",
+   "release of ADH by the pituitary gland",
+   "increased thirst",
+   "reduced urine production"
+  ],
+  "answer": 1,
+  "explain": "血液變濃要**留水**，所以尿應該變濃、變少。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "血液滲透壓上升時，何者不是正常反應？",
+  "ozh": [
+   "集尿管對水通透性增加",
+   "產生更稀的尿",
+   "腦垂腺放出 ADH",
+   "更口渴",
+   "尿量減少"
+  ]
+ },
+ {
+  "id": "gb7-4",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 4,
+  "stem": "The high osmolarity of the renal medulla is maintained by all of the following except",
+  "options": [
+   "diffusion of salt from the thin segment of the ascending limb of the loop of Henle.",
+   "active transport of salt from the upper region of the ascending limb.",
+   "the spatial arrangement of juxtamedullary nephrons.",
+   "diffusion of urea from the collecting duct.",
+   "diffusion of salt from the descending limb of the loop of Henle."
+  ],
+  "answer": 4,
+  "explain": "下行支**只讓水通過**，鹽不會從那裡擴散出去。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "腎髓質的高滲透壓由下列哪些維持？何者除外？",
+  "ozh": [
+   "鹽由上行支細段擴散出來",
+   "上行支粗段主動運輸鹽",
+   "近髓腎元的空間排列",
+   "尿素由集尿管擴散",
+   "鹽由下行支擴散出來"
+  ]
+ },
+ {
+  "id": "gb7-5",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 5,
+  "stem": "Natural selection should favor the highest proportion of juxtamedullary nephrons in which of the following species?",
+  "options": [
+   "a river otter",
+   "a mouse species living in a tropical rain forest",
+   "a mouse species living in a temperate broadleaf forest",
+   "a mouse species living in the desert",
+   "a beaver"
+  ],
+  "answer": 3,
+  "explain": "近髓腎元的亨利氏環長，濃縮能力強，**沙漠**動物最需要。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "哪種動物的近髓腎元比例最高？",
+  "ozh": [
+   "河獺",
+   "熱帶雨林的鼠",
+   "溫帶闊葉林的鼠",
+   "沙漠的鼠",
+   "河狸"
+  ]
+ },
+ {
+  "id": "gb7-6",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 6,
+  "stem": "Which process in the nephron is least selective?",
+  "options": [
+   "filtration",
+   "reabsorption",
+   "active transport",
+   "secretion",
+   "salt pumping by the loop of Henle"
+  ],
+  "answer": 0,
+  "explain": "**過濾**只看大小，小分子全部過去。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "腎元的哪個過程最沒有選擇性？",
+  "ozh": [
+   "過濾",
+   "再吸收",
+   "主動運輸",
+   "分泌",
+   "亨利氏環的鹽幫浦"
+  ]
+ },
+ {
+  "id": "gb7-7",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 7,
+  "stem": "Which of the following animals generally has the lowest volume of urine production?",
+  "options": [
+   "a marine shark",
+   "a salmon in freshwater",
+   "a marine bony fish",
+   "a freshwater bony fish",
+   "a shark inhabiting freshwater Lake Nicaragua"
+  ],
+  "answer": 2,
+  "explain": "**海水硬骨魚**一直失水，所以喝海水、尿量很少。鯊魚靠體內尿素留水，不缺水。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "哪種動物的尿量通常最少？",
+  "ozh": [
+   "海水鯊魚",
+   "淡水鮭魚",
+   "海水硬骨魚",
+   "淡水硬骨魚",
+   "淡水湖的鯊魚"
+  ]
+ },
+ {
+  "id": "gb7-8",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 8,
+  "stem": "African lungfish, which are often found in small stagnant pools of fresh water, produce urea as a nitrogenous waste. What is the advantage of this adaptation?",
+  "options": [
+   "Urea takes less energy to synthesize than ammonia.",
+   "Small stagnant pools do not provide enough water to dilute the toxic ammonia.",
+   "The highly toxic urea makes the pool uninhabitable to potential competitors.",
+   "Urea forms an insoluble precipitate.",
+   "Urea makes lungfish tissue hypoosmotic to the pool."
+  ],
+  "answer": 1,
+  "explain": "氨很毒，要大量水稀釋。小水池不夠水，所以改排**尿素**。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "非洲肺魚住在小水池，排尿素有什麼好處？",
+  "ozh": [
+   "合成尿素比較省能",
+   "小水池的水不夠稀釋有毒的氨",
+   "有毒的尿素趕走競爭者",
+   "尿素形成不溶沉澱",
+   "使組織比水池更低滲"
+  ]
+ },
+ {
+  "id": "gb7-9",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 9,
+  "stem": "What is unique about transport epithelial cells in the ascending loop of Henle in humans?",
+  "options": [
+   "They are the largest epithelial cells in the body.",
+   "They are not in contact with interstitial fluid.",
+   "Their membranes are impermeable to water.",
+   "50% of their cell mass is comprised of smooth endoplasmic reticulum.",
+   "They are not affected by high levels of nitrogenous wastes."
+  ],
+  "answer": 2,
+  "explain": "上行支**不透水**、只搬鹽，所以髓質變濃、管內變稀。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "亨利氏環上行支的上皮細胞有什麼特別？",
+  "ozh": [
+   "是體內最大的上皮細胞",
+   "不接觸組織間液",
+   "細胞膜不透水",
+   "一半是平滑內質網",
+   "不受含氮廢物影響"
+  ]
+ },
+ {
+  "id": "gb7-10",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 10,
+  "stem": "What is the typical osmolarity of human blood?",
+  "options": [
+   "30 mosm/L",
+   "100 mosm/L",
+   "200 mosm/L",
+   "300 mosm/L",
+   "500 mosm/L"
+  ],
+  "answer": 3,
+  "explain": "約 **300 mosm/L**。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "人類血液的滲透濃度約多少？"
+ },
+ {
+  "id": "gb7-11",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 11,
+  "stem": "Which one of the following, if present in a urine sample, would likely be caused by trauma?",
+  "options": [
+   "amino acids",
+   "glucose",
+   "salts",
+   "erythrocytes",
+   "vitamins"
+  ],
+  "answer": 3,
+  "explain": "紅血球太大，正常濾不過去。尿中出現**紅血球**要想到受傷或腎絲球疾病。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "尿液中出現哪一項，可能是外傷造成？",
+  "ozh": [
+   "胺基酸",
+   "葡萄糖",
+   "鹽",
+   "紅血球",
+   "維生素"
+  ]
+ },
+ {
+  "id": "gb7-13",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 13,
+  "stem": "What would account for increased urine production as a result of drinking alcoholic beverages?",
+  "options": [
+   "increased aldosterone production",
+   "increased blood pressure",
+   "inhibition of antidiuretic hormone secretion (ADH)",
+   "increased reabsorption of water in the proximal tubule",
+   "the osmoregulatory cells of the brain increasing their activity"
+  ],
+  "answer": 2,
+  "explain": "酒精**抑制 ADH**，水留不住，所以一直跑廁所。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "喝酒後尿量增加的原因是什麼？",
+  "ozh": [
+   "醛固酮增加",
+   "血壓上升",
+   "抑制 ADH 分泌",
+   "近曲小管再吸收水增加",
+   "腦部滲透調節細胞更活躍"
+  ]
+ },
+ {
+  "id": "gb7-14",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 14,
+  "stem": "In a laboratory experiment with three groups, one group of people drinks pure water, a second group drinks an equal amount of beer, and a third group drinks an equal amount of concentrated salt solution all during the same time period. Their urine production is monitored for several hours. At the end of the measurement period, which group will have produced the greatest volume of urine and which group the least?",
+  "options": [
+   "beer the most, salt solution the least",
+   "salt solution the most, water the least",
+   "water the most, beer the least",
+   "beer the most, water the least",
+   "There will be no significant difference between these groups."
+  ],
+  "answer": 0,
+  "explain": "啤酒抑制 ADH，尿**最多**；濃鹽水讓血液變濃，ADH 上升，尿**最少**。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "三組人分別喝等量的水、啤酒、濃鹽水，誰的尿最多、誰最少？",
+  "ozh": [
+   "啤酒最多、鹽水最少",
+   "鹽水最多、水最少",
+   "水最多、啤酒最少",
+   "啤酒最多、水最少",
+   "沒有明顯差別"
+  ]
+ },
+ {
+  "id": "gb7-15",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 15,
+  "stem": "Which of the following activities would initiate an osmoregulatory adjustment brought about primarily through the renin-angiotensin-aldosterone system?",
+  "options": [
+   "sleeping",
+   "spending several hours mowing the lawn on a hot day",
+   "eating a bag of potato chips",
+   "eating a pizza with olives and pepperoni",
+   "drinking several glasses of water"
+  ],
+  "answer": 1,
+  "explain": "大量流汗會**同時失去水和鹽**，血量下降，啟動 RAAS。只吃鹹的是滲透壓上升，主要動 ADH。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "哪個活動主要靠 RAAS 來調節？",
+  "ozh": [
+   "睡覺",
+   "大熱天割草好幾小時",
+   "吃一包洋芋片",
+   "吃橄欖臘腸披薩",
+   "喝好幾杯水"
+  ]
+ },
+ {
+  "id": "gb7-16",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 16,
+  "stem": "How does ADH function at the cellular level?",
+  "options": [
+   "ADH stimulates the reabsorption of glucose through channel proteins.",
+   "It triggers the synthesis of an enzyme that makes the phospholipid bilayer more permeable to water.",
+   "It causes membranes to include more phospholipids that have unsaturated fatty acids.",
+   "It causes an increase in the number of aquaporin molecules of collecting duct cells.",
+   "It decreases the speed at which filtrate flow through the nephron leading to increased reabsorption of water."
+  ],
+  "answer": 3,
+  "explain": "ADH 讓集尿管細胞把更多 **aquaporin-2** 插到膜上。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "ADH 在細胞層次如何作用？",
+  "ozh": [
+   "刺激通道蛋白再吸收葡萄糖",
+   "使磷脂雙層更透水",
+   "使膜含更多不飽和脂肪酸",
+   "增加集尿管細胞的水通道蛋白",
+   "減慢濾液流速"
+  ]
+ },
+ {
+  "id": "gb7-17",
+  "source": "普生考古（滲透調節與排泄）",
+  "num": 17,
+  "stem": "How do ADH and RAAS work together in maintaining osmoregulatory homeostasis?",
+  "options": [
+   "ADH monitors osmolarity of the blood and RAAS regulates blood volume.",
+   "ADH monitors appropriate osmolarity by reabsorption of water, and RAAS maintains osmolarity by stimulating Na+ reabsorption.",
+   "ADH an RAAS work antagonistically; ADH stimulates water reabsorption during dehydration and RAAS removal of water when it is in excess in body fluids.",
+   "Both stimulate the adrenal gland to secrete aldosterone which increases both blood volume and pressure.",
+   "Only when they are together in the receptor sites of proximal tubule cells, will reabsorption of essential nutrients back into the blood take place."
+  ],
+  "answer": 1,
+  "explain": "ADH 管**水**，RAAS 管**鈉**（帶著水回來、維持血量）。",
+  "tags": [
+   "滲透調節與排泄"
+  ],
+  "zh": "ADH 和 RAAS 如何合作？",
+  "ozh": [
+   "ADH 監測滲透壓，RAAS 調血量",
+   "ADH 再吸收水來調滲透壓，RAAS 刺激 Na⁺ 再吸收",
+   "兩者互相拮抗",
+   "都刺激腎上腺分泌醛固酮",
+   "要一起出現在近曲小管受體才有效"
+  ]
+ },
+ {
+  "id": "d-gen-excr-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "糖尿病人尿多，因為？",
+  "options": [
+   "喝太多水",
+   "ADH 不足",
+   "葡萄糖超過回收上限，留在管裡把水拉住",
+   "腎絲球變少"
+  ],
+  "answer": 2,
+  "explain": "超過約 **180 mg/dL** 就收不完，是滲透性利尿。先多尿才口渴。",
+  "tags": []
+ },
+ {
+  "id": "d-gen-excr-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "沙漠老鼠的亨利氏環特別長，好處是？",
+  "options": [
+   "回收葡萄糖",
+   "髓質能更濃，尿就更濃",
+   "分泌 ADH",
+   "過濾比較快"
+  ],
+  "answer": 1,
+  "explain": "環愈長，**逆流倍增**愈強。Loop 利尿劑拆掉的就是這個。",
+  "tags": []
+ }
 ]

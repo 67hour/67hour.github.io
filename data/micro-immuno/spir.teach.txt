@@ -35,3 +35,7 @@ Coxiella burnetii 從牛羊胎盤、乾掉的塵土吸入。小型細胞（SCV�
 抗體出現順序和名字相反：**急性先出現 phase II**，慢性（心內膜炎）才 phase I 也高。因為 phase II 的抗原露在外面，免疫系統先看到。
 ::ask 年輕人咳三週、沒什麼痰、還能上課，X 光卻很明顯。給 penicillin 有用嗎？ || 沒用。這是 walking pneumonia，M. pneumoniae 沒有細胞壁。用 macrolide 或 doxycycline。
 ::q f114-95,f108-23
+## 8. 想深一層
+::ask 梅毒打 penicillin 後幾小時發燒、發抖、疹子更紅，是過敏嗎？ || 多半不是。螺旋體大量死掉，**碎片一次放出來**引發細胞激素（Jarisch–Herxheimer）。支持治療、24 小時就好，不要停藥。過敏會是蕁麻疹、喘、低血壓。
+用這幾題確認你真的懂：
+::q d-mic-spir-1,d-mic-spir-2

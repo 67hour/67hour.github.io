@@ -1,288 +1,318 @@
 [
-{
-"id": "gb6-1",
-"source": "普生考古（神經）",
-"num": 1,
-"stem": "Integration of simple responses to certain stimuli, such as the patellar reflex, is accomplished by which of the following?",
-"options": [
-"corpus callosum",
-"cerebellum",
-"medulla",
-"spinal cord",
-"hypothalamus"
-],
-"answer": 3,
-"explain": "膝跳反射在**脊髓**就處理完，不用經過大腦。",
-"tags": [
-"神經系統"
-],
-"zh": "膝跳反射這類簡單反應，由哪裡整合？",
-"ozh": [
-"胼胝體",
-"小腦",
-"延腦",
-"脊髓",
-"下視丘"
-]
-},
-{
-"id": "gb6-2",
-"source": "普生考古（神經）",
-"num": 2,
-"stem": "Which of the following statements is false?",
-"options": [
-"Gray matter is the site of neuronal integration.",
-"All cells have a membrane potential.",
-"Astrocytes can communicate with nerve cells.",
-"The outside of a cell is negative with respect to the inside of a cell",
-"Squid axons are a model system for nerve conductance"
-],
-"answer": 3,
-"explain": "靜止時細胞**內部是負的**，外面是正的。",
-"tags": [
-"神經系統"
-],
-"zh": "下列何者錯誤？",
-"ozh": [
-"灰質是整合的地方",
-"所有細胞都有膜電位",
-"星狀膠細胞可與神經細胞溝通",
-"細胞外相對於細胞內是負的",
-"烏賊軸突是研究傳導的模型"
-]
-},
-{
-"id": "gb6-3",
-"source": "普生考古（神經）",
-"num": 3,
-"stem": "If an otherwise normal nerve cell were made permeable to large negative ions, what would happen?",
-"options": [
-"The sodium-potassium pump would not function.",
-"The membrane potential would not form.",
-"The membrane potential would become positive.",
-"Sodium would not enter the resting cell.",
-"Potassium would not leave the resting cell."
-],
-"answer": 1,
-"explain": "膜電位靠「大型陰離子出不去」維持。它們能自由進出的話，**膜電位就形成不了**。",
-"tags": [
-"神經系統"
-],
-"zh": "如果神經細胞變成讓大型陰離子可以通過，會怎樣？",
-"ozh": [
-"鈉鉀幫浦失效",
-"無法形成膜電位",
-"膜電位變正",
-"靜止時鈉不會進入",
-"靜止時鉀不會離開"
-]
-},
-{
-"id": "gb6-4",
-"source": "普生考古（神經）",
-"num": 4,
-"stem": "Which of the following is a correct statement about a resting neuron?",
-"options": [
-"The membrane potential is more negative than the threshold potential.",
-"It releases lots of acetylcholine.",
-"The membrane is very leaky to sodium.",
-"The membrane is equally permeable to sodium and potassium.",
-"The concentration of sodium is greater inside the cell than outside."
-],
-"answer": 0,
-"explain": "靜止約 −70 mV，閾值約 −55 mV，所以靜止電位**更負**。靜止時對鉀最通透。",
-"tags": [
-"神經系統"
-],
-"zh": "關於靜止的神經元，何者正確？",
-"ozh": [
-"膜電位比閾值更負",
-"放出大量乙醯膽鹼",
-"對鈉很通透",
-"對鈉和鉀一樣通透",
-"細胞內鈉濃度比外面高"
-]
-},
-{
-"id": "gb6-6",
-"source": "普生考古（神經）",
-"num": 6,
-"stem": "After an action potential, the resting potential is restored by:",
-"options": [
-"an increase in the membrane’s permeability to potassium and chloride ions.",
-"the delay in the action of the sodium-potassium pump.",
-"the refractory period in which the membrane is hyperpolarized.",
-"the opening of sodium activation gates.",
-"the opening of voltage-sensitive potassium channels and the closing of sodium activation gates."
-],
-"answer": 4,
-"explain": "復極靠**電位控制鉀通道打開**，加上鈉通道關閉。鈉鉀幫浦太慢，不是主角。",
-"tags": [
-"神經系統"
-],
-"zh": "動作電位之後，靠什麼恢復靜止電位？",
-"ozh": [
-"對鉀與氯通透性增加",
-"鈉鉀幫浦延遲",
-"不反應期的過極化",
-"鈉活化閘門打開",
-"電位控制鉀通道打開、鈉閘門關閉"
-]
-},
-{
-"id": "gb6-7",
-"source": "普生考古（神經）",
-"num": 7,
-"stem": "Action potential are normally carried in one direction from the axon hillock to the axon terminals. By using electronic probes, you experimentally depolarize the middle of the axon to threshold. What do you expect?",
-"options": [
-"An action potential will be initiated and proceed back toward the axon hillock.",
-"No action potential will be initiated.",
-"An action potential will be initiated, but it will die out.",
-"An action potential will be initiated.",
-"Two action potentials will be initiated, one going toward the axon terminal."
-],
-"answer": 4,
-"explain": "從中間刺激，兩邊都還沒進入不反應期，所以**兩個方向都會傳**。平常單向是因為後面還在不反應期。",
-"tags": [
-"神經系統"
-],
-"zh": "在軸突中段用電極去極化到閾值，會發生什麼？",
-"ozh": [
-"往軸丘方向傳",
-"不會產生",
-"產生後消失",
-"產生一個動作電位",
-"產生兩個，一個往軸突末端、一個往軸丘"
-]
-},
-{
-"id": "gb6-8",
-"source": "普生考古（神經）",
-"num": 8,
-"stem": "You are on your way home. Suddenly, a big dog jumps in your way and stares at you angrily. Your adrenal medulla secretes a lot of epinephrine immediately when you see this angry dog. You run away from the angry dog at a speed faster than you usually do because epinephrine secreted from your adrenal gland acts on your skeletal muscles by",
-"options": [
-"binding to the α adrenergic receptor to dilate the smooth muscles in the blood vessels.",
-"binding to the β adrenergic receptor to dilate the smooth muscles in the blood vessels.",
-"binding to the H1 adrenergic receptor to dilate the smooth muscles in the blood vessels.",
-"binding to the H2 adrenergic receptor to dilate the smooth muscles in the blood vessels.",
-"binding to the cholinergic receptor to dilate the smooth muscles in the blood vessels."
-],
-"answer": 1,
-"explain": "腎上腺素接骨骼肌血管的 **β₂ 受體**，血管擴張、血流變多。α₁ 則是收縮。",
-"tags": [
-"神經系統"
-],
-"zh": "看到惡犬時腎上腺素大增，它如何讓骨骼肌的血流變多？",
-"ozh": [
-"結合 α 受體使血管擴張",
-"結合 β 受體使血管擴張",
-"結合 H₁ 受體",
-"結合 H₂ 受體",
-"結合膽鹼受體"
-]
-},
-{
-"id": "gb6-11",
-"source": "普生考古（神經）",
-"num": 11,
-"stem": "Blood-brain barrier is formed by:",
-"options": [
-"Desmosome",
-"tight junctions",
-"gap junctions",
-"plasmodesmata",
-"none of the above junctions"
-],
-"answer": 1,
-"explain": "腦微血管內皮用**緊密連接**封住縫隙。",
-"tags": [
-"神經系統"
-],
-"zh": "血腦障壁由什麼形成？",
-"ozh": [
-"橋粒",
-"緊密連接",
-"間隙連接",
-"原生質絲",
-"以上皆非"
-]
-},
-{
-"id": "gb6-12",
-"source": "普生考古（神經）",
-"num": 12,
-"stem": "Which of the following cells forms the lining of the ventricles in the brain?",
-"options": [
-"Oligodendrocytes",
-"Schwann cells",
-"Astrocytes",
-"Ependymal cells",
-"none of the above"
-],
-"answer": 3,
-"explain": "**室管膜細胞**鋪在腦室，幫忙推動腦脊髓液。",
-"tags": [
-"神經系統"
-],
-"zh": "哪種細胞鋪在腦室內壁？",
-"ozh": [
-"寡樹突膠細胞",
-"許旺細胞",
-"星狀膠細胞",
-"室管膜細胞",
-"以上皆非"
-]
-},
-{
-"id": "gb6-14",
-"source": "普生考古（神經）",
-"num": 14,
-"stem": "Which of the following does not represent a chemical signal?",
-"options": [
-"Movement of a signal from one nerve to next",
-"Movement of a signal from one end of a nerve to other end of the nerve",
-"An immune cell releasing a cytokine",
-"A chemical released that affects the cell releases it",
-"Chemicals released into the bloodstream from nerve cells"
-],
-"answer": 1,
-"explain": "訊號在同一條軸突上跑是**電訊號**，跨到下一個細胞才是化學訊號。",
-"tags": [
-"神經系統"
-],
-"zh": "下列何者不是化學訊號？",
-"ozh": [
-"由一條神經傳到下一條",
-"在同一條神經從一端傳到另一端",
-"免疫細胞放出細胞激素",
-"放出後作用於自己的化學物質",
-"神經細胞放進血液的化學物質"
-]
-},
-{
-"id": "gb6-15",
-"source": "普生考古（神經）",
-"num": 15,
-"stem": "A neuropeptide that might function as a nature analgesic is",
-"options": [
-"GABA",
-"Acetylcholine",
-"Endorphin",
-"Nitric oxide",
-"Epinephrine"
-],
-"answer": 2,
-"explain": "**Endorphin** 是身體自己的嗎啡，接 opioid 受體。",
-"tags": [
-"神經系統"
-],
-"zh": "哪個神經胜肽可能是天然止痛劑？",
-"ozh": [
-"GABA",
-"乙醯膽鹼",
-"腦內啡",
-"一氧化氮",
-"腎上腺素"
-]
-}
+ {
+  "id": "gb6-1",
+  "source": "普生考古（神經）",
+  "num": 1,
+  "stem": "Integration of simple responses to certain stimuli, such as the patellar reflex, is accomplished by which of the following?",
+  "options": [
+   "corpus callosum",
+   "cerebellum",
+   "medulla",
+   "spinal cord",
+   "hypothalamus"
+  ],
+  "answer": 3,
+  "explain": "膝跳反射在**脊髓**就處理完，不用經過大腦。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "膝跳反射這類簡單反應，由哪裡整合？",
+  "ozh": [
+   "胼胝體",
+   "小腦",
+   "延腦",
+   "脊髓",
+   "下視丘"
+  ]
+ },
+ {
+  "id": "gb6-2",
+  "source": "普生考古（神經）",
+  "num": 2,
+  "stem": "Which of the following statements is false?",
+  "options": [
+   "Gray matter is the site of neuronal integration.",
+   "All cells have a membrane potential.",
+   "Astrocytes can communicate with nerve cells.",
+   "The outside of a cell is negative with respect to the inside of a cell",
+   "Squid axons are a model system for nerve conductance"
+  ],
+  "answer": 3,
+  "explain": "靜止時細胞**內部是負的**，外面是正的。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "下列何者錯誤？",
+  "ozh": [
+   "灰質是整合的地方",
+   "所有細胞都有膜電位",
+   "星狀膠細胞可與神經細胞溝通",
+   "細胞外相對於細胞內是負的",
+   "烏賊軸突是研究傳導的模型"
+  ]
+ },
+ {
+  "id": "gb6-3",
+  "source": "普生考古（神經）",
+  "num": 3,
+  "stem": "If an otherwise normal nerve cell were made permeable to large negative ions, what would happen?",
+  "options": [
+   "The sodium-potassium pump would not function.",
+   "The membrane potential would not form.",
+   "The membrane potential would become positive.",
+   "Sodium would not enter the resting cell.",
+   "Potassium would not leave the resting cell."
+  ],
+  "answer": 1,
+  "explain": "膜電位靠「大型陰離子出不去」維持。它們能自由進出的話，**膜電位就形成不了**。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "如果神經細胞變成讓大型陰離子可以通過，會怎樣？",
+  "ozh": [
+   "鈉鉀幫浦失效",
+   "無法形成膜電位",
+   "膜電位變正",
+   "靜止時鈉不會進入",
+   "靜止時鉀不會離開"
+  ]
+ },
+ {
+  "id": "gb6-4",
+  "source": "普生考古（神經）",
+  "num": 4,
+  "stem": "Which of the following is a correct statement about a resting neuron?",
+  "options": [
+   "The membrane potential is more negative than the threshold potential.",
+   "It releases lots of acetylcholine.",
+   "The membrane is very leaky to sodium.",
+   "The membrane is equally permeable to sodium and potassium.",
+   "The concentration of sodium is greater inside the cell than outside."
+  ],
+  "answer": 0,
+  "explain": "靜止約 −70 mV，閾值約 −55 mV，所以靜止電位**更負**。靜止時對鉀最通透。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "關於靜止的神經元，何者正確？",
+  "ozh": [
+   "膜電位比閾值更負",
+   "放出大量乙醯膽鹼",
+   "對鈉很通透",
+   "對鈉和鉀一樣通透",
+   "細胞內鈉濃度比外面高"
+  ]
+ },
+ {
+  "id": "gb6-6",
+  "source": "普生考古（神經）",
+  "num": 6,
+  "stem": "After an action potential, the resting potential is restored by:",
+  "options": [
+   "an increase in the membrane’s permeability to potassium and chloride ions.",
+   "the delay in the action of the sodium-potassium pump.",
+   "the refractory period in which the membrane is hyperpolarized.",
+   "the opening of sodium activation gates.",
+   "the opening of voltage-sensitive potassium channels and the closing of sodium activation gates."
+  ],
+  "answer": 4,
+  "explain": "復極靠**電位控制鉀通道打開**，加上鈉通道關閉。鈉鉀幫浦太慢，不是主角。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "動作電位之後，靠什麼恢復靜止電位？",
+  "ozh": [
+   "對鉀與氯通透性增加",
+   "鈉鉀幫浦延遲",
+   "不反應期的過極化",
+   "鈉活化閘門打開",
+   "電位控制鉀通道打開、鈉閘門關閉"
+  ]
+ },
+ {
+  "id": "gb6-7",
+  "source": "普生考古（神經）",
+  "num": 7,
+  "stem": "Action potential are normally carried in one direction from the axon hillock to the axon terminals. By using electronic probes, you experimentally depolarize the middle of the axon to threshold. What do you expect?",
+  "options": [
+   "An action potential will be initiated and proceed back toward the axon hillock.",
+   "No action potential will be initiated.",
+   "An action potential will be initiated, but it will die out.",
+   "An action potential will be initiated.",
+   "Two action potentials will be initiated, one going toward the axon terminal."
+  ],
+  "answer": 4,
+  "explain": "從中間刺激，兩邊都還沒進入不反應期，所以**兩個方向都會傳**。平常單向是因為後面還在不反應期。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "在軸突中段用電極去極化到閾值，會發生什麼？",
+  "ozh": [
+   "往軸丘方向傳",
+   "不會產生",
+   "產生後消失",
+   "產生一個動作電位",
+   "產生兩個，一個往軸突末端、一個往軸丘"
+  ]
+ },
+ {
+  "id": "gb6-8",
+  "source": "普生考古（神經）",
+  "num": 8,
+  "stem": "You are on your way home. Suddenly, a big dog jumps in your way and stares at you angrily. Your adrenal medulla secretes a lot of epinephrine immediately when you see this angry dog. You run away from the angry dog at a speed faster than you usually do because epinephrine secreted from your adrenal gland acts on your skeletal muscles by",
+  "options": [
+   "binding to the α adrenergic receptor to dilate the smooth muscles in the blood vessels.",
+   "binding to the β adrenergic receptor to dilate the smooth muscles in the blood vessels.",
+   "binding to the H1 adrenergic receptor to dilate the smooth muscles in the blood vessels.",
+   "binding to the H2 adrenergic receptor to dilate the smooth muscles in the blood vessels.",
+   "binding to the cholinergic receptor to dilate the smooth muscles in the blood vessels."
+  ],
+  "answer": 1,
+  "explain": "腎上腺素接骨骼肌血管的 **β₂ 受體**，血管擴張、血流變多。α₁ 則是收縮。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "看到惡犬時腎上腺素大增，它如何讓骨骼肌的血流變多？",
+  "ozh": [
+   "結合 α 受體使血管擴張",
+   "結合 β 受體使血管擴張",
+   "結合 H₁ 受體",
+   "結合 H₂ 受體",
+   "結合膽鹼受體"
+  ]
+ },
+ {
+  "id": "gb6-11",
+  "source": "普生考古（神經）",
+  "num": 11,
+  "stem": "Blood-brain barrier is formed by:",
+  "options": [
+   "Desmosome",
+   "tight junctions",
+   "gap junctions",
+   "plasmodesmata",
+   "none of the above junctions"
+  ],
+  "answer": 1,
+  "explain": "腦微血管內皮用**緊密連接**封住縫隙。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "血腦障壁由什麼形成？",
+  "ozh": [
+   "橋粒",
+   "緊密連接",
+   "間隙連接",
+   "原生質絲",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "gb6-12",
+  "source": "普生考古（神經）",
+  "num": 12,
+  "stem": "Which of the following cells forms the lining of the ventricles in the brain?",
+  "options": [
+   "Oligodendrocytes",
+   "Schwann cells",
+   "Astrocytes",
+   "Ependymal cells",
+   "none of the above"
+  ],
+  "answer": 3,
+  "explain": "**室管膜細胞**鋪在腦室，幫忙推動腦脊髓液。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "哪種細胞鋪在腦室內壁？",
+  "ozh": [
+   "寡樹突膠細胞",
+   "許旺細胞",
+   "星狀膠細胞",
+   "室管膜細胞",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "gb6-14",
+  "source": "普生考古（神經）",
+  "num": 14,
+  "stem": "Which of the following does not represent a chemical signal?",
+  "options": [
+   "Movement of a signal from one nerve to next",
+   "Movement of a signal from one end of a nerve to other end of the nerve",
+   "An immune cell releasing a cytokine",
+   "A chemical released that affects the cell releases it",
+   "Chemicals released into the bloodstream from nerve cells"
+  ],
+  "answer": 1,
+  "explain": "訊號在同一條軸突上跑是**電訊號**，跨到下一個細胞才是化學訊號。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "下列何者不是化學訊號？",
+  "ozh": [
+   "由一條神經傳到下一條",
+   "在同一條神經從一端傳到另一端",
+   "免疫細胞放出細胞激素",
+   "放出後作用於自己的化學物質",
+   "神經細胞放進血液的化學物質"
+  ]
+ },
+ {
+  "id": "gb6-15",
+  "source": "普生考古（神經）",
+  "num": 15,
+  "stem": "A neuropeptide that might function as a nature analgesic is",
+  "options": [
+   "GABA",
+   "Acetylcholine",
+   "Endorphin",
+   "Nitric oxide",
+   "Epinephrine"
+  ],
+  "answer": 2,
+  "explain": "**Endorphin** 是身體自己的嗎啡，接 opioid 受體。",
+  "tags": [
+   "神經系統"
+  ],
+  "zh": "哪個神經胜肽可能是天然止痛劑？",
+  "ozh": [
+   "GABA",
+   "乙醯膽鹼",
+   "腦內啡",
+   "一氧化氮",
+   "腎上腺素"
+  ]
+ },
+ {
+  "id": "d-gen-neur-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "把細胞外的鉀提高，靜止電位會？",
+  "options": [
+   "更負",
+   "變成零",
+   "變得比較不負",
+   "不變"
+  ],
+  "answer": 2,
+  "explain": "鉀的**濃度差變小**，往外漏的力量就小。高血鉀危險就是這個道理。",
+  "tags": []
+ },
+ {
+  "id": "d-gen-neur-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "大腦怎麼知道刺激比較強？",
+  "options": [
+   "動作電位比較高",
+   "發射頻率變高、更多神經元一起發",
+   "傳得比較快",
+   "動作電位比較久"
+  ],
+  "answer": 1,
+  "explain": "單一動作電位**全有全無**，只能靠次數和人數表示大小。",
+  "tags": []
+ }
 ]

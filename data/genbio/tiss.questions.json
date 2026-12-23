@@ -1,338 +1,368 @@
 [
-{
-"id": "gb3-1",
-"source": "普生考古（動物組織）",
-"num": 1,
-"stem": "An increase in which of the following parameters is most important in the evolution of specialized exchange surfaces such as the linings of the lungs or intestines?",
-"options": [
-"surface area",
-"number of cell layers",
-"volume of component cells",
-"body thickness",
-"metabolic rate of component cells"
-],
-"answer": 0,
-"explain": "交換靠擴散，**表面積**越大越快，所以有肺泡和絨毛。",
-"tags": [
-"動物組織"
-],
-"zh": "肺和腸道這類交換表面的演化，最重要的是增加什麼？",
-"ozh": [
-"表面積",
-"細胞層數",
-"細胞體積",
-"身體厚度",
-"細胞代謝率"
-]
-},
-{
-"id": "gb3-2",
-"source": "普生考古（動物組織）",
-"num": 2,
-"stem": "Which of the following is true of interstitial fluid?",
-"options": [
-"It forms the extracellular matrix of connective tissue.",
-"It provides for the exchange of materials between blood and body cells.",
-"It is composed of blood.",
-"It is found inside the small intestine."
-],
-"answer": 1,
-"explain": "組織間液夾在血管和細胞中間，是**物質交換的中繼站**。",
-"tags": [
-"動物組織"
-],
-"zh": "關於組織間液，何者正確？",
-"ozh": [
-"構成結締組織的基質",
-"讓血液與細胞交換物質",
-"由血液組成",
-"位於小腸內"
-]
-},
-{
-"id": "gb3-3",
-"source": "普生考古（動物組織）",
-"num": 3,
-"stem": "The epithelium best adapted for a body surface subject to abrasion is:",
-"options": [
-"simple columnar",
-"stratified columnar",
-"simple cuboidal",
-"simple squamous",
-"stratified squamous"
-],
-"answer": 4,
-"explain": "會磨損的地方要很多層又扁：**複層鱗狀**，例如皮膚、食道。",
-"tags": [
-"動物組織"
-],
-"zh": "哪種上皮最適合會摩擦的表面？",
-"ozh": [
-"單層柱狀",
-"複層柱狀",
-"單層立方",
-"單層鱗狀",
-"複層鱗狀"
-]
-},
-{
-"id": "gb3-5",
-"source": "普生考古（動物組織）",
-"num": 5,
-"stem": "Which statement best links the group of tissues known as connective tissue? A connective tissue will have",
-"options": [
-"an extracellular matrix containing fibers.",
-"relatively few cells and a large amount of extracellular matrix.",
-"an epithelial origin.",
-"a supporting material such as chondroitin sulfate.",
-"both A and B."
-],
-"answer": 4,
-"explain": "結締組織的特徵是**細胞少、基質多，基質裡有纖維**。",
-"tags": [
-"動物組織"
-],
-"zh": "哪個敘述最能概括結締組織？",
-"ozh": [
-"有含纖維的細胞外基質",
-"細胞少、基質多",
-"來自上皮",
-"有軟骨素等支持物質",
-"A 和 B 都對"
-]
-},
-{
-"id": "gb3-6",
-"source": "普生考古（動物組織）",
-"num": 6,
-"stem": "Which of the following fibers are the responsible for the resistant property of tendon?",
-"options": [
-"Elastin fibers",
-"reticular fibers",
-"fibrin fibers",
-"spindle fibers",
-"collagenous fibers"
-],
-"answer": 4,
-"explain": "**膠原纖維**抗拉。彈性纖維負責彈回來，網狀纖維負責搭架子。",
-"tags": [
-"動物組織"
-],
-"zh": "肌腱的抗拉特性來自哪種纖維？",
-"ozh": [
-"彈性纖維",
-"網狀纖維",
-"纖維蛋白",
-"紡錘絲",
-"膠原纖維"
-]
-},
-{
-"id": "gb3-7",
-"source": "普生考古（動物組織）",
-"num": 7,
-"stem": "Which of the following traits is characteristic of all types of muscle tissue?",
-"options": [
-"cells that lengthen when appropriately stimulated",
-"intercalated discs that allow cells to communicate",
-"a response that can be consciously controlled",
-"cells that contain actin and myosin",
-"striated banding pattern seen under the microscope"
-],
-"answer": 3,
-"explain": "三種肌肉都有 **actin 和 myosin**。橫紋、間盤、隨意控制都只屬於部分肌肉。",
-"tags": [
-"動物組織"
-],
-"zh": "所有肌肉組織共有的特徵是什麼？",
-"ozh": [
-"受刺激時變長",
-"有間盤",
-"可以意識控制",
-"含有肌動蛋白與肌凝蛋白",
-"顯微鏡下有橫紋"
-]
-},
-{
-"id": "gb3-14",
-"source": "普生考古（動物組織）",
-"num": 14,
-"stem": "In the components of skeletal muscle, which of the following has a strong affinity for actin?",
-"options": [
-"troponin I",
-"troponin C",
-"troponin M",
-"troponin T",
-"none of the above"
-],
-"answer": 0,
-"explain": "**Troponin I** 抓住 actin 並抑制收縮；C 接鈣；T 接 tropomyosin。",
-"tags": [
-"動物組織"
-],
-"zh": "骨骼肌中，何者對 actin 親和力強？",
-"ozh": [
-"Troponin I",
-"Troponin C",
-"Troponin M",
-"Troponin T",
-"以上皆非"
-]
-},
-{
-"id": "gb4-4",
-"source": "普生考古（課本題）",
-"num": 4,
-"stem": "A columnar cell probably has what function?",
-"options": [
-"absorption and secretion",
-"regeneration and regular replacement of cells",
-"abrasion resistance",
-"debris collection",
-"exchange of materials by diffusion"
-],
-"answer": 0,
-"explain": "柱狀細胞高又胖，裝得下很多胞器，負責**吸收和分泌**。",
-"tags": [
-"動物組織"
-],
-"zh": "柱狀細胞的功能大概是什麼？",
-"ozh": [
-"吸收與分泌",
-"再生替換",
-"抗磨",
-"收集碎屑",
-"靠擴散交換"
-]
-},
-{
-"id": "gb4-6",
-"source": "普生考古（課本題）",
-"num": 6,
-"stem": "Where is the body would you be most likely to find secretory cells shaped like dice?",
-"options": [
-"Lining the intestines",
-"Lining the respiratory tract",
-"Lining glandular tissue of the thyroid and salivary glands",
-"Covering the surface of the skin",
-"Lining blood vessels"
-],
-"answer": 2,
-"explain": "像骰子的是**立方上皮**，在甲狀腺、唾液腺、腎小管。",
-"tags": [
-"動物組織"
-],
-"zh": "像骰子一樣的分泌細胞最可能在哪裡？",
-"ozh": [
-"腸道內襯",
-"呼吸道內襯",
-"甲狀腺與唾液腺",
-"皮膚表面",
-"血管內襯"
-]
-},
-{
-"id": "gb4-8",
-"source": "普生考古（課本題）",
-"num": 8,
-"stem": "Microscopic analysis of an unknown tissue sample reveals the presence of chondrocytes, indicating that the sample was probably taken from _____.",
-"options": [
-"Bone",
-"Cartilage",
-"Loose connective tissue",
-"Adipose tissue",
-"Blood"
-],
-"answer": 1,
-"explain": "Chondrocyte 是**軟骨**細胞。硬骨的是 osteocyte。",
-"tags": [
-"動物組織"
-],
-"zh": "樣本中看到 chondrocyte，最可能取自哪裡？",
-"ozh": [
-"硬骨",
-"軟骨",
-"疏鬆結締組織",
-"脂肪組織",
-"血液"
-]
-},
-{
-"id": "gb4-9",
-"source": "普生考古（課本題）",
-"num": 9,
-"stem": "Plasma, a fluid containing water, salts, and dissolved proteins, is the extracellular matrix of _____.",
-"options": [
-"Blood",
-"Cartilage",
-"Fibrous connective tissue",
-"Loose connective tissue",
-"Bone"
-],
-"answer": 0,
-"explain": "**血液**也是結締組織，它的基質是液態的血漿。",
-"tags": [
-"動物組織"
-],
-"zh": "血漿是哪一種組織的細胞外基質？",
-"ozh": [
-"血液",
-"軟骨",
-"緻密結締組織",
-"疏鬆結締組織",
-"硬骨"
-]
-},
-{
-"id": "gb4-12",
-"source": "普生考古（課本題）",
-"num": 12,
-"stem": "Ligaments connect _____ to _____.",
-"options": [
-"Tendons ... bones",
-"Tendons ... tendons",
-"Muscles ... tendons",
-"Muscles ... bones",
-"Bones ... bones"
-],
-"answer": 4,
-"explain": "韌帶連**骨和骨**；肌腱連**肌肉和骨**。",
-"tags": [
-"動物組織"
-],
-"zh": "韌帶連接什麼和什麼？",
-"ozh": [
-"肌腱與骨",
-"肌腱與肌腱",
-"肌肉與肌腱",
-"肌肉與骨",
-"骨與骨"
-]
-},
-{
-"id": "gb4-15",
-"source": "普生考古（課本題）",
-"num": 15,
-"stem": "Bone-forming cells are called _____.",
-"options": [
-"Erythrocytes",
-"Chondrocytes",
-"Neurons",
-"Fibroblasts",
-"Osteoblasts"
-],
-"answer": 4,
-"explain": "**Osteoblast** 造骨（B＝build），osteoclast 破骨。",
-"tags": [
-"動物組織"
-],
-"zh": "造骨的細胞叫什麼？",
-"ozh": [
-"紅血球",
-"軟骨細胞",
-"神經元",
-"纖維母細胞",
-"造骨細胞"
-]
-}
+ {
+  "id": "gb3-1",
+  "source": "普生考古（動物組織）",
+  "num": 1,
+  "stem": "An increase in which of the following parameters is most important in the evolution of specialized exchange surfaces such as the linings of the lungs or intestines?",
+  "options": [
+   "surface area",
+   "number of cell layers",
+   "volume of component cells",
+   "body thickness",
+   "metabolic rate of component cells"
+  ],
+  "answer": 0,
+  "explain": "交換靠擴散，**表面積**越大越快，所以有肺泡和絨毛。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "肺和腸道這類交換表面的演化，最重要的是增加什麼？",
+  "ozh": [
+   "表面積",
+   "細胞層數",
+   "細胞體積",
+   "身體厚度",
+   "細胞代謝率"
+  ]
+ },
+ {
+  "id": "gb3-2",
+  "source": "普生考古（動物組織）",
+  "num": 2,
+  "stem": "Which of the following is true of interstitial fluid?",
+  "options": [
+   "It forms the extracellular matrix of connective tissue.",
+   "It provides for the exchange of materials between blood and body cells.",
+   "It is composed of blood.",
+   "It is found inside the small intestine."
+  ],
+  "answer": 1,
+  "explain": "組織間液夾在血管和細胞中間，是**物質交換的中繼站**。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "關於組織間液，何者正確？",
+  "ozh": [
+   "構成結締組織的基質",
+   "讓血液與細胞交換物質",
+   "由血液組成",
+   "位於小腸內"
+  ]
+ },
+ {
+  "id": "gb3-3",
+  "source": "普生考古（動物組織）",
+  "num": 3,
+  "stem": "The epithelium best adapted for a body surface subject to abrasion is:",
+  "options": [
+   "simple columnar",
+   "stratified columnar",
+   "simple cuboidal",
+   "simple squamous",
+   "stratified squamous"
+  ],
+  "answer": 4,
+  "explain": "會磨損的地方要很多層又扁：**複層鱗狀**，例如皮膚、食道。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "哪種上皮最適合會摩擦的表面？",
+  "ozh": [
+   "單層柱狀",
+   "複層柱狀",
+   "單層立方",
+   "單層鱗狀",
+   "複層鱗狀"
+  ]
+ },
+ {
+  "id": "gb3-5",
+  "source": "普生考古（動物組織）",
+  "num": 5,
+  "stem": "Which statement best links the group of tissues known as connective tissue? A connective tissue will have",
+  "options": [
+   "an extracellular matrix containing fibers.",
+   "relatively few cells and a large amount of extracellular matrix.",
+   "an epithelial origin.",
+   "a supporting material such as chondroitin sulfate.",
+   "both A and B."
+  ],
+  "answer": 4,
+  "explain": "結締組織的特徵是**細胞少、基質多，基質裡有纖維**。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "哪個敘述最能概括結締組織？",
+  "ozh": [
+   "有含纖維的細胞外基質",
+   "細胞少、基質多",
+   "來自上皮",
+   "有軟骨素等支持物質",
+   "A 和 B 都對"
+  ]
+ },
+ {
+  "id": "gb3-6",
+  "source": "普生考古（動物組織）",
+  "num": 6,
+  "stem": "Which of the following fibers are the responsible for the resistant property of tendon?",
+  "options": [
+   "Elastin fibers",
+   "reticular fibers",
+   "fibrin fibers",
+   "spindle fibers",
+   "collagenous fibers"
+  ],
+  "answer": 4,
+  "explain": "**膠原纖維**抗拉。彈性纖維負責彈回來，網狀纖維負責搭架子。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "肌腱的抗拉特性來自哪種纖維？",
+  "ozh": [
+   "彈性纖維",
+   "網狀纖維",
+   "纖維蛋白",
+   "紡錘絲",
+   "膠原纖維"
+  ]
+ },
+ {
+  "id": "gb3-7",
+  "source": "普生考古（動物組織）",
+  "num": 7,
+  "stem": "Which of the following traits is characteristic of all types of muscle tissue?",
+  "options": [
+   "cells that lengthen when appropriately stimulated",
+   "intercalated discs that allow cells to communicate",
+   "a response that can be consciously controlled",
+   "cells that contain actin and myosin",
+   "striated banding pattern seen under the microscope"
+  ],
+  "answer": 3,
+  "explain": "三種肌肉都有 **actin 和 myosin**。橫紋、間盤、隨意控制都只屬於部分肌肉。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "所有肌肉組織共有的特徵是什麼？",
+  "ozh": [
+   "受刺激時變長",
+   "有間盤",
+   "可以意識控制",
+   "含有肌動蛋白與肌凝蛋白",
+   "顯微鏡下有橫紋"
+  ]
+ },
+ {
+  "id": "gb3-14",
+  "source": "普生考古（動物組織）",
+  "num": 14,
+  "stem": "In the components of skeletal muscle, which of the following has a strong affinity for actin?",
+  "options": [
+   "troponin I",
+   "troponin C",
+   "troponin M",
+   "troponin T",
+   "none of the above"
+  ],
+  "answer": 0,
+  "explain": "**Troponin I** 抓住 actin 並抑制收縮；C 接鈣；T 接 tropomyosin。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "骨骼肌中，何者對 actin 親和力強？",
+  "ozh": [
+   "Troponin I",
+   "Troponin C",
+   "Troponin M",
+   "Troponin T",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "gb4-4",
+  "source": "普生考古（課本題）",
+  "num": 4,
+  "stem": "A columnar cell probably has what function?",
+  "options": [
+   "absorption and secretion",
+   "regeneration and regular replacement of cells",
+   "abrasion resistance",
+   "debris collection",
+   "exchange of materials by diffusion"
+  ],
+  "answer": 0,
+  "explain": "柱狀細胞高又胖，裝得下很多胞器，負責**吸收和分泌**。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "柱狀細胞的功能大概是什麼？",
+  "ozh": [
+   "吸收與分泌",
+   "再生替換",
+   "抗磨",
+   "收集碎屑",
+   "靠擴散交換"
+  ]
+ },
+ {
+  "id": "gb4-6",
+  "source": "普生考古（課本題）",
+  "num": 6,
+  "stem": "Where is the body would you be most likely to find secretory cells shaped like dice?",
+  "options": [
+   "Lining the intestines",
+   "Lining the respiratory tract",
+   "Lining glandular tissue of the thyroid and salivary glands",
+   "Covering the surface of the skin",
+   "Lining blood vessels"
+  ],
+  "answer": 2,
+  "explain": "像骰子的是**立方上皮**，在甲狀腺、唾液腺、腎小管。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "像骰子一樣的分泌細胞最可能在哪裡？",
+  "ozh": [
+   "腸道內襯",
+   "呼吸道內襯",
+   "甲狀腺與唾液腺",
+   "皮膚表面",
+   "血管內襯"
+  ]
+ },
+ {
+  "id": "gb4-8",
+  "source": "普生考古（課本題）",
+  "num": 8,
+  "stem": "Microscopic analysis of an unknown tissue sample reveals the presence of chondrocytes, indicating that the sample was probably taken from _____.",
+  "options": [
+   "Bone",
+   "Cartilage",
+   "Loose connective tissue",
+   "Adipose tissue",
+   "Blood"
+  ],
+  "answer": 1,
+  "explain": "Chondrocyte 是**軟骨**細胞。硬骨的是 osteocyte。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "樣本中看到 chondrocyte，最可能取自哪裡？",
+  "ozh": [
+   "硬骨",
+   "軟骨",
+   "疏鬆結締組織",
+   "脂肪組織",
+   "血液"
+  ]
+ },
+ {
+  "id": "gb4-9",
+  "source": "普生考古（課本題）",
+  "num": 9,
+  "stem": "Plasma, a fluid containing water, salts, and dissolved proteins, is the extracellular matrix of _____.",
+  "options": [
+   "Blood",
+   "Cartilage",
+   "Fibrous connective tissue",
+   "Loose connective tissue",
+   "Bone"
+  ],
+  "answer": 0,
+  "explain": "**血液**也是結締組織，它的基質是液態的血漿。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "血漿是哪一種組織的細胞外基質？",
+  "ozh": [
+   "血液",
+   "軟骨",
+   "緻密結締組織",
+   "疏鬆結締組織",
+   "硬骨"
+  ]
+ },
+ {
+  "id": "gb4-12",
+  "source": "普生考古（課本題）",
+  "num": 12,
+  "stem": "Ligaments connect _____ to _____.",
+  "options": [
+   "Tendons ... bones",
+   "Tendons ... tendons",
+   "Muscles ... tendons",
+   "Muscles ... bones",
+   "Bones ... bones"
+  ],
+  "answer": 4,
+  "explain": "韌帶連**骨和骨**；肌腱連**肌肉和骨**。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "韌帶連接什麼和什麼？",
+  "ozh": [
+   "肌腱與骨",
+   "肌腱與肌腱",
+   "肌肉與肌腱",
+   "肌肉與骨",
+   "骨與骨"
+  ]
+ },
+ {
+  "id": "gb4-15",
+  "source": "普生考古（課本題）",
+  "num": 15,
+  "stem": "Bone-forming cells are called _____.",
+  "options": [
+   "Erythrocytes",
+   "Chondrocytes",
+   "Neurons",
+   "Fibroblasts",
+   "Osteoblasts"
+  ],
+  "answer": 4,
+  "explain": "**Osteoblast** 造骨（B＝build），osteoclast 破骨。",
+  "tags": [
+   "動物組織"
+  ],
+  "zh": "造骨的細胞叫什麼？",
+  "ozh": [
+   "紅血球",
+   "軟骨細胞",
+   "神經元",
+   "纖維母細胞",
+   "造骨細胞"
+  ]
+ },
+ {
+  "id": "d-gen-tiss-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "軟骨受傷癒合很差，因為？",
+  "options": [
+   "沒有細胞",
+   "沒有血管，養分只靠擴散",
+   "太常活動",
+   "膠原太少"
+  ],
+  "answer": 1,
+  "explain": "骨頭**血管很多**，所以斷了反而比軟骨容易好。",
+  "tags": []
+ },
+ {
+  "id": "d-gen-tiss-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "哪種上皮最適合氣體交換？",
+  "options": [
+   "移行",
+   "單層柱狀",
+   "單層鱗狀",
+   "複層鱗狀"
+  ],
+  "answer": 2,
+  "explain": "擴散速度和**厚度成反比**，愈薄愈好。複層擋磨擦，柱狀吸收和分泌，移行可以撐開。",
+  "tags": []
+ }
 ]

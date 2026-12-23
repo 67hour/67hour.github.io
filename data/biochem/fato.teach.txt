@@ -35,3 +35,7 @@
 三種酮體：acetoacetate、β-hydroxybutyrate、acetone。**血裡最多的是 β-hydroxybutyrate**；**最先做出來的是 acetoacetate**；acetone 只會呼出去，不能當能量。
 名字很像但不同：**HMG-CoA synthase、lyase 在粒線體**做酮體；**HMG-CoA reductase 在細胞質側**做膽固醇。
 ::q b2m1-16,b2m1-25,b2m1-11
+## 6. 想深一層
+::ask 第一型糖尿病會酮酸中毒，第二型通常不會，差在哪？ || 擋住脂肪分解只要**一點點胰島素**。第二型還有一點，第一型完全沒有，脂肪酸大量進肝，malonyl-CoA 又低，粒線體大門全開。
+用這幾題確認你真的懂：
+::q d-bio-fato-1,d-bio-fato-2

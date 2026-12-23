@@ -1,386 +1,416 @@
 [
-{
-"id": "w9-26",
-"source": "考古 W9",
-"num": 26,
-"stem": "下列何種病毒之基因體為 mRNA?(國考)",
-"options": [
-"流行性感冒病毒(Influenza virus)",
-"冠狀病毒(Coronavirus)",
-"腺病毒(Adenovirus)",
-"疱疹病毒(Herpesvirus)"
-],
-"answer": 1,
-"explain": "「基因體本身就是 mRNA」= 正股 RNA。冠狀病毒是 (+)ssRNA；流感是 (−)ssRNA；腺病毒與疱疹病毒是 dsDNA。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-]
-},
-{
-"id": "w9-33",
-"source": "考古 W9",
-"num": 33,
-"stem": "Which of the following statements about poliovirus is FALSE?",
-"options": [
-"Poliovirus contains a single-stranded, segmented RNA genome.",
-"Poliovirus contains RNA that is infectious by itself.",
-"Poliovirus is transmitted by the fecal-oral route.",
-"Poliovirus can cause a viremia in an infected person.",
-"Poliovirus encodes an RNA-dependent RNA polymerase."
-],
-"answer": 0,
-"explain": "Poliovirus 是**不分段**的 (+)ssRNA，RNA 本身就有感染性。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "關於小兒麻痺病毒，何者錯誤？",
-"ozh": [
-"基因體是單股、分段的 RNA",
-"它的 RNA 本身就有感染力",
-"經糞口途徑傳染",
-"可造成病毒血症",
-"帶有 RNA 依賴的 RNA 聚合酶基因"
-]
-},
-{
-"id": "w9-34",
-"source": "考古 W9",
-"num": 34,
-"stem": "A five-year-old patient visited the hospital due to the gray vesicles appeared on his palate, tongue, and throat. He also complained about loss of appetite and abdominal pain. Herpangina was suspected according to his symptoms. Which of the following descriptions about the virus is FALSE?",
-"options": [
-"These symptoms can be caused by CVA16 or EV71.",
-"This virus can also cause foot-and-mouth disease.",
-"Pleurodynia is NOT common in this viral infection.",
-"The virus commonly causes the enterovirus outbreaks in Taiwan.",
-"Hand sanitizer containing ethanol is NOT effective in destroying the viral structure."
-],
-"answer": 1,
-"explain": "手足口病是 hand-foot-and-mouth disease (**HFMD**)，由 CVA16、EV71 引起。**Foot-and-mouth disease (FMD)** 是偶蹄動物的口蹄疫，病原是 aphthovirus。",
-"rep": [
-"108 期末考古 第 56 題"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "5 歲孩童上顎、舌、咽喉有灰色水泡，食慾差、腹痛，懷疑疱疹性咽峽炎。關於此病毒何者錯誤？",
-"ozh": [
-"這些症狀可由 CVA16 或 EV71 造成",
-"此病毒也會造成口蹄疫",
-"流行性胸肋痛在此病毒感染中不常見",
-"此病毒在臺灣常造成腸病毒流行",
-"酒精乾洗手不能有效破壞此病毒的結構"
-],
-"why": [
-"對。腸病毒 A 群，兩者都會造成咽峽炎和手足口病。",
-"錯，所以選它。口蹄疫（FMD）是牛豬的病，名字很像手足口病（HFMD）。",
-"對。肋肌痛是克沙奇 B 群的特徵。",
-"對。台灣腸病毒流行多由這兩型造成。",
-"對。沒有套膜，酒精沒用。"
-]
-},
-{
-"id": "w9-36",
-"source": "考古 W9",
-"num": 36,
-"stem": "Atypical pneumocytes and multinucleated pneumocytes can be observed in the pulmonary infection of patients with",
-"options": [
-"Cytomegalovirus",
-"Severe acute respiratory syndrome (SARS)",
-"Pneumococcus",
-"Pseudomonas",
-"Tuberculosis"
-],
-"answer": 1,
-"explain": "SARS 肺炎可見非典型及多核肺泡細胞與瀰漫性肺泡損傷。CMV 是巨大細胞配 owl's eye。",
-"rep": [
-"108 期末考古 第 66 題"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "哪一種肺部感染可看到非典型肺泡細胞和多核肺泡細胞？",
-"ozh": [
-"巨細胞病毒",
-"SARS",
-"肺炎球菌",
-"假單胞菌",
-"結核"
-],
-"why": [
-"CMV 是巨大細胞加 owl's eye 核內包涵體。",
-"對。瀰漫性肺泡損傷，肺泡細胞變大、多核。",
-"肺炎鏈球菌是大葉性肺炎，看到大量嗜中性球。",
-"綠膿桿菌是壞死性肺炎，常在院內。",
-"結核是肉芽腫和 Langhans 巨細胞，那是巨噬細胞，不是肺泡細胞。"
-]
-},
-{
-"id": "w9-37",
-"source": "考古 W9",
-"num": 37,
-"stem": "Which of the following statements about poliovirus is FALSE?",
-"options": [
-"Poliovirus contains a single-stranded, segmented RNA genome.",
-"Poliovirus contains RNA that is infectious by itself.",
-"Poliovirus is transmitted by fecal-oral route.",
-"Poliovirus may cause viremia in an infected person.",
-"Poliovirus encodes an RNA-dependent RNA polymerase."
-],
-"answer": 0,
-"explain": "Poliovirus 是**不分段**的 (+)ssRNA。它自帶 RdRp 的基因，從糞口進入，經病毒血症到 CNS。",
-"rep": [
-"108 期末考古 第 55 題"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "關於小兒麻痺病毒，何者錯誤？",
-"ozh": [
-"基因體是單股、分段的 RNA",
-"它的 RNA 本身就有感染力",
-"經糞口途徑傳染",
-"可造成病毒血症",
-"帶有 RNA 依賴的 RNA 聚合酶基因"
-],
-"why": [
-"錯，所以選它。單股沒錯，但**不分段**。",
-"對。(+)RNA 一進細胞就能轉譯。",
-"對。糞口傳染，病毒耐胃酸。",
-"對。經病毒血症才到得了脊髓。",
-"對。人的細胞沒有這種酵素，病毒基因要自己帶。"
-]
-},
-{
-"id": "w11-10",
-"source": "考古 W11",
-"num": 10,
-"stem": "近年來各地籠罩於腸病毒大流行的陰影下，腸病毒和下列各病毒屬於 Picornaviridae 這個大家族中，唯一例外為：",
-"options": [
-"Coxsackievirus",
-"小兒麻痺病毒（Poliovirus）",
-"豬口蹄疫病毒",
-"E 型肝炎病毒（HEV）"
-],
-"answer": 3,
-"explain": "HEV 屬 Hepeviridae。Picornaviridae 包含 enterovirus、rhinovirus、HAV、口蹄疫病毒。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-]
-},
-{
-"id": "f108-46",
-"source": "108 期末考古",
-"num": 46,
-"stem": "Which one of the following statements about viruses is FALSE?",
-"options": [
-"Viral nucleic acid can be either DNA or RNA.",
-"Viruses are obligate intracellular parasites, which means that viral replication totally relies on the materials, energy, and polymerases provided by the host cell.",
-"The presence of a viral envelope could be used for classification of viruses.",
-"The structure of a viral capsid proteins (helical symmetry or icosahedral symmetry) could be used for classification of viruses."
-],
-"answer": 1,
-"explain": "許多病毒自備聚合酶（所有 RNA 病毒的 RdRp、herpes 的 DNA polymerase），不是全靠宿主。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "關於病毒，何者錯誤？",
-"ozh": [
-"病毒核酸是 DNA 或 RNA",
-"病毒絕對寄生細胞內，複製所需的原料、能量和聚合酶完全由宿主提供",
-"有無套膜可用來分類",
-"殼體對稱（螺旋或二十面體）可用來分類"
-]
-},
-{
-"id": "f108-47",
-"source": "108 期末考古",
-"num": 47,
-"stem": "Which of the following statements only defines a positive-strand RNA virus?",
-"options": [
-"The genetic material derived from the virus is only positively charged.",
-"The viral genome can be directly replicated after uncoating.",
-"The viral genome can be directly transcribed into mRNA after uncoating.",
-"The viral genome can be directly translated into protein after uncoating."
-],
-"answer": 3,
-"explain": "(+)ssRNA 脫殼後可**直接轉譯**成蛋白質。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "哪一項可以定義正股 RNA 病毒？",
-"ozh": [
-"病毒遺傳物質只帶正電",
-"脫殼後基因體可直接複製",
-"脫殼後基因體可直接轉錄成 mRNA",
-"脫殼後基因體可直接轉譯成蛋白質"
-]
-},
-{
-"id": "f108-48",
-"source": "108 期末考古",
-"num": 48,
-"stem": "Which of the following viral components is provided by the host cell?",
-"options": [
-"Viral polymerase",
-"Viral envelope",
-"Matrix protein",
-"Viral capsid"
-],
-"answer": 1,
-"explain": "套膜來自宿主細胞的膜（細胞膜、核膜、ER 或 Golgi），醣蛋白才是病毒的。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "病毒的哪個成分由宿主細胞提供？",
-"ozh": [
-"病毒聚合酶",
-"病毒套膜",
-"基質蛋白",
-"病毒殼體"
-]
-},
-{
-"id": "f108-57",
-"source": "108 期末考古",
-"num": 57,
-"stem": "Which of the following viruses is transmitted through oral-fecal route and replicates inside the GI tract but often induces neurological complications such as conscious change, persistent fever, neck stiffness and paralysis?",
-"options": [
-"MERS-CoV",
-"Enterovirus type 71",
-"JEV",
-"Zika virus",
-"Hepatitis A virus"
-],
-"answer": 1,
-"explain": "糞口傳染、在腸道複製，卻引起神經併發症 → EV71。HAV 也走糞口但攻擊肝臟。",
-"tags": [
-"小 RNA 病毒與冠狀病毒",
-"RNA 病毒"
-],
-"zh": "哪種病毒經糞口傳染、在腸胃道複製，卻常造成神經併發症（意識改變、持續發燒、頸部僵硬、麻痺）？"
-},
-{
-"id": "ev303",
-"source": "原創題",
-"stem": "Which feature distinguishes rhinoviruses from enteroviruses?",
-"options": [
-"Rhinoviruses are enveloped",
-"Rhinoviruses are acid-labile and replicate best at ~33°C, so they stay in the upper airway",
-"Rhinoviruses have a segmented genome",
-"Rhinoviruses have a vaccine"
-],
-"answer": 1,
-"explain": "Rhinovirus 不耐酸（無法通過胃）、偏好較低溫的鼻腔 → 一般感冒；Enterovirus 耐酸 → 經腸道感染。",
-"zh": "鼻病毒和腸病毒的差別是？",
-"ozh": [
-"鼻病毒有套膜",
-"鼻病毒不耐酸，約 33°C 複製最好，所以留在上呼吸道",
-"鼻病毒的基因體分段",
-"鼻病毒有疫苗"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒"
-]
-},
-{
-"id": "ev304",
-"source": "原創題",
-"stem": "Compared with the inactivated Salk vaccine (IPV), the oral Sabin vaccine (OPV):",
-"options": [
-"Induces intestinal secretory IgA and can rarely revert to cause vaccine-associated paralytic polio",
-"Cannot be given orally",
-"Is safer for immunocompromised patients",
-"Induces no mucosal immunity"
-],
-"answer": 0,
-"explain": "OPV：活性減毒、腸道 IgA、可阻斷傳播、但可能回復毒性（VAPP／cVDPV），免疫不全禁用。IPV：注射、只有血清 IgG、安全。",
-"zh": "和不活化的沙克疫苗（IPV）相比，口服沙賓疫苗（OPV）？",
-"ozh": [
-"誘發腸道分泌型 IgA，但偶爾會回復毒性，造成疫苗相關麻痺",
-"不能口服",
-"對免疫低下的病人更安全",
-"不會誘發黏膜免疫"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒"
-]
-},
-{
-"id": "ev305",
-"source": "原創題",
-"stem": "Coxsackievirus group B is classically associated with:",
-"options": [
-"Hand-foot-and-mouth disease",
-"Herpangina",
-"Myocarditis/pericarditis and pleurodynia (Bornholm disease)",
-"Acute hemorrhagic conjunctivitis only"
-],
-"answer": 2,
-"explain": "CVB：心肌炎、心包膜炎、流行性肋肌痛、無菌性腦膜炎、新生兒全身感染。CVA：疱疹性咽峽炎、HFMD。",
-"zh": "克沙奇病毒 B 群典型和何者有關？",
-"ozh": [
-"手足口病",
-"",
-"心肌炎／心包膜炎和流行性胸肋痛（Bornholm 病）",
-"只造成急性出血性結膜炎"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒"
-]
-},
-{
-"id": "ev306",
-"source": "原創題",
-"stem": "Which pairing of coronavirus and its cellular receptor is correct?",
-"options": [
-"SARS-CoV-2 – DPP4",
-"MERS-CoV – ACE2",
-"SARS-CoV and SARS-CoV-2 – ACE2; MERS-CoV – DPP4",
-"SARS-CoV – CD4"
-],
-"answer": 2,
-"explain": "SARS-CoV／SARS-CoV-2 用 ACE2（TMPRSS2 切 spike），MERS-CoV 用 DPP4（CD26）。",
-"zh": "冠狀病毒和它的細胞受體，哪一組配對正確？",
-"ozh": [
-"",
-"",
-"SARS-CoV 和 SARS-CoV-2：ACE2；MERS-CoV：DPP4",
-""
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒"
-]
-},
-{
-"id": "ev307",
-"source": "原創題",
-"stem": "Picornaviruses translate their genome into a single polyprotein. How are the mature viral proteins produced?",
-"options": [
-"By host spliceosome",
-"By viral-encoded proteases cleaving the polyprotein",
-"By reverse transcription",
-"By ribosomal frameshifting only"
-],
-"answer": 1,
-"explain": "(+) RNA 經 IRES 起始轉譯成一條 polyprotein，再由病毒 2A、3C protease 切割。3C protease 是抗病毒藥物研究標的。",
-"zh": "小 RNA 病毒把基因體轉譯成單一多蛋白。成熟的病毒蛋白如何產生？",
-"ozh": [
-"由宿主的剪接體",
-"由病毒自己的蛋白酶切割多蛋白",
-"由反轉錄",
-"只靠核糖體移碼"
-],
-"tags": [
-"小 RNA 病毒與冠狀病毒"
-]
-}
+ {
+  "id": "w9-26",
+  "source": "考古 W9",
+  "num": 26,
+  "stem": "下列何種病毒之基因體為 mRNA?(國考)",
+  "options": [
+   "流行性感冒病毒(Influenza virus)",
+   "冠狀病毒(Coronavirus)",
+   "腺病毒(Adenovirus)",
+   "疱疹病毒(Herpesvirus)"
+  ],
+  "answer": 1,
+  "explain": "「基因體本身就是 mRNA」= 正股 RNA。冠狀病毒是 (+)ssRNA；流感是 (−)ssRNA；腺病毒與疱疹病毒是 dsDNA。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ]
+ },
+ {
+  "id": "w9-33",
+  "source": "考古 W9",
+  "num": 33,
+  "stem": "Which of the following statements about poliovirus is FALSE?",
+  "options": [
+   "Poliovirus contains a single-stranded, segmented RNA genome.",
+   "Poliovirus contains RNA that is infectious by itself.",
+   "Poliovirus is transmitted by the fecal-oral route.",
+   "Poliovirus can cause a viremia in an infected person.",
+   "Poliovirus encodes an RNA-dependent RNA polymerase."
+  ],
+  "answer": 0,
+  "explain": "Poliovirus 是**不分段**的 (+)ssRNA，RNA 本身就有感染性。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "關於小兒麻痺病毒，何者錯誤？",
+  "ozh": [
+   "基因體是單股、分段的 RNA",
+   "它的 RNA 本身就有感染力",
+   "經糞口途徑傳染",
+   "可造成病毒血症",
+   "帶有 RNA 依賴的 RNA 聚合酶基因"
+  ]
+ },
+ {
+  "id": "w9-34",
+  "source": "考古 W9",
+  "num": 34,
+  "stem": "A five-year-old patient visited the hospital due to the gray vesicles appeared on his palate, tongue, and throat. He also complained about loss of appetite and abdominal pain. Herpangina was suspected according to his symptoms. Which of the following descriptions about the virus is FALSE?",
+  "options": [
+   "These symptoms can be caused by CVA16 or EV71.",
+   "This virus can also cause foot-and-mouth disease.",
+   "Pleurodynia is NOT common in this viral infection.",
+   "The virus commonly causes the enterovirus outbreaks in Taiwan.",
+   "Hand sanitizer containing ethanol is NOT effective in destroying the viral structure."
+  ],
+  "answer": 1,
+  "explain": "手足口病是 hand-foot-and-mouth disease (**HFMD**)，由 CVA16、EV71 引起。**Foot-and-mouth disease (FMD)** 是偶蹄動物的口蹄疫，病原是 aphthovirus。",
+  "rep": [
+   "108 期末考古 第 56 題"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "5 歲孩童上顎、舌、咽喉有灰色水泡，食慾差、腹痛，懷疑疱疹性咽峽炎。關於此病毒何者錯誤？",
+  "ozh": [
+   "這些症狀可由 CVA16 或 EV71 造成",
+   "此病毒也會造成口蹄疫",
+   "流行性胸肋痛在此病毒感染中不常見",
+   "此病毒在臺灣常造成腸病毒流行",
+   "酒精乾洗手不能有效破壞此病毒的結構"
+  ],
+  "why": [
+   "對。腸病毒 A 群，兩者都會造成咽峽炎和手足口病。",
+   "錯，所以選它。口蹄疫（FMD）是牛豬的病，名字很像手足口病（HFMD）。",
+   "對。肋肌痛是克沙奇 B 群的特徵。",
+   "對。台灣腸病毒流行多由這兩型造成。",
+   "對。沒有套膜，酒精沒用。"
+  ]
+ },
+ {
+  "id": "w9-36",
+  "source": "考古 W9",
+  "num": 36,
+  "stem": "Atypical pneumocytes and multinucleated pneumocytes can be observed in the pulmonary infection of patients with",
+  "options": [
+   "Cytomegalovirus",
+   "Severe acute respiratory syndrome (SARS)",
+   "Pneumococcus",
+   "Pseudomonas",
+   "Tuberculosis"
+  ],
+  "answer": 1,
+  "explain": "SARS 肺炎可見非典型及多核肺泡細胞與瀰漫性肺泡損傷。CMV 是巨大細胞配 owl's eye。",
+  "rep": [
+   "108 期末考古 第 66 題"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "哪一種肺部感染可看到非典型肺泡細胞和多核肺泡細胞？",
+  "ozh": [
+   "巨細胞病毒",
+   "SARS",
+   "肺炎球菌",
+   "假單胞菌",
+   "結核"
+  ],
+  "why": [
+   "CMV 是巨大細胞加 owl's eye 核內包涵體。",
+   "對。瀰漫性肺泡損傷，肺泡細胞變大、多核。",
+   "肺炎鏈球菌是大葉性肺炎，看到大量嗜中性球。",
+   "綠膿桿菌是壞死性肺炎，常在院內。",
+   "結核是肉芽腫和 Langhans 巨細胞，那是巨噬細胞，不是肺泡細胞。"
+  ]
+ },
+ {
+  "id": "w9-37",
+  "source": "考古 W9",
+  "num": 37,
+  "stem": "Which of the following statements about poliovirus is FALSE?",
+  "options": [
+   "Poliovirus contains a single-stranded, segmented RNA genome.",
+   "Poliovirus contains RNA that is infectious by itself.",
+   "Poliovirus is transmitted by fecal-oral route.",
+   "Poliovirus may cause viremia in an infected person.",
+   "Poliovirus encodes an RNA-dependent RNA polymerase."
+  ],
+  "answer": 0,
+  "explain": "Poliovirus 是**不分段**的 (+)ssRNA。它自帶 RdRp 的基因，從糞口進入，經病毒血症到 CNS。",
+  "rep": [
+   "108 期末考古 第 55 題"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "關於小兒麻痺病毒，何者錯誤？",
+  "ozh": [
+   "基因體是單股、分段的 RNA",
+   "它的 RNA 本身就有感染力",
+   "經糞口途徑傳染",
+   "可造成病毒血症",
+   "帶有 RNA 依賴的 RNA 聚合酶基因"
+  ],
+  "why": [
+   "錯，所以選它。單股沒錯，但**不分段**。",
+   "對。(+)RNA 一進細胞就能轉譯。",
+   "對。糞口傳染，病毒耐胃酸。",
+   "對。經病毒血症才到得了脊髓。",
+   "對。人的細胞沒有這種酵素，病毒基因要自己帶。"
+  ]
+ },
+ {
+  "id": "w11-10",
+  "source": "考古 W11",
+  "num": 10,
+  "stem": "近年來各地籠罩於腸病毒大流行的陰影下，腸病毒和下列各病毒屬於 Picornaviridae 這個大家族中，唯一例外為：",
+  "options": [
+   "Coxsackievirus",
+   "小兒麻痺病毒（Poliovirus）",
+   "豬口蹄疫病毒",
+   "E 型肝炎病毒（HEV）"
+  ],
+  "answer": 3,
+  "explain": "HEV 屬 Hepeviridae。Picornaviridae 包含 enterovirus、rhinovirus、HAV、口蹄疫病毒。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ]
+ },
+ {
+  "id": "f108-46",
+  "source": "108 期末考古",
+  "num": 46,
+  "stem": "Which one of the following statements about viruses is FALSE?",
+  "options": [
+   "Viral nucleic acid can be either DNA or RNA.",
+   "Viruses are obligate intracellular parasites, which means that viral replication totally relies on the materials, energy, and polymerases provided by the host cell.",
+   "The presence of a viral envelope could be used for classification of viruses.",
+   "The structure of a viral capsid proteins (helical symmetry or icosahedral symmetry) could be used for classification of viruses."
+  ],
+  "answer": 1,
+  "explain": "許多病毒自備聚合酶（所有 RNA 病毒的 RdRp、herpes 的 DNA polymerase），不是全靠宿主。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "關於病毒，何者錯誤？",
+  "ozh": [
+   "病毒核酸是 DNA 或 RNA",
+   "病毒絕對寄生細胞內，複製所需的原料、能量和聚合酶完全由宿主提供",
+   "有無套膜可用來分類",
+   "殼體對稱（螺旋或二十面體）可用來分類"
+  ]
+ },
+ {
+  "id": "f108-47",
+  "source": "108 期末考古",
+  "num": 47,
+  "stem": "Which of the following statements only defines a positive-strand RNA virus?",
+  "options": [
+   "The genetic material derived from the virus is only positively charged.",
+   "The viral genome can be directly replicated after uncoating.",
+   "The viral genome can be directly transcribed into mRNA after uncoating.",
+   "The viral genome can be directly translated into protein after uncoating."
+  ],
+  "answer": 3,
+  "explain": "(+)ssRNA 脫殼後可**直接轉譯**成蛋白質。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "哪一項可以定義正股 RNA 病毒？",
+  "ozh": [
+   "病毒遺傳物質只帶正電",
+   "脫殼後基因體可直接複製",
+   "脫殼後基因體可直接轉錄成 mRNA",
+   "脫殼後基因體可直接轉譯成蛋白質"
+  ]
+ },
+ {
+  "id": "f108-48",
+  "source": "108 期末考古",
+  "num": 48,
+  "stem": "Which of the following viral components is provided by the host cell?",
+  "options": [
+   "Viral polymerase",
+   "Viral envelope",
+   "Matrix protein",
+   "Viral capsid"
+  ],
+  "answer": 1,
+  "explain": "套膜來自宿主細胞的膜（細胞膜、核膜、ER 或 Golgi），醣蛋白才是病毒的。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "病毒的哪個成分由宿主細胞提供？",
+  "ozh": [
+   "病毒聚合酶",
+   "病毒套膜",
+   "基質蛋白",
+   "病毒殼體"
+  ]
+ },
+ {
+  "id": "f108-57",
+  "source": "108 期末考古",
+  "num": 57,
+  "stem": "Which of the following viruses is transmitted through oral-fecal route and replicates inside the GI tract but often induces neurological complications such as conscious change, persistent fever, neck stiffness and paralysis?",
+  "options": [
+   "MERS-CoV",
+   "Enterovirus type 71",
+   "JEV",
+   "Zika virus",
+   "Hepatitis A virus"
+  ],
+  "answer": 1,
+  "explain": "糞口傳染、在腸道複製，卻引起神經併發症 → EV71。HAV 也走糞口但攻擊肝臟。",
+  "tags": [
+   "小 RNA 病毒與冠狀病毒",
+   "RNA 病毒"
+  ],
+  "zh": "哪種病毒經糞口傳染、在腸胃道複製，卻常造成神經併發症（意識改變、持續發燒、頸部僵硬、麻痺）？"
+ },
+ {
+  "id": "ev303",
+  "source": "原創題",
+  "stem": "Which feature distinguishes rhinoviruses from enteroviruses?",
+  "options": [
+   "Rhinoviruses are enveloped",
+   "Rhinoviruses are acid-labile and replicate best at ~33°C, so they stay in the upper airway",
+   "Rhinoviruses have a segmented genome",
+   "Rhinoviruses have a vaccine"
+  ],
+  "answer": 1,
+  "explain": "Rhinovirus 不耐酸（無法通過胃）、偏好較低溫的鼻腔 → 一般感冒；Enterovirus 耐酸 → 經腸道感染。",
+  "zh": "鼻病毒和腸病毒的差別是？",
+  "ozh": [
+   "鼻病毒有套膜",
+   "鼻病毒不耐酸，約 33°C 複製最好，所以留在上呼吸道",
+   "鼻病毒的基因體分段",
+   "鼻病毒有疫苗"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒"
+  ]
+ },
+ {
+  "id": "ev304",
+  "source": "原創題",
+  "stem": "Compared with the inactivated Salk vaccine (IPV), the oral Sabin vaccine (OPV):",
+  "options": [
+   "Induces intestinal secretory IgA and can rarely revert to cause vaccine-associated paralytic polio",
+   "Cannot be given orally",
+   "Is safer for immunocompromised patients",
+   "Induces no mucosal immunity"
+  ],
+  "answer": 0,
+  "explain": "OPV：活性減毒、腸道 IgA、可阻斷傳播、但可能回復毒性（VAPP／cVDPV），免疫不全禁用。IPV：注射、只有血清 IgG、安全。",
+  "zh": "和不活化的沙克疫苗（IPV）相比，口服沙賓疫苗（OPV）？",
+  "ozh": [
+   "誘發腸道分泌型 IgA，但偶爾會回復毒性，造成疫苗相關麻痺",
+   "不能口服",
+   "對免疫低下的病人更安全",
+   "不會誘發黏膜免疫"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒"
+  ]
+ },
+ {
+  "id": "ev305",
+  "source": "原創題",
+  "stem": "Coxsackievirus group B is classically associated with:",
+  "options": [
+   "Hand-foot-and-mouth disease",
+   "Herpangina",
+   "Myocarditis/pericarditis and pleurodynia (Bornholm disease)",
+   "Acute hemorrhagic conjunctivitis only"
+  ],
+  "answer": 2,
+  "explain": "CVB：心肌炎、心包膜炎、流行性肋肌痛、無菌性腦膜炎、新生兒全身感染。CVA：疱疹性咽峽炎、HFMD。",
+  "zh": "克沙奇病毒 B 群典型和何者有關？",
+  "ozh": [
+   "手足口病",
+   "",
+   "心肌炎／心包膜炎和流行性胸肋痛（Bornholm 病）",
+   "只造成急性出血性結膜炎"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒"
+  ]
+ },
+ {
+  "id": "ev306",
+  "source": "原創題",
+  "stem": "Which pairing of coronavirus and its cellular receptor is correct?",
+  "options": [
+   "SARS-CoV-2 – DPP4",
+   "MERS-CoV – ACE2",
+   "SARS-CoV and SARS-CoV-2 – ACE2; MERS-CoV – DPP4",
+   "SARS-CoV – CD4"
+  ],
+  "answer": 2,
+  "explain": "SARS-CoV／SARS-CoV-2 用 ACE2（TMPRSS2 切 spike），MERS-CoV 用 DPP4（CD26）。",
+  "zh": "冠狀病毒和它的細胞受體，哪一組配對正確？",
+  "ozh": [
+   "",
+   "",
+   "SARS-CoV 和 SARS-CoV-2：ACE2；MERS-CoV：DPP4",
+   ""
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒"
+  ]
+ },
+ {
+  "id": "ev307",
+  "source": "原創題",
+  "stem": "Picornaviruses translate their genome into a single polyprotein. How are the mature viral proteins produced?",
+  "options": [
+   "By host spliceosome",
+   "By viral-encoded proteases cleaving the polyprotein",
+   "By reverse transcription",
+   "By ribosomal frameshifting only"
+  ],
+  "answer": 1,
+  "explain": "(+) RNA 經 IRES 起始轉譯成一條 polyprotein，再由病毒 2A、3C protease 切割。3C protease 是抗病毒藥物研究標的。",
+  "zh": "小 RNA 病毒把基因體轉譯成單一多蛋白。成熟的病毒蛋白如何產生？",
+  "ozh": [
+   "由宿主的剪接體",
+   "由病毒自己的蛋白酶切割多蛋白",
+   "由反轉錄",
+   "只靠核糖體移碼"
+  ],
+  "tags": [
+   "小 RNA 病毒與冠狀病毒"
+  ]
+ },
+ {
+  "id": "d-mic-pico-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "普通感冒的鼻病毒為什麼不會造成腸胃炎？",
+  "options": [
+   "怕酸，又喜歡 33°C",
+   "有套膜",
+   "是 DNA",
+   "沒有受體"
+  ],
+  "answer": 0,
+  "explain": "同一科，**鼻病毒怕酸**停在鼻子，腸病毒不怕酸就下去。",
+  "tags": []
+ },
+ {
+  "id": "d-mic-pico-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "SARS-CoV-2 進細胞用的受體是？",
+  "options": [
+   "DPP4",
+   "ACE2",
+   "CD4",
+   "ICAM-1"
+  ],
+  "answer": 1,
+  "explain": "**SARS 兩種都用 ACE2**，MERS 用 DPP4，鼻病毒多用 ICAM-1。",
+  "tags": []
+ }
 ]

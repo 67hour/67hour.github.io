@@ -1,646 +1,676 @@
 [
-{
-"id": "w15-4",
-"source": "考古 W15",
-"num": 4,
-"stem": "Please identify the contribution of Professor Ralph M. Steinman(The Nobel prize winner of 2011) for adaptive immunity:",
-"options": [
-"For discovery of CD4 cells",
-"For discovery of CD8 cells",
-"For discovery of gamma-delta T cells",
-"For discovery of B cells",
-"For discovery of dendritic cells"
-],
-"answer": 4,
-"explain": "Steinman 因發現**樹突細胞**與它在後天免疫的角色得獎。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"zh": "Ralph M. Steinman 教授（2011 諾貝爾獎）對後天免疫的貢獻是？",
-"ozh": [
-"發現 CD4 細胞",
-"發現 CD8 細胞",
-"發現 γδ T 細胞",
-"發現 B 細胞",
-"發現樹突細胞"
-]
-},
-{
-"id": "w15-13",
-"source": "考古 W15",
-"num": 13,
-"stem": "Which of the following factors can modulate host’s immune response?",
-"options": [
-"Host’s genetic background",
-"Host’s endocrine",
-"The nature of antigens",
-"Antigen presenting cells",
-"All of the above"
-],
-"answer": 4,
-"explain": "遺傳背景、內分泌（如 cortisol）、抗原性質、APC 都會影響免疫反應。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"zh": "下列哪些因素可調節宿主的免疫反應？",
-"ozh": [
-"宿主的遺傳背景",
-"宿主的內分泌",
-"抗原的性質",
-"抗原呈現細胞",
-"以上皆是"
-]
-},
-{
-"id": "n25",
-"source": "原創新題",
-"stem": "純多醣疫苗在 18 個月以下嬰兒效果差，將多醣與蛋白質載體結合後效果提升。主要原因為何？",
-"options": [
-"載體蛋白可直接殺死細菌",
-"B 細胞可呈現載體胜肽而獲得 T 細胞幫助",
-"多醣因此能被 MHC class I 呈現",
-"結合後可活化古典補體路徑"
-],
-"answer": 1,
-"explain": "認得多醣的 B 細胞吞入整個複合物，把蛋白胜肽放在 MHC II 給 Th 細胞看，因此能 class switch 並形成記憶。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n26",
-"source": "原創新題",
-"stem": "下列何者為活性減毒疫苗，因此孕婦與免疫低下者不宜接種？",
-"options": [
-"Salk 小兒麻痺疫苗",
-"B 型肝炎疫苗",
-"MMR 疫苗",
-"破傷風類毒素"
-],
-"answer": 2,
-"explain": "MMR 是三種減毒活病毒。Salk 去活化、B 肝重組次單元、破傷風類毒素都不含活病原。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n27",
-"source": "原創新題",
-"stem": "白喉與破傷風疫苗的保護原理為何？",
-"options": [
-"誘導可中和毒素的抗體",
-"誘導 CTL 殺死受感染細胞",
-"阻止細菌附著於上皮",
-"直接抑制細菌蛋白質合成"
-],
-"answer": 0,
-"explain": "兩者都是毒素病，類毒素保留抗原性、去除毒性，誘導中和抗體。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n28",
-"source": "原創新題",
-"stem": "卡介苗 (BCG) 屬於下列哪一種疫苗？",
-"options": [
-"去活化全菌疫苗",
-"次單元疫苗",
-"活性減毒的 Mycobacterium bovis",
-"mRNA 疫苗"
-],
-"answer": 2,
-"explain": "BCG 是減毒牛型結核菌，靠交叉保護預防兒童重症結核，屬 heterotypic 活疫苗。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n29",
-"source": "原創新題",
-"stem": "疫苗中添加鋁鹽 (alum) 的主要目的為何？",
-"options": [
-"作為防腐劑",
-"延長抗原停留並增強免疫反應",
-"使病原失去活性",
-"使抗原能口服"
-],
-"answer": 1,
-"explain": "這是佐劑的功能：形成抗原庫、招募 APC、促進細胞激素分泌。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n30",
-"source": "原創新題",
-"stem": "人類乳突病毒疫苗的抗原成分為何？",
-"options": [
-"減毒的 HPV-16",
-"E6 與 E7 蛋白",
-"殼體蛋白組成的 virus-like particles",
-"HPV 的 DNA"
-],
-"answer": 2,
-"explain": "L1 殼體蛋白會自動組成 VLP，外形像病毒但沒有 DNA，不會感染也不致癌。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n31",
-"source": "原創新題",
-"stem": "開發登革疫苗時，若只誘導出對單一血清型的弱抗體，最令人擔心的後果為何？",
-"options": [
-"日後感染其他血清型時發生 ADE",
-"疫苗病毒整合入染色體",
-"誘發第一型過敏反應",
-"造成 B 細胞永生化"
-],
-"answer": 0,
-"explain": "非中和抗體可協助其他血清型經 Fc receptor 進入單核球，使病情加重。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "n32",
-"source": "原創新題",
-"stem": "下列小兒麻痺疫苗的敘述，何者正確？",
-"options": [
-"Sabin 疫苗為注射型去活化疫苗",
-"Salk 疫苗可引起腸道黏膜 sIgA，並可能回復毒力",
-"Sabin 疫苗為口服減毒疫苗，可誘導腸道黏膜免疫",
-"兩者都含有活病毒"
-],
-"answer": 2,
-"explain": "Sabin 口服、活毒、有 sIgA，但極少數會回復毒力。Salk 注射、死毒、以血清 IgG 為主。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "f114-61",
-"source": "114 期末記題",
-"num": 61,
-"stem": "CAR-T 細胞中負責抗原專一性辨識的結構主要來自：",
-"options": [
-"TCRα 鏈",
-"抗體的單鏈可變區",
-"CD28 共刺激分子",
-"CD3ζ 訊號區",
-"MHC 分子"
-],
-"answer": 1,
-"explain": "CAR 外面是抗體的單鏈可變區（scFv）負責認目標，裡面是 CD3ζ 負責啟動訊號，CD28 負責加強。因為用抗體認，所以不需要 MHC。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"note": "記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"CAR 不用 TCR，所以不需要 MHC。",
-"對。抗體的頭（scFv）。",
-"CD28 在細胞內，負責加強訊號。",
-"CD3ζ 在細胞內，負責啟動。",
-"MHC 是被認的東西，不是認人的。"
-]
-},
-{
-"id": "f114-62",
-"source": "114 期末記題",
-"num": 62,
-"stem": "CAR-T 細胞治療最具代表性的急性不良反應為：",
-"options": [
-"嚴重貧血",
-"細胞激素釋放症候群",
-"慢性腎衰竭",
-"自體免疫性腸炎",
-"骨髓纖維化"
-],
-"answer": 1,
-"explain": "大量 T 細胞同時活化，放出 IL-6 等細胞激素，造成高燒和低血壓。用 tocilizumab 擋 IL-6 受體。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"note": "記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"血球會低，但不是最具代表性的急性反應。",
-"對。發燒、低血壓，用 tocilizumab。",
-"",
-"腸炎是檢查點抑制劑的副作用。",
-""
-]
-},
-{
-"id": "f114-66",
-"source": "114 期末記題",
-"num": 66,
-"stem": "下列何者為類毒素疫苗？",
-"options": [
-"破傷風",
-"麻疹",
-"水痘",
-"黃熱病"
-],
-"answer": 0,
-"explain": "破傷風的病是毒素造成的，所以把毒素去毒性後拿來當疫苗。其他三個都是減毒活疫苗。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"note": "選項四只記到「黃」，補成黃熱病。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"對。白喉也是。",
-"減毒活疫苗。",
-"減毒活疫苗。",
-"減毒活疫苗（17D）。"
-]
-},
-{
-"id": "f114-67",
-"source": "114 期末記題",
-"num": 67,
-"stem": "下列何者為滅活（不活化）疫苗？",
-"options": [
-"MMR",
-"A 肝",
-"水痘",
-"黃熱病"
-],
-"answer": 1,
-"explain": "A 肝疫苗是殺死的整顆病毒。MMR（麻疹、腮腺炎、德國麻疹）、水痘、黃熱病都是減毒活疫苗。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"note": "選項四只記到「黃」，補成黃熱病。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"三合一都是減毒活疫苗。",
-"對。另外還有 Salk、狂犬病、注射型流感。",
-"減毒活疫苗。",
-"減毒活疫苗。"
-]
-},
-{
-"id": "f114-68",
-"source": "114 期末記題",
-"num": 68,
-"stem": "核酸疫苗相較於傳統疫苗，其優勢為何？",
-"options": [
-"不需冷鏈保存",
-"製作效率高",
-"沒有副作用",
-"不須佐劑"
-],
-"answer": 1,
-"explain": "只要知道序列就能合成，換病毒株也只要換序列，所以快。mRNA 疫苗反而更需要低溫，也有發燒、心肌炎等副作用。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-],
-"note": "選項三（C）沒有記到。「不須佐劑」有爭議：mRNA 疫苗通常不另外加佐劑，因為脂質奈米粒本身就會刺激免疫。最沒爭議的優勢是製作快。 記題沒有附官方答案，答案依課本和今年講義推論。",
-"why": [
-"相反，mRNA 要低溫保存。",
-"對。有序列就能做。",
-"有副作用：發燒、手臂痛，少數心肌炎。",
-"有爭議：脂質奈米粒本身就像佐劑，不是最佳答案。"
-]
-},
-{
-"id": "t15",
-"source": "依今年上課內容出的新題",
-"stem": "Hib 疫苗要把莢膜多醣接上蛋白質，主要理由是？",
-"options": [
-"減少多醣的毒性，使其變成 toxoid",
-"讓 APC 能呈現蛋白片段給 T 細胞，進而幫助 B 細胞",
-"讓多醣能直接裝上 MHC class I 給 CD8 T 細胞",
-"讓多醣在體內複製，延長刺激時間"
-],
-"answer": 1,
-"explain": "純多醣不能放上 MHC，只有 T-independent 的 IgM。接上 carrier 才有 T 細胞幫忙。多醣本身不是毒素，也不會複製。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "t16",
-"source": "依今年上課內容出的新題",
-"stem": "下列疫苗與類型的配對，何者正確？",
-"options": [
-"MMR 疫苗：去活化疫苗",
-"破傷風疫苗：減毒活疫苗",
-"B 型肝炎疫苗：類毒素疫苗",
-"沙克（Salk）疫苗：去活化疫苗"
-],
-"answer": 3,
-"explain": "MMR 是減毒活疫苗；破傷風是 toxoid；B 肝是 HBsAg 次單位疫苗。Sabin 才是減毒。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "t17",
-"source": "依今年上課內容出的新題",
-"stem": "感染過登革第一型的人，之後感染第二型反而更嚴重。ADE 的機制是？",
-"options": [
-"IgE 交叉連結引起血管通透性增加",
-"非中和性抗體與病毒結合，經 Fc receptor 帶入細胞",
-"記憶型 CD8 T 細胞認錯血小板並溶解",
-"中和性抗體過多，使補體耗盡"
-],
-"answer": 1,
-"explain": "關鍵是能結合但不能中和，複合物經 FcR 進入單核球／巨噬細胞，增加感染。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "t18",
-"source": "依今年上課內容出的新題",
-"stem": "評估疫苗是否帶來保護，最有意義的指標是？",
-"options": [
-"接種劑數",
-"總抗體效價",
-"中和性抗體",
-"注射部位紅腫程度"
-],
-"answer": 2,
-"explain": "總效價可能包含認到「牆壁」的抗體，不一定能擋病毒。接種只是動作，不等於有免疫。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "t19",
-"source": "依今年上課內容出的新題",
-"stem": "下列何者不是佐劑（adjuvant）的功能？",
-"options": [
-"促進 cytokine 生成",
-"吸引抗原呈現細胞到注射部位",
-"延長抗原釋放與呈現的時間",
-"提供疫苗中具專一性的抗原決定位"
-],
-"answer": 3,
-"explain": "專一性來自抗原本身。佐劑的作用是加強與延長反應。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "t20",
-"source": "依今年上課內容出的新題",
-"stem": "體外製備 dendritic cell 疫苗時，讓 immature DC 成熟的刺激組合是？",
-"options": [
-"IL-2 ＋ IL-15",
-"IFN-γ ＋ LPS",
-"IL-10 ＋ TGF-β",
-"IL-4 ＋ GM-CSF"
-],
-"answer": 1,
-"explain": "IL-4＋GM-CSF 是把 monocyte 變成 immature DC。IL-10、TGF-β 是抑制性。",
-"tags": [
-"疫苗與免疫治療",
-"移植、腫瘤與疫苗"
-]
-},
-{
-"id": "ev298",
-"source": "原創題",
-"stem": "Why do pure polysaccharide vaccines work poorly in children under 2 years, and how is this solved?",
-"options": [
-"They are T-independent antigens; conjugating to a protein carrier recruits T helper cells, class switching and memory",
-"They are degraded by stomach acid; given by injection",
-"They need adjuvant alum only",
-"Infants lack B cells"
-],
-"answer": 0,
-"explain": "多醣＝T-independent（主要 IgM、無記憶、嬰兒脾邊緣區未成熟）。Conjugate vaccine（Hib、肺炎鏈球菌 PCV、腦膜炎雙球菌）→ T-dependent。",
-"zh": "為什麼純多醣疫苗對 2 歲以下幼兒效果差？怎麼解決？",
-"ozh": [
-"多醣是 T 細胞非依賴抗原；接上蛋白質載體可召來輔助 T 細胞，產生類別轉換和記憶",
-"會被胃酸分解；改用注射",
-"只需要加鋁鹽佐劑",
-"嬰兒沒有 B 細胞"
-],
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev299",
-"source": "原創題",
-"stem": "Which of the following vaccines is a live attenuated vaccine and is contraindicated in severely immunocompromised patients and pregnancy?",
-"options": [
-"Hepatitis B vaccine (recombinant HBsAg)",
-"Tetanus toxoid",
-"MMR",
-"Inactivated influenza vaccine"
-],
-"answer": 2,
-"explain": "活性減毒：MMR、水痘、BCG、口服輪狀、口服小兒麻痺（OPV）、黃熱病、日本腦炎（部分）。優點：細胞免疫強、持久；缺點：可能回復毒性、免疫不全禁用。",
-"zh": "下列何者是減毒活疫苗，嚴重免疫低下者和孕婦禁用？",
-"ozh": [
-"B 肝疫苗（重組 HBsAg）",
-"",
-"",
-""
-],
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev300",
-"source": "原創題",
-"stem": "Tetanus and diphtheria vaccines are toxoids. A toxoid is:",
-"options": [
-"A killed whole bacterium",
-"A toxin chemically inactivated (formalin) to lose toxicity but retain immunogenicity",
-"A live attenuated strain",
-"A recombinant capsid protein"
-],
-"answer": 1,
-"explain": "類毒素誘導中和抗毒素 IgG（第 W13 破傷風題的延伸）。",
-"zh": "破傷風和白喉疫苗是類毒素。類毒素是？",
-"ozh": [
-"殺死的整顆細菌",
-"用福馬林化學去活化的毒素，失去毒性但保留免疫原性",
-"減毒活菌株",
-"重組外殼蛋白"
-],
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev301",
-"source": "原創題",
-"stem": "Passive immunization differs from active immunization in that passive immunization:",
-"options": [
-"Induces long-lasting memory",
-"Provides immediate but short-term protection without memory",
-"Requires multiple boosters",
-"Only uses live organisms"
-],
-"answer": 1,
-"explain": "被動：HBIG、RIG、抗毒素、母體 IgG、單株抗體（palivizumab）。B 肝母親新生兒：HBIG（24 小時內）＋疫苗。",
-"zh": "被動免疫和主動免疫的差別是，被動免疫？",
-"ozh": [
-"誘發長期記憶",
-"提供立即但短期的保護，沒有記憶",
-"需要多次追加",
-"只使用活的病原"
-],
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev302",
-"source": "原創題",
-"stem": "Which adjuvant is most widely used in human vaccines and mainly promotes Th2/antibody responses?",
-"options": [
-"Alum (aluminum salts)",
-"Complete Freund’s adjuvant",
-"BCG",
-"IL-2"
-],
-"answer": 0,
-"explain": "Alum：抗原緩釋、活化 NLRP3 inflammasome、偏 Th2。CFA 毒性太強只用於動物。",
-"zh": "哪種佐劑在人類疫苗中最常用，主要促進 Th2／抗體反應？",
-"ozh": [
-"鋁鹽（alum）",
-"完全弗氏佐劑",
-"",
-""
-],
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev342",
-"source": "114 同考點變化題",
-"stem": "治療 B 細胞白血病的 CAR-T，最常用的標的是？",
-"options": [
-"CD3",
-"CD4",
-"CD19",
-"CD25",
-"CD56"
-],
-"answer": 2,
-"explain": "CD19 是 B 細胞標記；上課也提到 anti-CD19／CD20 CAR-T，在實體腫瘤效果有限。",
-"note": "114 期末第 58 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev343",
-"source": "114 同考點變化題",
-"stem": "CAR 的抗原辨識區是什麼？",
-"options": [
-"TCR α/β 鏈",
-"單鏈可變區片段（scFv），不受 MHC 限制",
-"MHC class I",
-"CD28 細胞內區",
-"抗體 Fc 區"
-],
-"answer": 1,
-"explain": "CAR = scFv（胞外）＋ CD3ζ（胞內），第二代再加 CD28 或 4-1BB 共刺激區。",
-"note": "114 期末第 61 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev344",
-"source": "114 同考點變化題",
-"stem": "CAR-T 輸注後病人高燒、低血壓，IL-6 大量上升，最可能是？",
-"options": [
-"GVHD",
-"過敏性休克",
-"細胞激素釋放症候群（CRS）",
-"超急性排斥",
-"血清病"
-],
-"answer": 2,
-"explain": "CRS 用 tocilizumab（anti-IL-6R）處理；另一副作用是 ICANS（神經毒性）。",
-"note": "114 期末第 62 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev346",
-"source": "114 同考點變化題",
-"stem": "破傷風疫苗屬於哪一類疫苗？",
-"options": [
-"類毒素（toxoid）",
-"減毒活疫苗",
-"不活化全病原疫苗",
-"結合型多醣疫苗",
-"mRNA 疫苗"
-],
-"answer": 0,
-"explain": "破傷風、白喉疫苗是把外毒素去毒成類毒素，誘發中和抗體。",
-"note": "114 期末第 66 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev347",
-"source": "114 同考點變化題",
-"stem": "A 型肝炎疫苗屬於哪一類？",
-"options": [
-"減毒活疫苗",
-"不活化疫苗",
-"類毒素",
-"次單位重組疫苗",
-"結合型疫苗"
-],
-"answer": 1,
-"explain": "HAV 疫苗是福馬林不活化的全病毒疫苗；Salk IPV、狂犬病疫苗也是不活化。",
-"note": "114 期末第 67 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"疫苗與免疫治療"
-]
-},
-{
-"id": "ev348",
-"source": "114 同考點變化題",
-"stem": "核酸（mRNA／DNA）疫苗的特點為何？",
-"options": [
-"直接注射病原蛋白",
-"讓宿主細胞自行製造抗原，可同時誘發 CTL 與抗體",
-"只誘發 IgE",
-"屬於被動免疫",
-"需要活病原在體內複製"
-],
-"answer": 1,
-"explain": "抗原在宿主細胞內產生 → 經 MHC I 呈現給 CD8，也會分泌或呈現給 B 細胞與 CD4。",
-"note": "114 期末第 68 題考過這個考點。題幹和選項是重寫的，不是原題。",
-"tags": [
-"疫苗與免疫治療"
-]
-}
+ {
+  "id": "w15-4",
+  "source": "考古 W15",
+  "num": 4,
+  "stem": "Please identify the contribution of Professor Ralph M. Steinman(The Nobel prize winner of 2011) for adaptive immunity:",
+  "options": [
+   "For discovery of CD4 cells",
+   "For discovery of CD8 cells",
+   "For discovery of gamma-delta T cells",
+   "For discovery of B cells",
+   "For discovery of dendritic cells"
+  ],
+  "answer": 4,
+  "explain": "Steinman 因發現**樹突細胞**與它在後天免疫的角色得獎。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "zh": "Ralph M. Steinman 教授（2011 諾貝爾獎）對後天免疫的貢獻是？",
+  "ozh": [
+   "發現 CD4 細胞",
+   "發現 CD8 細胞",
+   "發現 γδ T 細胞",
+   "發現 B 細胞",
+   "發現樹突細胞"
+  ]
+ },
+ {
+  "id": "w15-13",
+  "source": "考古 W15",
+  "num": 13,
+  "stem": "Which of the following factors can modulate host’s immune response?",
+  "options": [
+   "Host’s genetic background",
+   "Host’s endocrine",
+   "The nature of antigens",
+   "Antigen presenting cells",
+   "All of the above"
+  ],
+  "answer": 4,
+  "explain": "遺傳背景、內分泌（如 cortisol）、抗原性質、APC 都會影響免疫反應。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "zh": "下列哪些因素可調節宿主的免疫反應？",
+  "ozh": [
+   "宿主的遺傳背景",
+   "宿主的內分泌",
+   "抗原的性質",
+   "抗原呈現細胞",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "n25",
+  "source": "原創新題",
+  "stem": "純多醣疫苗在 18 個月以下嬰兒效果差，將多醣與蛋白質載體結合後效果提升。主要原因為何？",
+  "options": [
+   "載體蛋白可直接殺死細菌",
+   "B 細胞可呈現載體胜肽而獲得 T 細胞幫助",
+   "多醣因此能被 MHC class I 呈現",
+   "結合後可活化古典補體路徑"
+  ],
+  "answer": 1,
+  "explain": "認得多醣的 B 細胞吞入整個複合物，把蛋白胜肽放在 MHC II 給 Th 細胞看，因此能 class switch 並形成記憶。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n26",
+  "source": "原創新題",
+  "stem": "下列何者為活性減毒疫苗，因此孕婦與免疫低下者不宜接種？",
+  "options": [
+   "Salk 小兒麻痺疫苗",
+   "B 型肝炎疫苗",
+   "MMR 疫苗",
+   "破傷風類毒素"
+  ],
+  "answer": 2,
+  "explain": "MMR 是三種減毒活病毒。Salk 去活化、B 肝重組次單元、破傷風類毒素都不含活病原。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n27",
+  "source": "原創新題",
+  "stem": "白喉與破傷風疫苗的保護原理為何？",
+  "options": [
+   "誘導可中和毒素的抗體",
+   "誘導 CTL 殺死受感染細胞",
+   "阻止細菌附著於上皮",
+   "直接抑制細菌蛋白質合成"
+  ],
+  "answer": 0,
+  "explain": "兩者都是毒素病，類毒素保留抗原性、去除毒性，誘導中和抗體。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n28",
+  "source": "原創新題",
+  "stem": "卡介苗 (BCG) 屬於下列哪一種疫苗？",
+  "options": [
+   "去活化全菌疫苗",
+   "次單元疫苗",
+   "活性減毒的 Mycobacterium bovis",
+   "mRNA 疫苗"
+  ],
+  "answer": 2,
+  "explain": "BCG 是減毒牛型結核菌，靠交叉保護預防兒童重症結核，屬 heterotypic 活疫苗。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n29",
+  "source": "原創新題",
+  "stem": "疫苗中添加鋁鹽 (alum) 的主要目的為何？",
+  "options": [
+   "作為防腐劑",
+   "延長抗原停留並增強免疫反應",
+   "使病原失去活性",
+   "使抗原能口服"
+  ],
+  "answer": 1,
+  "explain": "這是佐劑的功能：形成抗原庫、招募 APC、促進細胞激素分泌。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n30",
+  "source": "原創新題",
+  "stem": "人類乳突病毒疫苗的抗原成分為何？",
+  "options": [
+   "減毒的 HPV-16",
+   "E6 與 E7 蛋白",
+   "殼體蛋白組成的 virus-like particles",
+   "HPV 的 DNA"
+  ],
+  "answer": 2,
+  "explain": "L1 殼體蛋白會自動組成 VLP，外形像病毒但沒有 DNA，不會感染也不致癌。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n31",
+  "source": "原創新題",
+  "stem": "開發登革疫苗時，若只誘導出對單一血清型的弱抗體，最令人擔心的後果為何？",
+  "options": [
+   "日後感染其他血清型時發生 ADE",
+   "疫苗病毒整合入染色體",
+   "誘發第一型過敏反應",
+   "造成 B 細胞永生化"
+  ],
+  "answer": 0,
+  "explain": "非中和抗體可協助其他血清型經 Fc receptor 進入單核球，使病情加重。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "n32",
+  "source": "原創新題",
+  "stem": "下列小兒麻痺疫苗的敘述，何者正確？",
+  "options": [
+   "Sabin 疫苗為注射型去活化疫苗",
+   "Salk 疫苗可引起腸道黏膜 sIgA，並可能回復毒力",
+   "Sabin 疫苗為口服減毒疫苗，可誘導腸道黏膜免疫",
+   "兩者都含有活病毒"
+  ],
+  "answer": 2,
+  "explain": "Sabin 口服、活毒、有 sIgA，但極少數會回復毒力。Salk 注射、死毒、以血清 IgG 為主。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "f114-61",
+  "source": "114 期末記題",
+  "num": 61,
+  "stem": "CAR-T 細胞中負責抗原專一性辨識的結構主要來自：",
+  "options": [
+   "TCRα 鏈",
+   "抗體的單鏈可變區",
+   "CD28 共刺激分子",
+   "CD3ζ 訊號區",
+   "MHC 分子"
+  ],
+  "answer": 1,
+  "explain": "CAR 外面是抗體的單鏈可變區（scFv）負責認目標，裡面是 CD3ζ 負責啟動訊號，CD28 負責加強。因為用抗體認，所以不需要 MHC。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "note": "記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "CAR 不用 TCR，所以不需要 MHC。",
+   "對。抗體的頭（scFv）。",
+   "CD28 在細胞內，負責加強訊號。",
+   "CD3ζ 在細胞內，負責啟動。",
+   "MHC 是被認的東西，不是認人的。"
+  ]
+ },
+ {
+  "id": "f114-62",
+  "source": "114 期末記題",
+  "num": 62,
+  "stem": "CAR-T 細胞治療最具代表性的急性不良反應為：",
+  "options": [
+   "嚴重貧血",
+   "細胞激素釋放症候群",
+   "慢性腎衰竭",
+   "自體免疫性腸炎",
+   "骨髓纖維化"
+  ],
+  "answer": 1,
+  "explain": "大量 T 細胞同時活化，放出 IL-6 等細胞激素，造成高燒和低血壓。用 tocilizumab 擋 IL-6 受體。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "note": "記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "血球會低，但不是最具代表性的急性反應。",
+   "對。發燒、低血壓，用 tocilizumab。",
+   "",
+   "腸炎是檢查點抑制劑的副作用。",
+   ""
+  ]
+ },
+ {
+  "id": "f114-66",
+  "source": "114 期末記題",
+  "num": 66,
+  "stem": "下列何者為類毒素疫苗？",
+  "options": [
+   "破傷風",
+   "麻疹",
+   "水痘",
+   "黃熱病"
+  ],
+  "answer": 0,
+  "explain": "破傷風的病是毒素造成的，所以把毒素去毒性後拿來當疫苗。其他三個都是減毒活疫苗。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "note": "選項四只記到「黃」，補成黃熱病。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "對。白喉也是。",
+   "減毒活疫苗。",
+   "減毒活疫苗。",
+   "減毒活疫苗（17D）。"
+  ]
+ },
+ {
+  "id": "f114-67",
+  "source": "114 期末記題",
+  "num": 67,
+  "stem": "下列何者為滅活（不活化）疫苗？",
+  "options": [
+   "MMR",
+   "A 肝",
+   "水痘",
+   "黃熱病"
+  ],
+  "answer": 1,
+  "explain": "A 肝疫苗是殺死的整顆病毒。MMR（麻疹、腮腺炎、德國麻疹）、水痘、黃熱病都是減毒活疫苗。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "note": "選項四只記到「黃」，補成黃熱病。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "三合一都是減毒活疫苗。",
+   "對。另外還有 Salk、狂犬病、注射型流感。",
+   "減毒活疫苗。",
+   "減毒活疫苗。"
+  ]
+ },
+ {
+  "id": "f114-68",
+  "source": "114 期末記題",
+  "num": 68,
+  "stem": "核酸疫苗相較於傳統疫苗，其優勢為何？",
+  "options": [
+   "不需冷鏈保存",
+   "製作效率高",
+   "沒有副作用",
+   "不須佐劑"
+  ],
+  "answer": 1,
+  "explain": "只要知道序列就能合成，換病毒株也只要換序列，所以快。mRNA 疫苗反而更需要低溫，也有發燒、心肌炎等副作用。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ],
+  "note": "選項三（C）沒有記到。「不須佐劑」有爭議：mRNA 疫苗通常不另外加佐劑，因為脂質奈米粒本身就會刺激免疫。最沒爭議的優勢是製作快。 記題沒有附官方答案，答案依課本和今年講義推論。",
+  "why": [
+   "相反，mRNA 要低溫保存。",
+   "對。有序列就能做。",
+   "有副作用：發燒、手臂痛，少數心肌炎。",
+   "有爭議：脂質奈米粒本身就像佐劑，不是最佳答案。"
+  ]
+ },
+ {
+  "id": "t15",
+  "source": "依今年上課內容出的新題",
+  "stem": "Hib 疫苗要把莢膜多醣接上蛋白質，主要理由是？",
+  "options": [
+   "減少多醣的毒性，使其變成 toxoid",
+   "讓 APC 能呈現蛋白片段給 T 細胞，進而幫助 B 細胞",
+   "讓多醣能直接裝上 MHC class I 給 CD8 T 細胞",
+   "讓多醣在體內複製，延長刺激時間"
+  ],
+  "answer": 1,
+  "explain": "純多醣不能放上 MHC，只有 T-independent 的 IgM。接上 carrier 才有 T 細胞幫忙。多醣本身不是毒素，也不會複製。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "t16",
+  "source": "依今年上課內容出的新題",
+  "stem": "下列疫苗與類型的配對，何者正確？",
+  "options": [
+   "MMR 疫苗：去活化疫苗",
+   "破傷風疫苗：減毒活疫苗",
+   "B 型肝炎疫苗：類毒素疫苗",
+   "沙克（Salk）疫苗：去活化疫苗"
+  ],
+  "answer": 3,
+  "explain": "MMR 是減毒活疫苗；破傷風是 toxoid；B 肝是 HBsAg 次單位疫苗。Sabin 才是減毒。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "t17",
+  "source": "依今年上課內容出的新題",
+  "stem": "感染過登革第一型的人，之後感染第二型反而更嚴重。ADE 的機制是？",
+  "options": [
+   "IgE 交叉連結引起血管通透性增加",
+   "非中和性抗體與病毒結合，經 Fc receptor 帶入細胞",
+   "記憶型 CD8 T 細胞認錯血小板並溶解",
+   "中和性抗體過多，使補體耗盡"
+  ],
+  "answer": 1,
+  "explain": "關鍵是能結合但不能中和，複合物經 FcR 進入單核球／巨噬細胞，增加感染。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "t18",
+  "source": "依今年上課內容出的新題",
+  "stem": "評估疫苗是否帶來保護，最有意義的指標是？",
+  "options": [
+   "接種劑數",
+   "總抗體效價",
+   "中和性抗體",
+   "注射部位紅腫程度"
+  ],
+  "answer": 2,
+  "explain": "總效價可能包含認到「牆壁」的抗體，不一定能擋病毒。接種只是動作，不等於有免疫。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "t19",
+  "source": "依今年上課內容出的新題",
+  "stem": "下列何者不是佐劑（adjuvant）的功能？",
+  "options": [
+   "促進 cytokine 生成",
+   "吸引抗原呈現細胞到注射部位",
+   "延長抗原釋放與呈現的時間",
+   "提供疫苗中具專一性的抗原決定位"
+  ],
+  "answer": 3,
+  "explain": "專一性來自抗原本身。佐劑的作用是加強與延長反應。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "t20",
+  "source": "依今年上課內容出的新題",
+  "stem": "體外製備 dendritic cell 疫苗時，讓 immature DC 成熟的刺激組合是？",
+  "options": [
+   "IL-2 ＋ IL-15",
+   "IFN-γ ＋ LPS",
+   "IL-10 ＋ TGF-β",
+   "IL-4 ＋ GM-CSF"
+  ],
+  "answer": 1,
+  "explain": "IL-4＋GM-CSF 是把 monocyte 變成 immature DC。IL-10、TGF-β 是抑制性。",
+  "tags": [
+   "疫苗與免疫治療",
+   "移植、腫瘤與疫苗"
+  ]
+ },
+ {
+  "id": "ev298",
+  "source": "原創題",
+  "stem": "Why do pure polysaccharide vaccines work poorly in children under 2 years, and how is this solved?",
+  "options": [
+   "They are T-independent antigens; conjugating to a protein carrier recruits T helper cells, class switching and memory",
+   "They are degraded by stomach acid; given by injection",
+   "They need adjuvant alum only",
+   "Infants lack B cells"
+  ],
+  "answer": 0,
+  "explain": "多醣＝T-independent（主要 IgM、無記憶、嬰兒脾邊緣區未成熟）。Conjugate vaccine（Hib、肺炎鏈球菌 PCV、腦膜炎雙球菌）→ T-dependent。",
+  "zh": "為什麼純多醣疫苗對 2 歲以下幼兒效果差？怎麼解決？",
+  "ozh": [
+   "多醣是 T 細胞非依賴抗原；接上蛋白質載體可召來輔助 T 細胞，產生類別轉換和記憶",
+   "會被胃酸分解；改用注射",
+   "只需要加鋁鹽佐劑",
+   "嬰兒沒有 B 細胞"
+  ],
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev299",
+  "source": "原創題",
+  "stem": "Which of the following vaccines is a live attenuated vaccine and is contraindicated in severely immunocompromised patients and pregnancy?",
+  "options": [
+   "Hepatitis B vaccine (recombinant HBsAg)",
+   "Tetanus toxoid",
+   "MMR",
+   "Inactivated influenza vaccine"
+  ],
+  "answer": 2,
+  "explain": "活性減毒：MMR、水痘、BCG、口服輪狀、口服小兒麻痺（OPV）、黃熱病、日本腦炎（部分）。優點：細胞免疫強、持久；缺點：可能回復毒性、免疫不全禁用。",
+  "zh": "下列何者是減毒活疫苗，嚴重免疫低下者和孕婦禁用？",
+  "ozh": [
+   "B 肝疫苗（重組 HBsAg）",
+   "",
+   "",
+   ""
+  ],
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev300",
+  "source": "原創題",
+  "stem": "Tetanus and diphtheria vaccines are toxoids. A toxoid is:",
+  "options": [
+   "A killed whole bacterium",
+   "A toxin chemically inactivated (formalin) to lose toxicity but retain immunogenicity",
+   "A live attenuated strain",
+   "A recombinant capsid protein"
+  ],
+  "answer": 1,
+  "explain": "類毒素誘導中和抗毒素 IgG（第 W13 破傷風題的延伸）。",
+  "zh": "破傷風和白喉疫苗是類毒素。類毒素是？",
+  "ozh": [
+   "殺死的整顆細菌",
+   "用福馬林化學去活化的毒素，失去毒性但保留免疫原性",
+   "減毒活菌株",
+   "重組外殼蛋白"
+  ],
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev301",
+  "source": "原創題",
+  "stem": "Passive immunization differs from active immunization in that passive immunization:",
+  "options": [
+   "Induces long-lasting memory",
+   "Provides immediate but short-term protection without memory",
+   "Requires multiple boosters",
+   "Only uses live organisms"
+  ],
+  "answer": 1,
+  "explain": "被動：HBIG、RIG、抗毒素、母體 IgG、單株抗體（palivizumab）。B 肝母親新生兒：HBIG（24 小時內）＋疫苗。",
+  "zh": "被動免疫和主動免疫的差別是，被動免疫？",
+  "ozh": [
+   "誘發長期記憶",
+   "提供立即但短期的保護，沒有記憶",
+   "需要多次追加",
+   "只使用活的病原"
+  ],
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev302",
+  "source": "原創題",
+  "stem": "Which adjuvant is most widely used in human vaccines and mainly promotes Th2/antibody responses?",
+  "options": [
+   "Alum (aluminum salts)",
+   "Complete Freund’s adjuvant",
+   "BCG",
+   "IL-2"
+  ],
+  "answer": 0,
+  "explain": "Alum：抗原緩釋、活化 NLRP3 inflammasome、偏 Th2。CFA 毒性太強只用於動物。",
+  "zh": "哪種佐劑在人類疫苗中最常用，主要促進 Th2／抗體反應？",
+  "ozh": [
+   "鋁鹽（alum）",
+   "完全弗氏佐劑",
+   "",
+   ""
+  ],
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev342",
+  "source": "114 同考點變化題",
+  "stem": "治療 B 細胞白血病的 CAR-T，最常用的標的是？",
+  "options": [
+   "CD3",
+   "CD4",
+   "CD19",
+   "CD25",
+   "CD56"
+  ],
+  "answer": 2,
+  "explain": "CD19 是 B 細胞標記；上課也提到 anti-CD19／CD20 CAR-T，在實體腫瘤效果有限。",
+  "note": "114 期末第 58 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev343",
+  "source": "114 同考點變化題",
+  "stem": "CAR 的抗原辨識區是什麼？",
+  "options": [
+   "TCR α/β 鏈",
+   "單鏈可變區片段（scFv），不受 MHC 限制",
+   "MHC class I",
+   "CD28 細胞內區",
+   "抗體 Fc 區"
+  ],
+  "answer": 1,
+  "explain": "CAR = scFv（胞外）＋ CD3ζ（胞內），第二代再加 CD28 或 4-1BB 共刺激區。",
+  "note": "114 期末第 61 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev344",
+  "source": "114 同考點變化題",
+  "stem": "CAR-T 輸注後病人高燒、低血壓，IL-6 大量上升，最可能是？",
+  "options": [
+   "GVHD",
+   "過敏性休克",
+   "細胞激素釋放症候群（CRS）",
+   "超急性排斥",
+   "血清病"
+  ],
+  "answer": 2,
+  "explain": "CRS 用 tocilizumab（anti-IL-6R）處理；另一副作用是 ICANS（神經毒性）。",
+  "note": "114 期末第 62 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev346",
+  "source": "114 同考點變化題",
+  "stem": "破傷風疫苗屬於哪一類疫苗？",
+  "options": [
+   "類毒素（toxoid）",
+   "減毒活疫苗",
+   "不活化全病原疫苗",
+   "結合型多醣疫苗",
+   "mRNA 疫苗"
+  ],
+  "answer": 0,
+  "explain": "破傷風、白喉疫苗是把外毒素去毒成類毒素，誘發中和抗體。",
+  "note": "114 期末第 66 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev347",
+  "source": "114 同考點變化題",
+  "stem": "A 型肝炎疫苗屬於哪一類？",
+  "options": [
+   "減毒活疫苗",
+   "不活化疫苗",
+   "類毒素",
+   "次單位重組疫苗",
+   "結合型疫苗"
+  ],
+  "answer": 1,
+  "explain": "HAV 疫苗是福馬林不活化的全病毒疫苗；Salk IPV、狂犬病疫苗也是不活化。",
+  "note": "114 期末第 67 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "ev348",
+  "source": "114 同考點變化題",
+  "stem": "核酸（mRNA／DNA）疫苗的特點為何？",
+  "options": [
+   "直接注射病原蛋白",
+   "讓宿主細胞自行製造抗原，可同時誘發 CTL 與抗體",
+   "只誘發 IgE",
+   "屬於被動免疫",
+   "需要活病原在體內複製"
+  ],
+  "answer": 1,
+  "explain": "抗原在宿主細胞內產生 → 經 MHC I 呈現給 CD8，也會分泌或呈現給 B 細胞與 CD4。",
+  "note": "114 期末第 68 題考過這個考點。題幹和選項是重寫的，不是原題。",
+  "tags": [
+   "疫苗與免疫治療"
+  ]
+ },
+ {
+  "id": "d-mic-vacc-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪個疫苗不該打給免疫嚴重低下的人？",
+  "options": [
+   "破傷風類毒素",
+   "B 肝",
+   "水痘",
+   "流感針劑"
+  ],
+  "answer": 2,
+  "explain": "**活減毒**：MMR、水痘、卡介苗、口服小兒麻痺。蛋白、類毒素、死的都可以打，只是反應較弱。",
+  "tags": []
+ },
+ {
+  "id": "d-mic-vacc-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "口服沙賓疫苗比沙克針劑多了什麼？",
+  "options": [
+   "腸道 IgA，還能阻斷傳播",
+   "血中 IgG",
+   "沒有副作用",
+   "不需冷藏"
+  ],
+  "answer": 0,
+  "explain": "走跟自然感染一樣的路，**黏膜有 IgA**。代價是極少數會突變回有毒的，所以多國改用針劑。",
+  "tags": []
+ }
 ]

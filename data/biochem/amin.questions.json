@@ -1,458 +1,488 @@
 [
-{
-"id": "b2m4-3",
-"source": "生化二考古 Ch20–21",
-"num": 3,
-"stem": "In amino acid catabolism, the first reaction for many amino acids is a:",
-"options": [
-"Transdeamination requiring pyridoxal phosphate (PLP)",
-"Decarboxylation requiring thiamine pyrophosphate (TPP)",
-"Reduction requiring NADPH and O2",
-"Transamination requiring pyridoxal phosphate (PLP)"
-],
-"answer": 3,
-"explain": "多數胺基酸第一步是**轉胺**，靠 PLP（B6），把氮集中到 glutamate。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "多數胺基酸分解的第一步是什麼？",
-"ozh": [
-"需 PLP 的 transdeamination",
-"需 TPP 的脫羧",
-"需 NADPH 與 O₂ 的還原",
-"需 PLP 的轉胺作用"
-]
-},
-{
-"id": "b2m4-4",
-"source": "生化二考古 Ch20–21",
-"num": 4,
-"stem": "Which of the following mechanism can send amino group to be catabolized from skeletal cells to liver cells?",
-"options": [
-"Aspartate-argininosuccinate shunt",
-"Malate-aspartate shunt",
-"Urea cycle",
-"Glucose-alanine cycle"
-],
-"answer": 3,
-"explain": "肌肉把氮變成 **alanine** 送到肝。其他組織多用 glutamine。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪個機制把骨骼肌的胺基送到肝？",
-"ozh": [
-"Aspartate–argininosuccinate shunt",
-"Malate–aspartate shunt",
-"尿素循環",
-"Glucose–alanine cycle"
-]
-},
-{
-"id": "b2m4-5",
-"source": "生化二考古 Ch20–21",
-"num": 5,
-"stem": "Which of the following compound is not the intermediate during urea cycle?",
-"options": [
-"Pyruvate",
-"Ornithine",
-"Arginine",
-"Citrulline"
-],
-"answer": 0,
-"explain": "循環成員：ornithine、citrulline、argininosuccinate、arginine。**Pyruvate** 不在裡面。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪一個不是尿素循環的中間物？",
-"ozh": [
-"丙酮酸",
-"鳥胺酸",
-"精胺酸",
-"瓜胺酸"
-]
-},
-{
-"id": "b2m4-7",
-"source": "生化二考古 Ch20–21",
-"num": 7,
-"stem": "Which of these amino acids are both ketogenic and glucogenic? 1. Valine 2. Isoleucine 3. Histidine 4. Arginine 5. Tyrosine",
-"options": [
-"2 and 5",
-"1,3 and 5",
-"2 and 4",
-"2,4 and 5"
-],
-"answer": 0,
-"explain": "兩性的有 **Ile、Phe、Tyr、Trp、Thr**。純生酮的只有 Leu、Lys。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪些胺基酸既生酮又生糖？（1 Val 2 Ile 3 His 4 Arg 5 Tyr）",
-"ozh": [
-"2 和 5",
-"1、3 和 5",
-"2 和 4",
-"2、4 和 5"
-]
-},
-{
-"id": "b2m4-9",
-"source": "生化二考古 Ch20–21",
-"num": 9,
-"stem": "Which of the following compound cannot be converted to Oxaloacetate?",
-"options": [
-"Pyruvate",
-"Leucine",
-"Malate",
-"Aspartate"
-],
-"answer": 1,
-"explain": "**Leucine** 純生酮，只能變 acetyl-CoA 和 acetoacetate，做不出 OAA。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪一個不能變成 oxaloacetate？",
-"ozh": [
-"丙酮酸",
-"白胺酸",
-"蘋果酸",
-"天門冬胺酸"
-]
-},
-{
-"id": "b2m4-16",
-"source": "生化二考古 Ch20–21",
-"num": 16,
-"stem": "Which of the following amino acids are more rich in blood than thers? (1)Alanine (2) Glutamate (3) Aspartate (4) Arginine (5) Glutamine",
-"options": [
-"(1) and (2)",
-"(1), (2) and (3)",
-"(1), (4) and (5)",
-"(1) and (5)"
-],
-"answer": 3,
-"explain": "血中最多的是 **alanine 和 glutamine**，兩個都是運氮的貨車。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪些胺基酸在血中特別多？（1 Ala 2 Glu 3 Asp 4 Arg 5 Gln）",
-"ozh": [
-"1 和 2",
-"1、2 和 3",
-"1、4 和 5",
-"1 和 5"
-]
-},
-{
-"id": "b2m4-19",
-"source": "生化二考古 Ch20–21",
-"num": 19,
-"stem": "Which of the following enzyme involves in \"Glutamate turns into Glutamine\" in peripheral liver?",
-"options": [
-"Glutamine synthase",
-"Glutaminase",
-"Glutamate dehydrogenase",
-"Glutamine synthetase"
-],
-"answer": 3,
-"explain": "**Glutamine synthetase** 把氨裝到 Glu 上，要 ATP。Glutaminase 是拆下來。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "Glutamate 變成 glutamine 靠哪個酵素？"
-},
-{
-"id": "b2m4-21",
-"source": "生化二考古 Ch20–21",
-"num": 21,
-"stem": "Which of the following enzyme plays the major role in regulating oxidative deamination?",
-"options": [
-"Glutamate dehydrogenase",
-"Glutamine synthase",
-"Deaminase",
-"Aminotransferase"
-],
-"answer": 0,
-"explain": "**Glutamate dehydrogenase** 做氧化脫胺，在粒線體，ADP 活化、GTP 抑制。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "氧化脫胺主要由哪個酵素調控？"
-},
-{
-"id": "b2m4-22",
-"source": "生化二考古 Ch20–21",
-"num": 22,
-"stem": "Which of the following description about urea cycle is correct?",
-"options": [
-"NH4 and CO2 are the materials to form carbamoyl phosphate by carbamoyl phophate synthetase II.",
-"Fumarate is generated from Argininosuccinate by Arginase.",
-"Two enzymes in urea cycle need ATPs.",
-"Asn provides the second NH2 group for urea structure in urea cycle."
-],
-"answer": 2,
-"explain": "兩個步驟用 ATP：**CPS I（2 個）和 argininosuccinate synthetase（1 個變 AMP）**。用的是 CPS I；fumarate 由 argininosuccinase 產生；第二個氮來自 Asp。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "關於尿素循環，何者正確？",
-"ozh": [
-"由 CPS II 用 NH₄⁺ 與 CO₂ 形成 carbamoyl phosphate",
-"Arginase 由 argininosuccinate 產生 fumarate",
-"有兩個酵素需要 ATP",
-"Asn 提供第二個胺基"
-]
-},
-{
-"id": "b2m4-23",
-"source": "生化二考古 Ch20–21",
-"num": 23,
-"stem": "Which of the following molecule(s) directly connect(s) the citric acid and urea cycle? (1)Fumarate (2) Malate (3) Aspartate (4) α-ketoglutarate (5) alanine",
-"options": [
-"(1) only",
-"(1), (2) and (5)",
-"(1) and (3)",
-"(1), (3) and (5)"
-],
-"answer": 2,
-"explain": "**Fumarate** 出去、**aspartate** 進來，兩個循環扣在一起。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪些分子直接連接 TCA 與尿素循環？（1 fumarate 2 malate 3 aspartate 4 α-KG 5 alanine）",
-"ozh": [
-"只有 1",
-"1、2、5",
-"1 和 3",
-"1、3、5"
-]
-},
-{
-"id": "b2m4-25",
-"source": "生化二考古 Ch20–21",
-"num": 25,
-"stem": "Which of the following description about tetrahydrofolate (THF) is correct?",
-"options": [
-"THF is involved in Serine, glycine, Cysteine, histidine metabolism.",
-"5,10-methylene-THF participates in dTMP generation.",
-"Folic acid could be converted to tetrahydrofolate. Defect in folic acid results in pernicious anemia formation.",
-"5-methyl-THF is needed for histidine metabolism."
-],
-"answer": 1,
-"explain": "**5,10-methylene-THF** 把 dUMP 變 dTMP。葉酸不足是巨母紅血球性貧血，不叫惡性貧血。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "關於 THF，何者正確？",
-"ozh": [
-"參與 Ser、Gly、Cys、His 代謝",
-"5,10-methylene-THF 參與 dTMP 生成",
-"葉酸缺乏造成惡性貧血",
-"組胺酸代謝需要 5-methyl-THF"
-]
-},
-{
-"id": "b2m4-27",
-"source": "生化二考古 Ch20–21",
-"num": 27,
-"stem": "Vitamin B12 involves in which of the following reaction(s)? (1) Homocysteine to Methionine (2) Glutamate to Orthinine (3) Methymalonyl-CoA to Succinyl-CoA (4) Alanine to pyruvate",
-"options": [
-"(1) only",
-"(1) and (4)",
-"(1) and (2)",
-"(1) and (3)"
-],
-"answer": 3,
-"explain": "B12 的兩個反應：**Hcy → Met** 和 **methylmalonyl-CoA → succinyl-CoA**。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "B12 參與哪些反應？（1 Hcy→Met 2 Glu→Orn 3 methylmalonyl-CoA→succinyl-CoA 4 Ala→pyruvate）",
-"ozh": [
-"只有 1",
-"1 和 4",
-"1 和 2",
-"1 和 3"
-],
-"rep": [
-"生化二考古 Ch20–21 第 48 題"
-]
-},
-{
-"id": "b2m4-36",
-"source": "生化二考古 Ch20–21",
-"num": 36,
-"stem": "Which of the following amino acid is not the essential amino acid?",
-"options": [
-"Leucine",
-"Proline",
-"Histidine",
-"Methionine"
-],
-"answer": 1,
-"explain": "**Proline** 可以由 glutamate 做出來，是非必需。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪一個不是必需胺基酸？"
-},
-{
-"id": "b2m4-41",
-"source": "生化二考古 Ch20–21",
-"num": 41,
-"stem": "Glutamine releases two NH3 groups into urea cycle in liver through conversion of Glutamine to Glutamate and Glutamate to α-Ketoglutarate. Which of the following enzymes involve in these two mechanisms in liver cells?",
-"options": [
-"Glutamine synthetase and Glutamate dehydrogenase",
-"Glutamate decarboxylase and Glutamate dehydrogenase",
-"Glutaminase and Glutamate dehydrogenase",
-"Glutamine synthetase and Glutaminase"
-],
-"answer": 2,
-"explain": "肝粒線體：**glutaminase** 拆第一個，**GDH** 拆第二個。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "肝臟由 glutamine 放出兩個 NH₃，靠哪兩個酵素？",
-"ozh": [
-"Glutamine synthetase 與 GDH",
-"Glutamate decarboxylase 與 GDH",
-"Glutaminase 與 GDH",
-"Glutamine synthetase 與 glutaminase"
-]
-},
-{
-"id": "b2m4-47",
-"source": "生化二考古 Ch20–21",
-"num": 47,
-"stem": "N-acetylglutamate is an important allosteric activator for carbamoyl phosphate synthetase I. Which of the following compound does not directly participate in N-acetylglutamate formation?",
-"options": [
-"Alanine",
-"Glutamate",
-"Arginine",
-"Acetyl-CoA"
-],
-"answer": 0,
-"explain": "N-acetylglutamate＝**acetyl-CoA ＋ glutamate**，由 arginine 活化。它代表「胺基酸很多，開工」。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪一個沒有直接參與 N-acetylglutamate 的生成？",
-"ozh": [
-"Alanine",
-"Glutamate",
-"Arginine",
-"Acetyl-CoA"
-],
-"rep": [
-"生化二考古 Ch20–21 第 74 題"
-]
-},
-{
-"id": "b2m4-59",
-"source": "生化二考古 Ch20–21",
-"num": 59,
-"stem": "Which of the following enzyme releases the NH4+group from the conversion of Glutamineto Glutamate in liver cells?",
-"options": [
-"Glutamine synthetase",
-"Glutamate dehydrogenase",
-"Glutamine synthase",
-"Glutaminase"
-],
-"answer": 3,
-"explain": "拆氨用 **glutaminase**。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "肝細胞中，哪個酵素把 glutamine 變成 glutamate 並放出 NH₄⁺？"
-},
-{
-"id": "b2m4-61",
-"source": "生化二考古 Ch20–21",
-"num": 61,
-"stem": "Which of the following compound participates in both polyamine synthesis and urea cycle?",
-"options": [
-"Tetrahydrobiopterin",
-"Carbamoyl phosphate",
-"G S-adenosylmethionine",
-"Ornithine"
-],
-"answer": 3,
-"explain": "**Ornithine** 脫羧變 putrescine，就是多胺的起點。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪個化合物同時參與多胺合成與尿素循環？",
-"ozh": [
-"BH₄",
-"Carbamoyl phosphate",
-"SAM",
-"Ornithine"
-]
-},
-{
-"id": "b2m4-63",
-"source": "生化二考古 Ch20–21",
-"num": 63,
-"stem": "Which of the following statement about urea cycle is “incorrect”?",
-"options": [
-"The urea cycle begins in mitochondria, and ends in cytosol of the liver cell.",
-"HCO3-and NH4+ are used as substrates for carbamoyl phosphate synthetase II as initiated reactions of urea cycle.",
-"One urea cycle needs three ATPs consumption for the process.",
-"Fumarate is generated in the urea cycle, and links the citric acid cycle and urea cycle."
-],
-"answer": 1,
-"explain": "尿素循環用 **CPS I**（粒線體、用 NH₄⁺）。CPS II 在細胞質做嘧啶。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "關於尿素循環，何者錯誤？",
-"ozh": [
-"由粒線體開始，在細胞質結束",
-"起始用 CPS II 催化 HCO₃⁻ 與 NH₄⁺",
-"一輪消耗 3 個 ATP",
-"產生 fumarate 連接 TCA"
-]
-},
-{
-"id": "b2m4-72",
-"source": "生化二考古 Ch20–21",
-"num": 72,
-"stem": "Comparing the cori-cycle with glucose-alanine cycle, which of the following phenomenon does not involved in both of these two cycles?",
-"options": [
-"Gluconeogenesis",
-"Glycolysis",
-"Transaminaiton",
-"Pyruvate production"
-],
-"answer": 2,
-"explain": "兩個循環都有糖解和糖質新生，但**轉胺**只在 glucose–alanine cycle。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "Cori cycle 與 glucose–alanine cycle 比較，哪一項不是兩者共有？",
-"ozh": [
-"糖質新生",
-"糖解",
-"轉胺",
-"產生 pyruvate"
-]
-},
-{
-"id": "b2m4-82",
-"source": "生化二考古 Ch20–21",
-"num": 82,
-"stem": "Which of the following amino acid is a direct derivative from 3-phosphoglycerate, and is also a precursor 25 for other non-essential amino acids synthase?",
-"options": [
-"Serine",
-"Glycine",
-"Cysteine",
-"Alanine"
-],
-"answer": 0,
-"explain": "3-phosphoglycerate → **serine** → glycine 和 cysteine。",
-"tags": [
-"胺基酸分解與尿素循環"
-],
-"zh": "哪個胺基酸直接來自 3-phosphoglycerate，又是其他非必需胺基酸的前驅物？"
-}
+ {
+  "id": "b2m4-3",
+  "source": "生化二考古 Ch20–21",
+  "num": 3,
+  "stem": "In amino acid catabolism, the first reaction for many amino acids is a:",
+  "options": [
+   "Transdeamination requiring pyridoxal phosphate (PLP)",
+   "Decarboxylation requiring thiamine pyrophosphate (TPP)",
+   "Reduction requiring NADPH and O2",
+   "Transamination requiring pyridoxal phosphate (PLP)"
+  ],
+  "answer": 3,
+  "explain": "多數胺基酸第一步是**轉胺**，靠 PLP（B6），把氮集中到 glutamate。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "多數胺基酸分解的第一步是什麼？",
+  "ozh": [
+   "需 PLP 的 transdeamination",
+   "需 TPP 的脫羧",
+   "需 NADPH 與 O₂ 的還原",
+   "需 PLP 的轉胺作用"
+  ]
+ },
+ {
+  "id": "b2m4-4",
+  "source": "生化二考古 Ch20–21",
+  "num": 4,
+  "stem": "Which of the following mechanism can send amino group to be catabolized from skeletal cells to liver cells?",
+  "options": [
+   "Aspartate-argininosuccinate shunt",
+   "Malate-aspartate shunt",
+   "Urea cycle",
+   "Glucose-alanine cycle"
+  ],
+  "answer": 3,
+  "explain": "肌肉把氮變成 **alanine** 送到肝。其他組織多用 glutamine。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪個機制把骨骼肌的胺基送到肝？",
+  "ozh": [
+   "Aspartate–argininosuccinate shunt",
+   "Malate–aspartate shunt",
+   "尿素循環",
+   "Glucose–alanine cycle"
+  ]
+ },
+ {
+  "id": "b2m4-5",
+  "source": "生化二考古 Ch20–21",
+  "num": 5,
+  "stem": "Which of the following compound is not the intermediate during urea cycle?",
+  "options": [
+   "Pyruvate",
+   "Ornithine",
+   "Arginine",
+   "Citrulline"
+  ],
+  "answer": 0,
+  "explain": "循環成員：ornithine、citrulline、argininosuccinate、arginine。**Pyruvate** 不在裡面。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪一個不是尿素循環的中間物？",
+  "ozh": [
+   "丙酮酸",
+   "鳥胺酸",
+   "精胺酸",
+   "瓜胺酸"
+  ]
+ },
+ {
+  "id": "b2m4-7",
+  "source": "生化二考古 Ch20–21",
+  "num": 7,
+  "stem": "Which of these amino acids are both ketogenic and glucogenic? 1. Valine 2. Isoleucine 3. Histidine 4. Arginine 5. Tyrosine",
+  "options": [
+   "2 and 5",
+   "1,3 and 5",
+   "2 and 4",
+   "2,4 and 5"
+  ],
+  "answer": 0,
+  "explain": "兩性的有 **Ile、Phe、Tyr、Trp、Thr**。純生酮的只有 Leu、Lys。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪些胺基酸既生酮又生糖？（1 Val 2 Ile 3 His 4 Arg 5 Tyr）",
+  "ozh": [
+   "2 和 5",
+   "1、3 和 5",
+   "2 和 4",
+   "2、4 和 5"
+  ]
+ },
+ {
+  "id": "b2m4-9",
+  "source": "生化二考古 Ch20–21",
+  "num": 9,
+  "stem": "Which of the following compound cannot be converted to Oxaloacetate?",
+  "options": [
+   "Pyruvate",
+   "Leucine",
+   "Malate",
+   "Aspartate"
+  ],
+  "answer": 1,
+  "explain": "**Leucine** 純生酮，只能變 acetyl-CoA 和 acetoacetate，做不出 OAA。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪一個不能變成 oxaloacetate？",
+  "ozh": [
+   "丙酮酸",
+   "白胺酸",
+   "蘋果酸",
+   "天門冬胺酸"
+  ]
+ },
+ {
+  "id": "b2m4-16",
+  "source": "生化二考古 Ch20–21",
+  "num": 16,
+  "stem": "Which of the following amino acids are more rich in blood than thers? (1)Alanine (2) Glutamate (3) Aspartate (4) Arginine (5) Glutamine",
+  "options": [
+   "(1) and (2)",
+   "(1), (2) and (3)",
+   "(1), (4) and (5)",
+   "(1) and (5)"
+  ],
+  "answer": 3,
+  "explain": "血中最多的是 **alanine 和 glutamine**，兩個都是運氮的貨車。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪些胺基酸在血中特別多？（1 Ala 2 Glu 3 Asp 4 Arg 5 Gln）",
+  "ozh": [
+   "1 和 2",
+   "1、2 和 3",
+   "1、4 和 5",
+   "1 和 5"
+  ]
+ },
+ {
+  "id": "b2m4-19",
+  "source": "生化二考古 Ch20–21",
+  "num": 19,
+  "stem": "Which of the following enzyme involves in \"Glutamate turns into Glutamine\" in peripheral liver?",
+  "options": [
+   "Glutamine synthase",
+   "Glutaminase",
+   "Glutamate dehydrogenase",
+   "Glutamine synthetase"
+  ],
+  "answer": 3,
+  "explain": "**Glutamine synthetase** 把氨裝到 Glu 上，要 ATP。Glutaminase 是拆下來。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "Glutamate 變成 glutamine 靠哪個酵素？"
+ },
+ {
+  "id": "b2m4-21",
+  "source": "生化二考古 Ch20–21",
+  "num": 21,
+  "stem": "Which of the following enzyme plays the major role in regulating oxidative deamination?",
+  "options": [
+   "Glutamate dehydrogenase",
+   "Glutamine synthase",
+   "Deaminase",
+   "Aminotransferase"
+  ],
+  "answer": 0,
+  "explain": "**Glutamate dehydrogenase** 做氧化脫胺，在粒線體，ADP 活化、GTP 抑制。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "氧化脫胺主要由哪個酵素調控？"
+ },
+ {
+  "id": "b2m4-22",
+  "source": "生化二考古 Ch20–21",
+  "num": 22,
+  "stem": "Which of the following description about urea cycle is correct?",
+  "options": [
+   "NH4 and CO2 are the materials to form carbamoyl phosphate by carbamoyl phophate synthetase II.",
+   "Fumarate is generated from Argininosuccinate by Arginase.",
+   "Two enzymes in urea cycle need ATPs.",
+   "Asn provides the second NH2 group for urea structure in urea cycle."
+  ],
+  "answer": 2,
+  "explain": "兩個步驟用 ATP：**CPS I（2 個）和 argininosuccinate synthetase（1 個變 AMP）**。用的是 CPS I；fumarate 由 argininosuccinase 產生；第二個氮來自 Asp。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "關於尿素循環，何者正確？",
+  "ozh": [
+   "由 CPS II 用 NH₄⁺ 與 CO₂ 形成 carbamoyl phosphate",
+   "Arginase 由 argininosuccinate 產生 fumarate",
+   "有兩個酵素需要 ATP",
+   "Asn 提供第二個胺基"
+  ]
+ },
+ {
+  "id": "b2m4-23",
+  "source": "生化二考古 Ch20–21",
+  "num": 23,
+  "stem": "Which of the following molecule(s) directly connect(s) the citric acid and urea cycle? (1)Fumarate (2) Malate (3) Aspartate (4) α-ketoglutarate (5) alanine",
+  "options": [
+   "(1) only",
+   "(1), (2) and (5)",
+   "(1) and (3)",
+   "(1), (3) and (5)"
+  ],
+  "answer": 2,
+  "explain": "**Fumarate** 出去、**aspartate** 進來，兩個循環扣在一起。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪些分子直接連接 TCA 與尿素循環？（1 fumarate 2 malate 3 aspartate 4 α-KG 5 alanine）",
+  "ozh": [
+   "只有 1",
+   "1、2、5",
+   "1 和 3",
+   "1、3、5"
+  ]
+ },
+ {
+  "id": "b2m4-25",
+  "source": "生化二考古 Ch20–21",
+  "num": 25,
+  "stem": "Which of the following description about tetrahydrofolate (THF) is correct?",
+  "options": [
+   "THF is involved in Serine, glycine, Cysteine, histidine metabolism.",
+   "5,10-methylene-THF participates in dTMP generation.",
+   "Folic acid could be converted to tetrahydrofolate. Defect in folic acid results in pernicious anemia formation.",
+   "5-methyl-THF is needed for histidine metabolism."
+  ],
+  "answer": 1,
+  "explain": "**5,10-methylene-THF** 把 dUMP 變 dTMP。葉酸不足是巨母紅血球性貧血，不叫惡性貧血。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "關於 THF，何者正確？",
+  "ozh": [
+   "參與 Ser、Gly、Cys、His 代謝",
+   "5,10-methylene-THF 參與 dTMP 生成",
+   "葉酸缺乏造成惡性貧血",
+   "組胺酸代謝需要 5-methyl-THF"
+  ]
+ },
+ {
+  "id": "b2m4-27",
+  "source": "生化二考古 Ch20–21",
+  "num": 27,
+  "stem": "Vitamin B12 involves in which of the following reaction(s)? (1) Homocysteine to Methionine (2) Glutamate to Orthinine (3) Methymalonyl-CoA to Succinyl-CoA (4) Alanine to pyruvate",
+  "options": [
+   "(1) only",
+   "(1) and (4)",
+   "(1) and (2)",
+   "(1) and (3)"
+  ],
+  "answer": 3,
+  "explain": "B12 的兩個反應：**Hcy → Met** 和 **methylmalonyl-CoA → succinyl-CoA**。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "B12 參與哪些反應？（1 Hcy→Met 2 Glu→Orn 3 methylmalonyl-CoA→succinyl-CoA 4 Ala→pyruvate）",
+  "ozh": [
+   "只有 1",
+   "1 和 4",
+   "1 和 2",
+   "1 和 3"
+  ],
+  "rep": [
+   "生化二考古 Ch20–21 第 48 題"
+  ]
+ },
+ {
+  "id": "b2m4-36",
+  "source": "生化二考古 Ch20–21",
+  "num": 36,
+  "stem": "Which of the following amino acid is not the essential amino acid?",
+  "options": [
+   "Leucine",
+   "Proline",
+   "Histidine",
+   "Methionine"
+  ],
+  "answer": 1,
+  "explain": "**Proline** 可以由 glutamate 做出來，是非必需。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪一個不是必需胺基酸？"
+ },
+ {
+  "id": "b2m4-41",
+  "source": "生化二考古 Ch20–21",
+  "num": 41,
+  "stem": "Glutamine releases two NH3 groups into urea cycle in liver through conversion of Glutamine to Glutamate and Glutamate to α-Ketoglutarate. Which of the following enzymes involve in these two mechanisms in liver cells?",
+  "options": [
+   "Glutamine synthetase and Glutamate dehydrogenase",
+   "Glutamate decarboxylase and Glutamate dehydrogenase",
+   "Glutaminase and Glutamate dehydrogenase",
+   "Glutamine synthetase and Glutaminase"
+  ],
+  "answer": 2,
+  "explain": "肝粒線體：**glutaminase** 拆第一個，**GDH** 拆第二個。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "肝臟由 glutamine 放出兩個 NH₃，靠哪兩個酵素？",
+  "ozh": [
+   "Glutamine synthetase 與 GDH",
+   "Glutamate decarboxylase 與 GDH",
+   "Glutaminase 與 GDH",
+   "Glutamine synthetase 與 glutaminase"
+  ]
+ },
+ {
+  "id": "b2m4-47",
+  "source": "生化二考古 Ch20–21",
+  "num": 47,
+  "stem": "N-acetylglutamate is an important allosteric activator for carbamoyl phosphate synthetase I. Which of the following compound does not directly participate in N-acetylglutamate formation?",
+  "options": [
+   "Alanine",
+   "Glutamate",
+   "Arginine",
+   "Acetyl-CoA"
+  ],
+  "answer": 0,
+  "explain": "N-acetylglutamate＝**acetyl-CoA ＋ glutamate**，由 arginine 活化。它代表「胺基酸很多，開工」。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪一個沒有直接參與 N-acetylglutamate 的生成？",
+  "ozh": [
+   "Alanine",
+   "Glutamate",
+   "Arginine",
+   "Acetyl-CoA"
+  ],
+  "rep": [
+   "生化二考古 Ch20–21 第 74 題"
+  ]
+ },
+ {
+  "id": "b2m4-59",
+  "source": "生化二考古 Ch20–21",
+  "num": 59,
+  "stem": "Which of the following enzyme releases the NH4+group from the conversion of Glutamineto Glutamate in liver cells?",
+  "options": [
+   "Glutamine synthetase",
+   "Glutamate dehydrogenase",
+   "Glutamine synthase",
+   "Glutaminase"
+  ],
+  "answer": 3,
+  "explain": "拆氨用 **glutaminase**。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "肝細胞中，哪個酵素把 glutamine 變成 glutamate 並放出 NH₄⁺？"
+ },
+ {
+  "id": "b2m4-61",
+  "source": "生化二考古 Ch20–21",
+  "num": 61,
+  "stem": "Which of the following compound participates in both polyamine synthesis and urea cycle?",
+  "options": [
+   "Tetrahydrobiopterin",
+   "Carbamoyl phosphate",
+   "G S-adenosylmethionine",
+   "Ornithine"
+  ],
+  "answer": 3,
+  "explain": "**Ornithine** 脫羧變 putrescine，就是多胺的起點。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪個化合物同時參與多胺合成與尿素循環？",
+  "ozh": [
+   "BH₄",
+   "Carbamoyl phosphate",
+   "SAM",
+   "Ornithine"
+  ]
+ },
+ {
+  "id": "b2m4-63",
+  "source": "生化二考古 Ch20–21",
+  "num": 63,
+  "stem": "Which of the following statement about urea cycle is “incorrect”?",
+  "options": [
+   "The urea cycle begins in mitochondria, and ends in cytosol of the liver cell.",
+   "HCO3-and NH4+ are used as substrates for carbamoyl phosphate synthetase II as initiated reactions of urea cycle.",
+   "One urea cycle needs three ATPs consumption for the process.",
+   "Fumarate is generated in the urea cycle, and links the citric acid cycle and urea cycle."
+  ],
+  "answer": 1,
+  "explain": "尿素循環用 **CPS I**（粒線體、用 NH₄⁺）。CPS II 在細胞質做嘧啶。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "關於尿素循環，何者錯誤？",
+  "ozh": [
+   "由粒線體開始，在細胞質結束",
+   "起始用 CPS II 催化 HCO₃⁻ 與 NH₄⁺",
+   "一輪消耗 3 個 ATP",
+   "產生 fumarate 連接 TCA"
+  ]
+ },
+ {
+  "id": "b2m4-72",
+  "source": "生化二考古 Ch20–21",
+  "num": 72,
+  "stem": "Comparing the cori-cycle with glucose-alanine cycle, which of the following phenomenon does not involved in both of these two cycles?",
+  "options": [
+   "Gluconeogenesis",
+   "Glycolysis",
+   "Transaminaiton",
+   "Pyruvate production"
+  ],
+  "answer": 2,
+  "explain": "兩個循環都有糖解和糖質新生，但**轉胺**只在 glucose–alanine cycle。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "Cori cycle 與 glucose–alanine cycle 比較，哪一項不是兩者共有？",
+  "ozh": [
+   "糖質新生",
+   "糖解",
+   "轉胺",
+   "產生 pyruvate"
+  ]
+ },
+ {
+  "id": "b2m4-82",
+  "source": "生化二考古 Ch20–21",
+  "num": 82,
+  "stem": "Which of the following amino acid is a direct derivative from 3-phosphoglycerate, and is also a precursor 25 for other non-essential amino acids synthase?",
+  "options": [
+   "Serine",
+   "Glycine",
+   "Cysteine",
+   "Alanine"
+  ],
+  "answer": 0,
+  "explain": "3-phosphoglycerate → **serine** → glycine 和 cysteine。",
+  "tags": [
+   "胺基酸分解與尿素循環"
+  ],
+  "zh": "哪個胺基酸直接來自 3-phosphoglycerate，又是其他非必需胺基酸的前驅物？"
+ },
+ {
+  "id": "d-bio-amin-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "AST 和 ALT 都需要的輔酶是？",
+  "options": [
+   "B12",
+   "B1",
+   "B6",
+   "biotin"
+  ],
+  "answer": 2,
+  "explain": "**PLP** 接住胺基再交出去。缺 B6 的酗酒者 ALT 會假性偏低。",
+  "tags": []
+ },
+ {
+  "id": "d-bio-amin-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "甲基陷阱是缺哪一個造成？",
+  "options": [
+   "葉酸",
+   "B12",
+   "維生素 C",
+   "B6"
+  ],
+  "answer": 1,
+  "explain": "沒有 B12，葉酸卡在 **N⁵-methyl-THF**，等於有葉酸不能用，所以補葉酸只修好貧血，神經繼續壞。",
+  "tags": []
+ }
 ]

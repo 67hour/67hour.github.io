@@ -1,515 +1,545 @@
 [
-{
-"id": "b2m4-1",
-"source": "生化二考古 Ch20–21",
-"num": 1,
-"stem": "Which of the following description about heme catabolism is correct?",
-"options": [
-"CO2 and Fe2+are released from heme catabolism.",
-"Jaundice will be found when spleen is not fully developed.",
-"Urobilinogen is one of the products from heme catabolism.",
-"Albumin is needed for Biliverdin delivery from spleen to liver."
-],
-"answer": 2,
-"explain": "Bilirubin 在腸道被細菌變成 **urobilinogen**。血基質分解放的是 **CO** 和 Fe。Albumin 載的是 bilirubin。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "關於 heme 分解，何者正確？",
-"ozh": [
-"放出 CO₂ 和 Fe²⁺",
-"脾臟發育不全會黃疸",
-"Urobilinogen 是產物之一",
-"Albumin 把 biliverdin 由脾送到肝"
-]
-},
-{
-"id": "b2m4-10",
-"source": "生化二考古 Ch20–21",
-"num": 10,
-"stem": "Which of the following hormone’s precursor is Tyrosine?",
-"options": [
-"Melatonin",
-"Serotonin",
-"Aldosterone",
-"Epinephrine"
-],
-"answer": 3,
-"explain": "**Tyr** → DOPA → dopamine → NE → **epinephrine**。Melatonin 和 serotonin 來自 Trp。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個激素的前驅物是酪胺酸？",
-"ozh": [
-"褪黑激素",
-"血清素",
-"醛固酮",
-"腎上腺素"
-]
-},
-{
-"id": "b2m4-11",
-"source": "生化二考古 Ch20–21",
-"num": 11,
-"stem": "The defect in which of following enzyme can lead to Phenylketonuria formation?",
-"options": [
-"Dihydrobiopterin reductase",
-"Phenylalanine dehydrogenase",
-"Aminotransferase",
-"Fumarylacetoacetase"
-],
-"answer": 0,
-"explain": "PKU：缺 phenylalanine **hydroxylase**，或缺 BH₄（**dihydrobiopterin reductase** 壞掉）。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個酵素缺陷會導致苯酮尿症？",
-"ozh": [
-"Dihydrobiopterin reductase",
-"Phenylalanine dehydrogenase",
-"轉胺酶",
-"Fumarylacetoacetase"
-],
-"rep": [
-"生化二考古 Ch20–21 第 68 題"
-]
-},
-{
-"id": "b2m4-13",
-"source": "生化二考古 Ch20–21",
-"num": 13,
-"stem": "The defect in which of the following amino acid degradation does not lead to maple syrup urine disease formation?",
-"options": [
-"Isoleucine",
-"Tyrosine",
-"Leucine",
-"Valine"
-],
-"answer": 1,
-"explain": "楓糖尿病是**支鏈**胺基酸（Leu、Ile、Val）。Tyr 不是。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個胺基酸的分解缺陷不會造成楓糖尿病？",
-"ozh": [
-"Isoleucine",
-"Tyrosine",
-"Leucine",
-"Valine"
-],
-"rep": [
-"生化二考古 Ch20–21 第 35 題"
-]
-},
-{
-"id": "b2m4-14",
-"source": "生化二考古 Ch20–21",
-"num": 14,
-"stem": "In the human genetic disease maple syrup urine disease, the metabolic defect involves:",
-"options": [
-"Oxidative decarboxylation.",
-"Synthesis of branched chain amino acids.",
-"Transamination of an amino acid.",
-"Uptake of branched chain amino acids into liver."
-],
-"answer": 0,
-"explain": "缺的是 branched-chain **α-keto acid dehydrogenase**，做氧化脫羧，和 PDC 一樣要五個輔因子。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "楓糖尿病缺陷在哪一種反應？",
-"ozh": [
-"氧化脫羧",
-"支鏈胺基酸合成",
-"轉胺",
-"支鏈胺基酸進入肝"
-]
-},
-{
-"id": "b2m4-26",
-"source": "生化二考古 Ch20–21",
-"num": 26,
-"stem": "Tetrahydrobiopterin is not the cofactor for which of the following enzyme?",
-"options": [
-"Tyrosine hydroxylase",
-"Nitric oxide synthase",
-"Phenylalanine hydroxylase",
-"Pyruvate carboxylase"
-],
-"answer": 3,
-"explain": "BH₄ 用在**羥化** Phe、Tyr、Trp，還有 NO 合成。Pyruvate carboxylase 用 biotin。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個酵素不需要 tetrahydrobiopterin（BH₄）？",
-"ozh": [
-"Tyrosine hydroxylase",
-"NO synthase",
-"Phenylalanine hydroxylase",
-"Pyruvate carboxylase"
-],
-"rep": [
-"生化二考古 Ch20–21 第 45 題"
-]
-},
-{
-"id": "b2m4-29",
-"source": "生化二考古 Ch20–21",
-"num": 29,
-"stem": "Which of the following vitamin defect results in pellagra formation?",
-"options": [
-"vitamin B3",
-"vitamin B6",
-"vitamin B9",
-"vitamin B12"
-],
-"answer": 0,
-"explain": "**B3** 缺乏：皮膚炎、腹瀉、失智。Trp 可以做一點 B3。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個維生素缺乏會造成癩皮病？"
-},
-{
-"id": "b2m4-30",
-"source": "生化二考古 Ch20–21",
-"num": 30,
-"stem": "Which of the following pair of \"disease vs. enzyme defect\" is incorrect?",
-"options": [
-"Homocystinuria vs. Cystathionine b-synthase",
-"Phenylketonuria vs. Dihydrobiopterin reductase",
-"Albinism vs. Tyrosine hydroxylase",
-"Alkaptonuria vs. Homogentisate oxidase"
-],
-"answer": 2,
-"explain": "白化症缺的是 **tyrosinase**，不是 tyrosine hydroxylase。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪一組「疾病與缺陷酵素」錯誤？",
-"ozh": [
-"高胱胺酸尿症–cystathionine β-synthase",
-"苯酮尿症–dihydrobiopterin reductase",
-"白化症–tyrosine hydroxylase",
-"黑尿症–homogentisate oxidase"
-]
-},
-{
-"id": "b2m4-31",
-"source": "生化二考古 Ch20–21",
-"num": 31,
-"stem": "Which of the following pair of \"derivative vs. amino acid\" is incorrect?",
-"options": [
-"Dopamine vs. Tyrosine",
-"Creatine vs. Glycine",
-"Taurine vs. Cysteine",
-"γ-Aminobutyric acid (GABA) vs. Glutamine"
-],
-"answer": 3,
-"explain": "GABA 來自 **glutamate** 脫羧，不是 glutamine。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪一組「衍生物與胺基酸」錯誤？",
-"ozh": [
-"Dopamine–Tyr",
-"Creatine–Gly",
-"Taurine–Cys",
-"GABA–Gln"
-]
-},
-{
-"id": "b2m4-39",
-"source": "生化二考古 Ch20–21",
-"num": 39,
-"stem": "Which of the following compound does not have the porphyrin structure?",
-"options": [
-"Cobalamins",
-"Phycocyanin",
-"Chlorophylls",
-"Heme"
-],
-"answer": 1,
-"explain": "**Phycocyanin** 是直線的四吡咯，沒有環。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪一個沒有 porphyrin（環狀）結構？"
-},
-{
-"id": "b2m4-46",
-"source": "生化二考古 Ch20–21",
-"num": 46,
-"stem": "Which of the following statement about Tyrosine metabolism is “incorrect”?",
-"options": [
-"Tyrosinase involves in the conversion of Tyrosine to Dopa",
-"Homogentisic acid dioxygenase involves in the conversion of Tyrosine to Fumarate and Acetoacetate",
-"Tryptophan hydroxylase involves in the conversion of Tyrosine to Serotonin",
-"Tyrosine hydroxylase involves in the conversion of Tyrosine to Dopa"
-],
-"answer": 2,
-"explain": "Serotonin 來自 **tryptophan**，不是 tyrosine。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "關於酪胺酸代謝，何者錯誤？",
-"ozh": [
-"Tyrosinase 把 Tyr 變 DOPA",
-"Homogentisate dioxygenase 參與 Tyr 變 fumarate 與 acetoacetate",
-"Tryptophan hydroxylase 把 Tyr 變 serotonin",
-"Tyrosine hydroxylase 把 Tyr 變 DOPA"
-]
-},
-{
-"id": "b2m4-49",
-"source": "生化二考古 Ch20–21",
-"num": 49,
-"stem": "Defect in which of the following amino acid metabolism, belonging to essential and ketogenic amino acid, may result in maple syrup urine disease and Methylmalonic academia formation?",
-"options": [
-"Methionine",
-"Threonine",
-"Leucine",
-"Isoleucine"
-],
-"answer": 3,
-"explain": "**Ile**（和 Val）是支鏈，又會經過 methylmalonyl-CoA，所以兩種病都有關。Ile 也生酮，Val 不生酮。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個必需且生酮的胺基酸，代謝缺陷可能和楓糖尿病與甲基丙二酸血症都有關？",
-"ozh": [
-"Met",
-"Thr",
-"Leu",
-"Ile"
-]
-},
-{
-"id": "b2m4-51",
-"source": "生化二考古 Ch20–21",
-"num": 51,
-"stem": "Which of the following pair for “disease vs. defective enzyme” is “incorrect”?",
-"options": [
-"Albinism vs. Tyrosinase",
-"Maple syrup urine disease vs. Branched-chain aminotransferase",
-"Alkaptonuria vs. Homogentistic acid dioxygenase",
-"Homocystinuria vs. Cystathionine β-synthase"
-],
-"answer": 1,
-"explain": "楓糖尿病缺的是 α-**keto acid dehydrogenase**，不是轉胺酶。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪一組「疾病與缺陷酵素」錯誤？",
-"ozh": [
-"白化症–tyrosinase",
-"楓糖尿病–branched-chain aminotransferase",
-"黑尿症–homogentisate dioxygenase",
-"高胱胺酸尿症–cystathionine β-synthase"
-]
-},
-{
-"id": "b2m4-58",
-"source": "生化二考古 Ch20–21",
-"num": 58,
-"stem": "Pyridoxal 5-phosphate does not participate in which of the following reaction?",
-"options": [
-"Conversion of Norepinephrine to Epinephrine",
-"Conversion of α-ketoglutarate to Glutamate",
-"Conversion of Homocysteine to cysteine",
-"Conversion of Succinyl-CoA + Glycine → δ-Aminolevulinate"
-],
-"answer": 0,
-"explain": "NE → Epi 是**甲基化**，用 SAM。其他三個用 PLP。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個反應不需要 PLP？",
-"ozh": [
-"Norepinephrine → epinephrine",
-"α-KG → glutamate",
-"Homocysteine → cysteine",
-"Succinyl-CoA＋Gly → ALA"
-]
-},
-{
-"id": "b2m4-66",
-"source": "生化二考古 Ch20–21",
-"num": 66,
-"stem": "Which of the following compound is not derived from tryptophan metabolism?",
-"options": [
-"Niacin",
-"Melanin",
-"Indoleacetate",
-"Serotonin"
-],
-"answer": 1,
-"explain": "**Melanin** 來自 tyrosine。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪一個不是色胺酸的產物？",
-"ozh": [
-"菸鹼酸",
-"黑色素",
-"吲哚乙酸",
-"血清素"
-]
-},
-{
-"id": "b2m4-69",
-"source": "生化二考古 Ch20–21",
-"num": 69,
-"stem": "Defect in which of the following amino acid metabolism is highly related to methylmalonic academia and maple syrup urine disease formation?",
-"options": [
-"Methionine",
-"Valine",
-"Leucine",
-"Lysine"
-],
-"answer": 1,
-"explain": "**Val** 是支鏈，分解會經過 methylmalonyl-CoA。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪個胺基酸的代謝缺陷與甲基丙二酸血症和楓糖尿病都有關？",
-"ozh": [
-"Met",
-"Val",
-"Leu",
-"Lys"
-]
-},
-{
-"id": "b2m4-70",
-"source": "生化二考古 Ch20–21",
-"num": 70,
-"stem": "Which of the following gas molecule is generated from catabolism of heme?",
-"options": [
-"CO",
-"CO2",
-"N2",
-"O2"
-],
-"answer": 0,
-"explain": "Heme oxygenase 放出 **CO**，是體內唯一會產生 CO 的反應。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "Heme 分解產生哪種氣體？"
-},
-{
-"id": "b2m4-80",
-"source": "生化二考古 Ch20–21",
-"num": 80,
-"stem": "In patients with phenylketonuria, which of the following reaction results in the phenylpyruvate formation from phenylalanine?",
-"options": [
-"Decarboxylation",
-"Transsulfuration",
-"Transamination",
-"Racemization"
-],
-"answer": 2,
-"explain": "Phe 累積太多，被**轉胺**成 phenylpyruvate，尿有老鼠味。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "苯酮尿症病人，phenylalanine 經什麼反應變成 phenylpyruvate？",
-"ozh": [
-"脫羧",
-"轉硫",
-"轉胺",
-"消旋"
-]
-},
-{
-"id": "b2m4-81",
-"source": "生化二考古 Ch20–21",
-"num": 81,
-"stem": "Pyridoxal 5-phosphate is an important cofactor for transamination. It also participate in which of the following reaction to generate catecholamines?",
-"options": [
-"Tyrosine to Dopa",
-"Dopamine to Norepinephrine",
-"Norepinephrine to Epinephrine",
-"Dopa to Dopamine"
-],
-"answer": 3,
-"explain": "DOPA → dopamine 是**脫羧**，用 PLP。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "兒茶酚胺合成中，哪一步需要 PLP？",
-"ozh": [
-"Tyr → DOPA",
-"Dopamine → norepinephrine",
-"Norepinephrine → epinephrine",
-"DOPA → dopamine"
-]
-},
-{
-"id": "b2m4-83",
-"source": "生化二考古 Ch20–21",
-"num": 83,
-"stem": "Which of the following statement is the physiological function of nitric oxide?",
-"options": [
-"Increase intracellular GTP levels",
-"Decrease intracellular GTP levels",
-"Enhance phosphodiesterase activity",
-"Enhance guannlyl cyclase activity"
-],
-"answer": 3,
-"explain": "NO 活化 **guanylyl cyclase** → cGMP → 平滑肌放鬆。Nitroglycerin 就靠它。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "一氧化氮的生理作用是什麼？",
-"ozh": [
-"增加 GTP",
-"減少 GTP",
-"增強 phosphodiesterase",
-"增強 guanylyl cyclase"
-]
-},
-{
-"id": "b2m4-85",
-"source": "生化二考古 Ch20–21",
-"num": 85,
-"stem": "Which of the following compound does not directly participate in porphyrin generation?",
-"options": [
-"Glutamate",
-"Arginine",
-"Glycine",
-"Succinyl-CoA"
-],
-"answer": 1,
-"explain": "Heme 的原料是 **glycine ＋ succinyl-CoA**（植物由 glutamate）。Arginine 沒有份。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "哪一個不直接參與 porphyrin 合成？"
-},
-{
-"id": "b2m4-87",
-"source": "生化二考古 Ch20–21",
-"num": 87,
-"stem": "Serum albumin can delivery which of the following compound to liver for further heme catabolism?",
-"options": [
-"Bilirubin",
-"Biliverdin",
-"Bilirubin diglucuronide",
-"Urobilinogen"
-],
-"answer": 0,
-"explain": "Albumin 載**未結合的 bilirubin** 到肝。",
-"tags": [
-"胺基酸衍生物、Heme 與代謝疾病"
-],
-"zh": "血清白蛋白把哪個化合物送到肝做進一步代謝？",
-"ozh": [
-"膽紅素",
-"膽綠素",
-"膽紅素雙葡萄糖醛酸",
-"尿膽素原"
-]
-}
+ {
+  "id": "b2m4-1",
+  "source": "生化二考古 Ch20–21",
+  "num": 1,
+  "stem": "Which of the following description about heme catabolism is correct?",
+  "options": [
+   "CO2 and Fe2+are released from heme catabolism.",
+   "Jaundice will be found when spleen is not fully developed.",
+   "Urobilinogen is one of the products from heme catabolism.",
+   "Albumin is needed for Biliverdin delivery from spleen to liver."
+  ],
+  "answer": 2,
+  "explain": "Bilirubin 在腸道被細菌變成 **urobilinogen**。血基質分解放的是 **CO** 和 Fe。Albumin 載的是 bilirubin。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "關於 heme 分解，何者正確？",
+  "ozh": [
+   "放出 CO₂ 和 Fe²⁺",
+   "脾臟發育不全會黃疸",
+   "Urobilinogen 是產物之一",
+   "Albumin 把 biliverdin 由脾送到肝"
+  ]
+ },
+ {
+  "id": "b2m4-10",
+  "source": "生化二考古 Ch20–21",
+  "num": 10,
+  "stem": "Which of the following hormone’s precursor is Tyrosine?",
+  "options": [
+   "Melatonin",
+   "Serotonin",
+   "Aldosterone",
+   "Epinephrine"
+  ],
+  "answer": 3,
+  "explain": "**Tyr** → DOPA → dopamine → NE → **epinephrine**。Melatonin 和 serotonin 來自 Trp。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個激素的前驅物是酪胺酸？",
+  "ozh": [
+   "褪黑激素",
+   "血清素",
+   "醛固酮",
+   "腎上腺素"
+  ]
+ },
+ {
+  "id": "b2m4-11",
+  "source": "生化二考古 Ch20–21",
+  "num": 11,
+  "stem": "The defect in which of following enzyme can lead to Phenylketonuria formation?",
+  "options": [
+   "Dihydrobiopterin reductase",
+   "Phenylalanine dehydrogenase",
+   "Aminotransferase",
+   "Fumarylacetoacetase"
+  ],
+  "answer": 0,
+  "explain": "PKU：缺 phenylalanine **hydroxylase**，或缺 BH₄（**dihydrobiopterin reductase** 壞掉）。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個酵素缺陷會導致苯酮尿症？",
+  "ozh": [
+   "Dihydrobiopterin reductase",
+   "Phenylalanine dehydrogenase",
+   "轉胺酶",
+   "Fumarylacetoacetase"
+  ],
+  "rep": [
+   "生化二考古 Ch20–21 第 68 題"
+  ]
+ },
+ {
+  "id": "b2m4-13",
+  "source": "生化二考古 Ch20–21",
+  "num": 13,
+  "stem": "The defect in which of the following amino acid degradation does not lead to maple syrup urine disease formation?",
+  "options": [
+   "Isoleucine",
+   "Tyrosine",
+   "Leucine",
+   "Valine"
+  ],
+  "answer": 1,
+  "explain": "楓糖尿病是**支鏈**胺基酸（Leu、Ile、Val）。Tyr 不是。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個胺基酸的分解缺陷不會造成楓糖尿病？",
+  "ozh": [
+   "Isoleucine",
+   "Tyrosine",
+   "Leucine",
+   "Valine"
+  ],
+  "rep": [
+   "生化二考古 Ch20–21 第 35 題"
+  ]
+ },
+ {
+  "id": "b2m4-14",
+  "source": "生化二考古 Ch20–21",
+  "num": 14,
+  "stem": "In the human genetic disease maple syrup urine disease, the metabolic defect involves:",
+  "options": [
+   "Oxidative decarboxylation.",
+   "Synthesis of branched chain amino acids.",
+   "Transamination of an amino acid.",
+   "Uptake of branched chain amino acids into liver."
+  ],
+  "answer": 0,
+  "explain": "缺的是 branched-chain **α-keto acid dehydrogenase**，做氧化脫羧，和 PDC 一樣要五個輔因子。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "楓糖尿病缺陷在哪一種反應？",
+  "ozh": [
+   "氧化脫羧",
+   "支鏈胺基酸合成",
+   "轉胺",
+   "支鏈胺基酸進入肝"
+  ]
+ },
+ {
+  "id": "b2m4-26",
+  "source": "生化二考古 Ch20–21",
+  "num": 26,
+  "stem": "Tetrahydrobiopterin is not the cofactor for which of the following enzyme?",
+  "options": [
+   "Tyrosine hydroxylase",
+   "Nitric oxide synthase",
+   "Phenylalanine hydroxylase",
+   "Pyruvate carboxylase"
+  ],
+  "answer": 3,
+  "explain": "BH₄ 用在**羥化** Phe、Tyr、Trp，還有 NO 合成。Pyruvate carboxylase 用 biotin。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個酵素不需要 tetrahydrobiopterin（BH₄）？",
+  "ozh": [
+   "Tyrosine hydroxylase",
+   "NO synthase",
+   "Phenylalanine hydroxylase",
+   "Pyruvate carboxylase"
+  ],
+  "rep": [
+   "生化二考古 Ch20–21 第 45 題"
+  ]
+ },
+ {
+  "id": "b2m4-29",
+  "source": "生化二考古 Ch20–21",
+  "num": 29,
+  "stem": "Which of the following vitamin defect results in pellagra formation?",
+  "options": [
+   "vitamin B3",
+   "vitamin B6",
+   "vitamin B9",
+   "vitamin B12"
+  ],
+  "answer": 0,
+  "explain": "**B3** 缺乏：皮膚炎、腹瀉、失智。Trp 可以做一點 B3。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個維生素缺乏會造成癩皮病？"
+ },
+ {
+  "id": "b2m4-30",
+  "source": "生化二考古 Ch20–21",
+  "num": 30,
+  "stem": "Which of the following pair of \"disease vs. enzyme defect\" is incorrect?",
+  "options": [
+   "Homocystinuria vs. Cystathionine b-synthase",
+   "Phenylketonuria vs. Dihydrobiopterin reductase",
+   "Albinism vs. Tyrosine hydroxylase",
+   "Alkaptonuria vs. Homogentisate oxidase"
+  ],
+  "answer": 2,
+  "explain": "白化症缺的是 **tyrosinase**，不是 tyrosine hydroxylase。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪一組「疾病與缺陷酵素」錯誤？",
+  "ozh": [
+   "高胱胺酸尿症–cystathionine β-synthase",
+   "苯酮尿症–dihydrobiopterin reductase",
+   "白化症–tyrosine hydroxylase",
+   "黑尿症–homogentisate oxidase"
+  ]
+ },
+ {
+  "id": "b2m4-31",
+  "source": "生化二考古 Ch20–21",
+  "num": 31,
+  "stem": "Which of the following pair of \"derivative vs. amino acid\" is incorrect?",
+  "options": [
+   "Dopamine vs. Tyrosine",
+   "Creatine vs. Glycine",
+   "Taurine vs. Cysteine",
+   "γ-Aminobutyric acid (GABA) vs. Glutamine"
+  ],
+  "answer": 3,
+  "explain": "GABA 來自 **glutamate** 脫羧，不是 glutamine。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪一組「衍生物與胺基酸」錯誤？",
+  "ozh": [
+   "Dopamine–Tyr",
+   "Creatine–Gly",
+   "Taurine–Cys",
+   "GABA–Gln"
+  ]
+ },
+ {
+  "id": "b2m4-39",
+  "source": "生化二考古 Ch20–21",
+  "num": 39,
+  "stem": "Which of the following compound does not have the porphyrin structure?",
+  "options": [
+   "Cobalamins",
+   "Phycocyanin",
+   "Chlorophylls",
+   "Heme"
+  ],
+  "answer": 1,
+  "explain": "**Phycocyanin** 是直線的四吡咯，沒有環。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪一個沒有 porphyrin（環狀）結構？"
+ },
+ {
+  "id": "b2m4-46",
+  "source": "生化二考古 Ch20–21",
+  "num": 46,
+  "stem": "Which of the following statement about Tyrosine metabolism is “incorrect”?",
+  "options": [
+   "Tyrosinase involves in the conversion of Tyrosine to Dopa",
+   "Homogentisic acid dioxygenase involves in the conversion of Tyrosine to Fumarate and Acetoacetate",
+   "Tryptophan hydroxylase involves in the conversion of Tyrosine to Serotonin",
+   "Tyrosine hydroxylase involves in the conversion of Tyrosine to Dopa"
+  ],
+  "answer": 2,
+  "explain": "Serotonin 來自 **tryptophan**，不是 tyrosine。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "關於酪胺酸代謝，何者錯誤？",
+  "ozh": [
+   "Tyrosinase 把 Tyr 變 DOPA",
+   "Homogentisate dioxygenase 參與 Tyr 變 fumarate 與 acetoacetate",
+   "Tryptophan hydroxylase 把 Tyr 變 serotonin",
+   "Tyrosine hydroxylase 把 Tyr 變 DOPA"
+  ]
+ },
+ {
+  "id": "b2m4-49",
+  "source": "生化二考古 Ch20–21",
+  "num": 49,
+  "stem": "Defect in which of the following amino acid metabolism, belonging to essential and ketogenic amino acid, may result in maple syrup urine disease and Methylmalonic academia formation?",
+  "options": [
+   "Methionine",
+   "Threonine",
+   "Leucine",
+   "Isoleucine"
+  ],
+  "answer": 3,
+  "explain": "**Ile**（和 Val）是支鏈，又會經過 methylmalonyl-CoA，所以兩種病都有關。Ile 也生酮，Val 不生酮。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個必需且生酮的胺基酸，代謝缺陷可能和楓糖尿病與甲基丙二酸血症都有關？",
+  "ozh": [
+   "Met",
+   "Thr",
+   "Leu",
+   "Ile"
+  ]
+ },
+ {
+  "id": "b2m4-51",
+  "source": "生化二考古 Ch20–21",
+  "num": 51,
+  "stem": "Which of the following pair for “disease vs. defective enzyme” is “incorrect”?",
+  "options": [
+   "Albinism vs. Tyrosinase",
+   "Maple syrup urine disease vs. Branched-chain aminotransferase",
+   "Alkaptonuria vs. Homogentistic acid dioxygenase",
+   "Homocystinuria vs. Cystathionine β-synthase"
+  ],
+  "answer": 1,
+  "explain": "楓糖尿病缺的是 α-**keto acid dehydrogenase**，不是轉胺酶。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪一組「疾病與缺陷酵素」錯誤？",
+  "ozh": [
+   "白化症–tyrosinase",
+   "楓糖尿病–branched-chain aminotransferase",
+   "黑尿症–homogentisate dioxygenase",
+   "高胱胺酸尿症–cystathionine β-synthase"
+  ]
+ },
+ {
+  "id": "b2m4-58",
+  "source": "生化二考古 Ch20–21",
+  "num": 58,
+  "stem": "Pyridoxal 5-phosphate does not participate in which of the following reaction?",
+  "options": [
+   "Conversion of Norepinephrine to Epinephrine",
+   "Conversion of α-ketoglutarate to Glutamate",
+   "Conversion of Homocysteine to cysteine",
+   "Conversion of Succinyl-CoA + Glycine → δ-Aminolevulinate"
+  ],
+  "answer": 0,
+  "explain": "NE → Epi 是**甲基化**，用 SAM。其他三個用 PLP。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個反應不需要 PLP？",
+  "ozh": [
+   "Norepinephrine → epinephrine",
+   "α-KG → glutamate",
+   "Homocysteine → cysteine",
+   "Succinyl-CoA＋Gly → ALA"
+  ]
+ },
+ {
+  "id": "b2m4-66",
+  "source": "生化二考古 Ch20–21",
+  "num": 66,
+  "stem": "Which of the following compound is not derived from tryptophan metabolism?",
+  "options": [
+   "Niacin",
+   "Melanin",
+   "Indoleacetate",
+   "Serotonin"
+  ],
+  "answer": 1,
+  "explain": "**Melanin** 來自 tyrosine。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪一個不是色胺酸的產物？",
+  "ozh": [
+   "菸鹼酸",
+   "黑色素",
+   "吲哚乙酸",
+   "血清素"
+  ]
+ },
+ {
+  "id": "b2m4-69",
+  "source": "生化二考古 Ch20–21",
+  "num": 69,
+  "stem": "Defect in which of the following amino acid metabolism is highly related to methylmalonic academia and maple syrup urine disease formation?",
+  "options": [
+   "Methionine",
+   "Valine",
+   "Leucine",
+   "Lysine"
+  ],
+  "answer": 1,
+  "explain": "**Val** 是支鏈，分解會經過 methylmalonyl-CoA。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪個胺基酸的代謝缺陷與甲基丙二酸血症和楓糖尿病都有關？",
+  "ozh": [
+   "Met",
+   "Val",
+   "Leu",
+   "Lys"
+  ]
+ },
+ {
+  "id": "b2m4-70",
+  "source": "生化二考古 Ch20–21",
+  "num": 70,
+  "stem": "Which of the following gas molecule is generated from catabolism of heme?",
+  "options": [
+   "CO",
+   "CO2",
+   "N2",
+   "O2"
+  ],
+  "answer": 0,
+  "explain": "Heme oxygenase 放出 **CO**，是體內唯一會產生 CO 的反應。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "Heme 分解產生哪種氣體？"
+ },
+ {
+  "id": "b2m4-80",
+  "source": "生化二考古 Ch20–21",
+  "num": 80,
+  "stem": "In patients with phenylketonuria, which of the following reaction results in the phenylpyruvate formation from phenylalanine?",
+  "options": [
+   "Decarboxylation",
+   "Transsulfuration",
+   "Transamination",
+   "Racemization"
+  ],
+  "answer": 2,
+  "explain": "Phe 累積太多，被**轉胺**成 phenylpyruvate，尿有老鼠味。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "苯酮尿症病人，phenylalanine 經什麼反應變成 phenylpyruvate？",
+  "ozh": [
+   "脫羧",
+   "轉硫",
+   "轉胺",
+   "消旋"
+  ]
+ },
+ {
+  "id": "b2m4-81",
+  "source": "生化二考古 Ch20–21",
+  "num": 81,
+  "stem": "Pyridoxal 5-phosphate is an important cofactor for transamination. It also participate in which of the following reaction to generate catecholamines?",
+  "options": [
+   "Tyrosine to Dopa",
+   "Dopamine to Norepinephrine",
+   "Norepinephrine to Epinephrine",
+   "Dopa to Dopamine"
+  ],
+  "answer": 3,
+  "explain": "DOPA → dopamine 是**脫羧**，用 PLP。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "兒茶酚胺合成中，哪一步需要 PLP？",
+  "ozh": [
+   "Tyr → DOPA",
+   "Dopamine → norepinephrine",
+   "Norepinephrine → epinephrine",
+   "DOPA → dopamine"
+  ]
+ },
+ {
+  "id": "b2m4-83",
+  "source": "生化二考古 Ch20–21",
+  "num": 83,
+  "stem": "Which of the following statement is the physiological function of nitric oxide?",
+  "options": [
+   "Increase intracellular GTP levels",
+   "Decrease intracellular GTP levels",
+   "Enhance phosphodiesterase activity",
+   "Enhance guannlyl cyclase activity"
+  ],
+  "answer": 3,
+  "explain": "NO 活化 **guanylyl cyclase** → cGMP → 平滑肌放鬆。Nitroglycerin 就靠它。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "一氧化氮的生理作用是什麼？",
+  "ozh": [
+   "增加 GTP",
+   "減少 GTP",
+   "增強 phosphodiesterase",
+   "增強 guanylyl cyclase"
+  ]
+ },
+ {
+  "id": "b2m4-85",
+  "source": "生化二考古 Ch20–21",
+  "num": 85,
+  "stem": "Which of the following compound does not directly participate in porphyrin generation?",
+  "options": [
+   "Glutamate",
+   "Arginine",
+   "Glycine",
+   "Succinyl-CoA"
+  ],
+  "answer": 1,
+  "explain": "Heme 的原料是 **glycine ＋ succinyl-CoA**（植物由 glutamate）。Arginine 沒有份。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "哪一個不直接參與 porphyrin 合成？"
+ },
+ {
+  "id": "b2m4-87",
+  "source": "生化二考古 Ch20–21",
+  "num": 87,
+  "stem": "Serum albumin can delivery which of the following compound to liver for further heme catabolism?",
+  "options": [
+   "Bilirubin",
+   "Biliverdin",
+   "Bilirubin diglucuronide",
+   "Urobilinogen"
+  ],
+  "answer": 0,
+  "explain": "Albumin 載**未結合的 bilirubin** 到肝。",
+  "tags": [
+   "胺基酸衍生物、Heme 與代謝疾病"
+  ],
+  "zh": "血清白蛋白把哪個化合物送到肝做進一步代謝？",
+  "ozh": [
+   "膽紅素",
+   "膽綠素",
+   "膽紅素雙葡萄糖醛酸",
+   "尿膽素原"
+  ]
+ },
+ {
+  "id": "d-bio-deri-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "新生兒黃疸照藍光，為什麼會好？",
+  "options": [
+   "把膽紅素變成能溶於水的異構物",
+   "活化結合酵素",
+   "殺菌",
+   "增加血紅素"
+  ],
+  "answer": 0,
+  "explain": "新生兒 **UGT 還沒成熟**。照光後不用接葡萄糖醛酸就能從膽汁和尿排掉。",
+  "tags": []
+ },
+ {
+  "id": "d-bio-deri-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "膽道塞住的病人，大便和尿的顏色是？",
+  "options": [
+   "深、淺",
+   "都淺",
+   "都深",
+   "灰白、茶色"
+  ],
+  "answer": 3,
+  "explain": "膽紅素**到不了腸**，大便沒顏色；直接型溶於水，從尿出來。溶血則是尿中沒有膽紅素。",
+  "tags": []
+ }
 ]

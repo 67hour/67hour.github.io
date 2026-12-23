@@ -1,918 +1,948 @@
 [
-{
-"id": "p11-12",
-"source": "考古（線蟲）",
-"num": 12,
-"stem": "下列關於鉤蟲的敘述，何者為非？",
-"options": [
-"慢性鉤蟲感染會造成貧血",
-"美洲鉤蟲的口腔具有一對齒板",
-"鉤蟲感染的第一線用藥是 Praziquantel",
-"巴西鉤蟲感染會造成皮下幼蟲移行症"
-],
-"answer": 2,
-"explain": "鉤蟲用 **albendazole 或 mebendazole**。Praziquantel 是治吸蟲和絛蟲的。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-14",
-"source": "考古（線蟲）",
-"num": 14,
-"stem": "Ascaris lumbricoides 的 final host 是：",
-"options": [
-"Human",
-"Dog",
-"Pig",
-"Cat"
-],
-"answer": 0,
-"explain": "人蛔蟲的終宿主就是**人**，不需要中間宿主。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-18",
-"source": "考古（線蟲）",
-"num": 18,
-"stem": "Ancylostoma canium 的感染型是：",
-"options": [
-"R-form larva",
-"F-form larva",
-"Embryonated eggs",
-"2nd larva"
-],
-"answer": 1,
-"explain": "鉤蟲的感染型是**絲狀幼蟲**（F-form），從皮膚鑽入。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-19",
-"source": "考古（線蟲）",
-"num": 19,
-"stem": "Arrested development 常於何種寄生蟲生活史中被發現？",
-"options": [
-"Trichuris trichiura",
-"Toxocara canis",
-"Ancylostoma caninum",
-"Angiostrongylus cantonensis"
-],
-"answer": 2,
-"explain": "鉤蟲幼蟲可以在組織裡**暫停發育**（arrested development），等環境合適再繼續長。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-20",
-"source": "考古（線蟲）",
-"num": 20,
-"stem": "下列何者寄生蟲成蟲於人體的最終寄生位置在小腸？",
-"options": [
-"Toxocara canis",
-"Enterobius vermicularis",
-"Angiostrongylus cantonensis",
-"Necator americanus"
-],
-"answer": 3,
-"explain": "鉤蟲成蟲住**小腸**。蟯蟲在盲腸；犬蛔蟲和廣東住血線蟲在人體長不成腸道成蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-21",
-"source": "考古（線蟲）",
-"num": 21,
-"stem": "下列何者寄生於人體的成蟲可以人體血液作為營養來源？",
-"options": [
-"Toxocara canis",
-"Enterobius vermicularis",
-"Angiostrongylus cantonensis",
-"Necator americanus"
-],
-"answer": 3,
-"explain": "鉤蟲咬住小腸黏膜**吸血**，所以造成缺鐵性貧血。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-23",
-"source": "考古（線蟲）",
-"num": 23,
-"stem": "關於 A. duodenale 的敘述何者正確：",
-"options": [
-"感染期是 Embryonated eggs",
-"可經由乳汁傳染給嬰兒",
-"主要因 Rhabditiform larva 穿刺皮膚而受到感染",
-"其蟲卵平均直徑較 N. americanus 大數倍，易區別判斷",
-"成蟲主要寄生於人體之盲腸"
-],
-"answer": 1,
-"explain": "十二指腸鉤蟲的幼蟲可經**乳汁**傳給嬰兒。感染型是絲狀幼蟲；兩種鉤蟲的卵在顯微鏡下分不出來。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-24",
-"source": "考古（線蟲）",
-"num": 24,
-"stem": "關於 A. caninum 的敘述何者正確：",
-"options": [
-"感染期是 Rhabditiform larva",
-"寄生於人類小腸並可性器官發育成熟至交配產卵",
-"成蟲寄生可引致小腸嗜伊紅性腸炎",
-"其蟲卵平均直徑較 A. duodenale 大數倍，易區別判斷",
-"最終宿主是人類"
-],
-"answer": 2,
-"explain": "犬鉤蟲偶爾在人的小腸長到半熟，引起**嗜酸性腸炎**。終宿主是狗，不會在人體產卵。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-25",
-"source": "考古（線蟲）",
-"num": 25,
-"stem": "感染鉤蟲易引起許多不適症狀，但以下何者不是：",
-"options": [
-"Iron deficiency anemia",
-"Pica",
-"Ground itch",
-"Respiratory symptoms",
-"eosinophilic meningitis"
-],
-"answer": 4,
-"explain": "鉤蟲的線索：皮膚癢（ground itch）、咳嗽、缺鐵貧血、異食癖。**嗜酸性腦膜炎**是廣東住血線蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-26",
-"source": "考古（線蟲）",
-"num": 26,
-"stem": "關於 Strongyloides stercoralis 的敘述何者正確：",
-"options": [
-"感染期是 Embryonated eggs",
-"可經由淚腺感染給嬰兒",
-"主要因 Rhabditiform larva 穿刺皮膚而受到感染",
-"其蟲卵平均直徑較 N. americanus 大數倍，易區别判斷",
-"成蟲主要寄生於人體之小腸"
-],
-"answer": 4,
-"explain": "糞小桿線蟲成蟲住**小腸**。感染型是絲狀幼蟲，不是蟲卵。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-27",
-"source": "考古（線蟲）",
-"num": 27,
-"stem": "生活史中具 autoinfection 之線蟲是：",
-"options": [
-"N. americanus",
-"S. stercoralis",
-"A. duodenale",
-"T. spiralis",
-"G. spinigerum"
-],
-"answer": 1,
-"explain": "會自體感染的線蟲首選**糞小桿線蟲**，另外還有菲律賓毛線蟲和蟯蟲。",
-"tags": [
-"腸道線蟲"
-],
-"rep": [
-"考古（線蟲）第 53 題",
-"考古（線蟲）第 95 題"
-]
-},
-{
-"id": "p11-34",
-"source": "考古（線蟲）",
-"num": 34,
-"stem": "有一病患長久以來時而腹瀉時而便祕所苦，末梢血嗜伊紅性白血球和 IgE均顯著高於正常值，後來接受連續3天糞便檢查，結果都發現桿狀(rhabditiform)幼蟲而沒有蟲卵，因此該病患最可能是感染下列何種寄生蟲？",
-"options": [
-"S. stercoralis",
-"A. duodenale",
-"E. vermicularis",
-"T. trichiura",
-"W. bancrofti"
-],
-"answer": 0,
-"explain": "糞便裡直接看到**桿狀幼蟲**、沒看到卵，就是糞小桿線蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-35",
-"source": "考古（線蟲）",
-"num": 35,
-"stem": "關於 S. stercoralis 之敘述何者不正確：",
-"options": [
-"屬於一種 soil-transmitted parasite",
-"可造成患者嚴重腹瀉乃肇因 autoinfection 的發生",
-"感染期是 F-form larvae",
-"食道主由 stichocyte 所構成",
-"AIDS 或免疫力低下者感染容易導致死亡"
-],
-"answer": 3,
-"explain": "念珠狀食道（stichocyte）是**鞭蟲、旋毛蟲、毛線蟲**的特徵，糞小桿線蟲沒有。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-36",
-"source": "考古（線蟲）",
-"num": 36,
-"stem": "下列何種寄生蟲寄生於人類最終宿主發育至成蟲的生活史中其幼蟲需經血液循環的方式而完成：",
-"options": [
-"T. trichiura",
-"T. canis",
-"T. spiralis",
-"A. lumbricoides",
-"E. vermicularis"
-],
-"answer": 3,
-"explain": "人蛔蟲幼蟲要走一趟**血液和肺**，再被吞回小腸才長大。鞭蟲、蟯蟲不用；旋毛蟲吃下去就在小腸長大。",
-"tags": [
-"腸道線蟲"
-],
-"rep": [
-"考古（線蟲）第 91 題"
-]
-},
-{
-"id": "p11-41",
-"source": "考古（線蟲）",
-"num": 41,
-"stem": "有一慢性過敏性病人長期服用類固醇(steroid)，不慎感染 Stronglyloides stercoralis，且因 autoinfection 導致 hyperinfection，下列敘述哪一項錯誤？",
-"options": [
-"引起 hyperinfection 主因為該病人免疫抑制",
-"蟲體大量寄生在腸道內，不會有異位寄生的現象(ectoparasitism)",
-"可能併發腦炎",
-"末梢血液嗜伊紅性白血球不會顯著增加",
-"痰液常可檢出幼蟲"
-],
-"answer": 1,
-"explain": "免疫抑制時幼蟲會大量**跑到腸道以外**（肺、腦），所以「不會異位寄生」錯。用類固醇的人嗜酸性球反而可能不高。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-47",
-"source": "考古（線蟲）",
-"num": 47,
-"stem": "人類感染 Ancylostomiasis 是因為：",
-"options": [
-"誤食成熟的蟲卵",
-"誤食含絲狀幼蟲的魚肉",
-"被病媒蚊蟲叮咬",
-"接觸絲狀幼蟲穿入皮膚",
-"吸入漂浮空氣中的蟲卵"
-],
-"answer": 3,
-"explain": "鉤蟲是土裡的**絲狀幼蟲鑽進皮膚**，常見於赤腳的人。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-48",
-"source": "考古（線蟲）",
-"num": 48,
-"stem": "下列對 Ascaris infection 的敘述，何者為正確：",
-"options": [
-"死亡的成蟲會鈣化",
-"主要寄生於直腸",
-"壽命可長達十年",
-"幼蟲發育須經肺循環",
-"受孕蟲卵排出三週後始具感染力"
-],
-"answer": 3,
-"explain": "蛔蟲幼蟲發育要**經過肺**。成蟲住小腸，壽命約一年。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-49",
-"source": "考古（線蟲）",
-"num": 49,
-"stem": "在中國五大湖及長江流域婦女多感染鉤蟲，因致缺鐵性貧血，稱為：",
-"options": [
-"糞口蟲病",
-"桑葉黃或桑黃病",
-"蕭山蟲病",
-"漢口熱",
-"打擺子"
-],
-"answer": 1,
-"explain": "鉤蟲造成的缺鐵性貧血，舊稱**桑葉黃**。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-50",
-"source": "考古（線蟲）",
-"num": 50,
-"stem": "下列對 T. trichiura 的敘述，何者為不正確：",
-"options": [
-"前端細長後端肥胖的鞭型",
-"是藉由泥土傳播的寄生蟲",
-"因生食含有被囊幼蟲的肉類而感染",
-"主要寄生在人體的大腸",
-"具有念珠狀的食道構造"
-],
-"answer": 2,
-"explain": "鞭蟲是吃到**土裡的蟲卵**。吃到含囊包幼蟲的肉，那是旋毛蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-51",
-"source": "考古（線蟲）",
-"num": 51,
-"stem": "下列線蟲，何者可營兼性寄生：",
-"options": [
-"S. stercoralis",
-"C. philippinensis",
-"T. spiralis",
-"E. vermicularis",
-"A. caninum"
-],
-"answer": 0,
-"explain": "糞小桿線蟲可以在土裡**自由生活**，也可以寄生。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-52",
-"source": "考古（線蟲）",
-"num": 52,
-"stem": "鉤蟲的 Filaria-form larvae 又稱為：",
-"options": [
-"桿狀幼蟲",
-"囊狀幼蟲",
-"尾動幼蟲",
-"被鞘幼蟲",
-"血絲蟲"
-],
-"answer": 3,
-"explain": "絲狀幼蟲外面還套著上一次蛻下的皮，所以又叫**被鞘幼蟲**。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-55",
-"source": "考古（線蟲）",
-"num": 55,
-"stem": "下列何種寄生蟲因幼蟲期路經肺臟而引起肺炎：",
-"options": [
-"C. sinensis",
-"T. trichiura",
-"E. vermicularis",
-"F. buski",
-"N. americanus"
-],
-"answer": 4,
-"explain": "鉤蟲、蛔蟲、糞小桿線蟲的幼蟲都會**經過肺**，造成短暫的肺炎（Löffler）。鞭蟲和蟯蟲不會。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-56",
-"source": "考古（線蟲）",
-"num": 56,
-"stem": "下列對 Enterobius vermicularis 傳播特性的敘述，何者為不正確：",
-"options": [
-"感染率與父母之教育程度成反比",
-"城市區的感染率大於農村區",
-"家中小孩多又同床的感染率高",
-"人口愈密集，感染率愈高",
-"國中生感染率最高"
-],
-"answer": 4,
-"explain": "蟯蟲感染率最高的是**幼兒園和低年級小學生**，不是國中生。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-58",
-"source": "考古（線蟲）",
-"num": 58,
-"stem": "下列何種寄生蟲嚴重感染時可引起 Prolapse of the Rectum：",
-"options": [
-"T. trichiura",
-"F. buski",
-"E. vermicularis",
-"P. westermani",
-"S. japonicum"
-],
-"answer": 0,
-"explain": "重度**鞭蟲**感染會讓直腸脫垂，多見於營養不良的小孩。",
-"tags": [
-"腸道線蟲"
-],
-"rep": [
-"考古（線蟲）第 22 題",
-"考古（原蟲）第 9 題"
-]
-},
-{
-"id": "p11-59",
-"source": "考古（線蟲）",
-"num": 59,
-"stem": "下列何種方法適於用來檢查 Enterobius vermicularis？",
-"options": [
-"濃縮集卵法",
-"飽和食鹽水浮游法",
-"Hatching test",
-"肛圍擦拭法",
-"硫酸鋅溶液浮游法"
-],
-"answer": 3,
-"explain": "蟯蟲半夜爬到肛門口產卵，所以用**肛圍膠帶**黏，不驗糞便。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p11-93",
-"source": "考古（線蟲）",
-"num": 93,
-"stem": "下列何種寄生蟲大小在1公分左右,有一顯著的食道球(esophageal bulb)構造？",
-"options": [
-"Enterobius vermicularis",
-"Ancylostoma duodenale",
-"Strongyloides stercoralis",
-"Ascaris lumbricoides"
-],
-"answer": 0,
-"explain": "約 1 公分、有明顯**食道球**，是蟯蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p198-2",
-"source": "考古（線蟲複選）",
-"num": 2,
-"stem": "生活史中具 autoinfection 之 parasite 是：",
-"options": [
-"N. americanus",
-"S. stercoralis",
-"C. philippinensis",
-"T. spiralis",
-"G. spinigerum"
-],
-"answer": [
-1,
-2
-],
-"explain": "會自體感染：**糞小桿線蟲、菲律賓毛線蟲**。口訣：「菲、短、桿、蟯、有、隱」。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p198-4",
-"source": "考古（線蟲複選）",
-"num": 4,
-"stem": "下列何者寄生蟲其感染期 (infective stage) 是 embryonated eggs：",
-"options": [
-"A. cantonensis",
-"T. spiralis",
-"T. trichiura",
-"B. malayi",
-"S. haematobium"
-],
-"answer": 2,
-"explain": "選項裡只有**鞭蟲**是吃含幼蟲的卵。廣東住血線蟲和絲蟲是第三期幼蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p198-5",
-"source": "考古（線蟲複選）",
-"num": 5,
-"stem": "下列哪些寄生蟲的感染可能會造成腹瀉 (diarrhea)：",
-"options": [
-"A. lumbricoides",
-"T. trichiura",
-"C. philippinensis",
-"D. medinensis",
-"S. stercoralis"
-],
-"answer": [
-0,
-1,
-2,
-4
-],
-"explain": "腸道線蟲都可能腹瀉。麥地那線蟲在**皮下**，不在腸子。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p198-11",
-"source": "考古（線蟲複選）",
-"num": 11,
-"stem": "關於 S. stercoralis 之敘述何者正確？",
-"options": [
-"屬於一種 soil-transmitted parasite",
-"可造成患者嚴重腹瀉乃肇因 autoinfection 的發生",
-"感染期是 R-form larvae",
-"食道主要由 stichocyte 所構成",
-"AIDS 或免疫力低下者感染容易導致死亡"
-],
-"answer": [
-0,
-1,
-4
-],
-"explain": "C 應為絲狀幼蟲；D 是鞭蟲、旋毛蟲的特徵。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p198-13",
-"source": "考古（線蟲複選）",
-"num": 13,
-"stem": "下列哪些屬於 AIDS 常見的伺機性線蟲感染：",
-"options": [
-"A. cantonesis",
-"S. stercoralis",
-"W. bancrofti",
-"D. medinensis",
-"T. trichiura"
-],
-"answer": 1,
-"explain": "免疫低下時要特別小心**糞小桿線蟲**過度感染。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "p198-14",
-"source": "考古（線蟲複選）",
-"num": 14,
-"stem": "下列何者屬於 soil-transmitted parasites：",
-"options": [
-"C. philippinensis",
-"T. trichiura",
-"B. malayi",
-"S. stercoralis",
-"A. lumbricoides"
-],
-"answer": [
-1,
-3,
-4
-],
-"explain": "鞭蟲、糞小桿線蟲、蛔蟲經由土壤。毛線蟲吃魚，馬來絲蟲靠蚊子。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph1",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/ascariasis/images/2/Ascaris_egg_fert_200x.jpg",
-"stem": "糞便中的蟲卵，是哪一種？",
-"options": [
-"鉤蟲卵 hookworm",
-"鞭蟲卵 Trichuris trichiura",
-"蟯蟲卵 Enterobius vermicularis",
-"蛔蟲受精卵 Ascaris lumbricoides"
-],
-"answer": 3,
-"explain": "**蛔蟲受精卵 Ascaris lumbricoides**。圓形、殼厚，外面一層**凹凸不平的蛋白質膜**，被膽汁染成黃褐色。",
-"name": "蛔蟲受精卵 Ascaris lumbricoides",
-"how": "圓形、殼厚，外面一層**凹凸不平的蛋白質膜**，被膽汁染成黃褐色。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph2",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/ascariasis/images/1/Ascaris_egg_unfert.jpg",
-"stem": "糞便中的蟲卵，是哪一種？",
-"options": [
-"肝蛭卵 Fasciola hepatica",
-"裂頭絛蟲卵 Diphyllobothrium latum",
-"蛔蟲未受精卵 Ascaris lumbricoides",
-"肺吸蟲卵 Paragonimus westermani"
-],
-"answer": 2,
-"explain": "**蛔蟲未受精卵 Ascaris lumbricoides**。比受精卵**長、殼薄**，外膜粗糙，裡面一團不規則顆粒。沒有卵蓋，這點和吸蟲不同。",
-"name": "蛔蟲未受精卵 Ascaris lumbricoides",
-"how": "比受精卵**長、殼薄**，外膜粗糙，裡面一團不規則顆粒。沒有卵蓋，這點和吸蟲不同。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph3",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/ascariasis/images/3/Ascaris_egg_fert_decort_200x.jpg",
-"stem": "外層蛋白膜掉了，這是哪一種蟲卵？",
-"options": [
-"去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides",
-"蟯蟲卵 Enterobius vermicularis",
-"鉤蟲卵 hookworm",
-"短小絛蟲卵 Hymenolepis nana"
-],
-"answer": 0,
-"explain": "**去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides**。少了凹凸外膜，容易當成鉤蟲卵。看殼：**蛔蟲殼厚，鉤蟲殼薄**。",
-"name": "去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides",
-"how": "少了凹凸外膜，容易當成鉤蟲卵。看殼：**蛔蟲殼厚，鉤蟲殼薄**。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph4",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/ascariasis/images/5/Ascaris_female.jpg",
-"stem": "這條成蟲是？",
-"options": [
-"蛔蟲雌蟲 Ascaris lumbricoides",
-"蟯蟲 Enterobius vermicularis",
-"鞭蟲 Trichuris trichiura",
-"無鉤絛蟲 Taenia saginata"
-],
-"answer": 0,
-"explain": "**蛔蟲雌蟲 Ascaris lumbricoides**。像蚯蚓的大型線蟲，雌蟲 20–35 cm，尾巴是直的。雄蟲較小、尾巴捲曲。",
-"name": "蛔蟲雌蟲 Ascaris lumbricoides",
-"how": "像蚯蚓的大型線蟲，雌蟲 20–35 cm，尾巴是直的。雄蟲較小、尾巴捲曲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph5",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/trichuriasis/images/1/Trichuris_trichiura_egg2.jpg",
-"stem": "糞便中的蟲卵，是哪一種？",
-"options": [
-"蛔蟲卵 Ascaris lumbricoides",
-"中華肝吸蟲卵 Clonorchis sinensis",
-"鞭蟲卵 Trichuris trichiura",
-"菲律賓毛線蟲卵 Capillaria philippinensis"
-],
-"answer": 2,
-"explain": "**鞭蟲卵 Trichuris trichiura**。桶狀，**兩端有透明凸出的塞子（polar plug）**，像托盤或檸檬。",
-"name": "鞭蟲卵 Trichuris trichiura",
-"how": "桶狀，**兩端有透明凸出的塞子（polar plug）**，像托盤或檸檬。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph6",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/trichuriasis/images/4/T_trichiura_adult_HB1.jpg",
-"stem": "這條成蟲是？",
-"options": [
-"蛔蟲 Ascaris lumbricoides",
-"蟯蟲 Enterobius vermicularis",
-"鞭蟲 Trichuris trichiura",
-"鉤蟲 hookworm"
-],
-"answer": 2,
-"explain": "**鞭蟲 Trichuris trichiura**。前面細長像鞭繩，後面粗像鞭柄。**細的那端是頭**，插在大腸黏膜裡。",
-"name": "鞭蟲 Trichuris trichiura",
-"how": "前面細長像鞭繩，後面粗像鞭柄。**細的那端是頭**，插在大腸黏膜裡。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph7",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/hookworm/images/1/Hookworm_egg_wtmt.jpg",
-"stem": "糞便中的蟲卵，是哪一種？",
-"options": [
-"鉤蟲卵 hookworm",
-"蛔蟲受精卵 Ascaris lumbricoides",
-"日本血吸蟲卵 Schistosoma japonicum",
-"鞭蟲卵 Trichuris trichiura"
-],
-"answer": 0,
-"explain": "**鉤蟲卵 hookworm**。橢圓、**殼很薄**，裡面 4–8 個卵細胞，和殼之間有一圈空隙。兩種鉤蟲的卵分不出來。",
-"name": "鉤蟲卵 hookworm",
-"how": "橢圓、**殼很薄**，裡面 4–8 個卵細胞，和殼之間有一圈空隙。兩種鉤蟲的卵分不出來。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph8",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/hookworm/images/2/Hookworm_rhabditiform.jpg",
-"stem": "放置過的糞便裡出現這種幼蟲，**口腔長**。是哪一種？",
-"options": [
-"班氏微絲蚴 Wuchereria bancrofti",
-"鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
-"旋毛蟲幼蟲 Trichinella spiralis",
-"糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis"
-],
-"answer": 1,
-"explain": "**鉤蟲桿狀幼蟲 hookworm rhabditiform larva**。鉤蟲桿狀幼蟲**口腔長、生殖原基小**；糞小桿線蟲正好相反。新鮮糞便裡通常只看到鉤蟲的卵。",
-"name": "鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
-"how": "鉤蟲桿狀幼蟲**口腔長、生殖原基小**；糞小桿線蟲正好相反。新鮮糞便裡通常只看到鉤蟲的卵。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph9",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/hookworm/images/3/Hookworm_filariform_A.jpg",
-"stem": "這隻有感染力、尾端尖、食道約占體長 1/4 的幼蟲是？",
-"options": [
-"糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
-"鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
-"蛔蟲幼蟲 Ascaris lumbricoides",
-"鉤蟲絲狀幼蟲 hookworm filariform larva"
-],
-"answer": 3,
-"explain": "**鉤蟲絲狀幼蟲 hookworm filariform larva**。**尾尖、食道短（約 1/4）、有鞘**是鉤蟲。糞小桿線蟲尾端分叉、食道占一半。",
-"name": "鉤蟲絲狀幼蟲 hookworm filariform larva",
-"how": "**尾尖、食道短（約 1/4）、有鞘**是鉤蟲。糞小桿線蟲尾端分叉、食道占一半。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph10",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/hookworm/images/4/Aduodenale_head_A.jpg",
-"stem": "從口部構造判斷，這是哪一種鉤蟲？",
-"options": [
-"廣東住血線蟲 Angiostrongylus cantonensis",
-"美洲鉤蟲 Necator americanus",
-"棘顎口線蟲 Gnathostoma spinigerum",
-"十二指腸鉤蟲 Ancylostoma duodenale"
-],
-"answer": 3,
-"explain": "**十二指腸鉤蟲 Ancylostoma duodenale**。口囊裡有**兩對尖牙**。口訣：十二指腸長牙齒。",
-"name": "十二指腸鉤蟲 Ancylostoma duodenale",
-"how": "口囊裡有**兩對尖牙**。口訣：十二指腸長牙齒。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph11",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/hookworm/images/4/Namericanus_head_B.jpg",
-"stem": "從口部構造判斷，這是哪一種鉤蟲？",
-"options": [
-"美洲鉤蟲 Necator americanus",
-"十二指腸鉤蟲 Ancylostoma duodenale",
-"鞭蟲 Trichuris trichiura",
-"海獸胃線蟲 Anisakis"
-],
-"answer": 0,
-"explain": "**美洲鉤蟲 Necator americanus**。口囊是一對**切板（cutting plates）**，沒有牙。口訣：美國人用刀板。",
-"name": "美洲鉤蟲 Necator americanus",
-"how": "口囊是一對**切板（cutting plates）**，沒有牙。口訣：美國人用刀板。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph12",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/enterobiasis/images/1/Enterobius_cellulosetape.jpg",
-"stem": "用膠帶貼肛門周圍，看到這些卵。是哪一種？",
-"options": [
-"帶絛蟲卵 Taenia sp.",
-"鞭蟲卵 Trichuris trichiura",
-"蟯蟲卵 Enterobius vermicularis",
-"鉤蟲卵 hookworm"
-],
-"answer": 2,
-"explain": "**蟯蟲卵 Enterobius vermicularis**。**一邊平、一邊凸，像柿子核或 D 形**，透明，裡面常看得到幼蟲。",
-"name": "蟯蟲卵 Enterobius vermicularis",
-"how": "**一邊平、一邊凸，像柿子核或 D 形**，透明，裡面常看得到幼蟲。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph13",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/enterobiasis/images/2/Ent_f.jpg",
-"stem": "這條小蟲旁邊有大量蟲卵，是？",
-"options": [
-"蟯蟲雌蟲 Enterobius vermicularis",
-"鞭蟲 Trichuris trichiura",
-"糞小桿線蟲 Strongyloides stercoralis",
-"鉤蟲 hookworm"
-],
-"answer": 0,
-"explain": "**蟯蟲雌蟲 Enterobius vermicularis**。白色、約 1 cm，**尾巴又長又尖像針**，所以叫 pinworm。",
-"name": "蟯蟲雌蟲 Enterobius vermicularis",
-"how": "白色、約 1 cm，**尾巴又長又尖像針**，所以叫 pinworm。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph14",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/strongyloidiasis/images/1/S_stercoralis_rhabditoid_BAM1.jpg",
-"stem": "新鮮糞便裡沒有卵，只看到這種**口腔很短**的幼蟲。是哪一種？",
-"options": [
-"鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
-"糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis",
-"蟯蟲幼蟲 Enterobius vermicularis",
-"旋毛蟲幼蟲 Trichinella spiralis"
-],
-"answer": 1,
-"explain": "**糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis**。**口腔短、生殖原基大**。糞便裡直接看到幼蟲，先想它。",
-"name": "糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis",
-"how": "**口腔短、生殖原基大**。糞便裡直接看到幼蟲，先想它。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph15",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/strongyloidiasis/images/2/S_stercoralis_filariform_BAM1.jpg",
-"stem": "這隻幼蟲的食道約占體長一半，是哪一種？",
-"options": [
-"廣東住血線蟲幼蟲 Angiostrongylus cantonensis",
-"鉤蟲絲狀幼蟲 hookworm filariform larva",
-"糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
-"班氏微絲蚴 Wuchereria bancrofti"
-],
-"answer": 2,
-"explain": "**糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis**。**食道長（約一半）、尾端有缺口、沒有鞘**。",
-"name": "糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
-"how": "**食道長（約一半）、尾端有缺口、沒有鞘**。",
-"tags": [
-"腸道線蟲"
-]
-},
-{
-"id": "ph16",
-"source": "CDC 圖庫認圖",
-"photo": 1,
-"image": "https://www.cdc.gov/dpdx/intestinalcapillariasis/images/1/C_philippinensis_egg1.jpg",
-"stem": "吃生魚後嚴重水瀉，糞便有這種卵。是哪一種？",
-"options": [
-"橫川吸蟲卵 Metagonimus yokogawai",
-"鞭蟲卵 Trichuris trichiura",
-"鉤蟲卵 hookworm",
-"菲律賓毛線蟲卵 Capillaria philippinensis"
-],
-"answer": 3,
-"explain": "**菲律賓毛線蟲卵 Capillaria philippinensis**。像鞭蟲卵，但**兩端的塞子扁平不突出**，殼上有條紋，較像花生。",
-"name": "菲律賓毛線蟲卵 Capillaria philippinensis",
-"how": "像鞭蟲卵，但**兩端的塞子扁平不突出**，殼上有條紋，較像花生。",
-"tags": [
-"腸道線蟲"
-]
-}
+ {
+  "id": "p11-12",
+  "source": "考古（線蟲）",
+  "num": 12,
+  "stem": "下列關於鉤蟲的敘述，何者為非？",
+  "options": [
+   "慢性鉤蟲感染會造成貧血",
+   "美洲鉤蟲的口腔具有一對齒板",
+   "鉤蟲感染的第一線用藥是 Praziquantel",
+   "巴西鉤蟲感染會造成皮下幼蟲移行症"
+  ],
+  "answer": 2,
+  "explain": "鉤蟲用 **albendazole 或 mebendazole**。Praziquantel 是治吸蟲和絛蟲的。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-14",
+  "source": "考古（線蟲）",
+  "num": 14,
+  "stem": "Ascaris lumbricoides 的 final host 是：",
+  "options": [
+   "Human",
+   "Dog",
+   "Pig",
+   "Cat"
+  ],
+  "answer": 0,
+  "explain": "人蛔蟲的終宿主就是**人**，不需要中間宿主。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-18",
+  "source": "考古（線蟲）",
+  "num": 18,
+  "stem": "Ancylostoma canium 的感染型是：",
+  "options": [
+   "R-form larva",
+   "F-form larva",
+   "Embryonated eggs",
+   "2nd larva"
+  ],
+  "answer": 1,
+  "explain": "鉤蟲的感染型是**絲狀幼蟲**（F-form），從皮膚鑽入。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-19",
+  "source": "考古（線蟲）",
+  "num": 19,
+  "stem": "Arrested development 常於何種寄生蟲生活史中被發現？",
+  "options": [
+   "Trichuris trichiura",
+   "Toxocara canis",
+   "Ancylostoma caninum",
+   "Angiostrongylus cantonensis"
+  ],
+  "answer": 2,
+  "explain": "鉤蟲幼蟲可以在組織裡**暫停發育**（arrested development），等環境合適再繼續長。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-20",
+  "source": "考古（線蟲）",
+  "num": 20,
+  "stem": "下列何者寄生蟲成蟲於人體的最終寄生位置在小腸？",
+  "options": [
+   "Toxocara canis",
+   "Enterobius vermicularis",
+   "Angiostrongylus cantonensis",
+   "Necator americanus"
+  ],
+  "answer": 3,
+  "explain": "鉤蟲成蟲住**小腸**。蟯蟲在盲腸；犬蛔蟲和廣東住血線蟲在人體長不成腸道成蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-21",
+  "source": "考古（線蟲）",
+  "num": 21,
+  "stem": "下列何者寄生於人體的成蟲可以人體血液作為營養來源？",
+  "options": [
+   "Toxocara canis",
+   "Enterobius vermicularis",
+   "Angiostrongylus cantonensis",
+   "Necator americanus"
+  ],
+  "answer": 3,
+  "explain": "鉤蟲咬住小腸黏膜**吸血**，所以造成缺鐵性貧血。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-23",
+  "source": "考古（線蟲）",
+  "num": 23,
+  "stem": "關於 A. duodenale 的敘述何者正確：",
+  "options": [
+   "感染期是 Embryonated eggs",
+   "可經由乳汁傳染給嬰兒",
+   "主要因 Rhabditiform larva 穿刺皮膚而受到感染",
+   "其蟲卵平均直徑較 N. americanus 大數倍，易區別判斷",
+   "成蟲主要寄生於人體之盲腸"
+  ],
+  "answer": 1,
+  "explain": "十二指腸鉤蟲的幼蟲可經**乳汁**傳給嬰兒。感染型是絲狀幼蟲；兩種鉤蟲的卵在顯微鏡下分不出來。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-24",
+  "source": "考古（線蟲）",
+  "num": 24,
+  "stem": "關於 A. caninum 的敘述何者正確：",
+  "options": [
+   "感染期是 Rhabditiform larva",
+   "寄生於人類小腸並可性器官發育成熟至交配產卵",
+   "成蟲寄生可引致小腸嗜伊紅性腸炎",
+   "其蟲卵平均直徑較 A. duodenale 大數倍，易區別判斷",
+   "最終宿主是人類"
+  ],
+  "answer": 2,
+  "explain": "犬鉤蟲偶爾在人的小腸長到半熟，引起**嗜酸性腸炎**。終宿主是狗，不會在人體產卵。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-25",
+  "source": "考古（線蟲）",
+  "num": 25,
+  "stem": "感染鉤蟲易引起許多不適症狀，但以下何者不是：",
+  "options": [
+   "Iron deficiency anemia",
+   "Pica",
+   "Ground itch",
+   "Respiratory symptoms",
+   "eosinophilic meningitis"
+  ],
+  "answer": 4,
+  "explain": "鉤蟲的線索：皮膚癢（ground itch）、咳嗽、缺鐵貧血、異食癖。**嗜酸性腦膜炎**是廣東住血線蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-26",
+  "source": "考古（線蟲）",
+  "num": 26,
+  "stem": "關於 Strongyloides stercoralis 的敘述何者正確：",
+  "options": [
+   "感染期是 Embryonated eggs",
+   "可經由淚腺感染給嬰兒",
+   "主要因 Rhabditiform larva 穿刺皮膚而受到感染",
+   "其蟲卵平均直徑較 N. americanus 大數倍，易區别判斷",
+   "成蟲主要寄生於人體之小腸"
+  ],
+  "answer": 4,
+  "explain": "糞小桿線蟲成蟲住**小腸**。感染型是絲狀幼蟲，不是蟲卵。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-27",
+  "source": "考古（線蟲）",
+  "num": 27,
+  "stem": "生活史中具 autoinfection 之線蟲是：",
+  "options": [
+   "N. americanus",
+   "S. stercoralis",
+   "A. duodenale",
+   "T. spiralis",
+   "G. spinigerum"
+  ],
+  "answer": 1,
+  "explain": "會自體感染的線蟲首選**糞小桿線蟲**，另外還有菲律賓毛線蟲和蟯蟲。",
+  "tags": [
+   "腸道線蟲"
+  ],
+  "rep": [
+   "考古（線蟲）第 53 題",
+   "考古（線蟲）第 95 題"
+  ]
+ },
+ {
+  "id": "p11-34",
+  "source": "考古（線蟲）",
+  "num": 34,
+  "stem": "有一病患長久以來時而腹瀉時而便祕所苦，末梢血嗜伊紅性白血球和 IgE均顯著高於正常值，後來接受連續3天糞便檢查，結果都發現桿狀(rhabditiform)幼蟲而沒有蟲卵，因此該病患最可能是感染下列何種寄生蟲？",
+  "options": [
+   "S. stercoralis",
+   "A. duodenale",
+   "E. vermicularis",
+   "T. trichiura",
+   "W. bancrofti"
+  ],
+  "answer": 0,
+  "explain": "糞便裡直接看到**桿狀幼蟲**、沒看到卵，就是糞小桿線蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-35",
+  "source": "考古（線蟲）",
+  "num": 35,
+  "stem": "關於 S. stercoralis 之敘述何者不正確：",
+  "options": [
+   "屬於一種 soil-transmitted parasite",
+   "可造成患者嚴重腹瀉乃肇因 autoinfection 的發生",
+   "感染期是 F-form larvae",
+   "食道主由 stichocyte 所構成",
+   "AIDS 或免疫力低下者感染容易導致死亡"
+  ],
+  "answer": 3,
+  "explain": "念珠狀食道（stichocyte）是**鞭蟲、旋毛蟲、毛線蟲**的特徵，糞小桿線蟲沒有。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-36",
+  "source": "考古（線蟲）",
+  "num": 36,
+  "stem": "下列何種寄生蟲寄生於人類最終宿主發育至成蟲的生活史中其幼蟲需經血液循環的方式而完成：",
+  "options": [
+   "T. trichiura",
+   "T. canis",
+   "T. spiralis",
+   "A. lumbricoides",
+   "E. vermicularis"
+  ],
+  "answer": 3,
+  "explain": "人蛔蟲幼蟲要走一趟**血液和肺**，再被吞回小腸才長大。鞭蟲、蟯蟲不用；旋毛蟲吃下去就在小腸長大。",
+  "tags": [
+   "腸道線蟲"
+  ],
+  "rep": [
+   "考古（線蟲）第 91 題"
+  ]
+ },
+ {
+  "id": "p11-41",
+  "source": "考古（線蟲）",
+  "num": 41,
+  "stem": "有一慢性過敏性病人長期服用類固醇(steroid)，不慎感染 Stronglyloides stercoralis，且因 autoinfection 導致 hyperinfection，下列敘述哪一項錯誤？",
+  "options": [
+   "引起 hyperinfection 主因為該病人免疫抑制",
+   "蟲體大量寄生在腸道內，不會有異位寄生的現象(ectoparasitism)",
+   "可能併發腦炎",
+   "末梢血液嗜伊紅性白血球不會顯著增加",
+   "痰液常可檢出幼蟲"
+  ],
+  "answer": 1,
+  "explain": "免疫抑制時幼蟲會大量**跑到腸道以外**（肺、腦），所以「不會異位寄生」錯。用類固醇的人嗜酸性球反而可能不高。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-47",
+  "source": "考古（線蟲）",
+  "num": 47,
+  "stem": "人類感染 Ancylostomiasis 是因為：",
+  "options": [
+   "誤食成熟的蟲卵",
+   "誤食含絲狀幼蟲的魚肉",
+   "被病媒蚊蟲叮咬",
+   "接觸絲狀幼蟲穿入皮膚",
+   "吸入漂浮空氣中的蟲卵"
+  ],
+  "answer": 3,
+  "explain": "鉤蟲是土裡的**絲狀幼蟲鑽進皮膚**，常見於赤腳的人。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-48",
+  "source": "考古（線蟲）",
+  "num": 48,
+  "stem": "下列對 Ascaris infection 的敘述，何者為正確：",
+  "options": [
+   "死亡的成蟲會鈣化",
+   "主要寄生於直腸",
+   "壽命可長達十年",
+   "幼蟲發育須經肺循環",
+   "受孕蟲卵排出三週後始具感染力"
+  ],
+  "answer": 3,
+  "explain": "蛔蟲幼蟲發育要**經過肺**。成蟲住小腸，壽命約一年。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-49",
+  "source": "考古（線蟲）",
+  "num": 49,
+  "stem": "在中國五大湖及長江流域婦女多感染鉤蟲，因致缺鐵性貧血，稱為：",
+  "options": [
+   "糞口蟲病",
+   "桑葉黃或桑黃病",
+   "蕭山蟲病",
+   "漢口熱",
+   "打擺子"
+  ],
+  "answer": 1,
+  "explain": "鉤蟲造成的缺鐵性貧血，舊稱**桑葉黃**。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-50",
+  "source": "考古（線蟲）",
+  "num": 50,
+  "stem": "下列對 T. trichiura 的敘述，何者為不正確：",
+  "options": [
+   "前端細長後端肥胖的鞭型",
+   "是藉由泥土傳播的寄生蟲",
+   "因生食含有被囊幼蟲的肉類而感染",
+   "主要寄生在人體的大腸",
+   "具有念珠狀的食道構造"
+  ],
+  "answer": 2,
+  "explain": "鞭蟲是吃到**土裡的蟲卵**。吃到含囊包幼蟲的肉，那是旋毛蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-51",
+  "source": "考古（線蟲）",
+  "num": 51,
+  "stem": "下列線蟲，何者可營兼性寄生：",
+  "options": [
+   "S. stercoralis",
+   "C. philippinensis",
+   "T. spiralis",
+   "E. vermicularis",
+   "A. caninum"
+  ],
+  "answer": 0,
+  "explain": "糞小桿線蟲可以在土裡**自由生活**，也可以寄生。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-52",
+  "source": "考古（線蟲）",
+  "num": 52,
+  "stem": "鉤蟲的 Filaria-form larvae 又稱為：",
+  "options": [
+   "桿狀幼蟲",
+   "囊狀幼蟲",
+   "尾動幼蟲",
+   "被鞘幼蟲",
+   "血絲蟲"
+  ],
+  "answer": 3,
+  "explain": "絲狀幼蟲外面還套著上一次蛻下的皮，所以又叫**被鞘幼蟲**。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-55",
+  "source": "考古（線蟲）",
+  "num": 55,
+  "stem": "下列何種寄生蟲因幼蟲期路經肺臟而引起肺炎：",
+  "options": [
+   "C. sinensis",
+   "T. trichiura",
+   "E. vermicularis",
+   "F. buski",
+   "N. americanus"
+  ],
+  "answer": 4,
+  "explain": "鉤蟲、蛔蟲、糞小桿線蟲的幼蟲都會**經過肺**，造成短暫的肺炎（Löffler）。鞭蟲和蟯蟲不會。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-56",
+  "source": "考古（線蟲）",
+  "num": 56,
+  "stem": "下列對 Enterobius vermicularis 傳播特性的敘述，何者為不正確：",
+  "options": [
+   "感染率與父母之教育程度成反比",
+   "城市區的感染率大於農村區",
+   "家中小孩多又同床的感染率高",
+   "人口愈密集，感染率愈高",
+   "國中生感染率最高"
+  ],
+  "answer": 4,
+  "explain": "蟯蟲感染率最高的是**幼兒園和低年級小學生**，不是國中生。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-58",
+  "source": "考古（線蟲）",
+  "num": 58,
+  "stem": "下列何種寄生蟲嚴重感染時可引起 Prolapse of the Rectum：",
+  "options": [
+   "T. trichiura",
+   "F. buski",
+   "E. vermicularis",
+   "P. westermani",
+   "S. japonicum"
+  ],
+  "answer": 0,
+  "explain": "重度**鞭蟲**感染會讓直腸脫垂，多見於營養不良的小孩。",
+  "tags": [
+   "腸道線蟲"
+  ],
+  "rep": [
+   "考古（線蟲）第 22 題",
+   "考古（原蟲）第 9 題"
+  ]
+ },
+ {
+  "id": "p11-59",
+  "source": "考古（線蟲）",
+  "num": 59,
+  "stem": "下列何種方法適於用來檢查 Enterobius vermicularis？",
+  "options": [
+   "濃縮集卵法",
+   "飽和食鹽水浮游法",
+   "Hatching test",
+   "肛圍擦拭法",
+   "硫酸鋅溶液浮游法"
+  ],
+  "answer": 3,
+  "explain": "蟯蟲半夜爬到肛門口產卵，所以用**肛圍膠帶**黏，不驗糞便。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p11-93",
+  "source": "考古（線蟲）",
+  "num": 93,
+  "stem": "下列何種寄生蟲大小在1公分左右,有一顯著的食道球(esophageal bulb)構造？",
+  "options": [
+   "Enterobius vermicularis",
+   "Ancylostoma duodenale",
+   "Strongyloides stercoralis",
+   "Ascaris lumbricoides"
+  ],
+  "answer": 0,
+  "explain": "約 1 公分、有明顯**食道球**，是蟯蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p198-2",
+  "source": "考古（線蟲複選）",
+  "num": 2,
+  "stem": "生活史中具 autoinfection 之 parasite 是：",
+  "options": [
+   "N. americanus",
+   "S. stercoralis",
+   "C. philippinensis",
+   "T. spiralis",
+   "G. spinigerum"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "會自體感染：**糞小桿線蟲、菲律賓毛線蟲**。口訣：「菲、短、桿、蟯、有、隱」。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p198-4",
+  "source": "考古（線蟲複選）",
+  "num": 4,
+  "stem": "下列何者寄生蟲其感染期 (infective stage) 是 embryonated eggs：",
+  "options": [
+   "A. cantonensis",
+   "T. spiralis",
+   "T. trichiura",
+   "B. malayi",
+   "S. haematobium"
+  ],
+  "answer": 2,
+  "explain": "選項裡只有**鞭蟲**是吃含幼蟲的卵。廣東住血線蟲和絲蟲是第三期幼蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p198-5",
+  "source": "考古（線蟲複選）",
+  "num": 5,
+  "stem": "下列哪些寄生蟲的感染可能會造成腹瀉 (diarrhea)：",
+  "options": [
+   "A. lumbricoides",
+   "T. trichiura",
+   "C. philippinensis",
+   "D. medinensis",
+   "S. stercoralis"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explain": "腸道線蟲都可能腹瀉。麥地那線蟲在**皮下**，不在腸子。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p198-11",
+  "source": "考古（線蟲複選）",
+  "num": 11,
+  "stem": "關於 S. stercoralis 之敘述何者正確？",
+  "options": [
+   "屬於一種 soil-transmitted parasite",
+   "可造成患者嚴重腹瀉乃肇因 autoinfection 的發生",
+   "感染期是 R-form larvae",
+   "食道主要由 stichocyte 所構成",
+   "AIDS 或免疫力低下者感染容易導致死亡"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explain": "C 應為絲狀幼蟲；D 是鞭蟲、旋毛蟲的特徵。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p198-13",
+  "source": "考古（線蟲複選）",
+  "num": 13,
+  "stem": "下列哪些屬於 AIDS 常見的伺機性線蟲感染：",
+  "options": [
+   "A. cantonesis",
+   "S. stercoralis",
+   "W. bancrofti",
+   "D. medinensis",
+   "T. trichiura"
+  ],
+  "answer": 1,
+  "explain": "免疫低下時要特別小心**糞小桿線蟲**過度感染。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "p198-14",
+  "source": "考古（線蟲複選）",
+  "num": 14,
+  "stem": "下列何者屬於 soil-transmitted parasites：",
+  "options": [
+   "C. philippinensis",
+   "T. trichiura",
+   "B. malayi",
+   "S. stercoralis",
+   "A. lumbricoides"
+  ],
+  "answer": [
+   1,
+   3,
+   4
+  ],
+  "explain": "鞭蟲、糞小桿線蟲、蛔蟲經由土壤。毛線蟲吃魚，馬來絲蟲靠蚊子。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph1",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/ascariasis/images/2/Ascaris_egg_fert_200x.jpg",
+  "stem": "糞便中的蟲卵，是哪一種？",
+  "options": [
+   "鉤蟲卵 hookworm",
+   "鞭蟲卵 Trichuris trichiura",
+   "蟯蟲卵 Enterobius vermicularis",
+   "蛔蟲受精卵 Ascaris lumbricoides"
+  ],
+  "answer": 3,
+  "explain": "**蛔蟲受精卵 Ascaris lumbricoides**。圓形、殼厚，外面一層**凹凸不平的蛋白質膜**，被膽汁染成黃褐色。",
+  "name": "蛔蟲受精卵 Ascaris lumbricoides",
+  "how": "圓形、殼厚，外面一層**凹凸不平的蛋白質膜**，被膽汁染成黃褐色。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/ascariasis/images/1/Ascaris_egg_unfert.jpg",
+  "stem": "糞便中的蟲卵，是哪一種？",
+  "options": [
+   "肝蛭卵 Fasciola hepatica",
+   "裂頭絛蟲卵 Diphyllobothrium latum",
+   "蛔蟲未受精卵 Ascaris lumbricoides",
+   "肺吸蟲卵 Paragonimus westermani"
+  ],
+  "answer": 2,
+  "explain": "**蛔蟲未受精卵 Ascaris lumbricoides**。比受精卵**長、殼薄**，外膜粗糙，裡面一團不規則顆粒。沒有卵蓋，這點和吸蟲不同。",
+  "name": "蛔蟲未受精卵 Ascaris lumbricoides",
+  "how": "比受精卵**長、殼薄**，外膜粗糙，裡面一團不規則顆粒。沒有卵蓋，這點和吸蟲不同。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/ascariasis/images/3/Ascaris_egg_fert_decort_200x.jpg",
+  "stem": "外層蛋白膜掉了，這是哪一種蟲卵？",
+  "options": [
+   "去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides",
+   "蟯蟲卵 Enterobius vermicularis",
+   "鉤蟲卵 hookworm",
+   "短小絛蟲卵 Hymenolepis nana"
+  ],
+  "answer": 0,
+  "explain": "**去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides**。少了凹凸外膜，容易當成鉤蟲卵。看殼：**蛔蟲殼厚，鉤蟲殼薄**。",
+  "name": "去蛋白膜的蛔蟲受精卵 Ascaris lumbricoides",
+  "how": "少了凹凸外膜，容易當成鉤蟲卵。看殼：**蛔蟲殼厚，鉤蟲殼薄**。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/ascariasis/images/5/Ascaris_female.jpg",
+  "stem": "這條成蟲是？",
+  "options": [
+   "蛔蟲雌蟲 Ascaris lumbricoides",
+   "蟯蟲 Enterobius vermicularis",
+   "鞭蟲 Trichuris trichiura",
+   "無鉤絛蟲 Taenia saginata"
+  ],
+  "answer": 0,
+  "explain": "**蛔蟲雌蟲 Ascaris lumbricoides**。像蚯蚓的大型線蟲，雌蟲 20–35 cm，尾巴是直的。雄蟲較小、尾巴捲曲。",
+  "name": "蛔蟲雌蟲 Ascaris lumbricoides",
+  "how": "像蚯蚓的大型線蟲，雌蟲 20–35 cm，尾巴是直的。雄蟲較小、尾巴捲曲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph5",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/trichuriasis/images/1/Trichuris_trichiura_egg2.jpg",
+  "stem": "糞便中的蟲卵，是哪一種？",
+  "options": [
+   "蛔蟲卵 Ascaris lumbricoides",
+   "中華肝吸蟲卵 Clonorchis sinensis",
+   "鞭蟲卵 Trichuris trichiura",
+   "菲律賓毛線蟲卵 Capillaria philippinensis"
+  ],
+  "answer": 2,
+  "explain": "**鞭蟲卵 Trichuris trichiura**。桶狀，**兩端有透明凸出的塞子（polar plug）**，像托盤或檸檬。",
+  "name": "鞭蟲卵 Trichuris trichiura",
+  "how": "桶狀，**兩端有透明凸出的塞子（polar plug）**，像托盤或檸檬。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph6",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/trichuriasis/images/4/T_trichiura_adult_HB1.jpg",
+  "stem": "這條成蟲是？",
+  "options": [
+   "蛔蟲 Ascaris lumbricoides",
+   "蟯蟲 Enterobius vermicularis",
+   "鞭蟲 Trichuris trichiura",
+   "鉤蟲 hookworm"
+  ],
+  "answer": 2,
+  "explain": "**鞭蟲 Trichuris trichiura**。前面細長像鞭繩，後面粗像鞭柄。**細的那端是頭**，插在大腸黏膜裡。",
+  "name": "鞭蟲 Trichuris trichiura",
+  "how": "前面細長像鞭繩，後面粗像鞭柄。**細的那端是頭**，插在大腸黏膜裡。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph7",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/hookworm/images/1/Hookworm_egg_wtmt.jpg",
+  "stem": "糞便中的蟲卵，是哪一種？",
+  "options": [
+   "鉤蟲卵 hookworm",
+   "蛔蟲受精卵 Ascaris lumbricoides",
+   "日本血吸蟲卵 Schistosoma japonicum",
+   "鞭蟲卵 Trichuris trichiura"
+  ],
+  "answer": 0,
+  "explain": "**鉤蟲卵 hookworm**。橢圓、**殼很薄**，裡面 4–8 個卵細胞，和殼之間有一圈空隙。兩種鉤蟲的卵分不出來。",
+  "name": "鉤蟲卵 hookworm",
+  "how": "橢圓、**殼很薄**，裡面 4–8 個卵細胞，和殼之間有一圈空隙。兩種鉤蟲的卵分不出來。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph8",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/hookworm/images/2/Hookworm_rhabditiform.jpg",
+  "stem": "放置過的糞便裡出現這種幼蟲，**口腔長**。是哪一種？",
+  "options": [
+   "班氏微絲蚴 Wuchereria bancrofti",
+   "鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+   "旋毛蟲幼蟲 Trichinella spiralis",
+   "糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis"
+  ],
+  "answer": 1,
+  "explain": "**鉤蟲桿狀幼蟲 hookworm rhabditiform larva**。鉤蟲桿狀幼蟲**口腔長、生殖原基小**；糞小桿線蟲正好相反。新鮮糞便裡通常只看到鉤蟲的卵。",
+  "name": "鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+  "how": "鉤蟲桿狀幼蟲**口腔長、生殖原基小**；糞小桿線蟲正好相反。新鮮糞便裡通常只看到鉤蟲的卵。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph9",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/hookworm/images/3/Hookworm_filariform_A.jpg",
+  "stem": "這隻有感染力、尾端尖、食道約占體長 1/4 的幼蟲是？",
+  "options": [
+   "糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
+   "鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+   "蛔蟲幼蟲 Ascaris lumbricoides",
+   "鉤蟲絲狀幼蟲 hookworm filariform larva"
+  ],
+  "answer": 3,
+  "explain": "**鉤蟲絲狀幼蟲 hookworm filariform larva**。**尾尖、食道短（約 1/4）、有鞘**是鉤蟲。糞小桿線蟲尾端分叉、食道占一半。",
+  "name": "鉤蟲絲狀幼蟲 hookworm filariform larva",
+  "how": "**尾尖、食道短（約 1/4）、有鞘**是鉤蟲。糞小桿線蟲尾端分叉、食道占一半。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph10",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/hookworm/images/4/Aduodenale_head_A.jpg",
+  "stem": "從口部構造判斷，這是哪一種鉤蟲？",
+  "options": [
+   "廣東住血線蟲 Angiostrongylus cantonensis",
+   "美洲鉤蟲 Necator americanus",
+   "棘顎口線蟲 Gnathostoma spinigerum",
+   "十二指腸鉤蟲 Ancylostoma duodenale"
+  ],
+  "answer": 3,
+  "explain": "**十二指腸鉤蟲 Ancylostoma duodenale**。口囊裡有**兩對尖牙**。口訣：十二指腸長牙齒。",
+  "name": "十二指腸鉤蟲 Ancylostoma duodenale",
+  "how": "口囊裡有**兩對尖牙**。口訣：十二指腸長牙齒。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph11",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/hookworm/images/4/Namericanus_head_B.jpg",
+  "stem": "從口部構造判斷，這是哪一種鉤蟲？",
+  "options": [
+   "美洲鉤蟲 Necator americanus",
+   "十二指腸鉤蟲 Ancylostoma duodenale",
+   "鞭蟲 Trichuris trichiura",
+   "海獸胃線蟲 Anisakis"
+  ],
+  "answer": 0,
+  "explain": "**美洲鉤蟲 Necator americanus**。口囊是一對**切板（cutting plates）**，沒有牙。口訣：美國人用刀板。",
+  "name": "美洲鉤蟲 Necator americanus",
+  "how": "口囊是一對**切板（cutting plates）**，沒有牙。口訣：美國人用刀板。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph12",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/enterobiasis/images/1/Enterobius_cellulosetape.jpg",
+  "stem": "用膠帶貼肛門周圍，看到這些卵。是哪一種？",
+  "options": [
+   "帶絛蟲卵 Taenia sp.",
+   "鞭蟲卵 Trichuris trichiura",
+   "蟯蟲卵 Enterobius vermicularis",
+   "鉤蟲卵 hookworm"
+  ],
+  "answer": 2,
+  "explain": "**蟯蟲卵 Enterobius vermicularis**。**一邊平、一邊凸，像柿子核或 D 形**，透明，裡面常看得到幼蟲。",
+  "name": "蟯蟲卵 Enterobius vermicularis",
+  "how": "**一邊平、一邊凸，像柿子核或 D 形**，透明，裡面常看得到幼蟲。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph13",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/enterobiasis/images/2/Ent_f.jpg",
+  "stem": "這條小蟲旁邊有大量蟲卵，是？",
+  "options": [
+   "蟯蟲雌蟲 Enterobius vermicularis",
+   "鞭蟲 Trichuris trichiura",
+   "糞小桿線蟲 Strongyloides stercoralis",
+   "鉤蟲 hookworm"
+  ],
+  "answer": 0,
+  "explain": "**蟯蟲雌蟲 Enterobius vermicularis**。白色、約 1 cm，**尾巴又長又尖像針**，所以叫 pinworm。",
+  "name": "蟯蟲雌蟲 Enterobius vermicularis",
+  "how": "白色、約 1 cm，**尾巴又長又尖像針**，所以叫 pinworm。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph14",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/strongyloidiasis/images/1/S_stercoralis_rhabditoid_BAM1.jpg",
+  "stem": "新鮮糞便裡沒有卵，只看到這種**口腔很短**的幼蟲。是哪一種？",
+  "options": [
+   "鉤蟲桿狀幼蟲 hookworm rhabditiform larva",
+   "糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis",
+   "蟯蟲幼蟲 Enterobius vermicularis",
+   "旋毛蟲幼蟲 Trichinella spiralis"
+  ],
+  "answer": 1,
+  "explain": "**糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis**。**口腔短、生殖原基大**。糞便裡直接看到幼蟲，先想它。",
+  "name": "糞小桿線蟲桿狀幼蟲 Strongyloides stercoralis",
+  "how": "**口腔短、生殖原基大**。糞便裡直接看到幼蟲，先想它。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph15",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/strongyloidiasis/images/2/S_stercoralis_filariform_BAM1.jpg",
+  "stem": "這隻幼蟲的食道約占體長一半，是哪一種？",
+  "options": [
+   "廣東住血線蟲幼蟲 Angiostrongylus cantonensis",
+   "鉤蟲絲狀幼蟲 hookworm filariform larva",
+   "糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
+   "班氏微絲蚴 Wuchereria bancrofti"
+  ],
+  "answer": 2,
+  "explain": "**糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis**。**食道長（約一半）、尾端有缺口、沒有鞘**。",
+  "name": "糞小桿線蟲絲狀幼蟲 Strongyloides stercoralis",
+  "how": "**食道長（約一半）、尾端有缺口、沒有鞘**。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "ph16",
+  "source": "CDC 圖庫認圖",
+  "photo": 1,
+  "image": "https://www.cdc.gov/dpdx/intestinalcapillariasis/images/1/C_philippinensis_egg1.jpg",
+  "stem": "吃生魚後嚴重水瀉，糞便有這種卵。是哪一種？",
+  "options": [
+   "橫川吸蟲卵 Metagonimus yokogawai",
+   "鞭蟲卵 Trichuris trichiura",
+   "鉤蟲卵 hookworm",
+   "菲律賓毛線蟲卵 Capillaria philippinensis"
+  ],
+  "answer": 3,
+  "explain": "**菲律賓毛線蟲卵 Capillaria philippinensis**。像鞭蟲卵，但**兩端的塞子扁平不突出**，殼上有條紋，較像花生。",
+  "name": "菲律賓毛線蟲卵 Capillaria philippinensis",
+  "how": "像鞭蟲卵，但**兩端的塞子扁平不突出**，殼上有條紋，較像花生。",
+  "tags": [
+   "腸道線蟲"
+  ]
+ },
+ {
+  "id": "d-par-nemi-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "小孩屁股晚上癢，最好的檢查是？",
+  "options": [
+   "大腸鏡",
+   "糞便濃縮法",
+   "早上起床用膠帶黏肛門",
+   "抽血"
+  ],
+  "answer": 2,
+  "explain": "**蟯蟲**半夜出來產卵，糞便裡很少。全家治療，兩週後再吃一次。",
+  "tags": []
+ },
+ {
+  "id": "d-par-nemi-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "種田人小球性貧血、大便潛血，蟲是？",
+  "options": [
+   "鞭蟲",
+   "鉤蟲",
+   "蟯蟲",
+   "蛔蟲"
+  ],
+  "answer": 1,
+  "explain": "**鉤蟲**每隻每天吸血，還放抗凝血，換地方後傷口繼續流。",
+  "tags": []
+ }
 ]

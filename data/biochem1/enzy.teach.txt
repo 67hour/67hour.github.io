@@ -31,3 +31,7 @@
 ::flow B1|TPP：脫羧 > B2|FAD：電子 > B3|NAD⁺：電子 > B5|CoA：搬 acyl > B6|PLP：胺基 > B7|biotin：加羧基 > B9|THF：一碳
 B3 缺乏是癩皮病：皮膚炎、腹瀉、失智。
 ::q bm-44
+## 8. 想深一層
+::ask 為什麼細胞裡的受質濃度多半在 Km 附近？ || 在 Km 附近，濃度一變，速度就**明顯跟著變**，調得動。遠高於 Km 就滿載，再多也沒反應。肝的 glucokinase Km 高，飯後才工作；腦的 hexokinase Km 低，隨時吃飽。
+用這幾題確認你真的懂：
+::q d-bio-enzy-1,d-bio-enzy-2

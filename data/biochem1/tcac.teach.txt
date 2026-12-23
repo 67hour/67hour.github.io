@@ -25,3 +25,7 @@ NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈
 ::vs 堵住：耗氧下降|I：rotenone;III：antimycin A;IV：CN⁻、CO;ATP synthase：oligomycin || 漏水：耗氧上升|DNP、UCP1（棕色脂肪）;質子漏回來，沒經過水車;ATP 少、**發熱**
 ::q n-bio-17,n-bio-16
 ::ask 加了 oligomycin 後耗氧停下來，再加 DNP 耗氧又恢復，為什麼？ || Oligomycin 堵住水車，質子回不來，電子推不動。DNP 讓質子從別處漏回來，壓力解除，電子又能跑，但不做 ATP。
+## 6. 想深一層
+::ask 氰化物中毒的人血液鮮紅、乳酸高，怎麼連起來？ || 它鎖住 **complex IV**，細胞用不了氧，靜脈血還帶滿氧，所以紅。電子鏈停 → NADH 堆 → TCA 停 → 只能做乳酸。給 nitrite 做出 Fe³⁺ 的血紅素，就是找替身把氰化物引走。
+用這幾題確認你真的懂：
+::q d-bio-tcac-1,d-bio-tcac-2
