@@ -223,3 +223,5 @@ html[data-mode=sprint][data-theme] .teach h2{font-family:var(--f-body);font-weig
 @media(max-width:760px){html[data-mode][data-theme]{& .scope{gap:0 14px}& .scope .seg3 button{padding:4px 13px}& .scope .seg3{margin:8px 0}& .scope .sw{gap:8px;font-size:15px}}}
 @media(max-width:760px){html[data-mode][data-theme] main .tabs.chtabs .btn{min-height:var(--tap)}}
 html[data-mode][data-theme]{& .power th a,& .power td a{display:inline-flex;align-items:center;min-height:var(--tap)}}
+html[data-mode][data-theme]{& .beside a,& .teach,& .exgo b{min-width:0;overflow-wrap:anywhere}& .rdmain .lnk,& .rdmain a{overflow-wrap:anywhere}& main .tabs .btn{max-width:100%}}
+@media(max-width:374px){html[data-mode][data-theme]{& .beside{grid-template-columns:1fr;gap:0}& .beside a:last-child{text-align:left}}}
