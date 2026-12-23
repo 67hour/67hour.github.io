@@ -1,0 +1,124 @@
+appendicular/ms-0-94	The large bump in the central region of the humerus is an attachment point for the major muscle of the shoulder, the deltoid, and is called the ____.
+appendicular/ms-0-96	In anatomical position, the thumb is ____ to the index finger.	Proximal	Distal	Medial	Lateral
+appendicular/ms-0-97	=	Thigh	Leg	Arm	Forearm
+appendicular/ms-0-104	Which of the following does not belong to the femur?	Greater tubercle	Fovea capitis	Medial condyle	Greater trochanter
+appendicular/ms-0-110	=	Elbow joint	Glenohumeral joint	Hip joint	Ankle joint
+appendicular/ms-0-111	Which of the following does not belong to the hinge joints?	Elbow joint	Glenohumeral joint	Interphalangeal joint	Ankle joint
+appendicular/ms-0-112	Which of the following is a pivot joint?	Joint between atlas and axis	Joint between atlas and occipital bone	Elbow joint	Interphalangeal joint
+appendicular/ms-0-113	The surgical neck of the humerus is particularly vulnerable to fracture. Where is it located?	Distal to the greater and lesser tubercles	Middle portion of the humeral shaft	Distal end of the trochlea of the humerus	Distal end of the humerus
+appendicular/ms-0-114	Which of the following is not at the proximal end of the ulna?	Olecranon	Radial fossa	Radial notch	Coronoid process
+appendicular/ms-0-115	Which of the following is not a carpal bone?	Lunate	Pisiform	Navicular	Trapezium
+appendicular/ms-0-116	Bones of the shoulder girdle include:	Clavicle and scapula	Scapula and sternum	Scapula and humerus	Humerus and clavicle
+appendicular/ms-0-117	Which of the following articulates with both the tibia and the fibula?	Talus	Femur	Patella	Calcaneus
+appendicular/ms-0-118	The skeleton of the free lower limbs has ____ bones.
+appendicular/ms-3-8	Which of the following statements about joints is INCORRECT?	A suture is a typical fibrous joint	The shoulder joint is more mobile than the hip joint	The plane joint is the least mobile synovial joint	The temporomandibular joint includes both condylar and plane joints	The vertebral disc is an amphiarthrosis
+appendicular/ms-4-5	Which pairing of structure and corresponding joint is correct?
+appendicular/d-mus-appendicular-1	After a fall on an outstretched hand, a patient has tenderness in the anatomical snuffbox but a normal X-ray. What should be done?	Inject a steroid	Go home and rest	Immobilize it as a scaphoid fracture and repeat imaging in two weeks	Operate immediately
+appendicular/d-mus-appendicular-2	Wrist drop follows a midshaft humeral fracture. Where does the injured nerve run?	Surgical neck	Radial groove	Within the biceps	Behind the medial epicondyle
+appendicular/d-mus-appendicular-3	A blow to the lateral knee injures the medial side. Which three structures are classically damaged?	Lateral collateral ligament, patella, posterior cruciate ligament	Medial collateral ligament, medial meniscus, anterior cruciate ligament	Common fibular nerve, popliteal artery, semitendinosus	Patellar ligament, fibula, tibia
+axial/ms-0-95	Which of the following is inferior to the pubic symphysis and helps distinguish a male from a female pelvis?	Pubic angle	Subpubic angle	Subpubic arch	Pubic angle and subpubic arch
+axial/ms-0-103	=	the spinous process	the transverse process	the vertebral head	the vertebral foramen
+axial/ms-0-105	On the dorsal side of the body, floating ribs attach to ____.	Lumbar vertebrae	Thoracic vertebrae	Sternum	7th rib
+axial/ms-0-107	Which of the following articulate(s) at the sternal angle?
+axial/ms-0-109	Which part of the rib articulates with the transverse process of the vertebra?	Head	Tubercle	Costal angle	Shaft
+axial/ms-3-4	Which of the following pairs of bone marker and ligament or gland is wrong?
+axial/d-mus-axial-1	A patient cannot extend the big toe and has numbness of the lateral leg with a normal knee reflex. Which intervertebral disc has herniated?
+axial/d-mus-axial-2	In a lumbar puncture, which layer is pierced last, going from outside to inside?	Ligamentum flavum	Arachnoid mater	Supraspinous ligament	Posterior longitudinal ligament
+axial/d-mus-axial-3	The distance between which two points is the hardest passage in judging whether a vaginal delivery is possible?	The two iliac crests	Pubic symphysis to umbilicus	The two ischial spines	The two acetabula
+bone-histo/d-mus-bone-histo-1	From where do osteoclasts originate?	Hematopoietic monocyte lineage	Osteocytes	Chondrocytes	Mesenchymal stem cells
+bone-histo/d-mus-bone-histo-2	Which cell is most abundant in bone, senses mechanical stress and secretes sclerostin?	Osteoblast	Bone-lining cell	Osteoclast	Osteocyte
+bone-histo/d-mus-bone-histo-3	What is the greatest concern when a child's fracture passes through the growth plate?	That bone stops growing in length early	Osteomyelitis	Infection	Osteopetrosis
+bone-skull/ms-0-98	Sinuses are not found in the ____.	Sphenoid bone	Frontal bone	Temporal bone	Maxillae
+bone-skull/ms-0-99	Which of the following is not found as a part of the temporal bone?	Zygomatic process	Mastoid process	External acoustic meatus	Sella turcica
+bone-skull/ms-0-100	Which of the following are not facial bones?	Parietal bones	Maxillae	Lacrimal bones	Palatine bones
+bone-skull/ms-0-101	Which suture separates the temporal bones from the parietal bones?	Coronal suture	Squamous suture	Lambdoid suture	Frontal suture
+bone-skull/ms-0-102	Which of the following does not contribute to the wall of the orbits?	Sphenoid bone	Frontal bone	Nasal bone	Zygomatic bone
+bone-skull/ms-0-106	____ is not found in the sphenoid bone.	Optic canal	Jugular foramen	Foramen spinosum	Foramen ovale
+bone-skull/ms-0-108	=	Sphenoid bone	Ethmoid bone	Palatine bone	Maxillary bone
+bone-skull/ms-3-3	Which of the following descriptions is correct?	The anterior fontanelle is the first to close	The nasal septum consists of the perpendicular plate of the palatine bone, the vomer and the septal cartilage	The middle meningeal artery passes deep to the pterion	The styloid process is a structure palpable in surface anatomy	The marker that divides anterior and posterior cleft lip and palate is the greater palatine foramen
+bone-skull/ms-3-5	Which pairing of structure and bone is correct?
+bone-skull/ms-3-7	Which of the following is NOT a site through which a cranial nerve (CN) passes?
+bone-skull/ms-3-10	Which of the following is NOT located in, or partly formed by, the greater wing of the sphenoid bone?
+bone-skull/d-mus-bone-skull-1	After a car accident, a patient has clear fluid from the nose and bruising around both eyes. Which structure is most likely fractured?	Cribriform plate	Occipital bone	Parietal bone	Mandible
+bone-skull/d-mus-bone-skull-2	Bruising behind the ear, facial paralysis on the same side and hearing loss suggest a fracture of?	Petrous part of the temporal bone	Frontal bone	Greater wing of the sphenoid	Zygomatic bone
+bone-skull/d-mus-bone-skull-3	What does a bulging fontanelle in an infant indicate?	Normal growth	Dehydration	Increased intracranial pressure	Vitamin D deficiency
+head-back/ms-4-9	Which of the following depresses the soft palate?
+head-back/ms-4-22	Continuing from the previous question, what is the function of that muscle?
+head-back/ms-4-27	Which of the following muscles originate from the transverse process? (1) Levator scapulae (2) Longissimus capitis (3) Rotatores spinalis
+head-back/d-mus-head-back-1	The mandible deviates to the right on opening. Which nerve is damaged?	Left V3	Left XII	Right VII	Right V3
+head-back/d-mus-head-back-2	Which muscle makes the ear "pop" open during a yawn?	Tensor veli palatini	Buccinator	Stapedius	Palatoglossus
+head-back/d-mus-head-back-3	A patient's head tilts to the right with the face turned to the left, and there is a hard cord on the right side of the neck. Which muscle is involved?	Left sternocleidomastoid	Left trapezius	Right sternocleidomastoid	Right splenius capitis
+lower-limb/h-ll1	When a patient stands on the right leg, the pelvis drops to the left. What is damaged?	Right superior gluteal nerve	Left superior gluteal nerve	Right inferior gluteal nerve	Left femoral nerve
+lower-limb/h-ll2	Which nerve mainly supplies the medial compartment of the thigh?	Femoral nerve	Obturator nerve	Sciatic nerve	Inferior gluteal nerve
+lower-limb/h-ll3	After a cast compresses the head of the fibula, a patient cannot dorsiflex the foot. Which nerve is injured?	Tibial nerve	Common fibular nerve	Femoral nerve	Saphenous nerve
+lower-limb/d-mus-lower-limb-1	Where does numbness appear first in anterior compartment syndrome?	Sole	Heel	Lateral leg	Between the first and second toes
+lower-limb/d-mus-lower-limb-2	A patient cannot stand on tiptoe and has lost the Achilles reflex. Which nerve root is involved?
+lower-limb/d-mus-lower-limb-3	Why are gluteal intramuscular injections given in the upper outer quadrant?	To avoid the sciatic nerve and the major gluteal vessels	There is no sensation there	The muscle is thickest there	Absorption is slowest
+membrane/ms-15-9	Which statement about the difference between graded potentials and action potentials is correct?	Action potentials can summate until threshold, after which they cannot	Action potentials have no refractory period, so they can be conducted continuously	Graded potentials cannot summate, so the signal gradually fades	Graded potentials vary in amplitude and decrease with conduction distance
+membrane/ms-15-10	Which of the following descriptions of synapses is INCORRECT?	A neuron receives only one type of synaptic input, so it maintains a constant excitatory (EPSP) or inhibitory (IPSP) postsynaptic potential	They can transmit current directly to generate a potential	When excitatory synapses are activated, the probability or frequency of action potentials increases	When inhibitory synapses are activated, the probability or frequency of action potentials decreases
+membrane/ms-15-11	Sodium ions are distributed at different concentrations on the two sides of a cell. The energy that drives sodium by simple diffusion from the high to the low concentration side is:	Thermal energy	Chemical energy	Potential energy	Mechanical energy
+membrane/ms-15-13	Which statement about the generation of action potentials in the nerve cell membrane is INCORRECT?	Sodium channels in skeletal muscle cells become inactivated after membrane depolarization	The refractory period is partly determined by the gating status of sodium channels	The after-hyperpolarization is determined mainly by the gating status of sodium channels	The gating status of sodium channels is affected by the resting membrane potential
+membrane/d-mus-membrane-1	A patient with tetrodotoxin poisoning is conscious but completely paralyzed. Why?	It blocks potassium channels	It opens sodium channels	It inhibits the Na⁺/K⁺ pump	It blocks voltage-gated sodium channels
+membrane/d-mus-membrane-2	What happens to the resting potential when a cell is bathed in sodium-free solution?	Almost no change	Marked hyperpolarization	It becomes positive	It becomes 0
+membrane/d-mus-membrane-3	What finally happens to a cell when its Na⁺/K⁺ pump is poisoned?	No change at all	Firing stops immediately but size is unchanged	It shrinks	It swells
+msk-embryo/h-em1	What is the final fate of the notochord, which appears early in the embryo, during formation of the spine?	It ossifies and becomes part of the vertebra	It becomes a synovial joint	It forms cartilaginous joints	It regresses and is confined to the intervertebral disc
+msk-embryo/h-em2	Which of the following is derived from the notochord?	Body of the vertebra	Nucleus pulposus	Anulus fibrosus	Vertebral arch
+msk-embryo/h-em3	Which of the following is NOT formed by intramembranous ossification?	Maxilla	Mandible	Petrous part of the temporal bone	Parietal bone
+msk-embryo/h-em4	Which structure is NOT related in origin to the second pharyngeal arch?	Incus	Styloid process	Stylohyoid ligament	Lesser horn of the hyoid bone
+msk-embryo/h-em5	In which location is the muscle tissue NOT derived from mesoderm?	Intercostal region	Iris	Heart	Digestive tract
+msk-embryo/h-em6	Which statement about the development of the cranium is INCORRECT?	It arises from the mesenchyme surrounding the brain	Part of the neurocranium forms by fusion of several cartilages	The viscerocranium is the main protective structure of the brain	The first and second pharyngeal arches take part in forming the cartilaginous viscerocranium
+msk-embryo/h-em7	Which of the following arises from mesenchymal cells of the sclerotome of the somites?	Vertebra	Nucleus pulposus	Cranium	Appendicular skeleton
+msk-embryo/d-mus-msk-embryo-1	An extra set of digits grows on the little-finger side as a mirror image. Which region is abnormal?	Dorsal ectoderm	Somite	=	=
+msk-embryo/d-mus-msk-embryo-2	Each vertebra is formed from halves of two adjacent sclerotomes. What is the advantage?	The bone is harder	One extra bone forms	The spinal cord is shorter	The myotome bridges the intervertebral disc and can move the spine
+msk-embryo/d-mus-msk-embryo-3	What does a hemivertebra (failure of one half to form) cause?	Congenital scoliosis	Lumbar lordosis	Disc herniation	Spina bifida
+muscle-general/h-mg1	If a muscle crosses behind a joint (other than the knee), what is it most likely to do when it contracts?	Flex	Extend	Abduct	Adduct
+muscle-general/h-mg2	Teres major and teres minor both arise from the lateral border of the scapula. Why do they rotate the arm in opposite directions?	Different nerves	Different lengths	One inserts on the front of the humerus and the other on the back	Their origins are on different sides
+muscle-general/h-mg3	Which muscle both flexes the hip and extends the knee?	Vastus lateralis	Rectus femoris	Sartorius	Semitendinosus
+muscle-general/h-mg4	Which nerve mainly supplies the extensors of the posterior compartment of the forearm?	Musculocutaneous nerve	Median nerve	Ulnar nerve	Radial nerve
+muscle-general/h-mg5	What does the name sternocleidomastoid tell you?	Function and shape	Origin and insertion	Size and depth	Nerve and blood supply
+muscle-general/d-mus-muscle-general-1	What role does the triceps play during elbow flexion?	Antagonist	Fixator	Synergist	Agonist
+muscle-general/d-mus-muscle-general-2	What are pennate muscles better suited for than parallel muscles?	Great force over a small range	Rapid movement over a large range	Eye movement	Facial expression
+muscle-general/d-mus-muscle-general-3	To what is muscle force mainly proportional?	Physiological cross-sectional area	Number of nuclei	Tendon length	Length
+muscle-histo/d-mus-muscle-histo-1	A section shows branching cells with a single central nucleus and intercalated discs. What tissue is it?	Cardiac muscle	Skeletal muscle	Tendon	Smooth muscle
+muscle-histo/d-mus-muscle-histo-2	Where are the T-tubules located in cardiac muscle?	M line	There are no T-tubules	A–I junction	Z line
+muscle-histo/d-mus-muscle-histo-3	Which of the following does not change in length during muscle contraction?	A band	H zone	I band	The whole sarcomere
+muscle-physio/ms-13-4	When skeletal muscle relaxes, what happens?	Calcium diffuses out of the sarcoplasmic reticulum	Calcium is actively transported into the sarcoplasmic reticulum	Calcium is actively transported out of the sarcoplasmic reticulum	(option missing)
+muscle-physio/ms-15-2	Rigor mortis appears several hours after death, with muscle contracture and stiff joints that make the limbs hard to bend. Which of the following is most closely related to its cause?	Decrease in the total amount of Mg2+	Decrease in the metabolism of Ca2+	Return of the large amount of cytoplasmic calcium to the terminal cisternae of the sarcoplasmic reticulum	Gradual cessation of oxidative phosphorylation and insufficient ATP
+muscle-physio/ms-15-3	A basketball player makes a long-distance jump shot from the far end of the court instead of a short shot under the basket. What must his muscles do to accomplish this?	Lower the frequency of stimulation to prolong contraction	Reduce the effect of the refractory period	Recruit and excite more motor units	Inhibit acetylcholinesterase at the neuromuscular junction
+muscle-physio/ms-15-5	If Ca2+ is removed from the extracellular fluid and muscle cells are then directly stimulated electrically, how does contraction change?	Both skeletal and smooth muscle contraction weaken	Smooth muscle contraction weakens, while skeletal muscle is unaffected	Neither skeletal nor smooth muscle contraction is affected	Skeletal muscle contraction weakens, while cardiac muscle is unaffected
+muscle-physio/ms-15-6	Which statement about the sliding filament mechanism is correct?	Neither the I band nor the H zone shortens	The Z line slides between two transverse tubules	Thin filaments slide inward toward the center of the A band	Thick and thin filaments themselves shorten, causing the sarcomere to shorten
+muscle-physio/ms-15-22	During skeletal muscle contraction, ______ binds to ______ and triggers a series of contractile reactions.
+muscle-physio/ms-15-25	How does botulinum toxin inhibit excitation at the skeletal neuromuscular junction?	It inhibits acetylcholine release from the axon terminal	It competes for acetylcholine receptors on the muscle membrane	It inhibits acetylcholinesterase	It inhibits the Na+-K+ pump
+muscle-physio/ms-15-26	What is the main cause of death in botulinum toxin poisoning?	Tightness of the facial muscles	Cardiac arrest	Inability of the respiratory muscles to contract	Loss of gastrointestinal motility
+muscle-physio/ms-15-27	Which statement about the optimal length of skeletal muscle is most appropriate?	At this length, stimulation produces maximal contractile tension	Physiologically, this length is usually the resting muscle length	At this length, thick and thin filaments can form the most cross bridges	All of the above
+muscle-physio/ms-15-28	What mainly determines the contractile force of a single skeletal muscle fiber?	Number of activated motor units	Number of activated cross bridges	Extracellular calcium concentration	Size of the motor unit
+muscle-physio/ms-15-30	To which protein does intracellular Ca2+ bind during smooth muscle contraction?
+muscle-physio/ms-15-31	Skeletal muscle contraction requires calcium because calcium:	Causes ATP hydrolysis to produce energy	Causes actin to swing	Allows actin to bind myosin	Causes myosin to be phosphorylated and swing
+muscle-physio/ms-15-32	What does it mean that muscle contraction is an E-C coupling event (choose the best answer)?	A change in membrane potential occurs before contraction	Contraction further triggers action potentials	An action potential in the muscle cell then triggers contraction	The action potential and contraction occur simultaneously
+muscle-physio/ms-15-33	Too low a concentration of which of the following prevents muscle from relaxing?	Calcium ions	=	Creatine	=
+muscle-physio/ms-15-34	Myasthenia gravis is an autoimmune disease usually caused by antibodies against which of the following?	Adrenergic receptor	Acetylcholine receptor	Acetylcholinesterase	Dopamine receptor
+muscle-physio/ms-15-35	When a muscle cell lacks ATP, its intracellular calcium concentration:	Decreases, because the calcium channel of the sarcoplasmic reticulum (SR) cannot open without ATP	Increases, because the SR calcium channel cannot close without ATP	Decreases, because the SR calcium pump cannot move calcium from the SR to the cytoplasm without ATP	Increases, because the SR calcium pump cannot return calcium from the cytoplasm to the SR without ATP
+muscle-physio/ms-15-36	Contraction of a muscle without change in length is called isometric contraction. Which of the following is a feature or example of it?	Tension does not change in isometrically contracting muscle	Muscle must contract isometrically to perform work	Withdrawal of the hand from a hot object is due to isometric contraction of the arm muscles	Muscles contracting to maintain a fixed posture are contracting isometrically
+muscle-physio/ms-15-42	Which of the following is NOT a function of skeletal muscle?	Maintaining body temperature	Maintaining posture	Promoting circulation	Spontaneous contraction
+muscle-physio/ms-15-43	Binding of calcium to which of the following triggers skeletal muscle contraction?
+muscle-physio/ms-15-59	Which neurotransmitter is released from motor neurons?	Epinephrine	Norepinephrine	Acetylcholine	Dopamine
+muscle-physio/ms-16-25	Which statement about the motor end plate is true?	It refers to the axon terminal of the motor neuron	Acetylcholine (ACh) receptors are present on it	The ACh receptor is a calcium channel	The end plate potential (EPP) it produces obeys the all-or-none law
+muscle-physio/ms-16-27	Which statement about the thigh muscles of sprinters versus marathon runners is most appropriate?	Sprinters' muscle cells contain more mitochondria	Sprinters' muscle fibers are usually smaller in diameter	Sprinters' motor units are usually larger	Sprinters usually produce less lactic acid during energy metabolism
+muscle-physio/d-mus-muscle-physio-1	What allows smooth muscle to contract for a long time without fatigue?	A large number of mitochondria	Myoglobin	The latch state, in which cross bridges stay attached after dephosphorylation	Continuous nerve firing
+muscle-physio/d-mus-muscle-physio-2	Why does skeletal muscle force increase with stimulation frequency?	More ATP	Calcium cannot be taken up in time and accumulates	Higher action potentials	The muscle lengthens
+muscle-physio/d-mus-muscle-physio-3	Why does active tension fall when the initial length is too long?	ATP is depleted	Nerve fatigue	Less overlap of thick and thin filaments	Insufficient calcium
+trunk/h-tr1	Which two muscle groups are mainly used in quiet inspiration?	Diaphragm and external intercostals	Internal intercostals and abdominal muscles	Sternocleidomastoid and scalenes	Transversus abdominis and innermost intercostals
+trunk/h-tr2	At what level does the esophagus pass through the diaphragm?
+trunk/h-tr3	What lies behind the rectus abdominis below the arcuate line?	A complete posterior sheath	Only the transversalis fascia and peritoneum	Aponeurosis of the internal oblique	Inguinal ligament
+trunk/h-tr4	Where does an indirect inguinal hernia emerge?	Medial to the inferior epigastric artery	Deep ring, lateral to the inferior epigastric artery	Femoral ring	Umbilical ring
+trunk/h-tr5	Which muscle loops behind the rectum and maintains the anorectal angle?	Obturator internus	Coccygeus	Puborectalis	Piriformis
+trunk/d-mus-trunk-1	A lump appears in the middle of the groin during straining, medial to the inferior epigastric artery. What is it?	Femoral hernia	Direct hernia	Indirect hernia	Umbilical hernia
+trunk/d-mus-trunk-2	Why are femoral hernias in middle-aged women especially prone to strangulation?	The margins of the femoral ring are rigid ligaments	There is no peritoneum	The bowel is too large	It is close to the bladder
+trunk/d-mus-trunk-3	What does a patient with a complete spinal cord injury below C5 use to breathe?	Diaphragm	Abdominal muscles	Intercostal muscles	Scalenes
+upper-limb/ms-12-24	Which of the following muscles originate from the medial epicondyle? I. flexor carpi radialis II. flexor carpi ulnaris III. flexor digitorum profundus IV. flexor pollicis longus V. palmaris longus VI. pronator teres
+upper-limb/h-ul1	Which muscle is mainly responsible for the first 15 degrees of arm abduction?	Deltoid	Supraspinatus	Serratus anterior	Pectoralis major
+upper-limb/h-ul2	The medial border of the scapula sticks out when a patient pushes against a wall. Which nerve is injured?	Long thoracic nerve	Axillary nerve	Suprascapular nerve	Thoracodorsal nerve
+upper-limb/h-ul3	What is most likely after a fracture of the surgical neck of the humerus?	Wrist drop	Deltoid weakness and numbness of the lateral shoulder	Claw hand	Inability to oppose the thumb
+upper-limb/d-mus-upper-limb-1	A patient cannot start the first 15 degrees of shoulder abduction but can continue once the arm is lifted by someone else. Which muscle is involved?	Teres major	Subscapularis	Supraspinatus	Deltoid
+upper-limb/d-mus-upper-limb-2	After axillary lymph node dissection for breast cancer, the scapula sticks out when pushing against a wall. Which nerve was injured?	Long thoracic nerve	Axillary nerve	Thoracodorsal nerve	Musculocutaneous nerve
+upper-limb/d-mus-upper-limb-3	When making the OK sign, the thumb and index finger can only press flat and cannot form a circle; skin sensation is normal. What is damaged?	Superficial branch of the radial nerve	Ulnar nerve	Anterior interosseous nerve	Median nerve at the wrist

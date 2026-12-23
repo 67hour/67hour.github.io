@@ -58,6 +58,7 @@ def build():
             k=f"{c}/{q['id']}";o=[str(x) for x in q.get("options",[])];K=kind(q);C["全部"]+=1;r={}
             h=hand.get((s,k))
             if h:
+                assert len(h) in (1,len(o)+1),(s,k,"選項數不符",len(h)-1,len(o))
                 en=[h[0] if h[0]!="=" else q["stem"]]+[a if b=="=" else b for a,b in zip(o,h[1:]+["="]*(len(o)-len(h)+1))]
                 assert len(en)==len(o)+1,(s,k,len(en),len(o));bad=[x for x in en if HZ.search(x)];assert not bad,(s,k,bad)
                 r["en"]=en;C["英文版：翻譯"]+=1
