@@ -261,5 +261,5 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
           o?el("button",{type:"button",class:"lnk",onclick(){if(!this.dataset.a){this.dataset.a=1;this.textContent="再按一次刪除，作答紀錄會留著";return}put({...o,gone:1});if(S.rounds)delete S.rounds[o.id];if(S.focus==="x:"+o.id)delete S.focus;save();location.hash="#/exams"}},"刪除這場"):null))};
     draw();return [el("p",{class:"mut"},el("a",{href:"#/exams"},"我的考試")),el("h1",{},o?"編輯考試":"加一場考試"),box];
   }
-  return{home,go:goView,exams,units,plan,focus,coming,live,begin,brief};
+  return{pace:()=>Plan.pace(S.log).m,home,go:goView,exams,units,plan,focus,coming,live,begin,brief};
 })();

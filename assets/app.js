@@ -363,7 +363,7 @@ function table(name,rows,all){
     el("td",{class:"bar"},x.total?[el("span",{class:"track","aria-hidden":"true"},el("i",{style:`width:${x.now}%`})),x.now+"%"]:"—"),
     el("td",{},el("span",{class:"lv0 "+c},x.total?w:rd?"只有重點":"待加教材"))]};
   return el("div",{class:"tw"},el("table",{class:"power"},
-    el("thead",{},el("tr",{},[name,"已做","首答正確率","目前掌握","判讀"].map(h=>el("th",{scope:"col"},h)))),
+    el("thead",{},el("tr",{},[name,"已做","首答正確率","最近答對占比","判讀"].map(h=>el("th",{scope:"col"},h)))),
     el("tbody",{},rows.map(r=>el("tr",{class:r[2].length||r[3]?null:"none"},el("th",{scope:"row"},el("a",{href:r[0]},r[1])),cells(score(r[2]),r[3])))),
     el("tfoot",{},el("tr",{},el("th",{scope:"row"},"合計"),cells(score(all))))));
 }
@@ -374,7 +374,7 @@ function weakest(qs){
 }
 const legend=()=>el("details",{},el("summary",{},"這些數字怎麼算"),el("ul",{},
   el("li",{},"首答正確率：每題只算第一次作答。重做背到答案不會讓它變高，最接近真實考試表現。"),
-  el("li",{},"目前掌握：最近一次答對的題數 ÷ 全部題數。還沒做的題目算不會。"),
+  el("li",{},"最近答對占比：最近一次答對的題數 ÷ 全部題數。還沒做的題目也在分母裡，所以剛開始會很低。"),
   el("li",{},`判讀看首答正確率：80% 以上穩固、60–79% 尚可、低於 60% 待補。做滿 ${MIN} 題才判讀。門檻是本站自訂，不是學校的及格標準。`),
   el("li",{},"只計選擇題，圖像測驗不計分。")));
 
@@ -890,7 +890,7 @@ const V={
       const w=el("p",{class:"cta"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"));const q=window.Cell?.quip("read",{sid:s.id});if(q)w.after(q)}},S.step[k]?.teach?"再讀完一次了":"這章讀懂了"));
       Guide.sid=s.id;const t=Guide.teach(d.teach,g,d.flow,d.qs,d.nat),R=lastRun()||runs().filter(x=>!x.done&&x.cur).sort((a,b)=>b.t-a.t)[0];
       body=reader(t,s,c,[w,beside(s,c),el("p",{class:"mut src"},"教材來源："+(/^依據/m.test(d.teach)?"見這一頁開頭的「依據」":"課程講義、上課內容、共筆和歷屆考題")+"。"+(d.upd?`最後更新 ${d.upd}。`:"")+"內容由 AI 協助整理，還沒有老師校對，和老師說的不同時以老師為準。")]);
-      if(sec){const ret=S.ret&&Date.now()-S.ret.t<36e5?S.ret.h:R?.cur?"#/run/"+R.id:null;if(ret)body.push(el("div",{class:"retbar"},el("a",{class:"btn pri",href:ret},ret==="#/go"?"回到這回合":"回到剛才那一題")));
+      if(sec){const ret=S.ret&&Date.now()-S.ret.t<36e5?S.ret.h:R?.cur?"#/run/"+R.id:null;if(ret)body.push(el("div",{class:"retbar"},el("a",{class:"btn pri",href:ret},ret==="#/go"?"回到這回合":ret==="#/power"?"回到護照":"回到剛才那一題")));
         if(BACKY==null)setTimeout(()=>{const h=t.querySelectorAll(":scope>h2")[sec-1];if(h){h.classList.add("aim");h.scrollIntoView({block:"start"})}},120)}
     }
     else body=calm?reader(md(d.notes),s,c,[el("p",{class:"cta"},el("button",{class:"pri",onclick(){mark(k,"read");this.replaceWith(nx("read"))}},"我讀完了")),beside(s,c)])
