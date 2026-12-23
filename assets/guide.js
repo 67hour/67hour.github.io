@@ -22,12 +22,14 @@ window.Guide=(()=>{
   /* 上課：data/<科目>/<章>.teach.txt。::flow 流程、::vs 對照、::fig 課.圖、::main 這章的圖解、::pic 真實圖編號、::ask 想一想 */
   const photos=l=>el("div",{class:"photos"},l.map(q=>el("figure",{},PIC(q,q.name),el("figcaption",{},el("b",{},q.name),bold(q.how)))));
   function teach(src,g,flow,qs){
-    const box=el("article",{class:"teach"}),heads=[];let buf=[];
+    const box=el("article",{class:"teach"}),heads=[];let buf=[];const st=Object.fromEntries(secStats(qs||[]).map(x=>[x.k.split("/s").pop(),x]));
+    /* 每一節讀完，接著練這一節的題目 */
+    const close=()=>{const x=st[heads.length];if(!x||heads[heads.length-1].textContent.includes("想深一層"))return;box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"這一節考過什麼"),el("span",{},(x.past?`考古 ${x.past} 題`:`練習 ${x.qs.length} 題`)+"，"+(x.done?`你答對 ${x.good} / ${x.done}`:"你還沒測過"))),el("a",{class:"btn",href:"#/sec/"+x.k},`練 ${Math.min(10,x.qs.length)} 題`)))};
     const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
     const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#|-].*)$/gm,"$1\n")))};
     for(const l of src.split("\n")){
       const m=/^::(\w+) ?(.*)$/.exec(l);
-      if(l.startsWith("## ")){flush();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
+      if(l.startsWith("## ")){flush();if(heads.length)close();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
       if(l.startsWith("> ")){box.append(el("p",{class:"lead"},bold(l.slice(2))));continue}
       if(!m){buf.push(l);continue}
       flush();const [,k,x]=m;
@@ -39,7 +41,7 @@ window.Guide=(()=>{
       else if(k==="main"&&flow)box.append(flowFigure(flow,el));
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }
-    flush();
+    flush();close();
     box.querySelector(".route")?.append(el("b",{},"這章的路線"),el("ol",{},heads.map(h=>el("li",{},el("button",{type:"button",onclick:()=>h.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},h.textContent.replace(/^\d+\. /,""))))));
     return box;
   }

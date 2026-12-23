@@ -19,11 +19,16 @@ def chars():
     for x in ix["subjects"]: t += "".join(y["title"] for y in x.get("sets") or [])
     t += "".join(map(chr, range(32, 127))) + "，。、：；？！（）「」．·—–…→−％０１２３４５６７８９一二三四五六日月年週天分題章節科學期考前後上下大中小"
     return sorted({c for c in t if c.isprintable()})
+def lessons():
+    """上課每一節的標題也用宋體"""
+    t = "".join(l for f in R.glob("data/*/*.teach.txt") for l in f.read_text(encoding="utf-8").splitlines() if l.startswith("## "))
+    return {c for c in t if c.isprintable()}
 if __name__ == "__main__":
-    C = "".join(chars()); (R/"assets/fonts/chars.txt").write_text(C, encoding="utf-8")
+    B = set(chars()); A = B | lessons()
     for n, f in OUT.items():
+        C = "".join(sorted(A if n == "serif" else B)); (R/f"assets/fonts/{n}.txt").write_text(C, encoding="utf-8")
         i = subprocess.run(["fc-scan", "--format", "%{index}|%{family[0]}\n", str(SRC/f)], capture_output=True, text=True).stdout.splitlines()
         k = next(x.split("|")[0] for x in i if x.endswith(" TC"))
         o = R/f"assets/fonts/{n}.woff2"
-        subprocess.run([sys.executable, "-m", "fontTools.subset", str(SRC/f), f"--font-number={k}", f"--text-file={R/'assets/fonts/chars.txt'}", "--flavor=woff2", "--layout-features=kern,palt,halt,liga", "--desubroutinize", f"--output-file={o}"], check=True)
+        subprocess.run([sys.executable, "-m", "fontTools.subset", str(SRC/f), f"--font-number={k}", f"--text-file={R/f'assets/fonts/{n}.txt'}", "--flavor=woff2", "--layout-features=kern,palt,halt,liga", "--desubroutinize", f"--output-file={o}"], check=True)
         print(n, len(C), "字", o.stat().st_size//1024, "KB")
