@@ -45,7 +45,7 @@ const Trust=(()=>{
     let L=[];try{L=await get("data/regrade.json",1)}catch{return 0}
     for(const [k,f] of Object.entries(window.Crew?.fix||{}))if(f.patch?.answer)L.push({k,at:f.at});
     if(!L.length)return 0;const last={};for(const [k,t] of S.log)last[k]=Math.max(last[k]||0,t);let n=0;
-    for(const {k,at} of L){const t=+new Date(at),l=last[k]||+new Date(S.cards[k]?.f?.last_review||0);if(!S.q[k]||l>=t)continue;delete S.q[k];delete S.cards[k];if(S.guess?.[k]){delete S.guess[k];last1("guess",k,0)}(S.rgd||={})[k]=at;n++}
+    for(const {k,at} of L){const t=+new Date(at),l=last[k]||+new Date(S.cards[k]?.f?.last_review||0);if(!S.q[k]||l>=t)continue;delete S.q[k];delete S.cards[k];if(S.conf)delete S.conf[k];if(S.guess?.[k]){delete S.guess[k];last1("guess",k,0)}(S.rgd||={})[k]=at;n++}
     if(n)save();return n;
   }
 
@@ -67,6 +67,6 @@ const Trust=(()=>{
       el("h2",{},"自動檢查"),el("p",{},`程式檢查了 ${T.q} 題：題號、答案、選項、翻譯、圖片和連結。結果：${Object.entries(r.audit).filter(([,v])=>v).map(([k,v])=>`${k} ${v}`).join("、")||"沒有問題"}。這只代表格式沒壞，不代表醫學內容正確。`),
       el("p",{},"看到不對的地方，在題目下面或每章最後按「回報」。")];
   }
-  return{vary,foot,q,regrade,page,load};
+  return{vary,foot,q,regrade,page,load,doubt:k=>DB.has(k)};
 })();
 V.trust=t=>Trust.page(t);

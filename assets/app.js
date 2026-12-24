@@ -26,7 +26,7 @@ function plan(key,ok){
 }
 /* q：n 作答次數、f 第一次是否答對、l 最近一次是否答對。again＝同一輪內重做，只更新最近一次 */
 function grade(key,ok,again){
-  const h=S.q[key];if(h){h.n++;h.l=+ok}else S.q[key]={n:1,f:+ok,l:+ok};
+  const h=S.q[key];Crowd.note(key,ok,again,!h);if(h){h.n++;h.l=+ok}else S.q[key]={n:1,f:+ok,l:+ok};(S.conf||={})[key]=3;
   const t=today();(S.day[t]||=[0,0])[ok?0:1]++;S.log.push([key,Date.now(),+ok]);if(S.log.length>5000)S.log.splice(0,500);
   if(!again)plan(key,ok);window.Cell?.mark(ok);
 }
@@ -242,9 +242,9 @@ function drill(items,done,o={}){
     function check(rest){
       const ok=right(x,[...sel]);
       opts.forEach((b,i)=>{b.disabled=true;b.removeAttribute("aria-pressed");if(x.ans.includes(i))b.classList.add("ok");else if(sel.has(i))b.classList.add("no")});conf?.remove();
-      if(!rest){ok?R.hit++:R.miss++;tally();grade(x.key,ok,it.seen!=null);setConf(x.key,0);back(it,ok);R.cur={k:x.key,pick:[...sel],need:it.need,seen:it.seen};snap();save()}
+      if(!rest){ok?R.hit++:R.miss++;tally();grade(x.key,ok,it.seen!=null);if(S.guess?.[x.key]){delete S.guess[x.key];last1("guess",x.key,0)}back(it,ok);R.cur={k:x.key,pick:[...sel],need:it.need,seen:it.seen};snap();save()}
       const n=el("button",{class:"pri",onclick:next},q.length?"下一題":"看結果",kbd("Enter"));
-      out.replaceChildren(explain(x,ok,false,[...sel],0,it.need>0?(ok?"再答對一次就過關。":"隔幾題會再出現，補對兩次才過關。"):""),confbar(x,ok),report(x),rest?"":window.Cell?.side(ok,x.key)||"",el("div",{class:"nextbar"},n));keys=()=>{};
+      out.replaceChildren(explain(x,ok,false,[...sel],0,it.need>0?(ok?"再答對一次就過關。":"隔幾題會再出現，補對兩次才過關。"):""),guessbar(x,ok),Crowd.line(x)||"",report(x),rest?"":window.Cell?.side(ok,x.key)||"",el("div",{class:"nextbar"},n));keys=()=>{};
       if(o.run)LEAVE=()=>{if(box.isConnected&&R.cur){R.cur.y=Math.round(scrollY);snap();save()}};
       if(rest)return;n.focus({preventScroll:true});
       const low=out.getBoundingClientRect().top-innerHeight*.52;if(low>0)scrollBy({top:low,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
@@ -311,11 +311,9 @@ const backto=(x,ok,more)=>el("div",{class:"backto"},x.r?el("a",{href:"#/"+x.r[0]
 const explain=(x,ok,plain,sel,here,more)=>(x.occ&&occOpen(x.key),el("div",{class:"ex"},plain?inl("p","正解 "+letters(x)):el("p",{class:"verdict "+(ok?"ok":"no")},el("b",{},ok?"答對了":"答錯了"),ok?null:el("span",{},"正解 "+letters(x))),x.any?el("p",{},isNat(x)?"官方公告這些答案都給分。":"這幾個答案都算對。"):null,x.explain?inl("p","**為什麼**　"+Terms.fix(x.explain,x.key)):isNat(x)?el("p",{class:"mut"},"這題還沒有詳解"+(x.r?"，先看下面這一節。":"。")):null,whys(x,sel),plain||here?null:backto(x,ok,more),...extra(x)));
 const letters=x=>x.ans.map(i=>"ABCDEFGH"[i]).join(x.any?" 或 ":"、");
 const report=x=>window.Crew?Crew.tools(x):"";
-/* 作答時有沒有把握：1 猜的、2 不太確定、3 有把握。猜的和衝刺共用 S.guess；重做一次就清掉 */
-const CF={3:"有把握",2:"不太確定",1:"用猜的"};
-const setConf=(k,v)=>{const g=v===1;if(!!S.guess?.[k]!==g){S.guess||={};g?S.guess[k]=1:delete S.guess[k];last1("guess",k,g)}S.conf||={};if(v)S.conf[k]=v;else if(k in S.conf)delete S.conf[k];else return;last1("conf",k,!!v)};
-const confbar=(x,ok)=>{const say=el("span",{class:"mut",role:"status"}),b=[3,2,1].map(v=>el("button",{type:"button","aria-pressed":String(S.conf?.[x.key]===v),onclick(){const on=S.conf?.[x.key]!==v;setConf(x.key,on?v:0);b.forEach((z,i)=>z.setAttribute("aria-pressed",String(on&&[3,2,1][i]===v)));say.textContent=!on?"":ok?v===3?"":"記下了，會放進錯題本的「答對但沒把握」。":v===3?"記下了：有把握卻答錯，最值得回去看。":"記下了。";save()}},CF[v]));return el("div",{class:"cfb",role:"group","aria-label":"剛才作答時有沒有把握"},el("span",{},"剛才作答時"),...b,say)};
-const shaky=sid=>Object.keys(S.q).filter(k=>S.q[k].l===1&&(S.guess?.[k]||S.conf?.[k]<3)&&(!sid||k.startsWith(sid+"/"))),sureWrong=sid=>wrongs(sid).filter(k=>S.conf?.[k]===3);
+/* 作答時有沒有把握：預設有把握（S.conf[題]=3），按「我是猜的」才記成猜的（和衝刺共用 S.guess）。v57 以前的作答沒有這個紀錄 */
+const guessbar=(x,ok)=>{const say=el("span",{class:"mut",role:"status"}),on=()=>!!S.guess?.[x.key],b=el("button",{type:"button","aria-pressed":String(on()),onclick(){const g=!on();S.guess||={};g?S.guess[x.key]=1:delete S.guess[x.key];last1("guess",x.key,g);save();b.setAttribute("aria-pressed",String(g));b.textContent=g?"記下了：這題是猜的":"我是猜的";say.textContent=g&&ok?"會放進錯題本的「猜對的」。":""}},on()?"記下了：這題是猜的":"我是猜的");return el("div",{class:"cfb"},b,say)};
+const shaky=sid=>Object.keys(S.guess||{}).filter(k=>S.q[k]?.l===1&&(!sid||k.startsWith(sid+"/"))),sureWrong=sid=>wrongs(sid).filter(k=>S.conf?.[k]===3&&!S.guess?.[k]);
 
 /* 選擇題：整組作答後一次批改 */
 function quiz(qs,after,fin){
@@ -576,7 +574,7 @@ const sets=(s,qs,more)=>{const l=(s.sets||[]).map(t=>[t,qs.filter(SETS[t.key]||(
 /* 有認圖題的科目 */
 const OCC=new Set(["intro-human","musculoskeletal","cardiopulmonary","neuroscience","digestive","renal-endo-repro"]);
 const DBT=new Set(["cardiopulmonary","digestive","epidemiology","micro-immuno","musculoskeletal","neuroscience","renal-endo-repro"]);
-const tools=(s,has)=>el("div",{class:"tabs"},el("a",{class:"btn",href:"#/practice/"+s.id},"篩選練習"),OCC.has(s.id)?el("a",{class:"btn",href:"#/occ/"+s.id},"認圖"):null,DBT.has(s.id)?el("a",{class:"btn",href:"#/doubt/"+s.id},"想問老師的題目"):null,el("a",{class:"btn",href:"#/analysis/"+s.id},"考題分析"),has?el("a",{class:"btn",href:"#/sheet/"+s.id},"速記表"):null,el("a",{class:"btn",href:"#/compare/"+s.id},"比較表"),OCC.has(s.id)||s.id==="parasitology"?el("a",{class:"btn",href:"#/station",onclick(){S.stf={...S.stf,sid:s.id};save()}},"跑台"):null,el("a",{class:"btn",href:"#/roots"},"字根表"),el("a",{class:"btn",href:"#/exam/"+s.id},"模擬考"));
+const tools=(s,has)=>el("div",{class:"tabs"},el("a",{class:"btn",href:"#/practice/"+s.id},"篩選練習"),el("a",{class:"btn",href:"#/papers/"+s.id},"歷屆考卷"),OCC.has(s.id)?el("a",{class:"btn",href:"#/occ/"+s.id},"認圖"):null,DBT.has(s.id)?el("a",{class:"btn",href:"#/doubt/"+s.id},"想問老師的題目"):null,el("a",{class:"btn",href:"#/analysis/"+s.id},"考題分析"),has?el("a",{class:"btn",href:"#/sheet/"+s.id},"速記表"):null,el("a",{class:"btn",href:"#/compare/"+s.id},"比較表"),OCC.has(s.id)||s.id==="parasitology"?el("a",{class:"btn",href:"#/station",onclick(){S.stf={...S.stf,sid:s.id};save()}},"跑台"):null,el("a",{class:"btn",href:"#/roots"},"字根表"),el("a",{class:"btn",href:"#/exam/"+s.id},"模擬考"));
 /* 有圖解課的科目，在最前面放兩個入口 */
 const guides=s=>{const tile=(h,a,b,c)=>el("a",{class:"sc",href:h},el("small",{},a),el("b",{},b),el("span",{},c)),mid=partOf(s)==="期中";
   if(s.guide&&!mid)return el("section",{},el("div",{class:"scs"},tile("#/guide/"+s.id,"圖解課","12 課連貫讀","一步一步亮起來的圖，最後考自己講一次"),tile("#/aim/"+s.id,"出題整理","期末怎麼考","各單元配分和 39 張考點卡")));
@@ -734,21 +732,22 @@ async function mindmap(title,d,k){
 }
 
 /* ---------- 練習區：篩選 ---------- */
-const KIND={all:"全部",neg:"否定題",combo:"組合題",case:"情境題"};
+const KIND={all:"全部",neg:"否定題",combo:"組合題",case:"情境題",img:"圖片題",multi:"複選題"};
 const kind=q=>/①/.test(q.stem)?"combo":/錯誤|不正確|不是|不屬|無關|不適當|不恰當|不可能|不會|不包括|不包含|最不|最無|EXCEPT|NOT |FALSE|WRONG|wrong|false/.test(q.stem)?"neg":/\d+\s*歲|病人|患者|year-old|patient/.test(q.stem)?"case":"plain";
 const seg=(name,opts,val,on)=>el("div",{class:"fld",role:"group","aria-label":name},el("span",{},name),el("div",{class:"tabs"},Object.entries(opts).map(([k,t])=>el("button",{type:"button","aria-pressed":String(k===String(val)),onclick:()=>on(k)},t))));
 async function practice(sid,only){
   const s=subject(sid),cs=(only?chapters(s):inPart(s,withNat(s,chapters(s)))).filter(c=>c.ready),pool=[];for(const c of cs)for(const q of (await chapter(sid,c.id)).qs)pool.push({q,c:c.id});
-  const f=S.pf[sid]={ch:[],src:"all",st:"all",kind:"all",kw:"",n:"20",how:"one",...S.pf[sid]};if(only&&cs.some(c=>c.id===only)&&f.last!==only){f.ch=[only];f.last=only}
-  f.ch=f.ch.filter(x=>cs.some(c=>c.id===x));
-  const all=()=>{const w=f.kw.trim().toLowerCase();return pool.filter(({q,c})=>(!f.ch.length||f.ch.includes(c))&&(f.src==="all"||(f.src==="nat"?isNat(q):f.src==="past"?isPast(q)&&!isNat(q):!isPast(q)))
-    &&(f.st==="all"||(f.st==="new"?!S.q[q.key]:f.st==="bad"?S.q[q.key]?.l===0:f.st==="low"?S.q[q.key]?.l===1&&(S.guess?.[q.key]||S.conf?.[q.key]<3):S.fav[q.key]))&&(f.kind==="all"||kind(q)===f.kind)&&(!w||(q.stem+q.options.join(" ")+(q.tags||[]).join(" ")+(q.explain||"")+(q.zh||"")+(q.ozh||[]).join(" ")+q.source).toLowerCase().includes(w))).map(x=>x.q)},hits=()=>langPool(all());
+  const papers=[...new Set(pool.filter(x=>isPast(x.q)).map(x=>x.q.source))].sort((a,b)=>a.localeCompare(b,"zh-Hant",{numeric:true})),f=S.pf[sid]={paper:"",ch:[],src:"all",st:"all",kind:"all",kw:"",n:"20",how:"one",...S.pf[sid]};if(only&&cs.some(c=>c.id===only)&&f.last!==only){f.ch=[only];f.last=only}
+  f.ch=f.ch.filter(x=>cs.some(c=>c.id===x));if(!papers.includes(f.paper))f.paper="";await Trust.load().catch(()=>{});
+  const all=()=>{const w=f.kw.trim().toLowerCase();return pool.filter(({q,c})=>(!f.ch.length||f.ch.includes(c))&&(f.src==="all"||(f.src==="nat"?isNat(q):f.src==="past"?isPast(q)&&!isNat(q):f.src==="rep"?q.rep?.length:f.src==="dbt"?Trust.doubt(q.key):!isPast(q)))&&(!f.paper||q.source===f.paper)
+    &&(f.st==="all"||(f.st==="new"?!S.q[q.key]:f.st==="bad"?S.q[q.key]?.l===0:f.st==="low"?S.q[q.key]?.l===1&&S.guess?.[q.key]:f.st==="sure"?S.q[q.key]?.l===0&&S.conf?.[q.key]===3&&!S.guess?.[q.key]:S.fav[q.key]))&&(f.kind==="all"||(f.kind==="img"?q.image||q.fig:f.kind==="multi"?isMulti(q):kind(q)===f.kind))&&(!w||(q.stem+q.options.join(" ")+(q.tags||[]).join(" ")+(q.explain||"")+(q.zh||"")+(q.ozh||[]).join(" ")+q.source).toLowerCase().includes(w))).map(x=>x.q)},hits=()=>langPool(all());
   const out=el("div"),body=el("div",{class:"filter"});
   const draw=()=>{save();const h=hits(),n=f.n==="all"?h.length:Math.min(+f.n,h.length),set=k=>v=>{f[k]=v;draw()};
     body.replaceChildren(
       cs.length>1?el("div",{class:"fld",role:"group","aria-label":"章節"},el("span",{},"章節（可複選，不選就是全部）"),el("div",{class:"tabs"},cs.map(c=>el("button",{type:"button","aria-pressed":String(f.ch.includes(c.id)),onclick(){f.ch=f.ch.includes(c.id)?f.ch.filter(x=>x!==c.id):[...f.ch,c.id];draw()}},c.title)))):"",
-      pool.some(x=>isNat(x.q))&&pool.some(x=>!isNat(x.q))?seg("來源",{all:"全部",past:"學校考古",nat:"國考",new:"練習題"},f.src,set("src")):"",
-      seg("範圍",{all:"全部",new:"沒做過",bad:"答錯過",low:"答對但沒把握",fav:"收藏"},f.st,set("st")),seg("題型",KIND,f.kind,set("kind")),
+      seg("來源",Object.fromEntries([["all","全部"],["past","學校考古",x=>isPast(x)&&!isNat(x)],["nat","國考",isNat],["new","練習題",x=>!isPast(x)],["rep","重複考過",x=>x.rep?.length],["dbt","答案有爭議",x=>Trust.doubt(x.key)]].filter(([k,,t])=>!t||f.src===k||pool.some(x=>t(x.q)))),f.src,set("src")),
+      papers.length>1?el("div",{class:"fld"},el("label",{for:"pp"},"只看哪一份"),el("select",{id:"pp",onchange(){f.paper=this.value;draw()}},el("option",{value:""},`全部 ${papers.length} 份`),papers.map(p=>el("option",{value:p,selected:p===f.paper},p)))):"",
+      seg("範圍",{all:"全部",new:"沒做過",bad:"答錯過",sure:"有把握卻答錯",low:"猜對的",fav:"收藏"},f.st,set("st")),seg("題型",KIND,f.kind,set("kind")),
       seg("題數",{5:"5",10:"10",20:"20",30:"30",50:"50",all:"全部"},f.n,set("n")),langPick(all(),draw),seg("作答方式",{one:"逐題看答案",set:"整組批改",flip:"翻卡"},f.how,set("how")),
       share(h,n)?el("p",{class:"mut"},share(h,n)):"",
       el("div",{class:"tabs"},h.length?el("button",{class:"pri go",onclick(){const l=evenly(h,n);if(f.how!=="set")return goRun(l.map(q=>({q,flip:f.how==="flip"||undefined})),{back:[only?`#/practice/${sid}/${only}`:"#/practice/"+sid,"回篩選"]});panel.replaceWith(out);out.replaceChildren(el("p",{},el("button",{onclick:route},"回到篩選")),...quiz(l));scrollTo(0,0)}},`開始，${n} 題`):null,el("span",{class:"mut","aria-live":"polite",style:"align-self:center"},h.length?`符合 ${h.length} 題`:"沒有符合的題目，放寬條件試試。")))};
@@ -1019,6 +1018,7 @@ const V={
     if(!qs.length)return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"考題分析"),el("p",{},"還沒有考古或國考題可以分析。")];
     const k={neg:0,combo:0,case:0,plain:0};qs.forEach(q=>k[kind(q)]++);const en=qs.filter(q=>!/[\u4e00-\u9fff]/.test(q.stem)).length,pc=n=>Math.round(n/qs.length*100)+"%";
     return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"考題分析"),el("dl",{class:"nums"},[[qs.length,"考古與國考"],[pc(k.neg),"問「何者錯誤」"],[pc(k.combo),"①②③ 組合題"],[pc(en),"英文題幹"]].map(([n,t])=>el("div",{},el("dt",{},t),el("dd",{},""+n)))),
+      await Crowd.hard(s),
       ...(()=>{const st=secStats(qs).filter(x=>x.past).sort((a,b)=>b.past-a.past),mx=st[0]?.past||1,nm=k=>chapters(s).find(c=>c.id===k.split("/")[1])?.title||"";
         return st.length?[el("h2",{},"最常考的 15 節"),el("p",{class:"mut"},"點一列就練那一節。題目依內容自動歸到上課的各節，少數可能放錯。國考題不算在這裡。"),el("ol",{class:"exlist"},st.slice(0,15).map(x=>el("li",{},el("a",{class:"exgo",href:"#/sec/"+x.k},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.past/mx*100}%`})),el("small",{},`${nm(x.k)}．考古 ${x.past} 題，${told(x)}`)),el("a",{class:"lnk",href:"#/"+x.k,"aria-label":"讀「"+x.t+"」"},"讀這節"))))]
           :[el("h2",{},"最常考的 15 個主題"),el("p",{class:"mut"},"點主題直接練。主題用關鍵字自動分類，會有少數放錯。"),bars(topics(qs).filter(t=>t.k!=="綜合").sort((a,b)=>b.past-a.past).slice(0,15).map(t=>[t.k,t.past,`${t.past} 題，`+(t.done?`答對 ${t.good} / ${t.done}`:"未測")]),x=>`#/topic/${id}/${encodeURIComponent(x)}`)]})(),
@@ -1036,8 +1036,8 @@ const V={
     const won=wonBack(),shy=shaky(s?.id),sure=sureWrong(s?.id),grab=async(ks,t)=>{const q=[];for(const k of ks.slice(0,20)){const x=await find(k).catch(()=>null);x&&usable(x)&&q.push(x)}q.length&&run(q,t)};
     return [el("h1",{},"錯題本"),won?el("p",{class:"endn"},el("b",{},""+won)," 題第一次錯，現在會了"):null,
       l.length?el("p",{},el("a",{class:"btn pri",href:"#/win"},"收回一題，約 1 分")," ",el("button",{onclick:()=>run(l.slice(0,10),"補錯題")},l.length>10?"補最近錯的 10 題":`補這 ${l.length} 題`)):el("p",{},"目前沒有錯題。",el("a",{href:"#/practice"},"去練習")),
-      shy.length||sure.length?el("ul",{class:"wrongs cfl"},sure.length?el("li",{},el("div",{},el("b",{},"有把握卻答錯"),el("small",{},`${sure.length} 題，觀念可能記反了，先補這些`)),el("button",{class:"btn",onclick:()=>grab(sure,"有把握卻答錯")},`補 ${Math.min(20,sure.length)} 題`)):null,shy.length?el("li",{},el("div",{},el("b",{},"答對但沒把握"),el("small",{},`${shy.length} 題，重做一次還是對才算會`)),el("button",{class:"btn",onclick:()=>grab(shy,"答對但沒把握")},`重做 ${Math.min(20,shy.length)} 題`)):null):null,
-      l.length||ids.length>1?el("details",{class:"unit",open:s||S.wopen?true:null,ontoggle(){if(!s&&!!S.wopen!==this.open){S.wopen=this.open?1:0;save()}}},el("summary",{},el("b",{},"照觀念看")),l.length?el("p",{class:"mut"},"先回去讀那一節再補題。"):null,ids.length>1?el("div",{class:"tabs sbtabs"},el("a",{class:"btn",href:"#/wrong","aria-current":s?null:"page"},"全部 "+wrongs().length),ids.map(k=>el("a",{class:"btn",href:"#/wrong/"+k,"aria-current":s?.id===k?"page":null},subject(k).title+" "+by[k].length))):null,
+      l.length||shy.length||ids.length>1?el("details",{class:"unit",open:s||S.wopen?true:null,ontoggle(){if(!s&&!!S.wopen!==this.open){S.wopen=this.open?1:0;save()}}},el("summary",{},el("b",{},"照觀念看"),sure.length+shy.length?el("small",{},"也分出有把握卻答錯、猜對的"):null),shy.length||sure.length?el("ul",{class:"wrongs cfl"},sure.length?el("li",{},el("div",{},el("b",{},"有把握卻答錯"),el("small",{},`${sure.length} 題，觀念可能記反了，先補這些`)),el("button",{class:"btn",onclick:()=>grab(sure,"有把握卻答錯")},`補 ${Math.min(20,sure.length)} 題`)):null,shy.length?el("li",{},el("div",{},el("b",{},"猜對的"),el("small",{},`${shy.length} 題，重做一次還是對才算會`)),el("button",{class:"btn",onclick:()=>grab(shy,"猜對的")},`重做 ${Math.min(20,shy.length)} 題`)):null):null,
+        l.length?el("p",{class:"mut"},"先回去讀那一節再補題。"):null,ids.length>1?el("div",{class:"tabs sbtabs"},el("a",{class:"btn",href:"#/wrong","aria-current":s?null:"page"},"全部 "+wrongs().length),ids.map(k=>el("a",{class:"btn",href:"#/wrong/"+k,"aria-current":s?.id===k?"page":null},subject(k).title+" "+by[k].length))):null,
       l.length?el("p",{class:"rule"},el("b",{},"什麼時候離開錯題本"),"　最近一次答對就離開。",el("b",{},"補題的時候"),"　答錯的要在同一組裡補對兩次才過關，衝刺也一樣，免得只是猜中。"):null,
       l.length?el("ul",{class:"wrongs arty"},Object.values(g).sort((a,b)=>b.qs.length-a.qs.length).map(x=>el("li",{style:`--sub:${Art.color(x.k.split("/")[0])}`},Art.sub(x.k.split("/")[0])||"",el("div",{},el("b",{},x.t),el("small",{},`${x.c}，錯 ${x.qs.length} 題`)),el("span",{},x.read?el("a",{class:"lnk",href:"#/"+x.k},"讀這節"):null,el("button",{class:"btn",onclick:()=>run(x.qs,x.t)},`補 ${x.qs.length} 題`))))):null):null];
   },
@@ -1161,6 +1161,7 @@ const V={
     if(!Cloud.ready)return [el("h1",{},"帳號與同步"),el("p",{},"還沒有接上後端，學習紀錄只存在這台瀏覽器。站長照 README 的「雲端同步」設定完就會出現登入。"),el("a",{class:"btn",href:"#/data"},"先下載備份")];
     if(u){await Cloud.me().catch(()=>{});return [el("h1",{},"帳號與同步"),el("p",{},"目前登入：",el("b",{},u.email||""),`（${ROLE[Crew.role]}）`),el("p",{class:"mut"},"做題後約 8 秒自動上傳。換裝置登入同一個帳號，兩邊的紀錄會合併。"),
       el("div",{class:"tabs"},el("button",{class:"pri",onclick:go},"立即同步"),Crew.staff?el("a",{class:"btn",href:"#/crew"},"管理"):null,el("button",{onclick:()=>Cloud.out().then(route)},"登出")),msg,
+      Crowd.sw(),
       el("details",{},el("summary",{},"刪除帳號"),el("p",{class:"mut"},"雲端的帳號、進度和回報會立刻刪除，不能復原。這台裝置上的紀錄會留著。"),el("button",{type:"button",onclick:async e=>{const b=e.target;if(b.dataset.ok!=="1"){b.dataset.ok="1";b.textContent="確定刪除，再按一次";return}b.disabled=true;try{await Cloud.api("/rest/v1/rpc/delete_me",{method:"POST",body:"{}"});await Cloud.out();route()}catch(x){b.disabled=false;say("沒有刪除成功："+x.message,1)}}},"刪除我的帳號"))]}
     const em=el("input",{type:"email",id:"em",autocomplete:"email",required:true}),pw=el("input",{type:"password",id:"pw",autocomplete:"current-password",minlength:8,required:true}),P=await Cloud.providers();let kind="in";
     const form=el("form",{class:"start",onsubmit(e){e.preventDefault();kind=e.submitter?.value||"in";say("處理中…");
@@ -1200,10 +1201,10 @@ async function route(){
   if(a!=="go")delete document.documentElement.dataset.focus;
   const wait=setTimeout(()=>me===turn&&D.add("busy"),120);
   if(a==="cram"&&S.mode!=="sprint")mode("sprint");
-  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic","guide","aim","point","sec","occ","doubt"].includes(a)&&b?(subject(b)?V[a](b,t,t2):V.none()):["practice","exam","find","power","review","doubt","trust","compare"].includes(a)?V[a](b,t):["cram","surprise","win","taste","resume","search","data","hot","roots","account","crew","station"].includes(a)?V[a]():a==="wrong"?V.wrong(b):a==="run"?V.run(b):a==="go"?Sprint.go():a==="exams"?Sprint.exams(b):a==="cell"?Cell.page():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
+  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic","guide","aim","point","sec","occ","doubt"].includes(a)&&b?(subject(b)?V[a](b,t,t2):V.none()):["practice","exam","find","power","review","doubt","trust","compare","papers"].includes(a)?V[a](b,t):["cram","surprise","win","taste","resume","search","data","hot","roots","account","crew","station"].includes(a)?V[a]():a==="wrong"?V.wrong(b):a==="run"?V.run(b):a==="go"?Sprint.go():a==="exams"?Sprint.exams(b):a==="cell"?Cell.page():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
   catch(e){v=[el("h1",{},"這一頁載入失敗"),el("p",{},e.message+"。請確認網路後重新整理。")]}
   clearTimeout(wait);if(me!==turn)return;D.remove("busy");
-  const sj=subject(a)?a:["sec","analysis","mix","weak","guide","aim","set","practice","topic","occ","compare"].includes(a)&&subject(b)?b:null;sj?main.style.setProperty("--sub",Art.color(sj)):main.style.removeProperty("--sub");main.classList.toggle("sj",!!sj);
+  const sj=subject(a)?a:["sec","analysis","mix","weak","guide","aim","set","practice","topic","occ","compare","papers"].includes(a)&&subject(b)?b:null;sj?main.style.setProperty("--sub",Art.color(sj)):main.style.removeProperty("--sub");main.classList.toggle("sj",!!sj);
   main.replaceChildren(...v.filter(Boolean));
   document.title=(main.querySelector("h1")?.textContent||"")+"｜"+IX.title;badge();
 }
@@ -1224,5 +1225,5 @@ let early=0;const ask=()=>window.IXok?Find.open():early=1;
 addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||e.key==="/"&&!e.target.matches("input,textarea,select")&&!document.querySelector("dialog[open]")){e.preventDefault();ask()}});$("#sbtn").onclick=ask;
 $(".skip").onclick=e=>{e.preventDefault();main.focus()};
 if("serviceWorker" in navigator&&location.protocol==="https:")addEventListener("load",()=>setTimeout(()=>navigator.serviceWorker.register("sw.js").catch(()=>{}),4000));
-(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();window.IXr=1;roll();const acc=$("#acc"),lab=()=>{const t=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號";acc.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>';acc.append(el("span",{class:"lb"},t));acc.setAttribute("aria-label",t);acc.title=t;acc.dataset.s=Cloud.user?Cloud.state:"out"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;const bk=await Cloud.back();if(bk)V.fail=bk;lab();await window.Crew?.start();await Trust.regrade();Trust.load().catch(()=>{});if(Cloud.user)Cloud.me().catch(()=>{});window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
+(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();window.IXr=1;roll();const acc=$("#acc"),lab=()=>{const t=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號";acc.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>';acc.append(el("span",{class:"lb"},t));acc.setAttribute("aria-label",t);acc.title=t;acc.dataset.s=Cloud.user?Cloud.state:"out"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;const bk=await Cloud.back();if(bk)V.fail=bk;lab();await window.Crew?.start();await Trust.regrade();Crowd.send();Trust.load().catch(()=>{});if(Cloud.user)Cloud.me().catch(()=>{});window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
   document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});if(early)Find.open();await Cell.start();await visit()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();
