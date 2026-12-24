@@ -13,7 +13,7 @@ const Crowd=(()=>{
     if(busy||!on()||!S.attq?.length)return;busy=true;
     /* 換帳號時，不把上一個人的作答算到這個人 */
     const id=Cloud.user.id;S.attq=S.attq.filter(x=>x[3]===id);const l=S.attq.slice(0,200);
-    try{if(l.length){await Cloud.api("/rest/v1/attempts?on_conflict=user_id,key,n",{method:"POST",headers:{Prefer:"resolution=ignore-duplicates,return=minimal"},body:JSON.stringify(l.map(([key,n,ok])=>({key,n,ok:!!ok})))});S.attq=S.attq.slice(l.length)}save()}catch(e){/* 留著，下次再傳 */}finally{busy=false}
+    try{if(l.length){await Cloud.api("/rest/v1/attempts?on_conflict=user_id,key,n",{method:"POST",headers:{Prefer:"resolution=ignore-duplicates,return=minimal"},body:JSON.stringify(l.map(([key,n,ok])=>({key,n,ok:!!ok})))});S.attq=S.attq.slice(l.length)}/* 只存本機：呼叫 save() 會讓學習紀錄的同步重新倒數 */try{localStorage.setItem("bs",JSON.stringify(S))}catch{}}catch(e){/* 留著，下次再傳 */}finally{busy=false}
     if(l.length===200&&S.attq.length&&S.attq.length%200===0)send();
   }
   /* 一章一起抓，十分鐘內不重抓 */
