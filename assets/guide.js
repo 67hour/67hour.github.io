@@ -30,7 +30,7 @@ window.Guide=(()=>{
     /* 每一節讀完，接著練這一節的題目 */
     const close=()=>{const x=st[heads.length];if(x?.past>=3)heads[heads.length-1].dataset.p=`考古 ${x.past} 題`;if(!x||heads[heads.length-1].textContent.includes("想深一層")){if(nat?.["s"+heads.length]){box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"國考考過這一節"))));natbar(heads.length)}return}box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"這一節考過什麼"),el("span",{},(x.past?`考古 ${x.past} 題`:`練習 ${x.qs.length} 題`)+"，"+(x.done?`現在會 ${x.good} / ${x.done}`:"你還沒測過"))),el("a",{class:"btn",href:"#/sec/"+x.k},`練 ${Math.min(10,x.qs.length)} 題`)));natbar(heads.length)};
     const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
-    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#|-].*)$/gm,"$1\n")))};
+    const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#|-].*)$/gm,"$1\n").replace(/^(\|.*)\n(?=[^\n|])/gm,"$1\n\n").replace(/^(- .*)\n(?=[^\n -])/gm,"$1\n\n")))};
     for(const l of src.split("\n")){
       const m=/^::(\w+) ?(.*)$/.exec(l);
       if(l.startsWith("## ")){flush();if(heads.length)close();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
