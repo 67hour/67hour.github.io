@@ -484,3 +484,6 @@ html[data-mode][data-theme]{
   & .occch{list-style:none;padding:0;margin:26px 0 0}& .occch li{border-top:1px solid var(--line)}& .occch a{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;padding:14px 0;text-decoration:none;color:inherit}& .occch small{color:var(--mut)}& .occch a:hover b{text-decoration:underline;text-underline-offset:4px}
 }
 html[data-mode][data-theme] .dbt{border-top:1px solid var(--line);padding:18px 0 22px}html[data-mode][data-theme] .dbt .stem{font-weight:650;margin:0 0 8px}html[data-mode][data-theme] .dbt ol{margin:0 0 12px;padding-left:1.6em}html[data-mode][data-theme] .dbt li{margin:2px 0}html[data-mode][data-theme] .dbt li.ok{font-weight:650}
+/* 本站畫的教學圖 */
+html[data-mode][data-theme] .drw{background:var(--card);border:1px solid var(--line);border-radius:var(--r-chip);padding:14px}html[data-mode][data-theme] .drw svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;font-family:var(--f-body)}
+@media(max-width:760px){html[data-mode][data-theme] .drw{padding:10px 6px;margin-inline:-8px}}

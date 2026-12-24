@@ -25,6 +25,15 @@ for s in json.loads((R / "index.json").read_text())["subjects"]:
             if any(not (0 <= l["x"] <= 100 and 0 <= l["y"] <= 100) for l in j["labels"]): bad.append(f"標籤位置超出範圍 {f}")
 import re as _re
 occ = 0
+draw = set(_re.findall(r"^  (\w+)\(\)\{", (R.parent/"assets/draw.js").read_text(encoding="utf-8"), _re.M)); pics = 0
+for f in R.glob("*/*.teach.txt"):
+    for l in f.read_text(encoding="utf-8").splitlines():
+        m = _re.match(r"::(img|draw) ([^|]+)\|(.*)", l)
+        if not m: continue
+        pics += 1
+        if m[1] == "img" and not (R.parent/"assets/ax"/(m[2]+".webp")).exists(): bad.append(f"課文缺圖 {f.name} {m[2]}")
+        if m[1] == "draw" and m[2] not in draw: bad.append(f"沒有這張自繪圖 {f.name} {m[2]}")
+        if not m[3].split("|")[-1].strip(): bad.append(f"圖沒有說明 {f.name} {m[2]}")
 for f in R.glob("*/*.occ.json"):
     for o in json.loads(f.read_text(encoding="utf-8")):
         if not (R.parent/"assets/ax"/(o["n"]+".webp")).exists(): bad.append(f"認圖缺圖 {o['n']}")
@@ -49,4 +58,4 @@ if shutil.which("node"):
     for f in [*(R.parent/"assets").glob("*.js"), R.parent/"sw.js"]:
         r = subprocess.run(["node", "--check", str(f)], capture_output=True, text=True)
         if r.returncode: bad.append(f"程式語法錯誤 {f.name}：{r.stderr.splitlines()[-4:]}")
-print("\n".join(bad) or f"通過，共 {n} 題，另有認圖 {occ} 題"); sys.exit(bool(bad))
+print("\n".join(bad) or f"通過，共 {n} 題，另有認圖 {occ} 題、課文圖 {pics} 張"); sys.exit(bool(bad))

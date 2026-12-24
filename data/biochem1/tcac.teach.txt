@@ -2,6 +2,7 @@
 依據：今年生化（一）期末共筆 Ch16、114 期末考古；電子傳遞鏈依課本。
 ## 1. 大門：PDC 是單行道
 Pyruvate 進粒線體，被 PDC 剪掉一個碳，變成 acetyl-CoA。**回不去**，所以脂肪酸不能淨做葡萄糖。
+::img b0780|470x352|pyruvate 進粒線體|1 拿掉一個碳變成 CO₂，2 電子交給 NAD⁺，3 接上 CoA。三件事都在 PDC 上做完。
 要五個輔因子：**TPP、lipoate、CoA、FAD、NAD⁺**。
 ::vs 關：磷酸化|kinase 動手;ATP、NADH、acetyl-CoA 多，表示能量夠 || 開：去磷酸化|phosphatase 動手;Ca²⁺（肌肉在動）、胰島素（有糖）
 Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打開 pyruvate carboxylase，改去做 OAA。
@@ -11,6 +12,7 @@ Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打
 ## 2. TCA：轉一圈，收四次電子
 ::flow 2C＋4C|citrate（6C） > 5C|放 CO₂、NADH > 4C|放 CO₂、NADH > 回到 OAA|GTP、FADH₂、NADH
 一圈：**3 NADH、1 FADH₂、1 GTP、2 CO₂**。
+::img o2971|1270x1406|檸檬酸循環|3、4、8 得 NADH，6 得 FADH₂，5 得 GTP。3 和 4 同時放出 CO₂。粉紅色是剛進來的兩個碳：第一圈放掉的不是它們。
 控制在三個不可逆步驟：citrate synthase、**isocitrate dehydrogenase**、α-ketoglutarate dehydrogenase。能量多（ATP、NADH）就慢下來。Succinate → fumarate 是可逆的。
 ::q n-bio-15,bn-33
 **Aconitase** 用鐵硫簇當活性中心，這就是考古說的 Fe。
@@ -18,6 +20,7 @@ Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打
 植物和細菌有 **glyoxylate cycle**，跳過兩個放 CO₂ 的步驟，所以能把脂肪變成糖。人沒有。
 ## 3. 電子傳遞鏈：下樓梯，順便把水打上去
 ::flow NADH → I|送 4 個 H⁺ > FADH₂ → II|送 0 個 > III|送 4 個 > IV|送 2 個，把電子給**氧**變成水
+::img b0743|1280x942@Texas A&M University 生物系|電子傳遞鏈和 ATP 合成酶|紅箭頭是 H⁺ 被打到膜間腔。注意複合體 II 沒有紅箭頭，它不打 H⁺。最右邊 H⁺ 流回來，推動 ATP 合成酶。
 NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈ 2.5 ATP、FADH₂ ≈ 1.5 ATP**。每次給兩個電子，一個電子就是 5 個 H⁺。
 | 誰 | 從哪進電子 |
 |---|---|
@@ -32,6 +35,7 @@ NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈
 ## 5. 堵住和漏水：看耗氧就會分
 ::vs 堵住：耗氧下降|I：rotenone;III：antimycin A;IV：CN⁻、CO;ATP synthase：oligomycin || 漏水：耗氧上升|DNP、UCP1（棕色脂肪）;質子漏回來，沒經過水車;ATP 少、**發熱**
 **Oligomycin** 堵水車，質子塞住，耗氧停；再加 **DNP** 讓質子漏掉，電子又能走，**耗氧恢復還更快**，但不做 ATP。
+::draw oxy|耗氧的曲線怎麼讀|線往下愈陡，耗氧愈快。oligomycin 讓線變平；DNP 讓它又往下掉，而且更陡；最後 CN⁻ 擋住複合體 IV，加什麼都沒用。圖是示意。
 ::q n-bio-17,n-bio-16
 ::ask 加了 oligomycin 後耗氧停下來，再加 DNP 耗氧又恢復，為什麼？ || Oligomycin 堵住水車，質子回不來，電子推不動。DNP 讓質子從別處漏回來，壓力解除，電子又能跑，但不做 ATP。
 ## 6. 想深一層

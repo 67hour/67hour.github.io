@@ -6,11 +6,14 @@
 所以吃飽時肝才大量收糖，平常讓給別人。
 ## 2. 糖解：先花 2，再賺 4
 ::flow 第 1 步|花 ATP（hexokinase） > 第 3 步|花 ATP（**PFK-1，總開關**） > 第 4 步|一個六碳切成兩個三碳 > 第 6 步|得 NADH > 第 7、10 步|各得 ATP
+::img o2951|1097x1486|糖解前半：花 2 ATP|看右側的 ATP → ADP：第 1 步和第 3 步各花一個。第 4 步把六碳切成兩個三碳，第 5 步把 DHAP 變成 G3P。
+::img o2952|1050x1175|糖解後半：賺 4 ATP|第 6 步得 NADH，第 7 步和第 10 步得 ATP。圖上只畫一個三碳，一個葡萄糖有兩個，所以全部乘二。
 三碳有兩個，所以後半段都乘二：賺 4 花 2，**淨得 2 ATP、2 NADH**。
 **不可逆的三步：1、3、10**。
 ::q bn-15,bn-16,bn-17,n-bio-3
 ## 3. 沒有氧氣時：發酵是為了 NAD⁺
 第 6 步需要 NAD⁺。沒有氧氣，NADH 送不出去，NAD⁺ 用完糖解就停。把 pyruvate 變成乳酸，就能**換回 NAD⁺**，不是為了多賺 ATP。
+::img b0752|1280x960@Texas A&M University 生物系|乳酸發酵|看中間的圈：糖解把 NAD⁺ 變成 NADH，做乳酸再把 NADH 變回 NAD⁺。多做的不是 ATP，是 NAD⁺。
 **紅血球**沒有粒線體，只能靠糖解。Pyruvate kinase 缺乏時 ATP 不夠，紅血球破掉，就是溶血性貧血；共筆補充現在有藥 mitapivat 能把它固定在活性形狀。
 **Pyruvate kinase** 缺乏時，前面的 **2,3-BPG 堆積**，氧解離曲線右移，組織比較容易拿到氧，所以貧血的症狀比想像中輕。
 ## 4. 糖質新生：繞過三個單行道
@@ -18,6 +21,8 @@
 ::flow Pyruvate → OAA|粒線體裡，pyruvate carboxylase，**biotin**、ATP > OAA → PEP|PEPCK，**GTP** > F1,6BP → F6P|FBPase-1 > G6P → 葡萄糖|G6Pase，**只有肝和腎有**
 OAA 出不了粒線體，要先變成 **malate** 搭車出去，順便把 NADH 帶到細胞質給後面用。
 做一個葡萄糖要 4 ATP、2 GTP、2 NADH，比糖解賺的貴很多。
+::img o2983|1004x1500|糖質新生前半|第 1 步加 CO₂（biotin、ATP），第 2 步用 GTP 做出 PEP，這兩步合起來繞過 pyruvate kinase。第 3 到 7 步就是糖解倒著走。
+::img o2984|1039x1398|糖質新生後半|第 9 步和第 11 步都是加水、拿掉磷酸，不會做出 ATP。它們分別繞過 PFK-1 和 hexokinase。
 數高能分子：從 2 個 pyruvate 做 1 個葡萄糖要 **4 ATP、2 GTP、2 NADH**，三種都用到。糖質新生的專屬四個酵素：pyruvate carboxylase、PEPCK、FBPase-1、G6Pase，用來繞過糖解的三個單行道；題目問哪一步不可逆，選 **pyruvate → OAA**。
 ::q bn-20,bn-29,bn-18
 ## 5. 誰在指揮：F2,6BP
