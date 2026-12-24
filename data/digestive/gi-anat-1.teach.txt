@@ -61,6 +61,7 @@
 ::q dg-1-20,dg-11-6
 胃的背後是**網膜囊**，唯一的門是**網膜孔**：
 ::flow 前|肝十二指腸韌帶（門靜脈三寶） > 後|**下腔靜脈** > 上|肝尾葉 > 下|十二指腸第一段
+::real https://upload.wikimedia.org/wikipedia/commons/3/37/Greater_omentum_1.jpg|960x720@Anatomist90@CC BY-SA 3.0|*大網膜|像圍裙從胃大彎垂下來。把它往上翻，才看到 transverse colon 和小腸。
 ::q dg-11-58,dg-11-98,dg-11-2,dg-11-64,h-ga3
 ::ask 夾住網膜孔前面的韌帶，肝還在出血，血從哪裡來？ || 肝動脈和門靜脈都被夾住了，剩下的只有**肝靜脈或下腔靜脈**。這是創傷手術判斷出血來源的方法。
 ::q h-ga4

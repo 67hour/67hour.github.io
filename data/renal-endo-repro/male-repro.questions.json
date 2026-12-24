@@ -1599,5 +1599,150 @@
    "硝酸甘油是**給** NO。",
    ""
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Seminiferous_tubule_and_sperm.jpg/960px-Seminiferous_tubule_and_sperm.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seminiferous_tubule_and_sperm.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "ovarian follicle（卵巢濾泡）",
+   "renal tubule（腎小管）",
+   "seminiferous tubule（細精管）",
+   "epididymis（副睪）"
+  ],
+  "answer": 2,
+  "explain": "**seminiferous tubule（細精管）**。由外往內**一層一層愈來愈小**：精原、精母、精細胞。左上粉紅色在管子外面的是 Leydig cell。",
+  "name": "seminiferous tubule（細精管）",
+  "how": "由外往內**一層一層愈來愈小**：精原、精母、精細胞。左上粉紅色在管子外面的是 Leydig cell。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "中間會有一顆大卵子。",
+   "只有一層立方細胞。",
+   "",
+   "上皮整齊，表面有長長的 stereocilia。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Epididymis_high_mag.jpg/960px-Epididymis_high_mag.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Epididymis_high_mag.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "trachea（氣管）",
+   "epididymis（副睪）",
+   "seminiferous tubule（細精管）",
+   "seminal vesicle（精囊）"
+  ],
+  "answer": 1,
+  "explain": "**epididymis（副睪）**。上皮很高很整齊，表面有**長長的 stereocilia**，洞裡有精子。",
+  "name": "epididymis（副睪）",
+  "how": "上皮很高很整齊，表面有**長長的 stereocilia**，洞裡有精子。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "上皮是纖毛加 goblet cell，下面有軟骨。",
+   "",
+   "裡面是很多層不同階段的細胞。",
+   "皺褶會連成網。"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Vas_deferens.jpg/960px-Vas_deferens.jpg",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Vas_deferens.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "vas deferens（輸精管）",
+   "ureter（輸尿管）",
+   "uterine tube（輸卵管）",
+   "muscular artery（肌肉型動脈）"
+  ],
+  "answer": 0,
+  "explain": "**vas deferens（輸精管）**。洞很小，**外面三層平滑肌厚得誇張**，所以摸起來像硬繩子。",
+  "name": "vas deferens（輸精管）",
+  "how": "洞很小，**外面三層平滑肌厚得誇張**，所以摸起來像硬繩子。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "肌肉比較薄，洞像星星，內襯移形上皮。",
+   "洞裡塞滿分枝的皺褶。",
+   "內側會有一條波浪狀的彈性膜。"
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Seminal_vesicle.JPG/960px-Seminal_vesicle.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Seminal_vesicle.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "uterine tube（輸卵管）",
+   "gallbladder（膽囊）",
+   "seminal vesicle（精囊）",
+   "prostate（前列腺）"
+  ],
+  "answer": 2,
+  "explain": "**seminal vesicle（精囊）**。黏膜皺褶細長、**互相連起來像蜂窩**。做果糖，占精液最多。",
+  "name": "seminal vesicle（精囊）",
+  "how": "黏膜皺褶細長、**互相連起來像蜂窩**。做果糖，占精液最多。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "皺褶也多，但會看到纖毛細胞。",
+   "皺褶短，表面是單層柱狀上皮，沒有平滑肌圍成的圈。",
+   "",
+   "腺體散在平滑肌中間，常有 corpora amylacea。"
+  ]
+ },
+ {
+  "id": "ph5",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Histology_of_normal_prostate.jpg/960px-Histology_of_normal_prostate.jpg",
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_prostate.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "mammary gland（乳腺）",
+   "thyroid gland（甲狀腺）",
+   "prostate（前列腺）",
+   "seminal vesicle（精囊）"
+  ],
+  "answer": 2,
+  "explain": "**prostate（前列腺）**。腺體邊緣**一折一折像鋸齒**，散在粉紅色的平滑肌和纖維中間。",
+  "name": "prostate（前列腺）",
+  "how": "腺體邊緣**一折一折像鋸齒**，散在粉紅色的平滑肌和纖維中間。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "腺體外面是脂肪和結締組織，沒有平滑肌。",
+   "濾泡是圓的，裝滿 colloid。",
+   "",
+   "皺褶會連成網，腺體之間沒有這麼多肌肉。"
+  ]
  }
 ]

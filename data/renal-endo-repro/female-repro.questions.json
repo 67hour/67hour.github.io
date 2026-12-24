@@ -2061,5 +2061,179 @@
    "主要在懷孕**早期**。",
    "很少。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Human_ovarian_follicle.jpg/960px-Human_ovarian_follicle.jpg",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_ovarian_follicle.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "corpus luteum（黃體）",
+   "growing ovarian follicle（生長中的卵巢濾泡）",
+   "Graafian follicle（成熟濾泡）",
+   "primordial follicle（原始濾泡）"
+  ],
+  "answer": 1,
+  "explain": "**growing ovarian follicle（生長中的卵巢濾泡）**。中間大顆的是 oocyte，外面粉紅色一圈是 **zona pellucida**，再外面好幾層 granulosa cell，還沒有空腔。",
+  "name": "growing ovarian follicle（生長中的卵巢濾泡）",
+  "how": "中間大顆的是 oocyte，外面粉紅色一圈是 **zona pellucida**，再外面好幾層 granulosa cell，還沒有空腔。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "沒有卵子。",
+   "",
+   "會有很大的 antrum。",
+   "外面只有一層扁扁的細胞。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Graafian_Follicle,_Human_Ovary_(3595817584).jpg/960px-Graafian_Follicle,_Human_Ovary_(3595817584).jpg",
+  "by": "Ed Uthman",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Graafian_Follicle,_Human_Ovary_(3595817584).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "corpus albicans（白體）",
+   "primary follicle（初級濾泡）",
+   "Graafian (tertiary) follicle（成熟濾泡）",
+   "corpus luteum（黃體）"
+  ],
+  "answer": 2,
+  "explain": "**Graafian (tertiary) follicle（成熟濾泡）**。有一個**很大的空腔 antrum**，卵子被推到一邊，坐在 cumulus oophorus 上。",
+  "name": "Graafian (tertiary) follicle（成熟濾泡）",
+  "how": "有一個**很大的空腔 antrum**，卵子被推到一邊，坐在 cumulus oophorus 上。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "是一塊粉紅色的疤。",
+   "還沒有空腔。",
+   "",
+   "排卵後才有，裡面沒有卵子。"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Corpus_albicans.JPG/960px-Corpus_albicans.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Corpus_albicans.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "Graafian follicle（成熟濾泡）",
+   "primordial follicle（原始濾泡）",
+   "corpus luteum（黃體）",
+   "corpus albicans（白體）"
+  ],
+  "answer": 3,
+  "explain": "**corpus albicans（白體）**。**一塊淡粉紅色、幾乎沒有細胞的疤**，是黃體退化剩下的。",
+  "name": "corpus albicans（白體）",
+  "how": "**一塊淡粉紅色、幾乎沒有細胞的疤**，是黃體退化剩下的。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會有空腔和卵子。",
+   "很小，在皮質邊緣。",
+   "細胞大又多，還在做 progesterone。",
+   ""
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Uterus_(myometrium).JPG/960px-Uterus_(myometrium).JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Uterus_(myometrium).JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "endometrium（子宮內膜）",
+   "perimetrium（子宮外膜）",
+   "myometrium（子宮肌層）",
+   "skeletal muscle（骨骼肌）"
+  ],
+  "answer": 2,
+  "explain": "**myometrium（子宮肌層）**。整片都是**一束一束的平滑肌**，中間夾著血管，沒有腺體。",
+  "name": "myometrium（子宮肌層）",
+  "how": "整片都是**一束一束的平滑肌**，中間夾著血管，沒有腺體。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會看到很多腺體。",
+   "只是薄薄一層。",
+   "",
+   "會有橫紋，核在邊邊。"
+  ]
+ },
+ {
+  "id": "ph5",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Fallopian_tube_(lamina_propoia).JPG/960px-Fallopian_tube_(lamina_propoia).JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Fallopian_tube_(lamina_propoia).JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "uterine tube（輸卵管）",
+   "ureter（輸尿管）",
+   "seminal vesicle（精囊）",
+   "vagina（陰道）"
+  ],
+  "answer": 0,
+  "explain": "**uterine tube（輸卵管）**。洞裡塞滿**一直分枝的皺褶，像迷宮**。上皮有纖毛，把卵往子宮送。",
+  "name": "uterine tube（輸卵管）",
+  "how": "洞裡塞滿**一直分枝的皺褶，像迷宮**。上皮有纖毛，把卵往子宮送。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "皺褶只有幾個，洞像星星。",
+   "皺褶會連成網，沒有纖毛。",
+   "表面是複層鱗狀上皮。"
+  ]
+ },
+ {
+  "id": "ph6",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Vagina_(mucosa).JPG/960px-Vagina_(mucosa).JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Vagina_(mucosa).JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "vagina（陰道）",
+   "uterus（子宮）",
+   "urinary bladder（膀胱）",
+   "skin（皮膚）"
+  ],
+  "answer": 0,
+  "explain": "**vagina（陰道）**。厚厚的**複層鱗狀上皮，不角質化**，下面沒有腺體。潤滑靠血管滲出來的液體。",
+  "name": "vagina（陰道）",
+  "how": "厚厚的**複層鱗狀上皮，不角質化**，下面沒有腺體。潤滑靠血管滲出來的液體。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "表面是單層柱狀，有腺體。",
+   "是移形上皮，最上面的細胞是圓的。",
+   "表面會有角質層，還有汗腺和毛囊。"
+  ]
  }
 ]

@@ -1169,5 +1169,34 @@
    "反射正常，愈用愈沒力。",
    "反射會變弱，還會麻。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Cerebellum_Cross_Section_Purkinje_Cells_(42040995732).jpg/960px-Cerebellum_Cross_Section_Purkinje_Cells_(42040995732).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cerebellum_Cross_Section_Purkinje_Cells_(42040995732).jpg",
+  "stem": "畫面中間那個是什麼？",
+  "options": [
+   "Purkinje cell（浦金氏細胞）",
+   "multipolar motor neuron（多極運動神經元）",
+   "pyramidal cell（錐體細胞）",
+   "granule cell（顆粒細胞）"
+  ],
+  "answer": 0,
+  "explain": "**Purkinje cell（浦金氏細胞）**。大顆的細胞體**排成一排**，剛好在很密的 granular layer（右上深藍）和很空的 molecular layer（左下）中間。",
+  "name": "Purkinje cell（浦金氏細胞）",
+  "how": "大顆的細胞體**排成一排**，剛好在很密的 granular layer（右上深藍）和很空的 molecular layer（左下）中間。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "在脊髓前角，不會排成一排。",
+   "在大腦皮質，是三角形。",
+   "就是旁邊那堆又小又密的。"
+  ]
  }
 ]

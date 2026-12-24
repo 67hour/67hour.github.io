@@ -25,6 +25,7 @@
 ::vs 靠氧殺菌|NADPH oxidase → 超氧;MPO → 次氯酸 || 不靠氧|溶菌酶、defensin、lactoferrin
 ::q cp-8-24
 專業吞噬細胞：中性球、單核球／巨噬細胞、樹突細胞。**嗜鹼性球不是**。
+::img 1916|1280x301@切片：University of Michigan Medical School|五種白血球|先看顆粒：深紫蓋住核的是 basophil，橘紅粗顆粒、核兩葉的是 eosinophil，核三到五葉的是 neutrophil。沒顆粒的：腎形核是 monocyte，核又圓又大、幾乎沒有細胞質的是 lymphocyte。
 ::q cp-8-23,cp-8-29
 ## 4. 淋巴球
 T 細胞只認 **MHC 上的胜肽**，B 細胞變**漿細胞**放抗體。

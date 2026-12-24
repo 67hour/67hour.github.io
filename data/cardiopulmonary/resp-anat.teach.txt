@@ -21,6 +21,7 @@
 ::img 2306|1280x1181|喉|cricoid 是唯一完整的一圈軟骨。thyroid 和 cricoid 之間的 cricothyroid ligament 就是緊急氣切的位置。
 ::q cp-0-8,cp-0-12,cp-0-39
 這門課把**喉以下**算下呼吸道；喉只傳氣不換氣，屬於傳導部。
+::real https://upload.wikimedia.org/wikipedia/commons/9/9d/Thyroid_cartilage.jpg|960x720@Anatomist90@CC BY-SA 3.0|*喉的前面|thyroid cartilage 和 cricoid cartilage 中間那片韌帶，就是緊急打開氣道的地方。
 ::q cp-7-20
 ## 4. 聲帶
 **杓狀軟骨轉動**，聲門就開或關。
@@ -30,6 +31,7 @@
 ::flow 後環杓肌|**唯一打開**聲帶 > 側環杓、杓肌|關 > 環甲肌|拉緊，**上喉神經**外枝 > 其他全部|喉返神經
 ::q cp-8-10
 前庭襞（假聲帶）在**用力憋氣**時關上。
+::real https://upload.wikimedia.org/wikipedia/commons/8/84/Vocal_folds.jpg|960x720@Anatomist90@CC BY-SA 3.0|*從後面打開喉|上面一對是 vestibular fold（假聲帶），下面一對是 vocal fold（真的）。
 ::q cp-5-7
 ::ask 甲狀腺手術後病人聲音沙啞；如果兩邊都傷到，會怎樣？ || 一側喉返神經受傷是沙啞。兩側都傷，聲帶打不開，會喘不過氣，可能要氣切。
 ## 5. 氣管與支氣管
@@ -40,6 +42,7 @@ C 形的缺口有**氣管肌**，咳嗽時縮起來讓氣流更快。分岔處�
 ::q cp-0-42
 ::flow 主|一個肺 > 次級（葉）|一葉 > **三級（節）**|一個**支氣管肺節**
 每節有自己的支氣管和動脈，**靜脈走在節和節中間**。可以單獨切。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e3/Trachea.jpg|960x720@Anatomist90@CC BY-SA 3.0|*氣管和前面的血管|left brachiocephalic vein 橫過 aortic arch 的三條分枝前面。氣管切開太低會碰到它。
 ::q cp-0-3,cp-8-18
 ## 6. 左右肺
 ::vs 右肺|三葉;壓痕：上腔、下腔、**奇靜脈**、食道 || 左肺|兩葉;**心切跡**、小舌;壓痕：**主動脈**、心臟
@@ -49,6 +52,8 @@ C 形的缺口有**氣管肌**，咳嗽時縮起來讓氣流更快。分岔處�
 肺根裡：支氣管、肺動脈、肺靜脈、支氣管動靜脈、神經、淋巴。**氣管和肺動脈幹不在裡面**。
 ::q cp-8-17,cp-0-48
 口訣 **RALS**：右肺的肺動脈在支氣管**前**（Anterior），左肺在**上**（Superior）。
+::real https://upload.wikimedia.org/wikipedia/commons/9/95/Right_lung.jpg|960x720@Anatomist90@CC BY-SA 3.0|*右肺的十個肺節|三葉：上 3 節、中 2 節、下 5 節。橫的裂只有右邊有。
+::real https://upload.wikimedia.org/wikipedia/commons/0/05/Human_left_lung.jpg|960x720@Anatomist90@CC BY-SA 3.0|*左肺的肺節|兩葉，一條斜裂。前下方的 lingula 對應右邊的中葉。
 ## 7. 胸膜
 壁層會痛（肋間神經、膈神經），臟層不會。兩層在**肺根**相接。
 ::img 2313|1280x964|胸膜|visceral 貼著肺，parietal 貼著胸壁，中間只有一點點液體。parietal pleura 才會痛，因為它由體神經支配。

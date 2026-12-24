@@ -7,6 +7,7 @@
 ::ask Acetyl-CoA carboxylase 用什麼維生素？誰活化、誰抑制？ || Biotin。Citrate、胰島素活化；palmitoyl-CoA（成品）、AMPK、升糖素抑制。
 共筆標「記」的兩點：ACC 是**去磷酸化才活化**，活化時一個一個接成**長絲**。AMPK、PKA 把它磷酸化就關掉。
 磷酸化會關掉的還有：glycogen synthase、pyruvate kinase（肝）、PDH。都是「吃飽才要用的」。
+::img o2941|1280x1446|脂肪酸合成|左邊起頭的兩碳，右邊 malonyl-CoA 是每次加進來的兩碳（加上去時丟掉 CO₂）。後面三步是還原、脫水、還原，用 NADPH，剛好是 β 氧化倒過來。
 ::q b2m1-18,b2m1-19,b2m1-27
 ## 2. 必需脂肪酸與發炎
 人不能在第 9 碳之後加雙鍵，所以 ω-6、ω-3 要用吃的。ω-6 會變成 arachidonic acid，走兩條路：
@@ -21,6 +22,7 @@ Arachidonic acid 平時綁在細胞膜磷脂質的**第二個碳**，要 **PLA2*
 | **PGI₂**（血管內皮） | 反凝集、擴張 | 選擇性 COX-2 藥會擋它 |
 | 白三烯 | 縮氣管 | montelukast |
 只擋 COX-2：PGI₂ 少了，血小板的 TXA₂ 還在，所以**血栓風險上升**。
+::img o2741|1066x890|eicosanoid 的長相|最上面是原料 arachidonic acid，20 個碳。有五元環的是 prostaglandin，有六元含氧環的是 thromboxane，直的、接著 Cys 的是 leukotriene。圖中的 PGE₁ 例外，它的原料是少一個雙鍵的 DGLA。
 ::q b2m2-1,b2m2-5,b2m1-20
 ## 3. 膽固醇：細胞自己有溫控器
 ::flow 細胞內膽固醇少|SREBP 進核 > 多做兩樣東西|HMG-CoA reductase、LDL 受體 > 膽固醇回升|SREBP 留在 ER > 兩樣都減少
@@ -29,6 +31,7 @@ Arachidonic acid 平時綁在細胞膜磷脂質的**第二個碳**，要 **PLA2*
 膽固醇夠多時還有一招：HMG-CoA reductase 會被**泛素標記、送去分解**。共筆標「重要」。
 LDL 進細胞的順序：受體抓住 apoB-100 → 內吞 → 內體變酸，受體放手回到膜上 → 溶酶體拆開，放出膽固醇。
 老師說會考「哪一個**不是**膽固醇做的」。膽固醇做：膽鹽、類固醇激素、維生素 D。**前列腺素不是**，它來自花生四烯酸。
+::img o2754|962x1500|膽固醇的前半段|3 個 acetyl-CoA 變成 HMG-CoA，第 3 步用 2 個 NADPH 還原成 mevalonate。這一步的酵素就是 HMG-CoA reductase，statin 擋這裡。
 ::q b2m2-3,b2m2-11,b2m1-26,b2m1-21
 ## 4. 脂蛋白：四種貨車
 ::flow 乳糜微粒|腸 → 全身，載飲食的油，apoB-48 > VLDL|肝 → 全身，載肝做的油，apoB-100 > LDL|VLDL 卸完油，剩膽固醇，給組織 > HDL|把多的膽固醇收回肝，apoA-I
@@ -39,6 +42,8 @@ HDL 上的 apoA-I 會活化 **LCAT**，把撿到的膽固醇加上脂肪酸變�
 | 高乳糜微粒血症 | **LPL 或 apoC-II** | 血清像牛奶、胰臟炎 |
 | 家族性高膽固醇 | LDL 受體 | 早發心臟病、黃色瘤 |
 | β 脂蛋白缺乏 | 做不出 apoB | 脂肪瀉、維生素 E 缺乏 |
+::img 2512|1228x981|脂蛋白的長相|外面一層磷脂，親水頭朝外；裡面裝三酸甘油酯。藍色的 apolipoprotein 就是「車票」，決定給誰認。
+::draw lipo|四種貨車的路線|綠色把油往外送，紅色 LDL 送膽固醇，黑色 HDL 往回收。LDL 是 VLDL 卸完油變成的。
 ::q b2m1-22,b2m1-32
 ## 5. 膜脂拆不掉：溶酶體儲積症
 膜脂每天都在更新。溶酶體少一把剪刀，那一段就堆起來，堆在哪裡就哪裡壞。

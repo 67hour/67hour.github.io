@@ -12,6 +12,7 @@
 ::q ms-14-20,ms-12-18,h-ll1
 **梨狀肌**是地標：上面走臀上，下面走臀下、陰部和**坐骨神經**。屁股打針要打**外上**那一格。
 小外轉肌：梨狀、孖上、閉孔內、孖下、股方。大轉子是它們的**止點**。
+::real https://upload.wikimedia.org/wikipedia/commons/d/de/Piriformis_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*臀部深層|piriformis 是路標：sciatic nerve 從它下面出來。再往下是 superior gemellus、obturator internus、inferior gemellus、quadratus femoris。圖上的 lesser sciatic nerve 現在多叫 posterior femoral cutaneous nerve。
 ::q ms-14-15
 ## 2. 大腿三間
 ::flow 前：股神經|彎髖、**伸膝**；股四頭、縫匠 > 內：閉孔神經|**內收**；長、短、大、股薄 > 後：坐骨神經|伸髖、**彎膝**；股二頭、半腱、半膜
@@ -36,6 +37,8 @@
 - **腓深神經**：只有第一、二趾間那一小塊。前腔室症候群最先麻這裡。
 - **腓淺神經**：小腿下段外側和足背大部分。
 - **S1**：小趾側；不能踮腳、跟腱反射消失。
+::real https://upload.wikimedia.org/wikipedia/commons/b/b6/Popliteal_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*膕窩|由淺到深：tibial nerve、popliteal vein（圖上沒標）、popliteal artery。動脈最深，貼著膝關節。上面兩側是 hamstrings，下面是 gastrocnemius 兩個頭。
+::real https://upload.wikimedia.org/wikipedia/commons/5/52/Soleus_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*比目魚肌|把 gastrocnemius 兩個頭翻開就看到。細細一條的是 plantaris 的肌腱。
 ::q h-ll3
 ## 7. 踝管：內踝後面
 由前到後 **T**om, **D**ick **AN**d **H**arry：脛後、屈趾長、動脈＋神經、**屈拇趾長**。
@@ -47,6 +50,7 @@
 ::img 1124|1280x978|腳底肌肉|一層一層往深看。第二層的 quadratus plantae 和 lumbricals 都接在長屈肌的肌腱上，用來修正方向。
 **屈趾長肌的腱**上面，蚓狀肌從它起始、蹠方肌接到它。屈趾短肌像手的屈指淺肌，止於**中節**。手的屈拇短在淺層，腳的屈拇趾短在第三層，不要混。
 背側骨間肌負責張開，手以中指為中心，腳以**第二趾**為中心。
+::real https://upload.wikimedia.org/wikipedia/commons/f/fc/Muscles_in_the_human_foot_(seen_from_below).jpg|960x720@Anatomist90@CC BY-SA 3.0|*腳底第一層|三塊：拇趾側 abductor hallucis、中間 flexor digitorum brevis、小趾側 abductor digiti minimi。
 ::q ms-12-22,ms-14-16,ms-12-4,ms-14-18
 ## 9. 想深一層
 ::ask 單腳站時骨盆往對側掉，為什麼壞的是站著的那腳？ || 站著的那側**臀中肌**要把骨盆往自己這邊拉住。沒力就拉不住，對面掉下去。走路時病人會把身體往壞的一側倒，讓重心靠近，省力。臀部打針打錯位置傷到上臀神經就會這樣。

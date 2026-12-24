@@ -1,10 +1,11 @@
-assets/ax/ 裡的圖片來自 OpenStax（Rice University）的三本開放教科書：
+assets/ax/ 裡的圖片來自 OpenStax（Rice University）的四本開放教科書：
 - 《Anatomy and Physiology 2e》：檔名是數字。https://openstax.org/details/books/anatomy-and-physiology-2e
 - 《Biology 2e》：檔名是 b 開頭。https://openstax.org/details/books/biology-2e
 - 《Organic Chemistry》：檔名是 o 開頭。https://openstax.org/details/books/organic-chemistry
-圖檔取自 https://github.com/openstax （osbooks-anatomy-physiology、osbooks-biology-bundle、osbooks-organic-chemistry）
+- 《Microbiology》：檔名是 m 開頭。https://openstax.org/details/books/microbiology
+圖檔取自 https://github.com/openstax （osbooks-anatomy-physiology、osbooks-biology-bundle、osbooks-organic-chemistry、osbooks-microbiology）
 授權：Creative Commons Attribution-NonCommercial-ShareAlike 4.0（CC BY-NC-SA 4.0）
 https://creativecommons.org/licenses/by-nc-sa/4.0/
-改動：只縮小尺寸、補白底並轉成 WebP，內容沒有改。檔名是原書的圖號縮寫。原書另外標示第三方版權（©）的圖沒有收錄；原書有註明作者的，網頁圖片下方一併註明。
+改動：只縮小尺寸、補白底並轉成 WebP，內容沒有改。檔名是原書的圖號縮寫。《Anatomy and Physiology 2e》裡的顯微切片由 University of Michigan Medical School 提供（© 2012 Regents of the University of Michigan），密西根大學的切片網站說明以 CC BY-NC-SA 釋出，網頁圖片下方有註明。其他標示第三方版權（©）的圖沒有收錄；原書有註明作者的，網頁圖片下方一併註明。
 這些圖片只能用在非營利用途；改作後要用同樣的授權。圖片下方的中文說明由 67Hour 撰寫。
 標「本站繪製」的圖由 67Hour 用程式畫，不是課本的圖。

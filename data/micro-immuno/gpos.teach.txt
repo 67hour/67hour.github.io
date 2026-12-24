@@ -25,6 +25,8 @@
 | TSST-1、腸毒素 | 超級抗原；腸毒素**耐熱** |
 | Hyaluronidase、fibrinolysin | 擴散 |
 **表皮葡萄球菌**靠生物膜黏在導管和人工瓣膜上，是住院病人導管感染的常見菌。**IgA protease** 金黃葡萄球菌沒有。
+::img m0404|700x472@Centers for Disease Control and Prevention|金黃色葡萄球菌（電子顯微鏡）|一顆一顆成堆，像葡萄，因為它往不同方向分裂。顏色是後來加上去的。
+::img m2102|1200x483@“ScienceProfOnline”/YouTube; b Centers for Disease Control and Prevention|甘露醇鹽培養基|左半邊變黃：金黃色葡萄球菌會發酵甘露醇，產酸。右半邊還是紅的：表皮葡萄球菌不會。右圖是電顯。
 ::q m5b-5,m5a-3
 ## 3. A 群鏈球菌：會擴散，還有後遺症
 它剛好相反，用 streptokinase、hyaluronidase **溶掉障礙**，所以是**擴散**：蜂窩性組織炎、壞死性筋膜炎。
@@ -45,6 +47,7 @@
 正常住哪：鼻腔＝金黃、皮膚＝表皮、口咽＝A 群和肺炎鏈球菌、口腔＝草綠色、大腸＝腸球菌。所以肺炎鏈球菌多是**自己身上的**菌。
 它對 penicillin 抗藥是**改了 PBP**，沒有 penicillinase。疫苗用**莢膜**，嬰兒要用結合型。
 心內膜炎看線索：拔牙後 → **草綠色**；手術後一年內 → 表皮；毒癮 → 金黃；老人加 *S. gallolyticus*（舊名 bovis）→ 去做**大腸鏡**。
+::img m2202|1280x471@Centers for Disease Control and Prevention; b Janice Carr, Centers for Disease Control and Prevention|肺炎鏈球菌|(a) Gram 染色，(b) 電顯。兩顆兩顆在一起，外面有莢膜。
 ::q m5a-5,m5b-8,m5a-11
 ## 5. 腸球菌
 在 6.5% 鹽和膽汁裡照樣長，天生抗很多藥，**VRE** 是院內大問題。住腸道，造成泌尿道感染和心內膜炎。

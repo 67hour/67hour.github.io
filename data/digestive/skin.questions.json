@@ -384,5 +384,63 @@
    "做血管。",
    ""
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/WVSOM_Meissner's_corpuslce.JPG/960px-WVSOM_Meissner's_corpuslce.JPG",
+  "by": "Wbensmith",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WVSOM_Meissner's_corpuslce.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "sebaceous gland（皮脂腺）",
+   "Pacinian corpuscle（環層小體）",
+   "sweat gland duct（汗腺導管）",
+   "Meissner's corpuscle（觸覺小體）"
+  ],
+  "answer": 3,
+  "explain": "**Meissner's corpuscle（觸覺小體）**。塞在**真皮乳頭裡**、緊貼表皮的橢圓小體，管輕觸。",
+  "name": "Meissner's corpuscle（觸覺小體）",
+  "how": "塞在**真皮乳頭裡**、緊貼表皮的橢圓小體，管輕觸。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會貼在毛囊旁邊，這是沒有毛的厚皮。",
+   "大很多，在真皮深處，像洋蔥。",
+   "是一條管子穿過表皮。",
+   ""
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/WVSOM_Pacinian_Corpuscle.JPG/960px-WVSOM_Pacinian_Corpuscle.JPG",
+  "by": "Wbensmith",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WVSOM_Pacinian_Corpuscle.JPG",
+  "stem": "畫面中間那個是什麼？",
+  "options": [
+   "Pacinian corpuscle（環層小體）",
+   "Meissner's corpuscle（觸覺小體）",
+   "hair follicle（毛囊）",
+   "small artery（小動脈）"
+  ],
+  "answer": 0,
+  "explain": "**Pacinian corpuscle（環層小體）**。中間橢圓的小體，**一圈一圈像切開的洋蔥**，在真皮深處，管壓力和震動。",
+  "name": "Pacinian corpuscle（環層小體）",
+  "how": "中間橢圓的小體，**一圈一圈像切開的洋蔥**，在真皮深處，管壓力和震動。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "在真皮乳頭，小很多。",
+   "中間會有毛，外面是上皮。",
+   "牆是平滑肌，中間有血。"
+  ]
  }
 ]

@@ -15,6 +15,7 @@
 | 前列腺 | 皺褶、澱粉樣小體 | **不成一層**，散在基質裡 |
 ::q re-4-33,re-4-3,re-4-19,re-8-8,re-4-29
 輸精管走精索、腹股溝管，跨過輸尿管，到膀胱後面膨大成**壺腹**，在儲精囊**內側**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Testis_1.jpg/960px-Testis_1.jpg|960x720@Adrian Halga@CC BY-SA 3.0|*睪丸|vas deferens 摸起來硬硬的像繩子，旁邊軟的是 spermatic vessels。
 ::q re-12-20
 ## 2. 睪丸為什麼要掛在外面
 精子要比體溫低 2–3 度才做得出來。三個冷氣：**肉膜（平滑肌）、提睪肌（骨骼肌）、蔓狀靜脈叢**（熱交換）。
@@ -40,6 +41,8 @@
 ::vs 整個過程|**Spermatogenesis**：約 74 天 || 其中兩步|**Spermiogenesis**：精細胞變形;**Spermiation**：放進管腔
 ::q re-4-5,re-7-24,re-7-27
 變形時高基氏體做**頂體**，粒線體捲成**中段**，中心粒長尾巴，多的細胞質被 Sertoli 吃掉。主段才有纖維鞘。
+::img 28-01-04|822x594@切片：University of Michigan Medical School|細精管切面|由外往內愈來愈成熟：spermatogonia 貼著牆，中間是 spermatocyte，靠洞的是 spermatid。Sertoli 從外到內整條撐著，Leydig 在管子外面。
+::pic 1
 ::q re-4-28,re-4-15,re-4-14,re-11-5
 ## 4. 兩個細胞，兩個老闆
 ::vs Sertoli（FSH）|**血睪障壁**、餵精子、吃殘體;**ABP、inhibin、AMH** || Leydig（LH）|在間質，紅色，Reinke 結晶;**睪固酮**
@@ -61,6 +64,8 @@ ABP 把睪固酮鎖在細精管裡，濃度是血中的幾十倍，精子才做�
 ::vs 過渡區|貼著尿道;**良性肥大**：早早就尿不順 || 周邊區|最大，七成，靠後面;**癌**：肛診摸得到，很晚才尿不順
 ::q re-4-27,re-9-46,re-7-8,re-7-25
 射精管開在**精阜**，前列腺小管開在旁邊的竇。
+::real https://upload.wikimedia.org/wikipedia/commons/6/63/Seminal_vesicles.jpg|960x720@Anatomist90@CC BY-SA 3.0|*膀胱後面|ductus deferens 從兩側過來，到膀胱後面轉進 seminal vesicle 的內側。這裡夾在膀胱和直腸中間，所以肛門指診可以摸到下面的 prostate。
+::pic 2,3,4,5
 ::q re-4-25
 ## 6. 陰莖：三根海綿
 兩根**陰莖海綿體**（背側，根部是陰莖腳），一根**尿道海綿體**（腹側，根部是球、前端是**龜頭**）。

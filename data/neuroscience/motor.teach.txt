@@ -43,6 +43,8 @@ Dopamine 同時加強直接、壓住間接，所以少了它就動不了。
 ::flow **巴金森**|黑質死：慢、僵、靜止性抖 > **亨丁頓**|尾狀核死，CAG 重複：亂動 > 視丘下核壞|對側 hemiballismus
 ::q nv-20-17,nv-20-13,nv-20-14
 習慣動作（打字、彈琴）存在**紋狀體**。
+::real https://upload.wikimedia.org/wikipedia/commons/f/fa/Basal_ganglia_1.jpg|960x720@Adrian Halga@CC BY-SA 3.0|*基底核（冠狀切）|internal capsule 是白色的一條，把 lentiform nucleus 隔在外面。再往外是 external capsule、claustrum、extreme capsule。
+::real https://upload.wikimedia.org/wikipedia/commons/3/3d/Basal_ganglia_-_horizontal_section.jpg|960x720@Anatomist90@CC BY-SA 3.0|*基底核（水平切）|internal capsule 像 V 字：前肢夾在 caudate head 和 lentiform 中間，後肢夾在 thalamus 和 lentiform 中間，皮質脊髓徑走後肢。
 ::q nv-4-10,nv-20-11
 ## 6. 小腦：比較器
 想做的和正在做的一比，馬上**修正**。
@@ -60,6 +62,7 @@ Dopamine 同時加強直接、壓住間接，所以少了它就動不了。
 ::q nv-1-10,nv-0-9,nv-3-35,nv-2-2,nv-1-8,nv-2-26,nv-1-11,nv-1-9,nv-0-10,nv-2-22,nv-3-34
 小腦壞在**同側**：手指點鼻子點不準、走路像喝醉、動作時才抖。
 ::vs 巴金森的抖|**休息**時抖，動了就好 || 小腦的抖|**動作**時抖，愈接近愈抖
+::pic 1
 ## 7. 肌肉接頭的兩個病
 重症肌無力打**後面**的受體，愈用愈累。**Lambert–Eaton** 打**前面**的鈣通道，愈用愈好，常跟小細胞肺癌一起。
 ::q nv-20-9

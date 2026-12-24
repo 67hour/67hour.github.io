@@ -825,5 +825,34 @@
    "這兩種不做髓鞘。",
    "GBS 在周邊，不是寡突。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850692).jpg/960px-Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850692).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850692).jpg",
+  "stem": "畫面中間那個是什麼？",
+  "options": [
+   "astrocyte（星狀膠細胞）",
+   "Purkinje cell（浦金氏細胞）",
+   "dorsal root ganglion cell（背根神經節細胞）",
+   "multipolar motor neuron（多極運動神經元）"
+  ],
+  "answer": 3,
+  "explain": "**multipolar motor neuron（多極運動神經元）**。細胞體很大，**很多突起往四面伸出去**。旁邊小點是膠細胞的核。",
+  "name": "multipolar motor neuron（多極運動神經元）",
+  "how": "細胞體很大，**很多突起往四面伸出去**。旁邊小點是膠細胞的核。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "小很多。",
+   "樹突只往一邊長，像扇子，在小腦。",
+   "是圓的，外面圍一圈 satellite cell，看不到很多突起。",
+   ""
+  ]
  }
 ]

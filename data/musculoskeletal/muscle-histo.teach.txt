@@ -6,6 +6,8 @@
 ::flow 骨骼肌|有橫紋；多核在**邊緣**；不分叉 > 心肌|有橫紋；1–2 核在**中間**；分叉、**心間盤** > 平滑肌|沒有橫紋；1 核在中間；紡錘形
 三種都有粗、細肌絲。**骨骼肌沒有 gap junction**。
 三種肌纖維外面都有**肌內膜**。心肌核的兩端聚著肝醣和粒線體。間盤有三種接合：fascia adherens、desmosome、**gap junction**，沒有 tight junction。
+::img 414|635x1068@切片：University of Michigan Medical School|三種肌肉的切片|(a) 骨骼肌：長、有橫紋、核在邊邊。(b) 平滑肌：沒有橫紋，核在中間。(c) 心肌：會分枝，核在中間，看得到深色的 intercalated disc。
+::pic 1,2
 ::q ms-9-12,ms-10-9
 ## 2. 三層包裝
 ::flow Epimysium|包整塊；緻密不規則 > Perimysium|包一束 > Endomysium|包一條；疏鬆

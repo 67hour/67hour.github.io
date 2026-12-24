@@ -8,6 +8,8 @@
 C1–C7 從同號椎骨**上面**出來，C8 從 C7 下面，之後都在**下面**。
 ::q nv-7-5
 皮節：C6 拇指、C8 小指、**T4 乳頭、T10 肚臍**、L1 鼠蹊、L4 膝、S1 小趾。
+::img 1319|1280x1461@切片：University of Michigan Medical School|神經的三層包裝|下面切片：最外面鬆的是 epineurium，每一束外面緊的一圈是 perineurium，束裡面每條 axon 旁邊是 endoneurium。
+::img 1318b|1280x678@切片：University of Michigan Medical School|背根神經節|大大圓圓的是感覺神經元，核在中間，外面圍一圈小小的 satellite cell。這裡沒有突觸。
 ::q nv-5-38,nv-14-6
 ## 2. 胸神經：不成叢
 T1–T11 前枝就是**肋間神經**，T7–T12 還往下管**腹肌**。
@@ -25,6 +27,7 @@ T1–T11 前枝就是**肋間神經**，T7–T12 還往下管**腹肌**。
 **後骨間神經** ＝ 橈神經深枝，全是運動：手指伸不直，但感覺正常。
 ::q nv-6-11
 ::vs 上臂叢 C5–C6|肩膀和頭被拉開（難產）;Erb：手垂著、內轉，像要小費 || 下臂叢 C8–T1|手往上拉（抓樹枝）;Klumpke：整隻手爪形，可能加 Horner
+::real https://upload.wikimedia.org/wikipedia/commons/5/5d/PLEXUS_BRACHIALIS.jpg|960x720@Anatomist90@CC BY-SA 3.0|*臂叢|右邊 C5–T1 五條根 → 三條 trunk → 三條 cord → 左邊的終末枝。musculocutaneous、median、ulnar 在前面排成 M 字。
 ## 5. 腰叢 L1–L4
 ::vs 股神經 L2–4|髂肌溝;股四頭，**伸膝**;末枝**隱神經**：小腿內側 || 閉孔 L2–4|閉孔;**內收肌**
 ::q nv-7-11,nv-7-13,nv-6-17

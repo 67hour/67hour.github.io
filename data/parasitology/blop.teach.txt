@@ -14,6 +14,7 @@
 | Hypnozoite | 肝 | 只有間日、卵形 |
 | 紅血球內裂殖 | 血 | 造成發燒 |
 | Gametocyte | 血 | **感染蚊子**的時期 |
+::img m2504|1280x859@Centers for Disease Control and Prevention|瘧原蟲的一生|先肝（2、3），再紅血球（4）。圖上第 5 步寫 meiosis 是錯的：人體裡的蟲本來就是單套，減數分裂發生在蚊子裡 zygote 形成之後。
 ::q p338-8
 ## 2. 惡性瘧為什麼會死人
 ::flow 感染所有年齡的紅血球|蟲血症可以很高 > 紅血球長出小突起|PfEMP1 讓它黏在血管壁 > 塞住微血管|腦、腎、胎盤 > 腦性瘧疾|昏迷、癲癇、低血糖
@@ -54,6 +55,7 @@ WHO 建議惡性瘧用**青蒿素複方療法 ACT**，單用容易養出抗藥�
 | Bradyzoite | 慢 | 組織囊、生肉 |
 | Sporozoite | – | 卵囊、貓糞 |
 治療：**pyrimethamine＋sulfadiazine＋葉酸（leucovorin）**。
+::img m2514|1280x1290@“diagram”: Centers for Disease Control and Prevention; credit “cat”: “KaCey97078”/Flickr|弓蟲的一生|只有貓（4）會排出 oocyst。人有三個入口：貓砂和沒洗的菜（7）、沒煮熟的肉（6）、媽媽傳給胎兒（9）。
 ::q p338-42,p338-19,p338-41
 ## 5. 錐蟲：兩種完全不同的打法
 ::vs 非洲錐蟲：在血裡換衣服|采采蠅的口器打進來;一直換表面抗原 VSG，一波一波發燒;頸後淋巴結腫;最後進腦，昏睡 || 美洲錐蟲：鑽進心肌|錐蝽的**糞便**揉進傷口;眼皮腫（Romaña）;躲在心肌、腸神經;多年後心臟擴大、巨食道、巨結腸
@@ -69,6 +71,7 @@ WHO 建議惡性瘧用**青蒿素複方療法 ACT**，單用容易養出抗藥�
 | 線索 | Winterbottom、昏睡 | Romaña、心臟、巨結腸 |
 | 保蟲宿主 | 羅德西亞型有 | 很多動物 |
 美洲錐蟲還會**垂直傳染、經輸血傳染**。
+::img m0521|1280x1030@DPDx/Centers for Disease Control and Prevention|非洲錐蟲的一生|左邊在采采蠅，右邊在人。人體裡一直是鞭毛型，在血裡游，不進細胞。
 ::q p338-10,p338-35,p338-36
 ## 6. 利什曼：住進要殺它的細胞
 白蛉叮咬後，它被巨噬細胞吞掉，卻在裡面分裂。停在皮膚就是潰瘍；跑到肝脾骨髓就是**黑熱病**：長期發燒、脾臟很大、全血球低下。
@@ -82,6 +85,7 @@ WHO 建議惡性瘧用**青蒿素複方療法 ACT**，單用容易養出抗藥�
 | 黏膜皮膚型 | *L. braziliensis*，鼻咽爛掉 |
 | 內臟型 | *L. donovani、L. infantum* |
 藥：**liposomal amphotericin B**、銻劑、miltefosine。
+::img m2524|1280x670@Fernández-Figueroa EA, Rangel-Escareño C, Espinosa-Mateos V, Carrillo-Sánchez K, Salaiza-Suazo N, Carrada-Figueroa G, March-Mifsut S, and Becker I; b Jean Fortunet|利什曼|(a) 箭頭指的就是利什曼，在宿主細胞裡面和旁邊。(b) 皮膚型的潰瘍，邊緣隆起，不太痛。
 ::q p338-24,p338-34,p338-52
 ## 7. 想深一層
 ::ask 抹片上幾乎只看得到環狀體，看不到成熟的，為什麼反而是壞消息？ || 惡性瘧成熟後長出 **PfEMP1**，黏在腦、腎、胎盤的小血管，不出來見人。所以抹片看到的比實際少，也因此躲過脾臟。

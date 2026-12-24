@@ -432,5 +432,208 @@
    "它沒有纖毛。",
    "膀胱不該把尿吸回去。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Epithelial_Tissues_Transitional_(27025224337).jpg/960px-Epithelial_Tissues_Transitional_(27025224337).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(27025224337).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "transitional epithelium（移形上皮）",
+   "pseudostratified columnar epithelium（偽複層柱狀上皮）",
+   "simple cuboidal epithelium（單層立方上皮）",
+   "stratified squamous epithelium（複層鱗狀上皮）"
+  ],
+  "answer": 0,
+  "explain": "**transitional epithelium（移形上皮）**。很多層，**最上面那層細胞又大又圓**，像傘。只在泌尿道。",
+  "name": "transitional epithelium（移形上皮）",
+  "how": "很多層，**最上面那層細胞又大又圓**，像傘。只在泌尿道。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "表面會有纖毛，細胞高而窄。",
+   "只有一層。",
+   "最上面應該是扁的。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230838950).jpg/960px-Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230838950).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230838950).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "stratified cuboidal epithelium（複層立方上皮）",
+   "transitional epithelium（移形上皮）",
+   "stratified squamous epithelium（複層鱗狀上皮）",
+   "simple squamous epithelium（單層鱗狀上皮）"
+  ],
+  "answer": 2,
+  "explain": "**stratified squamous epithelium（複層鱗狀上皮）**。很多層，愈靠近表面**愈扁**，底下一排深色的基底細胞。耐磨。",
+  "name": "stratified squamous epithelium（複層鱗狀上皮）",
+  "how": "很多層，愈靠近表面**愈扁**，底下一排深色的基底細胞。耐磨。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "通常只有兩三層，在汗腺導管。",
+   "表面細胞是圓的，不是扁的。",
+   "",
+   "只有一層。"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(41783111911).jpg/960px-Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(41783111911).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(41783111911).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "simple columnar epithelium（單層柱狀上皮）",
+   "stratified squamous epithelium（複層鱗狀上皮）",
+   "pseudostratified ciliated columnar epithelium（偽複層纖毛柱狀上皮）",
+   "transitional epithelium（移形上皮）"
+  ],
+  "answer": 2,
+  "explain": "**pseudostratified ciliated columnar epithelium（偽複層纖毛柱狀上皮）**。核高高低低，表面有一排**纖毛**，右邊緊跟著透明軟骨，所以是氣管。",
+  "name": "pseudostratified ciliated columnar epithelium（偽複層纖毛柱狀上皮）",
+  "how": "核高高低低，表面有一排**纖毛**，右邊緊跟著透明軟骨，所以是氣管。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "核會排成一排。",
+   "表面是扁的，沒有纖毛。",
+   "",
+   "沒有纖毛，旁邊也不會有軟骨。"
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Epithelial_Tissues_Simple_Cuboidal_Epithelium_(41681552432).jpg/960px-Epithelial_Tissues_Simple_Cuboidal_Epithelium_(41681552432).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(41681552432).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "simple squamous epithelium（單層鱗狀上皮）",
+   "simple cuboidal epithelium（單層立方上皮）",
+   "stratified cuboidal epithelium（複層立方上皮）",
+   "simple columnar epithelium（單層柱狀上皮）"
+  ],
+  "answer": 1,
+  "explain": "**simple cuboidal epithelium（單層立方上皮）**。管子的牆只有一層，細胞**高和寬差不多**，核圓圓的在中間。這是腎小管。",
+  "name": "simple cuboidal epithelium（單層立方上皮）",
+  "how": "管子的牆只有一層，細胞**高和寬差不多**，核圓圓的在中間。這是腎小管。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "牆會薄到只剩核凸出來。",
+   "",
+   "會有兩層以上。",
+   "細胞會明顯比較高。"
+  ]
+ },
+ {
+  "id": "ph5",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Connective_Tissue_Loose_Aerolar_(41743649782).jpg/960px-Connective_Tissue_Loose_Aerolar_(41743649782).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649782).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "adipose tissue（脂肪組織）",
+   "loose (areolar) connective tissue（疏鬆結締組織）",
+   "reticular tissue（網狀組織）",
+   "dense regular connective tissue（緻密規則結締組織）"
+  ],
+  "answer": 1,
+  "explain": "**loose (areolar) connective tissue（疏鬆結締組織）**。細胞很少，粉紅色寬帶是膠原，**深色細線會捲起來**的是彈性纖維。",
+  "name": "loose (areolar) connective tissue（疏鬆結締組織）",
+  "how": "細胞很少，粉紅色寬帶是膠原，**深色細線會捲起來**的是彈性纖維。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會是一個一個空泡。",
+   "",
+   "纖維會連成網，中間塞滿細胞。",
+   "膠原會全部同方向，擠得很緊。"
+  ]
+ },
+ {
+  "id": "ph6",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Connective_Tissue_Reticular_(40885194425).jpg/960px-Connective_Tissue_Reticular_(40885194425).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Reticular_(40885194425).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "dense irregular connective tissue（緻密不規則結締組織）",
+   "elastic cartilage（彈性軟骨）",
+   "reticular tissue（網狀組織）",
+   "loose (areolar) connective tissue（疏鬆結締組織）"
+  ],
+  "answer": 2,
+  "explain": "**reticular tissue（網狀組織）**。黑色的纖維**分枝連成網**（銀染），中間塞滿圓圓的細胞。撐起淋巴器官和骨髓。",
+  "name": "reticular tissue（網狀組織）",
+  "how": "黑色的纖維**分枝連成網**（銀染），中間塞滿圓圓的細胞。撐起淋巴器官和骨髓。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "主要是粗的膠原束。",
+   "細胞會住在一格一格的洞裡。",
+   "",
+   "纖維不會連成這麼密的網，細胞也少。"
+  ]
+ },
+ {
+  "id": "ph7",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Connective_Tissue_Adipose_(41066512834).jpg/960px-Connective_Tissue_Adipose_(41066512834).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066512834).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "adipose tissue（脂肪組織）",
+   "loose (areolar) connective tissue（疏鬆結締組織）",
+   "lung alveoli（肺泡）",
+   "reticular tissue（網狀組織）"
+  ],
+  "answer": 0,
+  "explain": "**adipose tissue（脂肪組織）**。一格一格**空的大泡泡**，細胞質被擠成細邊。油在製片時溶掉了。",
+  "name": "adipose tissue（脂肪組織）",
+  "how": "一格一格**空的大泡泡**，細胞質被擠成細邊。油在製片時溶掉了。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "看到的主要是纖維。",
+   "牆上會有微血管，形狀也比較不規則。",
+   "會看到黑色分枝的纖維。"
+  ]
  }
 ]

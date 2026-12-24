@@ -303,7 +303,7 @@ const langPick=(pool,draw)=>{const l=ql(),n=pool.filter(q=>hasQL(q,l)).length;re
   l!=="both"&&n<pool.length?el("p",{class:"mut"},`這個範圍 ${pool.length} 題裡，${n} 題有這個版本。`,el("button",{type:"button",class:"lnk",onclick(){S.qlall=!S.qlall;save();draw()}},S.qlall?"只出有這個版本的":`另外 ${pool.length-n} 題也要出，顯示原題`)):null)};
 /* 粗體先自己換：marked 遇到「）**字」會認不出結尾，把星號留在畫面上 */
 const inl=(tag,t)=>{const e=el(tag,{});e.innerHTML=html(marked.parseInline(String(t).replace(/\*\*(?!\s)(.+?)\*\*/g,"<strong>$1</strong>")));return e};
-const extra=x=>[x.note?el("p",{},el("b",{},"校對備註　"),inl("span",x.note)):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null];
+const extra=x=>[x.note?el("p",{},el("b",{},"校對備註　"),inl("span",x.note)):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null,x.by?el("p",{class:"mut"},Guide.credit(x.by,x.lic,x.page)):null];
 const whys=(x,sel)=>x.why?el("ul",{class:"whys"},x.why.map((t,i)=>t?el("li",{class:x.ans.includes(i)?"ok":sel?.includes(i)?"no":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),inl("span",Terms.fix(t,x.key))):null)):null;
 /* 答完題回到教材的那一節；國考題是用文字比對找的，所以說「可能相關」 */
 const backto=(x,ok,more)=>el("div",{class:"backto"},x.r?el("a",{href:"#/"+x.r[0]},el("small",{},x.key.startsWith("nat-1/")?"可能相關的上課內容":ok?"上課在這一節":"回去讀這一節"),el("b",{},x.r[1])):null,ok&&!more?null:el("p",{class:"mut"},(ok?"":"已放進錯題本。")+(more||"")));
@@ -497,7 +497,7 @@ function mode(m){
 /* 平時模式：每章五步 */
 const STEP=[["teach","上課",""],["read","讀重點",""],["flow","看圖解","/flow"],["cards","必背卡","/cards"],["fig","認圖","/fig"],["pics","真實圖","/pics"],["quiz","做題","/quiz"]];
 /* 真實顯微圖：直接連到 CDC DPDx，沒有網路時看不到 */
-const pics=d=>d.qs.filter(q=>q.photo),PIC=(q,a)=>q.occ?Occ(q):el("img",{src:q.image,alt:a||"題目附圖",loading:"lazy",class:q.photo?"ph":null,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}});
+const pics=d=>d.qs.filter(q=>q.photo),PIC=(q,a)=>q.occ?Occ(q):q.by&&!a?el("span",{class:"phw"},PIC(q,"切片照片"),el("small",{},`圖：${q.by}，${q.lic}，Wikimedia Commons`)):el("img",{src:q.image,alt:a||"題目附圖",loading:"lazy",referrerpolicy:q.by?"no-referrer":null,class:q.photo?"ph":null,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}});
 /* 遮標籤的圖：b 是要考的位置，其他標籤也蓋住；作答後掀開。f.c 只露出圖的一部分 */
 const occFrame=(f,kids,key)=>{const c=f.c||[0,0,100,100],box=el("div",{class:"occ","data-k":key||"",style:`--r:${(f.w*c[2]/(f.h*c[3])).toFixed(3)}`},el("div",{class:"occi",style:`width:${1e4/c[2]}%;left:${-1e2*c[0]/c[2]}%;top:${-1e2*c[1]/c[3]}%`},el("img",{src:`assets/ax/${f.n}.webp`,alt:f.t+"（標籤已遮住）",width:f.w,height:f.h,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}}),kids)),
   sc=el("div",{class:"occs"},box),z=el("button",{type:"button",class:"lnk occz",onclick(){const on=sc.classList.toggle("big");z.textContent=on?"縮小":"放大看";const t=box.querySelector(".t");if(on&&t){const a=t.getBoundingClientRect(),b=sc.getBoundingClientRect();sc.scrollTo({left:sc.scrollLeft+a.left-b.left-b.width/2,top:sc.scrollTop+a.top-b.top-b.height/2})}}},"放大看");
@@ -1060,7 +1060,7 @@ const V={
     else if(tab==="aim")body=d.teach?examPage(s,c,d,kn):[Guide.cards(s,kn)];
     else if(tab==="cards")body=cardPage(k,c,d.cards);
     else if(tab==="fig"){const w=el("div"),O=d.occ||[],F=[...new Set(O.map(q=>q.occ.f))],bk=["#/"+k+"/fig","回認圖"];body=[O.length?el("div",{class:"occhd"},el("p",{},`這章有 ${F.length} 張圖、${O.length} 題。先看圖自己想，點數字掀開；想好了再考。`),el("button",{type:"button",class:"pri",onclick:()=>occRun(O,12,c.title+"：認圖",bk)},`考 ${Math.min(12,O.length)} 題`)):null,...F.map(f=>occStudy(f,()=>occRun(O.filter(q=>q.occ.f===f),99,f.t,bk))),...d.figs.map(f=>figure(f,()=>{mark(k,"fig");w.replaceChildren(nx("fig"))})),w]}
-    else if(tab==="pics"){const w=el("div"),l=pics(d),show=()=>w.replaceChildren(el("div",{class:"tabs"},el("button",{class:"pri",onclick:test},"考考自己"),),Guide.photos(l)),test=()=>w.replaceChildren(el("p",{},el("button",{onclick:show},"回圖鑑")),drill(shuffle(l).map(q=>({q})),()=>mark(k,"pics")));show();body=[w,el("p",{class:"mut"},"圖片來源：",el("a",{href:"https://www.cdc.gov/dpdx/",target:"_blank",rel:"noopener"},"CDC DPDx"),"。")]}
+    else if(tab==="pics"){const w=el("div"),l=pics(d),show=()=>w.replaceChildren(el("div",{class:"tabs"},el("button",{class:"pri",onclick:test},"考考自己"),),Guide.photos(l)),test=()=>w.replaceChildren(el("p",{},el("button",{onclick:show},"回圖鑑")),drill(shuffle(l).map(q=>({q})),()=>mark(k,"pics")));show();body=[w,l.some(q=>q.by)?el("p",{class:"mut"},"都是真的切片照片，作者和授權寫在每張下面。顏色和倍率會因染色、拍攝而不同，認形狀比認顏色可靠。"):el("p",{class:"mut"},"圖片來源：",el("a",{href:"https://www.cdc.gov/dpdx/",target:"_blank",rel:"noopener"},"CDC DPDx"),"。")]}
     else if(tab==="quiz")body=chQuiz(k,c,qs,()=>nx("quiz"));
     else if((calm||sec)&&d.teach&&!tab){
       const w=el("p",{class:"cta"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"));const q=window.Cell?.quip("read",{sid:s.id});if(q)w.after(q)}},S.step[k]?.teach?"再讀完一次了":"這章讀懂了"));

@@ -7,6 +7,7 @@
 肩帶只有**鎖骨＋肩胛骨**，很鬆，所以肩膀很靈活也容易脫臼。
 解剖姿勢手心向前，所以**拇指在外側、小指在內側**。部位名稱：上臂 brachial、前臂 antebrachial、大腿 femoral、**小腿 crural**。
 自由下肢每邊 **30 塊**：股、髕、脛、腓 4＋跗骨 7＋蹠骨 5＋趾骨 14，兩邊共 60。髖骨屬於骨盆帶，不算在內。
+::real https://upload.wikimedia.org/wikipedia/commons/7/78/Coxal_bone_-_lateral_view.jpg|960x720@Anatomist90@CC BY-SA 3.0|髖骨外側面|三塊骨在 acetabulum 會合：上 ilium、後下 ischium、前下 pubis。先找 ASIS 和 ischial tuberosity。
 ::q ms-0-116,ms-0-118,ms-2-28
 ::q ms-0-96,ms-0-97,ms-0-81
 ## 2. 關節：軸愈多愈靈活
@@ -26,6 +27,8 @@
 ::img 803|972x641|肩胛骨|後面有 spine 把它分成上下兩個窩，前面整片是 subscapular fossa。旋轉肌袖就長在這三個窩和外側緣。
 鎖骨兩端：內側端接胸骨柄（**胸鎖關節，上肢唯一接到中軸骨的關節**），外側端接肩峰（**肩鎖關節**）。鎖骨和**喙突**之間沒有關節，只有**喙鎖韌帶＝錐狀韌帶（內）＋斜方韌帶（外）**。
 盂窩上面的**盂上結節**是二頭肌長頭的起點，下面的盂下結節是三頭肌長頭的起點。
+::real https://upload.wikimedia.org/wikipedia/commons/c/c9/Anterior_surface_of_scapula.jpg|960x720@Anatomist90@CC BY-SA 3.0|肩胛骨前面|整片凹的是 subscapular fossa。coracoid 往前凸、acromion 在上面，外側的 glenoid cavity 接肱骨。
+::real https://upload.wikimedia.org/wikipedia/commons/7/7d/Posterior_surface_of_scapula.jpg|960x720@Anatomist90@CC BY-SA 3.0|肩胛骨後面|scapular spine 把後面分成上下兩區：上 supraspinatus fossa，下 infraspinatus fossa。
 ::q ms-0-35,ms-0-54,ms-0-23,ms-2-18
 ::q ms-2-22
 ## 4. 肱骨：三個神經的位置
@@ -36,6 +39,8 @@
 - **解剖頸**緊貼肱骨頭；**外科頸**在兩個結節下面，才是常斷的地方，旁邊還有旋肱後動脈。
 - 骨幹中段外側是**三角肌粗隆**，後面繞著橈神經溝。
 - 遠端的三個窩看「裝誰」：前面**冠狀窩**裝尺骨冠狀突、**橈骨窩**裝橈骨頭；後面**鷹嘴窩**裝鷹嘴。裡面都沒有肌肉。
+::real https://upload.wikimedia.org/wikipedia/commons/9/9c/Superior_epiphysis.jpg|960x720@Anatomist90@CC BY-SA 3.0|肱骨上端（後面看）|anatomical neck 在頭的邊緣，surgical neck 在下面變細的地方，才是常斷的位置，會傷到 axillary nerve。
+::real https://upload.wikimedia.org/wikipedia/commons/7/71/Inferior_epiphysis_of_humerus.jpg|960x720@Anatomist90@CC BY-SA 3.0|肱骨下端（前面看）|內側像滑輪的 trochlea 接 ulna，外側圓圓的 capitulum 接 radius。medial epicondyle 比較凸，後面走 ulnar nerve。
 ::q ms-0-113,ms-0-25,ms-0-58,ms-2-19,ms-0-94
 ::q ms-2-25,ms-0-93,ms-0-38,ms-4-20
 ## 5. 前臂：兩個「頭」方向相反
@@ -45,6 +50,7 @@
 兩根骨頭的遠端都有**莖突**。尺骨上只有滑車**切跡**，滑車本身在肱骨。
 ::q ms-0-34,ms-0-79,ms-0-114,ms-2-27
 **肘＝樞紐＋車軸**。環狀韌帶套住橈骨頭；小孩被猛拉手，橈骨頭會滑出來。
+::real https://upload.wikimedia.org/wikipedia/commons/5/51/Radius.jpg|960x720@Anatomist90@CC BY-SA 3.0|橈骨上端|頭像圓盤，可以在 ulna 旁邊轉。下面凸起的 radial tuberosity 是 biceps 的止點。
 ::q ms-0-41,ms-0-24,ms-0-33
 ::q ms-2-26
 ## 6. 腕骨八塊
@@ -54,6 +60,7 @@
 屈肌支持帶像一座橋：**外側綁舟狀骨和大多角骨，內側綁豆狀骨和鉤骨**。
 中文都叫舟狀骨，手是 **scaphoid**，腳是 **navicular**。能摸到的是豆狀骨；舟狀骨埋在鼻煙壺裡，摸不到突起。
 舟狀骨骨折早期 X 光常看不到，**鼻煙壺壓痛就先固定**，10–14 天後再照。
+::real https://upload.wikimedia.org/wikipedia/commons/9/9a/Carpus.jpg|960x720@Anatomist90@CC BY-SA 3.0|腕骨八塊|近排由拇指側：scaphoid、lunate、triquetrum、pisiform。遠排：trapezium、trapezoid、capitate、hamate。中間最大的是 capitate。
 ::q ms-0-85,ms-1-2,ms-0-115,ms-4-14
 ::q ms-0-44
 ## 7. 肩關節為什麼會脫臼
@@ -69,6 +76,8 @@
 股骨的記號：大轉子（臀中、臀小肌）、小轉子（髂腰肌）、臀肌粗隆、**粗線 linea aspera**（內收肌群）、遠端內側的**內收肌結節**。股骨頭中間的小凹接股骨頭韌帶。
 伸膝的路線：股四頭肌 → 髕骨 → **髕韌帶 → 脛骨粗隆**，敲它就是膝反射。
 **半月板在股骨和脛骨之間**，不在髕骨下面。脛骨上面是平的，靠半月板加深。
+::real https://upload.wikimedia.org/wikipedia/commons/d/df/Inferior_epiphysis_-_posterior_view.jpg|960x720@Anatomist90@CC BY-SA 3.0|股骨下端|兩個 condyle 中間的凹溝是 intercondylar fossa，十字韌帶接在裡面。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e2/Tibia_-_superior_epiphysis_(superior_view).jpg|960x720@Anatomist90@CC BY-SA 3.0|脛骨平台|由上往下看。內側面長、外側面圓。中間黃線框起來的區域不碰關節，是十字韌帶和半月板接的地方。
 ::q ms-0-66,ms-0-43,ms-0-40,ms-2-2,ms-0-86
 ::q ms-0-80,ms-0-104,ms-4-5
 ## 9. 踝和足弓
@@ -77,6 +86,8 @@
 ::img 919|1280x1449|踝和足|內側的 deltoid ligament 很厚，外側是三條分開的細韌帶。所以扭傷多半是內翻，先斷 anterior talofibular ligament。
 **距骨**同時接脛骨和腓骨，再把重量傳給跟骨，所以脛骨不直接碰跟骨。踝是樞紐關節：**跟腱**（腓腸、比目魚、蹠肌）做蹠屈，脛前肌做背屈。
 內側縱弓靠彈簧韌帶（跟舟足底韌帶）托住距骨頭。腳的跗骨 7 塊比手的腕骨 8 塊少，但多了足弓分散體重。
+::real https://upload.wikimedia.org/wikipedia/commons/3/35/Talus_-_superior_view.jpg|960x720@Anatomist90@CC BY-SA 3.0|距骨|上面的 trochlea 被內外踝夾住。它沒有任何肌肉附著，血液供應差，頸部斷掉容易壞死。
+::real https://upload.wikimedia.org/wikipedia/commons/b/b7/Foot_bones_-_tarsus,_metatarsus_and_phalanges.jpg|960x720@Anatomist90@CC BY-SA 3.0|足骨|內側由後往前：talus、navicular、三塊 cuneiform、第 1–3 metatarsal。外側：calcaneus、cuboid、第 4–5。
 ::q ms-0-15,ms-0-117,ms-2-21,ms-0-46,ms-4-34
 ::ask 停經後的老太太跌倒，腿變短又外轉，最可能哪裡斷？ || 股骨頸。髂腰肌和外轉肌把遠端往上往外拉。股骨頭的血從頸部上來，斷了容易壞死。
 ::q ms-2-20

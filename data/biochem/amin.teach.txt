@@ -13,6 +13,7 @@
 | AST | Asp ⇌ OAA | PLP |
 | GDH | Glu → α-KG ＋ NH₄⁺ | NAD(P)⁺ |
 **Ser** 從糖解的 3-phosphoglycerate 來，再變成 Gly、Cys。
+::img o2993|1054x1500|轉胺怎麼靠 PLP|從上往下：胺基酸的胺基先接到 PLP 上，碳架變成 keto acid 離開，PLP 暫時變成 PMP（帶著胺基）。圖只畫到這裡；接著 PMP 會把胺基交給下一個 keto acid。
 ::q b2m4-3,b2m4-21
 ## 2. 氨有毒，要包裝才能運
 ::vs 肌肉|用 alanine;順便送碳去肝做糖 || 其他組織（尤其腦）|用 glutamine;一次帶兩個氮;到肝、腎再放出來
@@ -35,6 +36,7 @@
 | 5 | arginase | 細胞質 |
 一圈花 **4 個高能鍵**（3 個 ATP，其中一個拆成 AMP）。**N-acetylglutamate** 由 acetyl-CoA 和 glutamate 做，arginine 會促進。
 Ornithine 還可以做**多胺（polyamine）**，和細胞生長有關。
+::img b4141|1117x1243|尿素循環|黃圈是粒線體：前兩步在裡面，其他在細胞質。兩個氮的入口：上面的 NH₃，和右邊的 Asp。左下 arginase 切出 urea，ornithine 回去再轉一圈。
 ::q b2m4-22,b2m4-63,b2m4-23
 ## 4. 同名不同命：CPS I 和 CPS II
 ::vs CPS I|粒線體;做尿素;氮來自氨 || CPS II|細胞質;做嘧啶;氮來自 glutamine

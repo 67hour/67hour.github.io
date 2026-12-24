@@ -152,3 +152,16 @@ skin/dg-1-1	Stretch marks of the skin means that	Some melanin are accumulated	So
 skin/dg-1-13	The layer of squamous epithelium that forms by seventh week of development to give rise to the integument is	Mesenchyme	Periderm	Basal layer	Sebaceous layer
 skin/dg-1-15	Which one of the following statement is correct?	More numerous of Merkel cells are in the stratum spinosum of the plantar skin.	Tonofilaments are increased and concentrated in the keratinocyte of the stratum basale.	Langerhans cells are mesodermal origin.	Melanocytes have many short branching cytoplasmic processes.
 skin/dg-1-16	Which one of the following statement is incorrect?	The sebum is secreted directly onto the epidermal surface in the lips.	The capillaries within the epidermal ridge have an important role in regulating body temperature.	Cleavage lines in the skin represent the predominant orientation of collage bundles.	Nail matrix is formed by the thickened nail bed at the nail root.
+skin/ph1	What does the black pointer indicate?	sebaceous gland	Pacinian corpuscle	sweat gland duct	Meissner's corpuscle
+skin/ph2	What is the structure in the center of the image?	Pacinian corpuscle	Meissner's corpuscle	hair follicle	small artery
+gi-histo/ph1	What does the black pointer indicate?	parotid gland	von Ebner's gland	taste bud	sublingual gland
+gi-histo/ph2	What is shown in this micrograph?	submandibular gland	sublingual gland	parotid gland	pancreas
+gi-histo/ph3	What does the black pointer indicate?	esophageal body	gastroduodenal junction	gastroesophageal junction	anorectal junction
+gi-histo/ph4	What does the black pointer indicate?	G cell	parietal cell	chief cell	mucous neck cell
+gi-histo/ph5	What does the black pointer indicate?	chief cell	parietal cell	surface mucous cell	goblet cell
+gi-histo/ph6	What is shown in this micrograph?	jejunum	pylorus of stomach	colon	fundus of stomach
+gi-histo/ph7	What does the black pointer indicate?	enteroendocrine cell	goblet cell	parietal cell	Paneth cell
+gi-histo/ph8	What is shown in this micrograph?	fundus of stomach	colon	duodenum	ileum
+gi-histo/ph9	What does the black pointer indicate?	bile canaliculus	glomerulus	central vein	portal triad
+gi-histo/ph10	What does the black pointer indicate?	lacteal	central vein	bile canaliculus	hepatic sinusoid
+gi-histo/ph11	What does the black pointer indicate?	parotid duct cell	hepatocyte	islet of Langerhans	pancreatic acinar cell

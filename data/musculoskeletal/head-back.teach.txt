@@ -21,6 +21,7 @@
 ::img 1108|1280x628|咀嚼肌|masseter 和 temporalis 在外面，兩條 pterygoid 藏在下顎骨內側。只有 lateral pterygoid 負責張嘴。
 **V3 壞掉，張嘴時下巴歪向壞的那側**，因為好的那邊翼外肌把它推過去。
 下頷角外面是咬肌、內面是翼內肌，後緣接**莖下頷韌帶**。**蝶下頷韌帶接到下頷小舌**，不在下頷角。
+::real https://upload.wikimedia.org/wikipedia/commons/8/8c/Masseter_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|咬肌和顳肌|temporalis 像扇子蓋在側面，從 zygomatic arch 下面穿過去，接到 coronoid process。masseter 在外面，咬牙時摸得到。
 ::q ms-4-17,ms-0-74
 ## 5. 舌頭和軟顎
 **頦舌肌**把舌頭往前伸；一邊 XII 壞掉，伸舌**歪向壞的那邊**，因為好的那邊把它推過去。
@@ -33,6 +34,7 @@
 ::vs 舌骨上：抬舌骨|二腹肌**前腹 V3、後腹 VII**;下頷舌骨肌 V3;莖突舌骨肌 VII（**不能動下頷**）;頦舌骨肌 C1 || 舌骨下：壓舌骨|胸骨舌骨、肩胛舌骨、胸骨甲狀、甲狀舌骨;多半由頸襻（C1–C3）
 二腹肌一條肉兩條神經，因為前後腹來自第 1、2 咽弓。
 ::img 1110|1280x1069|舌骨上下的肌肉|以 hyoid bone 為界。上面的把舌骨往上拉，幫忙吞嚥；下面的把它拉回來固定。
+::real https://upload.wikimedia.org/wikipedia/commons/a/a1/Sternocleidomastoideus_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*頸部前外側|SCM 斜斜跨過去，external jugular vein 走在它的表面。上面的 submandibular gland 在 digastric 圍的三角裡。
 ::q ms-4-13,ms-0-76
 ## 7. 脖子的路標
 ::flow 前、中斜角肌之間|**臂神經叢、鎖骨下動脈** > 前斜角肌**前面**|鎖骨下靜脈 > 前斜角肌**表面**|膈神經 > 頸動脈三角|胸鎖乳突、肩胛舌骨、二腹肌後腹
@@ -44,6 +46,7 @@
 ::vs 豎脊肌，外到內|**I**liocostalis、**L**ongissimus、**S**pinalis（I Love Spine）;兩側：伸直;單側：同側彎 || 橫突棘肌|半棘、多裂、迴旋;從橫突往上接棘突;單側：轉向**對側**
 夾肌方向相反，轉向**同側**。
 **從橫突出發**的常考三條：提肩胛肌（C1–C4）、頭最長肌、迴旋肌。最長肌和夾肌一樣轉向同側，**半棘肌轉向對側**。
+::real https://upload.wikimedia.org/wikipedia/commons/7/7f/Rhomboideus_major_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*菱形肌|把 trapezius 翻開才看到。minor 在上、major 在下，都把肩胛骨往中間拉（dorsal scapular nerve）。
 ::q ms-4-33,ms-4-27
 ## 9. 枕下三角
 三條邊：頭後大直肌、頭上斜肌、頭下斜肌。裡面有**椎動脈**和**枕下神經（C1 後枝）**。共筆記著：老師說國考很愛考。

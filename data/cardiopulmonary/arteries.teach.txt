@@ -17,6 +17,7 @@
 **上頷動脈**給兩個重要的地方：**中腦膜動脈**（棘孔進顱）、**蝶顎動脈**（後鼻）。所以「頸外只管顱外」是錯的。
 ::q cp-6-14,cp-9-4,cp-20-6,cp-10-20
 海綿竇裡面走**頸內動脈和 VI**，側壁是 III、IV、V1、V2。
+::real https://upload.wikimedia.org/wikipedia/commons/f/f3/Common_carotid_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*頸根部|common carotid artery 和 vagus nerve 一起走。氣管和食道中間的溝裡是 recurrent laryngeal nerve，甲狀腺開刀最怕傷到。
 ::q cp-11-5
 ::ask 擠鼻子旁邊的痘痘，為什麼可能發燒、眼睛不能動？ || 臉的靜脈沒有瓣膜，細菌經眼靜脈回流到海綿竇，發炎後壓到 III、IV、VI。
 ## 3. 上肢：一條路換三次名字
@@ -41,6 +42,7 @@
 十二指腸球部後壁潰瘍會咬到**胃十二指腸動脈**，大出血。
 ::q cp-9-10,cp-9-17,cp-11-7
 胰臟夾在中間，兩邊都給它。**肝固有動脈不給胰臟**。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e5/Common_hepatic_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*肝動脈的分枝|common hepatic artery 分成往上的 proper hepatic artery，和往下的 gastroduodenal artery。portal vein 在它們後面。
 ::q cp-6-16
 ## 6. 骨盆
 髂內動脈離開骨盆的門：
@@ -48,6 +50,7 @@
 子宮動脈從輸尿管**上面**跨過：「橋下有水」。切子宮時最容易綁錯。
 陰部內動脈繞坐骨棘，從大坐骨孔出、小坐骨孔進，供應會陰。閉孔動脈走**閉孔管**到大腿內側。男性攝護腺和膀胱底靠**膀胱下**動脈。
 髂內動脈就算綁住，腰、直腸上、股的分枝會接過來，所以骨盆大出血時可以綁它止血。
+::real https://upload.wikimedia.org/wikipedia/commons/3/3b/Abdominal_aorta_2.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腹主動脈|aorta 在左、inferior vena cava 在右，在 L4 分成兩條 common iliac artery。inferior mesenteric artery 往左邊走。
 ::q cp-9-12,cp-10-9,cp-10-24,cp-23-3,cp-20-10
 ## 7. 下肢
 ::flow 髂外|過鼠蹊韌帶 > 股動脈|分出**股深**（大腿後、內） > 過**內收大肌**裂孔|變**膕動脈** > 脛前|小腿前 → 足背 > 脛後|小腿後 → 足底

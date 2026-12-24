@@ -734,5 +734,121 @@
    "閉鎖性骨折不會。",
    "是蝕骨細胞的遺傳病。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Connective_Tissue_Hyaline_Cartilage_(26989336477).jpg/960px-Connective_Tissue_Hyaline_Cartilage_(26989336477).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336477).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "elastic cartilage（彈性軟骨）",
+   "hyaline cartilage（透明軟骨）",
+   "fibrocartilage（纖維軟骨）",
+   "compact bone（緻密骨）"
+  ],
+  "answer": 1,
+  "explain": "**hyaline cartilage（透明軟骨）**。基質**光滑、看不到纖維**，軟骨細胞住在 lacuna 裡，兩邊有 perichondrium。",
+  "name": "hyaline cartilage（透明軟骨）",
+  "how": "基質**光滑、看不到纖維**，軟骨細胞住在 lacuna 裡，兩邊有 perichondrium。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "基質裡會有很多深色細線。",
+   "",
+   "會看到一條一條平行的膠原，沒有 perichondrium。",
+   "會有一圈一圈的 lamella 和 central canal。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Connective_Tissue_Elastic_Cartilage_(41855666711).jpg/960px-Connective_Tissue_Elastic_Cartilage_(41855666711).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855666711).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "adipose tissue（脂肪組織）",
+   "hyaline cartilage（透明軟骨）",
+   "fibrocartilage（纖維軟骨）",
+   "elastic cartilage（彈性軟骨）"
+  ],
+  "answer": 3,
+  "explain": "**elastic cartilage（彈性軟骨）**。細胞大又密，細胞之間的基質**塞滿染成深色的彈性纖維**。在耳殼、會厭。",
+  "name": "elastic cartilage（彈性軟骨）",
+  "how": "細胞大又密，細胞之間的基質**塞滿染成深色的彈性纖維**。在耳殼、會厭。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "泡泡之間不會有這麼厚的深色基質。",
+   "基質會是光滑一片。",
+   "細胞少、排成行，夾在膠原裡。",
+   ""
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Connective_Tissue_Fibrocartilage_(41140134634).jpg/960px-Connective_Tissue_Fibrocartilage_(41140134634).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134634).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "elastic cartilage（彈性軟骨）",
+   "smooth muscle（平滑肌）",
+   "hyaline cartilage（透明軟骨）",
+   "fibrocartilage（纖維軟骨）"
+  ],
+  "answer": 3,
+  "explain": "**fibrocartilage（纖維軟骨）**。藍色的**膠原一條一條平行**，軟骨細胞夾在中間排成行。在椎間盤、半月板、恥骨聯合。",
+  "name": "fibrocartilage（纖維軟骨）",
+  "how": "藍色的**膠原一條一條平行**，軟骨細胞夾在中間排成行。在椎間盤、半月板、恥骨聯合。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "細胞大又密，纖維是細網狀。",
+   "細胞是梭形，核在細胞裡面，不是住在洞裡。",
+   "看不到纖維。",
+   ""
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Connective_Tissue_Compact_Bone_(41068141944).jpg/960px-Connective_Tissue_Compact_Bone_(41068141944).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(41068141944).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "spongy bone（海綿骨）",
+   "hyaline cartilage（透明軟骨）",
+   "elastic cartilage（彈性軟骨）",
+   "compact bone (osteons)（緻密骨（骨元））"
+  ],
+  "answer": 3,
+  "explain": "**compact bone (osteons)（緻密骨（骨元））**。黑色大洞是 **central canal**，外面一圈一圈的 lamella，黑色小點是 lacuna。這是磨片。",
+  "name": "compact bone (osteons)（緻密骨（骨元））",
+  "how": "黑色大洞是 **central canal**，外面一圈一圈的 lamella，黑色小點是 lacuna。這是磨片。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "是一片一片的骨小樑，中間是大空隙。",
+   "沒有同心圓，也沒有血管。",
+   "沒有同心圓的排列。",
+   ""
+  ]
  }
 ]

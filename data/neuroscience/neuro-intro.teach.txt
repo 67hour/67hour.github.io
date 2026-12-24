@@ -33,6 +33,7 @@
 ::vs 頸內系統|**前大腦**：內側面，**腿、排尿**;**中大腦**：外側面，臉、手、語言 || 椎基底系統|**後大腦**：枕葉，視覺;小腦、腦幹
 Willis 環把兩邊接起來，後交通動脈是橋。
 ::img 2123|1280x754|Willis 環|前面靠 internal carotid，後面靠 vertebral 合成的 basilar，中間用 communicating arteries 接起來。anterior communicating artery 最常長動脈瘤。
+::real https://upload.wikimedia.org/wikipedia/commons/8/80/Circle_of_Willis_1.jpg|960x720@Anatomist90@CC BY-SA 3.0|*真的 Willis 環|中間兩個斷口是 internal carotid artery。前面用 anterior communicating 連起來，後面用 posterior communicating 接到 posterior cerebral。
 ::q nv-1-6,nv-4-6
 ## 5. 脊髓和它的繩子
 ::flow 脊髓圓錐|到 **L1–L2** > 終絲|**軟膜**，不是神經 > 硬膜囊|到 **S2** > 尾骨|外終絲接上去
@@ -42,8 +43,11 @@ Willis 環把兩邊接起來，後交通動脈是橋。
 兩側的**齒狀韌帶**也是軟膜，像吊床把脊髓固定。
 ::q nv-0-1
 腰椎穿刺打 L3/4 或 L4/5，那裡只有馬尾，像泡在水裡的麵條，針一碰就滑開。
+::img 1313|1280x1468@切片：University of Michigan Medical School|脊髓橫切|下面切片把 myelin 染成深藍，所以外圍的白質反而深，中間淡的蝴蝶是灰質。前角胖，後角瘦。有側角，所以是胸段。
+::real https://upload.wikimedia.org/wikipedia/commons/a/af/Dissection_of_spinal_cord.jpg|960x720@Anatomist90@CC BY-SA 3.0|*脊髓和硬腦膜|dura 已經剪開。旁邊像鋸齒的 denticulate ligament 是 pia 伸出來的，把脊髓固定在中間，也分開前根和後根。
 ## 6. 神經元的長相
 ::vs 有名字的例外|**偽單極**：背根神經節;**雙極**：視網膜、嗅、內耳 || 其他全部|**多極**，最多
+::pic 1
 ::q nv-3-49,nv-4-23,nv-16-12,nv-11-12
 ## 7. 膠細胞各一個關鍵字
 ::flow 星狀|**血腦障壁、GFAP** > 寡突|中樞髓鞘，一個包很多段 > 許旺|周邊髓鞘，**一個只包一段** > 微膠|**吞噬**，來自中胚層 > 室管膜|做腦脊髓液
@@ -52,6 +56,7 @@ Willis 環把兩邊接起來，後交通動脈是橋。
 ::q nv-3-44,nv-18-14,nv-3-45,nv-4-27,nv-18-13,nv-11-6,nv-3-50
 ## 8. 神經的包裝
 和肌肉一樣三層：**epi** 整條、**peri** 一束、**endo** 一根。中樞的一束叫 tract，周邊叫 fascicle。
+::img 1211|827x941@切片：University of Michigan Medical School|髓鞘（電子顯微鏡）|深色的一圈是 Schwann cell 的膜一層一層捲出來的，中間淺色的是 axon。
 ::q nv-3-46,nv-3-47
 ## 9. 白質的線
 ::vs 左右|**聯合纖維**：胼胝體 || 上下與前後|**投射纖維**：內囊、皮質脊髓徑;**聯絡纖維**：同一側的皮質之間

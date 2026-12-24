@@ -5,6 +5,8 @@
 ## 1. 出口：橄欖體是分界
 ::vs 橄欖體前面|**XII** || 橄欖體後面|IX、X、XI
 IX、X、XI 走**頸靜脈孔**，XII 走舌下神經管。
+::img 1320|784x491|十二對腦神經|從前往後數：I 在額葉下，II 交叉，III 在中腦前，V 在橋腦側面，VI、VII、VIII 在橋腦延腦交界，XII 在橄欖體前面。
+::real https://upload.wikimedia.org/wikipedia/commons/8/80/Pons_and_medulla_oblongata.jpg|960x720@Anatomist90@CC BY-SA 3.0|*延腦的正面|中間兩條是 pyramid，外側鼓起的是 olive。XII 從這兩個中間的溝出來；IX、X、XI 從 olive 後面出來。
 ::q nv-0-8,nv-1-16,nv-4-36
 ## 2. 舌咽 IX
 ::flow 運動|只有**莖突咽肌** > 感覺|咽、中耳、**舌後 1/3（觸＋味）** > 內臟感覺|**頸動脈竇、頸動脈體** > 副交感|鼓室神經 → 岩小 → **耳神經節** → 腮腺
@@ -24,6 +26,7 @@ IX、X、XI 走**頸靜脈孔**，XII 走舌下神經管。
 ::vs 左|**主動脈弓**、動脈韌帶下方;長，胸腔腫瘤會壓到 || 右|**右鎖骨下動脈**
 ::q nv-8-3,nv-2-19
 **後環杓肌**是唯一打開聲門的，歸喉返神經。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e2/Vagus_and_glossopharyngeal_nerves.jpg|960x720@Adrian Halga@CC BY-SA 3.0|*IX、X、XII 在頸部|三條都走在 carotid artery 旁邊。IX 往前進咽，Hering's nerve 去 carotid sinus。X 分出 superior laryngeal nerve。
 ::q nv-2-18
 ## 4. 副神經 XI
 **胸鎖乳突肌**（臉轉向對側）和**斜方肌**（聳肩）。頸部後三角淋巴結切片最容易傷到。

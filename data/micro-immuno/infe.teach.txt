@@ -5,6 +5,7 @@
 **M 細胞**把腸腔的抗原搬到下面的 Peyer 氏斑，*Salmonella*、*Shigella* 也利用這扇門。
 **抗菌胜肽**（defensin 等）帶正電，破壞帶負電的微生物膜，Paneth 細胞會放，還能調節免疫。
 **Caspase-1** 切開 IL-1β、IL-18 和 gasdermin D，後者在膜上打洞，就是焦亡。
+::img m1731|700x583|interferon 是警報|被感染的細胞放出 interferon，自己救不了，是叫旁邊的細胞先把做蛋白質的機器關小，並叫免疫細胞過來。
 ::q mid-y-87,mid-113-79,mid-y-52
 ## 2. 用感染猜缺了什麼
 ::vs 反覆細菌感染|莢膜菌：抗體或 C3;Neisseria：C5–C9;catalase(+) 菌：吞噬細胞（CGD） || 奇怪的感染|病毒、真菌、肺囊蟲：T 細胞;分枝桿菌：IL-12／IFN-γ;皮膚黏膜念珠菌：Th17

@@ -27,6 +27,7 @@
 | HHV-6 | T 細胞 | 嬰兒玫瑰疹 |
 | HHV-8 | B 細胞 | Kaposi 肉瘤 |
 躲 CTL 的兩招：HSV 的 **ICP47 堵住 TAP**，腺病毒的 **E3-19K 把 MHC I 扣在內質網**。
+::img m2203|1280x423@John Noble/CDC. c: Centers for Disease Control and Prevention|水痘|(a)(b) 同一時間看到不同階段的疹子，這點和天花不同。(c) 是病毒，有套膜。
 ::q w9-16,w9-6
 ## 3. 基因分三波，藥打中間那波
 ::flow IE|接管細胞 > E|做複製工具：DNA polymerase、TK > L|做外殼 > 出芽
@@ -44,6 +45,7 @@ EBV 進到 B 細胞讓它一直分裂。血片上看到的**非典型淋巴球�
 | anti-VCA IgG | 得過 |
 | anti-**EBNA** | 幾週後才出現，代表**以前**感染 |
 腺病毒 4、7 型：**軍隊**裡發燒、咽喉炎、頸部淋巴結腫。
+::img m2503|700x485@Centers for Disease Control and Prevention|CMV 的貓頭鷹眼|細胞變很大，核裡一顆深色包涵體，外面一圈空的。
 ::q f108-68,w9-11
 ## 5. DNA 腫瘤病毒：逼細胞分裂
 小型 DNA 病毒沒有自己的 polymerase，要等細胞進入 S 期才有材料。於是它們把細胞的兩個煞車拆掉：**pRb**（不准進 S 期）和 **p53**（壞了就自殺）。

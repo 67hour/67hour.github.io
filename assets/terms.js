@@ -43,7 +43,7 @@ const Terms=(()=>{
     if(!l.trim()||/^(## |依據|\|[\s|:-]+$)/.test(l))return l;
     if(l[0]==="|"){return safe(l,key,new Set(),l.toLowerCase())}
     const m=/^::(\w+) ?/.exec(l);if(!m)return safe(l,key);
-    if(m[1]==="img"){const p=l.split("|");return p.length>3?p.slice(0,3).join("|")+"|"+safe(p.slice(3).join("|"),key):l}
+    if(m[1]==="img"||m[1]==="real"){const p=l.split("|");return p.length>3?p.slice(0,3).join("|")+"|"+safe(p.slice(3).join("|"),key):l}
     if(m[1]==="draw"){const p=l.split("|");return p.slice(0,2).join("|")+"|"+safe(p.slice(2).join("|"),key)}
     return["flow","vs","story","because","ask"].includes(m[1])?m[0]+safe(l.slice(m[0].length),key):l}).join("\n")};
   /* 換名詞出錯也不能讓解析打不開 */

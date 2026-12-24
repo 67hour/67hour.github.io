@@ -16,6 +16,7 @@
 十二指腸是 C 字，抱著胰頭：第一段 L1，**第二段開大乳突（膽管＋主胰管）**，第三段 L3 被 SMA 壓在前面，第四段往上接空腸。
 ::q dg-11-1,dg-11-46,dg-0-18,dg-1-21
 轉彎處由 **Treitz 韌帶**吊著，它是**上、下消化道出血的分界**。
+::real https://upload.wikimedia.org/wikipedia/commons/d/d8/Mesentery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腸繫膜|黃綠色是 mesentery，血管和神經都走在裡面。圖的上方是 jejunum，左邊是 ileum。
 ::q dg-11-94
 ## 3. 大腸：三寶與「內後內後內後」
 結腸帶、結腸袋、脂肪垂。小腸沒有，**直腸也沒有**。三條帶子在**闌尾根部**會合。
@@ -42,6 +43,7 @@ H 的前面是**方葉**，後面是**尾葉**。
 頂到橫膈的地方沒有腹膜，叫**裸區**，由冠狀韌帶圍起來。
 ::q dg-7-30,dg-11-99,dg-0-15,dg-0-16
 肝有兩條進水管：門靜脈占七成多，**帶養分但含氧低**；肝動脈兩成多，帶氧。
+::real https://upload.wikimedia.org/wikipedia/commons/0/03/Gallbladder_and_hepatic_artery_1.jpg|960x720@Anatomist90@CC BY-SA 3.0|*肝門|膽管在右、肝動脈在左、portal vein 在後面。這三個一起走在 hepatoduodenal ligament 裡。
 ::ask 肝癌治療為什麼塞肝動脈，正常肝不會跟著壞死嗎？ || 肝癌幾乎只靠肝動脈，正常肝細胞還有門靜脈可以撐。前提是**門靜脈要通**，如果門靜脈也塞了，這個治療就很危險。
 ::q dg-11-74
 ## 6. 門脈高壓：血往哪裡繞
@@ -59,6 +61,7 @@ H 的前面是**方葉**，後面是**尾葉**。
 **胃順時針轉 90 度**：背側長得快變大彎，轉到左邊；小彎轉到右邊。
 ::q dg-2-8
 **胰臟由兩顆芽合成**。背芽大，做頭、身、尾；腹芽跟著膽管轉到背後，做**鉤突和主胰管**。
+::real https://upload.wikimedia.org/wikipedia/commons/c/c9/Pancreas_in_situ.jpg|960x720@Anatomist90@CC BY-SA 3.0|*胰臟躺在哪裡|頭被 duodenum 的 C 字包住，尾巴碰到 spleen。superior mesenteric vein 從脖子後面穿過，和脾靜脈合成 portal vein。
 ::q dg-11-54,dg-11-81,dg-11-96
 ::ask 腹胰芽轉錯方向會怎樣？兩條管子沒接起來又會怎樣？ || 轉錯會變成**環狀胰**，把十二指腸勒住，新生兒吐膽汁。沒接起來叫**胰裂（pancreas divisum）**，大部分胰液要從小小的副乳突擠出去，容易反覆胰臟炎。
 ## 8. 中腸：出去、轉彎、回家

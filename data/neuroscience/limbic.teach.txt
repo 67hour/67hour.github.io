@@ -42,6 +42,7 @@
 ::q nv-2-38,nv-3-12,nv-19-9
 兩側杏仁核壞掉（Klüver–Bucy）：什麼都不怕、什麼都放嘴裡。
 **有意識的知覺**是皮質的事，不是邊緣系統。
+::real https://upload.wikimedia.org/wikipedia/commons/8/8f/Parahippocampal_gyrus.jpg|960x720@Anatomist90@CC BY-SA 3.0|*從下面看邊緣系統|黃色是 parahippocampal gyrus，最前面勾起來的是 uncus。腦壓高時 uncus 往下擠，先壓到 III。
 ::q nv-25-17
 ## 8. Papez 迴路
 海馬 → 穹窿 → **乳頭體 → 視丘前核** → 扣帶回 → 回海馬。管記憶，不管自主神經。

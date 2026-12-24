@@ -10,6 +10,7 @@
 | Echinocandin | 細胞壁 **β-1,3-glucan** |
 | Flucytosine | 核酸合成 |
 真菌是**真核**、沒有葉綠素，多半喜歡 25–30°C、偏酸。組織裡用 **PAS**（紫紅）或銀染（黑）找。
+::img m1403|1280x708@“Maya and Rike”/Wikimedia Commons|抗黴菌藥打哪裡|ergosterol：polyene 直接戳洞、azole 擋它被做出來。細胞壁：echinocandin 擋 β-glucan。核：flucytosine 擋 DNA、RNA。
 ::q m8-5,mid-113-38,m8-15
 ## 2. 兩種樣子，和會變身的
 ::flow 酵母|單顆、出芽：Candida、Cryptococcus > 黴菌|長絲：Aspergillus、毛黴 > 雙型性|外面 25°C 是黴菌，體內 37°C 是酵母
@@ -26,6 +27,7 @@
 ::q m8-33,m8-23
 ## 3. 看菌絲分兩種致命黴菌
 ::vs Aspergillus|細、**有分隔**、45° 分枝;白血球低下的人;侵犯血管 → 肺栓塞壞死;舊空洞裡長菌球 || 毛黴 Mucor、Rhizopus|寬、**沒有分隔**、90° 分枝;糖尿病酮酸中毒;從鼻竇往眼睛、腦壞死;要馬上清創
+::img m2214|500x644@Centers for Disease Control and Prevention|肺裡的真菌球|黃圈是 aspergilloma：黴菌長在以前結核留下的空洞裡，沒有鑽進組織。
 ::ask 為什麼糖尿病酮酸中毒的人特別容易得毛黴？ || 酸性環境讓鐵從運鐵蛋白放出來，血糖又高，毛黴長得很快；白血球功能也變差。
 ::q mid-y-50
 ## 4. 念珠菌與隱球菌
@@ -35,6 +37,8 @@
 鑑定白色念珠菌：放**血清** 37°C、2–3 小時長出 germ tube；在 corn meal＋Tween 80 看厚膜孢子。
 隱球菌在 **Niger seed** 培養基會變棕黑（黑色素）；腦脊髓液驗**莢膜抗原**最快又敏感。它是從**呼吸道**進去，不是腸胃。
 AIDS 最具代表性的肺炎是 ***Pneumocystis jirovecii***，現在歸在真菌。
+::img m2204|1100x456@Centers for Disease Control and Prevention|隱球菌|(a) 銀染的組織，黑色的是菌，有的正在出芽。(b) 墨汁染：每顆外面透明的一圈是厚莢膜。
+::img m2305|700x474@Centers for Disease Control and Prevention|念珠菌|同一張看到三種：圓圓的 blastospore、拉長連在一起的 pseudohypha、厚壁的 chlamydospore。
 ::q mid-y-49,m8-25,m8-44
 ## 5. 地方性雙型真菌：用故事認
 ::vs 吸進去的|Histoplasma：蝙蝠洞、塞滿巨噬細胞;Coccidioides：沙漠、球囊;Blastomyces：寬基底出芽;Paracoccidioides：舵輪狀 || 其他|Sporothrix：玫瑰刺，沿淋巴管一顆一顆;Talaromyces marneffei：東南亞、AIDS

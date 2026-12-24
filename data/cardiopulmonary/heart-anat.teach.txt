@@ -6,6 +6,8 @@
 在**中縱膈**。前面大多是**右心室**，後面（心底）是**左心房**，下面（橫膈面）主要是左心室。心尖在左第 5 肋間。
 ::q cp-20-1,cp-14-6
 左心房貼著食道，所以食道超音波最適合看它；左心房變大，會壓到食道，吞嚥困難。
+::real https://upload.wikimedia.org/wikipedia/commons/a/a4/Heart_dissection.jpg|960x720@Anatomist90@CC BY-SA 3.0|*心臟在胸腔裡|正面看到的大多是右心室。圖的左邊（病人的右邊）看到 right auricle 和 superior vena cava，下面坐在橫膈上。
+::real https://upload.wikimedia.org/wikipedia/commons/1/13/Heart,_aorta_and_pulmonary_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*大血管怎麼排|由右到左：superior vena cava、aorta、pulmonary artery。肺動脈在前面偏左，剪開看得到瓣膜。
 ## 2. 心包
 ::flow 纖維層|硬，撐不開 > 漿膜壁層|貼在纖維層裡 > **心包腔**|一點點液體 > 漿膜臟層|就是心外膜
 ::q cp-14-12
@@ -25,6 +27,7 @@
 二尖瓣兩個乳頭肌命運不同：**前外側**有左前降支和左迴旋兩條供應；**後內側**只有一條，下壁梗塞後幾天最容易斷，突然肺水腫。
 ::q cp-20-4,cp-14-13,cp-10-4
 ::flow 右 2 肋間|主動脈瓣 > 左 2 肋間|肺動脈瓣 > 胸骨左下緣|三尖瓣 > 心尖|二尖瓣
+::real https://upload.wikimedia.org/wikipedia/commons/d/d7/Aortic_valves.jpg|960x720@Anatomist90@CC BY-SA 3.0|*主動脈瓣|從主動脈往下看，三片像口袋。冠狀動脈從左、右兩片上面的竇開口，所以 posterior 那片又叫 non-coronary。
 ::q h-ha2
 ## 5. 心臟骨架
 緻密結締組織，撐住四個開口、給瓣膜和心肌附著，還有**絕緣**，讓電只能走房室束。

@@ -24,6 +24,8 @@
 **白線**是兩邊腱膜在中間交織，不是骨頭也不是肌肉。
 ::q ms-4-18
 腹直肌鞘在**弓狀線以下，後面沒有腱膜**，只剩腹橫筋膜，比較弱。
+::real https://upload.wikimedia.org/wikipedia/commons/f/f2/Serratus_anterior_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*側胸壁|serratus anterior 和 external oblique 像手指交叉。serratus 壞掉（long thoracic nerve）會變翼狀肩胛。
+::real https://upload.wikimedia.org/wikipedia/commons/b/b1/Linea_alba.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腹壁正中|中間白色一條是三層腹肌的腱膜左右交會的地方，沒有大血管，開刀常從這裡進。
 ::q h-tr3
 ## 4. 鼠蹊管
 ::vs 間接疝氣|從**深環**進，走整條管;在下腹壁動脈**外側**;小孩、先天 || 直接疝氣|從 Hesselbach 三角直接頂出;在動脈**內側**;老人、腹壁鬆
@@ -31,6 +33,7 @@
 ::q h-tr4
 ## 5. 後腹壁
 **腰大肌＋髂肌** → 小轉子，彎髖。**腰方肌**固定第 12 肋。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Lumbar_plexus.jpg/960px-Lumbar_plexus.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腰叢|psoas 外側出來的大條是 femoral nerve，內側出來的是 obturator nerve。穿過 psoas 前面的是 genitofemoral nerve。
 ## 6. 骨盆底：一張吊床
 提肛肌（恥骨直腸、恥骨尾骨、髂骨尾骨）＋尾骨肌。
 **閉孔內肌、梨狀肌在側壁**，不是底。

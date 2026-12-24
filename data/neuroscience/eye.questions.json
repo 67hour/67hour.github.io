@@ -603,5 +603,34 @@
    "",
    "去極化會放更多。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Retina_--_high_mag.jpg/960px-Retina_--_high_mag.jpg",
+  "by": "Librepath",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Retina_--_high_mag.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "olfactory epithelium（嗅上皮）",
+   "cerebellar cortex（小腦皮質）",
+   "retina（視網膜）",
+   "cornea（角膜）"
+  ],
+  "answer": 2,
+  "explain": "**retina（視網膜）**。**兩排很密的深色核**（bipolar 那層和感光細胞那層），上面還有一排稀疏的大細胞是 ganglion cell。最下面一條咖啡色的是色素上皮（這張有點剝離）。",
+  "name": "retina（視網膜）",
+  "how": "**兩排很密的深色核**（bipolar 那層和感光細胞那層），上面還有一排稀疏的大細胞是 ganglion cell。最下面一條咖啡色的是色素上皮（這張有點剝離）。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "只有一層偽複層上皮。",
+   "只有一層很密的顆粒層。",
+   "",
+   "幾乎都是平行的膠原，沒有一排一排的核。"
+  ]
  }
 ]

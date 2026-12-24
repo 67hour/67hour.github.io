@@ -1594,5 +1594,324 @@
    "是受害者。",
    ""
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ebner's_gland.JPG/960px-Ebner's_gland.JPG",
+  "by": "Jpogi",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ebner's_gland.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "parotid gland（腮腺）",
+   "von Ebner's gland（馮埃布納氏腺）",
+   "taste bud（味蕾）",
+   "sublingual gland（舌下腺）"
+  ],
+  "answer": 1,
+  "explain": "**von Ebner's gland（馮埃布納氏腺）**。舌頭肌肉中間的**漿液腺**，水水的分泌物把味蕾旁邊的溝洗乾淨。",
+  "name": "von Ebner's gland（馮埃布納氏腺）",
+  "how": "舌頭肌肉中間的**漿液腺**，水水的分泌物把味蕾旁邊的溝洗乾淨。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "不會夾在骨骼肌纖維中間。",
+   "",
+   "在上皮裡，是很小的橢圓。",
+   "主要是淡色的黏液腺泡。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/WVSOM_Parotid_Gland1.JPG/960px-WVSOM_Parotid_Gland1.JPG",
+  "by": "Wbensmith",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WVSOM_Parotid_Gland1.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "submandibular gland（頜下腺）",
+   "sublingual gland（舌下腺）",
+   "parotid gland（腮腺）",
+   "pancreas（胰臟）"
+  ],
+  "answer": 2,
+  "explain": "**parotid gland（腮腺）**。**全部都是深色的漿液腺泡**，左邊兩個淡色圓圈是導管。",
+  "name": "parotid gland（腮腺）",
+  "how": "**全部都是深色的漿液腺泡**，左邊兩個淡色圓圈是導管。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "漿液為主，但還看得到一些黏液腺泡。",
+   "主要是淡色的黏液腺泡。",
+   "",
+   "會有 islet，沒有 striated duct。"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Gastro-esophageal_jxn.JPG/960px-Gastro-esophageal_jxn.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Gastro-esophageal_jxn.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "esophageal body（食道本體）",
+   "gastroduodenal junction（胃十二指腸交界）",
+   "gastroesophageal junction（胃食道交界）",
+   "anorectal junction（肛門直腸交界）"
+  ],
+  "answer": 2,
+  "explain": "**gastroesophageal junction（胃食道交界）**。右邊是厚的**複層鱗狀上皮，突然變成**左邊的單層柱狀上皮。胃酸逆流最先傷到這裡。",
+  "name": "gastroesophageal junction（胃食道交界）",
+  "how": "右邊是厚的**複層鱗狀上皮，突然變成**左邊的單層柱狀上皮。胃酸逆流最先傷到這裡。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "整片都是複層鱗狀上皮。",
+   "兩邊都是單層柱狀上皮。",
+   "",
+   "左邊會是滿滿 goblet cell 的直腸腺。"
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Parietal_cells.jpg/960px-Parietal_cells.jpg",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Parietal_cells.jpg",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "G cell（G 細胞）",
+   "parietal cell（壁細胞）",
+   "chief cell（主細胞）",
+   "mucous neck cell（黏液頸細胞）"
+  ],
+  "answer": 1,
+  "explain": "**parietal cell（壁細胞）**。**粉紅色、圓圓的，核在正中間**，像荷包蛋。做胃酸和 intrinsic factor。",
+  "name": "parietal cell（壁細胞）",
+  "how": "**粉紅色、圓圓的，核在正中間**，像荷包蛋。做胃酸和 intrinsic factor。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "這種染色分不太出來，在幽門。",
+   "",
+   "是藍紫色的，核在底部，做 pepsinogen。",
+   "細胞質很淡。"
+  ]
+ },
+ {
+  "id": "ph5",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Chief_cells.JPG/960px-Chief_cells.JPG",
+  "by": "Jpogi",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chief_cells.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "chief cell（主細胞）",
+   "parietal cell（壁細胞）",
+   "surface mucous cell（表面黏液細胞）",
+   "goblet cell（杯狀細胞）"
+  ],
+  "answer": 0,
+  "explain": "**chief cell（主細胞）**。**藍紫色，核在底部**，因為底下都是粗內質網。做 pepsinogen。",
+  "name": "chief cell（主細胞）",
+  "how": "**藍紫色，核在底部**，因為底下都是粗內質網。做 pepsinogen。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "是粉紅色，核在中間。",
+   "在最上面的表面。",
+   "正常的胃沒有。"
+  ]
+ },
+ {
+  "id": "ph6",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Pyloric_stomach_LPO.JPG/960px-Pyloric_stomach_LPO.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyloric_stomach_LPO.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "jejunum（空腸）",
+   "pylorus of stomach（胃的幽門部）",
+   "colon（大腸）",
+   "fundus of stomach（胃底）"
+  ],
+  "answer": 1,
+  "explain": "**pylorus of stomach（胃的幽門部）**。**胃小凹很深**，占黏膜一半以上，下面是淡色彎彎的黏液腺。",
+  "name": "pylorus of stomach（胃的幽門部）",
+  "how": "**胃小凹很深**，占黏膜一半以上，下面是淡色彎彎的黏液腺。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "表面會有長長的絨毛。",
+   "",
+   "腺體直直的，滿滿都是 goblet cell。",
+   "小凹很淺，下面是又長又直的腺體。"
+  ]
+ },
+ {
+  "id": "ph7",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Human_Paneth_cells.JPG/960px-Human_Paneth_cells.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_Paneth_cells.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "enteroendocrine cell（腸內分泌細胞）",
+   "goblet cell（杯狀細胞）",
+   "parietal cell（壁細胞）",
+   "Paneth cell（潘氏細胞）"
+  ],
+  "answer": 3,
+  "explain": "**Paneth cell（潘氏細胞）**。在小腸腺體的**最底部，頂端有亮粉紅色顆粒**，放 lysozyme 和 defensin。",
+  "name": "Paneth cell（潘氏細胞）",
+  "how": "在小腸腺體的**最底部，頂端有亮粉紅色顆粒**，放 lysozyme 和 defensin。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "顆粒在底部，朝血管。",
+   "是空空的淡色杯子。",
+   "在胃，不在小腸。",
+   ""
+  ]
+ },
+ {
+  "id": "ph8",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Colon,_intermed._mag.jpg/960px-Colon,_intermed._mag.jpg",
+  "by": "CoRus13",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colon,_intermed._mag.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "fundus of stomach（胃底）",
+   "colon（大腸）",
+   "duodenum（十二指腸）",
+   "ileum（迴腸）"
+  ],
+  "answer": 1,
+  "explain": "**colon（大腸）**。表面平，**沒有絨毛**；腺體像一排試管，直直插到 muscularis mucosae，滿滿 goblet cell。",
+  "name": "colon（大腸）",
+  "how": "表面平，**沒有絨毛**；腺體像一排試管，直直插到 muscularis mucosae，滿滿 goblet cell。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "沒有 goblet cell，看到的是粉紅和藍紫的細胞。",
+   "",
+   "會有絨毛，黏膜下有 Brunner's gland。",
+   "會有絨毛和 Peyer's patch。"
+  ]
+ },
+ {
+  "id": "ph9",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Central_vein.JPG/960px-Central_vein.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_vein.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "bile canaliculus（膽小管）",
+   "glomerulus（腎絲球）",
+   "central vein（中央靜脈）",
+   "portal triad（肝門三聯管）"
+  ],
+  "answer": 2,
+  "explain": "**central vein（中央靜脈）**。肝小葉的中心，**一排一排的肝細胞像輪輻往它集中**。血最後流到這裡。",
+  "name": "central vein（中央靜脈）",
+  "how": "肝小葉的中心，**一排一排的肝細胞像輪輻往它集中**。血最後流到這裡。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "在兩顆肝細胞中間，光學顯微鏡幾乎看不到。",
+   "是一團捲起來的微血管。",
+   "",
+   "會同時看到動脈、靜脈和膽管三個洞。"
+  ]
+ },
+ {
+  "id": "ph10",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Sinusoid.JPG/960px-Sinusoid.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Sinusoid.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "lacteal（乳糜管）",
+   "central vein（中央靜脈）",
+   "bile canaliculus（膽小管）",
+   "hepatic sinusoid（肝竇）"
+  ],
+  "answer": 3,
+  "explain": "**hepatic sinusoid（肝竇）**。兩排肝細胞**中間的縫**，血從門脈流到中央靜脈。牆上有 Kupffer cell。",
+  "name": "hepatic sinusoid（肝竇）",
+  "how": "兩排肝細胞**中間的縫**，血從門脈流到中央靜脈。牆上有 Kupffer cell。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "在小腸絨毛裡。",
+   "是一個大的圓洞，肝細胞圍著它。",
+   "更細，而且膽汁流的方向和血相反。",
+   ""
+  ]
+ },
+ {
+  "id": "ph11",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Acinar_cells.JPG/960px-Acinar_cells.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Acinar_cells.JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "parotid duct cell（腮腺導管細胞）",
+   "hepatocyte（肝細胞）",
+   "islet of Langerhans（蘭氏小島）",
+   "pancreatic acinar cell（胰臟腺泡細胞）"
+  ],
+  "answer": 3,
+  "explain": "**pancreatic acinar cell（胰臟腺泡細胞）**。底部深紫（粗內質網多），**靠中間那端粉紅色**，那些是裝酵素的顆粒。",
+  "name": "pancreatic acinar cell（胰臟腺泡細胞）",
+  "how": "底部深紫（粗內質網多），**靠中間那端粉紅色**，那些是裝酵素的顆粒。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會圍成一個清楚的管腔。",
+   "排成一片一片，不會圍成小球。",
+   "是一團淡色的細胞，沒有兩種顏色分兩端。",
+   ""
+  ]
  }
 ]

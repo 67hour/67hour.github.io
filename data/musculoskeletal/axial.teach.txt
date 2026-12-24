@@ -14,12 +14,17 @@
 椎間盤突出壓的是**椎間孔**那邊的脊神經。
 典型椎骨共有 **7 個突起**：1 棘突、2 橫突、4 關節突。**沒有「頭」**，頭是肋骨才有的。
 椎孔上下對齊連成**椎管**，從頸椎一直到薦管都有：L1–L2 以上裝脊髓，以下裝馬尾。椎體負責把體重往下傳，椎弓負責保護。
+::real https://upload.wikimedia.org/wikipedia/commons/8/86/Cervical_vertebra.jpg|960x720@Anatomist90@CC BY-SA 3.0|頸椎|三個記號：橫突有洞、棘突分叉、椎體小。看到 transverse foramen 就是頸椎。
+::real https://upload.wikimedia.org/wikipedia/commons/7/75/Thoracic_vertebrae.jpg|960x720@Anatomist90@CC BY-SA 3.0|胸椎|椎體和橫突都有接肋骨的小面（costal facet），棘突長、往下斜。
+::real https://upload.wikimedia.org/wikipedia/commons/9/91/Lumbar_vertebrae.jpg|960x720@Anatomist90@CC BY-SA 3.0|腰椎|椎體最大、像腎形，棘突短而厚。沒有洞，也沒有肋骨面。
 ::q ms-0-5,ms-2-17,ms-2-12
 ## 3. 特別的頸椎
 ::flow C1 寰椎|**沒有椎體**；和枕髁點頭 > C2 樞椎|有齒突；搖頭 > C7 隆椎|棘突最長，摸得到
 椎動脈走 **C1–C6** 的橫突孔，再進枕骨大孔。**C7 的洞只有靜脈**。
 ::img 723|1083x1240|頸椎的特徵|典型頸椎有 transverse foramen 和分叉的棘突。atlas 沒有椎體，它的椎體給了 axis 變成 dens。
 C2–C6 的棘突分叉。寰椎少掉的椎體給了樞椎，變成**齒突 dens**，靠**橫韌帶**綁在寰椎上。
+::real https://upload.wikimedia.org/wikipedia/commons/8/80/Atlas_vertebrae.jpg|960x720@Anatomist90@CC BY-SA 3.0|C1 atlas|沒有椎體，也沒有棘突，只有前弓和後弓圍成一圈。兩側的大凹面接 occipital condyle。
+::real https://upload.wikimedia.org/wikipedia/commons/0/0e/Axis_vertebrae.jpg|960x720@Anatomist90@CC BY-SA 3.0|C2 axis|往上凸的 dens 是記號。頭左右轉就是 C1 繞著它轉。
 ::q ms-0-9,ms-0-3
 ## 4. 韌帶由前到後
 ::flow 前縱|擋後仰 > 後縱|擋前彎，較窄 > 黃韌帶|**連椎板**，有彈性 > 棘間、棘上|到脖子叫**項韌帶**
@@ -36,6 +41,7 @@ C2–C6 的棘突分叉。寰椎少掉的椎體給了樞椎，變成**齒突 den
 ::vs 變成|棘突 → **正中**薦嵴;橫突 → **外側**薦嵴 || 洞|**薦裂孔**：尾椎硬膜外注射;前後薦孔：脊神經出來
 脊髓在大約 L1–L2 就結束了，所以腰椎穿刺打 **L3/4 或 L4/5**，下面只有馬尾。
 關節突黏成**中間**薦嵴；**薦翼 ala** 來自肋骨的成分；S1 前緣突出來的是**薦岬**。薦裂孔在兩個薦角之間，是 S5 椎板沒合起來。
+::real https://upload.wikimedia.org/wikipedia/commons/6/62/Anterior_surface_of_sacrum.jpg|960x720@Anatomist90@CC BY-SA 3.0|薦骨前面|四條橫線是五節椎骨黏起來的痕跡。旁邊四對洞讓脊神經前枝出來（圖上寫 anterior sacral pelvic）。
 ::q ms-0-45,ms-0-21,ms-2-15,ms-0-69
 ::q ms-0-56,ms-4-25
 ## 6. 肋骨和胸骨

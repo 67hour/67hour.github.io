@@ -12,6 +12,7 @@ vWF 只由**內皮**和**巨核細胞**做，還保護第八因子。
 ::flow 彈性動脈|主動脈、肺動脈、總頸；中膜一圈圈**彈性板** > 肌肉型動脈|肱、股、橈；中膜是平滑肌，**內彈性膜最明顯** > 小動脈|1–2 層平滑肌；**阻力**
 ::q cp-5-28,cp-22-1,cp-22-3
 彈性動脈中膜裡的膠原、彈性纖維都是**平滑肌細胞**做的，那裡沒有纖維母細胞。
+::img 2102|1100x1500@切片：University of Michigan Medical School|動脈和靜脈|看下面的切片：動脈圓、中層厚、洞小。靜脈扁、牆薄、洞大。兩個常常走在一起。
 ## 3. 微血管三種
 ::vs 連續型、有孔型|**連續**：肌肉、肺、腦、皮膚;**有孔**：**內分泌腺**、腸、腎絲球 || 竇狀（不連續）|縫很大，血球能過;**肝、脾、骨髓**
 ::img 2104|1280x483|三種微血管|由左到右愈來愈漏：肌肉、腦是 continuous，腎和內分泌腺是 fenestrated，肝、脾、骨髓是 sinusoid。
@@ -29,6 +30,8 @@ vWF 只由**內皮**和**巨核細胞**做，還保護第八因子。
 瓣膜**沒有血管**，細菌住進去，白血球和藥都不容易到，所以心內膜炎的抗生素要打 4–6 週。
 ::q cp-10-3
 瓣膜三層：fibrosa（核心）、spongiosa（避震）、**ventricularis**（接腱索）。
+::img 2017|1280x1275@切片：University of Michigan Medical School|心肌與間盤|右邊切片的深色橫線就是 intercalated disc。放大看，和纖維垂直的那幾段是 desmosome（拉住），和纖維平行的那一段是 gap junction（通電）。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Endocardium_and_subendocardium_histology.png/960px-Endocardium_and_subendocardium_histology.png|960x954@Alessandro Scalese、Mikael Häggström@CC BY-SA 4.0|心內膜與 Purkinje fiber|由上到下：endocardium、subendocardium、myocardium。Purkinje fiber 在 subendocardium，比心肌細胞粗、染色淡。
 ::q cp-5-25
 ## 6. 傳導系統都是心肌變的
 ::vs 結細胞|比一般心肌**小**;肌絲少、沒有明顯心間盤 || Purkinje|比一般心肌**大**;肝醣多、染色淡;在**心內膜下**

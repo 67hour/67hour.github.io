@@ -99,3 +99,10 @@ synapse/n2-synapse-5	Two stimuli in quick succession at the same synapse add up.
 synapse/n2-synapse-6	Which type of synapse is bidirectional with almost no delay?	Electrical synapse	Sympathetic ganglion	Chemical synapse	Neuromuscular junction
 pharyngeal-arch/n2-pharyngeal-arch-1	In DiGeorge syndrome (hypocalcemia, recurrent infections), which pharyngeal pouches fail to develop?	Third and fourth	First and second	Second only	Fifth and sixth
 histo-general/n2-histo-general-1	What is the main advantage of transitional epithelium in the urinary bladder?	It can stretch thin while staying impermeable to urine	It secretes urine	It beats cilia to move urine	It absorbs large amounts of water
+histo-general/ph1	What is shown in this micrograph?	transitional epithelium	pseudostratified columnar epithelium	simple cuboidal epithelium	stratified squamous epithelium
+histo-general/ph2	What is shown in this micrograph?	stratified cuboidal epithelium	transitional epithelium	stratified squamous epithelium	simple squamous epithelium
+histo-general/ph3	What is shown in this micrograph?	simple columnar epithelium	stratified squamous epithelium	pseudostratified ciliated columnar epithelium	transitional epithelium
+histo-general/ph4	What is shown in this micrograph?	simple squamous epithelium	simple cuboidal epithelium	stratified cuboidal epithelium	simple columnar epithelium
+histo-general/ph5	What is shown in this micrograph?	adipose tissue	loose (areolar) connective tissue	reticular tissue	dense regular connective tissue
+histo-general/ph6	What is shown in this micrograph?	dense irregular connective tissue	elastic cartilage	reticular tissue	loose (areolar) connective tissue
+histo-general/ph7	What is shown in this micrograph?	adipose tissue	loose (areolar) connective tissue	lung alveoli	reticular tissue

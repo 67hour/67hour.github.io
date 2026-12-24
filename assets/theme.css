@@ -487,3 +487,6 @@ html[data-mode][data-theme] .dbt{border-top:1px solid var(--line);padding:18px 0
 /* 本站畫的教學圖 */
 html[data-mode][data-theme] .drw{background:var(--card);border:1px solid var(--line);border-radius:var(--r-chip);padding:14px}html[data-mode][data-theme] .drw svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;font-family:var(--f-body)}
 @media(max-width:760px){html[data-mode][data-theme] .drw{padding:10px 6px;margin-inline:-8px}}
+
+/* 真實照片：Commons 的切片與標本 */
+html[data-mode][data-theme]{& .ax.real>a{padding:0;overflow:hidden;background:var(--card)}& .ax.real img{max-height:560px;width:auto;max-width:100%}& .ax.real.tall img{max-width:min(100%,440px)}& .cad{margin:18px 0}& .cad summary small{display:block;color:var(--mut);font-size:13px;font-weight:400}& .photos.slides{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}& .photos.slides img{aspect-ratio:4/3;background:var(--card)}& .cad .ax{margin:12px 0 4px}& .phw{display:block;margin:6px 0 16px}& .phw img.ph{margin:0;width:min(100%,460px)}& .phw small,& .photos figcaption small{display:block;margin-top:6px;color:var(--mut);font-size:12.5px;line-height:1.5}& .photos figcaption small a,& .ax.real small a{overflow-wrap:anywhere}}

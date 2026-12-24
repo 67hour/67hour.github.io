@@ -414,5 +414,63 @@
    "會變短。",
    "會變短。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Muscle_Tissue_Skeletal_Muscle_Fibers_(28089114338).jpg/960px-Muscle_Tissue_Skeletal_Muscle_Fibers_(28089114338).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Skeletal_Muscle_Fibers_(28089114338).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "smooth muscle（平滑肌）",
+   "skeletal muscle（骨骼肌）",
+   "dense regular connective tissue（緻密規則結締組織）",
+   "cardiac muscle（心肌）"
+  ],
+  "answer": 1,
+  "explain": "**skeletal muscle（骨骼肌）**。纖維又長又直，**有橫紋，核貼在邊邊**，一條有很多核。",
+  "name": "skeletal muscle（骨骼肌）",
+  "how": "纖維又長又直，**有橫紋，核貼在邊邊**，一條有很多核。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "沒有橫紋。",
+   "",
+   "是膠原，沒有橫紋，核很扁很少。",
+   "核在中間，會分枝，有間盤。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Muscle_Tissue_Smooth_(40087098730).jpg/960px-Muscle_Tissue_Smooth_(40087098730).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Smooth_(40087098730).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "cardiac muscle（心肌）",
+   "dense irregular connective tissue（緻密不規則結締組織）",
+   "skeletal muscle（骨骼肌）",
+   "smooth muscle（平滑肌）"
+  ],
+  "answer": 3,
+  "explain": "**smooth muscle（平滑肌）**。細胞**梭形、沒有橫紋**，一顆一個核在中間，一束一束往不同方向走。",
+  "name": "smooth muscle（平滑肌）",
+  "how": "細胞**梭形、沒有橫紋**，一顆一個核在中間，一束一束往不同方向走。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會分枝，有間盤。",
+   "核會少很多，主要是粉紅色的膠原。",
+   "會看到橫紋，核在邊邊。",
+   ""
+  ]
  }
 ]

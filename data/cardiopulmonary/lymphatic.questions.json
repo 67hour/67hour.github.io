@@ -499,5 +499,63 @@
    "",
    "是靜脈，收腸胃的血。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Thymic_corpuscle.jpg/960px-Thymic_corpuscle.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thymic_corpuscle.jpg",
+  "stem": "畫面中間那個是什麼？",
+  "options": [
+   "splenic white pulp（脾臟白髓）",
+   "thymic (Hassall) corpuscle（胸腺小體）",
+   "germinal center（生發中心）",
+   "tonsillar crypt（扁桃體隱窩）"
+  ],
+  "answer": 1,
+  "explain": "**thymic (Hassall) corpuscle（胸腺小體）**。粉紅色、像**洋蔥一圈一圈**捲起來的上皮細胞，只在胸腺的 medulla。看到它就是胸腺。",
+  "name": "thymic (Hassall) corpuscle（胸腺小體）",
+  "how": "粉紅色、像**洋蔥一圈一圈**捲起來的上皮細胞，只在胸腺的 medulla。看到它就是胸腺。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "旁邊會有 central artery。",
+   "",
+   "是一團淡染的淋巴球，不會角質化成同心圓。",
+   "是上皮凹下去的縫，旁邊排著生發中心。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Peyer's_patch_(improved_color).jpg/960px-Peyer's_patch_(improved_color).jpg",
+  "by": "Plainpaper",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Peyer's_patch_(improved_color).jpg",
+  "stem": "紅圈圈起來的是什麼？",
+  "options": [
+   "Peyer's patch（培氏斑）",
+   "palatine tonsil（顎扁桃體）",
+   "appendix lymphoid follicle（闌尾的淋巴小結）",
+   "Brunner's gland（布倫納氏腺）"
+  ],
+  "answer": 0,
+  "explain": "**Peyer's patch（培氏斑）**。紅圈是小腸黏膜下的淋巴小結，左邊看得到**絨毛**。集中在 ileum。",
+  "name": "Peyer's patch（培氏斑）",
+  "how": "紅圈是小腸黏膜下的淋巴小結，左邊看得到**絨毛**。集中在 ileum。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "表面是複層鱗狀上皮。",
+   "闌尾沒有絨毛。",
+   "在十二指腸，是淺色的黏液腺，不是深紫的淋巴球。"
+  ]
  }
 ]

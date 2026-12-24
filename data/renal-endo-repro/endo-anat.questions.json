@@ -883,5 +883,150 @@
    "做中耳和顎扁桃體。",
    "只做顎扁桃體。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Adrenal_gland_(zona_fasiculata).JPG/960px-Adrenal_gland_(zona_fasiculata).JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Adrenal_gland_(zona_fasiculata).JPG",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "zona glomerulosa（絲球帶）",
+   "zona reticularis（網狀帶）",
+   "zona fasciculata（束狀帶）",
+   "adrenal medulla（腎上腺髓質）"
+  ],
+  "answer": 2,
+  "explain": "**zona fasciculata（束狀帶）**。皮質**最厚的一層**，細胞排成一條一條直的。做 cortisol。",
+  "name": "zona fasciculata（束狀帶）",
+  "how": "皮質**最厚的一層**，細胞排成一條一條直的。做 cortisol。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "在更外面，貼著被膜。",
+   "在更裡面，靠近髓質。",
+   "",
+   "在正中央，看得到大的靜脈。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Follicular_Arrangement_of_the_Human_Thyroid_Gland_(46560660225).jpg/960px-Follicular_Arrangement_of_the_Human_Thyroid_Gland_(46560660225).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Follicular_Arrangement_of_the_Human_Thyroid_Gland_(46560660225).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "mammary gland（乳腺）",
+   "lung（肺）",
+   "thyroid gland（甲狀腺）",
+   "parathyroid gland（副甲狀腺）"
+  ],
+  "answer": 2,
+  "explain": "**thyroid gland（甲狀腺）**。一個一個圓圓的 follicle，外面一層立方細胞，**裡面裝滿 colloid**。",
+  "name": "thyroid gland（甲狀腺）",
+  "how": "一個一個圓圓的 follicle，外面一層立方細胞，**裡面裝滿 colloid**。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會有小葉和導管。",
+   "空格裡面是空的，牆很薄。",
+   "",
+   "是一大片小細胞，沒有濾泡。"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Cheif_and_Oxyphilic_Cells_in_Preadolescent_Parathyroid_Gland_(47483969982).jpg/960px-Cheif_and_Oxyphilic_Cells_in_Preadolescent_Parathyroid_Gland_(47483969982).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheif_and_Oxyphilic_Cells_in_Preadolescent_Parathyroid_Gland_(47483969982).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "adrenal medulla（腎上腺髓質）",
+   "lymph node（淋巴結）",
+   "thyroid gland（甲狀腺）",
+   "parathyroid gland（副甲狀腺）"
+  ],
+  "answer": 3,
+  "explain": "**parathyroid gland（副甲狀腺）**。密密麻麻都是**小小的 chief cell**，中間夾著微血管，沒有濾泡。",
+  "name": "parathyroid gland（副甲狀腺）",
+  "how": "密密麻麻都是**小小的 chief cell**，中間夾著微血管，沒有濾泡。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "細胞比較大，旁邊會有皮質。",
+   "會有生發中心和被膜下的空隙。",
+   "會有裝 colloid 的濾泡。",
+   ""
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Brain_Sand_in_Older_Human_Pineal_Gland_(47353308772).jpg/960px-Brain_Sand_in_Older_Human_Pineal_Gland_(47353308772).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brain_Sand_in_Older_Human_Pineal_Gland_(47353308772).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "anterior pituitary（腦下垂體前葉）",
+   "parathyroid gland（副甲狀腺）",
+   "pineal gland（松果體）",
+   "thymus（胸腺）"
+  ],
+  "answer": 2,
+  "explain": "**pineal gland（松果體）**。中間那個洞旁邊**黑色的鈣化碎塊 corpora arenacea（腦砂）**是記號，年紀愈大愈多。",
+  "name": "pineal gland（松果體）",
+  "how": "中間那個洞旁邊**黑色的鈣化碎塊 corpora arenacea（腦砂）**是記號，年紀愈大愈多。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "會看到紅、藍、淡三種細胞。",
+   "不會有這種鈣化顆粒。",
+   "",
+   "記號是粉紅色的 Hassall corpuscle。"
+  ]
+ },
+ {
+  "id": "ph5",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/The_Endocrine_and_Exocrine_Pancreas_(47725286761).jpg/960px-The_Endocrine_and_Exocrine_Pancreas_(47725286761).jpg",
+  "by": "Berkshire Community College",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Endocrine_and_Exocrine_Pancreas_(47725286761).jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "pancreas（胰臟）",
+   "parotid gland（腮腺）",
+   "liver（肝）",
+   "adrenal gland（腎上腺）"
+  ],
+  "answer": 0,
+  "explain": "**pancreas（胰臟）**。深色的 acinus 中間夾著**淡色的一團 islet**，小葉之間有白色的縫。",
+  "name": "pancreas（胰臟）",
+  "how": "深色的 acinus 中間夾著**淡色的一團 islet**，小葉之間有白色的縫。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "有很多導管，沒有 islet。",
+   "沒有這麼清楚的小葉縫，看到的是中央靜脈。",
+   "會分皮質和髓質。"
+  ]
  }
 ]

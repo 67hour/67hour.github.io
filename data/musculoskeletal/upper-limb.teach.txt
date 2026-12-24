@@ -16,16 +16,19 @@
 **自己抬不起前 15 度、別人扶過去就能繼續**，是棘上肌斷了。
 ::q ms-2-9,ms-4-11,ms-4-26
 外展接力：棘上肌（0–15 度）→ **三角肌**（到 90 度）→ 斜方肌＋前鋸肌轉肩胛（過頭）。
+::real https://upload.wikimedia.org/wikipedia/commons/3/3c/Deltoid_muscle.JPG|960x720@Anatomist90@CC BY-SA 3.0|*肩膀後面|把 deltoid 翻起來，看到 infraspinatus、teres minor、teres major 由上往下排。鑷子旁邊是 radial nerve。
 ::q h-ul1
 ## 3. 上臂
 ::vs 前：肌皮神經|肱二頭：彎肘、**旋後**;肱肌：最有力的彎肘;喙肱肌 || 後：橈神經|肱三頭：伸肘
 二頭肌接**橈骨粗隆**，橈骨會轉，所以能旋後；肱肌接**尺骨粗隆**，尺骨不會轉，所以只能彎肘。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e4/Triceps_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*上臂橫切|圖的下方是前面，左邊是內側。肱骨前面是 biceps 和 brachialis（musculocutaneous nerve 夾在中間），後面全是 triceps（radial nerve）。內側一串是 brachial artery、median、ulnar nerve。
 ## 4. 前臂：內上髁彎、外上髁伸
 ::vs 內上髁（共同屈肌）|旋前圓肌、橈側屈腕、掌長、尺側屈腕;屈指淺肌;高爾夫球肘 || 外上髁（共同伸肌）|橈側伸腕短、伸指、尺側伸腕;網球肘
 **屈指深肌起自尺骨**，不在內上髁。
 ::img 1120|1216x1500|前臂肌肉|左邊掌側的屈肌多半起自 medial epicondyle，右邊背側的伸肌多半起自 lateral epicondyle。先分前後，再分深淺。
 ::q ms-12-24,ms-12-15
 **肱橈肌**是怪人：由**橈神經**，卻幫忙彎肘。
+::real https://upload.wikimedia.org/wikipedia/commons/d/de/Muscles_of_forearm.jpg|960x720@Anatomist90@CC BY-SA 3.0|*前臂前面淺層|從 medial epicondyle 出發，由外往內：pronator teres、flexor carpi radialis、palmaris longus、flexor carpi ulnaris。
 ::q ms-12-13
 ## 5. 屈指淺、深
 ::vs 淺肌|止於**中節**;彎 PIP;正中神經 || 深肌|穿過淺肌，止於**遠節**;彎 DIP;外半正中、內半尺

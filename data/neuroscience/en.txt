@@ -56,3 +56,6 @@ sensory/d-neu-sensory-3	Why does the pain of myocardial infarction radiate to th
 ans/nv-13-39	Which of the following sympathetic pathway DO NOT synapse at sympathetic ganglia (paravertebral ganglia)?	spinal nerve pathway	postganglionic sympathetic neuron pathway	adrenal medulla pathway	sympathetic pathway to head and neck
 memory/nv-12-7	Your classmate Frank Lin had a brain injury in a soccer game several weeks ago. After the accident, you found that Frank suffered from severe anterograde amnesia. Which of the following brain regions of Frank is most likely damaged?	Broca’s area	Wernicke’s area	dorsomedial nucleus of thalamus	hippocampus	Frank may suffer from two of the brain regions mentioned above
 neuro-intro/nv-3-50	Which of the following characteristic is NOT associated with a myelinated nerve fiber？	The presence of nodes of Ranvier	Slow conduction of nerve impulses	Rapid conduction of nerve impulses	It is associated with an axon
+neuro-intro/ph1	What is the structure in the center of the image?	astrocyte	Purkinje cell	dorsal root ganglion cell	multipolar motor neuron
+motor/ph1	What is the structure in the center of the image?	Purkinje cell	multipolar motor neuron	pyramidal cell	granule cell
+eye/ph1	What is shown in this micrograph?	olfactory epithelium	cerebellar cortex	retina	cornea

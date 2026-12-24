@@ -499,5 +499,92 @@
    "杯狀細胞變多是結果，不是根本原因。",
    "表面張力素和痰無關。"
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bronchi.JPG/960px-Bronchi.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Bronchi.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "bronchiole（細支氣管）",
+   "pulmonary artery（肺動脈）",
+   "bronchus（支氣管）",
+   "trachea（氣管）"
+  ],
+  "answer": 2,
+  "explain": "**bronchus（支氣管）**。牆裡看得到**一片一片的軟骨**（兩側淡粉色彎片），黏膜皺皺的。",
+  "name": "bronchus（支氣管）",
+  "how": "牆裡看得到**一片一片的軟骨**（兩側淡粉色彎片），黏膜皺皺的。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "沒有軟骨。",
+   "牆是平滑肌，沒有軟骨。",
+   "",
+   "軟骨是一整個 C 形，不會切成好幾片。"
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Alveolar_sac.JPG/960px-Alveolar_sac.JPG",
+  "by": "Jpogi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alveolar_sac.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "thyroid follicles（甲狀腺濾泡）",
+   "adipose tissue（脂肪組織）",
+   "spongy bone（海綿骨）",
+   "alveoli and alveolar sac（肺泡與肺泡囊）"
+  ],
+  "answer": 3,
+  "explain": "**alveoli and alveolar sac（肺泡與肺泡囊）**。薄薄的牆圍成很多小空格，像**蕾絲**。牆裡幾乎都是微血管。",
+  "name": "alveoli and alveolar sac（肺泡與肺泡囊）",
+  "how": "薄薄的牆圍成很多小空格，像**蕾絲**。牆裡幾乎都是微血管。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "裡面會裝粉紅色的 colloid。",
+   "泡泡會圓而整齊，彼此緊貼。",
+   "牆是厚厚的骨頭。",
+   ""
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Human_tertiary_bronchus_-_Respiratory_bronchiole.jpg/960px-Human_tertiary_bronchus_-_Respiratory_bronchiole.jpg",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_tertiary_bronchus_-_Respiratory_bronchiole.jpg",
+  "stem": "黑色指針指的是什麼？",
+  "options": [
+   "bronchus（支氣管）",
+   "respiratory bronchiole（呼吸性細支氣管）",
+   "terminal bronchiole（終末細支氣管）",
+   "pulmonary vein（肺靜脈）"
+  ],
+  "answer": 1,
+  "explain": "**respiratory bronchiole（呼吸性細支氣管）**。管子的牆**斷斷續續，直接開出肺泡**。這裡開始可以換氣。",
+  "name": "respiratory bronchiole（呼吸性細支氣管）",
+  "how": "管子的牆**斷斷續續，直接開出肺泡**。這裡開始可以換氣。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "牆裡會有軟骨和腺體。",
+   "",
+   "牆是完整的，沒有肺泡。",
+   "裡面是血，牆不會長出肺泡。"
+  ]
  }
 ]

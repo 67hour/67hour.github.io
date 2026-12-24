@@ -32,6 +32,8 @@
 滑車神經的四個「唯一」：唯一從**背面**出來、唯一**完全交叉**、最細、顱內走最長。壞了下樓梯看到兩階。
 ::q nv-3-32,nv-2-13
 動脈瘤壓 III：副交感在外圈，**瞳孔先放大**。糖尿病傷中間的運動纖維，瞳孔正常。
+::real https://upload.wikimedia.org/wikipedia/commons/0/05/Extraocular_muscles.jpg|960x720@Anatomist90@CC BY-SA 3.0|*從上面打開眼眶|最上面是 levator palpebrae superioris，下面才是 superior rectus。trochlear nerve 在內側，去 superior oblique。
+::real https://upload.wikimedia.org/wikipedia/commons/2/2c/Cavernous_sinus.jpg|960x720@Anatomist90@CC BY-SA 3.0|*海綿竇的位置|在 sella turcica 兩邊。oculomotor nerve 從這裡進去；III、IV、V1、V2 在外側壁，VI 走在裡面，最先受傷。
 ## 5. V1 的三枝
 **淚、額、鼻睫**。額神經分成眶上和**滑車上**。角膜的感覺靠鼻睫。
 ::q nv-2-20

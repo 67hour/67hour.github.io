@@ -15,6 +15,7 @@
 **CPT-I 是總開關**，被 **malonyl-CoA** 關掉。Malonyl-CoA 是合成脂肪的第一個原料，它多，表示現在正在存，當然不該燒。一個分子就讓合成和分解不會同時進行。
 ::ask 飯後為什麼不燒脂肪？ || 胰島素上升 → acetyl-CoA carboxylase 開 → malonyl-CoA 變多 → CPT-I 關 → 脂肪酸進不了粒線體。
 共筆寫 CAT-1、CAT-2，和 CPT-I、CPT-II 是同一個東西。能穿過內膜的是 **fatty acyl-carnitine**。
+::draw carn|carnitine 接駁|能穿過內膜的是 acyl-carnitine，不是 acyl-CoA。紅線是總開關：吃飽時 malonyl-CoA 多，把 CPT-I 關掉。
 ::q b2m1-3,b2m1-13,b2m1-23
 ## 3. β 氧化：四步剪一刀
 ::flow 氧化|FAD → FADH₂ > 加水 > 再氧化|NAD⁺ → NADH > 硫解|剪下一個 acetyl-CoA
@@ -23,6 +24,8 @@
 早期實驗也考過：Knoop 把苯環接在脂肪酸尾巴餵狗，發現每次都少兩個碳，才知道是兩個兩個切。
 偶數碳算 ATP 的公式：碳數 n，切 (n/2 − 1) 刀。每刀 **FADH₂ 1.5 ＋ NADH 2.5 ＝ 4**，每個 acetyl-CoA 10，最後扣活化的 2。
 例：月桂酸 12 碳 → 5 刀、6 個 acetyl-CoA；棕櫚酸 16 碳 → 7 刀，也要 7 個水。
+::img o2931|970x1208|β 氧化的四步|1 做雙鍵（FADH₂），2 加水，3 再氧化（NADH），4 用 CoA 切下 acetyl-CoA。粉紅色就是被切下來的兩個碳。
+::img o2939|1017x684|14 碳要切幾刀|上面的箭頭是切的位置。14 碳切 6 刀，得 7 個 acetyl-CoA：最後一刀一次得到兩個，所以刀數永遠比 acetyl-CoA 少一。
 ::q b2m1-24,b2m1-33,b2m1-17
 ## 4. 奇數碳的尾巴
 最後剩 3 個碳（propionyl-CoA），不能再剪。用 **biotin** 加一個碳，再用 **B12** 重排成 **succinyl-CoA**，進 TCA。所以缺 B12 時 methylmalonic acid 會升高。
@@ -37,6 +40,8 @@
 三種酮體：acetoacetate、β-hydroxybutyrate、acetone。**血裡最多的是 β-hydroxybutyrate**；**最先做出來的是 acetoacetate**；acetone 只會呼出去，不能當能量。
 名字很像但不同：**HMG-CoA synthase、lyase 在粒線體**做酮體；**HMG-CoA reductase 在細胞質側**做膽固醇。
 尿液試紙只測 **acetoacetate**。酮酸中毒時多半是 β-hydroxybutyrate，所以試紙可能只有弱陽性，看血比較準。
+::img 2514|1280x366|做酮體|兩個 acetyl-CoA 先接起來，再加一個變成 HMG-CoA，切掉一個 acetyl-CoA 就是 acetoacetate，還原後是 β-hydroxybutyrate。全部在肝的粒線體。
+::img 2515|1280x1100|用酮體|肝以外的組織把它倒著拆：變回兩個 acetyl-CoA，進 TCA。肝沒有把 CoA 接到 acetoacetate 的那個酵素，所以只能做、不能用。
 ::q b2m1-16,b2m1-25,b2m1-11
 ## 6. 想深一層
 ::ask 第一型糖尿病會酮酸中毒，第二型通常不會，差在哪？ || 擋住脂肪分解只要**一點點胰島素**。第二型還有一點，第一型完全沒有，脂肪酸大量進肝，malonyl-CoA 又低，粒線體大門全開。

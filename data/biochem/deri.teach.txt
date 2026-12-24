@@ -12,6 +12,7 @@ BH₄ 是三個羥化酶共用的輔因子：Phe、Tyr、Trp hydroxylase，還�
 | Dopamine → NE | 維生素 C、銅 |
 | NE → epinephrine | SAM |
 **甲狀腺素**也來自酪胺酸。癩皮病是缺 B₃（菸鹼酸），Trp 也能做一點。
+::draw tyr|Tyr 這條線|左邊是產物，旁邊紅字是斷在那裡的病。第二步的 Tyr hydroxylase 最慢，決定整條的速度。
 ::q b2m4-10,b2m4-46,b2m4-26
 ## 2. 其他原料和產品
 ::vs 神經與發炎|Trp → serotonin → melatonin;Glu → GABA;His → histamine || 其他|Arg → NO、creatine、尿素;Gly → heme、嘌呤、creatine;Trp → niacin（B3）
@@ -52,6 +53,7 @@ Heme 自己會回頭抑制 ALA synthase。所以急性紫質症發作時給 **he
 | 尿 | 正常或 urobilinogen 多 | **茶色** |
 | 大便 | 深 | **灰白** |
 照**藍光**：把膽紅素轉成水溶性的異構物，不用結合就能排出。
+::draw bili|黃疸看卡在哪|紅虛線是肝臟接上 glucuronic acid 的那一步。之前卡住，升高的是未結合型；之後卡住，是結合型。
 ::q b2m4-70,b2m4-1,b2m4-87
 ## 6. 想深一層
 ::ask 為什麼鉛中毒會貧血，又肚子痛、手腕垂？ || 鉛擋 **ALA dehydratase 和 ferrochelatase**：血基質做不出來，所以小球性貧血、鹼性斑點；堆積的 ALA 對神經有毒，所以腹痛和垂腕。一條路卡住，要同時想「少了什麼」和「堆了什麼」。

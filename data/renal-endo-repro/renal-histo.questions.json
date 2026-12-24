@@ -813,5 +813,121 @@
    "是基因造成的囊腫。",
    ""
   ]
+ },
+ {
+  "id": "ph1",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Renal_corpuscle.jpg/960px-Renal_corpuscle.jpg",
+  "by": "Ed Uthman",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Renal_corpuscle.jpg",
+  "stem": "這是什麼？",
+  "options": [
+   "thyroid follicle（甲狀腺濾泡）",
+   "islet of Langerhans（蘭氏小島）",
+   "seminiferous tubule（細精管）",
+   "renal corpuscle（腎小體）"
+  ],
+  "answer": 3,
+  "explain": "**renal corpuscle（腎小體）**。中間一團微血管（glomerulus），外面**一圈空隙**是 Bowman's space。看到它就在 cortex。",
+  "name": "renal corpuscle（腎小體）",
+  "how": "中間一團微血管（glomerulus），外面**一圈空隙**是 Bowman's space。看到它就在 cortex。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "裡面是均勻的 colloid，沒有血管團。",
+   "外面沒有空隙。",
+   "裡面是一層一層的生殖細胞。",
+   ""
+  ]
+ },
+ {
+  "id": "ph2",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Kidney-Cortex.JPG/960px-Kidney-Cortex.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Kidney-Cortex.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "adrenal cortex（腎上腺皮質）",
+   "renal cortex（腎皮質）",
+   "liver（肝）",
+   "renal medulla（腎髓質）"
+  ],
+  "answer": 1,
+  "explain": "**renal cortex（腎皮質）**。看得到**很多圓圓的 renal corpuscle**，中間夾著一束一束直的 medullary ray。",
+  "name": "renal cortex（腎皮質）",
+  "how": "看得到**很多圓圓的 renal corpuscle**，中間夾著一束一束直的 medullary ray。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "是細胞排成的索，不是管子。",
+   "",
+   "會看到中央靜脈和肝細胞板。",
+   "只有平行的管子，沒有腎小體。"
+  ]
+ },
+ {
+  "id": "ph3",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Kidney-medulla.JPG/960px-Kidney-medulla.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Kidney-medulla.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "renal medulla（腎髓質）",
+   "epididymis（副睪）",
+   "sublingual gland（舌下腺）",
+   "renal cortex（腎皮質）"
+  ],
+  "answer": 0,
+  "explain": "**renal medulla（腎髓質）**。全部是**一條條平行的管子**，一顆 renal corpuscle 都沒有。",
+  "name": "renal medulla（腎髓質）",
+  "how": "全部是**一條條平行的管子**，一顆 renal corpuscle 都沒有。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "",
+   "管子大，裡面有精子。",
+   "是一團一團的腺泡。",
+   "會有腎小體。"
+  ]
+ },
+ {
+  "id": "ph4",
+  "source": "切片認圖",
+  "photo": 1,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Ureter.JPG/960px-Ureter.JPG",
+  "by": "Jpogi",
+  "lic": "公有領域",
+  "page": "https://commons.wikimedia.org/wiki/File:Ureter.JPG",
+  "stem": "這是什麼？",
+  "options": [
+   "uterine tube（輸卵管）",
+   "ureter（輸尿管）",
+   "vas deferens（輸精管）",
+   "esophagus（食道）"
+  ],
+  "answer": 1,
+  "explain": "**ureter（輸尿管）**。**洞像星星**，內襯移形上皮，外面是平滑肌。",
+  "name": "ureter（輸尿管）",
+  "how": "**洞像星星**，內襯移形上皮，外面是平滑肌。",
+  "tags": [
+   "切片"
+  ],
+  "why": [
+   "皺褶會分枝到像迷宮。",
+   "",
+   "洞很小，牆非常厚。",
+   "上皮是複層鱗狀，黏膜下有腺體。"
+  ]
  }
 ]

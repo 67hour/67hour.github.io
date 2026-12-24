@@ -133,3 +133,9 @@ head-back/ms-0-90	Which of the followings is wrong?	The duct of parotid gland pi
 msk-embryo/ms-14-14	Which of the following is wrong?	Accessory ribs most appear in lumber region.	Acrania is related to sclerotomes migrate towards the neural tube and notochord	Hiatal hernia is related to formation of septum transversum.	Lip cleft is associated to primary pharyngeal arch developing	Scoliosis is produced by failure of segmental sclerotome splitting.
 muscle-physio/ms-15-14	When an action potential in the motor end plate rapidly spreads to the central portions of a muscle cell by means of the：	sarcoplasmic reticulum	transverse tubule	Z line	pores in the muscle membrane
 muscle-physio/ms-15-17	Rigor mortis occurs in a dead animal because？	ATP, which is necessary for the detachment of cross bridges, is not being formed.	ATP, which necessary for the formation of cross bridges, is not being formed.	ATP, which is necessary for the formation of cross bridges, continues to be formed for several hours after death.	deterioration of muscle proteins prevents detachment of cross bridges
+bone-histo/ph1	What is shown in this micrograph?	elastic cartilage	hyaline cartilage	fibrocartilage	compact bone
+bone-histo/ph2	What is shown in this micrograph?	adipose tissue	hyaline cartilage	fibrocartilage	elastic cartilage
+bone-histo/ph3	What is shown in this micrograph?	elastic cartilage	smooth muscle	hyaline cartilage	fibrocartilage
+bone-histo/ph4	What is shown in this micrograph?	spongy bone	hyaline cartilage	elastic cartilage	compact bone (osteons)
+muscle-histo/ph1	What is shown in this micrograph?	smooth muscle	skeletal muscle	dense regular connective tissue	cardiac muscle
+muscle-histo/ph2	What is shown in this micrograph?	cardiac muscle	dense irregular connective tissue	skeletal muscle	smooth muscle

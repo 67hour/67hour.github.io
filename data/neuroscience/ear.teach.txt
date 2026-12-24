@@ -22,6 +22,7 @@
 ::q nv-19-14,nv-23-9
 基底膜上下振，毛細胞的毛彎向最長那根 → **鉀進來** → 去極化。
 **本體在螺旋神經節**，在蝸軸裡，不屬於螺旋器。
+::img 1427|1280x783@切片：University of Michigan Medical School|耳蝸的切片|三個空間：上面 scala vestibuli，下面 scala tympani，中間三角形的是 scala media。斜斜那條細線是 Reissner membrane，organ of Corti 坐在下面那片膜上。
 ::q nv-25-9
 ## 4. 音高看位置，大小看振幅
 ::vs 音高|底部：窄硬，**高音**;頂端：寬軟，**低音** || 音量|基底膜**振幅**;更多毛細胞、放電更快

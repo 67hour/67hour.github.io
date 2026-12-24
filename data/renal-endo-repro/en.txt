@@ -201,3 +201,23 @@ endo-anat/re-22-34	Rathke’s pouch forms ____.	adenohypophysis	neurohypophysis	
 female-repro/re-18-40	In which of the target organs will estradiol(E2) and progesterone express antagonism to one another’s effects?	CNS	Mammary gland	Uterine muscle	Oviduct
 female-repro/re-18-42	Regarding reproductive hormones, which is incorrect?	For females, E3 and LH possess a negative feedback relationship and positive feedback mechanisms.	Negative feedback occurs before and after ovulation; positive feedback occurs prior to ovulation.	The goal of negative feedback is to regulate the menstrual cycle.	Oral contraceptives provides its effects through the positive feedback mechanism.
 male-repro/re-4-36	Smooth muscle is contained in ________.	spermatic cord covering	scrotum	urogenital diaphragm	pelvic diaphragm	tunica vaginalis
+renal-histo/ph1	What is shown in this micrograph?	thyroid follicle	islet of Langerhans	seminiferous tubule	renal corpuscle
+renal-histo/ph2	What is shown in this micrograph?	adrenal cortex	renal cortex	liver	renal medulla
+renal-histo/ph3	What is shown in this micrograph?	renal medulla	epididymis	sublingual gland	renal cortex
+renal-histo/ph4	What is shown in this micrograph?	uterine tube	ureter	vas deferens	esophagus
+male-repro/ph1	What is shown in this micrograph?	ovarian follicle	renal tubule	seminiferous tubule	epididymis
+male-repro/ph2	What is shown in this micrograph?	trachea	epididymis	seminiferous tubule	seminal vesicle
+male-repro/ph3	What is shown in this micrograph?	vas deferens	ureter	uterine tube	muscular artery
+male-repro/ph4	What is shown in this micrograph?	uterine tube	gallbladder	seminal vesicle	prostate
+male-repro/ph5	What is shown in this micrograph?	mammary gland	thyroid gland	prostate	seminal vesicle
+female-repro/ph1	What is shown in this micrograph?	corpus luteum	growing ovarian follicle	Graafian follicle	primordial follicle
+female-repro/ph2	What is shown in this micrograph?	corpus albicans	primary follicle	Graafian (tertiary) follicle	corpus luteum
+female-repro/ph3	What does the black pointer indicate?	Graafian follicle	primordial follicle	corpus luteum	corpus albicans
+female-repro/ph4	What is shown in this micrograph?	endometrium	perimetrium	myometrium	skeletal muscle
+female-repro/ph5	What is shown in this micrograph?	uterine tube	ureter	seminal vesicle	vagina
+female-repro/ph6	What is shown in this micrograph?	vagina	uterus	urinary bladder	skin
+endo-anat/ph1	What does the black pointer indicate?	zona glomerulosa	zona reticularis	zona fasciculata	adrenal medulla
+endo-anat/ph2	What is shown in this micrograph?	mammary gland	lung	thyroid gland	parathyroid gland
+endo-anat/ph3	What is shown in this micrograph?	adrenal medulla	lymph node	thyroid gland	parathyroid gland
+endo-anat/ph4	What is shown in this micrograph?	anterior pituitary	parathyroid gland	pineal gland	thymus
+endo-anat/ph5	What is shown in this micrograph?	pancreas	parotid gland	liver	adrenal gland
