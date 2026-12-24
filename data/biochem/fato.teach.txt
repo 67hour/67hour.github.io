@@ -37,7 +37,7 @@
 酮體是**水溶性的脂肪**，可以過血腦障壁。肝負責做，自己卻不能用，因為沒有 **thiophorase**，這樣才不會自己吃掉。
 第一型糖尿病沒有胰島素，身體以為一直在餓，酮體做太多就酸中毒。
 ::ask MCAD 缺乏的小孩感冒不吃東西就低血糖昏迷，為什麼酮體卻很低？ || 中鏈脂肪酸剪不下去 → acetyl-CoA 不夠 → 酮體做不出來；糖質新生也缺少能量和 acetyl-CoA 的活化。
-三種酮體：acetoacetate、β-hydroxybutyrate、acetone。**血裡最多的是 β-hydroxybutyrate**；**最先做出來的是 acetoacetate**；acetone 只會呼出去，不能當能量。
+三種酮體：acetoacetate、β-hydroxybutyrate、acetone。**血裡最多的是 β-hydroxybutyrate**；**最先做出來的是 acetoacetate**；acetone 主要呼出去，幾乎不能當能量。
 名字很像但不同：**HMG-CoA synthase、lyase 在粒線體**做酮體；**HMG-CoA reductase 在細胞質側**做膽固醇。
 尿液試紙只測 **acetoacetate**。酮酸中毒時多半是 β-hydroxybutyrate，所以試紙可能只有弱陽性，看血比較準。
 ::img 2514|1280x366|做酮體|兩個 acetyl-CoA 先接起來，再加一個變成 HMG-CoA，切掉一個 acetyl-CoA 就是 acetoacetate，還原後是 β-hydroxybutyrate。全部在肝的粒線體。

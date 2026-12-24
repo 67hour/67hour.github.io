@@ -25,11 +25,11 @@ window.Crew={
     q.ans=[].concat(q.answer??[]);return q;
   },
   /* 每題詳解下面的小工具 */
-  tools(x){
+  tools(x,label="回報這題"){
     const box=el("div",{class:"qtool"});if(x.fixed)box.append(el("span",{class:"mut"},"協作者 "+new Date(x.fixed).toLocaleDateString("zh-TW")+" 修正過"));
     if(this.staff)box.append(el("button",{type:"button",class:"lnk",onclick:()=>this.edit(x)},"修改這題"));
-    if(!Cloud.ready||!Cloud.user)box.append(el("a",{class:"rep",target:"_blank",rel:"noopener",href:"https://github.com/67hour/67hour.github.io/issues/new?title="+encodeURIComponent("題目回報 "+x.key)},"回報這題"));
-    else if(this.role==="user"){const b=el("button",{type:"button",class:"lnk",onclick:()=>{const t=el("input",{type:"text",maxlength:500,placeholder:"哪裡有問題？","aria-label":"回報內容",onkeydown:e=>{e.stopPropagation();if(e.key==="Enter"){e.preventDefault();s.click()}}}),s=el("button",{type:"button",onclick:async()=>{const v=t.value.trim();if(v.length<2)return t.focus();s.disabled=true;try{await Cloud.api("/rest/v1/reports",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({key:x.key,note:v})});f.replaceWith(el("span",{class:"mut",role:"status"},"收到，協作者會看。"))}catch(e){s.disabled=false;t.setCustomValidity("");f.append(el("span",{class:"mut",role:"alert"},"送不出去，等一下再試。"))}}},"送出"),f=el("span",{class:"repf"},t,s);b.replaceWith(f);t.focus()}},"回報這題");box.append(b)}
+    if(!Cloud.ready||!Cloud.user)box.append(el("a",{class:"rep",target:"_blank",rel:"noopener",href:"https://github.com/67hour/67hour.github.io/issues/new?title="+encodeURIComponent((x.key.endsWith("~page")?"內容回報 ":"題目回報 ")+x.key)},label));
+    else if(this.role==="user"){const b=el("button",{type:"button",class:"lnk",onclick:()=>{const t=el("input",{type:"text",maxlength:500,placeholder:"哪裡有問題？","aria-label":"回報內容",onkeydown:e=>{e.stopPropagation();if(e.key==="Enter"){e.preventDefault();s.click()}}}),s=el("button",{type:"button",onclick:async()=>{const v=t.value.trim();if(v.length<2)return t.focus();s.disabled=true;try{await Cloud.api("/rest/v1/reports",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({key:x.key,note:v})});f.replaceWith(el("span",{class:"mut",role:"status"},"收到，協作者會看。"))}catch(e){s.disabled=false;t.setCustomValidity("");f.append(el("span",{class:"mut",role:"alert"},"送不出去，等一下再試。"))}}},"送出"),f=el("span",{class:"repf"},t,s);b.replaceWith(f);t.focus()}},label);box.append(b)}
     return box;
   },
   edit(x,done){

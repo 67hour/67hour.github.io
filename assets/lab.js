@@ -1,0 +1,76 @@
+"use strict";
+/* 比較表總整理、跑台計時練習 */
+
+/* ---------- 比較表：把課文裡的對照和表格收在一起，可以遮住考自己 ---------- */
+V.compare=async id=>{
+  const list=IX.subjects.filter(s=>chapters(s).some(c=>c.ready&&c.teach)),s=subject(id);
+  if(!s||!list.includes(s))return [el("h1",{},"比較表"),el("p",{},"容易搞混的東西放在一起看。選一科，可以遮住右邊考自己，也可以印出來。"),...IX.terms.map(t=>[t,list.filter(x=>x.term===t.id)]).filter(x=>x[1].length).flatMap(([t,l])=>[el("h2",{},t.title),el("div",{class:"tabs"},l.map(x=>el("a",{class:"btn",href:"#/compare/"+x.id},x.title)))])];
+  const G=[];for(const c of inPart(s,chapters(s)).filter(c=>c.ready&&c.teach)){
+    const d=await chapter(s.id,c.id),L=d.teach.split("\n");let h="",n=0;const T=[];
+    for(let i=0;i<L.length;i++){const l=L[i];if(l.startsWith("## ")){h=l.slice(3).replace(/^\d+\. /,"");n++}
+      else if(l.startsWith("::vs ")){const p=l.slice(5).split("||").map(x=>{const j=x.indexOf("|");return[x.slice(0,j).trim(),x.slice(j+1).split(";").map(y=>y.trim()).filter(Boolean)]});T.push({h,n,head:p.map(x=>x[0]),rows:Array.from({length:Math.max(...p.map(x=>x[1].length))},(_,r)=>p.map(x=>x[1][r]||"")),two:1})}
+      else if(l[0]==="|"){const b=[];while(L[i]?.[0]==="|")b.push(L[i++].split("|").slice(1,-1).map(x=>x.trim()));i--;const r=b.filter(x=>!x.every(y=>/^:?-+:?$/.test(y)));if(r.length>1)T.push({h,n,head:r[0],rows:r.slice(1)})}}
+    if(T.length)G.push([c,T]);
+  }
+  const all=G.reduce((n,x)=>n+x[1].length,0),box=el("div",{class:"cmps"}),kw=el("input",{type:"search",id:"ck",placeholder:"例如：毒素、HLA、Km",oninput:draw});let hide=false;
+  const cell=(t,a,k)=>{const d=el(a,k);d.append(Guide.inl(Terms.fix(t,s.id+"/")));return d};
+  function draw(){
+    const w=kw.value.trim().toLowerCase(),hit=x=>!w||(x.h+x.head.join()+x.rows.flat().join()).toLowerCase().includes(w),g=G.map(([c,T])=>[c,T.filter(hit)]).filter(x=>x[1].length),n=g.reduce((a,x)=>a+x[1].length,0);
+    box.classList.toggle("hide",hide);
+    box.replaceChildren(el("p",{class:"mut","aria-live":"polite"},n?w?`找到 ${n} 張`:`共 ${n} 張`:"沒有這個詞，換個寫法試試。"),...g.map(([c,T])=>el("details",{class:"unit",open:w||g.length===1||null},el("summary",{},el("b",{},c.title),el("small",{},T.length+" 張")),T.map(x=>el("section",{class:"cmp"},el("h3",{},el("a",{href:`#/${s.id}/${c.id}/s${x.n}`},x.h)),el("div",{class:"tw",tabindex:"0",role:"region","aria-label":x.h+"，可左右捲動"},el("table",{class:x.two?"two":null},el("thead",{},el("tr",{},x.head.map(t=>cell(t||"　","th",{scope:"col"})))),el("tbody",{},x.rows.map(r=>el("tr",{},r.map((t,i)=>{const h=x.two||i;return cell(t,h?"td":"th",h?{class:t?"hc":null}:{scope:"row"})})))))))))));
+  }
+  box.addEventListener("click",e=>{const c=hide&&e.target.closest(".hc");if(c&&!e.target.closest("a"))c.classList.toggle("on")});
+  box.addEventListener("keydown",e=>{if(hide&&(e.key===" "||e.key==="Enter")&&e.target.classList.contains("hc")){e.preventDefault();e.target.classList.toggle("on")}});
+  const sw=el("button",{type:"button","aria-pressed":"false",onclick(){hide=!hide;this.setAttribute("aria-pressed",String(hide));this.textContent=hide?"全部顯示":"遮住考自己";box.classList.toggle("hide",hide);box.querySelectorAll(".hc").forEach(c=>{c.classList.remove("on");hide?(c.tabIndex=0,c.setAttribute("role","button")):(c.removeAttribute("tabindex"),c.removeAttribute("role"))});if(hide)box.querySelectorAll("details").forEach((d,i)=>{if(!i)d.open=true})}},"遮住考自己");
+  draw();return [el("p",{class:"mut"},el("a",{href:"#/"+s.id},s.title)),el("h1",{},"比較表"),all?scope(s):null,all?el("div",{class:"filter"},el("div",{class:"fld"},el("label",{for:"ck"},"找一個詞"),kw),el("div",{class:"tabs"},sw,el("button",{type:"button",onclick(){box.querySelectorAll("details").forEach(d=>d.open=true);print()}},"印出來"))):el("p",{},"這個範圍還沒有比較表。"),box];
+};
+
+/* ---------- 跑台：一站一張圖，時間到自動換下一站，全部寫完才對答案 ---------- */
+const Station=(()=>{
+  const can=async s=>{const l=[];for(const c of inPart(s,chapters(s)).filter(c=>c.ready&&!c.nat)){const d=await chapter(s.id,c.id);l.push(...(d.occ||[]),...d.qs.filter(q=>q.image&&!q.accept&&!isMulti(q)))}return l};
+  const nz=t=>t.toLowerCase().replace(/（.*?）|\(.*?\)/g,"").replace(/[\s.,·・\-'’]/g,"");
+  const names=x=>{const a=x.options[x.ans[0]]||"",z=x.ozh?.[x.ans[0]]||"";return [a,z,...(a.match(/[（(]([^）)]+)[)）]/)||[]).slice(1),...a.split(/[／/]/)].map(nz).filter(Boolean)};
+  const same=(x,t)=>{const v=nz(t);return !!v&&names(x).some(n=>n===v||n===v+"s"||n+"s"===v)};
+  async function setup(){
+    const f=S.stf={sid:"",n:"10",sec:"60",how:"pick",...S.stf},subs=[];
+    for(const s of IX.subjects.filter(s=>chapters(s).some(c=>c.ready&&!c.nat))){if(OCC.has(s.id)||s.id==="parasitology")subs.push(s)}
+    if(!subs.some(s=>s.id===f.sid))f.sid=(subs.find(s=>s.term===(S.term||IX.now))||subs[0])?.id||"";
+    const box=el("div",{class:"start filter"});
+    const draw=async()=>{save();const s=subject(f.sid);if(!s){box.replaceChildren(el("p",{},"還沒有可以跑台的圖。"));return}
+      const P=await can(s),n=Math.min(+f.n,P.length),set=k=>v=>{f[k]=v;draw()},done=P.filter(q=>S.q[q.key]).length;
+      box.replaceChildren(el("div",{class:"fld"},el("label",{for:"sts"},"科目"),el("select",{id:"sts",onchange(){f.sid=this.value;draw()}},subs.map(x=>el("option",{value:x.id,selected:x.id===f.sid},x.title)))),scope(s)?el("div",{class:"fld"},el("span",{},"範圍"),el("p",{class:"mut"},partOf(s)==="all"?"整科":partOf(s))):"",
+        seg("幾站",{5:"5",10:"10",20:"20",30:"30",50:"50"},f.n,set("n")),seg("每站幾秒",{30:"30",45:"45",60:"60",90:"90",120:"120"},f.sec,set("sec")),seg("怎麼作答",{pick:"選名稱",write:"自己寫名稱"},f.how,set("how")),
+        el("div",{class:"tabs"},P.length?el("button",{type:"button",class:"pri go",onclick(){const w=q=>!S.q[q.key]?0:S.q[q.key].l?2:1,l=shuffle(P).sort((a,b)=>w(a)-w(b)).slice(0,n);S.stn={sid:f.sid,how:f.how,sec:+f.sec,keys:shuffle(l).map(q=>q.key),ans:[],i:0,at:Date.now()};save();route()}},`開始，${n} 站約 ${Math.ceil(n*f.sec/60)} 分`):el("p",{},"這個範圍沒有圖。"),el("span",{class:"mut",style:"align-self:center"},P.length?`有 ${P.length} 張可以考，做過 ${done}`:"")))};
+    await draw();
+    return [el("h1",{},"跑台"),el("p",{},"照跑台的規則：一站一張圖，時間到就換，不能回頭。全部寫完才對答案。"),box,el("p",{class:"mut"},"圖都來自網站已經有的教科書圖、真實切片和蟲卵照片，不是學校跑台的原圖。")];
+  }
+  async function run(){
+    const R=S.stn,Q=[];for(const k of R.keys){const q=await find(k).catch(()=>null);Q.push(q)}
+    const box=el("section",{class:"stn"});let tm=0,over=false;
+    const put=v=>{if(over||S.stn!==R)return;R.ans[R.i]=v;R.i++;R.at=Date.now();save();R.i>=Q.length?end():show()};
+    function show(){
+      clearTimeout(tm);const x=Q[R.i];if(!x){put(null);return}
+      /* 中途離開再回來：這一站的時間照常算，過了就換 */
+      const until=R.at+R.sec*1e3,clock=el("b",{class:"timer",role:"timer"}),bar=el("i",{}),inp=el("input",{type:"text",id:"stw",autocomplete:"off",spellcheck:"false",autocapitalize:"off"}),last=R.i===Q.length-1;
+      const act=R.how==="write"?el("form",{onsubmit(e){e.preventDefault();put(inp.value.trim()||null)}},el("label",{for:"stw"},"寫出名稱，中文或英文都可以"),inp,el("button",{class:"pri"},last?"交卷":"下一站")):el("div",{},x.options.map((o,i)=>el("button",{type:"button",class:"ans",onclick:()=>put(i)},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(x,i)))),el("p",{},el("button",{type:"button",class:"lnk",onclick:()=>put(null)},"不會，下一站")));
+      box.replaceChildren(el("div",{class:"exhead"},el("h1",{},`第 ${R.i+1} 站`,el("small",{},` / ${Q.length}`)),clock),el("div",{class:"track","aria-hidden":"true"},bar),el("div",{class:"qcard"},el("p",{class:"stem"},stem(x)),PIC(x),act));
+      const tick=()=>{if(!box.isConnected&&box.dataset.on){return}box.dataset.on=1;const l=until-Date.now();if(l<=0){put(R.how==="write"&&inp.value.trim()||null);return}clock.textContent=Math.ceil(l/1e3)+" 秒";clock.classList.toggle("low",l<11e3);bar.style.width=l/R.sec/10+"%";tm=setTimeout(tick,250)};setTimeout(tick);
+      if(R.how==="write")inp.focus({preventScroll:true});setTimeout(()=>scrollTo(0,0));
+    }
+    function end(){
+      over=true;clearTimeout(tm);quit.remove();const ok=Q.map((x,i)=>x?R.how==="write"?same(x,R.ans[i]||""):R.ans[i]===x.ans[0]:null),cnt=el("p",{class:"big"}),paint=()=>cnt.textContent=`${ok.filter(Boolean).length} / ${Q.filter(Boolean).length} 站答對`;paint();
+      let kept=false;const keep=()=>{if(kept)return;kept=true;Q.forEach((x,i)=>x&&grade(x.key,!!ok[i]));S.stn=null;save()};
+      if(R.how!=="write")keep();
+      box.replaceChildren(el("h1",{},"對答案"),cnt,R.how==="write"?el("p",{},"拼字有小差別會判成錯。你覺得對的，自己改成對，再按存起來。"):"",
+        el("ol",{class:"strev"},Q.map((x,i)=>{if(!x)return el("li",{},"這題讀不到。");const li=el("li",{class:ok[i]?"ok":"no"}),your=R.ans[i]==null?"沒有作答":R.how==="write"?R.ans[i]:x.options[R.ans[i]],b=R.how==="write"?el("button",{type:"button",class:"lnk",onclick(){if(kept)return;ok[i]=!ok[i];li.className=ok[i]?"ok":"no";m.textContent=ok[i]?"對":"錯";this.textContent=ok[i]?"改成錯":"改成對";paint()}},ok[i]?"改成錯":"改成對"):null,m=el("b",{class:"mk"},ok[i]?"對":"錯");
+          li.append(el("details",{},el("summary",{},m,el("span",{},el("b",{},x.options[x.ans[0]]),x.ozh?`（${x.ozh[x.ans[0]]}）`:"",ok[i]&&R.how!=="write"?"":el("small",{},"你寫的："+your))),PIC(x),x.explain?Guide.inl(Terms.fix(x.explain,x.key),"p"):""),b||"");return li})),
+        el("div",{class:"tabs"},R.how==="write"?el("button",{type:"button",class:"pri",onclick(){keep();this.disabled=true;this.textContent="存好了"}},"存起來"):null,el("button",{type:"button",class:R.how==="write"?null:"pri",onclick(){if(R.how==="write")keep();S.stn=null;save();route()}},"再跑一次"),el("a",{class:"btn",href:"#/"+R.sid},"回科目")));
+      scrollTo(0,0);
+    }
+    const quit=el("p",{class:"mut stq"},el("button",{type:"button",class:"lnk",onclick(){if(this.dataset.a){over=true;clearTimeout(tm);S.stn=null;save();route()}else{this.dataset.a=1;this.textContent="再按一次放棄，這次不會留紀錄"}}},"放棄這次跑台"));
+    R.i>=Q.length?end():show();
+    return [box,R.i>=Q.length?null:quit];
+  }
+  return{page:()=>S.stn?run():setup(),same};
+})();
+V.station=()=>Station.page();

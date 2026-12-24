@@ -1,4 +1,4 @@
-> **依據：** 今年共筆 W1-1、W1-2（授課老師黃姿雯）與考古 W1。今年共筆記載：消毒滅菌大概考三題；代謝路徑是生化的重點，不是這裡的重點。
+> **依據：** 今年共筆 W1-1、W1-2與考古 W1。今年共筆記載：消毒滅菌大概考三題；代謝路徑是生化的重點，不是這裡的重點。
 
 ## 一頁重點
 
@@ -12,7 +12,7 @@
 
 【必背】肽聚糖骨架是==NAG–NAM==，由==lysozyme 溶菌酶==切斷；交聯（==transpeptidation 轉胜肽反應==）由==penicillin 青黴素==擋住。
 
-【必背】內孢子：含==dipicolinic acid 吡啶二羧酸==，用來==熬過惡劣環境==，不是繁殖。只有==Bacillus 與 Clostridium==會做。
+【必背】內孢子：含==dipicolinic acid 吡啶二羧酸==，用來==熬過惡劣環境==，不是繁殖。醫學上重要的是==Bacillus 與 Clostridium==。
 
 【必背】三種水平基因轉移：==Transformation 撿裸 DNA==、==Transduction 靠噬菌體==、==Conjugation 靠性線毛==。Transposon 是在==同一細胞內==跳位置。
 

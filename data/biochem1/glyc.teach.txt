@@ -18,7 +18,7 @@
 **Pyruvate kinase** 缺乏時，前面的 **2,3-BPG 堆積**，氧解離曲線右移，組織比較容易拿到氧，所以貧血的症狀比想像中輕。
 ## 4. 糖質新生：繞過三個單行道
 倒著走不行，因為 1、3、10 步是單行道，要繞路。老師說最有趣的是第一個：
-::flow Pyruvate → OAA|粒線體裡，pyruvate carboxylase，**biotin**、ATP > OAA → PEP|PEPCK，**GTP** > F1,6BP → F6P|FBPase-1 > G6P → 葡萄糖|G6Pase，**只有肝和腎有**
+::flow Pyruvate → OAA|粒線體裡，pyruvate carboxylase，**biotin**、ATP > OAA → PEP|PEPCK，**GTP** > F1,6BP → F6P|FBPase-1 > G6P → 葡萄糖|G6Pase，主要在肝和腎（小腸也有一點），肌肉沒有
 OAA 出不了粒線體，要先變成 **malate** 搭車出去，順便把 NADH 帶到細胞質給後面用。
 做一個葡萄糖要 4 ATP、2 GTP、2 NADH，比糖解賺的貴很多。
 ::img o2983|1004x1500|糖質新生前半|第 1 步加 CO₂（biotin、ATP），第 2 步用 GTP 做出 PEP，這兩步合起來繞過 pyruvate kinase。第 3 到 7 步就是糖解倒著走。

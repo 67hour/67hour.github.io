@@ -19,7 +19,7 @@
 ::vs 肌肉|用 alanine;順便送碳去肝做糖 || 其他組織（尤其腦）|用 glutamine;一次帶兩個氮;到肝、腎再放出來
 ::ask 氨為什麼特別傷腦？ || 腦用 glutamate、glutamine 把氨接住，用掉 α-ketoglutarate，TCA 轉不動、ATP 不足；glutamine 堆在星狀膠細胞裡又吸水，造成腦水腫。
 肝裡放出兩個氮要兩個酵素：**glutaminase** 先放一個，剩下的 glutamate 再靠 **GDH** 放第二個。
-名字要分清楚：synth**etase** 要用 ATP（glutamine synthetase），synth**ase** 不用。
+名字要分清楚：synthetase 一定用 ATP 這類高能分子（glutamine synthetase）；synthase 在課本裡多指不用 ATP 的（現行國際命名把 synthase 放寬成兩種都能叫，考試照課本分）。
 血裡最多的兩個是 **Ala 和 Gln**，因為它們就是送氮的車。
 ::q b2m4-4,b2m4-41,b2m4-19,b2m4-16
 ## 3. 尿素循環：像一台轉盤

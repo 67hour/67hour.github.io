@@ -54,6 +54,7 @@ window.Guide=(()=>{
       flush();const [,k,x]=m;
       if(k==="flow")box.append(el("ol",{class:"chain"},x.split(" > ").map(p=>{const [a,b]=cut(p,"|");return el("li",{},el("b",{},bold(a)),b?el("span",{},bold(b)):null)})));
       else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},bold(a)),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
+      else if(k==="vary")box.append(Trust.vary(x));
       else if(k==="fig"&&g){const [a,b]=x.split(".");box.append(fig(g.lessons[a-1].f[b-1]))}
       else if(k==="pic"&&qs)box.append(photos(x.split(",").map(n=>qs.find(q=>q.id==="ph"+n.trim())).filter(Boolean)));
       else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},l.every(q=>q.source==="本站練習")?"自己練練看":l.some(q=>q.source==="本站練習")?"考古與練習":"考古這樣考"),l.slice(0,l.length>3?2:3).map(pastq),l.length>3?el("button",{type:"button",class:"moreq",onclick(e){e.currentTarget.replaceWith(...l.slice(2).map(pastq))}},`再看 ${l.length-2} 題`):null))}
@@ -69,5 +70,7 @@ window.Guide=(()=>{
     box.querySelector(".route")?.append(el("b",{},"這章的路線"),el("ol",{},heads.map(h=>el("li",{},el("button",{type:"button",onclick:()=>h.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},h.textContent.replace(/^\d+\. /,""))))));
     return box;
   }
-  return {teach,photos,credit,load,fig,lesson,cards};
+  /* 一段文字，**粗體** 換成粗體 */
+  const inl=(t,tag="span")=>{const e=el(tag,{});e.append(...[].concat(bold(t)));return e};
+  return {teach,photos,credit,load,fig,lesson,cards,inl};
 })();
