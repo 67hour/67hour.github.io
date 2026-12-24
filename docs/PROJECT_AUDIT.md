@@ -1,6 +1,6 @@
 # 專案盤點
 
-盤點日期：2026-12-24，版本 v57（尚未發布；線上是 v56）。數字由 `tools/audit.py`、`tools/check.py` 實際跑出。
+盤點日期：2026-12-24，版本 v57。數字由 `tools/audit.py`、`tools/check.py` 實際跑出。
 
 ## 結構
 
