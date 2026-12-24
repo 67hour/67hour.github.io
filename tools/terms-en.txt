@@ -1,0 +1,188 @@
+SLE|全身性紅斑性狼瘡
+MHC class I|第一類主要組織相容性複合體
+MHC class II|第二類主要組織相容性複合體
+CTL|殺手 T 細胞
+Treg|調節 T 細胞
+APC|抗原呈現細胞
+NK 細胞|自然殺手細胞
+ADCC|抗體依賴性細胞毒殺
+GVHD|移植物抗宿主病
+CGD|慢性肉芽腫病
+XLA|X 連鎖無丙種球蛋白血症
+LPS|脂多醣
+MAC|膜攻擊複合體
+gap junction|縫隙連接
+tight junction|緊密連接
+sialic acid|唾液酸
+mycolic acid|分枝菌酸
+cord factor|索狀因子
+kinetoplast|動基體
+urease|尿素酶
+catalase|觸酶
+perforin|穿孔素
+granzyme|顆粒酶
+integrin|整合素
+selectin|選擇素
+provirus|前病毒
+prophage|原噬菌體
+operon|操縱子
+repressor|抑制蛋白
+operator|操作子
+promoter|啟動子
+inclusion body|包涵體
+owl's eye|貓頭鷹眼
+satellite phenomenon|衛星現象
+missing self|缺失自我
+mannose receptor|甘露糖受體
+mannose|甘露糖
+opsonin|調理素
+hapten|半抗原
+toxoid|類毒素
+adhesin|黏附素
+fimbriae|菌毛
+pili|線毛
+porin|孔蛋白
+capsid|殼體
+antigenic shift|抗原移型
+antigenic drift|抗原漂移
+antigenic variation|抗原變異
+phase variation|相位變異
+class switch|類別轉換
+ergosterol|麥角固醇
+chitin|幾丁質
+glucan|葡聚醣
+hyphae|菌絲
+yeast|酵母菌
+biofilm|生物膜
+swarming|群游
+superantigen|超級抗原
+interferon|干擾素
+chemokine|趨化激素
+defensin|防禦素
+inflammasome|發炎體
+calcineurin|鈣調磷酸酶
+adenylate cyclase|腺苷酸環化酶
+RNA polymerase|RNA 聚合酶
+DNA polymerase|DNA 聚合酶
+reverse transcriptase|反轉錄酶
+integrase|整合酶
+protease|蛋白酶
+phospholipase|磷脂酶
+lecithinase|卵磷脂酶
+croup|哮吼
+Koplik spots|柯氏斑點
+mossy fiber|苔狀纖維
+climbing fiber|攀緣纖維
+dopamine|多巴胺
+serotonin|血清素
+glutamate|麩胺酸
+glycine|甘胺酸
+histamine|組織胺
+acetylcholine|乙醯膽鹼
+norepinephrine|正腎上腺素
+epinephrine|腎上腺素
+muscarinic|蕈毒鹼型
+nicotinic|菸鹼型
+EPSP|興奮性突觸後電位
+IPSP|抑制性突觸後電位
+LTP|長期增益
+oxytocin|催產素
+somatostatin|體抑素
+gastrin|胃泌素
+secretin|胰泌素
+motilin|胃動素
+leptin|瘦素
+ghrelin|飢餓素
+insulin|胰島素
+glucagon|升糖素
+inhibin|抑制素
+aldosterone|醛固酮
+angiotensin|血管收縮素
+renin|腎素
+troponin|肌鈣蛋白
+tropomyosin|原肌凝蛋白
+actin|肌動蛋白
+myosin|肌凝蛋白
+calmodulin|攜鈣素
+dystrophin|肌縮蛋白
+EDV|舒張末期容積
+ESV|收縮末期容積
+GFR|腎絲球過濾率
+FRC|功能肺餘量
+TLC|總肺量
+FVC|用力肺活量
+RR|相對風險
+OR|勝算比
+PPV|陽性預測值
+NPV|陰性預測值
+NNT|需治療人數
+scaphoid|舟狀骨
+chondroblast|軟骨母細胞
+spectrin|膜收縮蛋白
+glucose|葡萄糖
+pyruvate|丙酮酸
+citrate|檸檬酸
+acetoacetate|乙醯乙酸
+glutamine|麩醯胺酸
+alanine|丙胺酸
+cysteine|半胱胺酸
+tyrosine|酪胺酸
+serine|絲胺酸
+biotin|生物素
+bilirubin|膽紅素
+phosphatase|磷酸酶
+phosphorylase|磷解酶
+hydroxylase|羥化酶
+kinase|激酶
+succinate|琥珀酸
+malate|蘋果酸
+ketone|酮
+uncompetitive|反競爭型
+competitive|競爭型
+noncompetitive|非競爭型
+allosteric|異位調控
+metacercaria|囊蚴
+cercaria|尾蚴
+miracidium|毛蚴
+redia|雷蚴
+sporocyst|胞蚴
+sparganosis|裂頭蚴症
+Ascaris lumbricoides|蛔蟲
+Diphyllobothrium latum|廣節裂頭絛蟲
+Entamoeba histolytica|痢疾阿米巴
+Nocardia|奴卡氏菌
+Actinomyces|放線菌
+Mycoplasma|黴漿菌
+Chlamydia|披衣菌
+Shigella|志賀氏菌
+Salmonella|沙門氏菌
+Neisseria|奈瑟氏菌
+Klebsiella|克雷伯氏菌
+Listeria|李斯特菌
+Campylobacter|彎曲桿菌
+Clostridium|梭菌
+Leptospira|鉤端螺旋體
+Legionella|退伍軍人菌
+Helicobacter|螺旋桿菌
+Mycobacterium|分枝桿菌
+Brucella|布氏桿菌
+Proteus|變形桿菌
+Haemophilus|嗜血桿菌
+Francisella|兔熱病菌
+Cryptococcus|隱球菌
+Aspergillus|麴菌
+Hantavirus|漢他病毒
+Ebola|伊波拉
+rotavirus|輪狀病毒
+norovirus|諾羅病毒
+arenavirus|沙狀病毒
+bunyavirus|布尼亞病毒
+Togaviridae|披膜病毒科
+Flaviviridae|黃病毒科
+rubella|德國麻疹
+Rubella|德國麻疹
+chancroid|軟性下疳
+vancomycin|萬古黴素
+heparin|肝素
+ambisense|雙向性
+peptidoglycan|肽聚糖

@@ -30,6 +30,8 @@ import re
 for f in R.rglob("*"):
     if f.suffix in (".json", ".txt") and (m := re.search(r"學藝|組長|考古小隊|勘誤組員|逐字稿 ?\d{5}|[bB]1\d{8}\b", f.read_text())): bad.append(f"混進不該公開的內容 {f.name}：{m[0]}")
 import shutil, subprocess
+old = (R.parent/"assets/terms-data.js").read_text(); subprocess.run([sys.executable, str(R.parent/"tools/terms.py")], check=True, capture_output=True)
+if (R.parent/"assets/terms-data.js").read_text() != old: bad.append("名詞對照不是最新的，已重新產生，請再跑一次")
 if shutil.which("node"):
     for f in [*(R.parent/"assets").glob("*.js"), R.parent/"sw.js"]:
         r = subprocess.run(["node", "--check", str(f)], capture_output=True, text=True)

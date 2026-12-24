@@ -252,7 +252,7 @@ function drill(items,done,o={}){
     const nz=t=>t.toLowerCase().replace(/[\s.,()（）·・-]/g,""),inp=el("input",{type:"text",id:"ty",autocomplete:"off",spellcheck:"false"}),out=el("div",{"aria-live":"polite"});
     const end=ok=>{ok?R.hit++:R.miss++;grade(x.key,ok,it.seen!=null);back(it,ok);save()};
     box.replaceChildren(bar,el("div",{class:"qcard"},el("p",{class:"stem"},x.stem),x.image?PIC(x):"",el("form",{onsubmit(e){e.preventDefault();if(!inp.value.trim())return;const ok=x.accept.some(a=>nz(a)===nz(inp.value));inp.disabled=true;
-      const n=el("button",{class:"pri",type:"button",onclick(){end(ok);next()}},"下一題");out.replaceChildren(el("div",{class:"ex"},inl("p",(ok?"答對。":"正確答案："+x.accept[0]+"。")+(x.explain||"")),...extra(x)),el("div",{class:"tabs"},n,ok?null:el("button",{type:"button",onclick(){end(true);next()}},"我其實答對了")));n.focus()}},el("label",{for:"ty"},"輸入名稱"),inp,el("button",{class:"pri"},"送出")),out));
+      const n=el("button",{class:"pri",type:"button",onclick(){end(ok);next()}},"下一題");out.replaceChildren(el("div",{class:"ex"},inl("p",(ok?"答對。":"正確答案："+x.accept[0]+"。")+Terms.fix(x.explain||"",x.key)),...extra(x)),el("div",{class:"tabs"},n,ok?null:el("button",{type:"button",onclick(){end(true);next()}},"我其實答對了")));n.focus()}},el("label",{for:"ty"},"輸入名稱"),inp,el("button",{class:"pri"},"送出")),out));
     keys=()=>{};inp.focus();
   }
   next();return box;
@@ -289,13 +289,14 @@ document.documentElement.dataset.ql=ql();
 const langPool=l=>ql()==="both"||S.qlall?l:l.filter(q=>hasQL(q,ql()));
 const langPick=(pool,draw)=>{const l=ql(),n=pool.filter(q=>hasQL(q,l)).length;return el("div",{class:"fld",role:"group","aria-label":"題目語言"},el("span",{},"題目語言"),el("div",{class:"tabs"},Object.entries(QL).map(([k,t])=>el("button",{type:"button","aria-pressed":String(l===k),onclick(){setQL(k);draw()}},t))),
   l!=="both"&&n<pool.length?el("p",{class:"mut"},`這個範圍 ${pool.length} 題裡，${n} 題有這個版本。`,el("button",{type:"button",class:"lnk",onclick(){S.qlall=!S.qlall;save();draw()}},S.qlall?"只出有這個版本的":`另外 ${pool.length-n} 題也要出，顯示原題`)):null)};
-const inl=(tag,t)=>{const e=el(tag,{});e.innerHTML=html(marked.parseInline(t));return e};
+/* 粗體先自己換：marked 遇到「）**字」會認不出結尾，把星號留在畫面上 */
+const inl=(tag,t)=>{const e=el(tag,{});e.innerHTML=html(marked.parseInline(String(t).replace(/\*\*(?!\s)(.+?)\*\*/g,"<strong>$1</strong>")));return e};
 const extra=x=>[x.note?el("p",{},el("b",{},"校對備註　"),inl("span",x.note)):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null];
-const whys=(x,sel)=>x.why?el("ul",{class:"whys"},x.why.map((t,i)=>t?el("li",{class:x.ans.includes(i)?"ok":sel?.includes(i)?"no":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),inl("span",t)):null)):null;
+const whys=(x,sel)=>x.why?el("ul",{class:"whys"},x.why.map((t,i)=>t?el("li",{class:x.ans.includes(i)?"ok":sel?.includes(i)?"no":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),inl("span",Terms.fix(t,x.key))):null)):null;
 /* 答完題回到教材的那一節；國考題是用文字比對找的，所以說「可能相關」 */
 const backto=(x,ok,more)=>el("div",{class:"backto"},x.r?el("a",{href:"#/"+x.r[0]},el("small",{},x.key.startsWith("nat-1/")?"可能相關的上課內容":ok?"上課在這一節":"回去讀這一節"),el("b",{},x.r[1])):null,ok&&!more?null:el("p",{class:"mut"},(ok?"":"已放進錯題本。")+(more||"")));
 /* 順序固定：對錯和正解、為什麼、每個選項、回教材、出處 */
-const explain=(x,ok,plain,sel,here,more)=>el("div",{class:"ex"},plain?inl("p","正解 "+letters(x)):el("p",{class:"verdict "+(ok?"ok":"no")},el("b",{},ok?"答對了":"答錯了"),ok?null:el("span",{},"正解 "+letters(x))),x.any?el("p",{},isNat(x)?"官方公告這些答案都給分。":"這幾個答案都算對。"):null,x.explain?inl("p","**為什麼**　"+x.explain):isNat(x)?el("p",{class:"mut"},"這題還沒有詳解"+(x.r?"，先看下面這一節。":"。")):null,whys(x,sel),plain||here?null:backto(x,ok,more),...extra(x));
+const explain=(x,ok,plain,sel,here,more)=>el("div",{class:"ex"},plain?inl("p","正解 "+letters(x)):el("p",{class:"verdict "+(ok?"ok":"no")},el("b",{},ok?"答對了":"答錯了"),ok?null:el("span",{},"正解 "+letters(x))),x.any?el("p",{},isNat(x)?"官方公告這些答案都給分。":"這幾個答案都算對。"):null,x.explain?inl("p","**為什麼**　"+Terms.fix(x.explain,x.key)):isNat(x)?el("p",{class:"mut"},"這題還沒有詳解"+(x.r?"，先看下面這一節。":"。")):null,whys(x,sel),plain||here?null:backto(x,ok,more),...extra(x));
 const letters=x=>x.ans.map(i=>"ABCDEFGH"[i]).join(x.any?" 或 ":"、");
 const report=x=>window.Crew?Crew.tools(x):"";
 

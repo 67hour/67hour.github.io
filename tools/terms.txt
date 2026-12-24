@@ -1,0 +1,2047 @@
+巨噬細胞|macrophage
+吞噬細胞|phagocyte
+嗜中性球|neutrophil
+嗜酸性球|eosinophil
+嗜鹼性球|basophil
+肥大細胞|mast cell
+單核球|monocyte
+淋巴球|lymphocyte
+樹突細胞|dendritic cell
+濾泡樹突細胞|follicular dendritic cell
+漿細胞|plasma cell
+記憶細胞|memory cell
+調節 T 細胞|regulatory T cell
+輔助 T 細胞|helper T cell
+殺手 T 細胞|cytotoxic T cell
+幹細胞|stem cell
+血小板|platelet
+紅血球|erythrocyte
+白血球|leukocyte
+細胞激素|cytokine
+趨化激素|chemokine
+趨化激素受體|chemokine receptor
+干擾素|interferon
+第一型干擾素|type I interferon
+組織胺|histamine
+抗組織胺|antihistamine
+補體|complement
+調理素|opsonin
+古典路徑|classical pathway
+替代路徑|alternative pathway
+凝集素路徑|lectin pathway
+正回饋|positive feedback
+負回饋|negative feedback
+抗原呈現細胞|antigen-presenting cell
+抗原呈現|antigen presentation
+交叉呈現|cross-presentation
+表位|epitope
+表位擴散|epitope spreading
+半抗原|hapten
+超級抗原|superantigen
+分子擬態|molecular mimicry
+類別轉換|class switching
+體細胞超突變|somatic hypermutation
+超突變|hypermutation
+親和力成熟|affinity maturation
+正向選擇|positive selection
+負向選擇|negative selection
+中樞耐受|central tolerance
+周邊耐受|peripheral tolerance
+自體免疫病|autoimmune disease
+自體免疫|autoimmunity
+自體抗體|autoantibody
+既存抗體|preformed antibody
+中和抗體|neutralizing antibody
+單株抗體|monoclonal antibody
+類風濕因子|rheumatoid factor
+免疫複合體|immune complex
+先天免疫|innate immunity
+後天免疫|adaptive immunity
+細胞免疫|cell-mediated immunity
+體液免疫|humoral immunity
+過敏性休克|anaphylactic shock
+過敏原|allergen
+過敏反應|hypersensitivity
+血清病|serum sickness
+去顆粒|degranulation
+生發中心|germinal center
+胸腺|thymus
+脾臟|spleen
+淋巴結|lymph node
+骨髓|bone marrow
+類毒素|toxoid
+佐劑|adjuvant
+活減毒疫苗|live attenuated vaccine
+減毒活疫苗|live attenuated vaccine
+不活化疫苗|inactivated vaccine
+結合型疫苗|conjugate vaccine
+次單元疫苗|subunit vaccine
+被動免疫|passive immunization
+主動免疫|active immunization
+群體免疫|herd immunity
+超急性排斥|hyperacute rejection
+急性排斥|acute rejection
+慢性排斥|chronic rejection
+移植物抗宿主病|graft-versus-host disease
+穿孔素|perforin
+顆粒酶|granzyme
+溶菌酶|lysozyme
+發炎體|inflammasome
+細胞凋亡|apoptosis
+凋亡|apoptosis
+壞死|necrosis
+焦亡|pyroptosis
+肉芽腫|granuloma
+乾酪樣壞死|caseous necrosis
+膿瘍|abscess
+生物膜|biofilm
+莢膜|capsule
+鞭毛|flagella
+性線毛|sex pilus
+肽聚糖|peptidoglycan
+磷壁酸|teichoic acid
+脂磷壁酸|lipoteichoic acid
+脂多醣|lipopolysaccharide
+內毒素|endotoxin
+外毒素|exotoxin
+腸毒素|enterotoxin
+細胞毒素|cytotoxin
+神經毒素|neurotoxin
+溶血素|hemolysin
+剝脫毒素|exfoliative toxin
+白喉毒素|diphtheria toxin
+破傷風毒素|tetanus toxin
+肉毒毒素|botulinum toxin
+肉毒桿菌毒素|botulinum toxin
+霍亂毒素|cholera toxin
+志賀毒素|Shiga toxin
+百日咳毒素|pertussis toxin
+保護性抗原|protective antigen
+水腫因子|edema factor
+致死因子|lethal factor
+卵磷脂酶|lecithinase
+包涵體|inclusion body
+內孢子|endospore
+芽孢|endospore
+孢子|spore
+質體|plasmid
+噬菌體|bacteriophage
+溶原性轉換|lysogenic conversion
+轉形作用|transformation
+轉導|transduction
+接合作用|conjugation
+外膜|adventitia|parasitology=;micro-immuno=outer membrane;biochem=outer membrane;biochem1=outer membrane;genbio=outer membrane
+周質空間|periplasmic space
+革蘭氏陽性|Gram-positive
+革蘭氏陰性|Gram-negative
+革蘭氏染色|Gram stain
+抗酸染色|acid-fast stain
+抗酸菌|acid-fast bacteria
+抗酸性|acid-fastness
+絕對需氧|obligate aerobe
+絕對厭氧|obligate anaerobe
+兼性厭氧|facultative anaerobe
+微需氧|microaerophilic
+厭氧菌|anaerobe
+需氧菌|aerobe
+正常菌叢|normal flora
+伺機性感染|opportunistic infection
+院內感染|nosocomial infection
+菌血症|bacteremia
+敗血症|sepsis
+敗血性休克|septic shock
+毒血症|toxemia
+病毒血症|viremia
+葡萄球菌|Staphylococcus
+金黃色葡萄球菌|Staphylococcus aureus
+金黃葡萄球菌|Staphylococcus aureus
+表皮葡萄球菌|Staphylococcus epidermidis
+鏈球菌|Streptococcus
+A 群鏈球菌|group A Streptococcus
+B 群鏈球菌|group B Streptococcus
+肺炎鏈球菌|Streptococcus pneumoniae
+草綠色鏈球菌|viridans streptococci
+腸球菌|Enterococcus
+炭疽桿菌|Bacillus anthracis
+炭疽|anthrax
+仙人掌桿菌|Bacillus cereus
+李斯特菌|Listeria monocytogenes
+白喉棒狀桿菌|Corynebacterium diphtheriae
+白喉桿菌|Corynebacterium diphtheriae
+白喉|diphtheria
+破傷風桿菌|Clostridium tetani
+破傷風|tetanus
+肉毒桿菌|Clostridium botulinum
+肉毒中毒|botulism
+產氣莢膜梭菌|Clostridium perfringens
+產氣莢膜桿菌|Clostridium perfringens
+困難梭菌|Clostridioides difficile
+困難梭狀芽孢桿菌|Clostridioides difficile
+梭菌|Clostridium
+偽膜性結腸炎|pseudomembranous colitis
+偽膜性腸炎|pseudomembranous enterocolitis
+偽膜|pseudomembrane
+氣性壞疽|gas gangrene
+壞死性腸炎|necrotizing enteritis
+壞死性筋膜炎|necrotizing fasciitis
+大腸桿菌|Escherichia coli
+沙門氏菌|Salmonella
+傷寒桿菌|Salmonella Typhi
+傷寒|typhoid fever
+志賀氏菌|Shigella
+桿菌性痢疾|shigellosis
+霍亂弧菌|Vibrio cholerae
+霍亂|cholera
+腸炎弧菌|Vibrio parahaemolyticus
+創傷弧菌|Vibrio vulnificus
+弧菌|Vibrio
+鼠疫桿菌|Yersinia pestis
+鼠疫|plague
+克雷伯氏菌|Klebsiella
+變形桿菌|Proteus
+彎曲桿菌|Campylobacter
+幽門螺旋桿菌|Helicobacter pylori
+幽門桿菌|Helicobacter pylori
+綠膿桿菌|Pseudomonas aeruginosa
+淋病雙球菌|Neisseria gonorrhoeae
+淋球菌|Neisseria gonorrhoeae
+淋病|gonorrhea
+腦膜炎雙球菌|Neisseria meningitidis
+流感嗜血桿菌|Haemophilus influenzae
+流感桿菌|Haemophilus influenzae
+百日咳菌|Bordetella pertussis
+百日咳桿菌|Bordetella pertussis
+百日咳|pertussis
+布氏桿菌|Brucella
+布氏桿菌病|brucellosis
+兔熱病|tularemia
+退伍軍人菌|Legionella
+退伍軍人症|Legionnaires' disease
+結核菌|Mycobacterium tuberculosis
+結核桿菌|Mycobacterium tuberculosis
+肺結核|pulmonary tuberculosis
+潛伏結核|latent tuberculosis
+結核病|tuberculosis
+分枝桿菌|Mycobacterium
+非結核分枝桿菌|nontuberculous mycobacteria
+痲瘋桿菌|Mycobacterium leprae
+麻風桿菌|Mycobacterium leprae
+痲瘋|leprosy
+麻風|leprosy
+放線菌|Actinomyces
+奴卡氏菌|Nocardia
+卡介苗|BCG vaccine
+黴漿菌|Mycoplasma
+肺炎黴漿菌|Mycoplasma pneumoniae
+冷凝集素|cold agglutinin
+披衣菌|Chlamydia
+砂眼|trachoma
+砂眼披衣菌|Chlamydia trachomatis
+立克次體|Rickettsia
+螺旋體|spirochete
+鉤端螺旋體|Leptospira
+鉤端螺旋體病|leptospirosis
+梅毒螺旋體|Treponema pallidum
+梅毒|syphilis
+先天性梅毒|congenital syphilis
+萊姆病|Lyme disease
+回歸熱|relapsing fever
+恙蟲病|scrub typhus
+斑疹傷寒|typhus
+流行性斑疹傷寒|epidemic typhus
+地方性斑疹傷寒|endemic typhus
+落磯山斑疹熱|Rocky Mountain spotted fever
+戰壕熱|trench fever
+焦痂|eschar
+硬下疳|chancre
+軟性下疳|chancroid
+猩紅熱|scarlet fever
+風濕熱|rheumatic fever
+丹毒|erysipelas
+膿痂疹|impetigo
+蜂窩性組織炎|cellulitis
+中毒性休克症候群|toxic shock syndrome
+溶血性尿毒症候群|hemolytic uremic syndrome
+真菌|fungus
+黴菌|mold
+酵母菌|yeast
+菌絲|hyphae
+假菌絲|pseudohyphae
+雙型性|dimorphism
+念珠菌|Candida
+白色念珠菌|Candida albicans
+隱球菌|Cryptococcus
+新型隱球菌|Cryptococcus neoformans
+麴菌|Aspergillus
+毛黴菌|Mucor
+毛黴菌病|mucormycosis
+皮癬菌|dermatophyte
+肺囊蟲|Pneumocystis jirovecii
+組織胞漿菌|Histoplasma capsulatum
+擔子菌|Basidiomycota
+子囊菌|Ascomycota
+接合菌|Zygomycota
+厚膜孢子|chlamydospore
+分生孢子|conidium
+孢子絲菌病|sporotrichosis
+麥角固醇|ergosterol
+幾丁質|chitin
+腺病毒|adenovirus
+疱疹病毒|herpesvirus
+單純疱疹病毒|herpes simplex virus
+水痘帶狀疱疹病毒|varicella-zoster virus
+帶狀疱疹|shingles
+水痘|chickenpox
+巨細胞病毒|cytomegalovirus
+痘病毒|poxvirus
+乳突病毒|papillomavirus
+人類乳突病毒|human papillomavirus
+腸病毒|enterovirus
+鼻病毒|rhinovirus
+小兒麻痺病毒|poliovirus
+小兒麻痺|poliomyelitis
+克沙奇病毒|coxsackievirus
+手足口病|hand, foot and mouth disease
+輪狀病毒|rotavirus
+諾羅病毒|norovirus
+流感病毒|influenza virus
+流感|influenza
+副流感病毒|parainfluenza virus
+正黏液病毒|orthomyxovirus
+副黏液病毒|paramyxovirus
+麻疹|measles
+德國麻疹|rubella
+腮腺炎病毒|mumps virus
+流行性腮腺炎|mumps
+冠狀病毒|coronavirus
+黃病毒|flavivirus
+登革病毒|dengue virus
+登革熱|dengue fever
+登革出血熱|dengue hemorrhagic fever
+日本腦炎病毒|Japanese encephalitis virus
+日本腦炎|Japanese encephalitis
+茲卡病毒|Zika virus
+黃熱病|yellow fever
+絲狀病毒|filovirus
+伊波拉病毒|Ebola virus
+漢他病毒|hantavirus
+沙狀病毒|arenavirus
+狂犬病|rabies
+狂犬病毒|rabies virus
+反轉錄病毒|retrovirus
+反轉錄酶|reverse transcriptase
+整合酶|integrase
+B 型肝炎|hepatitis B
+C 型肝炎|hepatitis C
+A 型肝炎|hepatitis A
+空窗期|window period
+普利昂|prion
+有套膜|enveloped
+無套膜|non-enveloped
+套膜|envelope
+抗原漂移|antigenic drift
+抗原移型|antigenic shift
+血球凝集素|hemagglutinin
+神經胺酸酶|neuraminidase
+唾液酸|sialic acid
+潛伏感染|latent infection
+潛伏期|incubation period|micro-immuno=
+先天性感染|congenital infection
+出血熱|hemorrhagic fever
+節肢動物|arthropod
+原蟲|protozoa
+蠕蟲|helminth
+線蟲|nematode
+絛蟲|cestode|parasitology=tapeworm
+吸蟲|trematode
+終宿主|definitive host
+中間宿主|intermediate host
+第一中間宿主|first intermediate host
+第二中間宿主|second intermediate host
+保蟲宿主|reservoir host
+保幼宿主|paratenic host
+儲幼宿主|paratenic host
+自體感染|autoinfection
+感染期|infective stage
+診斷期|diagnostic stage
+滋養體|trophozoite
+囊體|cyst
+卵囊|oocyst
+裂殖體|schizont
+配子體|gametocyte
+孢子體|sporozoite
+休眠體|hypnozoite
+鞭毛體|trypomastigote
+無鞭毛體|amastigote
+前鞭毛體|promastigote
+桿狀幼蟲|rhabditiform larva
+絲狀幼蟲|filariform larva
+微絲蟲|microfilaria
+毛蚴|miracidium
+胞蚴|sporocyst
+雷蚴|redia
+尾蚴|cercaria
+囊蚴|metacercaria
+裂頭蚴|sparganum
+囊尾幼蟲|cysticercus
+頭節|scolex
+孕節|gravid proglottid
+內臟幼蟲移行症|visceral larva migrans
+皮膚幼蟲移行症|cutaneous larva migrans
+瘧原蟲|Plasmodium
+瘧疾|malaria
+惡性瘧原蟲|Plasmodium falciparum
+間日瘧原蟲|Plasmodium vivax
+惡性瘧|falciparum malaria
+間日瘧|vivax malaria
+三日瘧|quartan malaria
+卵形瘧|ovale malaria
+腦性瘧疾|cerebral malaria
+黑水熱|blackwater fever
+弓蟲|Toxoplasma gondii
+巴貝氏原蟲|Babesia
+錐蟲|Trypanosoma
+美洲錐蟲|Trypanosoma cruzi
+非洲錐蟲|Trypanosoma brucei
+枯西氏錐蟲|Trypanosoma cruzi
+利什曼原蟲|Leishmania
+黑熱病|kala-azar
+昏睡病|sleeping sickness
+查加斯病|Chagas disease
+痢疾阿米巴|Entamoeba histolytica
+大腸阿米巴|Entamoeba coli
+棘阿米巴|Acanthamoeba
+梨形鞭毛蟲|Giardia lamblia
+陰道滴蟲|Trichomonas vaginalis
+隱孢子蟲|Cryptosporidium
+環孢子蟲|Cyclospora
+大腸纖毛蟲|Balantidium coli
+蛔蟲|Ascaris lumbricoides
+犬蛔蟲|Toxocara canis
+鉤蟲|hookworm
+十二指腸鉤蟲|Ancylostoma duodenale
+美洲鉤蟲|Necator americanus
+犬鉤蟲|Ancylostoma caninum
+鞭蟲|Trichuris trichiura
+蟯蟲|Enterobius vermicularis
+糞小桿線蟲|Strongyloides stercoralis
+旋毛蟲|Trichinella spiralis
+廣東住血線蟲|Angiostrongylus cantonensis
+海獸胃線蟲|Anisakis simplex
+棘顎口線蟲|Gnathostoma spinigerum
+菲律賓毛線蟲|Capillaria philippinensis
+肝毛細線蟲|Capillaria hepatica
+絲蟲|filaria
+班氏絲蟲|Wuchereria bancrofti
+馬來絲蟲|Brugia malayi
+羅阿絲蟲|Loa loa
+蟠尾絲蟲|Onchocerca volvulus
+麥地那線蟲|Dracunculus medinensis
+麥地那龍線蟲|Dracunculus medinensis
+血吸蟲|schistosome
+日本血吸蟲|Schistosoma japonicum
+曼氏血吸蟲|Schistosoma mansoni
+埃及血吸蟲|Schistosoma haematobium
+肝吸蟲|liver fluke
+中華肝吸蟲|Clonorchis sinensis
+泰國肝吸蟲|Opisthorchis viverrini
+槍狀肝吸蟲|Dicrocoelium dendriticum
+肺吸蟲|Paragonimus westermani
+薑片蟲|Fasciolopsis buski
+肝蛭|Fasciola hepatica
+橫川吸蟲|Metagonimus yokogawai
+異形吸蟲|Heterophyes heterophyes
+棘口吸蟲|Echinostoma
+有鉤絛蟲|Taenia solium
+無鉤絛蟲|Taenia saginata
+廣節裂頭絛蟲|Diphyllobothrium latum
+曼森裂頭絛蟲|Spirometra mansonoides
+短小絛蟲|Hymenolepis nana
+縮小絛蟲|Hymenolepis diminuta
+犬複殖器絛蟲|Dipylidium caninum
+單胞絛蟲|Echinococcus granulosus
+多胞絛蟲|Echinococcus multilocularis
+囊蟲症|cysticercosis
+包蟲囊|hydatid cyst
+象皮病|elephantiasis
+瘧蚊|Anopheles
+斑蚊|Aedes
+埃及斑蚊|Aedes aegypti
+白線斑蚊|Aedes albopictus
+家蚊|Culex
+三斑家蚊|Culex tritaeniorhynchus
+熱帶家蚊|Culex quinquefasciatus
+白蛉|sandfly
+采采蠅|tsetse fly
+錐蝽|triatomine bug
+體蝨|body louse
+頭蝨|head louse
+跳蚤|flea
+鼠蚤|rat flea
+恙蟎|chigger mite
+疥蟎|Sarcoptes scabiei
+塵蟎|dust mite
+硬蜱|hard tick
+蜱|tick
+蚋|blackfly
+纖毛|cilia|micro-immuno=
+基底膜|basement membrane|neuroscience/ear=basilar membrane
+絨毛|villi
+微絨毛|microvilli
+環狀皺褶|plicae circulares
+核膜|nuclear envelope
+粒線體|mitochondria
+核糖體|ribosome
+內質網|endoplasmic reticulum
+粗內質網|rough endoplasmic reticulum
+平滑內質網|smooth endoplasmic reticulum
+高基氏體|Golgi apparatus
+溶酶體|lysosome
+內體|endosome|intro-human=;renal-endo-repro=
+過氧化體|peroxisome
+細胞質|cytoplasm
+細胞核|nucleus
+細胞膜|cell membrane
+細胞骨架|cytoskeleton
+染色體|chromosome
+粒線體內膜|inner mitochondrial membrane
+緊密連接|tight junction
+緊密接合|tight junction
+橋粒|desmosome
+半橋粒|hemidesmosome
+縫隙連接|gap junction
+黏附連接|adherens junction
+間盤|intercalated disc
+移形上皮|transitional epithelium
+複層鱗狀上皮|stratified squamous epithelium
+單層鱗狀上皮|simple squamous epithelium
+單層柱狀上皮|simple columnar epithelium
+單層立方上皮|simple cuboidal epithelium
+偽複層纖毛柱狀上皮|pseudostratified ciliated columnar epithelium
+上皮細胞|epithelial cell
+內皮細胞|endothelial cell
+杯狀細胞|goblet cell
+纖維母細胞|fibroblast
+結締組織|connective tissue
+疏鬆結締組織|loose connective tissue
+緻密結締組織|dense connective tissue
+膠原蛋白|collagen
+膠原纖維|collagen fiber
+彈性纖維|elastic fiber
+網狀纖維|reticular fiber
+細胞外基質|extracellular matrix
+軟骨細胞|chondrocyte
+軟骨膜|perichondrium
+透明軟骨|hyaline cartilage
+彈性軟骨|elastic cartilage
+纖維軟骨|fibrocartilage
+關節軟骨|articular cartilage
+成骨細胞|osteoblast
+蝕骨細胞|osteoclast
+骨細胞|osteocyte
+骨元|osteon
+骨膜|periosteum
+緻密骨|compact bone
+海綿骨|spongy bone
+骨幹|diaphysis
+骨骺|epiphysis
+骨骺板|epiphyseal plate
+生長板|growth plate
+膜內骨化|intramembranous ossification
+軟骨內骨化|endochondral ossification
+黏膜|mucosa
+黏膜下層|submucosa
+肌層|muscularis|renal-endo-repro=
+漿膜|serosa
+固有層|lamina propria
+黏膜肌層|muscularis mucosae
+骨骼肌|skeletal muscle
+平滑肌|smooth muscle
+心肌|cardiac muscle
+心肌細胞|cardiomyocyte
+粗肌絲|thick filament
+細肌絲|thin filament
+肌漿網|sarcoplasmic reticulum
+肌紅素|myoglobin
+終板|motor end plate
+終板電位|end-plate potential
+神經肌肉接合處|neuromuscular junction
+神經肌肉接合|neuromuscular junction
+運動單位|motor unit
+肌梭|muscle spindle
+高爾基腱器|Golgi tendon organ
+動作電位|action potential
+漸進電位|graded potential
+靜止電位|resting potential
+靜止膜電位|resting membrane potential
+膜電位|membrane potential
+去極化|depolarization
+再極化|repolarization
+過極化|hyperpolarization
+不反應期|refractory period
+絕對不反應期|absolute refractory period
+相對不反應期|relative refractory period
+鈉通道|sodium channel
+鉀通道|potassium channel
+鈣通道|calcium channel
+氯通道|chloride channel
+離子通道|ion channel
+鈉鉀幫浦|sodium–potassium pump
+主動運輸|active transport
+初級主動運輸|primary active transport
+次級主動運輸|secondary active transport
+促進擴散|facilitated diffusion
+滲透壓|osmotic pressure
+膠體滲透壓|colloid osmotic pressure
+靜水壓|hydrostatic pressure
+突觸|synapse
+突觸前|presynaptic
+突觸後|postsynaptic
+神經元|neuron
+運動神經元|motor neuron
+感覺神經元|sensory neuron
+中間神經元|interneuron
+軸突|axon
+軸丘|axon hillock
+髓鞘|myelin sheath
+神經傳導物質|neurotransmitter
+傳導物質|neurotransmitter
+乙醯膽鹼|acetylcholine
+乙醯膽鹼酯酶|acetylcholinesterase
+多巴胺|dopamine
+血清素|serotonin
+正腎上腺素|norepinephrine
+腎上腺素|epinephrine
+兒茶酚胺|catecholamine
+麩胺酸|glutamate
+許旺細胞|Schwann cell
+寡樹突膠細胞|oligodendrocyte
+寡樹突細胞|oligodendrocyte
+星狀膠細胞|astrocyte
+星形膠細胞|astrocyte
+微膠細胞|microglia
+膠細胞|glial cell
+室管膜細胞|ependymal cell
+血腦屏障|blood–brain barrier
+腦脊髓液|cerebrospinal fluid
+脈絡叢|choroid plexus
+蛛網膜|arachnoid mater
+蛛網膜下腔|subarachnoid space
+硬膜|dura mater
+硬腦膜|dura mater
+軟膜|pia mater
+腦幹|brainstem
+中腦|midbrain
+橋腦|pons
+延腦|medulla oblongata
+小腦|cerebellum
+視丘|thalamus
+下視丘|hypothalamus
+海馬迴|hippocampus
+海馬|hippocampus
+杏仁核|amygdala
+基底核|basal ganglia
+紋狀體|striatum
+尾狀核|caudate nucleus
+殼核|putamen
+蒼白球|globus pallidus
+視丘下核|subthalamic nucleus
+黑質|substantia nigra
+紅核|red nucleus
+橄欖體|olive
+孤束核|nucleus tractus solitarius
+胼胝體|corpus callosum
+內囊|internal capsule
+白質|white matter
+灰質|gray matter
+額葉|frontal lobe
+頂葉|parietal lobe
+顳葉|temporal lobe
+枕葉|occipital lobe
+錐體徑|pyramidal tract
+皮質脊髓徑|corticospinal tract
+脊髓丘腦徑|spinothalamic tract
+脊髓視丘徑|spinothalamic tract
+背柱|dorsal column
+內側蹄系|medial lemniscus
+脊髓|spinal cord
+背根神經節|dorsal root ganglion
+腦神經|cranial nerve
+脊神經|spinal nerve
+自主神經|autonomic nerve
+自主神經系統|autonomic nervous system
+自主反射異常|autonomic dysreflexia
+交感神經|sympathetic nerve
+副交感神經|parasympathetic nerve
+交感鏈|sympathetic chain
+嗅神經|olfactory nerve
+視神經|optic nerve
+動眼神經|oculomotor nerve
+滑車神經|trochlear nerve
+三叉神經|trigeminal nerve
+外旋神經|abducens nerve
+外展神經|abducens nerve
+顏面神經|facial nerve
+面神經|facial nerve
+前庭耳蝸神經|vestibulocochlear nerve
+舌咽神經|glossopharyngeal nerve
+迷走神經|vagus nerve
+副神經|accessory nerve
+舌下神經|hypoglossal nerve
+眼神經|ophthalmic nerve
+上頷神經|maxillary nerve
+下頷神經|mandibular nerve
+喉返神經|recurrent laryngeal nerve
+膈神經|phrenic nerve
+正中神經|median nerve
+尺神經|ulnar nerve
+橈神經|radial nerve
+腋神經|axillary nerve
+肌皮神經|musculocutaneous nerve
+胸長神經|long thoracic nerve
+坐骨神經|sciatic nerve
+脛神經|tibial nerve
+腓總神經|common fibular nerve
+總腓神經|common fibular nerve
+深腓神經|deep fibular nerve
+淺腓神經|superficial fibular nerve
+股神經|femoral nerve
+閉孔神經|obturator nerve
+陰部神經|pudendal nerve
+臀上神經|superior gluteal nerve
+臀下神經|inferior gluteal nerve
+骨盆內臟神經|pelvic splanchnic nerve
+臂神經叢|brachial plexus
+視網膜|retina
+角膜|cornea
+結膜|conjunctiva
+虹膜|iris
+瞳孔|pupil
+水晶體|lens
+睫狀肌|ciliary muscle
+睫狀體|ciliary body
+玻璃體|vitreous body
+感光細胞|photoreceptor
+視桿細胞|rod cell
+視錐細胞|cone cell
+雙極細胞|bipolar cell
+神經節細胞|ganglion cell
+視神經盤|optic disc
+視交叉|optic chiasm
+黃斑|macula
+中央小窩|fovea centralis
+青光眼|glaucoma
+白內障|cataract
+耳蝸|cochlea
+耳蝸管|cochlear duct
+毛細胞|hair cell
+半規管|semicircular canal
+橢圓囊|utricle
+球囊|saccule
+鼓膜|tympanic membrane
+耳咽管|auditory tube
+鐙骨|stapes
+錘骨|malleus
+砧骨|incus
+鐙骨肌|stapedius
+鼓膜張肌|tensor tympani
+耳石|otolith
+眼震|nystagmus
+瞳孔縮小|miosis
+瞳孔放大|mydriasis
+順行性遺忘症|anterograde amnesia
+逆行性遺忘症|retrograde amnesia
+失語症|aphasia
+快速動眼期|REM sleep
+長期增益|long-term potentiation
+癲癇|epilepsy
+帕金森氏症|Parkinson disease
+阿茲海默症|Alzheimer disease
+重症肌無力|myasthenia gravis
+多發性硬化症|multiple sclerosis
+額骨|frontal bone
+頂骨|parietal bone
+顳骨|temporal bone
+枕骨|occipital bone
+蝶骨|sphenoid bone
+篩骨|ethmoid bone
+犁骨|vomer
+淚骨|lacrimal bone
+鼻骨|nasal bone
+顴骨|zygomatic bone
+上頷骨|maxilla
+下頷骨|mandible
+顎骨|palatine bone
+舌骨|hyoid bone
+篩板|cribriform plate
+翼顎窩|pterygopalatine fossa
+顳下窩|infratemporal fossa
+顳窩|temporal fossa
+前顱窩|anterior cranial fossa
+中顱窩|middle cranial fossa
+後顱窩|posterior cranial fossa
+卵圓孔|foramen ovale
+圓孔|foramen rotundum
+棘孔|foramen spinosum
+破裂孔|foramen lacerum
+枕骨大孔|foramen magnum
+頸靜脈孔|jugular foramen
+莖乳突孔|stylomastoid foramen
+眶上裂|superior orbital fissure
+眶下裂|inferior orbital fissure
+乳突|mastoid process|digestive=
+莖突|styloid process
+海綿竇|cavernous sinus
+上矢狀竇|superior sagittal sinus
+冠狀縫|coronal suture
+矢狀縫|sagittal suture
+前囟|anterior fontanelle
+頸椎|cervical vertebra
+胸椎|thoracic vertebra
+腰椎|lumbar vertebra
+薦骨|sacrum
+尾骨|coccyx
+寰椎|atlas
+樞椎|axis
+椎體|vertebral body
+椎弓|vertebral arch
+椎板|lamina
+椎孔|vertebral foramen
+椎間孔|intervertebral foramen
+椎間盤|intervertebral disc
+橫突|transverse process
+橫突孔|transverse foramen
+棘突|spinous process
+齒突|dens
+髓核|nucleus pulposus
+纖維環|anulus fibrosus
+胸骨|sternum
+肋骨|rib
+肋軟骨|costal cartilage
+肋間肌|intercostal muscle
+外肋間肌|external intercostal muscle
+內肋間肌|internal intercostal muscle
+鎖骨|clavicle
+肩胛骨|scapula
+肩峰|acromion|parasitology=
+喙突|coracoid process
+肱骨|humerus
+尺骨|ulna
+橈骨|radius
+鷹嘴|olecranon
+腕骨|carpal bone
+舟狀骨|scaphoid
+月狀骨|lunate
+掌骨|metacarpal bone
+髂骨|ilium
+坐骨|ischium
+恥骨|pubis
+恥骨聯合|pubic symphysis
+髖臼|acetabulum
+大坐骨孔|greater sciatic foramen
+小坐骨孔|lesser sciatic foramen
+閉孔|obturator foramen
+薦髂關節|sacroiliac joint
+股骨|femur
+大轉子|greater trochanter
+小轉子|lesser trochanter
+髕骨|patella
+脛骨|tibia
+腓骨|fibula
+距骨|talus
+跟骨|calcaneus
+骰骨|cuboid
+跗骨|tarsal bone
+蹠骨|metatarsal bone
+肩關節|shoulder joint
+髖關節|hip joint
+膝關節|knee joint
+踝關節|ankle joint
+肘關節|elbow joint
+顳下頷關節|temporomandibular joint
+滑液關節|synovial joint
+滑膜|synovial membrane
+半月板|meniscus
+前十字韌帶|anterior cruciate ligament
+後十字韌帶|posterior cruciate ligament
+黃韌帶|ligamentum flavum
+後縱韌帶|posterior longitudinal ligament
+前縱韌帶|anterior longitudinal ligament
+項韌帶|nuchal ligament
+喙鎖韌帶|coracoclavicular ligament
+腹股溝韌帶|inguinal ligament
+鼠蹊韌帶|inguinal ligament
+薦棘韌帶|sacrospinous ligament
+薦結節韌帶|sacrotuberous ligament
+斜方肌|trapezius
+闊背肌|latissimus dorsi
+提肩胛肌|levator scapulae
+前鋸肌|serratus anterior
+胸大肌|pectoralis major
+胸小肌|pectoralis minor
+三角肌|deltoid
+棘上肌|supraspinatus
+棘下肌|infraspinatus
+小圓肌|teres minor
+大圓肌|teres major
+肩胛下肌|subscapularis
+旋轉肌袖|rotator cuff
+肱二頭肌|biceps brachii
+肱三頭肌|triceps brachii
+肱肌|brachialis
+肱橈肌|brachioradialis
+喙肱肌|coracobrachialis
+旋前圓肌|pronator teres
+旋前方肌|pronator quadratus
+旋後肌|supinator
+屈指深肌|flexor digitorum profundus
+屈指淺肌|flexor digitorum superficialis
+內收拇肌|adductor pollicis
+蚓狀肌|lumbrical
+骨間肌|interossei
+臀大肌|gluteus maximus
+臀中肌|gluteus medius
+臀小肌|gluteus minimus
+梨狀肌|piriformis
+閉孔內肌|obturator internus
+股四頭肌|quadriceps femoris
+股直肌|rectus femoris
+股二頭肌|biceps femoris
+半腱肌|semitendinosus
+半膜肌|semimembranosus
+縫匠肌|sartorius
+股薄肌|gracilis
+內收大肌|adductor magnus
+內收長肌|adductor longus
+恥骨肌|pectineus
+髂腰肌|iliopsoas
+腰大肌|psoas major
+脛前肌|tibialis anterior
+脛後肌|tibialis posterior
+腓腸肌|gastrocnemius
+比目魚肌|soleus
+腓骨長肌|fibularis longus
+腓骨短肌|fibularis brevis
+胸鎖乳突肌|sternocleidomastoid
+二腹肌|digastric
+顎舌骨肌|mylohyoid
+莖突舌骨肌|stylohyoid
+嚼肌|masseter
+咬肌|masseter
+顳肌|temporalis
+內翼肌|medial pterygoid
+外翼肌|lateral pterygoid
+頰肌|buccinator
+環甲肌|cricothyroid
+頦舌肌|genioglossus
+顎舌肌|palatoglossus
+前斜角肌|anterior scalene
+腹直肌|rectus abdominis
+腹外斜肌|external oblique
+腹內斜肌|internal oblique
+腹橫肌|transversus abdominis
+腹橫筋膜|transversalis fascia
+提睪肌|cremaster
+提肛肌|levator ani
+橫膈|diaphragm
+豎脊肌|erector spinae
+腹股溝管|inguinal canal
+股管|femoral canal
+腕隧道|carpal tunnel
+解剖鼻煙盒|anatomical snuffbox
+肘窩|cubital fossa
+膕窩|popliteal fossa
+主動脈|aorta
+升主動脈|ascending aorta
+降主動脈|descending aorta
+腹主動脈|abdominal aorta
+主動脈弓|aortic arch
+主動脈瓣|aortic valve
+肺動脈瓣|pulmonary valve
+肺動脈|pulmonary artery
+肺動脈幹|pulmonary trunk
+肺靜脈|pulmonary vein
+二尖瓣|mitral valve
+三尖瓣|tricuspid valve
+房室瓣|atrioventricular valve
+半月瓣|semilunar valve
+乳頭肌|papillary muscle
+腱索|chordae tendineae
+左心房|left atrium
+右心房|right atrium
+左心室|left ventricle
+右心室|right ventricle
+心房中隔|interatrial septum
+心室中隔|interventricular septum
+卵圓窩|fossa ovalis
+冠狀動脈|coronary artery
+右冠狀動脈|right coronary artery
+左冠狀動脈|left coronary artery
+冠狀竇|coronary sinus
+竇房結|sinoatrial node
+房室結|atrioventricular node
+心包膜|pericardium
+心包腔|pericardial cavity
+心內膜|endocardium
+心外膜|epicardium
+心內膜炎|endocarditis
+頸總動脈|common carotid artery
+總頸動脈|common carotid artery
+頸內動脈|internal carotid artery
+頸外動脈|external carotid artery
+頸動脈竇|carotid sinus
+頸動脈體|carotid body
+主動脈體|aortic body
+內頸靜脈|internal jugular vein
+頸內靜脈|internal jugular vein
+椎動脈|vertebral artery
+鎖骨下動脈|subclavian artery
+腋動脈|axillary artery
+肱動脈|brachial artery
+橈動脈|radial artery
+尺動脈|ulnar artery
+股動脈|femoral artery
+膕動脈|popliteal artery
+中腦膜動脈|middle meningeal artery
+上頷動脈|maxillary artery
+內胸動脈|internal thoracic artery
+腹腔幹|celiac trunk
+上腸繫膜動脈|superior mesenteric artery
+下腸繫膜動脈|inferior mesenteric artery
+脾動脈|splenic artery
+總肝動脈|common hepatic artery
+肝動脈|hepatic artery
+腎動脈|renal artery
+腎靜脈|renal vein
+髂內動脈|internal iliac artery
+髂外動脈|external iliac artery
+子宮動脈|uterine artery
+上腔靜脈|superior vena cava
+下腔靜脈|inferior vena cava
+奇靜脈|azygos vein
+門靜脈|portal vein
+肝靜脈|hepatic vein
+大隱靜脈|great saphenous vein
+小隱靜脈|small saphenous vein
+胸管|thoracic duct
+動脈導管|ductus arteriosus
+靜脈導管|ductus venosus
+動脈韌帶|ligamentum arteriosum
+臍靜脈|umbilical vein
+臍動脈|umbilical artery
+開放性動脈導管|patent ductus arteriosus
+小動脈|arteriole
+微血管|capillary
+小靜脈|venule
+心輸出量|cardiac output
+心搏量|stroke volume
+射出分率|ejection fraction
+前負荷|preload
+後負荷|afterload
+收縮期|systole
+舒張期|diastole
+等容收縮|isovolumetric contraction
+等容舒張|isovolumetric relaxation
+收縮壓|systolic pressure
+舒張壓|diastolic pressure
+平均動脈壓|mean arterial pressure
+脈壓|pulse pressure
+靜脈回流|venous return
+中心靜脈壓|central venous pressure
+感壓反射|baroreflex
+壓力感受器|baroreceptor
+化學感受器|chemoreceptor
+週邊化學感受器|peripheral chemoreceptor
+周邊化學感受器|peripheral chemoreceptor
+中樞化學感受器|central chemoreceptor
+心房顫動|atrial fibrillation
+心室顫動|ventricular fibrillation
+心肌梗塞|myocardial infarction
+心肌炎|myocarditis
+動脈粥狀硬化|atherosclerosis
+心電圖|electrocardiogram
+氣管|trachea
+支氣管|bronchus
+主支氣管|main bronchus
+細支氣管|bronchiole
+終末細支氣管|terminal bronchiole
+呼吸性細支氣管|respiratory bronchiole
+肺泡|alveolus
+第一型肺泡細胞|type I pneumocyte
+第二型肺泡細胞|type II pneumocyte
+表面張力素|surfactant
+表面張力|surface tension
+肋膜|pleura
+胸膜|pleura
+胸膜腔|pleural cavity
+肋膜腔|pleural cavity
+胸膜內壓|intrapleural pressure
+肋膜內壓|intrapleural pressure
+肺泡壓|alveolar pressure
+跨肺壓|transpulmonary pressure
+順應性|compliance
+潮氣量|tidal volume
+肺活量|vital capacity
+肺餘量|residual volume
+功能肺餘量|functional residual capacity
+功能餘氣量|functional residual capacity
+死腔|dead space
+解剖死腔|anatomic dead space
+生理死腔|physiologic dead space
+通氣量|ventilation
+氧分壓|partial pressure of oxygen
+分壓|partial pressure
+血紅素|hemoglobin
+氧解離曲線|oxygen dissociation curve
+碳酸酐酶|carbonic anhydrase
+低血氧|hypoxemia
+缺氧|hypoxia
+氣胸|pneumothorax
+肺氣腫|emphysema
+肺水腫|pulmonary edema
+氣喘|asthma
+肺炎|pneumonia
+會厭|epiglottis
+甲狀軟骨|thyroid cartilage
+環狀軟骨|cricoid cartilage
+杓狀軟骨|arytenoid cartilage
+聲帶|vocal fold
+聲帶肌|vocalis
+鼻咽|nasopharynx
+口咽|oropharynx
+鼻甲|nasal concha
+上頷竇|maxillary sinus
+額竇|frontal sinus
+篩竇|ethmoid sinus
+蝶竇|sphenoid sinus
+動脈壓|arterial pressure
+主動脈壓|aortic pressure
+肺動脈壓|pulmonary arterial pressure
+靜脈壓|venous pressure
+心肌層|myocardium
+胸骨角|sternal angle
+胸骨柄|manubrium
+胸骨舌骨肌|sternohyoid
+卵圓窗|oval window
+圓窗|round window
+肌凝蛋白|myosin
+肌動蛋白|actin
+非典型肺炎|atypical pneumonia
+吸入性肺炎|aspiration pneumonia
+壞死性肺炎|necrotizing pneumonia
+支氣管炎|bronchitis
+支氣管擴張|bronchiectasis
+支氣管擴張劑|bronchodilator
+腦膜炎|meningitis
+腦炎|encephalitis
+骨髓炎|osteomyelitis
+結膜炎|conjunctivitis
+角膜炎|keratitis
+咽炎|pharyngitis
+中耳炎|otitis media
+膀胱炎|cystitis
+尿道炎|urethritis
+胃炎|gastritis
+腸胃炎|gastroenteritis
+膽管炎|cholangitis
+膽囊炎|cholecystitis
+腹膜炎|peritonitis
+腎絲球腎炎|glomerulonephritis
+類風濕性關節炎|rheumatoid arthritis
+退化性關節炎|osteoarthritis
+僵直性脊椎炎|ankylosing spondylitis
+骨質疏鬆|osteoporosis
+佝僂病|rickets
+軟骨發育不全|achondroplasia
+食道|esophagus
+胃底|fundus
+胃體|body of stomach
+幽門|pylorus
+賁門|cardia
+壁細胞|parietal cell
+主細胞|chief cell|renal-endo-repro=principal cell
+頸黏液細胞|mucous neck cell
+腸內分泌細胞|enteroendocrine cell
+胃酸|gastric acid
+胃蛋白酶|pepsin
+胃蛋白酶原|pepsinogen
+胃泌素|gastrin
+內在因子|intrinsic factor
+內因子|intrinsic factor
+胃排空|gastric emptying
+胃食道逆流|gastroesophageal reflux
+賁門弛緩不能|achalasia
+消化性潰瘍|peptic ulcer
+十二指腸潰瘍|duodenal ulcer
+胃潰瘍|gastric ulcer
+胰泌素|secretin
+膽囊收縮素|cholecystokinin
+體抑素|somatostatin
+飢餓素|ghrelin
+瘦素|leptin
+十二指腸|duodenum
+空腸|jejunum
+迴腸|ileum
+盲腸|cecum
+闌尾|appendix
+結腸|colon
+升結腸|ascending colon
+橫結腸|transverse colon
+降結腸|descending colon
+乙狀結腸|sigmoid colon
+直腸|rectum
+肛管|anal canal
+齒狀線|dentate line
+結腸帶|teniae coli
+小網膜|lesser omentum
+大網膜|greater omentum
+腹膜|peritoneum
+腹腔|peritoneal cavity
+腸繫膜|mesentery
+橫結腸繫膜|transverse mesocolon
+闌尾繫膜|mesoappendix
+肝細胞|hepatocyte
+肝小葉|hepatic lobule
+肝竇|hepatic sinusoid
+肝鐮韌帶|falciform ligament
+肝圓韌帶|round ligament of liver
+貯脂細胞|hepatic stellate cell
+膽汁|bile
+膽鹽|bile salt
+膽酸|bile acid
+膽紅素|bilirubin
+膽囊|gallbladder
+膽囊管|cystic duct
+總膽管|common bile duct
+總肝管|common hepatic duct
+膽結石|gallstone
+黃疸|jaundice
+肝硬化|cirrhosis
+門脈高壓|portal hypertension
+腹水|ascites
+胰臟|pancreas
+胰管|pancreatic duct
+主胰管|main pancreatic duct
+副胰管|accessory pancreatic duct
+胰臟炎|pancreatitis
+胰蛋白酶|trypsin
+胰蛋白酶原|trypsinogen
+腸激酶|enteropeptidase
+澱粉酶|amylase
+脂肪酶|lipase
+乳糜微粒|chylomicron
+乳糜管|lacteal
+唾液|saliva
+腮腺|parotid gland
+頷下腺|submandibular gland
+舌下腺|sublingual gland
+顎扁桃體|palatine tonsil
+咽扁桃體|pharyngeal tonsil
+扁桃體|tonsil
+齲齒|dental caries
+琺瑯質|enamel
+象牙質|dentin
+蠕動|peristalsis
+奧氏肌間神經叢|myenteric plexus
+肌間神經叢|myenteric plexus
+黏膜下神經叢|submucosal plexus
+腹瀉|diarrhea
+便祕|constipation
+下泌素|secretin
+腦下垂體|pituitary gland
+垂體|pituitary gland
+垂體前葉|anterior pituitary
+垂體後葉|posterior pituitary
+腦垂體前葉|anterior pituitary
+生長激素|growth hormone
+泌乳素|prolactin
+甲促素|thyroid-stimulating hormone
+促腎上腺皮質素|adrenocorticotropic hormone
+抗利尿激素|antidiuretic hormone
+催產素|oxytocin
+甲狀腺|thyroid gland
+甲狀腺素|thyroxine
+甲狀腺球蛋白|thyroglobulin
+甲狀腺機能亢進|hyperthyroidism
+甲狀腺亢進|hyperthyroidism
+甲狀腺低下|hypothyroidism
+甲狀腺腫|goiter
+甲狀舌管|thyroglossal duct
+濾泡旁細胞|parafollicular cell
+副甲狀腺|parathyroid gland
+副甲狀腺素|parathyroid hormone
+降鈣素|calcitonin
+腎上腺|adrenal gland
+腎上腺皮質|adrenal cortex
+腎上腺髓質|adrenal medulla
+球狀帶|zona glomerulosa
+束狀帶|zona fasciculata
+網狀帶|zona reticularis
+皮質醇|cortisol
+皮質固醇|corticosterone
+醛固酮|aldosterone
+類固醇|steroid
+嗜鉻細胞|chromaffin cell
+嗜鉻細胞瘤|pheochromocytoma
+胰島素|insulin
+升糖素|glucagon
+胰島|pancreatic islet
+第一型糖尿病|type 1 diabetes
+第二型糖尿病|type 2 diabetes
+糖尿病|diabetes mellitus
+酮酸中毒|ketoacidosis
+低血糖|hypoglycemia
+高血糖|hyperglycemia
+低血鈣|hypocalcemia
+高血鈣|hypercalcemia
+低血鉀|hypokalemia
+高血鉀|hyperkalemia
+松果體|pineal gland
+褪黑激素|melatonin
+腎絲球|glomerulus
+腎小體|renal corpuscle
+腎小管|renal tubule
+腎元|nephron
+鮑氏囊|Bowman capsule
+足細胞|podocyte
+近曲小管|proximal convoluted tubule
+近端小管|proximal tubule
+遠曲小管|distal convoluted tubule
+遠端小管|distal tubule
+亨利氏環|loop of Henle
+亨利環|loop of Henle
+集尿管|collecting duct
+集尿小管|collecting tubule
+緻密斑|macula densa
+近腎絲球細胞|juxtaglomerular cell
+環間膜細胞|mesangial cell
+入球小動脈|afferent arteriole
+出球小動脈|efferent arteriole
+弓狀動脈|arcuate artery
+葉間動脈|interlobar artery
+直血管|vasa recta
+腎素|renin
+腎盂|renal pelvis
+腎盞|renal calyx
+腎柱|renal column
+輸尿管|ureter
+膀胱|urinary bladder
+尿道|urethra
+逼尿肌|detrusor muscle
+腎絲球過濾率|glomerular filtration rate
+過濾分率|filtration fraction
+清除率|clearance
+再吸收|reabsorption
+菊糖|inulin
+肌酸酐|creatinine
+尿素|urea
+利尿劑|diuretic
+代謝性酸中毒|metabolic acidosis
+代謝性鹼中毒|metabolic alkalosis
+呼吸性酸中毒|respiratory acidosis
+呼吸性鹼中毒|respiratory alkalosis
+陰離子間隙|anion gap
+馬蹄腎|horseshoe kidney
+多囊腎|polycystic kidney
+卵巢|ovary
+輸卵管|uterine tube
+子宮|uterus
+子宮頸|cervix
+子宮內膜|endometrium
+子宮肌層|myometrium
+子宮頸癌|cervical cancer
+子宮圓韌帶|round ligament of uterus
+子宮闊韌帶|broad ligament of uterus
+闊韌帶|broad ligament
+卵巢懸韌帶|suspensory ligament of ovary
+陰道|vagina
+陰蒂|clitoris
+陰莖|penis
+陰莖海綿體|corpus cavernosum
+陰囊|scrotum
+睪丸|testis
+副睪|epididymis
+輸精管|ductus deferens
+儲精囊|seminal vesicle
+精囊|seminal vesicle
+前列腺|prostate
+尿道球腺|bulbourethral gland
+精索|spermatic cord
+曲細精管|seminiferous tubule
+精子|sperm
+精細胞|spermatid
+精原細胞|spermatogonium
+初級精母細胞|primary spermatocyte
+次級精母細胞|secondary spermatocyte
+間質細胞|interstitial cell|musculoskeletal=mesenchymal cell
+頂體|acrosome
+卵子|ovum
+初級卵母細胞|primary oocyte
+次級卵母細胞|secondary oocyte
+原始濾泡|primordial follicle
+初級濾泡|primary follicle
+次級濾泡|secondary follicle
+成熟濾泡|mature follicle
+閉鎖濾泡|atretic follicle
+顆粒細胞|granulosa cell|neuroscience=granule cell;digestive=
+顆粒層細胞|granulosa cell
+黃體|corpus luteum
+黃體素|progesterone
+雌激素|estrogen
+雌二醇|estradiol
+雄激素|androgen
+雄性素|androgen
+睪固酮|testosterone
+濾泡期|follicular phase
+黃體期|luteal phase
+增生期|proliferative phase
+分泌期|secretory phase
+月經|menstruation
+排卵|ovulation
+受精|fertilization
+著床|implantation
+獲能|capacitation
+透明帶|zona pellucida
+放射冠|corona radiata
+囊胚|blastocyst
+桑椹胚|morula
+卵裂|cleavage
+滋養層|trophoblast
+融合滋養層|syncytiotrophoblast
+細胞滋養層|cytotrophoblast
+上胚層|epiblast
+下胚層|hypoblast
+原腸形成|gastrulation
+原條|primitive streak
+脊索|notochord
+外胚層|ectoderm
+中胚層|mesoderm
+內胚層|endoderm
+側板中胚層|lateral plate mesoderm
+軸旁中胚層|paraxial mesoderm
+中間中胚層|intermediate mesoderm
+體節|somite
+骨節|sclerotome
+神經管|neural tube
+神經板|neural plate
+神經溝|neural groove
+神經褶|neural fold
+神經嵴|neural crest
+神經脊|neural crest
+脊柱裂|spina bifida
+無腦症|anencephaly
+前腸|foregut
+中腸|midgut
+後腸|hindgut
+卵黃囊|yolk sac
+尿囊|allantois
+羊膜|amnion
+羊膜腔|amniotic cavity
+羊水|amniotic fluid
+絨毛膜|chorion
+胎盤|placenta
+蛻膜|decidua
+臍帶|umbilical cord
+咽弓|pharyngeal arch
+咽囊|pharyngeal pouch
+咽溝|pharyngeal groove
+泄殖腔|cloaca
+泌尿生殖竇|urogenital sinus
+前腎|pronephros
+中腎|mesonephros
+後腎|metanephros
+中腎管|mesonephric duct
+副中腎管|paramesonephric duct
+輸尿管芽|ureteric bud
+原始生殖細胞|primordial germ cell
+臍膨出|omphalocele
+腹裂|gastroschisis
+心內膜墊|endocardial cushion
+心球|bulbus cordis
+動脈幹|truncus arteriosus
+靜脈竇|sinus venosus|neuroscience=dural venous sinus
+卵圓孔未閉|patent foramen ovale
+法洛氏四重症|tetralogy of Fallot
+法洛四合症|tetralogy of Fallot
+畸胎原|teratogen
+隱睪症|cryptorchidism
+尿道下裂|hypospadias
+骨盆入口|pelvic inlet
+骨盆出口|pelvic outlet
+會陰|perineum
+陰部管|pudendal canal
+主韌帶|cardinal ligament
+脂肪酸|fatty acid
+β 氧化|β-oxidation
+三酸甘油酯|triglyceride
+甘油|glycerol
+磷脂|phospholipid
+膽固醇|cholesterol
+酮體|ketone body
+脂蛋白|lipoprotein
+脂解|lipolysis
+脂肪組織|adipose tissue
+棕色脂肪|brown fat
+胺基酸|amino acid
+必需胺基酸|essential amino acid
+酪胺酸|tyrosine
+苯丙胺酸|phenylalanine
+色胺酸|tryptophan
+半胱胺酸|cysteine
+甲硫胺酸|methionine
+精胺酸|arginine
+離胺酸|lysine
+組胺酸|histidine
+脯胺酸|proline
+甘胺酸|glycine
+丙胺酸|alanine
+絲胺酸|serine
+轉胺酶|aminotransferase
+轉胺作用|transamination
+尿素循環|urea cycle
+高血氨|hyperammonemia
+苯酮尿症|phenylketonuria
+白化症|albinism
+楓糖尿病|maple syrup urine disease
+痛風|gout
+尿酸|uric acid
+血基質|heme
+糖解作用|glycolysis
+糖解|glycolysis
+糖質新生|gluconeogenesis
+肝醣|glycogen
+肝醣分解|glycogenolysis
+肝醣合成|glycogenesis
+五碳糖磷酸途徑|pentose phosphate pathway
+檸檬酸循環|citric acid cycle
+電子傳遞鏈|electron transport chain
+氧化磷酸化|oxidative phosphorylation
+解偶聯劑|uncoupler
+丙酮酸|pyruvate
+乳酸|lactate
+檸檬酸|citrate
+葡萄糖|glucose
+半乳糖|galactose
+果糖|fructose
+乳糖|lactose
+蔗糖|sucrose
+麥芽糖|maltose
+澱粉|starch
+纖維素|cellulose
+輔酶|coenzyme
+輔因子|cofactor
+競爭性抑制|competitive inhibition
+競爭型抑制|competitive inhibition
+非競爭性抑制|noncompetitive inhibition
+反競爭性抑制|uncompetitive inhibition
+異位調控|allosteric regulation
+活化能|activation energy
+等電點|isoelectric point
+胜肽鍵|peptide bond
+胜肽|peptide
+雙硫鍵|disulfide bond
+氫鍵|hydrogen bond
+α 螺旋|α-helix
+β 摺板|β-sheet
+變性|denaturation
+核苷酸|nucleotide
+核酸|nucleic acid
+轉錄|transcription
+轉錄因子|transcription factor
+轉譯|translation
+啟動子|promoter
+聚合酶|polymerase
+限制酶|restriction enzyme
+減數分裂|meiosis
+有絲分裂|mitosis
+突變|mutation
+葉酸|folate
+維生素 B₁₂|vitamin B₁₂
+生物素|biotin
+巨母紅血球性貧血|megaloblastic anemia
+缺鐵性貧血|iron deficiency anemia
+鐮刀型貧血|sickle cell anemia
+溶血性貧血|hemolytic anemia
+鐮刀型紅血球貧血|sickle cell anemia
+惡性貧血|pernicious anemia
+前列腺素|prostaglandin
+血栓素|thromboxane
+白三烯|leukotriene
+花生四烯酸|arachidonic acid
+第二傳訊者|second messenger
+第二信使|second messenger
+激酶|kinase
+磷酸酶|phosphatase
+磷酸化|phosphorylation
+盛行率|prevalence
+發生率|incidence rate
+累積發生率|cumulative incidence
+發生密度|incidence density
+死亡率|mortality rate
+致死率|case fatality rate
+侵襲率|attack rate
+二次侵襲率|secondary attack rate
+敏感度|sensitivity
+特異度|specificity
+陽性預測值|positive predictive value
+陰性預測值|negative predictive value
+相對風險|relative risk
+勝算比|odds ratio
+可歸因風險|attributable risk
+干擾因子|confounder
+干擾作用|confounding
+中介因子|mediator
+碰撞因子|collider
+交互作用|interaction
+選擇偏差|selection bias
+資訊偏差|information bias
+回憶偏差|recall bias
+領先時間偏差|lead-time bias
+生態謬誤|ecological fallacy
+世代研究|cohort study
+病例對照研究|case-control study
+橫斷研究|cross-sectional study
+橫斷性研究|cross-sectional study
+生態研究|ecological study
+生態學研究|ecological study
+隨機對照試驗|randomized controlled trial
+隨機分派|random allocation
+雙盲|double-blind
+單盲|single-blind
+三盲|triple-blind
+安慰劑|placebo
+病例對照|case-control
+信賴區間|confidence interval
+檢定力|statistical power
+年齡標準化|age standardization
+粗死亡率|crude mortality rate
+初級預防|primary prevention
+次級預防|secondary prevention
+三級預防|tertiary prevention
+基本再生數|basic reproduction number
+點源|point source
+壓力反射|baroreflex
+血漿|plasma
+細胞外液|extracellular fluid
+細胞內液|intracellular fluid
+組織間液|interstitial fluid
+血容比|hematocrit
+血比容|hematocrit
+白蛋白|albumin
+凝血酶|thrombin
+肝素|heparin
+水腫|edema
+貧血|anemia
+梗塞|infarction
+血栓|thrombus
+皮脂腺|sebaceous gland
+汗腺|sweat gland
+頂漿汗腺|apocrine sweat gland
+外泌汗腺|eccrine sweat gland
+毛囊|hair follicle
+真皮|dermis
+表皮|epidermis
+角質層|stratum corneum
+基底層|stratum basale|renal-endo-repro=
+棘狀層|stratum spinosum
+角質細胞|keratinocyte
+黑色素細胞|melanocyte
+黑色素|melanin
+皮下組織|subcutaneous tissue
+漿液腺|serous gland
+黏液腺|mucous gland
+閏管|intercalated duct
+紋狀管|striated duct
+肌上皮細胞|myoepithelial cell
+內分泌腺|endocrine gland
+外分泌腺|exocrine gland
+癌症|cancer
+腫瘤|tumor
+鱗狀細胞癌|squamous cell carcinoma
+腺癌|adenocarcinoma
+鼻咽癌|nasopharyngeal carcinoma
+肝癌|hepatocellular carcinoma
+淋巴瘤|lymphoma
+白血病|leukemia
+增生|hyperplasia|micro-immuno=proliferation;musculoskeletal=proliferation;renal-endo-repro=proliferation
+萎縮|atrophy
+染色質體|chromatoid body
+蕁麻疹|urticaria
+呼腸病毒|reovirus
+海洋分枝桿菌|Mycobacterium marinum
+粗糙內質網|rough endoplasmic reticulum
+乾酪壞死|caseous necrosis
+輪廓乳突|circumvallate papilla
+顎咽弓|palatopharyngeal arch
+顎舌弓|palatoglossal arch
+腦水腫|cerebral edema
+肺膿瘍|lung abscess
+肝膿瘍|liver abscess
+肝十二指腸韌帶|hepatoduodenal ligament
+肝胃韌帶|hepatogastric ligament
+亞洲無鉤絛蟲|Taenia asiatica
+巴西鉤蟲|Ancylostoma braziliense
+貓蛔蟲|Toxocara cati
+人擬腹盤吸蟲|Gastrodiscoides hominis
+血液裂殖體|blood schizont
+泌尿生殖橫膈|urogenital diaphragm
+單核球增多症|infectious mononucleosis
+體細胞高度突變|somatic hypermutation
+恥骨梳|pectineal line
+恥骨結節|pubic tubercle
+恥骨嵴|pubic crest
+肱骨頭|head of humerus
+股骨頭|head of femur
+股骨頸|neck of femur
+肌漿質|sarcoplasm
+肌質網|sarcoplasmic reticulum
+乳突竇|mastoid antrum
+頭臂幹|brachiocephalic trunk
+臍正中韌帶|median umbilical ligament
+頂體反應|acrosome reaction
+下鼻甲|inferior nasal concha
+頂漿腺|apocrine gland
+外頸動脈|external carotid artery
+血腦障壁|blood–brain barrier
+左頸總動脈|left common carotid artery
+右鎖骨下動脈|right subclavian artery
+左鎖骨下動脈|left subclavian artery
+左鎖骨下靜脈|left subclavian vein
+鎖骨下靜脈|subclavian vein
+左迷走神經|left vagus nerve
+左喉返神經|left recurrent laryngeal nerve
+右主支氣管|right main bronchus
+左主支氣管|left main bronchus
+半奇靜脈|hemiazygos vein
+內側半月板|medial meniscus
+外側半月板|lateral meniscus
+顳骨岩部|petrous part of temporal bone
+顳骨鱗部|squamous part of temporal bone
+坐骨粗隆|ischial tuberosity
+坐骨棘|ischial spine
+脛骨粗隆|tibial tuberosity
+橈骨粗隆|radial tuberosity
+腫瘤細胞|tumor cell
+尿道感染|urethral infection
+食道繫膜|dorsal mesentery of esophagus
+真皮乳頭|dermal papilla
+主動脈裂孔|aortic hiatus
+食道裂孔|esophageal hiatus
+聲帶突|vocal process
+肺泡通氣量|alveolar ventilation
+腰椎穿刺|lumbar puncture
+鞭毛蛋白|flagellin
+孢子蟲|sporozoa
+受精卵|zygote|parasitology=fertilized egg
+嗅神經元|olfactory neuron
+空腸曲桿菌|Campylobacter jejuni
+橈骨莖突|styloid process of radius
+陰部神經阻斷|pudendal nerve block
+血紅素尿|hemoglobinuria
+纖毛幼蟲|miracidium
+尿道海綿體|corpus spongiosum
+主動脈瓣狹窄|aortic stenosis
+結腸袋|haustra
+莖突咽肌|stylopharyngeus
+甲狀舌管囊腫|thyroglossal duct cyst
+骨髓移植|bone marrow transplantation
+股骨頭韌帶|ligament of head of femur
+蛛網膜顆粒|arachnoid granulation
+椎間盤突出|disc herniation
+蝶骨小翼|lesser wing of sphenoid
+蝶骨大翼|greater wing of sphenoid
+橫膈腳|crus of diaphragm
+小腦腳|cerebellar peduncle
+鞭毛蟲|flagellate
+尿道褶|urethral fold
+舌骨下肌|infrahyoid muscle
+舌骨上肌|suprahyoid muscle
+後腎中胚層|metanephric mesoderm
+臟壁中胚層|splanchnic mesoderm
+體壁中胚層|somatic mesoderm
+莖部尿道|spongy urethra
+膜部尿道|membranous urethra
+前列腺部尿道|prostatic urethra
+網狀紅血球|reticulocyte
+泌尿道|urinary tract
+泌尿道感染|urinary tract infection
+臟層腹膜|visceral peritoneum
+壁層腹膜|parietal peritoneum
+神經外胚層|neuroectoderm
+表面外胚層|surface ectoderm
+子囊孢子|ascospore
+缺血壞死|ischemic necrosis
+網狀脊髓徑|reticulospinal tract
+脊髓小腦徑|spinocerebellar tract
+前庭脊髓徑|vestibulospinal tract
+心房利鈉胜肽|atrial natriuretic peptide
+抗菌胜肽|antimicrobial peptide
+頷下腺管|submandibular duct
+腮腺管|parotid duct
+篩骨垂直板|perpendicular plate of ethmoid
+莖突舌骨韌帶|stylohyoid ligament
+胃十二指腸動脈|gastroduodenal artery
+上腎上腺動脈|superior suprarenal artery
+中腎上腺動脈|middle suprarenal artery
+下腎上腺動脈|inferior suprarenal artery
+酪胺酸激酶|tyrosine kinase
+丙酮酸激酶|pyruvate kinase
+巨母紅血球貧血|megaloblastic anemia
+胰島素敏感度|insulin sensitivity
+肺泡死腔|alveolar dead space
+肺泡微血管|alveolar capillary
+肺泡氧分壓|alveolar partial pressure of oxygen
+乳頭肌壞死|papillary muscle necrosis
+空腸迴腸|jejunum and ileum
+紅核脊髓徑|rubrospinal tract
+膀胱子宮陷凹|vesicouterine pouch
+十二指腸空腸交界|duodenojejunal junction
+十二指腸空腸彎|duodenojejunal flexure
+橋腦延腦交界|pontomedullary junction
+輸卵管卵巢膿瘍|tubo-ovarian abscess
+尺骨鷹嘴|olecranon of ulna
+股骨小轉子|lesser trochanter of femur
+股骨大轉子|greater trochanter of femur
+顳骨莖突|styloid process of temporal bone
+視網膜雙極細胞|retinal bipolar cell
+真菌細胞膜|fungal cell membrane
+腎絲球靜水壓|glomerular hydrostatic pressure
+腹腔膿瘍|intra-abdominal abscess
+血漿膠體滲透壓|plasma colloid osmotic pressure
+直腸上動脈|superior rectal artery
+直腸中動脈|middle rectal artery
+直腸下動脈|inferior rectal artery
+腸繫膜下動脈|inferior mesenteric artery
+腸繫膜上動脈|superior mesenteric artery
+腸繫膜下靜脈|inferior mesenteric vein
+腸繫膜上靜脈|superior mesenteric vein
+視神經交叉|optic chiasm
+下頷骨髁突|condylar process of mandible
+眼結膜|conjunctiva
+鎖骨下|
+橫膈下|
+舌骨下|
+視神經管|optic canal
+視網膜中央動脈|central retinal artery
+膀胱下動脈|inferior vesical artery
+膀胱上動脈|superior vesical artery
+甲狀腺下動脈|inferior thyroid artery
+甲狀腺上動脈|superior thyroid artery
+陰莖深動脈|deep artery of penis
+直腸下神經|inferior rectal nerve
+鎖骨上淋巴結|supraclavicular lymph node
+鎖骨上神經|supraclavicular nerve
+鎖骨中線|midclavicular line
+胸骨上切跡|suprasternal notch
+舌骨上|
+黏膜下腺|submucosal gland
+氣管內管|endotracheal tube
+肺泡外血管|extra-alveolar vessel
+子宮外孕|ectopic pregnancy
+鏈球菌後腎炎|poststreptococcal glomerulonephritis
+視交叉上核|suprachiasmatic nucleus
+脊髓後柱|posterior column of spinal cord
+腦下垂體後葉|posterior pituitary
+腦下垂體前葉|anterior pituitary
+硬膜外腔|epidural space
+硬膜外|
+硬膜下|
+硬膜上|
+硬膜下腔|subdural space
+硬膜上腔|epidural space
+硬膜下出血|subdural hemorrhage
+硬膜上出血|epidural hemorrhage
+硬腦膜外出血|epidural hemorrhage
+肱骨大結節|greater tubercle of humerus
+肱骨小結節|lesser tubercle of humerus
+肱骨小頭|capitulum of humerus
+股骨內上髁|medial epicondyle of femur
+脛骨內髁|medial condyle of tibia
+脛骨外髁|lateral condyle of tibia
+恥骨下枝|inferior pubic ramus
+恥骨上枝|superior pubic ramus
+恥骨下角|subpubic angle
+恥骨上|
+恥骨聯合上|
+肩胛骨上角|superior angle of scapula
+肩胛骨下角|inferior angle of scapula
+肱二頭肌長頭|long head of biceps brachii
+肱二頭肌短頭|short head of biceps brachii
+小腦深部核|deep cerebellar nuclei
+蒼白球外節|external globus pallidus
+蒼白球內節|internal globus pallidus
+內囊後肢|posterior limb of internal capsule
+內囊前肢|anterior limb of internal capsule
+陰道後穹窿|posterior fornix of vagina
+尿道內口|internal urethral orifice
+尿道外口|external urethral orifice
+二腹肌後腹|posterior belly of digastric
+二腹肌前腹|anterior belly of digastric
+臂神經叢下幹|lower trunk of brachial plexus
+臂神經叢上幹|upper trunk of brachial plexus
+視丘前核|anterior nucleus of thalamus
+真菌絲|true hyphae
+胸腹膜|pleuroperitoneal membrane
+橫膈中隔|septum transversum
+腹膜後|
+腹膜內|
+腹膜外|
+腹膜下|
+變性血紅素|
+未受精卵|unfertilized egg
+圓錐動脈幹中膈|conotruncal septum
+生骨節|sclerotome
+生肌節|myotome
+腳的舟狀骨|navicular
+手的舟狀骨|scaphoid
+腳**的舟狀骨|
+縱膈|mediastinum
+縱隔|mediastinum|renal-endo-repro=
+卵蓋|operculum
+橫橋|cross bridge
+免疫複合物|immune complex
+腺泡|acinus
+培養基|culture medium
+軟顎|soft palate
+硬顎|hard palate
+閾值|threshold
+輕鏈|light chain
+重鏈|heavy chain
+感染型|infective form
+盲孔|foramen cecum
+恥骨直腸肌|puborectalis
+乳糜池|cisterna chyli
+內彈性膜|internal elastic membrane
+黏附分子|adhesion molecule
+高度變異區|hypervariable region
+化生|metaplasia
+腎竇|renal sinus
+腎旁脂肪|pararenal fat
+門齒孔|incisive foramen
+味蕾|taste bud
+中膜|tunica media
+鞘膜|tunica vaginalis
+陰部內動脈|internal pudendal artery
+血睪障壁|blood–testis barrier
+臟顱|viscerocranium
+神經顱|neurocranium
+隔緣肉柱|moderator band
+肩鎖關節|acromioclavicular joint
+盂肱關節|glenohumeral joint
+雙核阿米巴|Dientamoeba fragilis
+短小包膜絛蟲|Hymenolepis nana
+縮小包膜絛蟲|Hymenolepis diminuta
+查加斯氏病|Chagas disease
+遊走性紅斑|erythema migrans
+天疱瘡|pemphigus
+新生兒溶血|hemolytic disease of the newborn
+血尿|hematuria
+齒狀韌帶|denticulate ligament
+腹胰芽|ventral pancreatic bud
+背胰芽|dorsal pancreatic bud
+門腔靜脈吻合|portosystemic anastomosis
+濾泡鞘|theca folliculi
+髓放線|medullary ray
+腸泌素|incretin
+腺泡中心細胞|centroacinar cell
+主靜脈|cardinal vein
+尋常天疱瘡|pemphigus vulgaris
+尋常型天疱瘡|pemphigus vulgaris
+類天疱瘡|bullous pemphigoid
+咀嚼肌|muscles of mastication
+隔壁|
+孢子囊|sporangium|parasitology=sporocyst
+後腎絲球|
+漿膜心包|serous pericardium
+纖維心包|fibrous pericardium
+會陰神經|perineal nerve
+陰道動脈|vaginal artery
+腸繫膜靜脈|mesenteric vein
+血胸腺障壁|blood–thymus barrier
+肌纖維母細胞|myofibroblast
+杓會厭襞|aryepiglottic fold
+胸主動脈|thoracic aorta
+肋突|costal process
+敗血梭菌|Clostridium septicum
+產氣莢膜|
+正呼腸病毒|orthoreovirus
+黏液水腫|myxedema
+磺醯尿素|sulfonylurea
+偽複層纖毛|
+絨毛狀絨毛膜|villous chorion
+前置胎盤|placenta previa
+合體滋養層|syncytiotrophoblast
+雙角子宮|bicornuate uterus
+硝化甘油|nitroglycerin
+運動終板|motor end plate
+寡突膠細胞|oligodendrocyte
+脛腓骨|tibia and fibula
+人肉孢子蟲|Sarcocystis hominis
+肉孢子蟲|Sarcocystis
+肉囊孢子蟲|Sarcocystis
+麥氏唇鞭毛蟲|Chilomastix mesnili
+腦膜腦炎|meningoencephalitis
+單核吞噬細胞|mononuclear phagocyte
+包生絛蟲|Echinococcus
+毛線蟲|Capillaria
+住血線蟲|Angiostrongylus
+葡萄糖醛酸|glucuronic acid
+葡萄糖胺|glucosamine
+乙醯葡萄糖胺|N-acetylglucosamine
+膽固醇酯|cholesteryl ester
+高膽固醇血症|hypercholesterolemia
+家族性高膽固醇血症|familial hypercholesterolemia
+黏液腺泡|mucous acinus
+漿液腺泡|serous acinus
+漿液性腺泡|serous acinus
+孢子絲菌|Sporothrix
+腦膜炎球菌|Neisseria meningitidis
+蜱蟲|tick
+放線菌綱|
+腎盂腎炎|pyelonephritis
+輸卵管壺腹|ampulla of uterine tube
+腎盂輸尿管交界|ureteropelvic junction
+纖毛蟲|ciliate
+陰莖腳|crus of penis
+陰蒂腳|crus of clitoris
+陰蒂海綿體|corpus cavernosum of clitoris
+坐骨海綿體肌|ischiocavernosus
+坐骨肛門窩|ischioanal fossa
+小腦天幕|tentorium cerebelli
+皮質延腦徑|corticobulbar tract
+後腎憩室|metanephric diverticulum
+後腎管|metanephric duct|genbio=metanephridium
+莖突舌肌|styloglossus
+輸精管壺腹|ampulla of ductus deferens
+膀胱三角|trigone of bladder
+精索筋膜|spermatic fascia
+食道球|esophageal bulb
+乳酸桿菌|Lactobacillus
+直腸脫垂|rectal prolapse
+乳突囟|mastoid fontanelle
+乳突氣室|mastoid air cells
+中腦導水管|cerebral aqueduct
+大腦導水管|cerebral aqueduct
+糖尿病腎病|diabetic nephropathy
+腎動脈狹窄|renal artery stenosis
+腹直肌鞘|rectus sheath
+血小板減少|thrombocytopenia
+淋巴結腫大|lymphadenopathy
+腫瘤微環境|tumor microenvironment
+腫瘤抗原|tumor antigen
+甲狀腺濾泡|thyroid follicle
+三叉神經痛|trigeminal neuralgia
+舌咽神經痛|glossopharyngeal neuralgia
+血漿蛋白|plasma protein
+貝氏囊孢子蟲|Cystoisospora belli
+囊孢子蟲|Cystoisospora
+帶絛蟲|Taenia
+牛肉絛蟲|Taenia saginata
+豬肉絛蟲|Taenia solium
+恥骨弓|pubic arch
+髂骨翼|ala of ilium
+尺骨粗隆|ulnar tuberosity
+沒有套膜|non-enveloped
+竇陰道球|sinovaginal bulb
+腸繫膜下|
+腸繫膜上|
