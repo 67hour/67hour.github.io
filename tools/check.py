@@ -29,4 +29,9 @@ for d in R.iterdir():
 import re
 for f in R.rglob("*"):
     if f.suffix in (".json", ".txt") and (m := re.search(r"學藝|組長|考古小隊|勘誤組員|逐字稿 ?\d{5}|[bB]1\d{8}\b", f.read_text())): bad.append(f"混進不該公開的內容 {f.name}：{m[0]}")
+import shutil, subprocess
+if shutil.which("node"):
+    for f in [*(R.parent/"assets").glob("*.js"), R.parent/"sw.js"]:
+        r = subprocess.run(["node", "--check", str(f)], capture_output=True, text=True)
+        if r.returncode: bad.append(f"程式語法錯誤 {f.name}：{r.stderr.splitlines()[-4:]}")
 print("\n".join(bad) or f"通過，共 {n} 題"); sys.exit(bool(bad))

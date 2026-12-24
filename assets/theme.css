@@ -359,8 +359,9 @@ html[data-mode=sprint][data-theme]{& .toc{list-style:none;margin:0 0 28px;paddin
 /* 題目語言：三種版本都在畫面裡，只顯示選的那一種 */
 .ve,.vm,html[data-ql=en] .vb,html[data-ql=mix] .vb{display:none}html[data-ql=en] .ve,html[data-ql=mix] .vm{display:inline}
 .vno{display:block;font-size:14px;font-weight:400;color:var(--mut);margin-top:6px}
-html[data-mode][data-theme]{& .qlseg{display:inline-flex;margin-left:auto;border:1px solid var(--line);border-radius:var(--r-chip);overflow:hidden}& main .qlseg button,& main .qlseg button[aria-pressed]{min-height:36px;min-width:44px;padding:4px 8px;border:0;border-radius:0;background:none;font-size:14px;font-weight:600;color:var(--mut)}& main .qlseg button[aria-pressed=true]{background:var(--fill);color:var(--ink)}& .meta{align-items:center}}
+html[data-mode][data-theme]{& .meta .qlseg,& .qlseg{padding:0;background:none}& .qlseg{display:inline-flex;margin-left:auto;border:1px solid var(--line);border-radius:var(--r-chip);overflow:hidden}& main .qlseg button,& main .qlseg button[aria-pressed]{min-height:36px;min-width:44px;padding:4px 8px;border:0;border-radius:0;background:none;font-size:14px;font-weight:600;color:var(--mut)}& main .qlseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}& .meta{align-items:center}}
 @media(pointer:coarse){html[data-mode][data-theme] main .qlseg button{min-height:44px}}
+@media(max-width:640px){html[data-mode][data-theme]{& .qlseg{flex:1 0 100%;margin-left:0;order:9}& main .qlseg button,& main .qlseg button[aria-pressed]{flex:1}}}
 
 /* ---------- 10. 第六階段修整 ---------- */
 html[data-mode][data-theme]{

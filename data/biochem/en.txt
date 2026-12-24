@@ -1,0 +1,10 @@
+amin/d-bio-amin-1	Which coenzyme is required by both AST and ALT?	B12	B1	B6	biotin
+amin/d-bio-amin-2	The methyl trap is caused by a deficiency of which vitamin?	Folate	B12	Vitamin C	B6
+deri/d-bio-deri-1	Why does blue-light phototherapy help neonatal jaundice?	It converts bilirubin into water-soluble isomers	It activates the conjugating enzyme	It kills bacteria	It increases hemoglobin
+deri/d-bio-deri-2	In a patient with bile duct obstruction, what are the colors of the stool and the urine?	Dark stool, pale urine	Both pale	Both dark	Clay-colored stool, tea-colored urine
+fato/d-bio-fato-1	Why can the liver make ketone bodies but not use them?	It has no HMG-CoA	It lacks thiophorase (SCOT)	It has no mitochondria	Ketone bodies cannot cross the membrane
+fato/d-bio-fato-2	A urine ketone strip is only weakly positive, yet the patient has severe acidosis. Why?	The strip measures glucose	The strip does not detect β-hydroxybutyrate	The urine is too acidic	The patient has no ketone bodies
+lips/d-bio-lips-1	A patient has milky serum after meals and recurrent pancreatitis. What is deficient?	LCAT	apoE	LPL or apoC-II	LDL receptor
+lips/d-bio-lips-2	Why do selective COX-2 inhibitors increase the risk of thrombosis?	They increase vitamin K	They increase the platelet count	They lower heparin	They block PGI₂ but not platelet TXA₂
+orga/d-bio-orga-1	Why does a person who drinks heavily without eating become hypoglycemic?	Excess NADH diverts pyruvate and OAA to lactate and malate	Insulin increases	Glycogen increases	Alcohol is converted into glucose
+orga/d-bio-orga-2	Which β-cell channel is blocked by sulfonylureas?	Chloride channel	Sodium channel	Calcium channel	ATP-sensitive potassium channel

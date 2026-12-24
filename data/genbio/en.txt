@@ -1,0 +1,16 @@
+ener/d-gen-ener-1	Mitochondria are soaked at pH 4 and then moved to pH 8. They make ATP without any fuel. What does this prove?	Oxygen is required	The enzyme is denatured	ATP comes from glycolysis	A proton gradient alone can drive ATP synthase
+ener/d-gen-ener-2	Gram for gram, why does fat give more than twice the energy of sugar?	Its carbons are more reduced, so more electrons can be extracted	It contains nitrogen	It dissolves more easily	Its molecules are smaller
+excr/d-gen-excr-1	Why do people with diabetes pass a lot of urine?	They drink too much water	They lack ADH	Glucose exceeds the reabsorption limit, stays in the tubule and holds water	They have fewer glomeruli
+excr/d-gen-excr-2	Desert rodents have very long loops of Henle. What is the advantage?	They reabsorb glucose	The medulla can become more concentrated, and so can the urine	They secrete ADH	Filtration is faster
+gene/d-gen-gene-1	The lac repressor is mutated and can no longer bind the operator. What happens?	Transcription occurs even without lactose	The operon is on only when glucose is present	It is permanently off	No effect
+gene/d-gen-gene-2	The mother has a mitochondrial disease and the father is healthy. What about the children?	Both sons and daughters may be affected, with varying severity	Only daughters are affected	Exactly half will be affected	None will be affected
+homeo/d-gen-homeo-1	Why can suddenly stopping long-term steroids cause shock?	Blood glucose is too high	Infection	The hypothalamus and pituitary have been suppressed for so long that the adrenal cortex has atrophied	Allergy
+homeo/d-gen-homeo-2	What makes uterine contractions grow stronger and stronger during labor?	A reflex arc	Feedforward	Positive feedback, which stops only after the baby is born	Negative feedback
+immu/d-gen-immu-1	Why does antivenom stop protecting a snakebite victim after a few weeks?	The serum is fake	The antibodies came from another host; once used up they are gone, and no memory cells were made	The body rejects the venom	The venom has changed
+immu/d-gen-immu-2	What does the hormone detected by a pregnancy test do in early pregnancy?	It matures the follicle	It makes the breasts produce milk	It tells the corpus luteum to keep making progesterone	It makes the uterus contract
+neur/d-gen-neur-1	What happens to the resting potential if extracellular potassium is raised?	It becomes more negative	It becomes zero	It becomes less negative	No change
+neur/d-gen-neur-2	How does the brain know that a stimulus is stronger?	Action potentials are taller	Firing frequency rises and more neurons fire together	Conduction is faster	Action potentials last longer
+sign/d-gen-sign-1	Ras is mutated and can no longer hydrolyze GTP. What happens to the cell?	It stops growing	It undergoes apoptosis	It keeps receiving a growth signal	It differentiates
+sign/d-gen-sign-2	Why do steroid hormones act more slowly but for longer?	Their receptors are on the membrane	They enter the cell and change gene transcription	They use cAMP	They are broken down quickly
+tiss/d-gen-tiss-1	Why does injured cartilage heal poorly?	It has no cells	It has no blood vessels, so nutrients arrive only by diffusion	It moves too often	It has too little collagen
+tiss/d-gen-tiss-2	Which epithelium is best suited to gas exchange?	Transitional	Simple columnar	Simple squamous	Stratified squamous

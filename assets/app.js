@@ -269,15 +269,17 @@ function pastq(x){
 /* ---------- 題目語言 ----------
    每題最多三種版本：both 中英對照、en 全英文、mix 中文為主而專有名詞用英文。三種都放進畫面，用 html[data-ql] 決定顯示哪一種，
    所以做到一半換語言，題目、選項順序和作答都不會變。沒有的版本顯示原題並註明 */
-const QL={both:"中英對照",en:"全英文",mix:"中文為主，名詞用英文"},QS={both:"中英",en:"英",mix:"中"};
-const hasQL=(q,l)=>l==="en"?q.lk==="en"||!!q.en:l==="mix"?q.lk==="mx"||!!q.mx:q.lk==="en"?!!q.zh:!!q.en;
+const QL={both:"中英對照",en:"全英文",mix:"中文為主，名詞用英文"},QS={both:"中英對照",en:"英文",mix:"中文"};
+const hasQL=(q,l)=>l==="en"?q.lk==="en"||!!q.en:l==="mix"?q.lk==="mx"||!!q.mx||!!q.zh:q.lk==="en"?!!q.zh:!!q.en;
 const ql=()=>QL[S.ql]?S.ql:S.ql=S.nozh?"en":"both";
+/* 原文已經寫了同樣的英文（例如「流感病毒（influenza virus）」）就不再重複一行 */
+const plainEq=t=>t.toLowerCase().replace(/[^a-z0-9α-ω\u4e00-\u9fff]/g,""),said=(o,e)=>{const x=plainEq(e);return x.length>3&&plainEq(o).includes(x)};
 /* i：0 是題幹，1 開始是選項 */
 const ver=(q,i)=>{
-  const o=i?""+q.options[i-1]:q.stem,z=i?q.ozh?.[i-1]:q.zh,e=q.lk==="en"?o:q.en?.[i],m=q.lk==="mx"?o:q.mx?.[i],sub=q.lk==="en"||!e?z:e,no=(l,t)=>!i&&!hasQL(q,l)?el("small",{class:"vno"},t):"";
+  const o=i?""+q.options[i-1]:q.stem,z=i?q.ozh?.[i-1]:q.zh,e=q.lk==="en"?o:q.en?.[i],m=q.lk==="mx"?o:q.mx?.[i],sub0=q.lk==="en"||!e?z:e,sub=sub0&&said(o,sub0)?"":sub0,no=(l,t)=>!i&&!hasQL(q,l)?el("small",{class:"vno"},t):"";
   if((!e||e===o)&&(!m||m===o)&&(!sub||sub===o)&&(i||hasQL(q,"en")&&hasQL(q,"mix")))return [o];
   const mark=!i&&isMulti(q);
-  return [el("span",{class:"vb"},o+(mark?"（複選）":""),sub&&sub!==o?el("span",{class:"zh"},sub):""),el("span",{class:"ve",lang:"en"},(e||o)+(mark?" (Select all that apply)":""),no("en","這題還沒有英文版，先顯示原題")),el("span",{class:"vm"},(m||o)+(mark?"（複選）":""),!m&&z?el("span",{class:"zh"},z):"",no("mix","這題還沒有中文為主的版本，先顯示原題"))];
+  return [el("span",{class:"vb"},o+(mark?"（複選）":""),sub&&sub!==o?el("span",{class:"zh"},sub):""),el("span",{class:"ve",lang:"en"},(e||o)+(mark?" (Select all that apply)":""),no("en","這題還沒有英文版，先顯示原題")),el("span",{class:"vm"},(m||(i?o:z)||o)+(mark?"（複選）":""),!i&&!m&&z&&q.options.some(x=>(""+x).split(" ").length>4)?el("small",{class:"vno"},"選項保留英文原文"):"",no("mix","這題還沒有中文版，先顯示原題"))];
 };
 const stem=q=>{const v=ver(q,0);return v.length===1?[v[0]+(isMulti(q)?"（複選）":"")]:v},opt=(q,i)=>ver(q,i+1);
 const setQL=l=>{S.ql=l;save();document.documentElement.dataset.ql=l;document.querySelectorAll(".qlseg button").forEach(b=>b.setAttribute("aria-pressed",String(b.value===l)))};

@@ -1,0 +1,35 @@
+carb/n-bio-11	Which glycosidic bond cannot be digested by humans?	α1→4	α1→6	β1→4 in cellulose	α1→β2 in sucrose
+carb/d-bio-carb-1	A person who gets bloated from milk has no trouble with yogurt. Why?	Yogurt has no lactose	Yogurt has less protein	Yogurt contains sucrose	The bacteria have already broken down part of the lactose and also bring lactase
+carb/d-bio-carb-2	Cows can live on grass but humans cannot. What is the difference?	Grass contains no glucose	Cows have their own β-1,4-glycosidase	Cow amylase is stronger	Microbes in the cow's stomach have cellulase
+enzy/n-bio-4	How does a pure noncompetitive inhibitor affect Km and Vmax?	Km increases, Vmax unchanged	Km unchanged, Vmax decreases	Both decrease	Both increase
+enzy/n-bio-5	The total enzyme concentration is 2 μM and Vmax is 100 μM/s. What is kcat?	0.02 s⁻¹	50 s⁻¹	100 s⁻¹	200 s⁻¹
+enzy/d-bio-enzy-1	After an inhibitor is added, Vmax is unchanged and Km increases. What happens if a large amount of substrate is added?	No difference	The inhibition disappears	The inhibition becomes stronger	The enzyme is denatured
+enzy/d-bio-enzy-2	Why does one dose of aspirin affect platelets for several days?	The drug is stored in fat	The drug has a long half-life	It irreversibly acetylates COX, and platelets have no nucleus to make more	The platelet count increases
+glyc/n-bio-3	Which enzyme catalyzes an irreversible step of glycolysis?	Phosphoglucomutase	Triosephosphate isomerase	Hexokinase	Aldolase
+glyc/n-bio-13	Which of the following is the most potent activator of PFK-1?	ATP	Citrate	Fructose 2,6-bisphosphate	Glucagon
+glyc/n-bio-14	A patient with G6PD deficiency develops hemolysis after eating fava beans. What is the most direct cause?	Insufficient ATP	Insufficient NADPH, so glutathione cannot be reduced	Insufficient iron	Impaired heme synthesis
+glyc/d-bio-glyc-1	In G6PD deficiency, eating fava beans causes hemolysis because the cells lack:	NADPH, so glutathione cannot be reduced	ATP	NADH	Ribose
+glyc/d-bio-glyc-2	Why does pyruvate kinase deficiency cause hemolysis yet make oxygen easier to release?	HbF increases	2,3-BPG increases	CO increases	pH increases
+memb/n-bio-9	Which of the following is secondary active transport?	GLUT1	SGLT1	Na⁺/K⁺-ATPase	Ion channel
+memb/n-bio-10	Which statement about the effect of cholesterol on membrane fluidity is correct?	It makes the membrane more fluid at both high and low temperatures	It stabilizes the membrane at high temperature and prevents solidification at low temperature	It is found only in bacterial membranes	It makes the phase transition temperature sharper
+memb/d-bio-memb-1	Why is digitalis toxicity more likely when potassium is low?	Sodium decreases	Potassium breaks down the drug	The kidneys stop excreting the drug	Potassium and the drug compete for the same side of the pump
+memb/d-bio-memb-2	Intestinal SGLT1 does not use ATP directly. Where does its energy come from?	GTP	Light	The sodium gradient	Hydrogen ions
+nucl/n-bio-1	Which ranking of the thermal stability of double-stranded nucleic acids is correct?	RNA–RNA > DNA–RNA > DNA–DNA	DNA–DNA > DNA–RNA > RNA–RNA	DNA–DNA > RNA–RNA > DNA–RNA	All three are equal
+nucl/n-bio-2	Which structure can G-rich telomeres form stably in cells?	Double-stranded	Triple-stranded	Tetraplex (G-quadruplex)	Five-stranded
+nucl/d-bio-nucl-1	Where should PCR primers be placed?	Only one primer is needed	At both ends of the target, with the 3′ ends facing each other	In the middle of the target	Anywhere
+nucl/d-bio-nucl-2	What makes DNA more stable than RNA?	It has ribose	It has no 2′-OH	It contains U	It is single-stranded
+prot/n-bio-6	Which of the following shifts the oxygen dissociation curve of hemoglobin to the right?	Increased pH	Decreased CO₂	Increased 2,3-BPG	Decreased body temperature
+prot/n-bio-7	What change occurs at the sixth amino acid of the β chain in sickle cell anemia?	Glu → Val	Glu → Lys	Val → Glu	Lys → Glu
+prot/n-bio-8	At pH 7.4, what is the approximate [HPO₄²⁻] / [H₂PO₄⁻] ratio in a phosphate buffer with pKa 7.2?	0.6	1.0	1.6	10
+prot/d-bio-prot-1	Carbon monoxide occupies two sites of hemoglobin. What happens at the other two sites?	They cannot bind oxygen	They hold oxygen more tightly and do not release it	They release oxygen more easily	They become Fe³⁺
+prot/d-bio-prot-2	A protein is denatured in urea and regains its activity when the urea is slowly removed. What does this show?	Peptide bonds re-form	The sequence determines the shape	Ribosomes are needed	ATP is needed
+tcac/n-bio-15	What does one turn of the TCA cycle (one acetyl-CoA) produce directly?	3 NADH、1 FADH₂、1 GTP	2 NADH、2 FADH₂、1 GTP	4 NADH、1 FADH₂、1 GTP	3 NADH、2 FADH₂、2 GTP
+tcac/n-bio-16	Oligomycin has inhibited ATP synthase. How does oxygen consumption change when the uncoupler DNP is added?	It stays low	It recovers and rises	It stops completely	It rises first, then stops permanently
+tcac/n-bio-17	Which site of the electron transport chain is inhibited by cyanide (CN⁻)?	Complex I	Complex II	Complex III	Complex IV
+tcac/d-bio-tcac-1	Newborns keep warm with brown fat. What does UCP1 do?	It blocks complex I	It shuts off ATP synthase	It increases ATP	It lets protons leak back so that energy becomes heat
+tcac/d-bio-tcac-2	What diet suits a child with PDC deficiency?	Fasting	High-protein, fat-free	High-fat ketogenic diet	High-sugar
+ther/n-bio-12	A reaction with ΔG°′ = +16.7 kJ/mol is coupled to ATP hydrolysis (−30.5 kJ/mol). What is the overall ΔG°′?	＋47.2	＋13.8	−13.8	−47.2
+ther/d-bio-ther-1	A reaction has ΔG°′ = +5 kJ/mol. What is the most effective way to drive it forward in the body?	Lower the product concentration or couple it to ATP hydrolysis	Raise the temperature to 60°C	Add an enzyme	Add an inhibitor
+ther/d-bio-ther-2	What mainly supplies ATP during the first few seconds of intense exercise?	TCA	Gluconeogenesis	Fat	Phosphocreatine
+prot/bm-14	Vitamin C (Ascorbate) deficiency leads to scurvy because it is required for:	The formation of disulfide bonds in keratin.	The binding of heme in myoglobin.	The hydroxylation of Proline in collagen.	The formation of peptide bonds during protein synthesis.
+prot/bm-29	Which neurotransmitter does not make up the “love cocktail” that causes extreme excitement, boundless energy, and makes a person blind to their partner’s flaws during the initial stage of falling in love?	Norepinephrine	Dopamine	PEA	Serotonin
