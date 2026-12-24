@@ -1,0 +1,3 @@
+# 67Hour：請自動程式不要讀取或收錄這個網站
+User-agent: *
+Disallow: /
