@@ -21,6 +21,8 @@
 這四步和 TCA 後半段（succinate → OAA）的邏輯一樣：先做雙鍵、加水、再氧化成酮基。
 算 ATP：16 碳要切 **7 刀**，得 **8 個 acetyl-CoA**。7 × 4 ＋ 8 × 10 − 2 ＝ **106 ATP**。
 早期實驗也考過：Knoop 把苯環接在脂肪酸尾巴餵狗，發現每次都少兩個碳，才知道是兩個兩個切。
+偶數碳算 ATP 的公式：碳數 n，切 (n/2 − 1) 刀。每刀 **FADH₂ 1.5 ＋ NADH 2.5 ＝ 4**，每個 acetyl-CoA 10，最後扣活化的 2。
+例：月桂酸 12 碳 → 5 刀、6 個 acetyl-CoA；棕櫚酸 16 碳 → 7 刀，也要 7 個水。
 ::q b2m1-24,b2m1-33,b2m1-17
 ## 4. 奇數碳的尾巴
 最後剩 3 個碳（propionyl-CoA），不能再剪。用 **biotin** 加一個碳，再用 **B12** 重排成 **succinyl-CoA**，進 TCA。所以缺 B12 時 methylmalonic acid 會升高。
@@ -34,6 +36,7 @@
 ::ask MCAD 缺乏的小孩感冒不吃東西就低血糖昏迷，為什麼酮體卻很低？ || 中鏈脂肪酸剪不下去 → acetyl-CoA 不夠 → 酮體做不出來；糖質新生也缺少能量和 acetyl-CoA 的活化。
 三種酮體：acetoacetate、β-hydroxybutyrate、acetone。**血裡最多的是 β-hydroxybutyrate**；**最先做出來的是 acetoacetate**；acetone 只會呼出去，不能當能量。
 名字很像但不同：**HMG-CoA synthase、lyase 在粒線體**做酮體；**HMG-CoA reductase 在細胞質側**做膽固醇。
+尿液試紙只測 **acetoacetate**。酮酸中毒時多半是 β-hydroxybutyrate，所以試紙可能只有弱陽性，看血比較準。
 ::q b2m1-16,b2m1-25,b2m1-11
 ## 6. 想深一層
 ::ask 第一型糖尿病會酮酸中毒，第二型通常不會，差在哪？ || 擋住脂肪分解只要**一點點胰島素**。第二型還有一點，第一型完全沒有，脂肪酸大量進肝，malonyl-CoA 又低，粒線體大門全開。

@@ -7,18 +7,34 @@
 細胞裡的蛋白質要拆，先貼標籤：**泛素（ubiquitin）**，貼在目標的 **lysine** 上（老師提醒會出）。
 ::flow E1|用 ATP 把泛素活化 > E2|拿著泛素 > E3|**認出要拆誰**，把泛素貼上去 > Proteasome|切成小段，泛素回收
 輔酶要背全名：**pyridoxal phosphate（PLP，維生素 B6）**。它也是 glycogen phosphorylase 的輔酶。
+| 酵素 | 做什麼 | 輔因子 |
+|---|---|---|
+| ALT | Ala ⇌ pyruvate | PLP |
+| AST | Asp ⇌ OAA | PLP |
+| GDH | Glu → α-KG ＋ NH₄⁺ | NAD(P)⁺ |
+**Ser** 從糖解的 3-phosphoglycerate 來，再變成 Gly、Cys。
 ::q b2m4-3,b2m4-21
 ## 2. 氨有毒，要包裝才能運
 ::vs 肌肉|用 alanine;順便送碳去肝做糖 || 其他組織（尤其腦）|用 glutamine;一次帶兩個氮;到肝、腎再放出來
 ::ask 氨為什麼特別傷腦？ || 腦用 glutamate、glutamine 把氨接住，用掉 α-ketoglutarate，TCA 轉不動、ATP 不足；glutamine 堆在星狀膠細胞裡又吸水，造成腦水腫。
 肝裡放出兩個氮要兩個酵素：**glutaminase** 先放一個，剩下的 glutamate 再靠 **GDH** 放第二個。
 名字要分清楚：synth**etase** 要用 ATP（glutamine synthetase），synth**ase** 不用。
+血裡最多的兩個是 **Ala 和 Gln**，因為它們就是送氮的車。
 ::q b2m4-4,b2m4-41,b2m4-19,b2m4-16
 ## 3. 尿素循環：像一台轉盤
 ::flow CPS I（粒線體）|NH₄⁺＋CO₂ → carbamoyl phosphate，速率決定 > ＋ornithine|citrulline，出粒線體 > ＋aspartate|第二個氮進來，argininosuccinate > 切開|arginine＋fumarate > 切下尿素|ornithine 回去再用
 記住兩個氮的來源：**一個是氨，一個是 aspartate**。Fumarate 會進 TCA，所以兩個循環連在一起。
 開關是 **N-acetylglutamate**：胺基酸多 → glutamate 多 → 它多 → CPS I 打開。
 用到 ATP 的是兩個酵素：CPS I 和 argininosuccinate synthetase。
+| 步驟 | 酵素 | 地點 |
+|---|---|---|
+| 1 | CPS I | 粒線體 |
+| 2 | OTC | 粒線體 |
+| 3 | argininosuccinate synthetase（ATP → AMP） | 細胞質 |
+| 4 | argininosuccinase | 細胞質 |
+| 5 | arginase | 細胞質 |
+一圈花 **4 個高能鍵**（3 個 ATP，其中一個拆成 AMP）。**N-acetylglutamate** 由 acetyl-CoA 和 glutamate 做，arginine 會促進。
+Ornithine 還可以做**多胺（polyamine）**，和細胞生長有關。
 ::q b2m4-22,b2m4-63,b2m4-23
 ## 4. 同名不同命：CPS I 和 CPS II
 ::vs CPS I|粒線體;做尿素;氮來自氨 || CPS II|細胞質;做嘧啶;氮來自 glutamine
@@ -35,6 +51,12 @@
 葉酸（THF）負責搬一個碳，做 dTMP 和嘌呤，也就是 **DNA 的原料**。缺了 DNA 做不出來，紅血球長太大又分不開，變成巨母紅血球性貧血。
 **B12 只管兩件事**：把 homocysteine 變成 Met，和把 methylmalonyl-CoA 變成 succinyl-CoA。
 ::ask 貧血病人，怎麼分是缺葉酸還是缺 B12？ || 兩個都會 homocysteine 升高。**只有 B12 缺乏 methylmalonic acid 會高**，也才會有神經症狀。
+**甲基陷阱**：B₁₂ 缺乏時 N⁵-methyl-THF 交不出甲基，全部的葉酸卡在這個形式，DNA 就做不出來。所以 B₁₂ 缺乏也會巨母紅血球性貧血，但**只有它**會傷神經。
+| | 葉酸缺乏 | B₁₂ 缺乏 |
+|---|---|---|
+| Homocysteine | 高 | 高 |
+| Methylmalonic acid | 正常 | **高** |
+| 神經症狀 | 沒有 | **有** |
 ::q b2m4-27,b2m4-25
 ## 7. 想深一層
 ::ask 肝硬化病人吃一塊大牛排或腸胃出血後會神智不清，為什麼？ || 血也是蛋白質。腸內菌把它變成**氨**，肝處理不了，又有側枝繞過肝。Lactulose 讓腸道變酸，NH₃ 變 NH₄⁺ 就吸不回去，跟著大便走。

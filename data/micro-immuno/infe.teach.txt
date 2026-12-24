@@ -2,6 +2,9 @@
 ## 1. 警報系統
 ::flow PRR 認到 PAMP 或 DAMP|外來的，或自己受傷的 > 第一型干擾素|叫鄰居進入抗病毒狀態 > Inflammasome|caspase-1 切出 IL-1β、IL-18 > 焦亡 pyroptosis|細胞炸掉，大聲求救
 干擾素 α、β **不直接殺病毒**，是讓鄰居先關門。IFN-γ 名字像但不同家，由 T、NK 做，叫巨噬細胞變強。
+**M 細胞**把腸腔的抗原搬到下面的 Peyer 氏斑，*Salmonella*、*Shigella* 也利用這扇門。
+**抗菌胜肽**（defensin 等）帶正電，破壞帶負電的微生物膜，Paneth 細胞會放，還能調節免疫。
+**Caspase-1** 切開 IL-1β、IL-18 和 gasdermin D，後者在膜上打洞，就是焦亡。
 ::q mid-y-87,mid-113-79,mid-y-52
 ## 2. 用感染猜缺了什麼
 ::vs 反覆細菌感染|莢膜菌：抗體或 C3;Neisseria：C5–C9;catalase(+) 菌：吞噬細胞（CGD） || 奇怪的感染|病毒、真菌、肺囊蟲：T 細胞;分枝桿菌：IL-12／IFN-γ;皮膚黏膜念珠菌：Th17
@@ -14,6 +17,15 @@
 ## 4. 沒有抗體
 ::vs XLA|BTK 壞掉;B 細胞做不出來;沒有扁桃腺和淋巴結;各種抗體都沒有 || Hyper-IgM|CD40L 壞掉;B 細胞正常，但不能換型;只有 IgM;也會伺機感染
 **Selective IgA deficiency** 最常見，多數沒症狀，但輸血可能過敏，因為他沒看過 IgA。
+Hyper-IgM 的 CD4 **數目正常**，只是少了 CD40L 這隻手，叫不動 B 細胞。
+| 病 | 缺的東西 | 記法 |
+|---|---|---|
+| XLA | BTK | 六個月後反覆化膿菌感染，沒有扁桃腺 |
+| Hyper-IgM | CD40L | 只有 IgM，還會肺囊蟲 |
+| SCID | IL2RG、ADA、RAG | 出生幾個月就很重 |
+| CGD | NADPH 氧化酶 | catalase(+) 菌、肉芽腫 |
+| LAD-1 | CD18 | 沒有膿、臍帶晚掉 |
+| 高 IgE | STAT3 | 冷膿瘍、濕疹 |
 ::q m4b-15,mn18
 ## 5. 吞噬細胞壞掉
 ::vs CGD：吞得下、殺不死|NADPH oxidase 壞掉，做不出自由基;catalase(+) 菌：把僅有的 H₂O₂ 也分解掉;肉芽腫 || LAD-1：到不了現場|CD18 壞掉;血中白血球很高;傷口沒有膿、臍帶晚掉

@@ -5,6 +5,13 @@
 這條線斷在不同地方，就是不同的病。巴金森氏症缺 dopamine，但 dopamine 過不了血腦障壁，所以要吃上游的 **DOPA**。
 Tyrosine 還會走另一條：tyrosinase → 黑色素。**名字很像但不同酵素**：tyrosine hydroxylase 做荷爾蒙，tyrosinase 做黑色素。
 BH₄ 是三個羥化酶共用的輔因子：Phe、Tyr、Trp hydroxylase，還有做 NO 的酵素也要。
+| 步驟 | 需要 |
+|---|---|
+| Tyr → DOPA | BH₄（速率決定） |
+| DOPA → dopamine | **PLP** |
+| Dopamine → NE | 維生素 C、銅 |
+| NE → epinephrine | SAM |
+**甲狀腺素**也來自酪胺酸。癩皮病是缺 B₃（菸鹼酸），Trp 也能做一點。
 ::q b2m4-10,b2m4-46,b2m4-26
 ## 2. 其他原料和產品
 ::vs 神經與發炎|Trp → serotonin → melatonin;Glu → GABA;His → histamine || 其他|Arg → NO、creatine、尿素;Gly → heme、嘌呤、creatine;Trp → niacin（B3）
@@ -21,6 +28,14 @@ BH₄ 是三個羥化酶共用的輔因子：Phe、Tyr、Trp hydroxylase，還�
 PKU 堆出來的三個代謝物要記：phenylpyruvate、phenylacetate、phenyllactate。
 楓糖尿病缺的是**支鏈 α-keto acid 去氫酶**（氧化脫羧那一步），不是轉胺酶。
 Val、Ile、Met、Thr 走到 methylmalonyl-CoA 卡住，就是 **MMA**：缺 B12 的打 B12 有用，缺 mutase 的只能控制飲食。
+| 病 | 缺的酵素 |
+|---|---|
+| PKU | phenylalanine hydroxylase；少數是 **dihydrobiopterin reductase** |
+| 白化症 | **tyrosinase** |
+| 黑尿症 | homogentisate 1,2-dioxygenase |
+| 楓糖尿病 | 支鏈 α-keto acid 去氫酶（Val、Leu、Ile） |
+| 高胱胺酸尿症 | cystathionine β-synthase |
+**Val、Ile** 同時和楓糖尿病、MMA 有關；**Leu** 只走生酮，和 MMA 無關。
 ::q b2m4-11,b2m4-14,b2m4-30,b2m4-51
 ## 4. 做血基質（heme）
 ::flow Glycine＋succinyl-CoA|粒線體 > ALA|ALA synthase（PLP），速率決定 > 中間幾步|細胞質 > 裝上鐵|ferrochelatase，回粒線體
@@ -31,6 +46,12 @@ Heme 自己會回頭抑制 ALA synthase。所以急性紫質症發作時給 **he
 ::flow Heme|巨噬細胞拆老紅血球 > Biliverdin|綠色，同時放出 CO 和鐵 > Bilirubin|黃色、不溶於水，搭 albumin > 肝|接上糖醛酸，變水溶性 > 腸|urobilinogen，便便的顏色
 ::vs 未結合型升高|溶血：做太多;新生兒：肝酵素還沒成熟;不溶於水 → 可進腦 || 結合型升高|膽道阻塞：排不出去;水溶 → 茶色尿;大便變白
 ::ask 瘀青為什麼先紅紫、再綠、再黃？ || 就是 heme → biliverdin（綠）→ bilirubin（黃）在皮膚下面發生。
+| 看什麼 | 溶血 | 膽道阻塞 |
+|---|---|---|
+| 哪一型高 | 未結合 | 結合 |
+| 尿 | 正常或 urobilinogen 多 | **茶色** |
+| 大便 | 深 | **灰白** |
+照**藍光**：把膽紅素轉成水溶性的異構物，不用結合就能排出。
 ::q b2m4-70,b2m4-1,b2m4-87
 ## 6. 想深一層
 ::ask 為什麼鉛中毒會貧血，又肚子痛、手腕垂？ || 鉛擋 **ALA dehydratase 和 ferrochelatase**：血基質做不出來，所以小球性貧血、鹼性斑點；堆積的 ALA 對神經有毒，所以腹痛和垂腕。一條路卡住，要同時想「少了什麼」和「堆了什麼」。
