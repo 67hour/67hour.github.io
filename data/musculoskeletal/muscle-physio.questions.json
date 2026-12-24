@@ -11,9 +11,15 @@
    "sometimes has a prolonged plateau phase."
   ],
   "answer": 0,
-  "explain": "骨骼肌**一定要**有動作電位才會收縮。平滑肌不一定。",
+  "explain": "骨骼肌的鈣門只有電能打開：動作電位走進 T 小管 → DHPR 感應 → RyR1 放鈣。所以**沒有動作電位就不會收縮**。平滑肌則可以靠激素。",
   "tags": [],
-  "zh": "關於骨骼肌的動作電位？"
+  "zh": "關於骨骼肌的動作電位？",
+  "why": [
+   "",
+   "往內傳靠 **T 小管**，Z 線只是抓細肌絲的盤。",
+   "動作電位讓鈣**放出來**，收回去是之後 SERCA 的事。",
+   "有高原期的是**心肌**。"
+  ]
  },
  {
   "id": "ms-6-20",
@@ -27,9 +33,15 @@
    "addition of Ca2＋ to the head"
   ],
   "answer": 2,
-  "explain": "**ATP 水解成 ADP＋Pi**，頭被「上膛」。放掉 Pi 時才用力。",
+  "explain": "**ATP 水解成 ADP＋Pi**，能量存在 myosin 頭上，像把槍上膛，這時才有力氣去抓 actin。",
   "tags": [],
-  "zh": "什麼讓肌凝蛋白頭準備好形成橫橋？"
+  "zh": "什麼讓肌凝蛋白頭準備好形成橫橋？",
+  "why": [
+   "放掉 Pi 是**開槍**（用力）的時刻。",
+   "ATP 接上去是讓頭**放開** actin。",
+   "",
+   "鈣接的是 troponin，不接 myosin 頭。"
+  ]
  },
  {
   "id": "ms-7-1",
@@ -43,9 +55,15 @@
    "The tension of a skeletal muscle fiber is partly regulated by tropomyosin"
   ],
   "answer": 2,
-  "explain": "細胞內鈣上升 → 結合 **troponin C** → tropomyosin 讓開 → actin 和 myosin 接上。",
+  "explain": "鈣接 **troponin C** → troponin 變形 → 拉開 tropomyosin → actin 上的結合位露出來 → myosin 接上。",
   "tags": [],
-  "zh": "鈣在骨骼肌收縮的角色，何者正確？"
+  "zh": "鈣在骨骼肌收縮的角色，何者正確？",
+  "why": [
+   "那是心肌和平滑肌。骨骼肌用自己存的鈣。",
+   "存鈣的是**肌質網**，不是粒線體。",
+   "",
+   "tropomyosin 只是開或關的蓋子，張力由橫橋數目決定。"
+  ]
  },
  {
   "id": "ms-7-2",
@@ -60,9 +78,16 @@
    "has the same duration as that of cardiac muscle"
   ],
   "answer": 3,
-  "explain": "是收縮的**必要條件**。有高原期的是心肌。",
+  "explain": "骨骼肌**一定要有動作電位**才收縮。",
   "tags": [],
-  "zh": "骨骼肌的動作電位？"
+  "zh": "骨骼肌的動作電位？",
+  "why": [
+   "是心肌的。",
+   "靠 T 小管。",
+   "是讓鈣放出，不是立刻收回。",
+   "",
+   "骨骼肌約 2–5 毫秒，心肌約 200–300 毫秒。"
+  ]
  },
  {
   "id": "ms-7-3",
@@ -76,9 +101,15 @@
    "Calcium ATPase in the Sarcoplasmic reticulum are necessary for relaxation for the muscle"
   ],
   "answer": 1,
-  "explain": "鈣是從**肌質網**放出來，不是靠細胞外的鈣流進來。DHPR 像把手，直接拉開 RyR1。",
+  "explain": "骨骼肌的鈣從**肌質網**放出來。肌膜上的 DHPR 在這裡當電壓感應器，用機械方式拉開 RyR1，不需要細胞外的鈣流進來。",
   "tags": [],
-  "zh": "關於骨骼肌的興奮收縮偶聯，何者錯誤？"
+  "zh": "關於骨骼肌的興奮收縮偶聯，何者錯誤？",
+  "why": [
+   "對，終板電位夠大就引發動作電位。",
+   "",
+   "對。",
+   "對，SERCA 花 ATP 把鈣打回去才放鬆。"
+  ]
  },
  {
   "id": "ms-7-4",
@@ -92,9 +123,15 @@
    "Low concentration of extra-cellular sodium ions"
   ],
   "answer": 3,
-  "explain": "細胞外**鈉低**不算。常見的是 Pi 和 H⁺ 堆積、肝醣用完、細胞外鉀堆積。",
+  "explain": "疲勞的原因在肌肉裡面：Pi、H⁺ 堆積、肝醣用完、肌質網放鈣變少、細胞外**鉀**堆積。細胞外鈉的濃度很高，不會因運動變低。",
   "tags": [],
-  "zh": "何者不是肌肉疲勞的原因？"
+  "zh": "何者不是肌肉疲勞的原因？",
+  "why": [
+   "乳酸和 H⁺ 讓酸鹼值下降，是傳統教科書列的原因。",
+   "ATP 其實不會真的用完，但供應跟不上會影響收縮。",
+   "極高頻刺激時末梢可能來不及補 ACh，課本列為可能原因。",
+   ""
+  ]
  },
  {
   "id": "ms-8-1",
@@ -108,9 +145,15 @@
    "Breaks the cross-bridges as a cofactor in the hydrolysis of ATP"
   ],
   "answer": 2,
-  "explain": "結合 **troponin**，露出 actin 的結合位。",
+  "explain": "鈣結合 **troponin**，讓 actin 上的 myosin 結合位露出來，它是「開關」，不是能量來源。",
   "tags": [],
-  "zh": "鈣在肌肉收縮中做什麼？"
+  "zh": "鈣在肌肉收縮中做什麼？",
+  "why": [
+   "這是心肌、平滑肌。",
+   "靠鈉和鉀的通道傳動作電位。",
+   "",
+   "分開橫橋靠 ATP **接上去**，和鈣無關。"
+  ]
  },
  {
   "id": "ms-8-2",
@@ -124,9 +167,15 @@
    "ACh exhaustion"
   ],
   "answer": 1,
-  "explain": "**階梯現象（treppe）**是愈做愈有力的熱身效果。",
+  "explain": "**階梯現象（treppe）**是連續刺激時一次比一次有力，因為鈣慢慢累積、溫度上升，是熱身，不是疲勞。",
   "tags": [],
-  "zh": "何者不是肌肉疲勞的因素？"
+  "zh": "何者不是肌肉疲勞的因素？",
+  "why": [
+   "課本列為因素。",
+   "",
+   "課本列為因素。",
+   "課本列為可能因素。"
+  ]
  },
  {
   "id": "ms-8-3",
@@ -140,9 +189,15 @@
    "all skeletal muscles have the same duration"
   ],
   "answer": 2,
-  "explain": "**比目魚肌**，慢肌最多，站著不動靠它。眼外肌最快。",
+  "explain": "**比目魚肌**慢肌比例最高，整天站著撐住小腿，單次收縮可達約 100 毫秒。",
   "tags": [],
-  "zh": "哪條骨骼肌的單次收縮最久？"
+  "zh": "哪條骨骼肌的單次收縮最久？",
+  "why": [
+   "眼外肌最**快**，約 10 毫秒以內。",
+   "快慢混合，居中。",
+   "",
+   "不同纖維型的 myosin ATPase 速度不同。"
+  ]
  },
  {
   "id": "ms-8-4",
@@ -156,9 +211,15 @@
    "fast-oxidative-glycolytic"
   ],
   "answer": 3,
-  "explain": "**Fast-oxidative-glycolytic（IIa）**，中間型。站著用 I 型，跳用 IIb／IIx。",
+  "explain": "走路要持續又有一點速度，主要用**快氧化糖解型（IIa）**，中間型。站著用 I 型，跳和衝刺用 IIb（人類是 IIx）。",
   "tags": [],
-  "zh": "走路主要用哪種肌纖維？"
+  "zh": "走路主要用哪種肌纖維？",
+  "why": [
+   "維持**姿勢**用。",
+   "沒有這種分類。",
+   "短時間爆發用，很快累。",
+   ""
+  ]
  },
  {
   "id": "ms-8-5",
@@ -172,9 +233,15 @@
    "fast-oxidative-glycolytic"
   ],
   "answer": 0,
-  "explain": "**Slow-oxidative**。Size principle：小的先叫。",
+  "explain": "徵召依**大小原則**：小的運動神經元最容易興奮，管的是**慢氧化型**。所以輕鬆的活動先用耐久的纖維，不夠力才叫大的。",
   "tags": [],
-  "zh": "低張力的有氧運動，最先徵召哪種運動單位？"
+  "zh": "低張力的有氧運動，最先徵召哪種運動單位？",
+  "why": [
+   "",
+   "最**後**才叫，要很大力時。",
+   "沒有這種分類。",
+   "排第二。"
+  ]
  },
  {
   "id": "ms-8-6",
@@ -188,9 +255,15 @@
    "Most smooth muscles are multi-unit and alternatively called visceral smooth muscle"
   ],
   "answer": 2,
-  "explain": "**單一單位**平滑肌靠 gap junction 連在一起，一起收縮，例如腸子。",
+  "explain": "**單一單位**平滑肌（腸、子宮、小血管）靠 gap junction 電流互通，像心肌一樣一起收縮。",
   "tags": [],
-  "zh": "關於平滑肌收縮，何者正確？"
+  "zh": "關於平滑肌收縮，何者正確？",
+  "why": [
+   "只有少數細胞接到神經，其他靠 gap junction 傳。",
+   "形成合體的是 single-unit，不是 multi-unit。",
+   "",
+   "內臟平滑肌多是 **single-unit**。"
+  ]
  },
  {
   "id": "ms-8-7",
@@ -204,9 +277,15 @@
    "Stimulation of muscle spindles"
   ],
   "answer": 3,
-  "explain": "**肌梭**只在骨骼肌。平滑肌可以被自發電位、激素、自主神經、牽拉叫動。",
+  "explain": "**肌梭**是骨骼肌裡的長度感測器，平滑肌沒有。",
   "tags": [],
-  "zh": "何者不能讓平滑肌收縮？"
+  "zh": "何者不能讓平滑肌收縮？",
+  "why": [
+   "例如催產素、血管收縮素。",
+   "血管被撐開會反過來收縮（肌源性調節）。",
+   "組織缺氧、變酸時小血管放鬆或收縮，屬於局部調節。",
+   ""
+  ]
  },
  {
   "id": "ms-8-8",
@@ -220,9 +299,15 @@
    "Smooth muscle contraction is mediated by the phosphorylation of actin, which occurs as a result of a chain of biochemical events including the binding of calcium ion to calmodulin"
   ],
   "answer": 0,
-  "explain": "有**節律點電位**，自己就能到閾值。",
+  "explain": "平滑肌有**節律點電位**，會自己慢慢去極化到閾值，例如腸道。",
   "tags": [],
-  "zh": "關於平滑肌？"
+  "zh": "關於平滑肌？",
+  "why": [
+   "",
+   "有些激素經 IP₃ 就能收縮，不必動作電位。",
+   "主要來源是**細胞外**。",
+   "被磷酸化的是 **myosin 輕鏈**，不是 actin。"
+  ]
  },
  {
   "id": "ms-8-9",
@@ -236,9 +321,15 @@
    "Formation of cross-bridges through binding of myosin to actin filaments"
   ],
   "answer": 3,
-  "explain": "都要 **myosin 和 actin 形成橫橋**。鈣的來源和感應蛋白各不相同。",
+  "explain": "三種肌肉最後一步都一樣：**myosin 抓 actin**。前面怎麼打開開關才不同。",
   "tags": [],
-  "zh": "三種肌肉的共同步驟是？"
+  "zh": "三種肌肉的共同步驟是？",
+  "why": [
+   "心肌和平滑肌會自己放電。",
+   "平滑肌用 **calmodulin**，沒有 troponin。",
+   "只有平滑肌靠它當主要開關。",
+   ""
+  ]
  },
  {
   "id": "ms-9-1",
@@ -253,9 +344,16 @@
    "Type I fibers have lower glycogen content."
   ],
   "answer": 1,
-  "explain": "容易累的是 **IIb**。I 型粒線體和肌紅素多，耐久。",
+  "explain": "I 型粒線體、微血管、肌紅素都多，靠有氧，**最不容易累**。容易累的是 IIb。",
   "tags": [],
-  "zh": "比較 I 型和 IIb 型，何者不正確？"
+  "zh": "比較 I 型和 IIb 型，何者不正確？",
+  "why": [
+   "對。",
+   "",
+   "對。",
+   "對，I 型運動單位小。",
+   "對，IIb 靠肝醣糖解，存得多。"
+  ]
  },
  {
   "id": "ms-9-2",
@@ -269,9 +367,15 @@
    "Fast oxidative glycolytic"
   ],
   "answer": 0,
-  "explain": "**Slow oxidative**。",
+  "explain": "有氧運動要持久，用**慢氧化型（I 型）**。",
   "tags": [],
-  "zh": "有氧運動用哪種肌纖維？"
+  "zh": "有氧運動用哪種肌纖維？",
+  "why": [
+   "",
+   "沒有這種分類。",
+   "短時間爆發用。",
+   "中等強度時加入。"
+  ]
  },
  {
   "id": "ms-9-3",
@@ -285,9 +389,15 @@
    "the former generate less lactic acid than do the latter."
   ],
   "answer": 2,
-  "explain": "快肌較粗，能產生**較大的最大張力**，但很快就累。",
+  "explain": "快糖解型纖維**粗**，並排的橫橋多，所以最大張力大；代價是粒線體少，很快累。",
   "tags": [],
-  "zh": "快糖解纖維和慢氧化纖維差在哪？"
+  "zh": "快糖解纖維和慢氧化纖維差在哪？",
+  "why": [
+   "兩種一開始都用磷酸肌酸。",
+   "快肌比較**粗**。",
+   "",
+   "快肌靠糖解，乳酸**比較多**。"
+  ]
  },
  {
   "id": "ms-9-4",
@@ -301,9 +411,15 @@
    "are present in smooth muscle and provide the pathway for rapid spread of excitation from one muscle fibers to another."
   ],
   "answer": 3,
-  "explain": "**心肌和單一單位平滑肌**有，讓電很快傳開。骨骼肌沒有。",
+  "explain": "gap junction 讓離子直接從一個細胞流到下一個，**心肌和單一單位平滑肌**靠它同步。",
   "tags": [],
-  "zh": "關於 gap junction？"
+  "zh": "關於 gap junction？",
+  "why": [
+   "心肌間盤裡就有。",
+   "骨骼肌沒有，每條纖維各自由神經叫。",
+   "在心肌功能很重要。",
+   ""
+  ]
  },
  {
   "id": "ms-9-5",
@@ -317,9 +433,15 @@
    "Smooth muscle contraction is mediated by the phosphorylation of actin, which occurs as a result of a chain of biochemical events including the binding of calcium ion to calmodulin."
   ],
   "answer": 0,
-  "explain": "會產生**自發的節律點電位**。",
+  "explain": "平滑肌會產生**自發的節律點電位**。",
   "tags": [],
-  "zh": "關於平滑肌？"
+  "zh": "關於平滑肌？",
+  "why": [
+   "",
+   "不一定要動作電位。",
+   "主要靠細胞外的鈣。",
+   "磷酸化的是 myosin 輕鏈。"
+  ]
  },
  {
   "id": "ms-9-6",
@@ -334,9 +456,16 @@
    "Smooth muscle cells have no striations as the lack myosin filaments."
   ],
   "answer": 2,
-  "explain": "有些平滑肌**不需要動作電位**，激素經 IP₃ 放鈣就能收縮。",
+  "explain": "激素接 GPCR → IP₃ → 肌質網放鈣，**膜電位不用變**就能收縮，叫藥物機械偶聯。",
   "tags": [],
-  "zh": "關於平滑肌收縮，何者正確？"
+  "zh": "關於平滑肌收縮，何者正確？",
+  "why": [
+   "single-unit 只有部分細胞有神經。",
+   "multi-unit 是各自動。",
+   "",
+   "心肌用 troponin，平滑肌用 calmodulin。",
+   "有 myosin，只是**沒有排整齊**，所以沒有橫紋。"
+  ]
  },
  {
   "id": "ms-9-7",
@@ -351,9 +480,16 @@
    "tetanus"
   ],
   "answer": 3,
-  "explain": "**ACh 受體變多**，而且散到整條肌纖維上（去神經過敏）。",
+  "explain": "神經斷了，肌肉想「多聽到一點聲音」，就做**更多 ACh 受體**，還散到整條肌膜，叫去神經過敏。所以這種病人用 succinylcholine 會高血鉀。",
   "tags": [],
-  "zh": "切斷運動神經會造成？"
+  "zh": "切斷運動神經會造成？",
+  "why": [
+   "會**萎縮**，不是肥大。",
+   "屍僵是沒有 ATP。",
+   "是熱身現象。",
+   "",
+   "強直要靠高頻刺激。"
+  ]
  },
  {
   "id": "ms-9-8",
@@ -368,9 +504,16 @@
    "Miniature end-plate potential is due to spontaneous release of ACh from nerve in neuromuscular junctions"
   ],
   "answer": 3,
-  "explain": "一條肌纖維**只由一個**運動神經元管。反過來，一個神經元可以管很多條肌纖維。",
+  "explain": "成人每條肌纖維只有**一個**神經肌肉接頭、由一個運動神經元管。反過來一個神經元可以管很多條。",
   "tags": [],
-  "zh": "何者不是神經肌肉接頭的特徵？"
+  "zh": "何者不是神經肌肉接頭的特徵？",
+  "why": [
+   "對，集中在摺的頂端。",
+   "對，正常時每次神經電位都會引發肌肉動作電位（安全係數高）。",
+   "對，面積大，所以終板電位大。",
+   "",
+   "對，一包 ACh 自己漏出來。"
+  ]
  },
  {
   "id": "ms-9-9",
@@ -384,9 +527,15 @@
    "Increased intracellular calcium"
   ],
   "answer": 2,
-  "explain": "**徵召更多運動單位**，再來才是提高頻率。",
+  "explain": "要更大力，先**徵召更多運動單位**，再來提高放電頻率。",
   "tags": [],
-  "zh": "骨骼肌要增加力量，最先靠什麼？"
+  "zh": "骨骼肌要增加力量，最先靠什麼？",
+  "why": [
+   "神經纖維是線路，徵召的單位是「神經元＋它的肌纖維」。",
+   "肌纖維不能單獨叫，要整個單位一起。",
+   "",
+   "鈣增加是提高頻率的結果。"
+  ]
  },
  {
   "id": "ms-9-10",
@@ -400,9 +549,15 @@
    "Skeletal muscle"
   ],
   "answer": 3,
-  "explain": "**骨骼肌**的鈣都存在肌質網裡，不需要細胞外的鈣。",
+  "explain": "**骨骼肌**的鈣都從肌質網來，泡在無鈣溶液短時間仍能收縮。",
   "tags": [],
-  "zh": "哪種肌肉在沒有鈣的溶液裡還能收縮？"
+  "zh": "哪種肌肉在沒有鈣的溶液裡還能收縮？",
+  "why": [
+   "需要外面的鈣觸發 CICR。",
+   "主要靠細胞外的鈣。",
+   "主要靠細胞外的鈣。",
+   ""
+  ]
  },
  {
   "id": "ms-9-11",
@@ -417,9 +572,16 @@
    "Synaptic vesicle"
   ],
   "answer": 3,
-  "explain": "**平滑內質網**，在肌肉裡叫肌質網。",
+  "explain": "肌質網就是特化的**平滑內質網**，像網袖包住每條肌原纖維，末端膨大的終池存鈣。",
   "tags": [],
-  "zh": "骨骼肌儲存鈣的構造，由什麼延伸而來？"
+  "zh": "骨骼肌儲存鈣的構造，由什麼延伸而來？",
+  "why": [
+   "供應 ATP。",
+   "是收縮的蛋白。",
+   "往內凹的是 T 小管，負責傳電。",
+   "",
+   "在神經末梢，裝 ACh。"
+  ]
  },
  {
   "id": "ms-13-1",
@@ -432,9 +594,14 @@
    "tropomyosin"
   ],
   "answer": 2,
-  "explain": "**Tropomyosin**。",
+  "explain": "**Tropomyosin** 像一條繩子蓋在 actin 的溝上，擋住結合位；鈣來了，troponin 才把它拉開。",
   "tags": [],
-  "zh": "放鬆時，actin 上的結合位被什麼蓋住？"
+  "zh": "放鬆時，actin 上的結合位被什麼蓋住？",
+  "why": [
+   "存氧用的。",
+   "血漿蛋白。",
+   ""
+  ]
  },
  {
   "id": "ms-13-4",
@@ -448,8 +615,14 @@
    "選項遺失"
   ],
   "answer": 1,
-  "explain": "鈣靠 **SERCA** 花 ATP 打回肌質網，肌肉才放鬆。",
-  "tags": []
+  "explain": "放鬆要把鈣收回去：**SERCA** 花 ATP，把鈣主動運輸**進**肌質網。",
+  "tags": [],
+  "why": [
+   "這是收縮時。",
+   "",
+   "方向相反。",
+   "原卷這個選項沒有留下內容。"
+  ]
  },
  {
   "id": "ms-13-5",
@@ -464,9 +637,16 @@
    "Calcium ions bind to calcium-binding proteins"
   ],
   "answer": 1,
-  "explain": "**新的 ATP 接上** myosin 頭的時候。",
+  "explain": "**新的 ATP 接上 myosin 頭**，頭的形狀改變，才放開 actin。",
   "tags": [],
-  "zh": "收縮時橫橋什麼時候分開？"
+  "zh": "收縮時橫橋什麼時候分開？",
+  "why": [
+   "ADP 是用完力後放掉的。",
+   "",
+   "鈣接 troponin 是開始收縮。",
+   "鈣不接 actin。",
+   "同樣是開始收縮那一步。"
+  ]
  },
  {
   "id": "ms-13-6",
@@ -481,9 +661,16 @@
    "Disulfide bonds."
   ],
   "answer": 1,
-  "explain": "**高能磷酸鍵**，直接把 ADP 變回 ATP，只夠前幾秒。",
+  "explain": "磷酸肌酸的**高能磷酸鍵**，由肌酸激酶（CK）直接交給 ADP 變成 ATP。肌肉受傷時 CK 漏到血裡，所以驗 CK。",
   "tags": [],
-  "zh": "磷酸肌酸用哪個部分提供能量？"
+  "zh": "磷酸肌酸用哪個部分提供能量？",
+  "why": [
+   "ATPase 是用掉 ATP 的酵素。",
+   "",
+   "碳鍵要氧化才放能，慢。",
+   "能量很小。",
+   "只是維持蛋白形狀。"
+  ]
  },
  {
   "id": "ms-13-8",
@@ -495,12 +682,19 @@
    "Fast fibers contain loosely packed myofibrils.",
    "Fast fibers can contain glycogen.",
    "Fast fibers have many mitochondria.",
-   "None of the above is correct.Flexor digitorum longus"
+   "None of the above is correct."
   ],
   "answer": 2,
-  "explain": "**快肌含很多肝醣**，靠糖解快速拿能量。",
+  "explain": "快肌存很多**肝醣**，靠糖解快速拿 ATP。",
   "tags": [],
-  "zh": "下列何者正確？"
+  "zh": "下列何者正確？",
+  "why": [
+   "快肌直徑**大**。",
+   "快肌的肌原纖維排得很**密**。",
+   "",
+   "粒線體**少**。",
+   "C 是對的，所以不選。"
+  ]
  },
  {
   "id": "ms-13-11",
@@ -515,9 +709,16 @@
    "muscle and neuron around the bone"
   ],
   "answer": 1,
-  "explain": "**一個運動神經元**加上它支配的所有肌纖維。",
+  "explain": "**一個運動神經元＋它支配的所有肌纖維**，要動一起動，是力量的最小單位。",
   "tags": [],
-  "zh": "運動單位由什麼組成？"
+  "zh": "運動單位由什麼組成？",
+  "why": [
+   "整條肌肉有很多個運動單位。",
+   "",
+   "不是以身體部位分。",
+   "肌束是結構上的分組，不是功能單位。",
+   "沒有這種定義。"
+  ]
  },
  {
   "id": "ms-14-23",
@@ -532,9 +733,16 @@
    "All these answers are correct."
   ],
   "answer": 3,
-  "explain": "**細肌絲往 A 帶中央滑**。兩種肌絲本身都沒變短。",
+  "explain": "兩邊的細肌絲往 **A 帶中央**滑，把 Z 線拉近，肌節變短。",
   "tags": [],
-  "zh": "關於滑動理論，何者正確？"
+  "zh": "關於滑動理論，何者正確？",
+  "why": [
+   "Z 線靠近，不是互相滑過。",
+   "肌絲不會進到肌質網。",
+   "肌絲本身的長度不變。",
+   "",
+   "只有 D 對。"
+  ]
  },
  {
   "id": "ms-14-24",
@@ -549,9 +757,16 @@
    "The actin binding site is covered by tropomyosin except during EC coupling."
   ],
   "answer": 4,
-  "explain": "被 tropomyosin 蓋住的是 **actin 上給 myosin 的結合位**。",
+  "explain": "被 tropomyosin 蓋住的是 **actin 上給 myosin 的結合位**。myosin 頭上的 actin 結合位沒有被蓋住。",
   "tags": [],
-  "zh": "關於橫橋，何者錯誤？"
+  "zh": "關於橫橋，何者錯誤？",
+  "why": [
+   "對，I 帶只有細肌絲。",
+   "對。",
+   "對，放掉 Pi 才用力。",
+   "對，沒有 ATP 就停在僵直狀態。",
+   ""
+  ]
  },
  {
   "id": "ms-14-25",
@@ -566,9 +781,16 @@
    "Contraction will occur, but the muscle will be stuck in the contracted state."
   ],
   "answer": 1,
-  "explain": "**Tropomyosin 繼續蓋住**結合位，不能收縮。",
+  "explain": "鈣沒有上升，troponin 不會動，**tropomyosin 就一直蓋著**，橫橋接不上，完全不收縮。",
   "tags": [],
-  "zh": "用鈣通道阻斷劑處理肌細胞，還會去極化但細胞內鈣不上升，結果是？"
+  "zh": "用鈣通道阻斷劑處理肌細胞，還會去極化但細胞內鈣不上升，結果是？",
+  "why": [
+   "連一次都不會。",
+   "",
+   "單次收縮也要鈣。",
+   "沒有接上，就沒有不能放鬆的問題。",
+   "不會收縮。"
+  ]
  },
  {
   "id": "ms-14-26",
@@ -583,9 +805,16 @@
    "Both (C) and (D) are right."
   ],
   "answer": 1,
-  "explain": "抗體攻擊的是 **ACh 受體**，不是 ACh 本身。",
+  "explain": "重症肌無力的抗體攻擊 **ACh 受體**，讓受體變少；ACh 本身正常。",
   "tags": [],
-  "zh": "關於重症肌無力，何者錯誤？"
+  "zh": "關於重症肌無力，何者錯誤？",
+  "why": [
+   "對，常先影響眼睛和咀嚼。",
+   "",
+   "對，讓 ACh 留久一點。",
+   "對，終板電位變小，到不了閾值。",
+   "對，C、D 都是正確敘述。"
+  ]
  },
  {
   "id": "ms-14-27",
@@ -600,9 +829,16 @@
    "It is impossible to predict based on this information alone."
   ],
   "answer": 2,
-  "explain": "只有它那個運動單位的 **10–1,000 條**肌纖維收縮，而且全部一起。",
+  "explain": "一個運動神經元管**10 到上千條**肌纖維，全部一起收縮，但只是整條二頭肌的一小部分。",
   "tags": [],
-  "zh": "刺激支配二頭肌的一個運動神經元，會怎樣？"
+  "zh": "刺激支配二頭肌的一個運動神經元，會怎樣？",
+  "why": [
+   "敘述的單位不清楚，而且不是整條肌肉。",
+   "不只一條。",
+   "",
+   "橫橋是分子層級，數量遠大於此。",
+   "運動單位的概念就足以推出來。"
+  ]
  },
  {
   "id": "ms-14-29",
@@ -617,9 +853,16 @@
    "Both (A) and (C) are right."
   ],
   "answer": 3,
-  "explain": "拉到最長時粗細肌絲幾乎沒有重疊，**張力最小**。",
+  "explain": "拉到最長時粗細肌絲幾乎**沒有重疊**，張力**最小**。",
   "tags": [],
-  "zh": "關於長度與張力，何者錯誤？"
+  "zh": "關於長度與張力，何者錯誤？",
+  "why": [
+   "對。",
+   "對，靜止長度大約就是最適長度。",
+   "對，太短會互相擠到。",
+   "",
+   "對。"
+  ]
  },
  {
   "id": "ms-14-30",
@@ -631,12 +874,19 @@
    "Type 2A",
    "Type 2X",
    "Type 2B",
-   "Type 2 108 期末"
+   "Type 2"
   ],
   "answer": 0,
-  "explain": "**第 I 型**，耐久。",
+  "explain": "整天嚼不停，要**第 I 型**慢氧化纖維，最耐疲勞。",
   "tags": [],
-  "zh": "牛整天嚼草，咀嚼肌主要是哪一型？"
+  "zh": "牛整天嚼草，咀嚼肌主要是哪一型？",
+  "why": [
+   "",
+   "耐久中等。",
+   "力量大、易累。",
+   "爆發用，最快累。",
+   "第 II 型都是快肌。"
+  ]
  },
  {
   "id": "ms-15-2",
@@ -650,8 +900,14 @@
    "體內的氧化磷酸化過程逐漸停止與 ATP 含量不足"
   ],
   "answer": 3,
-  "explain": "死後沒有 **ATP**，myosin 頭放不開 actin，就僵了。",
-  "tags": []
+  "explain": "死後沒有氧，**ATP 用完**，myosin 頭放不開 actin；肌質網也收不回鈣。幾小時後僵硬，等蛋白分解才變軟。",
+  "tags": [],
+  "why": [
+   "鎂總量沒有明顯變化。",
+   "鈣代謝不是主因，是沒有 ATP 收回它。",
+   "剛好相反，鈣**送不回去**。",
+   ""
+  ]
  },
  {
   "id": "ms-15-3",
@@ -665,8 +921,14 @@
    "抑制位於 Neuromuscular junction 之 acetylcholinesterase 的活性"
   ],
   "answer": 2,
-  "explain": "要更大的力，就**徵召更多運動單位**。",
-  "tags": []
+  "explain": "投得更遠要更大的力，就**徵召更多運動單位**（也會提高頻率）。",
+  "tags": [],
+  "why": [
+   "降低頻率力量會變小。",
+   "不反應期是膜的特性，不能隨意改。",
+   "",
+   "抑制它是中毒（有機磷），不是正常調節。"
+  ]
  },
  {
   "id": "ms-15-5",
@@ -680,8 +942,14 @@
    "骨骼肌收縮減弱，心肌則不受影響"
   ],
   "answer": 1,
-  "explain": "平滑肌靠細胞外的鈣，所以變弱；骨骼肌用自己存的鈣，不受影響。",
-  "tags": []
+  "explain": "骨骼肌用自己存的鈣，**不受影響**；平滑肌主要靠細胞外的鈣流入，會變弱。",
+  "tags": [],
+  "why": [
+   "骨骼肌不受影響。",
+   "",
+   "平滑肌會變弱。",
+   "剛好相反，心肌會停。"
+  ]
  },
  {
   "id": "ms-15-6",
@@ -695,8 +963,14 @@
    "Thick and thin filaments 會收縮進而造成 Sarcomere 的縮短"
   ],
   "answer": 2,
-  "explain": "**細肌絲往 A 帶中央滑**。",
-  "tags": []
+  "explain": "**細肌絲往 A 帶中央滑**，肌節變短。",
+  "tags": [],
+  "why": [
+   "I 帶和 H 帶都會變短。",
+   "Z 線在兩端互相靠近，不在 T 小管間滑動。",
+   "",
+   "肌絲本身不縮短，是互相滑動。"
+  ]
  },
  {
   "id": "ms-15-14",
@@ -710,9 +984,15 @@
    "pores（孔洞）in the muscle membrane"
   ],
   "answer": 1,
-  "explain": "**T 小管**，細胞膜往內凹的管子。",
+  "explain": "**T 小管**是肌膜往內凹的管子，把電帶到肌細胞深處，讓所有肌原纖維同時收縮。",
   "tags": [],
-  "zh": "動作電位怎麼很快傳到肌細胞中央？"
+  "zh": "動作電位怎麼很快傳到肌細胞中央？",
+  "why": [
+   "存放鈣，不傳電。",
+   "",
+   "固定細肌絲。",
+   "膜上的孔洞傳不到深處。"
+  ]
  },
  {
   "id": "ms-15-15",
@@ -726,11 +1006,17 @@
    "the movement of tropomyosin, thereby exposing the actin-binding site on the myosin molecule"
   ],
   "answer": 2,
-  "explain": "**Tropomyosin 移開**，露出結合位。",
+  "explain": "鈣接 troponin → **tropomyosin 移開 → actin 上給 myosin 的位置露出來**。",
   "tags": [],
   "zh": "鈣接上 troponin 會直接造成什麼？",
   "rep": [
    "105 年與他系"
+  ],
+  "why": [
+   "ATP 接 myosin 和鈣無關。",
+   "放鈣是前一步，由 RyR 負責。",
+   "",
+   "把 actin 和 myosin 寫反了。"
   ]
  },
  {
@@ -745,11 +1031,17 @@
    "Stimulation of the smooth muscle cells by nitric oxide will increase contraction."
   ],
   "answer": 0,
-  "explain": "要先把 **myosin 輕鏈磷酸化**（MLCK）才會收縮。",
+  "explain": "平滑肌要先由 MLCK 把 **myosin 輕鏈磷酸化**，頭才能抓 actin。",
   "tags": [],
   "zh": "關於平滑肌，何者正確？",
   "rep": [
    "105 年與他系"
+  ],
+  "why": [
+   "",
+   "抑制 MLCK 會**變弱**。",
+   "MLCP 是去磷酸，抑制它會收縮**更久**。",
+   "NO → cGMP → 活化 MLCP → **放鬆**，硝化甘油就是這樣。"
   ]
  },
  {
@@ -764,9 +1056,15 @@
    "deterioration of muscle proteins prevents detachment of cross bridges"
   ],
   "answer": 0,
-  "explain": "沒有 **ATP** 讓橫橋分開。",
+  "explain": "橫橋要**分開**需要 ATP。死後沒有 ATP，就卡在接著的狀態。",
   "tags": [],
-  "zh": "為什麼會屍僵？"
+  "zh": "為什麼會屍僵？",
+  "why": [
+   "",
+   "形成橫橋那一步不需要新的 ATP。",
+   "死後 ATP 不會持續產生。",
+   "蛋白分解是後來**變軟**的原因。"
+  ]
  },
  {
   "id": "ms-15-18",
@@ -780,11 +1078,17 @@
    "a motor neuron and all the muscle fibers it innervates"
   ],
   "answer": 3,
-  "explain": "一個運動神經元和它支配的**所有**肌纖維。",
+  "explain": "**一個**運動神經元和它支配的**所有**肌纖維。",
   "tags": [],
   "zh": "什麼是運動單位？",
   "rep": [
    "105 年與他系"
+  ],
+  "why": [
+   "是肌束，結構單位。",
+   "是一條肌纖維的內容。",
+   "反了，一條肌纖維只有一個神經元。",
+   ""
   ]
  },
  {
@@ -799,9 +1103,15 @@
    "Acetylcholinesterase"
   ],
   "answer": 3,
-  "explain": "**乙醯膽鹼酯酶**，馬上把 ACh 拆掉。",
+  "explain": "摺縫深處有**乙醯膽鹼酯酶**，ACh 幾毫秒內就被拆掉，肌肉才不會一直縮。",
   "tags": [],
-  "zh": "運動終板的凹陷裡有什麼？"
+  "zh": "運動終板的凹陷裡有什麼？",
+  "why": [
+   "在支氣管、血管平滑肌。",
+   "nicotinic 受體集中在摺的**頂端**。",
+   "在心臟和腺體。",
+   ""
+  ]
  },
  {
   "id": "ms-15-20",
@@ -815,9 +1125,15 @@
    "Cl- channels open"
   ],
   "answer": 0,
-  "explain": "**鈉流進來**，產生終板電位。通道其實鈉、鉀都能過，但鈉進得多。",
+  "explain": "nicotinic 受體本身就是通道，打開後**鈉流入**（鉀也流出一點），產生終板電位。",
   "tags": [],
-  "zh": "ACh 接上 nicotinic 受體後？"
+  "zh": "ACh 接上 nicotinic 受體後？",
+  "why": [
+   "",
+   "它不經 G 蛋白，muscarinic 才是。",
+   "鉀也能通過，但鈉的驅動力大，淨結果是去極化。",
+   "氯通道是 GABA-A。"
+  ]
  },
  {
   "id": "ms-15-22",
@@ -831,8 +1147,14 @@
    "calcium；troponin"
   ],
   "answer": 3,
-  "explain": "**鈣接 troponin**。",
-  "tags": []
+  "explain": "**鈣接 troponin** 才會啟動後面的骨牌。",
+  "tags": [],
+  "why": [
+   "ATP 接 myosin。",
+   "ATP 不接 tropomyosin。",
+   "鈣不直接接 tropomyosin，中間隔著 troponin。",
+   ""
+  ]
  },
  {
   "id": "ms-15-25",
@@ -846,8 +1168,14 @@
    "抑制 Na+-K+幫浦的活性"
   ],
   "answer": 0,
-  "explain": "肉毒毒素剪斷 SNARE，**ACh 放不出來**。",
-  "tags": []
+  "explain": "肉毒毒素是蛋白酶，**剪斷 SNARE**，囊泡黏不上膜，ACh 放不出來 → 軟癱。",
+  "tags": [],
+  "why": [
+   "",
+   "競爭受體的是箭毒（curare）類。",
+   "抑制酯酶的是有機磷，症狀相反。",
+   "是毛地黃類。"
+  ]
  },
  {
   "id": "ms-15-26",
@@ -861,8 +1189,14 @@
    "腸胃無法蠕動"
   ],
   "answer": 2,
-  "explain": "**呼吸肌**不能動。",
-  "tags": []
+  "explain": "橫膈和肋間肌都是骨骼肌，**呼吸肌**癱瘓就不能換氣。",
+  "tags": [],
+  "why": [
+   "臉部症狀早，但不致命。",
+   "心臟自己會跳，不靠 ACh 啟動。",
+   "",
+   "會便祕，但不是死因。"
+  ]
  },
  {
   "id": "ms-15-27",
@@ -876,8 +1210,14 @@
    "以上皆是"
   ],
   "answer": 3,
-  "explain": "最適長度時**重疊剛好、橫橋最多**，張力最大。",
-  "tags": []
+  "explain": "三句都對：最適長度＝靜止長度＝**重疊最好、橫橋最多、張力最大**。",
+  "tags": [],
+  "why": [
+   "對，但不只這個。",
+   "對，但不只這個。",
+   "對，但不只這個。",
+   ""
+  ]
  },
  {
   "id": "ms-15-28",
@@ -891,10 +1231,16 @@
    "運動單位的大小"
   ],
   "answer": 1,
-  "explain": "看**活化的橫橋數目**。",
+  "explain": "題目問的是**單一**肌纖維，看有多少**橫橋**勾著，由鈣濃度和重疊程度決定。",
   "tags": [],
   "rep": [
    "105 年與他系"
+  ],
+  "why": [
+   "這是**整條**肌肉的調節方式。",
+   "",
+   "骨骼肌不靠細胞外鈣。",
+   "運動單位大小影響整條肌肉。"
   ]
  },
  {
@@ -909,10 +1255,16 @@
    "Myosin"
   ],
   "answer": 0,
-  "explain": "平滑肌沒有 troponin，用 **calmodulin**。",
+  "explain": "平滑肌沒有 troponin，鈣接 **calmodulin**，再去活化 MLCK。",
   "tags": [],
   "rep": [
    "105 年與他系"
+  ],
+  "why": [
+   "",
+   "骨骼肌和心肌用。",
+   "平滑肌有 tropomyosin，但不直接接鈣。",
+   "鈣不直接接 myosin。"
   ]
  },
  {
@@ -927,8 +1279,14 @@
    "可造成肌凝蛋白（Myosin）的磷酸化而擺動"
   ],
   "answer": 2,
-  "explain": "讓 **actin 和 myosin 能結合**。",
-  "tags": []
+  "explain": "鈣讓 tropomyosin 讓開，**actin 和 myosin 才能結合**。能量則來自 ATP。",
+  "tags": [],
+  "why": [
+   "水解 ATP 是 myosin 頭自己的酵素。",
+   "擺動的是 myosin 頭，不是 actin。",
+   "",
+   "磷酸化是平滑肌的機制。"
+  ]
  },
  {
   "id": "ms-15-32",
@@ -942,8 +1300,14 @@
    "肌細胞發生動作電位與其收縮為同時發生的現象"
   ],
   "answer": 2,
-  "explain": "E 是興奮，C 是收縮：**動作電位引發收縮**。",
-  "tags": []
+  "explain": "E＝excitation（動作電位）、C＝contraction，偶聯就是**動作電位引發收縮**。",
+  "tags": [],
+  "why": [
+   "「膜電位改變」太籠統，要是動作電位。",
+   "順序顛倒。",
+   "",
+   "電先發生，約幾毫秒後才收縮，不是同時。"
+  ]
  },
  {
   "id": "ms-15-33",
@@ -957,8 +1321,14 @@
    "cAMP"
   ],
   "answer": 1,
-  "explain": "**ATP**：分開橫橋、把鈣打回去都要它。",
-  "tags": []
+  "explain": "放鬆要兩件事，都需要 **ATP**：放開橫橋、把鈣打回肌質網。",
+  "tags": [],
+  "why": [
+   "鈣低反而容易放鬆。",
+   "",
+   "肌酸只是備用能量的載體。",
+   "平滑肌裡 cAMP 高會放鬆，但骨骼肌不靠它。"
+  ]
  },
  {
   "id": "ms-15-34",
@@ -972,8 +1342,14 @@
    "多巴胺受體（Dopamine receptor）"
   ],
   "answer": 1,
-  "explain": "抗 **ACh 受體**的抗體。",
-  "tags": []
+  "explain": "抗**乙醯膽鹼受體**的抗體。愈用愈沒力，因為每次放的 ACh 愈來愈少，剩下的受體又不夠。",
+  "tags": [],
+  "why": [
+   "在心血管。",
+   "",
+   "酯酶正常，治療時反而去抑制它。",
+   "和巴金森氏症、精神病藥有關。"
+  ]
  },
  {
   "id": "ms-15-35",
@@ -987,8 +1363,14 @@
    "會升高，因為 SR 的 calcium pump 缺 ATP 而無法將 calcium 從 cytoplasm 送回 SR"
   ],
   "answer": 3,
-  "explain": "鈣幫浦沒有能量，鈣**留在細胞質**。",
-  "tags": []
+  "explain": "沒有 ATP，**SERCA 停擺**，鈣留在細胞質，濃度**升高**。",
+  "tags": [],
+  "why": [
+   "放鈣的通道不需要 ATP 才開。",
+   "方向對但原因錯，不是通道關不起來。",
+   "幫浦的方向寫反了。",
+   ""
+  ]
  },
  {
   "id": "ms-15-36",
@@ -1002,8 +1384,14 @@
    "為維持固定姿勢所收縮的肌肉，是在行等長收縮"
   ],
   "answer": 3,
-  "explain": "維持姿勢時長度不變，就是**等長收縮**。",
-  "tags": []
+  "explain": "維持姿勢時肌肉用力但**長度不變**，就是等長收縮。",
+  "tags": [],
+  "why": [
+   "等長時張力會**改變**，不變的是長度。",
+   "物理上功＝力×距離，等長沒有移動，不作（外）功。",
+   "縮手時長度變短，是等張（向心）。",
+   ""
+  ]
  },
  {
   "id": "ms-15-42",
@@ -1017,8 +1405,14 @@
    "自動收縮"
   ],
   "answer": 3,
-  "explain": "骨骼肌**不會自己收縮**，一定要神經叫。",
-  "tags": []
+  "explain": "骨骼肌要**神經命令**才動，不會自動收縮。會自動的是心肌和部分平滑肌。",
+  "tags": [],
+  "why": [
+   "對，發抖產熱。",
+   "對。",
+   "對，小腿肌肉幫靜脈血回流。",
+   ""
+  ]
  },
  {
   "id": "ms-15-43",
@@ -1032,8 +1426,14 @@
    "Troponin"
   ],
   "answer": 3,
-  "explain": "**Troponin**（C 次單元）。",
-  "tags": []
+  "explain": "**Troponin** 的 C 次單元。骨骼肌和心肌一樣。",
+  "tags": [],
+  "why": [
+   "它是被移開的蓋子。",
+   "平滑肌用。",
+   "不直接接鈣。",
+   ""
+  ]
  },
  {
   "id": "ms-15-50",
@@ -1048,9 +1448,16 @@
    "Both (A) and (D) are right"
   ],
   "answer": 2,
-  "explain": "拉到最長時張力**最小**。",
+  "explain": "拉到最長時沒有重疊，張力**最小**。",
   "tags": [],
-  "zh": "關於長度與張力，何者錯誤？"
+  "zh": "關於長度與張力，何者錯誤？",
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對。",
+   "對，A、D 都是正確敘述。"
+  ]
  },
  {
   "id": "ms-15-52",
@@ -1065,9 +1472,16 @@
    "The main source of Ca2+ for contraction is from extracellular space"
   ],
   "answer": 2,
-  "explain": "**Multi-unit** 每個細胞都有神經管，例如虹膜、豎毛肌。",
+  "explain": "**Multi-unit** 每個細胞各自由自主神經控制，是**神經性**的，例如虹膜、睫狀肌、豎毛肌。",
   "tags": [],
-  "zh": "何者不是平滑肌的特性？"
+  "zh": "何者不是平滑肌的特性？",
+  "why": [
+   "對，用 calmodulin。",
+   "對。",
+   "",
+   "對，腸、子宮。",
+   "對。"
+  ]
  },
  {
   "id": "ms-15-57",
@@ -1082,9 +1496,16 @@
    "Cross bridges have actin binding sites that are normally covered by troponin and tropomyosin"
   ],
   "answer": 4,
-  "explain": "被蓋住的是 **actin** 那一邊。",
+  "explain": "被 troponin–tropomyosin 蓋住的是 **actin** 上的位置，不是橫橋（myosin）上的。",
   "tags": [],
-  "zh": "關於橫橋，何者錯誤？"
+  "zh": "關於橫橋，何者錯誤？",
+  "why": [
+   "對。",
+   "對。",
+   "對。",
+   "對。",
+   ""
+  ]
  },
  {
   "id": "ms-15-59",
@@ -1098,8 +1519,14 @@
    "多巴胺（dopamine）"
   ],
   "answer": 2,
-  "explain": "**乙醯膽鹼**。",
-  "tags": []
+  "explain": "運動神經元（體運動）只放**乙醯膽鹼**。",
+  "tags": [],
+  "why": [
+   "由腎上腺髓質放到血液。",
+   "交感節後神經放的。",
+   "",
+   "中樞神經用。"
+  ]
  },
  {
   "id": "ms-16-4",
@@ -1113,9 +1540,15 @@
    "Stimulate more motor units."
   ],
   "answer": 3,
-  "explain": "**徵召更多運動單位**。",
+  "explain": "**徵召更多運動單位**。重量愈重，叫的單位愈多、愈大。",
   "tags": [],
-  "zh": "要拿比鉛筆重的東西，肌肉怎麼做？"
+  "zh": "要拿比鉛筆重的東西，肌肉怎麼做？",
+  "why": [
+   "降低頻率會變小力。",
+   "這是中毒的機制。",
+   "生理上不能隨意縮短。",
+   ""
+  ]
  },
  {
   "id": "ms-16-8",
@@ -1129,9 +1562,15 @@
    "Degradation of myoglobin"
   ],
   "answer": 0,
-  "explain": "**磷酸肌酸**把磷酸交給 ADP。再來糖解，最後有氧。",
+  "explain": "前幾秒（約 8–10 秒）靠**磷酸肌酸**直接把磷酸給 ADP，一步就好，最快。",
   "tags": [],
-  "zh": "開始收縮時，最先靠什麼產生 ATP？"
+  "zh": "開始收縮時，最先靠什麼產生 ATP？",
+  "why": [
+   "",
+   "最慢啟動，但能撐最久。",
+   "第二個上場，約十幾秒到兩分鐘。",
+   "肌紅素是存氧的，不拿來分解供能。"
+  ]
  },
  {
   "id": "ms-16-10",
@@ -1145,9 +1584,15 @@
    "The muscle shortens"
   ],
   "answer": 2,
-  "explain": "**長度不變**，張力變大。",
+  "explain": "isometric：iso 相同、metric 長度，就是**長度不變**，張力上升。",
   "tags": [],
-  "zh": "等長收縮的特徵是？"
+  "zh": "等長收縮的特徵是？",
+  "why": [
+   "張力不變的是 iso**tonic**。",
+   "張力小於或等於負荷才推不動。",
+   "",
+   "長度不變，不會縮短。"
+  ]
  },
  {
   "id": "ms-16-13",
@@ -1161,9 +1606,15 @@
    "Extracellular"
   ],
   "answer": 3,
-  "explain": "**細胞外**，從 L 型鈣通道進來，再叫肌質網放更多鈣。",
+  "explain": "CICR＝calcium-induced calcium release：第一個鈣從**細胞外**經 L 型鈣通道進來，去打開 RyR2，肌質網再放出大量的鈣。",
   "tags": [],
-  "zh": "心肌的 CICR，第一個鈣從哪裡來？"
+  "zh": "心肌的 CICR，第一個鈣從哪裡來？",
+  "why": [
+   "SR 是**第二個**鈣的來源。",
+   "T 小管是膜的位置，鈣的來源是裡面的細胞外液。",
+   "T 型在節律細胞，心室肌用的是 **L 型**。",
+   ""
+  ]
  },
  {
   "id": "ms-16-14",
@@ -1177,9 +1628,15 @@
    "Plays an critical role in cardiac functional syncytium"
   ],
   "answer": 2,
-  "explain": "不是心肌和骨骼肌專有；**骨骼肌反而沒有**。",
+  "explain": "gap junction 不是心肌和骨骼肌專有。平滑肌、神經膠細胞、肝細胞都有，**骨骼肌反而沒有**。",
   "tags": [],
-  "zh": "關於 gap junction，何者不正確？"
+  "zh": "關於 gap junction，何者不正確？",
+  "why": [
+   "對，在間盤側面。",
+   "對，離子和小分子可通過。",
+   "",
+   "對，讓心臟變成功能合體。"
+  ]
  },
  {
   "id": "ms-16-15",
@@ -1193,9 +1650,15 @@
    "Right branch of bundle of His"
   ],
   "answer": 0,
-  "explain": "**Purkinje 纖維**。最慢的是房室結。",
+  "explain": "**Purkinje 纖維**粗、gap junction 多、鈉通道多，約 4 m/s，讓心室幾乎同時收縮。最慢的是房室結（約 0.05 m/s）。",
   "tags": [],
-  "zh": "心臟哪個組織傳導最快？"
+  "zh": "心臟哪個組織傳導最快？",
+  "why": [
+   "",
+   "約 1 m/s。",
+   "約 1–2 m/s。",
+   "約 2 m/s，仍慢於 Purkinje。"
+  ]
  },
  {
   "id": "ms-16-25",
@@ -1209,8 +1672,14 @@
    "運動終板（motor end plate）所產生之終板電位（end plate potential, EPP）遵守全有全無定律 （all-or-none law）"
   ],
   "answer": 1,
-  "explain": "運動終板是**肌肉那一側**的膜，有 ACh 受體。",
-  "tags": []
+  "explain": "運動終板是**肌肉**那一側特化的膜，上面密布 **ACh 受體**。",
+  "tags": [],
+  "why": [
+   "軸突末梢是神經那一側。",
+   "",
+   "它是非選擇性**陽離子**通道（鈉、鉀）。",
+   "終板電位是**漸進電位**，會隨 ACh 的量變大小。"
+  ]
  },
  {
   "id": "ms-16-27",
@@ -1224,8 +1693,14 @@
    "前者在能量代謝所產生的乳酸（lactic acid）通常較後者少"
   ],
   "answer": 2,
-  "explain": "短跑靠快肌，**運動單位較大**，力量大但易累。",
-  "tags": []
+  "explain": "短跑靠快肌，**運動單位大**，一叫就是很多條一起，力量大。馬拉松靠慢肌，單位小、耐久。",
+  "tags": [],
+  "why": [
+   "粒線體是馬拉松選手多。",
+   "快肌纖維比較**粗**。",
+   "",
+   "短跑乳酸**比較多**。"
+  ]
  },
  {
   "id": "ms-16-32",
@@ -1239,9 +1714,15 @@
    "actin and myosin"
   ],
   "answer": 3,
-  "explain": "**Actin 和 myosin**。",
+  "explain": "橫橋就是 **myosin 頭抓住 actin**。",
   "tags": [],
-  "zh": "橫橋由哪兩個分子形成？"
+  "zh": "橫橋由哪兩個分子形成？",
+  "why": [
+   "tropomyosin 是蓋子。",
+   "troponin 是鈣的感應器。",
+   "兩個都是調節蛋白。",
+   ""
+  ]
  },
  {
   "id": "ms-16-33",
@@ -1255,9 +1736,15 @@
    "sarcoplasmic reticulum"
   ],
   "answer": 2,
-  "explain": "**肌節 sarcomere**。",
+  "explain": "張力在**肌節**裡產生：很多橫橋一起拉。單一分子只有很小的力。",
   "tags": [],
-  "zh": "肌肉的張力在哪裡產生？"
+  "zh": "肌肉的張力在哪裡產生？",
+  "why": [
+   "單一分子不夠。",
+   "單一分子不夠。",
+   "",
+   "只負責放鈣、收鈣。"
+  ]
  },
  {
   "id": "ms-16-34",
@@ -1271,9 +1758,15 @@
    "Muscles that produce precise, delicate movements have fewer muscle fibers in their motor units compared to muscles made for powerful movements."
   ],
   "answer": 3,
-  "explain": "做**精細動作**的肌肉，每個運動單位的肌纖維很少（眼外肌約 10 條）。",
+  "explain": "動作愈精細，運動單位愈**小**：眼外肌約 10 條，大腿可到上千條。",
   "tags": [],
-  "zh": "下列何者正確？"
+  "zh": "下列何者正確？",
+  "why": [
+   "鈣接的是 **troponin**，動的是 tropomyosin。",
+   "正確名稱是**調節蛋白（regulatory）**，不是 simulation。",
+   "肌絲長度不變。",
+   ""
+  ]
  },
  {
   "id": "ms-16-35",
@@ -1287,9 +1780,15 @@
    "All the choices are correct."
   ],
   "answer": 3,
-  "explain": "用力、分開橫橋、把鈣打回去，**全部都要**。",
+  "explain": "三個地方都要 ATP：水解後才有力氣**接上並拉**、接上新的才**放開**、SERCA 把**鈣收回**。",
   "tags": [],
-  "zh": "肌肉收縮哪裡需要 ATP？"
+  "zh": "肌肉收縮哪裡需要 ATP？",
+  "why": [
+   "對，但不只這個。",
+   "對，但不只這個。",
+   "對，但不只這個。",
+   ""
+  ]
  },
  {
   "id": "ms-16-42",
@@ -1303,9 +1802,15 @@
    "Nerve action potential"
   ],
   "answer": 1,
-  "explain": "**小終板電位 MEPP**，一個囊泡的量，不會引發動作電位。",
+  "explain": "沒有神經電位時偶爾漏一包 ACh，產生約 0.5 mV 的**小終板電位（MEPP）**，到不了閾值。",
   "tags": [],
-  "zh": "神經肌肉接頭自發釋放 ACh，會產生什麼？"
+  "zh": "神經肌肉接頭自發釋放 ACh，會產生什麼？",
+  "why": [
+   "終板電位是神經電位來時，**很多包**一起放。",
+   "",
+   "要到閾值才會有。",
+   "在神經，不是 ACh 引起的。"
+  ]
  },
  {
   "id": "ms-16-43",
@@ -1319,9 +1824,15 @@
    "All muscle cells have a high myosin ATPase velocity and therefore a rapid contraction."
   ],
   "answer": 1,
-  "explain": "力量和 **myosin 磷酸化的程度**有關。",
+  "explain": "平滑肌的力量看 **myosin 輕鏈磷酸化的程度**，是 MLCK 和 MLCP 拔河的結果。",
   "tags": [],
-  "zh": "關於平滑肌收縮，何者正確？"
+  "zh": "關於平滑肌收縮，何者正確？",
+  "why": [
+   "只有部分細胞有節律點。",
+   "",
+   "平滑肌沒有運動單位。",
+   "ATPase **慢**，收縮慢但省力。"
+  ]
  },
  {
   "id": "ms-16-44",
@@ -1335,9 +1846,15 @@
    "Cardiac muscle"
   ],
   "answer": 0,
-  "explain": "**骨骼肌**。",
+  "explain": "**骨骼肌**用肌質網自己存的鈣。",
   "tags": [],
-  "zh": "哪種肌纖維在無鈣溶液中也能收縮？"
+  "zh": "哪種肌纖維在無鈣溶液中也能收縮？",
+  "why": [
+   "",
+   "主要靠細胞外鈣。",
+   "主要靠細胞外鈣。",
+   "需要細胞外鈣觸發。"
+  ]
  },
  {
   "id": "d-mus-muscle-physio-1",
@@ -1351,8 +1868,14 @@
    "神經不斷放電"
   ],
   "answer": 2,
-  "explain": "**Latch bridge**：慢慢放開，用很少的 ATP 就能維持張力，血管才撐得住一輩子。",
-  "tags": []
+  "explain": "平滑肌的橫橋去磷酸化後仍**勾著慢慢放**，叫 latch 狀態，幾乎不花 ATP 就能維持張力，所以血管可以撐一輩子。",
+  "tags": [],
+  "why": [
+   "平滑肌粒線體不多。",
+   "肌紅素是紅肌的特色。",
+   "",
+   "不需要神經一直放電。"
+  ]
  },
  {
   "id": "d-mus-muscle-physio-2",
@@ -1366,8 +1889,14 @@
    "肌肉變長"
   ],
   "answer": 1,
-  "explain": "動作電位是全有全無，不會變高。**鈣疊加**讓更多橫橋勾上，最後變成強直收縮。心肌不應期太長，所以不會強直。",
-  "tags": []
+  "explain": "頻率高時**鈣來不及收回**，濃度疊上去，勾住的橫橋變多，力量加成到強直。心肌不反應期太長，疊不起來。",
+  "tags": [],
+  "why": [
+   "ATP 供應沒有變多。",
+   "",
+   "動作電位全有全無，大小不變。",
+   "長度沒變也會變大力。"
+  ]
  },
  {
   "id": "d-mus-muscle-physio-3",
@@ -1381,7 +1910,13 @@
    "鈣不夠"
   ],
   "answer": 2,
-  "explain": "**重疊愈少，能勾的橫橋愈少**。心臟正常時在曲線的上坡，所以多裝血就更有力（Frank–Starling）。",
-  "tags": []
+  "explain": "拉太長，粗細肌絲**重疊變少**，能勾的橫橋變少。心臟平常工作在最適長度的左邊，所以多裝血反而更有力（Frank–Starling）。",
+  "tags": [],
+  "why": [
+   "長度和 ATP 無關。",
+   "在離體肌肉上也一樣，和神經無關。",
+   "",
+   "鈣正常也會下降。"
+  ]
  }
 ]

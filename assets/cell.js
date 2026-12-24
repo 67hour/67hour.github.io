@@ -17,7 +17,7 @@ window.Cell={
       case"reopen":{const R=lastRun();return R?.open>=3?R.open:0}
       case"missed":return o.miss>=3?o.miss:0;case"hour":return h>=1&&h<5?h:0;case"dawn":return h>=5&&h<8?h:0;
       case"days":{const t=Math.min(...Object.values(S.exam).filter(x=>x>Date.now())),n=Math.round((midnight(t)-today())/DAY);return n>=2&&n<=14?n:0}
-      case"wrongs":{const n=wrongs().length;return n>=20?n:0}case"today":return d[0]+d[1]>=30?d[0]+d[1]:0;case"due":{const n=due().length;return n>=40?n:0}
+      case"wrongs":{const n=wrongs().length;return n>=20?n:0}case"today":return d[0]+d[1]>=30?d[0]+d[1]:0;case"due":{const n=S.mode==="sprint"?due().length:0;return n>=40?n:0}
       case"streak":{let n=0;for(let t=today();;t=midnight(t-DAY/2)){if(!S.day[t])break;n++}return n>=3?n:0}
       case"away":{const l=this.gone;return l>=3?Math.floor(l):0}case"stamped":{const n=Object.keys(S.pass||{}).length;return n>=5?n:0}
     }return 0;
@@ -62,7 +62,7 @@ window.Cell={
   },
   wake(){const now=Date.now(),away=now-this.act;this.act=now;if(away<10*6e4)return;this.sit=now;this.ok=this.bad=0;if(away<36e5*6)setTimeout(()=>this.pop("idle"),600)},
   /* ---------- 首頁的讀書桌：動作看真實狀態 ---------- */
-  pose(o){const h=new Date().getHours(),d=o.left;return d!=null&&d<=1?"exam":h<5?"night":this.gone>=3&&!o.n?"sleep":o.done?"done":due().length+wrongs().length>=60?"buried":lastRun()?"write":h<11&&!o.n?"coffee":"read"},
+  pose(o){const h=new Date().getHours(),d=o.left;return d!=null&&d<=1?"exam":h<5?"night":this.gone>=3&&!o.n?"sleep":o.done?"done":S.mode==="sprint"&&due().length+wrongs().length>=60?"buried":lastRun()?"write":h<11&&!o.n?"coffee":"read"},
   scene(o={}){
     const d=S.day[today()]||[0,0],n=d[0]+d[1],books=Object.values(S.step).reduce((a,x)=>a+Object.values(x).filter(t=>t>=today()).length,0),t=Math.min(...Object.values(S.exam).filter(x=>x>Date.now())),left=t<1/0?Math.round((midnight(t)-today())/DAY):null,h=new Date().getHours();
     const pose=this.pose({...o,n,left}),evs=pose==="night"?["night","home"]:pose==="sleep"?["back","home"]:pose==="done"?["off","home"]:pose==="exam"?["eve","pre","home"]:left!=null&&left<=7?["pre","home","read"]:["home","read"];
