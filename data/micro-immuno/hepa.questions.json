@@ -365,7 +365,8 @@
    "只有 anti-HBs，是疫苗。",
    "HBsAg 陽性，正在感染。",
    "HBsAg 陽性，還在帶原。"
-  ]
+  ],
+  "zh": "依下列 B 型肝炎血清檢驗結果，誰是因為自然感染而得到免疫力？\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。"
  },
  {
   "id": "w11-18",
@@ -390,7 +391,8 @@
    "",
    "正在感染。",
    "還在帶原。"
-  ]
+  ],
+  "zh": "依下列 B 型肝炎血清檢驗結果，誰是因為打疫苗而有免疫力？\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。"
  },
  {
   "id": "f108-51",
@@ -415,7 +417,8 @@
    "只有 anti-HBs，是疫苗。",
    "正在感染。",
    "還在帶原。"
-  ]
+  ],
+  "zh": "依下列 B 型肝炎血清檢驗結果，誰是因為自然感染而得到免疫力？\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。"
  },
  {
   "id": "f114-12",
