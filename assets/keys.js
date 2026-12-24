@@ -2,8 +2,8 @@
 const Keys=(()=>{
   const L={
     "做題時":[[["1","–","7"],"選答案（或按 A–G）"],[["Enter"],"下一題；多選題是確認"],[["→"],"下一題"],[["S"],"收藏這題"],[["T"],"換題目語言"],[["空白鍵"],"翻卡"],[["Esc"],"離開，回到剛才讀的地方"]],
-    "讀課文時":[[["J"],"下一節"],[["K"],"上一節"],[["G"],"練現在這一節"],[["1","–","9"],"切換上課、重點、心智圖等分頁"],[["["],"上一章"],[["]"],"下一章"]],
-    "模擬考":[[["1","–","4"],"選答案"],[["←"],"上一題"],[["→"],"下一題"],[["F"],"標記待檢查"]],
+    "讀課文時":[[["Enter"],"下一節，讀完就到下一章"],[["J"],"下一節"],[["K"],"上一節"],[["G"],"練現在這一節"],[["1","–","9"],"切換上課、重點、心智圖等分頁"],[["["],"上一章"],[["]"],"下一章"]],
+    "模擬考":[[["1","–","4"],"選答案"],[["←"],"上一題"],[["Enter","→"],"下一題"],[["F"],"標記待檢查"]],
     "到處都能用":[[["/"],"搜尋"],[["H"],"首頁"],[["N"],"隨便學一點新的"],[["P"],"練習"],[["R"],"複習"],[["X"],"模擬考"],[["V"],"實力"],[["D"],"深色或淺色"],[["?"],"打開這張表"]]};
   const GO={KeyH:"#/",KeyN:"#/surprise",KeyP:"#/practice",KeyR:"#/review",KeyX:"#/exam",KeyV:"#/power"};
   const at=()=>document.querySelector(".exam")?"模擬考":document.querySelector(".drill,.qcard .ans")?"做題時":document.querySelector(".chtabs")?"讀課文時":null;
@@ -26,7 +26,7 @@ const Keys=(()=>{
     const run=document.querySelector(".drill,.qcard .ans");
     if(run){
       const n=document.querySelector(".nextbar .pri"),go=n&&!n.disabled;
-      if(go&&(c==="ArrowRight"||e.key==="Enter"&&!e.target.closest?.("a,button,summary"))){hit();n.click()}
+      if(go&&(c==="ArrowRight"||e.key==="Enter"&&!onCtl(e))){hit();n.click()}
       else if(c==="KeyS"){const f=document.querySelector(".qcard .fav");if(f){hit();f.click()}}
       else if(c==="KeyT"){const z=[...document.querySelectorAll(".qcard .qlseg button")],i=z.findIndex(b=>b.getAttribute("aria-pressed")==="true");if(z.length){hit();z[(i+1)%z.length].click()}}
       else if(e.key==="Escape"&&/^#\/run\//.test(location.hash)){const b=document.querySelector("main .backa");if(b){hit();b.click()}}
@@ -34,6 +34,7 @@ const Keys=(()=>{
     }
     if(document.querySelector(".chtabs")){
       const d=/^(?:Digit|Numpad)([1-9])$/.exec(c);if(d){const t=document.querySelectorAll(".chtabs a")[d[1]-1];if(t){hit();t.click()}return}
+      if(e.key==="Enter"&&!onCtl(e)){const [h,i]=sec();if(h.length){hit();if(i>=h.length-1||scrollY+innerHeight>=document.documentElement.scrollHeight-6)return side(1);move(1)}return}
       if(c==="KeyJ"&&move(1)||c==="KeyK"&&move(-1))return hit();
       if(c==="KeyG"){const [h,i]=sec();let x=h[Math.max(0,i)];while(x&&!x.matches(".secbar"))x=x.nextElementSibling;const a=x?.querySelector('a[href^="#/sec/"]');if(a){hit();a.click()}return}
       if(c==="BracketLeft"||c==="BracketRight"){hit();return side(c==="BracketLeft"?-1:1)}

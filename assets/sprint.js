@@ -67,7 +67,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
     adopt();const l=coming(),f=S.focus;
     if(f?.startsWith("x:")){const x=l.find(y=>y.id===f.slice(2));if(x)return x}
     if(f?.startsWith("s:")&&subject(f.slice(2))&&chapters(subject(f.slice(2))).some(c=>c.ready))return free(f.slice(2));
-    if(l[0])return l[0];const T=S.term||IX.now,ok=s=>s&&chapters(s).some(c=>c.ready),a=[subject(S.sp?.sid),subject(S.me?.sid),...IX.subjects.filter(s=>s.term===T),...IX.subjects].find(ok);return a?free(a.id):null;
+    if(l[0])return l[0];const T=S.term||IX.now,ok=s=>s&&!ended(s.term)&&chapters(s).some(c=>c.ready),a=[subject(S.sp?.sid),subject(S.me?.sid),subject(planned().filter(p=>p.at>Date.now()).sort((x,y)=>x.at-y.at)[0]?.sid),...IX.subjects.filter(s=>s.term===T),...IX.subjects].find(ok)||IX.subjects.find(s=>chapters(s).some(c=>c.ready));return a?free(a.id):null;
   }
   const scopeText=x=>x.scope.map(y=>subject(y.sid).title+(y.ch?` ${y.ch.length} 章`:"整科")).join("、")+(x.nat?"，含國考題":"")+(x.src==="past"?"，只用考古":"");
 
@@ -209,14 +209,14 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
     const x=focus();if(!x)return [el("p",{},"還沒有題目可以衝刺。",el("a",{href:"#/data"},"匯入教材包"))];
     const box=el("section",{class:"sp"});let T=S.sp?.mins||30,more=T>60,turnN=0;
     async function draw(){
-      const me=++turnN,x=focus(),R=live(x.id),U=await units(x),C=coming();if(me!==turnN)return;const d=Plan.days(x.at),P=plan(x,U,T),top=Plan.rank(U).slice(0,4),st=U.filter(stale),done=U.filter(u=>u.done).length,lv2=U.filter(u=>u.st==="in").length,miss=U.filter(u=>u.sec&&(u.st==="fix"||u.st==="lapse")).sort((a,b)=>Plan.score(b)-Plan.score(a)),st0=P.steps[0],none=!U.some(u=>u.done),wk=Plan.week(d,U.filter(u=>u.sec&&!u.done).length,x.daily,P.p.m),past=all().filter(y=>y.at&&y.at<=Date.now()&&Date.now()-y.at<3*Plan.DAY&&!S.seenEnd?.[y.id])[0];
+      const me=++turnN,x=focus(),R=live(x.id),U=await units(x),C=coming();if(me!==turnN)return;const d=Plan.days(x.at),P=plan(x,U,T),top=Plan.rank(U).slice(0,4),st=U.filter(stale),done=U.filter(u=>u.done).length,lv2=U.filter(u=>u.st==="in").length,miss=U.filter(u=>u.sec&&(u.st==="fix"||u.st==="lapse")).sort((a,b)=>Plan.score(b)-Plan.score(a)),st0=P.steps[0],none=!U.some(u=>u.done),wk=Plan.week(d,U.filter(u=>u.sec&&!u.done).length,x.daily,P.p.m),est=x.free&&planned().filter(p=>p.sid===x.scope[0].sid&&p.at>Date.now()).sort((a,b)=>a.at-b.at)[0],past=all().filter(y=>y.at&&y.at<=Date.now()&&Date.now()-y.at<3*Plan.DAY&&!S.seenEnd?.[y.id])[0];
       const sel=el("select",{"aria-label":"現在衝哪一場",onchange(){S.focus=this.value;save();draw()}},C.length?el("optgroup",{label:"考試"},C.map(y=>el("option",{value:"x:"+y.id,selected:y.id===x.id},y.title))):null,el("optgroup",{label:"只衝一科"},IX.subjects.filter(s=>chapters(s).some(c=>c.ready)).map(s=>el("option",{value:"s:"+s.id,selected:x.id==="free-"+s.id},s.title))));
       const cur=R&&(R.steps[Math.max(0,R.i)]),h2=R?(R.i<0?"準備好了":Plan.STEP[cur.t]+(R.cur?.it?"，剛答完一題":`，還有 ${R.q.filter(z=>!z.learn).length} 題`)):!U.length?"這個範圍還沒有題目":st0.t==="back"?`先回測 ${st0.n} 題`:`先測 ${st0.n} 題`;
       const why=R?`${R.exam.title}，已用 ${Math.round(R.used/60)} / ${R.T+R.ext} 分鐘。按一下接回剛才那一題。`:!U.length?"換一個範圍，或先去平時模式讀教材。":st0.t==="back"?`有 ${st.length} 節答錯或猜對過，換一題看看現在記住了沒。`:`最該先測「${top[0].t}」：${Plan.why(top[0])}。`;
       const start=read=>{S.sp={...S.sp,mins:T};begin(x,T,read)};
       box.replaceChildren(...[
         past?el("p",{class:"spnote2"},`「${past.title}」考完了，紀錄都留著。`,C.length?`現在是下一場「${C[0].title}」。`:"",el("button",{type:"button",class:"lnk",onclick(){(S.seenEnd||={})[past.id]=1;save();draw()}},"知道了")):null,
-        el("div",{class:"sprow"},sel,x.at?el("b",{class:"dday"},when(x.at)):el("a",{class:"lnk",href:"#/exams/new"},"加考試日期")),
+        el("div",{class:"sprow"},sel,x.at?el("b",{class:"dday"},when(x.at)):est?el("a",{class:"dday est",href:"#/exams/est-"+est.id},"約 D−"+Plan.days(est.at)):el("a",{class:"lnk",href:"#/exams/new"},"加考試日期")),
         el("div",{class:"sphero"},(()=>{const w=el("div",{class:"spart"});w.innerHTML=RUNNER;return w})(),el("p",{class:"splab"},x.at?(d<1?"今天考":d===1?"明天考":d<=7?pad(8-d)+" / 07":`還有 ${d} 天`):"",el("span",{},R?"做到一半":Plan.PH[P.ph])),el("h2",{},h2),el("p",{class:"spdesc"},why),
           U.length||R?el("button",{type:"button",class:"spgo go",onclick:()=>R?dash(()=>location.hash="#/go"):start()},R?"繼續這回合":`開始 ${T} 分鐘`,el("i",{"aria-hidden":"true"},"→")):null,
           R?el("button",{type:"button",class:"lnk spnew",onclick(){if(this.dataset.a){delete S.rounds[x.id];save();draw()}else{this.dataset.a=1;this.textContent="再按一次就收掉，作答紀錄會留著"}}},"收掉，重新排"):none&&U.length?el("button",{type:"button",class:"lnk spnew",onclick:()=>start(true)},"完全沒讀過？先看一分鐘重點"):null),
@@ -228,7 +228,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
           wk?el("section",{},el("div",{class:"sphd"},el("h3",{},"考前怎麼讀"),el("a",{class:"lnk",href:"#/exams"},"管理考試")),el("ol",{class:"spweek"},wk.days.map((y,i)=>el("li",{class:i?null:"now"},el("b",{},d<1?"今天":"D"+y.d),el("span",{},{probe:"摸底",fix:"補強",mix:"混練",look:"回看",last:"回看"}[y.ph]),y.n?el("small",{},y.n+" 節"):null))),
               el("p",{},d>7?`離考試還有 ${d} 天，先每天一回合摸底，最後 7 天照這個順序。`:wk.days[0].n?`今天先碰 ${wk.days[0].n} 節新的，再回測舊的。`:{fix:"今天集中補答錯的，再換題回測。",mix:"今天跨章節混著練，錯的當場補。",look:"今天只回看錯過和猜對的，不開新的坑。",last:"考前只回看錯過的。",probe:"今天先用少量題目找出不穩的地方。"}[wk.days[0].ph]),
               wk.over?el("p",{class:"mut"},`照每天 ${x.daily} 分鐘，大約有 ${wk.over} 節碰不到，會先放掉考古少的。`):wk.per?null:el("p",{class:"mut"},"填上每天能讀多久，才算得出每天幾節。")):
-          el("section",{},el("div",{class:"sphd"},el("h3",{},"還沒有考試日期")),el("p",{},"加上日期，就會照剩幾天安排摸底、補強、混練和回看。幾場連著考也可以分開排。"),el("a",{class:"btn",href:"#/exams/new"},"加一場考試"))),
+          est?el("section",{},el("div",{class:"sphd"},el("h3",{},`${est.t}，推估 ${planDay(est)}`),el("a",{class:"lnk",href:"#/exams"},"全部考試")),el("p",{},`去年在第 ${est.w} 週考，照今年開學日換算，約還有 ${Plan.days(est.at)} 天。課表公布後填上確定日期，才會照天數排進度。`),el("a",{class:"btn",href:"#/exams/est-"+est.id},"填確定日期")):el("section",{},el("div",{class:"sphd"},el("h3",{},"還沒有考試日期")),el("p",{},"加上日期，就會照剩幾天安排摸底、補強、混練和回看。幾場連著考也可以分開排。"),el("a",{class:"btn",href:"#/exams/new"},"加一場考試"))),
         miss.length&&!R?el("section",{class:"spfix"},el("div",{},el("h3",{},"補件台"),el("p",{},`${miss.length} 節還缺一次答對：${miss.slice(0,3).map(u=>u.t).join("、")}${miss.length>3?" 等":""}。`)),el("button",{type:"button",class:"btn",onclick(){S.sp={...S.sp,mins:10};begin(x,10,false,miss.slice(0,6).map(u=>u.k))}},"只補這些，10 分鐘")):null,
         U.length?el("section",{class:"spwk"},el("div",{class:"sphd"},el("h3",{},"先補哪裡"),el("span",{class:"mut"},`測過 ${done} / ${U.length} 節，${lv2} 節隔天也答對`)),el("ol",{class:"sptop two"},top.map(u=>el("li",{},el("a",{href:u.sec?"#/"+u.sec:"#/hot"},el("b",{},u.t),el("span",{},Plan.why(u)))))),el("p",{class:"mut spfoot"},"照考古題數、公布的配分和你的作答算的。考古常出現，不代表今年會考。")):null,
         el("p",{class:"sprng"},el("span",{},"範圍："+scopeText(x)),x.free?both(subject(x.scope[0].sid))?natSwitch(draw):null:el("a",{class:"lnk",href:"#/exams/"+x.id},"調整範圍")),
@@ -241,10 +241,17 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
   async function exams(id){
     adopt();if(id)return edit(id);const C=coming(),old=all().filter(x=>!(x.at>Date.now())).sort((a,b)=>b.at-a.at),row=async x=>{const U=await units(x),d=U.filter(u=>u.done).length,l=U.filter(u=>u.st==="in").length;return el("li",{},el("div",{},el("b",{},x.title),el("small",{},(x.at?date(x.at)+"，":"")+scopeText(x)),el("small",{},`測過 ${d} / ${U.length} 節，${l} 節隔天也答對`)),el("span",{},el("a",{class:"lnk",href:"#/exams/"+x.id},"編輯"),x.at>Date.now()?el("button",{class:"btn",type:"button",onclick(){S.focus="x:"+x.id;S.mode="sprint";save();mode();location.hash="#/"}},"衝這場"):null))};
     return [el("p",{class:"mut"},el("a",{href:"#/"},"首頁")),el("h1",{},"我的考試"),el("p",{},"每場各有自己的範圍、日期和進度，錯題不會混到別場。"),el("p",{},el("a",{class:"btn pri",href:"#/exams/new"},"加一場考試")),
-      C.length?el("ul",{class:"wrongs"},await Promise.all(C.map(row))):el("p",{class:"mut"},"還沒有加考試。"),old.length?el("details",{class:"unit"},el("summary",{},el("b",{},`考完的 ${old.length} 場`)),el("ul",{class:"wrongs"},await Promise.all(old.map(row)))):null];
+      C.length?el("ul",{class:"wrongs"},await Promise.all(C.map(row))):planned().some(p=>p.at>Date.now())?null:el("p",{class:"mut"},"還沒有加考試。"),guess(),old.length?el("details",{class:"unit"},el("summary",{},el("b",{},`考完的 ${old.length} 場`)),el("ul",{class:"wrongs"},await Promise.all(old.map(row)))):null];
+  }
+  /* 推估的考試表：課表公布後一場一場填確定日期，填好的就移到上面 */
+  function guess(){
+    const l=planned().filter(p=>midnight(p.at)>=today());if(!l.length)return null;const t=termOf(l[0].term);
+    return el("section",{},el("div",{class:"tochd"},el("h2",{},t.title+"的考試（推估）")),el("p",{class:"mut"},t.src+"。"+(t.start&&dleft(+new Date(t.start+"T08:00"))>0?`${mdw(+new Date(t.start+"T08:00"))}開學，還有 ${dleft(+new Date(t.start+"T08:00"))} 天。`:"")),
+      el("ol",{class:"explan"},l.map(p=>el("li",{style:`--sub:${Art.color(p.sid)}`},el("span",{class:"wk"},`第 ${p.w} 週`),el("div",{},el("b",{},p.t),el("small",{},`推估 ${planDay(p)}${p.h?" "+p.h:""}，約 ${dleft(p.at)} 天後`)),el("a",{class:"lnk",href:"#/exams/est-"+p.id,"aria-label":`${p.t}：填確定日期`},"填確定日期")))));
   }
   function edit(id){
-    const o=all().find(x=>x.id===id),x=o?JSON.parse(JSON.stringify(o)):{id:Date.now().toString(36),title:"",at:null,scope:[],nat:false,src:"all",daily:null},box=el("section",{class:"start exed"}),d=x.at?new Date(x.at):null;let term=o?subject(x.scope[0].sid).term:S.term||IX.now,err="";
+    const est=id.startsWith("est-")?planned().find(p=>p.id===id.slice(4)):null;
+    const o=all().find(x=>x.id===id),x=est?{id:"e-"+est.id,est:est.id,title:est.t,at:est.at,scope:[{sid:est.sid,ch:est.ch||null}],nat:false,src:"all",daily:null}:o?JSON.parse(JSON.stringify(o)):{id:Date.now().toString(36),title:"",at:null,scope:[],nat:false,src:"all",daily:null},box=el("section",{class:"start exed"}),d=x.at?new Date(x.at):null;let term=o||est?subject(x.scope[0].sid).term:S.term||IX.now,err="";
     const f={title:x.title,day:d?`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`:"",time:d?hm(x.at):"08:00"};
     const inp=(k,a)=>el("input",{...a,value:f[k],oninput(){f[k]=this.value}}),chips=(name,l,on,tap,hint)=>el("div",{class:"fld",role:"group","aria-label":name},el("span",{},name),hint?el("p",{class:"mut"},hint):null,el("div",{class:"tabs"},l.map(([k,t])=>el("button",{type:"button","aria-pressed":String(on(k)),onclick(){tap(k);draw()}},t))));
     const draw=()=>{const T=IX.terms.filter(t=>IX.subjects.some(s=>s.term===t.id&&chapters(s).some(c=>c.ready))),l=IX.subjects.filter(s=>s.term===term&&chapters(s).some(c=>c.ready)),has=k=>x.scope.find(y=>y.sid===k);
@@ -257,9 +264,9 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
         chips("老師用什麼語言出題",[[null,"照我現在的設定"],...Object.entries(QL)],k=>(x.ql||null)===k,k=>x.ql=k,"沒有這個版本的題目會先顯示原題並註明。"),
         chips("題源",[["all","全部題目"],["past","只用考古"]],k=>x.src===k,k=>x.src=k),x.scope.some(y=>both(subject(y.sid)))?chips("國考題",[[false,"不要"],[true,"加進來"]],k=>x.nat===k,k=>x.nat=k):"",
         el("p",{class:"msg err","aria-live":"polite"},err),
-        el("div",{class:"cta"},el("button",{class:"pri",type:"button",onclick(){const at=f.day?+new Date(f.day+"T"+(f.time||"08:00")):0;err=!x.scope.length?"先選要考哪一科。":!at?"還沒填考試日期。":at<Date.now()&&!o?"這個時間已經過了，換一個日期。":"";if(err)return draw();x.at=at;x.title=f.title.trim()||x.scope.map(y=>subject(y.sid).title).join("＋");x.scope.forEach(y=>delete y.open);put(x);const R=live(x.id);if(R){R.exam=x;save()}S.focus="x:"+x.id;S.mode="sprint";save();mode();location.hash="#/"}},"存好，排進度"),el("a",{class:"lnk",href:"#/exams"},"取消"),
+        el("div",{class:"cta"},el("button",{class:"pri",type:"button",onclick(){const at=f.day?+new Date(f.day+"T"+(f.time||"08:00")):0;err=!x.scope.length?"先選要考哪一科。":!at?"還沒填考試日期。":at<Date.now()&&!o?"這個時間已經過了，換一個日期。":"";if(err)return draw();x.at=at;x.title=f.title.trim()||x.scope.map(y=>subject(y.sid).title).join("＋");x.scope.forEach(y=>delete y.open);put(x);const R=live(x.id);if(R){R.exam=x;save()}if(x.est&&S.mode!=="sprint")return location.hash="#/exams";S.focus="x:"+x.id;S.mode="sprint";save();mode();location.hash="#/"}},est?"存成確定日期":"存好，排進度"),el("a",{class:"lnk",href:"#/exams"},"取消"),
           o?el("button",{type:"button",class:"lnk",onclick(){if(!this.dataset.a){this.dataset.a=1;this.textContent="再按一次刪除，作答紀錄會留著";return}put({...o,gone:1});if(S.rounds)delete S.rounds[o.id];if(S.focus==="x:"+o.id)delete S.focus;save();location.hash="#/exams"}},"刪除這場"):null))};
-    draw();return [el("p",{class:"mut"},el("a",{href:"#/exams"},"我的考試")),el("h1",{},o?"編輯考試":"加一場考試"),box];
+    draw();return [el("p",{class:"mut"},el("a",{href:"#/exams"},"我的考試")),el("h1",{},est?"填確定日期":o?"編輯考試":"加一場考試"),est?el("p",{class:"mut"},`先帶入推估的 ${planDay(est)}，請照系辦公布的課表改日期、時間和範圍。`):null,box];
   }
   return{pace:()=>Plan.pace(S.log).m,home,go:goView,exams,units,plan,focus,coming,live,begin,brief};
 })();

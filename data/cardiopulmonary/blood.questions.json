@@ -11,9 +11,15 @@
    "Thrombocytes"
   ],
   "answer": 0,
-  "explain": "**紅血球**，直徑約 7.8 μm，大小固定。",
+  "explain": "**紅血球**到處都有、大小又固定（約 7.8 μm），看切片時拿它比一比，就知道旁邊的細胞多大。",
   "tags": [],
-  "zh": "組織學的「尺」是什麼？"
+  "zh": "組織學的「尺」是什麼？",
+  "why": [
+   "",
+   "大小不一，約 10–15 μm。",
+   "小淋巴球和單核球差很多。",
+   "只有 2–4 μm，而且常成堆。"
+  ]
  },
  {
   "id": "cp-5-20",
@@ -27,9 +33,15 @@
    "eosinophil-derived neurotoxin"
   ],
   "answer": 0,
-  "explain": "**Major basic protein**，對付寄生蟲。",
+  "explain": "嗜酸性顆粒中間的結晶體就是 **major basic protein（MBP）**，帶正電，會在寄生蟲的表皮上打洞。",
   "tags": [],
-  "zh": "嗜酸性球的結晶體裡是什麼？"
+  "zh": "嗜酸性球的結晶體裡是什麼？",
+  "why": [
+   "",
+   "在結晶體**外圍**的基質。",
+   "在外圍基質。",
+   "在外圍基質。"
+  ]
  },
  {
   "id": "cp-5-23",
@@ -43,9 +55,15 @@
    "Metamyelocyte"
   ],
   "answer": 2,
-  "explain": "**Myelocyte**，開始做特異顆粒。",
+  "explain": "**Myelocyte（骨髓細胞）**開始做**特異顆粒**，顏色出來了，才分得出嗜中性、嗜酸、嗜鹼。它也是最後一個還會分裂的階段。",
   "tags": [],
-  "zh": "顆粒球在哪個階段可以分出三種？"
+  "zh": "顆粒球在哪個階段可以分出三種？",
+  "why": [
+   "還沒有顆粒。",
+   "只有初級顆粒，三種看起來一樣。",
+   "",
+   "已經分好了，不是「最早」。"
+  ]
  },
  {
   "id": "cp-6-5",
@@ -59,9 +77,15 @@
    "Eosinophil make up 0.5～1% of the total WBCs."
   ],
   "answer": 1,
-  "explain": "**嗜酸性球**幫忙結束過敏反應（分解組織胺、leukotriene）。",
+  "explain": "嗜酸性球放出 histaminase 和 arylsulfatase，把組織胺、leukotriene 分解，幫忙**收尾**過敏反應。",
   "tags": [],
-  "zh": "下列何者正確？"
+  "zh": "下列何者正確？",
+  "why": [
+   "啟動過敏的是肥大細胞和嗜鹼性球。",
+   "",
+   "只有兩類：特異顆粒和嗜天青顆粒。",
+   "約占 1–4%，0.5–1% 是嗜鹼性球。"
+  ]
  },
  {
   "id": "cp-6-6",
@@ -75,9 +99,15 @@
    "alpha granules → platelet derived growth factor"
   ],
   "answer": 3,
-  "explain": "**α 顆粒有 PDGF**、vWF、纖維蛋白原；δ 顆粒有 ADP、鈣、serotonin。",
+  "explain": "**α 顆粒**裝大分子：PDGF（叫人來修補）、vWF、纖維蛋白原。δ 顆粒裝小分子：ADP、鈣、serotonin。",
   "tags": [],
-  "zh": "關於血小板，何者正確？"
+  "zh": "關於血小板，何者正確？",
+  "why": [
+   "原卷題目缺漏，沒有內容可判斷。",
+   "細胞質裡有 α、δ、λ **三種**。",
+   "血小板沒有核。",
+   ""
+  ]
  },
  {
   "id": "cp-6-21",
@@ -91,11 +121,17 @@
    "Plasma cells"
   ],
   "answer": 3,
-  "explain": "**漿細胞**。",
+  "explain": "B 細胞活化後變成**漿細胞**，整顆都是 rER，專門大量分泌抗體。",
   "tags": [],
   "zh": "血中的抗體主要由誰分泌？",
   "rep": [
    "111 年期中"
+  ],
+  "why": [
+   "幫忙下指令，不做抗體。",
+   "負責抑制。",
+   "還沒活化，只有表面抗體。",
+   ""
   ]
  },
  {
@@ -110,9 +146,15 @@
    "Aplastic anemia"
   ],
   "answer": 2,
-  "explain": "大球性貧血 → **葉酸**（和 B₁₂）吸收不良，DNA 合成慢，細胞長大卻分不開。",
+  "explain": "大球性（MCV 110）代表 DNA 合成慢：細胞一直長卻分不開。長期腹瀉吸收差，最可能缺**葉酸和 B₁₂**。",
   "tags": [],
-  "zh": "長期腹瀉、體重過輕、Hct 26%、MCV 偏高，最可能缺什麼？"
+  "zh": "長期腹瀉、體重過輕、Hct 26%、MCV 偏高，最可能缺什麼？",
+  "why": [
+   "EPO 不足（腎病）是**正常**大小。",
+   "慢性出血缺鐵是**小**球性。",
+   "",
+   "再生不良是全部血球都少，MCV 多正常或略高。"
+  ]
  },
  {
   "id": "cp-7-2",
@@ -126,9 +168,15 @@
    "Metamyelocyte"
   ],
   "answer": 1,
-  "explain": "**Promyelocyte**，只有這個階段做。",
+  "explain": "**Promyelocyte** 只在這個階段做初級（嗜天青）顆粒，之後每分裂一次就稀釋一半。",
   "tags": [],
-  "zh": "哪個階段製造初級（嗜天青）顆粒？"
+  "zh": "哪個階段製造初級（嗜天青）顆粒？",
+  "why": [
+   "還沒有顆粒。",
+   "",
+   "開始做次級（特異）顆粒。",
+   "不再做新的初級顆粒。"
+  ]
  },
  {
   "id": "cp-7-3",
@@ -142,9 +190,15 @@
    "none of the above 4 & 5：Which point on the graph most closely defines the following conditions? Normal erythropoietin (EPO) levels are approximately 10（右圖）"
   ],
   "answer": 2,
-  "explain": "**MHC 上的胜肽**，不認游離抗原。",
+  "explain": "T 細胞受體只認**擺在 MHC 上的胜肽**。B 細胞和抗體才認得完整或游離的抗原。",
   "tags": [],
-  "zh": "T 細胞受體認什麼？"
+  "zh": "T 細胞受體認什麼？",
+  "why": [
+   "這是 B 細胞受體。",
+   "這是抗體。",
+   "",
+   "有正確答案。"
+  ]
  },
  {
   "id": "cp-7-7",
@@ -158,9 +212,15 @@
    "Basophils; major basic protein"
   ],
   "answer": 3,
-  "explain": "**Major basic protein 是嗜酸性球**的。嗜鹼性球是 heparin、histamine。",
+  "explain": "**MBP 是嗜酸性球的**。嗜鹼性球的顆粒是 heparin、histamine，題目把主人寫錯。",
   "tags": [],
-  "zh": "何者配對錯誤？"
+  "zh": "何者配對錯誤？",
+  "why": [
+   "對，單核球有嗜天青顆粒（溶酶體）。",
+   "對，特異顆粒裡的酵素。",
+   "對。",
+   ""
+  ]
  },
  {
   "id": "cp-8-21",
@@ -174,9 +234,15 @@
    "Plasminogen"
   ],
   "answer": 3,
-  "explain": "**Plasminogen** 是用來溶解血塊的。",
+  "explain": "**Plasminogen** 變成 plasmin 後是**溶解**血塊的，方向相反。",
   "tags": [],
-  "zh": "何者不參與初級和次級止血栓的形成？"
+  "zh": "何者不參與初級和次級止血栓的形成？",
+  "why": [
+   "血小板放出，讓血管收縮。",
+   "讓血小板聚集、血管收縮。",
+   "血小板表面的醣衣有受體，負責黏附。",
+   ""
+  ]
  },
  {
   "id": "cp-8-22",
@@ -190,9 +256,15 @@
    "Neutrophils; breaks down the collagen"
   ],
   "answer": 2,
-  "explain": "**嗜酸性球**，中和 leukotriene。",
+  "explain": "**嗜酸性球**的 arylsulfatase 把 leukotriene 中和掉，減輕支氣管收縮。",
   "tags": [],
-  "zh": "誰分泌 arylsulfatase，作用是什麼？"
+  "zh": "誰分泌 arylsulfatase，作用是什麼？",
+  "why": [
+   "嗜鹼性球是放出 leukotriene 的一方。",
+   "組織胺由 histaminase 分解。",
+   "",
+   "中性球用 collagenase 分解膠原，不是 arylsulfatase。"
+  ]
  },
  {
   "id": "cp-8-23",
@@ -206,9 +278,15 @@
    "Macrophages"
   ],
   "answer": 2,
-  "explain": "**嗜鹼性球**。專業的是嗜中性球、單核球／巨噬細胞、樹突細胞。",
+  "explain": "**嗜鹼性球**的專長是放組織胺，吞噬能力很弱。",
   "tags": [],
-  "zh": "何者沒有專業吞噬能力？"
+  "zh": "何者沒有專業吞噬能力？",
+  "why": [
+   "會變成巨噬細胞。",
+   "第一線的吞噬手。",
+   "",
+   "最專業。"
+  ]
  },
  {
   "id": "cp-8-24",
@@ -222,9 +300,15 @@
    "Lysosomal hydrolytic enzymes"
   ],
   "answer": 1,
-  "explain": "**Heparan sulfate** 在嗜鹼性球。不靠氧的有溶菌酶、defensin、lactoferrin。",
+  "explain": "**Heparan sulfate** 在嗜鹼性球和肥大細胞。中性球不靠氧的武器是搶鐵的 lactoferrin、打洞的 defensin 和 cathelicidin、切細胞壁的溶菌酶。",
   "tags": [],
-  "zh": "何者不參與嗜中性球「不靠氧」的殺菌？"
+  "zh": "何者不參與嗜中性球「不靠氧」的殺菌？",
+  "why": [
+   "搶走細菌要的鐵。",
+   "",
+   "在細菌膜上打洞。",
+   "直接分解。"
+  ]
  },
  {
   "id": "cp-8-25",
@@ -238,9 +322,15 @@
    "Ankyrin"
   ],
   "answer": 0,
-  "explain": "**Band 3** 是穿膜的 Cl⁻/HCO₃⁻ 交換器。周邊的是 spectrin、ankyrin、actin。",
+  "explain": "**Band 3** 穿過整個膜，是氯和碳酸氫根的交換器，也是骨架的錨點，屬於**穿膜**蛋白。",
   "tags": [],
-  "zh": "何者不是紅血球膜的周邊蛋白？"
+  "zh": "何者不是紅血球膜的周邊蛋白？",
+  "why": [
+   "",
+   "在膜內側，連接 spectrin 和 actin。",
+   "在膜內側，連接 spectrin 和 actin。",
+   "在膜內側，把 spectrin 綁到 band 3，壞了是遺傳性球形紅血球症。"
+  ]
  },
  {
   "id": "cp-8-29",
@@ -254,9 +344,15 @@
    "Mast cells, immunoglobulin E receptors, thrombin, perforin"
   ],
   "answer": 0,
-  "explain": "**皮膚、NK 細胞、胃酸**這一組。B、T、抗體是後天。",
+  "explain": "先天免疫：生下來就有、不需要學。**皮膚、NK 細胞、胃酸、mannose 受體、替代途徑補體**都是。",
   "tags": [],
-  "zh": "何者屬於先天免疫？"
+  "zh": "何者屬於先天免疫？",
+  "why": [
+   "",
+   "T 細胞、漿細胞、抗體是後天。",
+   "MHC class II 是後天免疫的抗原呈現。",
+   "IgE 是抗體，thrombin 是凝血。"
+  ]
  },
  {
   "id": "cp-10-12",
@@ -270,9 +366,15 @@
    "Hemoglobin is high concentration in erythrocytes."
   ],
   "answer": 2,
-  "explain": "**中間薄（約 0.8 μm）、邊緣厚（約 2.6 μm）**，選項寫反了。",
+  "explain": "紅血球是雙凹圓盤，**中間薄（約 0.8 μm）、邊緣厚（約 2.6 μm）**，選項寫反了。這個形狀讓表面積大、又能變形擠過微血管。",
   "tags": [],
-  "zh": "關於紅血球，何者錯誤？"
+  "zh": "關於紅血球，何者錯誤？",
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對，約占細胞重量三分之一。"
+  ]
  },
  {
   "id": "cp-10-13",
@@ -286,9 +388,15 @@
    "Specific granules also called secondary granules."
   ],
   "answer": 1,
-  "explain": "嗜酸性球的**結晶體裡是 MBP**，EDN 在外圍基質。",
+  "explain": "結晶體裡是 **MBP**；EDN 在外圍的基質。",
   "tags": [],
-  "zh": "關於白血球的特異顆粒，何者錯誤？"
+  "zh": "關於白血球的特異顆粒，何者錯誤？",
+  "why": [
+   "對，光學顯微鏡下幾乎看不到。",
+   "",
+   "對，硫酸 GAG 帶負電，染得很藍。",
+   "對，初級是嗜天青顆粒。"
+  ]
  },
  {
   "id": "cp-10-15",
@@ -302,9 +410,15 @@
    "Orthochromatophilic erythroblast (normoblast)"
   ],
   "answer": 3,
-  "explain": "**正染性紅血球母細胞（normoblast）**，之後變網狀紅血球。",
+  "explain": "**正染性紅血球母細胞（normoblast）**的核濃縮後被擠出去，剩下的就是網狀紅血球。",
   "tags": [],
-  "zh": "紅血球發育中，哪個階段把核丟掉？"
+  "zh": "紅血球發育中，哪個階段把核丟掉？",
+  "why": [
+   "最早的一期，核很大。",
+   "忙著做核糖體。",
+   "開始累積血紅素，還會分裂。",
+   ""
+  ]
  },
  {
   "id": "cp-13-2",
@@ -318,9 +432,15 @@
    "Basophils: heparin"
   ],
   "answer": 3,
-  "explain": "**嗜鹼性球：heparin**。",
+  "explain": "**嗜鹼性球含 heparin** 和 histamine。",
   "tags": [],
-  "zh": "何者配對正確？"
+  "zh": "何者配對正確？",
+  "why": [
+   "淋巴球**沒有**特異顆粒。",
+   "MBP 是嗜酸性球的。",
+   "三級顆粒（gelatinase）是嗜中性球的。",
+   ""
+  ]
  },
  {
   "id": "cp-19-16",
@@ -334,9 +454,15 @@
    "requires Vitamin K for post transcriptional modification in factors"
   ],
   "answer": 3,
-  "explain": "需要維生素 K 的是 **II、VII、IX、X**，fibrinogen 不用。",
+  "explain": "需要維生素 K 的是 **II、VII、IX、X**（和蛋白 C、S），它們要加羧基才抓得住鈣。纖維蛋白原（I）不用。題目用的字也不對，應是轉**譯**後修飾。",
   "tags": [],
-  "zh": "關於 fibrin 聚合，何者錯誤？"
+  "zh": "關於 fibrin 聚合，何者錯誤？",
+  "why": [
+   "對，thrombin 切掉一小段。",
+   "對，第十三因子把它交聯變牢。",
+   "對。",
+   ""
+  ]
  },
  {
   "id": "cp-19-23",
@@ -351,9 +477,16 @@
    "Two of the above"
   ],
   "answer": 0,
-  "explain": "**NO**，還有 prostacyclin。",
+  "explain": "正常內皮放 **NO** 和 prostacyclin，兩個都讓血小板安靜。選項裡只有 NO。",
   "tags": [],
-  "zh": "正常內皮放出什麼防止血小板凝集？"
+  "zh": "正常內皮放出什麼防止血小板凝集？",
+  "why": [
+   "",
+   "是 TXA₂ 的前驅物，反而促進凝集。",
+   "作用在腎和血管，不是主要的抗血小板物質。",
+   "讓血管收縮。",
+   "選項裡只有一個對。"
+  ]
  },
  {
   "id": "d-car-blood-1",
@@ -367,8 +500,14 @@
    "第二因子增加"
   ],
   "answer": 1,
-  "explain": "Warfarin 擋的是所有維生素 K 依賴因子，包括**抗凝的蛋白 C**。它跟第七因子一樣掉得快，所以剛開始要先用肝素蓋著。",
-  "tags": []
+  "explain": "Warfarin 擋掉所有維生素 K 依賴因子，包括**抗凝**的蛋白 C。蛋白 C 半衰期只有幾小時，最先掉光，頭幾天反而容易凝，所以要用肝素蓋著。",
+  "tags": [],
+  "why": [
+   "血小板不受影響。",
+   "",
+   "不受影響。",
+   "第二因子也在**減少**，只是半衰期最長，掉得慢。"
+  ]
  },
  {
   "id": "d-car-blood-2",
@@ -382,8 +521,14 @@
    "缺 B12"
   ],
   "answer": 0,
-  "explain": "出血或溶血時骨髓**把沒成熟的也放出來**。網狀紅血球低的貧血，才是工廠做不出來。",
-  "tags": []
+  "explain": "出血或溶血時 EPO 上升，骨髓**趕工**，沒成熟的網狀紅血球、甚至有核紅血球都放出來。",
+  "tags": [],
+  "why": [
+   "",
+   "脾臟切除會看到 Howell–Jolly 小體。",
+   "骨髓衰竭時網狀紅血球**很少**。",
+   "缺 B₁₂ 是無效造血，網狀紅血球也低。"
+  ]
  },
  {
   "id": "d-car-blood-3",
@@ -397,7 +542,13 @@
    "沒有 Duffy 抗原"
   ],
   "answer": 1,
-  "explain": "寄生蟲耗氧，紅血球變形就**被脾臟抓走**。沒有 Duffy 抗原防的是間日瘧。",
-  "tags": []
+  "explain": "帶因者的紅血球被瘧原蟲耗氧後**容易鐮刀化**，脾臟提早把它們清掉，寄生蟲來不及繁殖。",
+  "tags": [],
+  "why": [
+   "葡萄糖沒有少。",
+   "",
+   "血紅素沒有變多。",
+   "這是抵抗**間日瘧**的原因。"
+  ]
  }
 ]
