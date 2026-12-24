@@ -1,0 +1,82 @@
+[
+ {
+  "k": "cardiopulmonary/cv-embryo/cp-7-13",
+  "w": "選項 C（靜脈導管 → 靜脈韌帶）依課本也是正確配對，而且照題目寫的「出生前 → 出生後」順序；D 的順序反而相反。",
+  "q": "這題只能選 D 嗎？C 錯在哪裡？"
+ },
+ {
+  "k": "cardiopulmonary/resp-physio/cp-8-47",
+  "w": "肺纖維化時回縮力變大，肋膜腔壓會更負。題幹把「更負」也算成低於正常，那 A 和 C 都符合，應該選「以上兩者」。",
+  "q": "題幹的 more negative 是不是指肋膜腔壓？答案要不要改成 D？"
+ },
+ {
+  "k": "cardiopulmonary/resp-physio/cp-4-54",
+  "w": "跨呼吸道壓的定義是口腔壓減肺泡壓（C），用途就是克服呼吸道阻力（A），兩個說法都對。",
+  "q": "考試問這個名詞時，要選定義還是功能？"
+ },
+ {
+  "k": "digestive/gi-physio/dg-8-2",
+  "w": "題目把 GLP-2 當成腸泌素。真正放大胰島素的是 GLP-1，GLP-2 主要讓腸黏膜長大，所以 A 也不像腸泌素。",
+  "q": "選項 A 是不是 GLP-1 的筆誤？"
+ },
+ {
+  "k": "epidemiology/meas/em1-13",
+  "w": "選項 B 說治癒率提升會讓盛行率上升。真正治好的人變多，病程變短，盛行率應該下降；會上升的是「活更久但沒治好」。",
+  "q": "選項 B 的「治癒率」是不是指存活率？"
+ },
+ {
+  "k": "micro-immuno/inna/m2-31",
+  "w": "Mannose receptor 直接抓病原表面的甘露糖，不需要調理素。真正的調理受體是 FcγR、CR1、CR3，選項裡都沒有。",
+  "q": "老師把 mannose receptor 算進調理受體，是採用哪一種定義？"
+ },
+ {
+  "k": "micro-immuno/tdev/m4a-5",
+  "w": "負向選擇確實會清掉攻擊自己的 T 細胞，所以 C 也說得通；考古只給 A。",
+  "q": "thymic selection 在考試裡只指正向選擇嗎？"
+ },
+ {
+  "k": "micro-immuno/fung/m8-33",
+  "w": "這題把 Candida albicans 算成雙型性，但它在 37°C 同時有酵母和菌絲，不是隨溫度換型。另一題考古又不算它。",
+  "q": "Candida albicans 考試時到底算不算 dimorphic？"
+ },
+ {
+  "k": "micro-immuno/tumo/w15-14",
+  "w": "共筆答案是 B（刺激 B 細胞做抗體），課本的說法是 β-glucan 主要活化巨噬細胞（A）。本站兩個都算對。",
+  "q": "靈芝多醣體的機轉，考試要寫哪一個？"
+ },
+ {
+  "k": "musculoskeletal/appendicular/ms-4-7",
+  "w": "肩鎖韌帶在肩鎖關節，也不屬於盂肱關節。D 和 E 都沒有做成肩關節。",
+  "q": "題目的 shoulder joint 有沒有包含肩鎖關節？"
+ },
+ {
+  "k": "musculoskeletal/axial/ms-4-6",
+  "w": "髂嵴是假骨盆的上緣，也不在骨盆入口的線上，所以 C 和 D 都不對。",
+  "q": "iliac crest 為什麼可以算骨盆入口的邊界？"
+ },
+ {
+  "k": "musculoskeletal/muscle-histo/ms-14-9",
+  "w": "緻密體抓的主要是細肌絲（actin），C 寫成 myosin。D 說第一型肌纖維粒線體最多、SDH 陽性，依課本是對的。",
+  "q": "C 的 myosin 是不是 actin 的筆誤？D 錯在哪裡？"
+ },
+ {
+  "k": "neuroscience/eeg/nv-12-21",
+  "w": "依 Guyton，切斷視丘到皮質的纖維，消失的是 α 波，δ 波還在，所以 C 不對。A（REM 時肌肉放鬆）和 B（α 波來自視丘皮質迴路）依課本都對。",
+  "q": "答案為什麼是 C？A 和 B 哪裡錯？"
+ },
+ {
+  "k": "neuroscience/neuro-intro/nv-4-6",
+  "w": "把頸內動脈系統和基底動脈系統接起來的，課本寫的是後交通動脈（A）。考古答案是後大腦動脈（D）。",
+  "q": "connects two arterial systems 指的是哪一條？"
+ },
+ {
+  "k": "renal-endo-repro/female-repro/re-15-6",
+  "w": "肌上皮細胞在上皮和基底板之間，C 的描述依課本也對。考古答案是 E。",
+  "q": "C 的 myoid cells 是哪裡寫錯？"
+ },
+ {
+  "k": "renal-endo-repro/renal-physio/re-2-24",
+  "w": "醛固酮最有名的作用是增加 ENaC（D）。考古答案是 Na⁺/H⁺ 交換（B）。",
+  "q": "circulatory aldosterone 加速的是 ENaC 還是 Na⁺/H⁺ 交換？兩個都有的話怎麼選？"
+ }
+]

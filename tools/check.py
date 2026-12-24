@@ -23,6 +23,19 @@ for s in json.loads((R / "index.json").read_text())["subjects"]:
             j = json.loads((d / f"{f}.figure.json").read_text())
             if not (d / j["image"]).exists(): bad.append(f'缺少圖檔 {j["image"]}')
             if any(not (0 <= l["x"] <= 100 and 0 <= l["y"] <= 100) for l in j["labels"]): bad.append(f"標籤位置超出範圍 {f}")
+import re as _re
+occ = 0
+for f in R.glob("*/*.occ.json"):
+    for o in json.loads(f.read_text(encoding="utf-8")):
+        if not (R.parent/"assets/ax"/(o["n"]+".webp")).exists(): bad.append(f"認圖缺圖 {o['n']}")
+        if len({l[0] for l in o["L"]}) != len(o["L"]) or len(o["L"]) < 4: bad.append(f"認圖選項不足或重複 {f.name} {o['n']}")
+        for l in o["L"]:
+            occ += l[5]
+            if l[5] and not (l[4] and l[2] and l[3] and _re.fullmatch("[a-z0-9-]+", l[0])): bad.append(f"認圖標籤不完整 {o['n']} {l[1]}")
+            if any(not (-1 <= b[0] <= 100 and -1 <= b[1] <= 100 and b[2] > 0 and b[3] > 0) for b in l[4]): bad.append(f"認圖標籤位置不對 {o['n']} {l[1]}")
+for d in json.loads((R/"doubt.json").read_text(encoding="utf-8")):
+    s, c, i = d["k"].split("/")
+    if not any(q["id"] == i for q in json.loads((R/s/f"{c}.questions.json").read_text(encoding="utf-8"))): bad.append(f"疑問題找不到 {d['k']}")
 from bundle import build
 for d in R.iterdir():
     if d.is_dir() and (not (d / "all.json").exists() or (d / "all.json").read_text() != build(d)): bad.append(f"{d.name}/all.json 不是最新的，先跑 tools/bundle.py")
@@ -36,4 +49,4 @@ if shutil.which("node"):
     for f in [*(R.parent/"assets").glob("*.js"), R.parent/"sw.js"]:
         r = subprocess.run(["node", "--check", str(f)], capture_output=True, text=True)
         if r.returncode: bad.append(f"程式語法錯誤 {f.name}：{r.stderr.splitlines()[-4:]}")
-print("\n".join(bad) or f"通過，共 {n} 題"); sys.exit(bool(bad))
+print("\n".join(bad) or f"通過，共 {n} 題，另有認圖 {occ} 題"); sys.exit(bool(bad))

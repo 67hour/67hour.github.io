@@ -59,7 +59,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
   const coming=()=>all().filter(x=>x.at>Date.now()).sort((a,b)=>a.at-b.at);
   const put=x=>{x.up=Date.now();S.exams=[...(S.exams||[]).filter(y=>y.id!==x.id),x];mirror();save()};
   /* 舊版每科一個日期（S.exam）：平時首頁和複習排程還在用，兩邊保持一致 */
-  function mirror(){const m={};for(const x of coming().reverse())for(const y of x.scope)m[y.sid]=x.at;for(const x of S.exams||[])for(const y of x.scope)if(!m[y.sid])delete S.exam[y.sid];Object.assign(S.exam,m);S.exmig={...S.exmig,...m}}
+  function mirror(){const m={};for(const x of coming().reverse())for(const y of x.scope)m[y.sid]=x.at;for(const x of S.exams||[])for(const y of x.scope)if(!m[y.sid]&&S.exam[y.sid]){delete S.exam[y.sid];last1("exam",y.sid,0)}for(const k in m)if(S.exam[k]!==m[k])last1("exam",k,1);Object.assign(S.exam,m);S.exmig={...S.exmig,...m}}
   function adopt(){let ch=0;S.exams||=[];S.exmig||={};for(const [sid,at] of Object.entries(S.exam)){const s=subject(sid);if(!s||!(at>Date.now())||S.exmig[sid]===at)continue;const old=S.exams.find(x=>!x.gone&&x.scope.length===1&&x.scope[0].sid===sid);S.exmig[sid]=at;ch=1;if(old){old.at=at;old.up=Date.now()}else S.exams.push({id:"m-"+sid,title:s.title,at,scope:[{sid,ch:partCh(s)}],nat:false,src:"all",daily:null,up:Date.now()})}if(ch)save()}
   const partCh=s=>partOf(s)==="all"?null:inPart(s,chapters(s)).filter(c=>c.ready&&!c.nat).map(c=>c.id);
   const free=sid=>{const s=subject(sid);return{id:"free-"+sid,title:s.title,at:null,free:1,scope:[{sid,ch:partCh(s)}],nat:!!S.natq,src:"all"}};
@@ -162,7 +162,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
       function check(){
         const ok=right(x,[...sel]),v=un(it.u);opts.forEach((b,i)=>{b.disabled=true;b.removeAttribute("aria-pressed");if(blind){if(sel.has(i))b.setAttribute("aria-pressed","true")}else if(x.ans.includes(i))b.classList.add("ok");else if(sel.has(i))b.classList.add("no")});conf?.remove();
         if(!rest){
-          R.q.shift();grade(x.key,ok,it.seen!=null);if(S.guess?.[x.key]){delete S.guess[x.key]}if(!R.seen.includes(x.key))R.seen.push(x.key);
+          R.q.shift();grade(x.key,ok,it.seen!=null);if(S.guess?.[x.key]){delete S.guess[x.key];last1("guess",x.key,0)}if(!R.seen.includes(x.key))R.seen.push(x.key);
           if(it.seen==null){st.k++;ok?v.r++:v.w++;if(ok&&!v.ok.includes(x.key)&&!it.re)v.ok.push(x.key)}else if(ok&&it.need<=1)v.fix=(v.fix||0)+1;
           const again=!blind&&(st.t==="retest"||st.t==="mix");it.need=ok?it.need-1:2;it.b=(it.b||0)+1;const back1=again&&it.need>0&&it.b<5;if(back1)R.q.splice(Math.min(ok?5:3,R.q.length),0,{...it,seen:it.seen??ok});
           if(!ok&&!blind&&v.w>=2&&u?.sec&&!R.learned.includes(u.k))R.q.unshift({learn:u.k,why:"這節連錯兩題，先看重點"});
@@ -170,7 +170,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
           R.cur={it:{...it},pick:[...sel],ok,back1};R.log.push([x.key,ok?1:0,st.t,it.seen==null?1:0]);keep(R)}
         head();
         if(blind){if(!R.q.length&&R.miss?.length){R.q=R.miss.map(z=>({...z,need:1,seen:false}));R.miss=null;st.t="mix";st.mock=1;keep(R)}return next()}
-        const g=el("button",{type:"button","aria-pressed":String(!!S.guess?.[x.key]),onclick(){const on=!S.guess?.[x.key];S.guess||={};if(on){S.guess[x.key]=1;v.g++}else{delete S.guess[x.key];v.g=Math.max(0,v.g-1)}this.setAttribute("aria-pressed",String(on));this.textContent=on?"記下了：這題是猜的":"我是猜的";keep(R)}},S.guess?.[x.key]?"記下了：這題是猜的":"我是猜的");
+        const g=el("button",{type:"button","aria-pressed":String(!!S.guess?.[x.key]),onclick(){const on=!S.guess?.[x.key];S.guess||={};last1("guess",x.key,on);if(on){S.guess[x.key]=1;v.g++}else{delete S.guess[x.key];v.g=Math.max(0,v.g-1)}this.setAttribute("aria-pressed",String(on));this.textContent=on?"記下了：這題是猜的":"我是猜的";keep(R)}},S.guess?.[x.key]?"記下了：這題是猜的":"我是猜的");
         const c=R.cur,more=c.back1?(ok?"再答對一次就過關。":"隔幾題會再出現，補對兩次才過關。"):ok?"":st.t==="probe"||st.t==="back"||it.recall?"等一下會換一題再考這個觀念。":"";
         res.replaceChildren(explain(x,ok,false,[...sel],1,""),more?el("p",{class:"mut"},more):"",u?.sec?el("p",{class:"fxsec"},"這題考的是　",el("a",{class:"lnk",href:"#/"+u.sec,onclick(){R.cur.y=scrollY;keep(R);S.ret={h:"#/go",t:Date.now()};save()}},u.sec.startsWith("nat")||u.t===x.r?.[1]?x.r?.[1]||u.t:x.r?.[1]||u.t)):"",bar(el("button",{class:"pri",onclick:()=>{keys=()=>{};next()}},"下一題",kbd("Enter")),ok?g:null));
         keys=e=>{if(e.key==="Enter"){e.preventDefault();keys=()=>{};next()}if(e.key.toLowerCase()==="g"&&ok)g.click()};
