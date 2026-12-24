@@ -1018,7 +1018,7 @@ const V={
     else if(tab==="quiz")body=chQuiz(k,c,qs,()=>nx("quiz"));
     else if((calm||sec)&&d.teach&&!tab){
       const w=el("p",{class:"cta"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"));const q=window.Cell?.quip("read",{sid:s.id});if(q)w.after(q)}},S.step[k]?.teach?"再讀完一次了":"這章讀懂了"));
-      Guide.sid=s.id;const t=Guide.teach(d.teach,g,d.flow,d.qs,d.nat),R=lastRun()||runs().filter(x=>!x.done&&x.cur).sort((a,b)=>b.t-a.t)[0];
+      Guide.sid=s.id;Guide.cid=c.id;const t=Guide.teach(d.teach,g,d.flow,d.qs,d.nat),R=lastRun()||runs().filter(x=>!x.done&&x.cur).sort((a,b)=>b.t-a.t)[0];
       body=reader(t,s,c,[w,beside(s,c),el("p",{class:"mut src"},"教材來源："+(/^依據/m.test(d.teach)?"見這一頁開頭的「依據」":"課程講義、上課內容、共筆和歷屆考題")+"。"+(d.upd?`最後更新 ${d.upd}。`:"")+"內容由 AI 協助整理，還沒有老師校對，和老師說的不同時以老師為準。")]);
       if(sec){const ret=S.ret&&Date.now()-S.ret.t<36e5?S.ret.h:R?.cur?"#/run/"+R.id:null;if(ret)body.push(el("div",{class:"retbar"},el("a",{class:"btn pri",href:ret},ret==="#/go"?"回到這回合":ret==="#/power"?"回到護照":"回到剛才那一題")));
         if(BACKY==null)setTimeout(()=>{const h=t.querySelectorAll(":scope>h2")[sec-1];if(h){h.classList.add("aim");h.scrollIntoView({block:"start"})}},120)}

@@ -187,7 +187,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
   async function brief(d,sid,cid,n){
     const b=d.teach.split(/^## /m)[n]||"",i=b.indexOf("\n"),t=b.slice(0,i).replace(/^\d+\. /,""),L=b.slice(i+1).split("\n").filter(l=>l.trim()),txt=L.filter(l=>!/^(::|>|\||-|#|依據)/.test(l)),flow=L.find(l=>l.startsWith("::flow")),vs=L.find(l=>l.startsWith("::vs")),tb=L.filter(l=>l.startsWith("|")),ls=L.filter(l=>l.startsWith("- "));
     let core=txt[0]||"";const cut=core.match(/^.+?。(?:.{0,46}?。)?/);if(core.length>110&&cut)core=cut[0];
-    const mini=x=>{const a=Guide.teach(x,null,null,null);return [...a.children]},g=await Guide.load(subject(sid)),kn=g?.know?.find(k=>k.ch.includes(cid)&&k.x&&(()=>{try{return new RegExp(k.re,"i").test(t)}catch{return false}})()),body=[];
+    const mini=x=>{Guide.sid=sid;Guide.cid=cid;const a=Guide.teach(x,null,null,null);return [...a.children]},g=await Guide.load(subject(sid)),kn=g?.know?.find(k=>k.ch.includes(cid)&&k.x&&(()=>{try{return new RegExp(k.re,"i").test(t)}catch{return false}})()),body=[];
     if(core)body.push(...mini(core).map(e=>{e.classList.add("fxcore");return e}));if(vs)body.push(...mini(vs));else if(tb.length)body.push(...mini(tb.join("\n")));if(flow&&(!vs||!core))body.push(...mini(flow));if(!core&&!vs&&!flow&&ls.length)body.push(...mini(ls.slice(0,4).join("\n")));
     return{t,body,trap:kn?.x?.replace(/\*\*/g,"")||null};
   }

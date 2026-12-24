@@ -737,7 +737,7 @@ A 型肝炎|hepatitis A
 毛細胞|hair cell
 半規管|semicircular canal
 橢圓囊|utricle
-球囊|saccule
+球囊|saccule|micro-immuno=spherule
 鼓膜|tympanic membrane
 耳咽管|auditory tube
 鐙骨|stapes
@@ -789,7 +789,7 @@ A 型肝炎|hepatitis A
 莖乳突孔|stylomastoid foramen
 眶上裂|superior orbital fissure
 眶下裂|inferior orbital fissure
-乳突|mastoid process|digestive=
+乳突|mastoid process|digestive=;micro-immuno=
 莖突|styloid process
 海綿竇|cavernous sinus
 上矢狀竇|superior sagittal sinus
@@ -1373,7 +1373,7 @@ A 型肝炎|hepatitis A
 精原細胞|spermatogonium
 初級精母細胞|primary spermatocyte
 次級精母細胞|secondary spermatocyte
-間質細胞|interstitial cell|musculoskeletal=mesenchymal cell
+間質細胞|interstitial cell|musculoskeletal=mesenchymal cell;intro-human=mesenchymal cell
 頂體|acrosome
 卵子|ovum
 初級卵母細胞|primary oocyte
@@ -2045,3 +2045,69 @@ A 型肝炎|hepatitis A
 竇陰道球|sinovaginal bulb
 腸繫膜下|
 腸繫膜上|
+肺泡表面張力素|pulmonary surfactant
+胸肩峰動脈|thoracoacromial artery
+前中後腸|
+腹腔動脈幹|celiac trunk
+肛門靜脈|
+腹胰管|ventral pancreatic duct
+背胰管|dorsal pancreatic duct
+泌尿直腸隔|urorectal septum
+升降結腸|
+胸心包膜|pleuropericardial membrane
+電突觸|electrical synapse
+化學突觸|chemical synapse
+單突觸|monosynaptic
+重輕鏈|
+冷膿瘍|cold abscess
+胸鎖乳突|
+肩胛舌骨肌|omohyoid
+肩胛舌骨|
+肌外膜|epimysium
+肌束膜|perimysium
+肌內膜|endomysium
+粗細肌絲|
+艾立克次體|
+巨食道|megaesophagus
+巨結腸|megacolon
+囊尾蚴|cysticercus
+腳突|foot process
+磷脂質|phospholipid
+葡萄糖苷酶|glucosidase
+乳糜微粒血症|chylomicronemia
+肝竇狀隙|hepatic sinusoid
+內收大肌裂孔|adductor hiatus
+主動脈剝離|aortic dissection
+耳咽管扁桃腺|tubal tonsil
+耳咽管扁桃體|tubal tonsil
+食道閉鎖|esophageal atresia
+直腸子宮陷凹|rectouterine pouch
+梅毒腫|gumma
+普利昂病|prion disease
+賁門失弛症|achalasia
+小腦鐮|falx cerebelli
+大腦鐮|falx cerebri
+橫突棘肌|transversospinales
+舌骨舌肌|hyoglossus
+舌骨舌|
+莖突舌|
+卵巢冠|epoophoron
+睪丸網|rete testis
+脊髓圓錐|conus medullaris
+肋骨間神經|intercostal nerve
+腎小管腎絲球回饋|tubuloglomerular feedback
+心間盤|intercalated disc
+氣管食道瘻管|tracheoesophageal fistula
+氣管食道|
+陽離子通道|cation channel
+陰離子通道|anion channel
+硝酸甘油|nitroglycerin
+靜脈壓扁|
+動脈壓扁|
+動脈壓力|arterial pressure
+靜脈壓力|venous pressure
+主動脈壓力|aortic pressure
+胸膜腔壓|pleural pressure
+肋膜腔壓|pleural pressure
+左心室壓力|left ventricular pressure
+右心房壓力|right atrial pressure

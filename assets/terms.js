@@ -7,18 +7,19 @@ const Terms=(()=>{
   const PRE="性型抗類前後上下左右內外大小副深淺總次初原偽假反去多單半雙亞極腹背旁蛋宿母胰胃肝腎巴盤枕殖州淨廓貓豬犬牛羊鼠",POST="炎症瘤癌酶素體膜管孔核節支叢根腺縫溝窩結肌骨角柄嵴樣性型期病化原科屬菌酸板區壁門端緣頭頸部線系臟絲徑弓翼粗幹竇旁腔梳粒";
   let Z,E;const built=()=>{if(Z)return;Z=new RegExp(`(${long(TERM_ZH)})(\\*\\*)?(?: ?（([^（）]*)）)?`,"g");E=new RegExp(`(${long(TERM_EN)})(s?)(\\*{0,2})(?![A-Za-z0-9\\-’'₀-₉])`,"gi")};
   /* 不能動的區段：連結、行內程式、公式、括號 */
-  const holes=s=>{const h=[];for(const m of s.matchAll(/!?\[[^\]]*\]\([^)]*\)|`[^`]*`|\$[^$]+\$|https?:\S+/g))h.push([m.index,m.index+m[0].length]);let d=0,b=0;for(let i=0;i<s.length;i++){if(s[i]==="（"||s[i]==="("){if(!d++)b=i}else if((s[i]==="）"||s[i]===")")&&d&&!--d)h.push([b,i+1])}return h},inH=(h,i)=>h.some(([a,b])=>i>=a&&i<b);
-  const fix=(s,key="")=>{
+  const holes=s=>{const h=[];for(const m of s.matchAll(/\[\[[^\]]*\]\]|!?\[[^\]]*\]\([^)]*\)|`[^`]*`|\$[^$]+\$|https?:\S+/g))h.push([m.index,m.index+m[0].length]);let d=0,b=0;for(let i=0;i<s.length;i++){if(s[i]==="（"||s[i]==="("){if(!d++)b=i}else if((s[i]==="）"||s[i]===")")&&d&&!--d)h.push([b,i+1])}return h},inH=(h,i)=>h.some(([a,b])=>i>=a&&i<b);
+  const fix=(s,key="",seen=new Set(),row="")=>{
     if(!s||typeof s!=="string")return s;built();
-    const seen=new Set(),h=holes(s);
+    const h=holes(s);
     let out=s.replace(Z,(m,z,b0,p,at)=>{
       if(inH(h,at))return m;
       /* 後面的 ** 是開頭不是結尾，或作者自己已經寫了英文，就整個留著 */
       const bold=b0||"";if(bold&&s.slice(0,at).split("**").length%2)return m;
       let en=TERM_ZH[z];for(const[k,v]of Object.entries(TERM_SCOPE[z]||{}))if(key.startsWith(k))en=v;
-      if(!en)return m;
+      if(!en||row.includes(en.toLowerCase()))return m;
       const a=s[at-1]||"",n=s[at+z.length]||"",near=s.slice(at+z.length,at+z.length+en.length+8);
-      if(p==null&&(/^\*{0,2} ?[（(]?[A-Za-z]/.test(near)||near.toLowerCase().includes(en.toLowerCase())||s.slice(Math.max(0,at-en.length-6),at).toLowerCase().includes(en.toLowerCase())))return m;
+      if(p==null&&(/^\*{0,2} ?[（(]?[A-Za-z]/.test(near)||near.toLowerCase().includes(en.toLowerCase())||new RegExp("(^|[^a-z])"+esc(en.toLowerCase())).test(s.slice(Math.max(0,at-en.length-6),at).toLowerCase())))return m;
+      /* 「膈神經管橫膈」的管是動詞 */if(z==="神經管"&&/(條|運動|[^的從由與和時因給在層成連是閉受中是。，、：；「（|>\s*→－／]體?|由體|主)$/.test(s.slice(Math.max(0,at-3),at)))return m;
       if(PRE.includes(a)&&a||n&&POST.includes(n)||/^(囊|動脈|靜脈|神經|韌帶|淋巴結|切跡)/.test(s.slice(at+z.length,at+z.length+3)))return m;
       const lead=HZ.test(s.slice(0,at).replace(/\*\*$/,"").slice(-1))&&!s.slice(0,at).endsWith("**")||/[A-Za-z0-9）]$/.test(s.slice(0,at))?" ":"";
       const q=p==null?"":p,isEn=q&&/[A-Za-z]/.test(q)&&!HZ.test(q),same=isEn&&(norm(q)===norm(en)||norm(q).startsWith(norm(en))||norm(en).startsWith(norm(q))&&q.length>4);
@@ -35,7 +36,15 @@ const Terms=(()=>{
       /* 不用 lookbehind：舊的 iPhone 看不懂 */
       if(inH(h2,at)||/[A-Za-z0-9α-ω\-.’']$/.test(src.slice(0,at)))return m;
       const z=TERM_EN[e]||(e.length>4?TERM_EN[e.toLowerCase()]:0),before=src.slice(0,at),after=src.slice(at+m.length);
-      if(!z||seen.has(z)||/^\s?[（(]/.test(after)||/^ ?[A-Za-z+=]/.test(after)||/[A-Za-z][.,]? \*{0,2}$/.test(before)||before.slice(-14).includes(z)||after.slice(0,8).includes(z))return m;
+      if(!z||seen.has(z)||row.includes(z)||/^\s?[（(]/.test(after)||/^ ?[A-Za-z+=]/.test(after)||/[A-Za-z][.,]? \*{0,2}$/.test(before)||before.slice(-14).includes(z)||after.slice(0,8).includes(z))return m;
       seen.add(z);return`${m}（${z}）`}).replace(/） (?=[\u4e00-\u9fff])/g,"）").replace(/([\u4e00-\u9fff])\*\*(?=[A-Za-z])/g,(m,c,at,all)=>all.slice(0,at+1).split("**").length%2?c+" **":c+"** ")};
+  /* 課文：一行就是一段，每段第一次寫全；表格一列算一段，同一列已經有英文就不動。標題、圖號、題號、依據不動 */
+  const lesson=(src,key)=>{return src.split("\n").map(l=>{
+    if(!l.trim()||/^(## |依據|\|[\s|:-]+$)/.test(l))return l;
+    if(l[0]==="|"){return safe(l,key,new Set(),l.toLowerCase())}
+    const m=/^::(\w+) ?/.exec(l);if(!m)return safe(l,key);
+    if(m[1]==="img"){const p=l.split("|");return p.length>3?p.slice(0,3).join("|")+"|"+safe(p.slice(3).join("|"),key):l}
+    return["flow","vs","story","because","ask"].includes(m[1])?m[0]+safe(l.slice(m[0].length),key):l}).join("\n")};
   /* 換名詞出錯也不能讓解析打不開 */
-  return{fix:(s,k)=>{try{return fix(s,k)}catch(e){console.warn("名詞對照",e);return s}}}})();
+  const safe=(...a)=>{try{return fix(...a)}catch(e){console.warn("名詞對照",e);return a[0]}};
+  return{fix:(s,k)=>safe(s,k),lesson}})();

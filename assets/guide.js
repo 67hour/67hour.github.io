@@ -24,6 +24,7 @@ window.Guide=(()=>{
   /* [[章]] 或 [[科目/章]] 變成連結 */
   const lnk=t=>{const d=el("span");t.split(/(\[\[[^\]]+\]\])/).forEach(p=>{const m=/^\[\[(.+)\]\]$/.exec(p);if(!m)return p&&d.append(bold(p));const a=m[1].split("/"),s=a[1]?subject(a[0]):IX.subjects.find(s=>s.id===Guide.sid)||null,S1=s?.chapters.some(c=>c.id===a[a.length-1])?s:IX.subjects.find(s=>s.chapters.some(c=>c.id===a[a.length-1])),c=S1?.chapters.find(c=>c.id===a[a.length-1]);if(c)d.append("「",el("a",{href:`#/${S1.id}/${c.id}`},c.title),"」")});return d};
   function teach(src,g,flow,qs,nat){
+    src=Terms.lesson(src,Guide.sid+"/"+(Guide.cid||""));
     const box=el("article",{class:"teach"}),heads=[];let buf=[];const st=Object.fromEntries(secStats(qs||[]).map(x=>[x.k.split("/s").pop(),x]));
     /* 國考題是用文字比對對到這一節的，所以說「可能相關」 */
     const natbar=i=>{const l=nat?.["s"+i];if(l)box.lastElementChild.append(el("button",{type:"button",class:"lnk",onclick:async()=>{const it=[];for(const k of l){const q=await find(k);q&&usable(q)&&it.push({q})}goRun(it,{title:"國考：這一節",back:[location.hash,"回教材"],note:"和這一節可能相關的國考題。"})}},`國考可能相關 ${l.length} 題`))};
@@ -38,7 +39,7 @@ window.Guide=(()=>{
       if(!m){buf.push(l);continue}
       flush();const [,k,x]=m;
       if(k==="flow")box.append(el("ol",{class:"chain"},x.split(" > ").map(p=>{const [a,b]=cut(p,"|");return el("li",{},el("b",{},bold(a)),b?el("span",{},bold(b)):null)})));
-      else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},a),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
+      else if(k==="vs")box.append(el("div",{class:"versus"},x.split("||").map(p=>{const [a,b]=cut(p,"|");return el("div",{},el("b",{},bold(a)),el("ul",{},b.split(";").map(i=>el("li",{},bold(i.trim())))))})));
       else if(k==="fig"&&g){const [a,b]=x.split(".");box.append(fig(g.lessons[a-1].f[b-1]))}
       else if(k==="pic"&&qs)box.append(photos(x.split(",").map(n=>qs.find(q=>q.id==="ph"+n.trim())).filter(Boolean)));
       else if(k==="q"&&qs){const l=x.split(",").map(n=>qs.find(q=>q.id===n.trim())).filter(Boolean);if(l.length)box.append(el("div",{class:"pastqs"},el("p",{class:"mut"},l.every(q=>q.source==="本站練習")?"自己練練看":l.some(q=>q.source==="本站練習")?"考古與練習":"考古這樣考"),l.slice(0,l.length>3?2:3).map(pastq),l.length>3?el("button",{type:"button",class:"moreq",onclick(e){e.currentTarget.replaceWith(...l.slice(2).map(pastq))}},`再看 ${l.length-2} 題`):null))}
