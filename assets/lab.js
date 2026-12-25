@@ -89,3 +89,38 @@ const Station=(()=>{
   return{page:()=>S.stn?run():setup(),same};
 })();
 V.station=()=>Station.page();
+
+/* 第一次用：四步都看真的紀錄打勾，做完或收起來就不再出現 */
+const tourSteps=next=>{
+  const n=Object.keys(S.q).length,read=Object.values(S.step).some(x=>x.teach||x.read);
+  return [["讀完一章的「上課」","從頭講一遍，不用先預習",read,next?"#/"+next.k:"#/learn"],
+    ["做 5 題",n&&n<5?`做了 ${n} 題`:"做完一題就看解析，錯了沒關係",n>=5,next?.d.qs.length?`#/${next.k}/quiz`:"#/practice"],
+    ["看一眼錯題本","答錯的會自己收進來",!!S.tourw,"#/wrong"],
+    ["登入","想換手機或電腦接著讀才需要",!!Cloud.user,"#/account"]];
+};
+const tourOn=()=>S.tour===1&&S.mode==="calm"&&!tourSteps().every(x=>x[2]);
+function tourBox(next){
+  if(!tourOn())return null;const l=tourSteps(next),i=l.findIndex(x=>!x[2]);
+  return el("section",{class:"tour","aria-label":"第一次用"},el("div",{class:"tourhd"},el("h2",{},"第一次用"),el("a",{href:"#/start"},"完整說明"),el("button",{type:"button",class:"lnk",onclick(){S.tour=2;save();route()}},"收起來")),
+    el("ol",{},l.map(([a,b,ok,h],j)=>el("li",{class:ok?"ok":j===i?"now":null},el("a",{href:h},el("i",{"aria-hidden":"true"},ok?"✓":""+(j+1)),el("b",{},a,ok?el("span",{class:"sr"},"（完成）"):null),el("span",{},b))))));
+}
+V.start=async()=>{
+  const go=(m,h)=>()=>{mode(m);location.hash==="#"+h?route():location.hash="#"+h},step=(ic,t,d,h,go)=>el("li",{},ICON(ic),el("div",{},el("h3",{},t),el("p",{},d),h?el("a",{href:h},go):null)),qa=(q,...a)=>el("details",{class:"unit"},el("summary",{},el("b",{},q)),el("div",{class:"qa"},...a.map(x=>typeof x==="string"?el("p",{},x):x)));
+  return [el("h1",{},"怎麼用"),el("p",{class:"lead"},"平時一章一章讀，快考了切到衝刺。看完這頁大約一分鐘。"),
+    el("section",{class:"how"},el("h2",{},"平時"),el("ol",{},
+      step("","打開首頁，按「開始讀」","它會告訴你接下來讀哪一章。想自己挑，去「學習」。","#/learn","看所有科目"),
+      step("learn","一章分成讀、背、練","「讀」從頭講一遍，「背」是必背卡和考點，「練」是考古題。每一節最後都能直接練那一節。"),
+      step("review","答錯的會自己收好","收在錯題本裡，之後會在「複習」再出現。今天不做也沒關係。","#/wrong","看錯題本"),
+      step("exam","想知道準備好了沒，去模擬考","選科目和題數就能開始，時間到會自動交卷，考完一起看解析。","#/exam","去模擬考"))),
+    el("section",{class:"how sp"},el("h2",{},"快考了"),el("p",{},"按上面的「衝刺」。先選你剩多少時間，它會排好摸底、補強、回測，只練考古常出的。沒讀完也可以用。"),el("button",{type:"button",onclick:go("sprint","/")},"切到衝刺")),
+    el("section",{},el("h2",{},"常見的問題"),
+      qa("一定要登入嗎？","不用。不登入時，紀錄只存在這台裝置的瀏覽器，清掉瀏覽器資料就會不見。","登入後，手機和電腦會接著同一份進度。",el("p",{},el("a",{href:"#/account"},"登入或看同步狀態"))),
+      qa("內容可以相信嗎？","課文和解析是 AI 依共筆、考古題和公開授權的課本整理的，目前還沒有老師查核。和上課講的不一樣時，以老師為準。",el("p",{},el("a",{href:"#/trust"},"看查核進度和改過的地方"))),
+      qa("發現寫錯了怎麼辦？","登入後，在題目解析下面按「回報這題」，寫一句哪裡怪就好。","沒登入時會帶你到 GitHub 留言，那裡要有 GitHub 帳號。"),
+      qa("英文看不懂，或想練全英文？","做題時可以換成中英對照、全英文，或中文為主加英文名詞。課文裡的專有名詞第一次出現時，都會寫成英文（中文）。"),
+      qa("國考題在哪裡？","平常不會混進來。在科目頁打開「加入國考題」就會一起出，想單獨做可以去模擬考的一階國考。"),
+      qa("怎麼放到手機桌面？","iPhone：用 Safari 打開，按「分享」，選「加入主畫面」。","Android：用 Chrome 打開，按右上角的選單，選「加到主畫面」。"),
+      qa("找不到某個名詞？","按上面的放大鏡，中文、英文、縮寫都能搜。電腦可以按 Ctrl K。"),
+    ),
+    el("p",{class:"cta"},el("a",{class:"btn pri",href:"#/"},Object.keys(S.step).length?"回首頁":"開始用"))];
+};

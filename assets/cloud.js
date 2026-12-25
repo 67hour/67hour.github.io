@@ -15,6 +15,7 @@ const Cloud=(()=>{
     /* 收藏、猜測、考試日期：看最後一次是加上還是拿掉，拿掉的不會被另一台救回來 */
     o.tg={...b.tg};for(const k in a.tg||{})if(Math.abs(a.tg[k])>=Math.abs(o.tg[k]||0))o.tg[k]=a.tg[k];for(const k in o.tg)if(o.tg[k]<0){const i=k.indexOf(":");delete o[k.slice(0,i)]?.[k.slice(i+1)]}
     /* 考試取最後改的那份，刪除也算一次修改；護照的章取最早那天 */
+    if(a.tour||b.tour)o.tour=Math.max(a.tour||0,b.tour||0);
     const E={};for(const x of [...(b.exams||[]),...(a.exams||[])])if(!E[x.id]||(x.up||0)>=(E[x.id].up||0))E[x.id]=x;o.exams=Object.values(E);o.pass={...b.pass};for(const k in a.pass||{})o.pass[k]=Math.min(a.pass[k],o.pass[k]||1/0);
     const u=(x,y,f)=>[...new Map([...(y||[]),...(x||[])].map(v=>[f(v),v])).values()];
     o.log=u(a.log,b.log,v=>v[0]+v[1]).sort((x,y)=>x[1]-y[1]).slice(-5000);o.exh=u(a.exh,b.exh,v=>v.t).sort((x,y)=>y.t-x.t).slice(0,40);return o;
