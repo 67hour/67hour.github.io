@@ -4,9 +4,9 @@ const Keys=(()=>{
     "做題時":[[["1","–","7"],"選答案（或按 A–G）"],[["Enter"],"下一題；多選題是確認"],[["→"],"下一題"],[["S"],"收藏這題"],[["T"],"換題目語言"],[["空白鍵"],"翻卡"],[["Esc"],"離開，回到剛才讀的地方"]],
     "讀課文時":[[["Enter"],"下一節，讀完就到下一章"],[["J"],"下一節"],[["K"],"上一節"],[["G"],"練現在這一節"],[["1","–","3"],"切換讀、背、練；再按一次換下一頁"],[["["],"上一章"],[["]"],"下一章"]],
     "模擬考":[[["1","–","4"],"選答案"],[["←"],"上一題"],[["Enter","→"],"下一題"],[["F"],"標記待檢查"]],
-    "到處都能用":[[["/"],"搜尋"],[["H"],"首頁"],[["N"],"隨便學一點新的"],[["P"],"練習"],[["R"],"複習"],[["X"],"模擬考"],[["V"],"實力"],[["D"],"深色或淺色"],[["?"],"打開這張表"]]};
-  const GO={KeyH:"#/",KeyN:"#/surprise",KeyP:"#/practice",KeyR:"#/review",KeyX:"#/exam",KeyV:"#/power"};
-  const at=()=>document.querySelector(".exam")?"模擬考":document.querySelector(".drill,.qcard .ans")?"做題時":document.querySelector(".chtabs")?"讀課文時":null;
+    "到處都能用":[[["/"],"搜尋"],[["H"],"首頁"],[["L"],"學習：所有科目"],[["N"],"隨便學一點新的"],[["P"],"練習"],[["R"],"複習"],[["X"],"模擬考"],[["V"],"實力"],[["D"],"深色或淺色"],[["?"],"打開這張表"]]};
+  const GO={KeyH:"#/",KeyL:"#/learn",KeyN:"#/surprise",KeyP:"#/practice",KeyR:"#/review",KeyX:"#/exam",KeyV:"#/power"};
+  const at=()=>document.querySelector(".exam")?"模擬考":document.querySelector(".drill,.qcard .ans")?"做題時":document.querySelector(".chnav")?"讀課文時":null;
   function help(){
     if(document.querySelector("dialog.keys"))return;const now=at(),g=el("dialog",{class:"keys","aria-label":"快捷鍵"}),k=Object.keys(L).sort((a,b)=>(b===now)-(a===now));
     g.append(el("h2",{tabindex:-1,autofocus:true},"快捷鍵"),...k.map(t=>el("section",{},el("h3",{},t,t===now?el("small",{},"現在這一頁"):null),el("dl",{},L[t].map(([a,b])=>el("div",{},el("dt",{},a.map(x=>x==="–"?"–":el("kbd",{},x))),el("dd",{},b)))))),el("div",{class:"cta"},el("button",{type:"button",class:"pri",onclick:()=>g.close()},"知道了")));

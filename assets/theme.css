@@ -515,3 +515,7 @@ html[data-mode][data-theme]{
   & .newv>:is(button,.btn,.lnk){flex:none;white-space:nowrap}& .newv{position:fixed;z-index:30;left:50%;translate:-50% 0;bottom:24px;display:flex;align-items:center;gap:14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 30px #0003;padding:10px 16px;width:max-content;max-width:calc(100vw - 24px);font-size:16px}
 }
 @media(max-width:760px){html[data-mode][data-theme] .newv{bottom:calc(76px + env(safe-area-inset-bottom))}}
+
+/* v59：首頁和學習分開 */
+html[data-mode][data-theme]{& .tochd.one{margin-top:0}& .tochd.one h1{margin:0}& .again{margin-top:34px}}
+@media(max-width:380px){html[data-mode][data-theme] #links :is(a,.lb){font-size:12px}}
