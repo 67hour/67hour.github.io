@@ -186,3 +186,20 @@ vancomycin|萬古黴素
 heparin|肝素
 ambisense|雙向性
 peptidoglycan|肽聚糖
+# v61 重點頁
+spermatogenesis|精子生成
+spermiogenesis|精子變形
+epiblast|上胚層
+hypoblast|下胚層
+holocrine|全泌型
+merocrine|局泌型
+apocrine|頂泌型
+mandibular fossa|下頷窩
+pterion|翼點
+promyelocyte|前骨髓細胞
+myelocyte|骨髓細胞
+metamyelocyte|後骨髓細胞
+metencephalon|後腦
+myelencephalon|末腦
+prolactin|泌乳素
+potential space|潛在空間

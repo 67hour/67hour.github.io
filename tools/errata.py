@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """套用醫學內容修正，並留下勘誤紀錄 data/errata.json。
 修正檔格式（一筆之間空一行）：
-  @ 科目/章[.notes|.map|.q] | 類別 | 來源代號,來源代號
+  @ 科目/章[.notes|.map|.q|.occ] | 類別 | 來源代號,來源代號
   - 原文（要和檔案裡的某一段完全一樣，而且只出現一次；開頭用 -* 表示全部取代）
   + 改成（可以接多行 +）
   ! 為什麼改
@@ -13,8 +13,8 @@ log=json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else []
 key=lambda e:json.dumps(e["edits"],ensure_ascii=False,sort_keys=True)
 have={key(e) for e in log};bad=[];n=0
 def target(t):
-    m=re.match(r"([\w-]+)/([\w-]+)(?:\.(notes|map|teach|q))?$",t);s,c,k=m.groups();k=k or "teach"
-    return D/s/(f"{c}.questions.json" if k=="q" else f"{c}.{k}.txt")
+    m=re.match(r"([\w-]+)/([\w-]+)(?:\.(notes|map|teach|q|occ))?$",t);s,c,k=m.groups();k=k or "teach"
+    return D/s/(f"{c}.questions.json" if k=="q" else f"{c}.occ.json" if k=="occ" else f"{c}.{k}.txt")
 for fn in sys.argv[1:]:
     for b in re.split(r"\n\s*\n",pathlib.Path(fn).read_text(encoding="utf-8")):
         L=[l for l in b.split("\n") if l.strip() and l[0]!="#"]

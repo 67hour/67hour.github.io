@@ -534,3 +534,14 @@ html[data-mode][data-theme]{
 }
 @media(max-width:900px){html[data-mode][data-theme]{& .tour ol{grid-template-columns:1fr 1fr}}}
 @media(max-width:760px){html[data-mode][data-theme]{& .tour ol{grid-template-columns:1fr}}}
+
+/* v61：實力頁不用紅字、錯題列表、練習頁、手機表格 */
+html[data-mode][data-theme]{
+  & .wrongs.rec b{font-weight:500;line-height:1.55}& .termh{font-size:18px;margin:18px 0 6px}& details.unit>.toc{margin:4px 0 0;border-top:0}
+  & .start.filter .opts{margin-top:18px}& .start.filter .fld{margin-block:0 14px}& .start.filter .fld .tabs{margin:4px 0 0}& main nav.tabs{justify-content:flex-start;gap:8px}
+}
+html[data-mode=calm][data-theme]{& .pnum :is(.fix,.lapse) .n{color:var(--ink)}& main .stamp:is(.fix,.lapse) small{color:var(--mut);font-weight:600}& .vst:is(.fix,.lapse) b{color:var(--ink)}}
+@media(max-width:760px){html[data-mode][data-theme]{
+  & .md :is(th,td),& .tw.md :is(th,td){min-width:0;padding:9px 7px;overflow-wrap:anywhere}& .md td:first-child,& .md th:first-child{padding-left:2px}
+  & .stk thead{display:none}& .stk,& .stk tbody{display:block}& .stk tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px;padding:14px 0;border-bottom:1px solid var(--line)}& .stk th{grid-column:1/-1;border:0;padding:0;text-align:left}& .stk td{border:0;padding:0;text-align:left;font-size:17px}& .stk td::before{content:attr(data-l);display:block;font-size:13.5px;color:var(--mut)}
+}}

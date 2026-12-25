@@ -36,7 +36,7 @@ const Terms=(()=>{
       /* 不用 lookbehind：舊的 iPhone 看不懂 */
       if(inH(h2,at)||/[A-Za-z0-9α-ω\-.’']$/.test(src.slice(0,at)))return m;
       const z=TERM_EN[e]||(e.length>4?TERM_EN[e.toLowerCase()]:0),before=src.slice(0,at),after=src.slice(at+m.length);
-      if(!z||seen.has(z)||row.includes(z)||/^\s?[（(]/.test(after)||/^ ?[A-Za-z+=]/.test(after)||/[A-Za-z][.,]? \*{0,2}$/.test(before)||before.slice(-14).includes(z)||after.slice(0,8).includes(z))return m;
+      if(!z||seen.has(z)||row.includes(z)||/^\s?[（(]/.test(after)||/^ ?(?!==)[A-Za-z+=]/.test(after)||/[A-Za-z][.,]? \*{0,2}$/.test(before)||before.slice(-14).includes(z)||after.slice(0,8).includes(z))return m;
       seen.add(z);return`${m}（${z}）`}).replace(/） (?=[\u4e00-\u9fff])/g,"）").replace(/([\u4e00-\u9fff])\*\*(?=[A-Za-z])/g,(m,c,at,all)=>all.slice(0,at+1).split("**").length%2?c+" **":c+"** ")};
   /* 課文：一行就是一段，每段第一次寫全；表格一列算一段，同一列已經有英文就不動。標題、圖號、題號、依據不動 */
   const lesson=(src,key)=>{return src.split("\n").map(l=>{

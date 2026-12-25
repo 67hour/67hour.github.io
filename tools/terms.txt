@@ -811,7 +811,7 @@ A 型肝炎|hepatitis A
 椎間盤|intervertebral disc
 橫突|transverse process
 橫突孔|transverse foramen
-棘突|spinous process
+棘突|spinous process|micro-immuno=spike
 齒突|dens
 髓核|nucleus pulposus
 纖維環|anulus fibrosus
@@ -1420,7 +1420,7 @@ A 型肝炎|hepatitis A
 側板中胚層|lateral plate mesoderm
 軸旁中胚層|paraxial mesoderm
 中間中胚層|intermediate mesoderm
-體節|somite
+體節|somite|parasitology=proglottid
 骨節|sclerotome
 神經管|neural tube
 神經板|neural plate
@@ -2111,3 +2111,14 @@ A 型肝炎|hepatitis A
 肋膜腔壓|pleural pressure
 左心室壓力|left ventricular pressure
 右心房壓力|right atrial pressure
+胸膜液|pleural fluid
+肋膜液|pleural fluid
+漿膜液|serous fluid
+胸腺嘧啶激酶|thymidine kinase
+尿素呼氣試驗|urea breath test
+吸氣喘鳴|inspiratory stridor
+心內膜下|subendocardium
+結膜下|subconjunctiva
+血吸蟲卵|schistosome egg
+蛔蟲卵|Ascaris egg
+癲癇波|epileptiform discharge

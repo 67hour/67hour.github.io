@@ -1,6 +1,6 @@
 # 醫學內容勘誤紀錄
 
-共 83 筆，已全部修正。53 筆附上打開對照過的來源，30 筆來源待補。沒有任何一筆經過老師或真人確認。
+共 85 筆，已全部修正。55 筆附上打開對照過的來源，30 筆來源待補。沒有任何一筆經過老師或真人確認。
 
 由 `python3 tools/report.py` 從 `data/errata.json` 產生。網站上在「教材查核 → 勘誤紀錄」可以搜尋。
 
@@ -943,3 +943,31 @@
 
 - 為什麼：和課文一致：其他屬也有產孢菌，只是醫學上較少考。
 - 根據：[OpenStax《Microbiology》4.4 Gram-Positive Bacteria](https://openstax.org/books/microbiology/pages/4-4-gram-positive-bacteria)
+
+## E084　呼吸循環系統・呼吸系統解剖與肺的血液供應、人體概論・人體結構概論
+
+2026-12-25　定義錯誤　狀態：已修正
+
+| 原本 | 改成 |
+|---|---|
+| 拳頭是肺，貼著拳頭那層是臟層，外面那層是壁層，中間的空氣就是肋膜腔。所以兩層在肺門連在一起，而肺其實在腔的外面。 | 拳頭是肺，貼著拳頭那層是臟層，外面那層是壁層；兩層在肺門連在一起，所以肺其實在腔的外面。比喻只到這裡：氣球裡有空氣，正常的肋膜腔（胸膜腔）沒有。它是 potential space（潛在空間），兩層幾乎貼著，中間只有薄薄一層胸膜液，沒有游離空氣。空氣跑進去，就是氣胸。 |
+| 兩層可以互相滑動，中間有空隙。 | 兩層沒有黏死，隔著薄薄一層胸膜液，可以互相滑動。 |
+| 肋膜腔裡只有幾毫升液體。 | 正常的胸膜液很少，每公斤體重約 0.1–0.2 mL，遠遠不到半滿。 |
+| 漿膜像拳頭壓進氣球：貼著拳頭（器官）的是臟層，外面那層是壁層。 | 漿膜像拳頭壓進氣球：貼著拳頭（器官）的是臟層，外面那層是壁層。氣球只用來看兩層怎麼包，正常兩層之間是一點點漿膜液，沒有空氣。 |
+| 想像拳頭壓進氣球：貼著拳頭的是臟層，外面那層是壁層。 | 想像拳頭壓進氣球：貼著拳頭的是臟層，外面那層是壁層。<br>氣球只用來看兩層怎麼包，不代表中間有空氣。以胸膜腔為例，它是 potential space（潛在空間）：兩層幾乎貼著，正常只有薄薄一層胸膜液，沒有游離空氣。 |
+| 【必懂】漿膜兩層：貼器官的是臟層，貼體壁的是壁層，中間有液體潤滑。 | 【必懂】漿膜兩層：貼器官的是臟層，貼體壁的是壁層，中間有液體潤滑。<br><br>【易錯陷阱】胸膜腔是潛在空間（potential space）：正常只有薄薄一層胸膜液，沒有游離空氣。空氣跑進去就是氣胸。 |
+| 兩層中間的空隙，只有一點液體。 | 兩層之間的潛在空間，正常只有薄薄一層液體，沒有空氣。 |
+
+- 為什麼：原本的詳解把氣球比喻裡的空氣說成胸膜腔的內容。正常的胸膜腔是潛在空間，只有薄層胸膜液，沒有游離空氣；有空氣是氣胸。OpenStax 22.3 節把胸膜腔內壓寫成腔內「空氣」的壓力，容易造成同樣的誤解，所以這裡不採用那句。
+- 根據：[OpenStax《Anatomy and Physiology 2e》22.2 The Lungs](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)；[StatPearls《Anatomy, Thorax, Pleurae（PMID 31082123，說明胸膜腔是潛在空間）》](https://pubmed.ncbi.nlm.nih.gov/31082123/)；[StatPearls《Anatomy, Thorax, Lung Pleura And Mediastinum（說明正常只有極少量漿液、空氣進入即為氣胸）》](https://www.ncbi.nlm.nih.gov/books/NBK519048/)；[StatPearls《Pleurisy（正常胸膜液量 0.1–0.2 mL/kg）》](https://www.ncbi.nlm.nih.gov/books/NBK558958/)
+
+## E085　人體概論・人體結構概論
+
+2026-12-25　過度簡化　狀態：已修正
+
+| 原本 | 改成 |
+|---|---|
+| 肺就是靠這層液體被胸壁拉著張開。空氣跑進去，黏力消失，肺就縮掉（氣胸）。 | 以胸膜腔為例，液體的表面張力加上腔內的負壓，讓肺跟著胸壁張開。空氣跑進去，兩層分開、負壓消失，肺就靠自己的彈性往內縮（氣胸）。 |
+
+- 為什麼：原本只寫「黏力消失」。肺塌陷還牽涉到負壓消失和肺本身的彈性回縮，也和呼吸生理那一章的說法一致。
+- 根據：[OpenStax《Anatomy and Physiology 2e》22.2 The Lungs](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)；[StatPearls《Pneumothorax（空氣進入後壓力差消失、肺塌陷）》](https://www.ncbi.nlm.nih.gov/books/NBK441885/)；[StatPearls《Anatomy, Thorax, Lung Pleura And Mediastinum（說明正常只有極少量漿液、空氣進入即為氣胸）》](https://www.ncbi.nlm.nih.gov/books/NBK519048/)
