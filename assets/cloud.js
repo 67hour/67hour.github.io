@@ -13,6 +13,7 @@ const Cloud=(()=>{
     o.day={...b.day};for(const k in a.day||{}){const x=o.day[k]||[0,0];o.day[k]=[Math.max(x[0],a.day[k][0]),Math.max(x[1],a.day[k][1])]}
     o.fav={...b.fav,...a.fav};o.exam={...b.exam,...a.exam};o.guess={...b.guess,...a.guess};o.conf={...b.conf,...a.conf};if(a.att||b.att){o.att={...b.att};for(const k in a.att||{})o.att[k]=Math.max(a.att[k],o.att[k]||0)}if(a.rgd||b.rgd)o.rgd={...b.rgd,...a.rgd};
     /* 收藏、猜測、考試日期：看最後一次是加上還是拿掉，拿掉的不會被另一台救回來 */
+    for(const k in b.tg||{})if(k.startsWith("fav:")&&b.tg[k]>Math.abs(a.tg?.[k]||0)){const i=k.slice(4);if(b.fav?.[i])o.fav[i]=b.fav[i]}/* 不熟程度取最後改的 */
     o.tg={...b.tg};for(const k in a.tg||{})if(Math.abs(a.tg[k])>=Math.abs(o.tg[k]||0))o.tg[k]=a.tg[k];for(const k in o.tg)if(o.tg[k]<0){const i=k.indexOf(":");delete o[k.slice(0,i)]?.[k.slice(i+1)]}
     /* 考試取最後改的那份，刪除也算一次修改；護照的章取最早那天 */
     if(a.tour||b.tour)o.tour=Math.max(a.tour||0,b.tour||0);

@@ -545,3 +545,10 @@ html[data-mode=calm][data-theme]{& .pnum :is(.fix,.lapse) .n{color:var(--ink)}& 
   & .md :is(th,td),& .tw.md :is(th,td){min-width:0;padding:9px 7px;overflow-wrap:anywhere}& .md td:first-child,& .md th:first-child{padding-left:2px}
   & .stk thead{display:none}& .stk,& .stk tbody{display:block}& .stk tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px;padding:14px 0;border-bottom:1px solid var(--line)}& .stk th{grid-column:1/-1;border:0;padding:0;text-align:left}& .stk td{border:0;padding:0;text-align:left;font-size:17px}& .stk td::before{content:attr(data-l);display:block;font-size:13.5px;color:var(--mut)}
 }}
+
+/* v62：不熟程度、練習設定 */
+html[data-mode][data-theme]{
+  & .lvb>.tabs{margin:0;gap:8px;flex-wrap:wrap;flex-basis:100%}& .lvb button{display:inline-flex;align-items:center;gap:8px}& .lvb button b{font-variant-numeric:tabular-nums}
+  & .pfl .opts>.fld,& .pfl .opts>.sw{margin:0 0 16px}& .pfl .opts>summary+.fld{margin-top:8px}& .pfl .chs>.tabs{margin:4px 0 12px}& .pfl :is(.opts,.chs){margin:0}& .filter.pfl{display:block;margin-top:18px}& .filter.pfl>.filter{display:grid;gap:20px}& .pfl .fld{gap:6px;margin:0}& .pfl .tabs{margin:0}& .pfl .chs p{margin:0 0 8px;font-size:15px}& .pfl .opts input[type=search]{width:100%;max-width:420px}
+}
+@media(max-width:760px){html[data-mode][data-theme]{& .lvb>.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}& .cfb.lvb .tabs button{flex-direction:column;justify-content:center;padding:8px 2px;gap:0;white-space:nowrap;font-size:14.5px}& .pfl [aria-label=題數] .tabs{gap:6px}& .pfl [aria-label=題數] button{padding-inline:10px}}}
