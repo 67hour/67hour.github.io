@@ -48,3 +48,7 @@ EPSP、IPSP 大小不一、會衰減、可以加總；**只有動作電位是全
 - catecholamine 是 dopamine、norepinephrine、epinephrine；**histamine 和 serotonin 不是**。
 - NMDA 受體在靜止時被 **Mg²⁺** 堵住，要同時有 glutamate 和去極化才開。
 - MAO inhibitor 讓 monoamine 變多；SSRI 擋的是 serotonin 的回收。
+
+## 9. 臨床：噴完農藥，一直流口水
+
+::case 農夫噴藥後流口水、流眼淚、拉肚子，瞳孔縮得很小，心跳很慢。接著肌肉抽動，然後沒力氣。 || 為什麼會同時出現這麼多不同的症狀？ || organophosphate（有機磷）擋住 acetylcholinesterase（乙醯膽鹼酯酶），ACh 拆不掉，一直堆積 > 堆在 muscarinic（蕈毒鹼）受體：流口水、縮瞳、心跳慢、支氣管收縮 > 堆在 nicotinic（菸鹼）受體：肌肉先抽動，後來沒力 > 沒力影響到呼吸肌，是致命的原因之一 || atropine 只擋 muscarinic，救得了分泌物和心跳，救不了肌肉無力。pralidoxime 可以把酵素救回來，但要早給。 || 來源|pha:7.6,bio:38.4

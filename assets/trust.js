@@ -67,6 +67,6 @@ const Trust=(()=>{
       el("h2",{},"自動檢查"),el("p",{},`程式檢查了 ${T.q} 題：題號、答案、選項、翻譯、圖片和連結。結果：${Object.entries(r.audit).filter(([,v])=>v).map(([k,v])=>`${k} ${v}`).join("、")||"沒有問題"}。這只代表格式沒壞，不代表醫學內容正確。`),
       el("p",{},"看到不對的地方，在題目下面或每章最後按「回報」。")];
   }
-  return{vary,foot,q,regrade,page,load,doubt:k=>DB.has(k)};
+  return{vary,foot,q,regrade,page,load,cites,doubt:k=>DB.has(k)};
 })();
 V.trust=t=>Trust.page(t);

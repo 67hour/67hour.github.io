@@ -100,3 +100,7 @@
 ## 11. 國考還會問
 - 髖關節的血主要來自 **medial circumflex femoral artery**；股骨頸骨折會切斷它，股骨頭就壞死。
 - 大腿後面的十字吻合（cruciate anastomosis）由 medial、lateral circumflex、inferior gluteal 和第一條 perforating artery 組成，**不含 superior gluteal**。
+
+## 12. 臨床：跌倒用手撐，X 光正常
+
+::case 滑板跌倒用手掌撐地，手腕痛。壓 anatomical snuffbox（解剖鼻煙壺）特別痛，X 光看不到骨折。 || X 光正常，為什麼還是要固定？ || 鼻煙壺的底是 scaphoid（舟狀骨），它是最常骨折的腕骨 > 剛斷時裂縫很細，X 光可能看不到 > 舟狀骨的血主要從遠端進來，再往近端走 > 斷在中間，近端那塊就斷了血，會 avascular necrosis（缺血性壞死） || 鼻煙壺壓痛就先當骨折處理，固定後再追蹤影像。漏掉的代價是骨頭長不起來。 || 來源|ap:8.2

@@ -60,3 +60,7 @@
 ## 10. 國考還會問
 - supraspinatus 開始外展的前 15 度，之後換 deltoid，超過 90 度要靠 serratus anterior 和 trapezius 轉肩胛骨。
 - long thoracic nerve 壞掉，serratus anterior 沒力，肩胛骨翹起來（winged scapula）。
+
+## 11. 臨床：半夜手麻到醒，甩一甩就好
+
+::case 50 歲打字員半夜拇指、食指、中指麻到醒來，甩手會好一點。拇指根部的肌肉變扁，但手掌心的感覺正常。 || 手掌心也是正中神經管的，為什麼不會麻？ || median nerve（正中神經）和九條屈肌腱一起擠在 carpal tunnel（腕隧道）裡 > 肌腱腫起來，最怕壓的是神經，所以手指先麻 > 管手掌心的 palmar cutaneous branch（掌皮枝）在隧道以前就分出去，從上面走，沒有被壓 > 神經壓久了，大魚際肌萎縮 || 手指麻而手掌心正常，問題在腕隧道。手掌心也麻，就要往更上面找。 || 來源|ap:11.5

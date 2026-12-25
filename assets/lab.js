@@ -1,6 +1,12 @@
 "use strict";
 /* 比較表總整理、跑台計時練習 */
 
+/* ---------- 臨床案例：先看情境自己想，再看推理。情境都是本站編的，不是真的病人 ---------- */
+const caseBox=(x,t)=>{const p=x.split("||").map(y=>y.trim()),src=(p[4]||"").replace(/^來源\|/,"").split(",").map(y=>y.trim()).filter(Boolean),c=el("p",{class:"cites"});
+  return el("section",{class:"case"},t||null,el("p",{class:"scn"},Guide.inl(p[0])),el("details",{ontoggle(){if(this.open&&!c.textContent)Trust.load().then(()=>c.replaceChildren("根據　",...Trust.cites(src))).catch(()=>c.textContent="來源讀不到，連上網路再試。")}},el("summary",{},el("b",{},Guide.inl(p[1])),el("small",{},"先自己想，再點開")),el("ol",{},p[2].split(" > ").map(y=>el("li",{},Guide.inl(y)))),el("p",{class:"take"},Guide.inl(p[3])),c))};
+const caseList=async s=>{const l=[];for(const c of inPart(s,chapters(s)).filter(c=>c.ready&&c.teach)){const t=(await chapter(s.id,c.id)).teach,m=t.match(/^## (\d+)\. 臨床：(.+)\n+::case (.+)$/m);if(m)l.push({c,n:+m[1],t:m[2],x:m[3]})}return l};
+V.cases=async id=>{const s=subject(id),l=await caseList(s);return [el("p",{class:"mut"},el("a",{href:"#/"+id},s.title)),el("h1",{},"臨床案例"),l.length?el("p",{},"每一章一個。先想清楚為什麼，再點開看推理。情境是本站編的教學例子，不是真的病人，也不能拿來診斷。"):el("p",{},"這個範圍還沒有案例。"),parts(s),...l.map(({c,n,t,x})=>caseBox(Terms.fix(x.slice(0,x.indexOf("|| 來源|")),s.id+"/"+c.id)+x.slice(x.indexOf("|| 來源|")),el("div",{class:"cshd"},el("h2",{},t),el("a",{class:"mut",href:`#/${s.id}/${c.id}/s${n}`},c.title))))]};
+
 /* ---------- 比較表：把課文裡的對照和表格收在一起，可以遮住考自己 ---------- */
 V.compare=async id=>{
   const list=IX.subjects.filter(s=>chapters(s).some(c=>c.ready&&c.teach)),s=subject(id);

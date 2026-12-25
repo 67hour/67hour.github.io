@@ -5,8 +5,8 @@
 import json,re,sys,pathlib,datetime,collections
 R=pathlib.Path(__file__).resolve().parent.parent;D=R/"data";J=lambda p:json.loads(p.read_text(encoding="utf-8"))
 IX=J(D/"index.json");SRC=J(D/"sources.json");ERR=J(D/"errata.json");DBT={x["k"] for x in J(D/"doubt.json")}
-A=collections.OrderedDict((k,[]) for k in ["題號重複","沒有題幹","缺答案","答案超出範圍","單選題卻有多個答案","空白選項","選項重複","選項少於兩個","缺題目來源","翻譯選項數量不符","逐選項解析數量不符","正解被寫成錯的理由","錯誤選項沒寫理由","詳解寫的答案和正解不同","缺圖","課文引用不存在的題目","連結的章節不存在","引用不存在的來源","不可能的配分","有爭議題找不到","重複題的答案互相矛盾","缺詳解（校內）","缺詳解（國考）","題目重複收錄"])
-FATAL=set(list(A)[:9])|{"逐選項解析數量不符","正解被寫成錯的理由","缺圖","課文引用不存在的題目","連結的章節不存在","引用不存在的來源","不可能的配分","有爭議題找不到","重複題的答案互相矛盾","翻譯選項數量不符"}
+A=collections.OrderedDict((k,[]) for k in ["題號重複","沒有題幹","缺答案","答案超出範圍","單選題卻有多個答案","空白選項","選項重複","選項少於兩個","缺題目來源","翻譯選項數量不符","逐選項解析數量不符","正解被寫成錯的理由","錯誤選項沒寫理由","詳解寫的答案和正解不同","缺圖","課文引用不存在的題目","連結的章節不存在","引用不存在的來源","案例格式不完整","不可能的配分","有爭議題找不到","重複題的答案互相矛盾","缺詳解（校內）","缺詳解（國考）","題目重複收錄"])
+FATAL=set(list(A)[:9])|{"逐選項解析數量不符","正解被寫成錯的理由","缺圖","課文引用不存在的題目","連結的章節不存在","引用不存在的來源","案例格式不完整","不可能的配分","有爭議題找不到","重複題的答案互相矛盾","翻譯選項數量不符"}
 ans=lambda q:q["answer"] if isinstance(q.get("answer"),list) else [] if q.get("answer") is None else [q["answer"]]
 subs={s["id"]:s for s in IX["subjects"]};chaps={(s["id"],c["id"]) for s in IX["subjects"] for c in s["chapters"]};allc={c for _,c in chaps}
 Q={};ch=[];norm=lambda t:re.sub(r"[\W_]+","",t).lower();same=collections.defaultdict(list)
@@ -54,7 +54,7 @@ for k in DBT:
 for e in ERR:
     for x in e["src"]:
         if x not in SRC:A["引用不存在的來源"].append(e["id"]+" "+x)
-sent=vary=0
+sent=vary=ncase=csrc=0
 for s,c,L in ch:
     f=D/s["id"]/f'{c["id"]}.teach.txt'
     if not f.exists():continue
@@ -68,7 +68,12 @@ for s,c,L in ch:
             for x in P.get("來源","").split(","):
                 if x.strip() and x.strip() not in SRC:A["引用不存在的來源"].append(f"{at}：{x.strip()}")
             if not {"現行"}&set(P) and not {"另一套"}&set(P):A["引用不存在的來源"].append(f"{at}：並列說法沒有寫現行")
-        sent+=len([x for x in re.split("[。；;]",re.sub(r"^(::\w+|## .*|依據.*)","",l)) if len(x.strip())>5]) if not l.startswith(("::q","::img","::real","::draw","::pic")) else 0
+        if l.startswith("::case "):
+            ncase+=1;P=[x.strip() for x in l[7:].split("||")];ks=[x.strip() for x in P[-1].partition("|")[2].split(",") if x.strip()];csrc+=bool(ks)
+            if len(P)!=5 or not all(P) or P[2].count(" > ")<2 or not P[-1].startswith("來源|"):A["案例格式不完整"].append(at)
+            for x in ks:
+                if x not in SRC:A["引用不存在的來源"].append(f"{at}：{x}")
+        sent+=len([x for x in re.split("[。；;]",re.sub(r"^(::\w+|## .*|依據.*)","",l)) if len(x.strip())>5]) if not l.startswith(("::case","::q","::img","::real","::draw","::pic")) else 0
     for m in re.findall(r"\[\[([^\]]+)\]\]",t):
         p=m.split("/")
         if (len(p)>1 and tuple(p[-2:]) not in chaps) or (len(p)==1 and p[0] not in allc):A["連結的章節不存在"].append(f"{at}：{m}")
@@ -85,7 +90,7 @@ for s in IX["subjects"]:
     if not L:continue
     T=[c for x,c,_ in taught if x["id"]==s["id"]];ks=[f'{s["id"]}/{c["id"]}' for c in T];nq=sum(len(q) for _,q in L)
     per.append({"id":s["id"],"t":s["title"],"ch":len(T),"read":sum(k in READ for k in ks),"q":nq,"ex":sum(bool((q.get("explain") or "").strip()) for _,l in L for q in l),"fix":sum(any(x["at"].startswith(s["id"]+"/") for x in e["edits"]) for e in ERR),"src":sum(bool(e["src"]) and any(x["at"].startswith(s["id"]+"/") for x in e["edits"]) for e in ERR),"vary":sum((D/s["id"]/f'{c["id"]}.teach.txt').read_text(encoding="utf-8").count("::vary") for c in T),"doubt":sum(k.startswith(s["id"]+"/") for k in DBT)})
-tot={k:sum(p[k] for p in per) for k in ("ch","read","q","ex","vary","doubt")};tot.update(fix=len(ERR),src=sum(bool(e["src"]) for e in ERR),human=0,sent=sent,sources=len(SRC),subjects=len([p for p in per if p["id"]!="nat-1"]))
+tot={k:sum(p[k] for p in per) for k in ("ch","read","q","ex","vary","doubt")};tot.update(fix=len(ERR),src=sum(bool(e["src"]) for e in ERR),human=0,sent=sent,cases=ncase,casesrc=csrc,sources=len(SRC),subjects=len([p for p in per if p["id"]!="nat-1"]))
 bad={k:v for k,v in A.items() if k in FATAL and v}
 if "--write" in sys.argv:
     old=J(D/"review.json") if (D/"review.json").exists() else {}

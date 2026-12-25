@@ -87,3 +87,7 @@
 - 膽囊**沒有 submucosa 和 muscularis mucosae**；黏膜往肌層凹進去叫 Rokitansky–Aschoff sinus。
 - 肝的 **stellate（Ito）cell** 存維生素 A，受傷時變成做纖維的細胞，就是肝硬化的開始。
 - PAS 染色下，黏液細胞染成**紫紅色**，因為醣很多。
+
+## 10. 臨床：手腳麻、走路不穩，原來是胃的問題
+
+::case 60 歲女性很累、臉色蒼白，手腳麻、走路不穩。MCV 118 fL。胃體切片看不到 parietal cell（壁細胞）。 || 胃的細胞不見，為什麼會貧血又手麻？ || 壁細胞做胃酸，也做 intrinsic factor（內在因子） > B12 要和內在因子結合，才能在 terminal ileum（迴腸末端）吸收 > 沒有 B12，DNA 做不好，紅血球長得很大卻不分裂，所以貧血 > B12 也用來維持 myelin（髓鞘），所以手腳麻、走路不穩 || 這是 pernicious anemia（惡性貧血），是自體免疫攻擊壁細胞。只補葉酸，貧血會好看一點，神經卻繼續壞，所以要先驗 B12。 || 來源|ap:23.4

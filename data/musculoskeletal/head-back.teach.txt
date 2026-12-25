@@ -59,3 +59,7 @@
 - V3 除了四條咀嚼肌，還管 **tensor tympani、tensor veli palatini**、mylohyoid 和 digastric 前腹。
 - 其他的 palate 肌肉都是 X；其他的舌肌都是 XII，只有 **palatoglossus** 是 X。
 - 唯一打開聲門的是 **posterior cricoarytenoid**，兩邊都癱就會窒息。
+
+## 12. 臨床：嬰兒的頭總是歪一邊
+
+::case 一個月大的嬰兒頭總是歪向右肩，臉卻轉向左邊。右邊脖子摸得到一條硬硬的肌肉。 || 是哪一邊的哪條肌肉太短？ || sternocleidomastoid（胸鎖乳突肌）從胸骨和鎖骨，往後上方連到同側的耳後 > 右邊收縮時，把右耳拉向右肩 > 同時把右耳後面往前拉，所以臉轉向左邊 > 右邊肌肉纖維化變短，頭就卡在這個姿勢 || 是右邊的 SCM，叫 congenital muscular torticollis（先天性肌性斜頸）。多數靠早期伸展就會好。 || 來源|ap:11.3

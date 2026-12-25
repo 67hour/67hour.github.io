@@ -2,7 +2,7 @@
 const Keys=(()=>{
   const L={
     "做題時":[[["1","–","7"],"選答案（或按 A–G）"],[["Enter"],"下一題；多選題是確認"],[["→"],"下一題"],[["S"],"收藏這題"],[["T"],"換題目語言"],[["空白鍵"],"翻卡"],[["Esc"],"離開，回到剛才讀的地方"]],
-    "讀課文時":[[["Enter"],"下一節，讀完就到下一章"],[["J"],"下一節"],[["K"],"上一節"],[["G"],"練現在這一節"],[["1","–","9"],"切換上課、重點、心智圖等分頁"],[["["],"上一章"],[["]"],"下一章"]],
+    "讀課文時":[[["Enter"],"下一節，讀完就到下一章"],[["J"],"下一節"],[["K"],"上一節"],[["G"],"練現在這一節"],[["1","–","3"],"切換讀、背、練；再按一次換下一頁"],[["["],"上一章"],[["]"],"下一章"]],
     "模擬考":[[["1","–","4"],"選答案"],[["←"],"上一題"],[["Enter","→"],"下一題"],[["F"],"標記待檢查"]],
     "到處都能用":[[["/"],"搜尋"],[["H"],"首頁"],[["N"],"隨便學一點新的"],[["P"],"練習"],[["R"],"複習"],[["X"],"模擬考"],[["V"],"實力"],[["D"],"深色或淺色"],[["?"],"打開這張表"]]};
   const GO={KeyH:"#/",KeyN:"#/surprise",KeyP:"#/practice",KeyR:"#/review",KeyX:"#/exam",KeyV:"#/power"};
@@ -32,8 +32,10 @@ const Keys=(()=>{
       else if(e.key==="Escape"&&/^#\/run\//.test(location.hash)){const b=document.querySelector("main .backa");if(b){hit();b.click()}}
       return;
     }
-    if(document.querySelector(".chtabs")){
-      const d=/^(?:Digit|Numpad)([1-9])$/.exec(c);if(d){const t=document.querySelectorAll(".chtabs a")[d[1]-1];if(t){hit();t.click()}return}
+    if(document.querySelector("main .tri")){
+      const d=/^(?:Digit|Numpad)([1-9])$/.exec(c);if(d){let t=document.querySelectorAll("main .tri :is(a,button)")[d[1]-1];if(t){if(t.matches("[aria-current]")){const l=[...document.querySelectorAll(".chtabs a")],i=l.findIndex(x=>x.hasAttribute("aria-current"));t=l[(i+1)%l.length]||t}hit();t.click()}return}
+    }
+    if(document.querySelector(".chnav")){
       if(e.key==="Enter"&&!onCtl(e)){const [h,i]=sec();if(h.length){hit();if(i>=h.length-1||scrollY+innerHeight>=document.documentElement.scrollHeight-6)return side(1);move(1)}return}
       if(c==="KeyJ"&&move(1)||c==="KeyK"&&move(-1))return hit();
       if(c==="KeyG"){const [h,i]=sec();let x=h[Math.max(0,i)];while(x&&!x.matches(".secbar"))x=x.nextElementSibling;const a=x?.querySelector('a[href^="#/sec/"]');if(a){hit();a.click()}return}

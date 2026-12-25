@@ -75,3 +75,7 @@ Dopamine 同時加強直接、壓住間接，所以少了它就動不了。
 - 中腦以上受傷，紅核還在，手臂彎、腿直（decorticate）；**紅核以下**受傷，四肢都直（decerebrate）。
 - 脊髓右半邊斷（Brown-Séquard）：**右腳**無力、右邊失去震動和位置覺，**左邊**失去痛溫覺。
 - 和小腦直接相連的腦幹核是 **vestibular nuclei**，走 inferior cerebellar peduncle。
+
+## 10. 臨床：手在休息時抖，走路愈走愈小步
+
+::case 66 歲男性右手放著時像在搓藥丸，拿東西時反而不抖。動作變慢，走路小碎步，手肘彎起來像轉齒輪。 || 少了 dopamine，為什麼是「動不起來」？ || substantia nigra（黑質）的神經元死掉，紋狀體的 dopamine 變少 > direct pathway（直接路徑，幫忙開動）少了 D1 的鼓勵，變弱 > indirect pathway（間接路徑，負責煞車）少了 D2 的壓制，變強 > 兩邊加起來，視丘被壓得更緊，皮質不容易啟動動作 || 這是 Parkinson disease。dopamine 過不了血腦屏障，所以吃 levodopa，再加 carbidopa，避免在外面就被用掉。 || 來源|ap:13.2

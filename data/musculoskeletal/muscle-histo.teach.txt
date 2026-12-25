@@ -52,3 +52,7 @@
 ::q d-mus-muscle-histo-1,d-mus-muscle-histo-2,d-mus-muscle-histo-3
 ## 10. 國考還會問
 - 運動終板的肌膜有很深的 **junctional folds**，ACh receptor 集中在摺的頂端，acetylcholinesterase 在底部。
+
+## 11. 臨床：從地上站起來，要用手爬自己的腿
+
+::case 四歲男孩常跌倒，從地上站起來時要用手撐著小腿、大腿一路往上爬。小腿看起來很粗，CK 是正常的好幾十倍。 || 小腿變粗，為什麼反而沒力？ || dystrophin 把細胞裡的 actin 連到細胞膜和外面的基質 > 少了它，每次收縮都會扯破細胞膜，CK 就漏到血裡 > satellite cell（衛星細胞）一直修，後來跟不上 > 肌肉被脂肪和纖維取代，看起來粗，其實不是肌肉 || 這是 Duchenne muscular dystrophy，X 染色體隱性遺傳，所以多半是男孩。小腿變粗叫假性肥大。 || 來源|ap:10.3

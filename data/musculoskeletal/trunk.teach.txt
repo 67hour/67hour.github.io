@@ -55,3 +55,7 @@
 - superficial inguinal ring 是 **external oblique** 腱膜上的開口。
 - 腹壁皮下淺層的脂肪叫 Camper's fascia，深層膜狀的叫 Scarpa's fascia。
 - 胸椎高位脊髓受傷時肋間肌癱瘓，肺活量下降，但橫膈還在，所以還能呼吸。
+
+## 9. 臨床：寶寶一哭，鼠蹊就鼓起來
+
+::case 兩個月大男嬰哭的時候，右邊鼠蹊鼓起一包，延伸到陰囊，安靜時會消下去。 || 這包東西走哪條路下來的？ || 睪丸下降時，腹膜跟著拉出一條 processus vaginalis（鞘狀突） > 正常會封起來，沒封好就留下一條路 > 腸子從 deep inguinal ring（鼠蹊深環）進去，走完整條鼠蹊管到陰囊 > 深環在 inferior epigastric vessels（腹壁下血管）的外側 || 這是 indirect hernia（間接疝氣）。老人家腹壁變弱，從血管內側的 Hesselbach 三角直接凸出來的，是 direct hernia（直接疝氣）。 || 來源|

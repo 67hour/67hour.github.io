@@ -79,3 +79,7 @@ T 細胞在胸腺的功課：皮質先考「認不認得自己的 MHC」（**正
 ## 8. 國考還會問
 - parathyroid 的 **chief cell** 做 PTH；上面一對來自**第四**咽囊，下面一對來自**第三**咽囊，因為下面的跟著胸腺走得更遠。
 - 皮質由外到內 GFR：glomerulosa（aldosterone）、fasciculata（cortisol）、reticularis（androgen）。
+
+## 9. 臨床：產後大出血，之後一直沒有奶水
+
+::case 32 歲女性生產時大出血、休克。之後沒有奶水，月經也不來，怕冷又很累。 || 為什麼壞的是前葉，後葉通常沒事？ || 懷孕時前葉做 prolactin（泌乳素）的細胞變多，前葉變大，需要更多血 > 前葉的血主要從下視丘經 portal veins（門脈）下來，壓力本來就低 > 一休克，前葉先缺血壞死 > 後葉有自己的 inferior hypophyseal artery（下垂體動脈），所以多半沒事 || 這是 Sheehan syndrome。依序想前葉的激素：沒有 PRL 就沒奶水，沒有 FSH、LH 就沒月經，沒有 TSH 就怕冷，沒有 ACTH 最危險，要先補 cortisol。 || 來源|pop:26.1

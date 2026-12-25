@@ -49,3 +49,7 @@ T1–T11 前枝就是**肋間神經**，T7–T12 還往下管**腹肌**。
 - 臂叢上半（C5–C6）傷是 Erb palsy，手臂內轉下垂；下半（C8–T1）傷是 Klumpke palsy，手成爪形，可能合併 Horner syndrome。
 - **superior gluteal artery** 從 lumbosacral trunk 和 S1 之間穿過去。
 - phrenic nerve 是 C3–C5。
+
+## 9. 臨床：生的時候肩膀卡住，手臂垂著不動
+
+::case 新生兒生產時肩膀卡住，出生後右手臂垂在身旁，往內轉、手肘伸直、手掌朝後。手指還會抓。 || 是臂叢的哪一段受傷？ || 頭和肩膀被拉開，最上面的 upper trunk（上幹，C5、C6）被扯到 > 手臂外展和外轉靠 C5、C6，不見了，所以手臂垂著往內轉 > biceps（肱二頭肌）也靠 C5、C6，不能彎肘、也不能把手掌翻上來 > 手的小肌肉靠 C8、T1，沒有受傷，所以還會抓 || 這是 Erb palsy。如果是手被往上猛拉，傷到的是 C8、T1，手會變成爪子，叫 Klumpke palsy。 || 來源|

@@ -54,3 +54,7 @@ T1 → **頸上神經節** → 爬上頸內動脈 → 眼睛：散瞳肌、上�
 - common tendinous ring 裡面有 II、III、VI、nasociliary nerve；**IV、frontal、lacrimal 在環外**。
 - 四條直肌和 superior oblique 都從後面的環附近出發，**inferior oblique** 例外，從眼眶前內側的底部出發。
 - superior orbital fissure 走 III、IV、V1、VI；optic nerve 走 optic canal。
+
+## 9. 臨床：開車老是擦到兩邊
+
+::case 40 歲男性開車常擦到兩側，看正前方的字卻沒問題。戒指也愈來愈緊。 || 只有兩邊看不到，問題在哪裡？ || 看外側的光，會落在兩眼靠鼻子那半邊的視網膜 > 這些纖維都要在 optic chiasm（視交叉）中間換邊 > pituitary（腦下垂體）就在視交叉下面，腫瘤往上長，先壓到中間交叉的纖維 > 兩眼外側的視野就不見，中間還看得到 || 這叫 bitemporal hemianopia（雙顳側偏盲）。戒指變緊，是腫瘤分泌太多生長激素。 || 來源|ap:16.3

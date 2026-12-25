@@ -46,3 +46,7 @@ Purkinje 纖維名字有 fiber，卻是**心肌細胞**，不是膠原。移植�
 ::q d-car-cv-histo-1,d-car-cv-histo-2,d-car-cv-histo-3
 ## 8. 國考還會問
 - **pampiniform plexus** 的靜脈壁特別厚、肌肉多，用來冷卻進睪丸的動脈血。
+
+## 9. 臨床：撕裂一樣的胸痛，兩手血壓不同
+
+::case 35 歲男性很高、手指很長，突然胸口像被撕開，痛到背後。右手血壓 160，左手 110。 || 血管牆的哪一層出了問題？ || 大動脈的 tunica media（中膜）主要是一層層的 elastic fiber（彈性纖維） > 他的 fibrillin-1 有缺陷，彈性纖維不耐拉，這叫 Marfan syndrome > 內膜裂開，高壓的血鑽進中膜，把牆分成兩層，做出一條假的通道 > 假通道壓到左邊 subclavian artery（鎖骨下動脈）的開口，左手血壓就低 || 這是 aortic dissection（主動脈剝離）。問題在中膜，不是血管堵住，用抗凝血藥會更糟。 || 來源|

@@ -84,3 +84,7 @@ H 的前面是**方葉**，後面是**尾葉**。
 - 闌尾炎先痛肚臍（T10，內臟痛），發炎碰到壁層腹膜才移到右下腹。
 - portal triad 是 portal vein、hepatic artery、**bile duct**，不含 cystic duct。
 - 外痔在 pectinate line 以下，由 pudendal nerve 的分枝感覺，所以很痛。
+
+## 11. 臨床：肝硬化，突然吐出一大盆血
+
+::case 肝硬化病人突然吐出大量鮮血，肚子很大，肚臍周圍有彎彎曲曲的靜脈，脾臟摸得到。 || 肝的病，為什麼是食道流血？ || 肝變硬，portal vein（門靜脈）的血過不去，壓力變高 > 血改走和體循環相通的地方回心臟 > 食道下段：left gastric vein（胃左靜脈）接到 azygos（奇靜脈），這裡的靜脈很淺、很薄，撐大後就破 > 肚臍旁邊的靜脈也撐大，叫 caput medusae（水母頭）；脾臟的血也回不去，所以變大 || 門脈高壓最危險的是 esophageal varices（食道靜脈曲張）破掉。肝不好，凝血因子也做得少，血更難止。 || 來源|

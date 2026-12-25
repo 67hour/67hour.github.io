@@ -54,3 +54,7 @@
 - filtrate 要過三層：fenestrated endothelium、GBM、**slit diaphragm**（nephrin）。
 - **macula densa** 在遠曲小管起點，感覺 NaCl；放 renin 的是入球小動脈的 **JG cell**。交感神經直接接到 JG cell，用 β₁。
 - 集尿管和輸尿管來自 **ureteric bud**，腎小球到遠曲小管來自 metanephric blastema。
+
+## 8. 臨床：早上眼皮腫，尿有很多泡泡
+
+::case 五歲男孩早上眼皮腫，尿有很多泡泡。血裡白蛋白很低，尿蛋白很多。腎臟切片在光學顯微鏡下看起來正常。 || 光學顯微鏡看不到，問題在哪一層？ || 過濾的牆有三層：內皮、基底膜、podocyte（足細胞）的腳 > 電子顯微鏡看到足細胞的腳攤平了，縫隙和負電都壞了 > 白蛋白帶負電，原本會被擋住，現在漏到尿裡 > 血裡白蛋白少，水留不住，加上腎臟留鈉，所以水腫；肝拚命做蛋白，血脂也跟著高 || 這是 minimal change disease，是孩子最常見的 nephrotic syndrome（腎病症候群），多數對類固醇反應很好。 || 來源|pha:33.1

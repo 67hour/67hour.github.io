@@ -71,3 +71,7 @@ C 形的缺口有**氣管肌**，咳嗽時縮起來讓氣流更快。分岔處�
 - 右肺的 horizontal fissure 對著**第 4 肋軟骨**；兩肺的 oblique fissure 從 T3–T4 棘突走到第 6 肋軟骨。
 - **internal laryngeal nerve** 穿過 thyrohyoid membrane，管聲帶**以上**的感覺；以下是 recurrent laryngeal nerve。
 - 鼻竇開口：frontal、maxillary、anterior 和 middle ethmoid 都進 **middle meatus**；nasolacrimal duct 進 inferior meatus。
+
+## 11. 臨床：吃花生嗆到，右邊一直有咻咻聲
+
+::case 三歲孩子邊跑邊吃花生，突然嗆咳。之後右胸有咻咻聲，X 光右肺比左肺大、比較黑。 || 為什麼在右邊？堵住了怎麼還會變大？ || 右邊的 main bronchus（主支氣管）比較寬、比較短、比較直，東西容易掉進去 > 吸氣時支氣管撐開，空氣從花生旁邊擠進去 > 吐氣時支氣管縮小，花生剛好塞住，空氣出不來 > 只進不出，右肺就愈來愈大 || 這是 foreign body aspiration（異物吸入）。站著多掉到右下葉，躺著多掉到右下葉的上段。突然發生、只有一邊的喘鳴，不要當成氣喘。 || 來源|

@@ -61,3 +61,7 @@
 - 開著的 ductus arteriosus 靠 **prostaglandin E** 維持。要它關，用 indomethacin；要它開，給 PGE₁。
 - foramen ovale 的門片是 **septum primum**，門框是 septum secundum。
 - azygos vein 的根部來自右側 **posterior cardinal vein**。
+
+## 11. 臨床：一哭就發紫，蹲下來會好
+
+::case 兩歲孩子一哭鬧，嘴唇就發紫。他常常玩到一半就蹲下來，蹲著顏色會變好。 || 蹲下為什麼有用？ || 分隔主動脈和肺動脈的中隔長得太偏前面，一次造成四個問題，叫 tetralogy of Fallot（法洛四重症） > 右心室出口變窄，血很難去肺，就從心室中隔的洞跑到左邊 > 沒帶氧的血混進主動脈，所以發紫 > 蹲下時腿的動脈被折到，全身阻力變高，血比較不想往左跑，就有更多血去肺 || 發紫的程度看右心室出口有多窄。蹲下是孩子自己找到的辦法，靠的是提高全身血管阻力。 || 來源|ap:19.1
