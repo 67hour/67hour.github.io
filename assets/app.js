@@ -247,6 +247,7 @@ function drill(items,done,o={}){
       out.replaceChildren(explain(x,ok,false,[...sel],0,it.need>0?(ok?"再答對一次就過關。":"隔幾題會再出現，補對兩次才過關。"):""),favbar(x,ok),Crowd.line(x)||"",report(x),rest?"":window.Cell?.side(ok,x.key)||"",el("div",{class:"nextbar"},n));keys=()=>{};
       if(o.run)LEAVE=()=>{if(box.isConnected&&R.cur){R.cur.y=Math.round(scrollY);snap();save()}};
       if(rest)return;n.focus({preventScroll:true});
+      if(PADL.matches)return padTop(out.parentElement,out);
       if(LAND.matches){out.scrollTop=0;const c=out.parentElement.querySelector(".stem")||out;return scrollBy({top:c.getBoundingClientRect().top-10,behavior:"instant"})}
       const low=out.getBoundingClientRect().top-innerHeight*.52;if(low>0)scrollBy({top:low,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
     }
@@ -897,7 +898,9 @@ function setup(){
 /* 一行一個入口：名稱和一句說明 */
 const acts=(l,h)=>{l=l.filter(Boolean);return l.length?el("section",{},h?el("h2",{},h):null,el("ul",{class:"acts"},l.map(([u,b,d,f])=>el("li",{},el("a",{href:u,onclick:f||null},el("b",{},b),el("span",{},d)))))):null};
 /* 手機橫放（和 land.css 同一個條件） */
-const LAND=matchMedia("(max-height:480px) and (min-width:560px) and (orientation:landscape)");
+const LAND=matchMedia("(max-height:480px) and (min-width:560px) and (orientation:landscape)"),PADL=matchMedia("(pointer:coarse) and (min-height:481px) and (min-width:900px) and (orientation:landscape)");
+/* 平板橫放：題目在左頁不動，詳解出現在右頁；題目已經捲過頭才拉回來 */
+const padTop=(box,o)=>{o.scrollTop=0;const c=box.querySelector(".stem,.fxq")||o,y=c.getBoundingClientRect().top;if(y<70)scrollBy({top:y-90,behavior:"instant"});o.style.maxHeight=Math.max(320,innerHeight-Math.max(12,o.getBoundingClientRect().top)-14)+"px"};
 /* 轉向後字會重排，回到轉之前畫面最上面的那一段。做題、心智圖這種一頁就看得完的不用管 */
 {let top1=null,h1="",tm;const mark=()=>{const m=document.querySelector(".rdmain,.teach,.md");top1=null;h1=location.hash;if(!m||scrollY<120)return;const x=m.getBoundingClientRect().left+24;for(let y=70;y<innerHeight*.7&&!top1;y+=22)top1=document.elementsFromPoint(x,y).find(e=>m.contains(e)&&e.matches("p,li,h2,h3,tr,figure,dd,dt,summary"))||null};
 addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(mark,140)},{passive:true});

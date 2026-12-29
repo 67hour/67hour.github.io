@@ -63,7 +63,7 @@ html[data-mode][data-theme]{
 }
 /* 課文：目錄固定在左 */
 @media(min-width:660px){html[data-mode][data-theme]{
-  & .reader:not(.notoc){display:grid;grid-template-columns:172px minmax(0,1fr);gap:0 26px;margin-top:0}
+  & .reader:not(.notoc){display:grid;grid-template-columns:172px minmax(0,1fr);gap:0 26px;margin-top:0}& .rdmain{overflow-x:clip}
   & .reader:not(.notoc)>aside{position:sticky;top:0;max-height:100dvh;overflow:auto;margin:0;padding:0 0 10px;border:0;background:none;overscroll-behavior:contain}
   & .reader:not(.notoc) .toc2{padding:0}& .reader:not(.notoc) .toc2>summary{position:sticky;top:0;z-index:1;background:var(--bg)}& .reader:not(.notoc) .toc2>summary .now{display:none}& .reader:not(.notoc) .toc2 ol{max-height:none;overflow:visible;margin:0}& .reader:not(.notoc) .toc2 ol button{font-size:14.5px;line-height:1.45;padding-block:7px;min-height:42px}
   & .reader:not(.notoc) .tocch{display:grid;grid-template-columns:1fr;gap:0}& .reader:not(.notoc) .tocch b{font-size:14px}

@@ -1,0 +1,44 @@
+/* 平板橫放：像攤開的書。條件寫在 index.html 的 media（觸控、寬 900 以上、橫的），電腦不會載入。
+   選單在左邊直排；做題時左頁是題目和選項，右頁是詳解 */
+html[data-mode][data-theme]{
+  --rail:calc(86px + env(safe-area-inset-left));
+  & body{padding-left:var(--rail)}
+  & header{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}
+  & #links{position:fixed;inset:0 auto 0 0;z-index:9;width:var(--rail);box-sizing:border-box;margin:0;padding:max(16px,env(safe-area-inset-top)) 0 max(16px,env(safe-area-inset-bottom)) env(safe-area-inset-left);display:flex;flex-direction:column;justify-content:center;gap:8px;background:var(--bg);border:0;border-right:1px solid var(--line);box-shadow:none}
+  & #links a{position:relative;flex:0 1 74px;min-height:52px;height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;border-radius:0;font-size:14px;opacity:1;background:none;color:var(--mut);text-decoration:none;box-shadow:none}
+  & #links .ic{display:grid;place-items:center;width:56px;height:32px;border-radius:16px}& #links .ic svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}& #links .lb{font-size:14px;line-height:1.2;white-space:nowrap}
+  & #links [aria-current]{color:var(--ink);font-weight:700}& #links [aria-current] .ic{background:color-mix(in srgb,var(--vein) 16%,transparent)}
+  & main{max-width:1160px;padding-inline:32px max(32px,env(safe-area-inset-right));padding-top:22px}
+  &[data-focus]{--rail:env(safe-area-inset-left);& main{max-width:1160px}}
+
+  /* 科目：左邊是書的封面，右邊是目錄 */
+  & main:has(>.subhead){display:grid;grid-template-columns:236px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:48px;align-items:start}& main:has(>.subhead)>*{grid-column:2;grid-row:1/span 2;min-width:0}
+  & main:has(>.subhead)>.subhead{grid-column:1;grid-row:1;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:12px;margin:0;padding:0;border:0;min-height:0}& .subhead .sart{width:180px;margin:0}& .subhead .sart svg{width:100%;height:auto}& .subhead h1{font-size:32px}
+  & main:has(>.subhead)>.tri{grid-column:1;grid-row:2;position:sticky;top:84px;display:flex;flex-direction:column;align-items:stretch;gap:0;margin:20px 0 0;border:0}& main:has(>.subhead)>.tri button{justify-content:flex-start;justify-items:start;text-align:left;min-height:58px;padding:8px 20px;border:0;border-left:3px solid var(--line);border-radius:0}& main:has(>.subhead)>.tri button[aria-pressed=true]{border-left-color:var(--art,var(--ink))}
+  & .subtop{margin-top:0;padding-top:0}
+
+  /* 章節頁：標題和分頁各一行 */
+  & .chhead .sart{display:none}& .chmeta{margin-bottom:0}
+  & main>.chnav{display:flex;align-items:center;gap:40px;margin:4px 0 18px;border-bottom:1px solid var(--line)}& .chnav .tri{flex:0 0 300px;border:0;margin:0}& main .chnav .tabs.chtabs{margin:0;padding:0;flex-wrap:nowrap}
+
+  /* 練習、模擬考：左右兩欄 */
+  & .filter.pfl>.filter,& .start.filter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(5,auto) 1fr;gap:20px 44px;align-items:start}& .filter.pfl>.filter>*,& .start.filter>*{grid-column:1;min-width:0;margin-block:0}
+  & .filter.pfl .chs{grid-column:2;grid-row:1/span 3}& .filter.pfl .opts{grid-column:2;grid-row:4/span 3}& .start.filter .opts{grid-column:2;grid-row:1/span 6;margin:0}
+
+  & main:has(>.pfl){display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 28px}& main:has(>.pfl)>*{grid-column:1/-1;min-width:0;margin:0}& main:has(>.pfl)>h1{grid-column:1}& main:has(>.pfl)>.seg3{grid-column:2;justify-self:start}& main:has(>.pfl)>.pfl{margin-top:20px}
+  /* 心智圖：控制在左，圖佔滿 */
+  & .mmb{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 22px;align-items:start}& .mmb .mmt{display:grid;gap:10px;margin:0}& .mmb .mmt .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:0}& .mmb .mmt :is(button,.btn){padding-inline:6px;justify-content:center;text-align:center;min-width:0;min-height:48px}& .mmb .seg3{display:grid;grid-template-columns:1fr 1fr;width:auto}& .mmb .mmo{display:grid;gap:8px;margin:0}& .mmb .mmo select{width:100%;min-width:0;max-width:none}
+  & .mmb:not(.mmax) .mmw.big{height:calc(100dvh - 104px);min-height:380px}& .mmb:not(.mmax) .mmn{grid-column:2}
+  & .mmb.mmax{grid-template-rows:minmax(0,1fr);align-items:stretch}& .mmb.mmax .mmt{align-content:start}& .mmb.mmax .mmn{display:none}
+
+  /* 做題：題目和選項一直在左頁，詳解在右頁 */
+  & main:has(>.drill .meter){padding-top:10px}& main:has(>.drill .meter)>p.mut:first-child{float:left;margin:6px 20px 0 0}& main:has(>.drill .meter)>p.mut:not(:first-child){display:none}& main:has(>.drill .meter)>.runh{max-width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0;font-size:24px;line-height:36px}
+  & .drill .meter{margin:0 0 12px}& main:has(>.drill .meter)>.drill>.meter>.row{margin-top:-36px;justify-content:flex-end;gap:24px;min-height:36px}& .qcard:has(>.ans){padding-top:16px}
+  & :is(.qcard,.fxbody):has(>.ans):has(>.outp){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto repeat(12,auto) 1fr;gap:0 44px;align-items:start}
+  & :is(.qcard,.fxbody):has(>.outp):has(>.ans)>*{grid-column:1}& :is(.qcard,.fxbody):has(>.ans)>:is(.meta,.fxtop){grid-column:1/-1;grid-row:1}
+  & :is(.qcard,.fxbody):has(>.ans)>.outp{grid-column:2;grid-row:2/span 13;position:sticky;top:78px;box-sizing:border-box;max-height:calc(100dvh - 96px);overflow:auto;overscroll-behavior:contain;margin:0;padding:6px 0 0 30px;border-left:1px solid var(--line);min-height:300px}
+  & .outp:empty::before{content:"選一個答案，詳解會出現在這裡。";color:var(--mut);font-size:16px}
+  & .outp .ex{margin-top:0;border-top:0;padding-top:0}& .outp .verdict{margin-top:0}
+  & main .outp .nextbar{position:sticky;bottom:0;margin:14px 0 0;padding:12px 0;background:var(--card);border-top:1px solid var(--line)}& main .fxbody .outp .nextbar{background:var(--bg)}
+  &[data-focus] :is(.fxbody)>.outp{top:12px;max-height:calc(100dvh - 24px)}
+}
