@@ -217,7 +217,7 @@ function drill(items,done,o={}){
     const bar=el("div",{class:"meter"},el("div",{class:"row"},el("span",{class:"mut"},`已過關 ${R.cleared} / ${R.total}`+(it.seen===false&&!was?"，再試一次":"")),el("span",{class:"row"},score,clock)),
       el("div",{class:"segs","aria-hidden":"true"},R.total<=40?Array.from({length:R.total},(_,i)=>el("i",{class:i<R.cleared?"on":i===R.cleared?"now":null})):el("i",{class:"on",style:`flex:0 0 ${R.cleared/R.total*100}%`})));
     tally();setTimeout(tick);
-    const out=el("div",{"aria-live":"polite"});
+    const out=el("div",{"aria-live":"polite",class:"outp"});
     if(it.card){
       const face=h=>{const d=el("div",{class:"flash md"});d.innerHTML=html(marked.parseInline(Terms.fix(it.card.text,it.card.key).replace(/【([^】]+)】/g,"").replace(/==(.+?)==/g,h)));return d};
       const show=el("button",{class:"pri",onclick:open},"看答案",kbd("空白鍵"));
@@ -247,6 +247,7 @@ function drill(items,done,o={}){
       out.replaceChildren(explain(x,ok,false,[...sel],0,it.need>0?(ok?"再答對一次就過關。":"隔幾題會再出現，補對兩次才過關。"):""),favbar(x,ok),Crowd.line(x)||"",report(x),rest?"":window.Cell?.side(ok,x.key)||"",el("div",{class:"nextbar"},n));keys=()=>{};
       if(o.run)LEAVE=()=>{if(box.isConnected&&R.cur){R.cur.y=Math.round(scrollY);snap();save()}};
       if(rest)return;n.focus({preventScroll:true});
+      if(LAND.matches){out.scrollTop=0;const c=out.parentElement.querySelector(".stem")||out;return scrollBy({top:c.getBoundingClientRect().top-10,behavior:"instant"})}
       const low=out.getBoundingClientRect().top-innerHeight*.52;if(low>0)scrollBy({top:low,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
     }
     if(was){was.pick.forEach(i=>sel.add(i));check(1)}
@@ -261,7 +262,7 @@ function drill(items,done,o={}){
   }
   /* 輸入答案：跑台、認圖用。不計大小寫、空白和標點 */
   function typed(it,x,bar){
-    const nz=t=>t.toLowerCase().replace(/[\s.,()（）·・-]/g,""),inp=el("input",{type:"text",id:"ty",autocomplete:"off",spellcheck:"false"}),out=el("div",{"aria-live":"polite"});
+    const nz=t=>t.toLowerCase().replace(/[\s.,()（）·・-]/g,""),inp=el("input",{type:"text",id:"ty",autocomplete:"off",spellcheck:"false"}),out=el("div",{"aria-live":"polite",class:"outp"});
     const end=ok=>{ok?R.hit++:R.miss++;grade(x.key,ok,it.seen!=null);back(it,ok);save()};
     box.replaceChildren(bar,el("div",{class:"qcard"},el("p",{class:"stem"},x.stem),x.image?PIC(x):"",el("form",{onsubmit(e){e.preventDefault();if(!inp.value.trim())return;const ok=x.accept.some(a=>nz(a)===nz(inp.value));inp.disabled=true;
       const n=el("button",{class:"pri",type:"button",onclick(){end(ok);next()}},"下一題");out.replaceChildren(el("div",{class:"ex"},inl("p",(ok?"答對。":"正確答案："+x.accept[0]+"。")+Terms.fix(x.explain||"",x.key)),...extra(x)),el("div",{class:"tabs"},n,ok?null:el("button",{type:"button",onclick(){end(true);next()}},"我其實答對了")));n.focus()}},el("label",{for:"ty"},"輸入名稱"),inp,el("button",{class:"pri"},"送出")),out));
@@ -271,7 +272,7 @@ function drill(items,done,o={}){
 }
 /* 課文裡的考古題：點開題目，選了就對答案 */
 function pastq(x){
-  const multi=isMulti(x),sel=new Set(),out=el("div",{"aria-live":"polite"});
+  const multi=isMulti(x),sel=new Set(),out=el("div",{"aria-live":"polite",class:"outp"});
   const opts=x.options.map((o,i)=>el("button",{class:"ans",type:"button","aria-pressed":multi?"false":null,onclick(){if(!multi){sel.add(i);return check()}sel.has(i)?sel.delete(i):sel.add(i);this.setAttribute("aria-pressed",String(sel.has(i)))}},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(x,i))));
   const conf=multi?el("button",{class:"pri",type:"button",onclick:()=>sel.size&&check()},"確認"):null;
   const mark=el("small",{},(isPast(x)?"考古":x.source||"練習")+(S.q[x.key]?.l===1?" ✓":""));
@@ -393,14 +394,21 @@ function examPage(s,c,d,kn){
     nats,kn.length?el("section",{},el("h2",{},"考點卡"),el("p",{class:"mut"},"從考古題出發，寫清楚考什麼、為什麼、容易錯在哪。"),Guide.cards(s,kn)):null].filter(Boolean);
 }
 /* 教材版面：左邊目錄跟著標出目前段落，手機收成最上面一條 */
+/* 捲到某一節。途中圖片載入會把位置推開，停下來後再對準一次；自己動手捲就不管 */
+function toH(h,behavior){
+  let stop=false,last=-1,n=0;const off=()=>{stop=true};for(const e of["touchstart","wheel","keydown"])addEventListener(e,off,{passive:true,once:true});
+  h.scrollIntoView({behavior,block:"start"});
+  const chk=()=>{if(stop||!h.isConnected||++n>30)return;if(scrollY!==last){last=scrollY;return setTimeout(chk,120)}const d=h.getBoundingClientRect().top-parseFloat(getComputedStyle(h).scrollMarginTop);if(Math.abs(d)>4&&n<30){h.scrollIntoView({behavior:"instant",block:"start"});last=-1;if(scrollY+innerHeight<document.documentElement.scrollHeight-4)setTimeout(chk,250)}};setTimeout(chk,250);
+}
 function reader(art,s,c,foot){
   const hs=[...art.querySelectorAll(":scope>h2")];if(hs.length<3)return [art,...foot];
-  const smooth=()=>matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",wide=matchMedia("(min-width:1000px)"),t=h=>h.textContent.replace(/^\d+\. /,"");
-  const now=el("b",{class:"now"}),bar=el("i",{}),li=hs.map((h,i)=>el("li",{},el("button",{type:"button",onclick(){if(!wide.matches)toc.open=false;h.scrollIntoView({behavior:smooth(),block:"start"})}},t(h))));
+  const smooth=()=>matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",wide=matchMedia("(min-width:1000px),(max-height:480px) and (min-width:660px) and (orientation:landscape)"),t=h=>h.textContent.replace(/^\d+\. /,"");
+  const now=el("b",{class:"now"}),bar=el("i",{}),li=hs.map((h,i)=>el("li",{},el("button",{type:"button",onclick(){if(!wide.matches)toc.open=false;toH(h,smooth())}},t(h))));
   const toc=el("details",{class:"toc2",open:wide.matches&&!S.notoc||null,ontoggle(){if(!wide.matches)return;const c=!this.open;if(!!S.notoc!==c){S.notoc=c;save()}box.classList.toggle("notoc",c)}},el("summary",{},el("span",{},"目錄"),now),beside(s,c,"tocch"),el("ol",{},li));
   const box=el("div",{class:"reader"+(S.notoc?" notoc":"")},el("aside",{},toc,el("span",{class:"rdbar","aria-hidden":"true"},bar)),el("div",{class:"rdmain"},art,...foot));
+  wide.onchange=()=>{if(!box.isConnected){wide.onchange=null;return}toc.open=wide.matches&&!S.notoc};
   let at=-1,busy=0;const paint=()=>{busy=0;if(!box.isConnected){removeEventListener("scroll",on);return}let i=0;hs.forEach((h,j)=>{if(h.getBoundingClientRect().top<innerHeight*.32)i=j});const r=art.getBoundingClientRect();bar.style.width=Math.max(0,Math.min(100,(innerHeight*.5-r.top)/r.height*100))+"%";
-    if(i!==at){at=i;li.forEach((x,j)=>j===i?x.firstChild.setAttribute("aria-current","location"):x.firstChild.removeAttribute("aria-current"));now.textContent=`${i+1} / ${hs.length}　${t(hs[i])}`;if(wide.matches)li[i].scrollIntoView?.({block:"nearest"})}},on=()=>{if(!busy){busy=1;requestAnimationFrame(paint)}};
+    if(i!==at){at=i;li.forEach((x,j)=>j===i?x.firstChild.setAttribute("aria-current","location"):x.firstChild.removeAttribute("aria-current"));now.textContent=`${i+1} / ${hs.length}　${t(hs[i])}`;if(wide.matches){const a=box.firstChild,x=li[i].getBoundingClientRect(),y=a.getBoundingClientRect();if(x.top<y.top+40)a.scrollTop+=x.top-y.top-60;else if(x.bottom>y.bottom)a.scrollTop+=x.bottom-y.bottom+30}}},on=()=>{if(!busy){busy=1;requestAnimationFrame(paint)}};
   addEventListener("scroll",on,{passive:true});setTimeout(paint);return [box];
 }
 /* 上一章、下一章 */
@@ -767,7 +775,7 @@ async function practice(sid,only){
     body.replaceChildren(
       seg("練哪些",{all:"全部",new:"沒做過",bad:"答錯過",fav:"收藏"},f.st,v=>{f.st=v;f.lv="";draw()}),
       sub&&Object.keys(sub).length>1?seg("其中",sub,f.lv&&f.lv!=="sure"&&f.lv!=="low"?f.lv+" ":f.lv,v=>{f.lv=v.trim();draw()}):"",
-      chs?el("details",{class:"unit chs",open:(wasC??(innerWidth>760&&cs.length<=6))||null,ontoggle(){PFC=this.open}},el("summary",{},el("b",{},"章節"),el("small",{},!f.ch.length?`全部 ${cs.length} 章`:f.ch.length<3?cs.filter(c=>f.ch.includes(c.id)).map(c=>c.title).join("、"):`選了 ${f.ch.length} 章`)),el("p",{class:"mut"},"可以選好幾章，不選就是全部。"),chs):"",
+      chs?el("details",{class:"unit chs",open:(wasC??(innerWidth>760&&cs.length<=6&&!LAND.matches))||null,ontoggle(){PFC=this.open}},el("summary",{},el("b",{},"章節"),el("small",{},!f.ch.length?`全部 ${cs.length} 章`:f.ch.length<3?cs.filter(c=>f.ch.includes(c.id)).map(c=>c.title).join("、"):`選了 ${f.ch.length} 章`)),el("p",{class:"mut"},"可以選好幾章，不選就是全部。"),chs):"",
       seg("題數",{5:"5",10:"10",20:"20",30:"30",50:"50",all:"全部"},f.n,set("n")),
       share(h,n)?el("p",{class:"mut"},share(h,n)):"",
       el("div",{class:"tabs"},h.length?el("button",{class:"pri go",onclick(){const l=evenly(h,n);if(f.how!=="set")return goRun(l.map(q=>({q,flip:f.how==="flip"||undefined})),{back:[only?`#/practice/${sid}/${only}`:"#/practice/"+sid,"回篩選"]});panel.replaceWith(out);out.replaceChildren(el("p",{},el("button",{onclick:route},"回到篩選")),...quiz(l));scrollTo(0,0)}},`開始，${n} 題`):null,el("span",{class:"mut","aria-live":"polite",style:"align-self:center"},h.length?`符合 ${h.length} 題`:"沒有符合的題目，放寬條件試試。")),
@@ -888,6 +896,12 @@ function setup(){
 /* 封面：現在最該做的那一件事。順序是做到一半的練習、下一章、國考、讀完了 */
 /* 一行一個入口：名稱和一句說明 */
 const acts=(l,h)=>{l=l.filter(Boolean);return l.length?el("section",{},h?el("h2",{},h):null,el("ul",{class:"acts"},l.map(([u,b,d,f])=>el("li",{},el("a",{href:u,onclick:f||null},el("b",{},b),el("span",{},d)))))):null};
+/* 手機橫放（和 land.css 同一個條件） */
+const LAND=matchMedia("(max-height:480px) and (min-width:560px) and (orientation:landscape)");
+/* 轉向後字會重排，回到轉之前畫面最上面的那一段。做題、心智圖這種一頁就看得完的不用管 */
+{let top1=null,h1="",tm;const mark=()=>{const m=document.querySelector(".rdmain,.teach,.md");top1=null;h1=location.hash;if(!m||scrollY<120)return;const x=m.getBoundingClientRect().left+24;for(let y=70;y<innerHeight*.7&&!top1;y+=22)top1=document.elementsFromPoint(x,y).find(e=>m.contains(e)&&e.matches("p,li,h2,h3,tr,figure,dd,dt,summary"))||null};
+addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(mark,140)},{passive:true});
+matchMedia("(orientation:landscape)").addEventListener("change",()=>{const e=top1;clearTimeout(tm);if(!e?.isConnected||h1!==location.hash)return;const go=()=>{if(e.isConnected)scrollBy({top:e.getBoundingClientRect().top-(LAND.matches?14:64),behavior:"instant"})};requestAnimationFrame(()=>requestAnimationFrame(go));setTimeout(go,320)})}
 const plain=t=>t.replace(/\*\*|==/g,"");
 function cover(next,t){
   const R=lastRun(),pack=(kick,title,deck,meta,href,go,more)=>el("section",{class:"cover"},el("p",{class:"kick"},kick),el("h2",{class:"head"},title),deck?el("p",{class:"deck"},deck):null,el("div",{class:"cta"},el("a",{class:"btn pri",href},go),meta?el("span",{class:"mut"},meta):null),more||null);

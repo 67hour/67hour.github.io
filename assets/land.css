@@ -1,0 +1,87 @@
+/* 手機橫放：寬但很矮。條件寫在 index.html 的 media，直放和平板都不會載入這些規則。
+   原則：選單在左邊直排，頁首跟著捲走；控制在左、內容在右；課文的目錄固定在旁邊 */
+html[data-mode][data-theme]{
+  --rail:calc(58px + env(safe-area-inset-left));
+  /* 左側選單 */
+  & body{padding-left:var(--rail)}
+  & header{position:static;-webkit-backdrop-filter:none;backdrop-filter:none;padding-left:16px;min-height:0}
+  & #links{position:fixed;inset:0 auto 0 0;z-index:9;width:var(--rail);box-sizing:border-box;margin:0;padding:max(4px,env(safe-area-inset-top)) 0 max(4px,env(safe-area-inset-bottom)) env(safe-area-inset-left);display:flex;flex-direction:column;justify-content:space-evenly;gap:0;background:var(--bg);border:0;border-right:1px solid var(--line);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  & #links a{position:relative;flex:1 1 0;max-height:62px;min-height:44px;height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:0;border-radius:0;font-size:12px;opacity:1;background:none;color:var(--mut);text-decoration:none;box-shadow:none}
+  & #links .ic{display:grid;place-items:center;width:44px;height:25px;border-radius:13px}& #links .ic svg{display:block;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  & #links .lb{font-size:12px;line-height:1.25;white-space:nowrap}
+  & #links [aria-current]{color:var(--ink);font-weight:700}& #links [aria-current] .ic{background:color-mix(in srgb,var(--vein) 16%,transparent)}
+  & main,& ~ footer{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+  & main{padding-left:18px;padding-right:max(18px,env(safe-area-inset-right));padding-top:10px}
+  & body>footer{padding-left:18px;padding-right:max(18px,env(safe-area-inset-right));padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+  & main h1{font-size:28px;margin-block:0 6px;line-height:1.3}& main h2{margin-top:26px}
+  & .newv{left:calc(50% + 29px);bottom:calc(12px + env(safe-area-inset-bottom))}
+  /* 考試、做題、專注時不放選單 */
+  &:has(main .drill .meter,main .exam .ans,main .fxbody){--rail:env(safe-area-inset-left);& #links,& header{display:none}}
+  &[data-focus]{--rail:env(safe-area-inset-left)}
+
+  /* 章節頁：標題一行、分頁一行 */
+  & main:has(>.chnav){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:18px}& main:has(>.chnav)>*{grid-column:1/-1;min-width:0}
+  & main:has(>.chnav)>.chhead{grid-column:1;display:block;margin:0}& .chhead .sart{display:none}& .chhead>div{display:flex;align-items:baseline;gap:12px}& .chhead p.mut{margin:0;white-space:nowrap;font-size:14px}& .chhead h1{margin:0;font-size:24px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  & main:has(>.chnav)>.chmeta{grid-column:2;margin:0 0 4px;font-size:14px;white-space:nowrap}
+  & main:has(>.chnav)>.chnav{display:flex;align-items:center;gap:28px;margin:0 0 8px;border-bottom:1px solid var(--line)}
+  & .chnav .tri{flex:0 0 210px;border:0;margin:0}& .chnav .tri a{min-height:44px;padding-block:6px;font-size:18px}
+  & main .chnav .tabs.chtabs{margin:0;padding:0;flex-wrap:nowrap;gap:4px 24px}
+
+  /* 科目頁：左邊標題和讀練考，右邊內容 */
+  & main:has(>.subhead){display:grid;grid-template-columns:164px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:30px;align-items:start}& main:has(>.subhead)>*{grid-column:2;grid-row:1/span 2;min-width:0}
+  & main:has(>.subhead)>.subhead{grid-column:1;grid-row:1;display:block;margin:0;padding:0;border:0;min-height:0}& .subhead .sart{display:none}& .subhead h1{font-size:25px}& .subhead p.mut{margin:0}& .subhead .scope{display:grid;gap:4px;margin:6px 0 0}
+  & main:has(>.subhead)>.tri{grid-column:1;grid-row:2;position:sticky;top:10px;display:flex;flex-direction:column;align-items:stretch;gap:0;margin:8px 0 0;border:0}& main:has(>.subhead)>.tri button{justify-content:flex-start;text-align:left;min-height:46px;padding:6px 14px;border:0;border-left:3px solid var(--line);border-radius:0}& main:has(>.subhead)>.tri button[aria-pressed=true]{border-left-color:var(--art,var(--ink))}& main:has(>.subhead)>.tri button::after{display:none}
+  & .subtop{margin-top:0;padding-top:0}
+
+  /* 練習、模擬考：左邊選，右邊是章節和更多設定 */
+  & .filter.pfl{margin-top:8px}& .filter.pfl>.filter,& .start.filter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(5,auto) 1fr;gap:10px 28px;align-items:start}
+  & .filter.pfl>.filter>*,& .start.filter>*{grid-column:1;min-width:0;margin-block:0}
+  & .filter.pfl .chs{grid-column:2;grid-row:1}& .filter.pfl .opts{grid-column:2;grid-row:2/span 5}& .start.filter .opts{grid-column:2;grid-row:1/span 6;margin:0}
+  & .filter>p.mut{order:1}
+  /* 開始、上一題下一題固定在底，不用捲下去找 */
+  & .filter>.tabs:has(>.go){position:sticky;bottom:0;z-index:2;background:var(--bg);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}& .start.filter>.tabs:has(>.go){background:var(--card)}
+  & .exam>:first-child>.tabs{position:sticky;bottom:0;z-index:2;background:var(--bg);margin:0;padding:6px 0 calc(6px + env(safe-area-inset-bottom))}& .exhead h1{font-size:22px;margin:0}& .exam{margin-top:6px}
+  & .start.filter{padding:14px 18px}& .start.filter .fld{margin:0}& .filter .tabs{gap:6px;margin:0}& .filter .fld>.tabs button{padding-inline:12px}
+  & main:has(>.pfl){display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:0 18px}& main:has(>.pfl)>*{grid-column:1/-1;min-width:0;margin:0}& main:has(>.pfl)>p.mut:first-child{grid-column:1}& main:has(>.pfl)>h1{grid-column:2}& main:has(>.pfl)>.seg3{grid-column:3;justify-self:end}& main:has(>.pfl)>.pfl{margin-top:10px}
+
+  /* 實力：小一點的護照 */
+  & main:has(>.pass){display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:24px}& main:has(>.pass)>*{grid-column:1/-1;min-width:0}& main:has(>.pass)>h1{grid-column:1;margin:0}& main:has(>.pass)>.chtabs{grid-column:2;margin:0}& main:has(>.pass)>.terms{margin:4px 0}
+  & .pass{grid-template-columns:170px minmax(0,1fr);gap:26px;margin-top:6px}& .pcover{width:170px;min-height:0;padding:16px 10px}& .pcover .cell{transform:scale(.8);margin:-8px 0}
+
+  /* 心智圖：控制在左，圖佔滿高度 */
+  & .mmb{display:grid;grid-template-columns:148px minmax(0,1fr);gap:0 14px;align-items:start}& .mmb .mmt{display:grid;gap:6px;margin:0}& .mmb .mmt .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0;padding:0}& .mmb .mmt :is(button,.btn){padding-inline:4px;justify-content:center;text-align:center;font-size:14.5px;min-width:0}& .mmb .mmt .tabs button:nth-child(3):nth-last-child(2){grid-column:auto}& .mmb .seg3{display:grid;grid-template-columns:1fr 1fr;width:auto}
+  & .mmb .mmo{display:grid;gap:6px;margin:0}& .mmb .mmo select{width:100%;min-width:0;max-width:none}
+  & .mmb:not(.mmax) .mmw.big{height:calc(100dvh - 20px);min-height:250px;border-radius:14px}
+  & .mmb.mmax{grid-template-rows:minmax(0,1fr);align-items:stretch;padding-block:8px}& .mmb.mmax .mmt{align-content:start;overflow:auto}& .mmb.mmax .mmn{display:none}
+
+  /* 必背卡 */
+  & .flash{padding:20px 24px;min-height:0}
+  /* 圖不要高過畫面 */
+  & .teach :is(.ax img,.ph,.occi){max-height:86dvh;width:auto;max-width:100%}
+  /* 說明頁、考試頁的次要文字靠右 */
+  & main>section:has(>.start.filter)>h2{margin:2px 0 6px;font-size:18px}
+}
+/* 課文：目錄固定在左 */
+@media(min-width:660px){html[data-mode][data-theme]{
+  & .reader:not(.notoc){display:grid;grid-template-columns:172px minmax(0,1fr);gap:0 26px;margin-top:0}
+  & .reader:not(.notoc)>aside{position:sticky;top:0;max-height:100dvh;overflow:auto;margin:0;padding:0 0 10px;border:0;background:none;overscroll-behavior:contain}
+  & .reader:not(.notoc) .toc2{padding:0}& .reader:not(.notoc) .toc2>summary{position:sticky;top:0;z-index:1;background:var(--bg)}& .reader:not(.notoc) .toc2>summary .now{display:none}& .reader:not(.notoc) .toc2 ol{max-height:none;overflow:visible;margin:0}& .reader:not(.notoc) .toc2 ol button{font-size:14.5px;line-height:1.45;padding-block:7px;min-height:42px}
+  & .reader:not(.notoc) .tocch{display:grid;grid-template-columns:1fr;gap:0}& .reader:not(.notoc) .tocch b{font-size:14px}
+  & .reader:not(.notoc) .rdbar{display:none}
+  & .teach h2{scroll-margin-top:12px}
+}}
+/* 答完題：左邊題目和選項，右邊詳解，下一題固定在右下 */
+html[data-mode][data-theme]{
+  & :is(.qcard,.fxbody):has(>.outp .verdict){grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-rows:auto repeat(12,auto) 1fr;column-gap:26px}
+  & :is(.qcard,.fxbody):has(>.outp .verdict)>:is(.stem,.fxq){grid-column:1;grid-row:2}
+  & :is(.qcard,.fxbody):has(>.outp .verdict)>:is(.stem,.fxq)+:not(.ans){grid-column:1;grid-row:3;max-height:62dvh}
+  & :is(.qcard,.fxbody):has(>.outp .verdict)>.ans{grid-column:1;margin:8px 0 0;min-height:44px}
+  & :is(.qcard,.fxbody)>.outp:has(.verdict){grid-column:2;grid-row:2/span 13;position:sticky;top:0;max-height:100dvh;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:4px 0 0;margin:0;-webkit-overflow-scrolling:touch}
+  & .outp .ex{margin-top:0;border-top:0;padding-top:0}& .outp .verdict{margin-top:0}
+  & main .outp .nextbar{position:sticky;bottom:0;margin:10px 0 0;padding:8px 0 calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}& main .fxbody .outp .nextbar{background:var(--bg)}& main .outp .nextbar .pri{min-height:46px}
+  & main:has(>.drill .meter)>.runh{max-width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0}& .drill .meter{margin:0 0 8px}& main:has(>.drill .meter)>.drill>.meter>.row{margin-top:-30px;justify-content:flex-end;gap:20px;min-height:30px}
+  & .qcard>.meta{margin:0 0 4px;align-items:center}& main:has(>.drill){padding-top:max(8px,env(safe-area-inset-top))}
+}
+@media(max-width:740px){html[data-mode][data-theme]{
+  & .filter.pfl>.filter{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:18px}& .filter .fld>.tabs button{padding-inline:9px}& .filter .opts>summary small{display:none}
+}}

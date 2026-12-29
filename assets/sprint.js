@@ -156,7 +156,7 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
     const leave=()=>{keep(R);S.ret={h:"#/go",t:Date.now()};save()};
     async function ask(it,rest){
       const x=await find(it.k),u=by[it.u];if(!x){R.q.shift();return next()}const st=R.steps[R.i],blind=st.t==="mock",multi=isMulti(x),sel=new Set();
-      const opts=x.options.map((o,i)=>el("button",{class:"ans",type:"button","aria-pressed":multi?"false":null,onclick(){if(multi){sel.has(i)?sel.delete(i):sel.add(i);this.setAttribute("aria-pressed",String(sel.has(i)))}else{sel.add(i);check()}}},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(x,i)))),conf=multi?el("button",{class:"pri",type:"button",onclick:()=>sel.size&&check()},"確認"):null,res=el("div",{"aria-live":"polite"});
+      const opts=x.options.map((o,i)=>el("button",{class:"ans",type:"button","aria-pressed":multi?"false":null,onclick(){if(multi){sel.has(i)?sel.delete(i):sel.add(i);this.setAttribute("aria-pressed",String(sel.has(i)))}else{sel.add(i);check()}}},el("span",{class:"ltr"},"ABCDEFGH"[i]),el("span",{},opt(x,i)))),conf=multi?el("button",{class:"pri",type:"button",onclick:()=>sel.size&&check()},"確認"):null,res=el("div",{"aria-live":"polite",class:"outp"});
       body.replaceChildren(el("p",{class:"fxtop"},el("span",{},u?.c||""),it.need===2||it.seen===false?el("span",{},"再試一次"):it.re?el("span",{},"題庫沒有別題了，原題重做"):null,x.source?el("span",{},isPast(x)?x.source:x.source||""):null,zhbtn(x)),el("h1",{class:"fxq"},stem(x)),x.image?PIC(x):"",...opts,conf||"",res);
       if(!rest)top();keys=e=>{const i=Math.max("1234567".indexOf(e.key),"abcdefg".indexOf(e.key.toLowerCase()));if(i>=0&&opts[i]){e.preventDefault();opts[i].click()}else if(e.key==="Enter"&&multi&&sel.size){e.preventDefault();check()}};
       function check(){
@@ -174,7 +174,8 @@ if(typeof window!=="undefined")window.Sprint=(()=>{
         const c=R.cur,more=c.back1?(ok?"再答對一次就過關。":"隔幾題會再出現，補對兩次才過關。"):ok?"":st.t==="probe"||st.t==="back"||it.recall?"等一下會換一題再考這個觀念。":"";
         res.replaceChildren(explain(x,ok,false,[...sel],1,""),more?el("p",{class:"mut"},more):"",u?.sec?el("p",{class:"fxsec"},"這題考的是　",el("a",{class:"lnk",href:"#/"+u.sec,onclick(){R.cur.y=scrollY;keep(R);S.ret={h:"#/go",t:Date.now()};save()}},u.sec.startsWith("nat")||u.t===x.r?.[1]?x.r?.[1]||u.t:x.r?.[1]||u.t)):"",bar(el("button",{class:"pri",onclick:()=>{keys=()=>{};next()}},"下一題",kbd("Enter")),ok?g:null));
         keys=e=>{if(e.key==="Enter"){e.preventDefault();keys=()=>{};next()}if(e.key.toLowerCase()==="g"&&ok)g.click()};
-        if(!rest){const low=res.getBoundingClientRect().top-innerHeight*.5;if(low>0)scrollBy({top:low,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+        if(!rest&&LAND.matches){res.scrollTop=0;const c=res.parentElement.querySelector(".fxq,.stem")||res;scrollBy({top:c.getBoundingClientRect().top-10,behavior:"instant"})}
+        else if(!rest){const low=res.getBoundingClientRect().top-innerHeight*.5;if(low>0)scrollBy({top:low,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
       }
       if(rest){rest.pick.forEach(i=>sel.add(i));check()}
     }
