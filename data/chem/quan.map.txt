@@ -1,0 +1,21 @@
+電子排布與週期性
+  光
+    E ＝ hc ÷ λ
+    短波能量大
+  氫光譜
+    Lyman 1
+    Balmer 2
+    Paschen 3
+  物質波
+    λ ＝ h ÷ mv
+  量子數
+    n l mₗ mₛ
+  排電子
+    Aufbau
+    Pauli
+    Hund
+    例外 Cr Cu
+  磁性
+    順磁、反磁
+  週期性
+    往右小、往下大

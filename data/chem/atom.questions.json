@@ -1,0 +1,554 @@
+[
+ {
+  "id": "gc-114m-4",
+  "source": "114 期中考古",
+  "num": 4,
+  "stem": "哪一項不是 Dalton 原子說的內容？",
+  "options": [
+   "原子由質子、中子和電子組成",
+   "同一元素的原子都一樣，不同元素的原子不一樣",
+   "化學反應不會把一種原子變成另一種",
+   "化合物裡原子的種類和比例固定"
+  ],
+  "answer": 0,
+  "explain": "Dalton 認為原子**不能再分**，次原子粒子是後來才發現的。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "",
+   "是他說的（現在知道有同位素）。",
+   "是他說的。",
+   "是他說的。"
+  ]
+ },
+ {
+  "id": "gc-114m-13",
+  "source": "114 期中考古",
+  "num": 13,
+  "stem": "甲烷每 4.00 g 氫配 12.0 g 碳（3：1），乙烷每 6.00 g 氫配 24.0 g 碳（4：1）。這說明哪一條定律？",
+  "options": [
+   "constant composition（定比）",
+   "multiple proportions（倍比）",
+   "conservation of mass（質量守恆）",
+   "octaves（八度律）"
+  ],
+  "answer": 1,
+  "explain": "**兩種**化合物、同樣兩個元素，每克氫配的碳是 3：4，**簡單整數比**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "定比是同一種化合物。",
+   "",
+   "這裡沒有比較反應前後。",
+   "那是早期排週期表的想法。"
+  ]
+ },
+ {
+  "id": "gc-108m-1",
+  "source": "108 期中考古",
+  "num": 1,
+  "stem": "Cathode rays（陰極射線）是什麼？",
+  "options": [
+   "Neutrons（中子）",
+   "X-rays",
+   "Electrons（電子）",
+   "Protons（質子）"
+  ],
+  "answer": 2,
+  "explain": "從陰極射出、往**正極**偏，所以帶負電。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "中子不帶電，不會偏。",
+   "X 光不會被電場偏轉。",
+   "",
+   "質子會往負極偏。"
+  ]
+ },
+ {
+  "id": "gc-101m-11",
+  "source": "101 期中考古",
+  "num": 11,
+  "stem": "誰提出「原子序（atomic number）」的概念？",
+  "options": [
+   "Lothar Meyer",
+   "Michael Faraday",
+   "Henry Moseley",
+   "Dmitri Mendeleev"
+  ],
+  "answer": 2,
+  "explain": "Moseley 用 **X 光光譜**，發現頻率跟著核電荷一個一個增加。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "他用原子量排週期表。",
+   "電磁感應和電解。",
+   "",
+   "他排週期表時用的是原子量。"
+  ]
+ },
+ {
+  "id": "gc-109m-10",
+  "source": "109 期中考古（簡答改選擇）",
+  "num": 10,
+  "stem": "為什麼週期表用原子序排，不用原子量？",
+  "options": [
+   "原子量量不出來",
+   "因為有同位素，平均原子量的順序有時會和化學性質對不上",
+   "原子序比較大",
+   "因為電子沒有質量"
+  ],
+  "answer": 1,
+  "explain": "氬（39.95）比鉀（39.10）重，但氬在前面。照**質子數**排，順序才對。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "量得出來。",
+   "",
+   "大小不是理由。",
+   "電子有質量，只是很小。"
+  ]
+ },
+ {
+  "id": "gc-114m-5",
+  "source": "114 期中考古",
+  "num": 5,
+  "stem": "同一個元素的所有原子，一定有相同的？",
+  "options": [
+   "mass（質量）",
+   "number of protons（質子數）",
+   "number of neutrons（中子數）",
+   "number of electrons and neutrons"
+  ],
+  "answer": 1,
+  "explain": "**質子數**決定是哪個元素。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "同位素的質量不同。",
+   "",
+   "同位素的中子不同。",
+   "變成離子電子就不同。"
+  ]
+ },
+ {
+  "id": "gc-110m-8",
+  "source": "110 期中考古",
+  "num": 8,
+  "stem": "哪一個原子的中子最多？",
+  "options": [
+   "chlorine-37",
+   "potassium-39",
+   "argon-40",
+   "calcium-40"
+  ],
+  "answer": 2,
+  "explain": "40 − 18 ＝ **22**。質量數減原子序。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "37 − 17 ＝ 20。",
+   "39 − 19 ＝ 20。",
+   "",
+   "40 − 20 ＝ 20。"
+  ]
+ },
+ {
+  "id": "gc-114m-6",
+  "source": "114 期中考古",
+  "num": 6,
+  "stem": "元素 X 有三個同位素：159.37（30.60%）、162.79（15.79%）、163.92（53.61%）。平均原子量是？",
+  "options": [
+   "161.75",
+   "162.03",
+   "162.35",
+   "163.15"
+  ],
+  "answer": 2,
+  "explain": "48.77 ＋ 25.70 ＋ 87.88 ＝ **162.35 amu**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "算錯。",
+   "直接把三個平均，沒有乘比例。",
+   "",
+   "偏太高。"
+  ]
+ },
+ {
+  "id": "gc-106m-1",
+  "source": "106 期中考古",
+  "num": 1,
+  "stem": "Rutherford 分出的三種放射線，哪一種不帶電？",
+  "options": [
+   "γ-rays",
+   "α-rays",
+   "β-rays",
+   "α-rays 和 γ-rays"
+  ],
+  "answer": 0,
+  "explain": "γ 是**光子**，在電場裡直直走。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "",
+   "帶 ＋2。",
+   "帶 −1。",
+   "α 帶正電。"
+  ]
+ },
+ {
+  "id": "gc-106m-6",
+  "source": "106 期中考古",
+  "num": 6,
+  "stem": "元素發生 β 衰變（beta decay）時，質量數和原子序怎麼變？",
+  "options": [
+   "質量數不變，原子序減 2",
+   "都不變",
+   "質量數減 4，原子序減 2",
+   "質量數不變，原子序加 1"
+  ],
+  "answer": 3,
+  "explain": "一個中子變成**質子 ＋ 電子**：質子多一個，總數沒變。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "沒有這種。",
+   "那是 γ。",
+   "那是 α。",
+   ""
+  ]
+ },
+ {
+  "id": "gc-110m-11",
+  "source": "110 期中考古",
+  "num": 11,
+  "stem": "IA、VIA、VIIA 族分別叫做？",
+  "options": [
+   "Alkaline earth metal、Halogen、Chalcogen",
+   "Alkali metal、Chalcogen、Halogen",
+   "Alkali metal、Halogen、Noble gases",
+   "Halogen、transition metal、Alkali metal"
+  ],
+  "answer": 1,
+  "explain": "鹼金屬、氧族、鹵素。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "IA 不是鹼土金屬。",
+   "",
+   "VIIA 才是鹵素。",
+   "全部放錯。"
+  ]
+ },
+ {
+  "id": "gc-108m-9",
+  "source": "108 期中考古",
+  "num": 9,
+  "stem": "哪一個元素很特別，不真的屬於任何一族？",
+  "options": [
+   "Nitrogen",
+   "Radium",
+   "Hydrogen",
+   "Helium"
+  ],
+  "answer": 2,
+  "explain": "氫只有一個電子，像 1A，但它是**非金屬**，也能像鹵素一樣多拿一個變 H⁻。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "氮在 5A。",
+   "鐳在 2A。",
+   "",
+   "氦歸在 8A。"
+  ]
+ },
+ {
+  "id": "gc-108m-10",
+  "source": "108 期中考古",
+  "num": 10,
+  "stem": "關於所有鹵素（halogens），何者正確？",
+  "options": [
+   "常溫都是雙原子氣體",
+   "容易形成多種電荷的陽離子",
+   "都有金屬性",
+   "和鹼金屬形成 MX 的鹽"
+  ],
+  "answer": 3,
+  "explain": "鹼金屬給一個、鹵素收一個，剛好 1：1，像 NaCl。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "Br₂ 是液體，I₂ 是固體。",
+   "鹵素喜歡拿電子。",
+   "都是非金屬。",
+   ""
+  ]
+ },
+ {
+  "id": "gc-111m-1",
+  "source": "111 期中考古",
+  "num": 1,
+  "stem": "哪一個符號和名稱配對正確？",
+  "options": [
+   "S，sodium",
+   "Tn，tin",
+   "Fe，iron",
+   "N，neon"
+  ],
+  "answer": 2,
+  "explain": "Fe 來自拉丁文 ferrum。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "S 是 sulfur，sodium 是 Na。",
+   "錫是 Sn。",
+   "",
+   "N 是 nitrogen，neon 是 Ne。"
+  ]
+ },
+ {
+  "id": "gc-108m-4",
+  "source": "108 期中考古",
+  "num": 4,
+  "stem": "Fe(NO₃)₂ 的正確名稱是？",
+  "options": [
+   "ferrous nitrite",
+   "ferrous nitrate",
+   "ferric nitrite",
+   "ferric nitrate"
+  ],
+  "answer": 1,
+  "explain": "兩個 NO₃⁻，所以鐵是 ＋2：**ferrous**；NO₃⁻ 是 **nitrate**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "nitrite 是 NO₂⁻。",
+   "",
+   "鐵和酸根都錯。",
+   "那是 Fe(NO₃)₃。"
+  ]
+ },
+ {
+  "id": "gc-114m-7",
+  "source": "114 期中考古",
+  "num": 7,
+  "stem": "哪一組化學式和名稱不正確？",
+  "options": [
+   "Mn(NO₂)₂，manganese(II) nitrite",
+   "Mg(NO₃)₂，magnesium nitrate",
+   "Mg₃N₂，magnesium nitrite",
+   "Mg(MnO₄)₂，magnesium permanganate"
+  ],
+  "answer": 2,
+  "explain": "Mg₃N₂ 裡是 N³⁻，叫 **nitride**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "正確。",
+   "正確。",
+   "",
+   "正確。"
+  ]
+ },
+ {
+  "id": "gc-108m-5",
+  "source": "108 期中考古",
+  "num": 5,
+  "stem": "ammonium carbonate 的化學式是？",
+  "options": [
+   "(NH₄)₂CO₃",
+   "NH₄CO₂",
+   "(NH₃)₂CO₃",
+   "NH₄CO₃"
+  ],
+  "answer": 0,
+  "explain": "NH₄⁺ 要**兩個**，才抵得過 CO₃²⁻。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "",
+   "沒有 CO₂⁻ 這種碳酸根，電荷也不對。",
+   "NH₃ 是氨，不是銨離子。",
+   "電荷沒有平衡，＋1 配 −2。"
+  ]
+ },
+ {
+  "id": "gc-114m-9",
+  "source": "114 期中考古",
+  "num": 9,
+  "stem": "MgF₂ 的正確名稱是？",
+  "options": [
+   "monomagnesium difluoride",
+   "magnesium difluoride",
+   "manganese difluoride",
+   "magnesium fluoride"
+  ],
+  "answer": 3,
+  "explain": "金屬 ＋ 非金屬是離子化合物，**不寫 di**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "離子化合物不寫個數。",
+   "離子化合物不寫個數。",
+   "manganese 是錳 Mn。",
+   ""
+  ]
+ },
+ {
+  "id": "gc-111m-6",
+  "source": "111 期中考古",
+  "num": 6,
+  "stem": "NaBrO₄ 的正確名稱是？",
+  "options": [
+   "sodium perbromate",
+   "sodium bromate",
+   "sodium bromite",
+   "sodium hypobromite"
+  ],
+  "answer": 0,
+  "explain": "四個氧是最多的：**per-…-ate**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "",
+   "那是 NaBrO₃。",
+   "那是 NaBrO₂。",
+   "那是 NaBrO。"
+  ]
+ },
+ {
+  "id": "gc-106m-4",
+  "source": "106 期中考古",
+  "num": 4,
+  "stem": "N₂O₅ 的正確名稱是？",
+  "options": [
+   "nitric acid",
+   "nitrous oxide",
+   "nitrogen pentoxide",
+   "dinitrogen pentoxide"
+  ],
+  "answer": 3,
+  "explain": "兩個非金屬，**兩邊都要寫個數**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "那是 HNO₃。",
+   "那是 N₂O，笑氣。",
+   "漏了前面的 di。",
+   ""
+  ]
+ },
+ {
+  "id": "gc-102m-8",
+  "source": "102 期中考古",
+  "num": 8,
+  "stem": "哪一個名稱不正確？",
+  "options": [
+   "N₂O₄，dinitrogen tetroxide",
+   "CCl₄，carbon tetrachloride",
+   "Al₂O₃，dialuminum trioxide",
+   "CS₂，carbon disulfide"
+  ],
+  "answer": 2,
+  "explain": "Al 是金屬，這是離子化合物，叫 **aluminum oxide**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "正確。",
+   "正確。",
+   "",
+   "正確。"
+  ]
+ },
+ {
+  "id": "gc-102m-11",
+  "source": "102 期中考古",
+  "num": 11,
+  "stem": "HI 的水溶液叫做？",
+  "options": [
+   "hydrogen monoiodide",
+   "hydrogen iodide",
+   "hydroiodic acid",
+   "hyperiodous acid"
+  ],
+  "answer": 2,
+  "explain": "沒有氧的酸：**hydro-…-ic acid**。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "不這樣叫。",
+   "那是氣體 HI。",
+   "",
+   "沒有這種名字。"
+  ]
+ },
+ {
+  "id": "gc-106m-7",
+  "source": "106 期中考古",
+  "num": 7,
+  "stem": "HClO 的正確名稱是？",
+  "options": [
+   "perchloric acid",
+   "hypochlorous acid",
+   "chlorous acid",
+   "chloric acid"
+  ],
+  "answer": 1,
+  "explain": "ClO⁻ 是 hypochlor**ite**，酸就變 hypochlor**ous** acid。嗜中性球也用它殺菌。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "HClO₄。",
+   "",
+   "HClO₂。",
+   "HClO₃。"
+  ]
+ },
+ {
+  "id": "gc-102m-9",
+  "source": "102 期中考古",
+  "num": 9,
+  "stem": "哪一個名稱不正確？",
+  "options": [
+   "HIO，hypoiodic acid",
+   "H₂CO₃，carbonic acid",
+   "H₂SO₃，sulfurous acid",
+   "H₃PO₄，phosphoric acid"
+  ],
+  "answer": 0,
+  "explain": "IO⁻ 是 hypoiod**ite**，所以是 **hypoiodous** acid。",
+  "tags": [
+   "原子、離子與命名"
+  ],
+  "why": [
+   "",
+   "正確。",
+   "正確。",
+   "正確。"
+  ]
+ }
+]

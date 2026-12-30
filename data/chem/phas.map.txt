@@ -1,0 +1,20 @@
+氣體液體固體
+  氣體
+    PV ＝ nRT
+    分壓
+    Graham：輕的快
+  真實氣體
+    a 吸引
+    b 體積
+  分子間力
+    氫鍵：F O N
+    London：都有
+  蒸氣壓
+    只看溫度
+    Clausius–Clapeyron
+  相圖
+    三相點
+    臨界點
+  晶體
+    SC BCC FCC
+    四種固體

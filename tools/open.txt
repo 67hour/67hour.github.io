@@ -13,6 +13,8 @@
 = O|Introductory Statistics for the Life and Biomedical Sciences|OpenIntro|免費 PDF
 = Y|OpenStax Psychology 2e|OpenStax|CC BY 4.0
 = Q|OpenStax College Physics 2e|OpenStax|CC BY-NC-SA 4.0
+= C|OpenStax Chemistry 2e|OpenStax|CC BY 4.0
+= G|OpenStax Organic Chemistry（McMurry 10e）|OpenStax|CC BY-NC-SA 4.0
 = u|Neuroscience Online|UTHealth McGovern Medical School|免費閱讀，版權屬該校
 = d|Digital Histology|Virginia Commonwealth University|CC BY-NC-SA 4.0
 = w|UNSW Embryology|UNSW（Hill）|免費閱讀，不可轉載
@@ -589,3 +591,38 @@ Q|22 Magnetism|https://openstax.org/books/college-physics-2e/pages/22-introducti
 # phys/heat
 Q|15 Thermodynamics|https://openstax.org/books/college-physics-2e/pages/15-introduction-to-thermodynamics
 Q|14 Heat and Heat Transfer Methods|https://openstax.org/books/college-physics-2e/pages/14-introduction-to-heat-and-heat-transfer-methods
+# chem/meas
+C|1 Essential Ideas|https://openstax.org/books/chemistry-2e/pages/1-introduction
+# chem/atom
+C|2 Atoms, Molecules, and Ions|https://openstax.org/books/chemistry-2e/pages/2-introduction
+# chem/stoi
+C|3 Composition of Substances and Solutions|https://openstax.org/books/chemistry-2e/pages/3-introduction
+C|4 Stoichiometry of Chemical Reactions|https://openstax.org/books/chemistry-2e/pages/4-introduction
+# chem/ther
+C|5 Thermochemistry|https://openstax.org/books/chemistry-2e/pages/5-introduction
+# chem/entr
+C|16 Thermodynamics|https://openstax.org/books/chemistry-2e/pages/16-introduction
+# chem/eche
+C|17 Electrochemistry|https://openstax.org/books/chemistry-2e/pages/17-introduction
+# chem/quan
+C|6 Electronic Structure and Periodic Properties of Elements|https://openstax.org/books/chemistry-2e/pages/6-introduction
+# chem/bond
+C|7 Chemical Bonding and Molecular Geometry|https://openstax.org/books/chemistry-2e/pages/7-introduction
+# chem/mole
+C|8 Advanced Theories of Covalent Bonding|https://openstax.org/books/chemistry-2e/pages/8-introduction
+# chem/phas
+C|9 Gases|https://openstax.org/books/chemistry-2e/pages/9-introduction
+C|10 Liquids and Solids|https://openstax.org/books/chemistry-2e/pages/10-introduction
+# chem/solu
+C|11 Solutions and Colloids|https://openstax.org/books/chemistry-2e/pages/11-introduction
+# chem/equi
+C|13 Fundamental Equilibrium Concepts|https://openstax.org/books/chemistry-2e/pages/13-introduction
+C|15 Equilibria of Other Reaction Classes|https://openstax.org/books/chemistry-2e/pages/15-introduction
+# chem/acid
+C|14 Acid-Base Equilibria|https://openstax.org/books/chemistry-2e/pages/14-introduction
+# chem/kine
+C|12 Kinetics|https://openstax.org/books/chemistry-2e/pages/12-introduction
+# chem/nucl
+C|21 Nuclear Chemistry|https://openstax.org/books/chemistry-2e/pages/21-introduction
+# chem/coor
+C|19 Transition Metals and Coordination Chemistry|https://openstax.org/books/chemistry-2e/pages/19-introduction

@@ -210,6 +210,139 @@
    ]
   },
   {
+   "id": "chem",
+   "title": "普通化學",
+   "en": "General Chemistry",
+   "term": "1-1",
+   "chapters": [
+    {
+     "id": "meas",
+     "title": "物質、單位與有效數字",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "atom",
+     "title": "原子、離子與命名",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "stoi",
+     "title": "化學計量與水溶液反應",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "ther",
+     "title": "熱化學：反應的熱從哪來",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "entr",
+     "title": "熵與自由能：會不會自己發生",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "eche",
+     "title": "電化學",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "quan",
+     "title": "電子排布與週期性",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "bond",
+     "title": "化學鍵與分子形狀",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "mole",
+     "title": "分子軌域",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "phas",
+     "title": "氣體、液體、固體",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "solu",
+     "title": "溶液的性質",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "equi",
+     "title": "化學平衡",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "acid",
+     "title": "酸鹼與緩衝",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "kine",
+     "title": "化學動力學",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "nucl",
+     "title": "核化學與環境化學",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "coor",
+     "title": "配位化學",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    }
+   ],
+   "now": "期末",
+   "sets": [
+    {
+     "title": "歷年期中考古",
+     "note": "101～114 學年，看圖和計算題改成選擇題",
+     "key": "pm"
+    },
+    {
+     "title": "歷年期末考古",
+     "note": "101～113 學年，含先修班",
+     "key": "pf"
+    }
+   ]
+  },
+  {
    "id": "biochem1",
    "title": "生物化學（一）",
    "en": "Biochemistry I",

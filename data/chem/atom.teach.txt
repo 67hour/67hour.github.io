@@ -1,0 +1,90 @@
+> 血鉀的「鉀」是 K⁺，不是金屬鉀。差一顆電子，一個會爆炸，一個讓心臟跳。這一章講原子長什麼樣、怎麼變離子，還有英文名字怎麼取。
+依據：114 學年共筆第 2 章、101～114 學年期中考古。
+## 1. 三個質量的定律
+| 定律 | 說什麼 | 例子 |
+|---|---|---|
+| **質量守恆（conservation of mass）** | 反應前後總質量一樣 | 燃燒後的氣體也要算 |
+| **定比（definite composition）** | **同一種**化合物，元素比例固定 | 水永遠是 H 1 份、O 8 份（質量） |
+| **倍比（multiple proportions）** | **兩種**化合物，固定一個元素，另一個是**簡單整數比** | CO 和 CO₂，氧是 1：2 |
+**道耳吞原子說（Dalton）**用原子解釋這三條：東西由原子組成、同元素原子都一樣、反應只是**重新排列**、化合物的原子個數成簡單比。
+今天知道要修正：原子還能再分（質子、中子、電子），同元素也有不同質量（同位素），核反應會變成別的原子。
+::ask Dalton 有沒有說原子裡面有質子和電子？ || **沒有**。他那時候認為原子不能再分。考題常把這句混進去。
+::q gc-114m-4,gc-114m-13
+## 2. 誰發現了什麼
+| 人 | 實驗 | 發現 |
+|---|---|---|
+| **J. J. Thomson** | **陰極射線管** | **電子**，和荷質比；提出葡萄乾布丁模型 |
+| **Millikan** | 油滴 | 電子的**電量** 1.60 × 10⁻¹⁹ C |
+| **Rutherford** | **金箔**，用 α 粒子打 | **原子核**：小、重、帶正電 |
+| **Moseley** | X 光光譜 | **原子序** |
+| Mendeleev | 排週期表 | 當時用**原子量**排 |
+::flow α 粒子打金箔 > 大多直直穿過|原子大部分是空的 > 極少數反彈|中間有一個又小又重的正電核
+**陰極射線就是電子**：往正極偏，換什麼金屬當電極都一樣，所以電子是每種原子都有的零件。
+::q gc-108m-1,gc-101m-11,gc-109m-10
+## 3. 原子裡面
+| 粒子 | 電荷 | 質量（約） | 在哪 |
+|---|---|---|---|
+| 質子（proton） | ＋1 | 1 | 核 |
+| 中子（neutron） | 0 | 1 | 核 |
+| 電子（electron） | −1 | 1／1836 | 核外 |
+**原子序 Z ＝ 質子數**，決定是哪個元素。**質量數 A ＝ 質子 ＋ 中子**。
+**中子數 ＝ A − Z**。氬 40：40 − 18 ＝ **22**。
+**同位素（isotope）**：質子一樣，**中子不同**。化學性質幾乎一樣，所以可以用放射性同位素追蹤藥物。
+**平均原子量** ＝ 每個同位素的質量 × 佔的比例，全部加起來。
+考過的：159.37 × 0.3060 ＋ 162.79 × 0.1579 ＋ 163.92 × 0.5361 ＝ **162.35**。
+::q gc-114m-5,gc-110m-8,gc-114m-6
+## 4. 三種射線
+| 射線 | 是什麼 | 電荷 | 穿透 | 游離能力 |
+|---|---|---|---|---|
+| **α** | 氦核（2 質子 2 中子） | ＋2 | 最弱，紙就擋住 | **最強** |
+| **β** | 高速電子 | −1 | 中等，鋁片 | 中 |
+| **γ** | 光子 | **0** | **最強**，要厚鉛 | 最弱 |
+**β⁻ 衰變**：中子變質子，丟出一個電子。**質量數不變，原子序加 1**。
+後面核化學那一章會講完整。
+::q gc-106m-1,gc-106m-6
+## 5. 週期表怎麼看
+橫的叫**週期（period）**，直的叫**族（group）**。照**原子序**排。
+| 族 | 英文 | 常見離子 |
+|---|---|---|
+| 1A 鹼金屬 | **alkali metals** | ＋1（Na⁺、K⁺） |
+| 2A 鹼土金屬 | **alkaline earth metals** | ＋2（Ca²⁺、Mg²⁺） |
+| 6A 氧族 | **chalcogens** | −2 |
+| 7A 鹵素 | **halogens** | −1（Cl⁻） |
+| 8A 惰性氣體 | **noble gases** | 不反應 |
+**氫（H）**放在第一族上面，但不是金屬，**不算任何一族**。
+鹵素不是全部都是氣體：F₂、Cl₂ 氣體，**Br₂ 液體，I₂ 固體**。
+**符號和英文對不上的，考最多**：Na sodium、K potassium、Fe iron、Cu copper、Ag silver、Sn tin、Sb antimony、W tungsten、Au gold、Hg mercury、Pb lead。它們的符號來自拉丁文或德文。
+::q gc-110m-11,gc-108m-9,gc-108m-10,gc-111m-1
+## 6. 離子化合物的名字
+**先陽離子，再陰離子，不寫個數**。
+| 陽離子 | 名字 | 陽離子 | 名字 |
+|---|---|---|---|
+| Fe²⁺ | iron(II)，**ferrous** | Fe³⁺ | iron(III)，**ferric** |
+| Cu⁺ | copper(I)，cuprous | Cu²⁺ | copper(II)，cupric |
+| Sn²⁺ | tin(II)，stannous | NH₄⁺ | **ammonium** |
+**價數低的叫 -ous，高的叫 -ic**。
+**單原子陰離子**：字尾改 **-ide**。N³⁻ nitride、Cl⁻ chloride、O²⁻ oxide。
+**含氧的陰離子，看氧有幾個**：
+| 氧 | 規則 | 氯的例子 |
+|---|---|---|
+| 最多 | **per-…-ate** | ClO₄⁻ perchlorate |
+| 多 | **-ate** | ClO₃⁻ chlorate |
+| 少 | **-ite** | ClO₂⁻ chlorite |
+| 最少 | **hypo-…-ite** | ClO⁻ hypochlorite（漂白水） |
+常考：SO₄²⁻ sulfate、SO₃²⁻ sulfite、NO₃⁻ nitrate、NO₂⁻ nitrite、CO₃²⁻ carbonate、HCO₃⁻ **bicarbonate**（hydrogen carbonate）、PO₄³⁻ phosphate。
+**nitride、nitrite、nitrate 三個最容易混**：
+::vs **nitride**|N³⁻，沒有氧 || **nitrite**|NO₂⁻，兩個氧 || **nitrate**|NO₃⁻，三個氧
+**水合物**：後面加 di-、tetra-、hepta- ＋ hydrate。MgSO₄·7H₂O 是 magnesium sulfate heptahydrate。
+::ask 這些名字在醫院哪裡看得到？ || 補鐵藥是 **ferrous** sulfate（Fe²⁺ 比較好吸收）；急救用 sodium **bicarbonate**、calcium **chloride**；子癲前症用 magnesium **sulfate**。
+::q gc-108m-4,gc-114m-7,gc-108m-5,gc-114m-9,gc-111m-6
+## 7. 分子化合物和酸的名字
+**兩個非金屬**：要寫個數，後面改 -ide。mono 1、di 2、tri 3、tetra 4、penta 5、hexa 6。第一個元素是 1 就省略 mono。
+N₂O₅ ＝ dinitrogen **pentoxide**（penta 遇到母音省略 a）；CO ＝ carbon monoxide。
+**離子化合物不寫個數**：Al₂O₃ 是 aluminum oxide，**不是** dialuminum trioxide。
+**酸的名字跟著陰離子走**：
+| 陰離子字尾 | 酸 | 例子 |
+|---|---|---|
+| -ide（沒有氧） | **hydro-…-ic** acid | HCl hydrochloric acid |
+| **-ate** | **-ic** acid | HNO₃ nitric acid |
+| **-ite** | **-ous** acid | HNO₂ nitrous acid；HClO **hypochlorous** acid |
+::q gc-106m-4,gc-102m-8,gc-102m-11,gc-106m-7,gc-102m-9

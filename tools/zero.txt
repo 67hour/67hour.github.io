@@ -1024,3 +1024,99 @@ MHz|每秒一百萬次。收音機 FM 就在 88～108 MHz。
 K（凱氏溫度）|攝氏加 273。0 K 是最冷的極限。
 莫耳（mol）|6.02 × 10²³ 個。
 自發|不用外力就會發生，但不代表很快。
+# chem/meas
+原子（atom）|組成元素的最小顆粒。
+分子（molecule）|兩個以上原子接在一起。
+相（phase）|到處都一樣的一塊，和旁邊有界線。
+莫耳（mol）|一堆，6.02 × 10²³ 個。
+kJ／mol|每一莫耳有多少千焦的能量。
+# chem/atom
+< chem/meas
+離子（ion）|多或少了電子的原子。少電子帶正電，多電子帶負電。
+陽離子（cation）|帶正電。
+陰離子（anion）|帶負電。
+amu|原子質量單位，質子大約是 1。
+# chem/stoi
+< chem/atom
+係數|反應式前面的數字，是莫耳比。
+電解質（electrolyte）|溶在水裡會變成離子、能導電的東西。
+滴定管（burette）|有刻度、可以一滴一滴放的長玻璃管。
+# chem/ther
+< chem/stoi
+熱（heat, q）|因為溫度不同而流動的能量。
+功（work, w）|推東西移動所花的能量。
+生成熱（ΔHf°）|從元素做出 1 mol 這個東西，放或吸多少熱。
+鍵能（bond energy）|把 1 mol 的鍵拆斷要多少能量。
+# chem/entr
+< chem/ther
+ln|自然對數。ln 1 ＝ 0；大於 1 是正的，小於 1 是負的。
+微狀態（microstate, W）|粒子可以有的一種擺法。
+反應商（Q）|現在這一刻，產物濃度除以反應物濃度。
+平衡常數（K）|停下來那一刻的 Q。
+# chem/eche
+< chem/entr
+< chem/stoi
+電位（V）|推電子的力量，單位伏特。
+庫侖（C）|電荷的量。1 安培 ＝ 每秒 1 庫侖。
+半反應（half-reaction）|只寫氧化或只寫還原的那一半。
+log|10 的幾次方。log 1000 ＝ 3。
+# chem/quan
+< chem/atom
+光子（photon）|光的一顆一顆。
+nm（奈米）|10⁻⁹ 公尺。
+基態（ground state）|電子都住在最低的地方。
+激發態（excited state）|有電子跳到比較高的地方。
+# chem/bond
+< chem/quan
+價電子（valence electron）|最外層的電子，負責接鍵。
+孤對（lone pair）|自己成對、沒有拿去接鍵的電子。
+σ 鍵|頭對頭疊的鍵，每個鍵的第一根。
+π 鍵|肩並肩疊的鍵，雙鍵的第二根。
+混成（hybridization）|把 s 和 p 混在一起，變成一樣的幾個軌域。
+# chem/mole
+< chem/bond
+節點（node）|電子一定不會出現的地方。
+HOMO|有電子住的最高軌域。
+活性氧（ROS）|很容易亂反應的氧，像 O₂⁻、H₂O₂。
+# chem/phas
+< chem/bond
+< chem/ther
+atm|大氣壓，海平面的空氣壓力。
+汽化熱（ΔH汽化）|把 1 mol 液體變氣體要的熱。
+Å（埃）|10⁻¹⁰ 公尺，原子的大小。
+配位數（coordination number）|旁邊碰到幾顆。
+# chem/solu
+< chem/phas
+< chem/stoi
+半透膜|水過得去、溶質過不去的膜。
+電解質（electrolyte）|溶了會變離子的東西。
+揮發性（volatile）|容易變成氣體。
+# chem/equi
+< chem/entr
+< chem/phas
+⇌|可以往右也可以往左的反應。
+分壓|混合氣體裡，這一種自己的壓力。
+Ksp|溶解度積，難溶的鹽溶解時的 K。
+# chem/acid
+< chem/equi
+log|10 的幾次方。log 100 ＝ 2，log 0.001 ＝ −3。
+p|「−log」的意思。pKa ＝ −log Ka。
+共軛（conjugate）|差一個 H⁺ 的那一對。
+# chem/kine
+< chem/equi
+ln|自然對數。ln 2 ＝ 0.693，ln 3 ＝ 1.099。
+活化能（Ea）|要翻過的那座山有多高。
+半衰期（t½）|剩一半要多久。
+M／s|每秒濃度變多少。
+# chem/nucl
+< chem/kine
+< chem/atom
+核子（nucleon）|質子和中子的總稱。
+核種（nuclide）|質子和中子數都確定的一種原子核。
+正子（positron）|帶正電的電子，遇到電子會一起消失，變成兩道 γ。
+# chem/coor
+< chem/mole
+< chem/quan
+Lewis 酸鹼|收電子對的是酸，給電子對的是鹼。
+錯離子（complex ion）|金屬加上抓住它的配位基，整個帶電。
+光學活性|會把偏振光轉一個角度。
