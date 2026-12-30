@@ -27,7 +27,9 @@
 **糖解裡唯一把電子交給 NAD⁺ 的是第 6 步，glyceraldehyde-3-phosphate dehydrogenase**。
 **算 NADH**：一個葡萄糖到 2 個 pyruvate，得 2 個；再經 PDC 變成 2 個 acetyl-CoA，又得 2 個。所以到 acetyl-CoA 為止共 **4 個**。
 真正管速度的是三個不可逆的：hexokinase、PFK-1、pyruvate kinase。**Enolase 是可逆的，不是控制點**。
+**兩個階段從哪裡切？** 第 1 到 5 步是準備期（preparatory phase），花 2 個 ATP。第 6 步起是回收期（payoff phase），**第一個受質是 GAP**（甘油醛-3-磷酸，也寫 G3P）。
 ::q bn-15,bn-16,bn-17,n-bio-3
+::q c3f-18
 ## 3. 沒有氧氣時：發酵是為了 NAD⁺
 第 6 步需要 NAD⁺。沒有氧氣，NADH 送不出去，NAD⁺ 用完糖解就停。把 pyruvate 變成乳酸，就能**換回 NAD⁺**，不是為了多賺 ATP。
 ::img b0752|1280x960@Texas A&M University 生物系|乳酸發酵|看中間的圈：糖解把 NAD⁺ 變成 NADH，做乳酸再把 NADH 變回 NAD⁺。多做的不是 ATP，是 NAD⁺。

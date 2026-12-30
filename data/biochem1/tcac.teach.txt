@@ -35,6 +35,7 @@ Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打
 **Aconitase** 用鐵硫簇當活性中心，這就是考古說的 Fe。
 ::q bn-34
 植物和細菌有 **glyoxylate cycle**，跳過兩個放 CO₂ 的步驟，所以能把脂肪變成糖。人沒有。
+::q c3f-34,c3f-35
 ## 3. 電子傳遞鏈：下樓梯，順便把水打上去
 ::flow NADH → I|送 4 個 H⁺ > FADH₂ → II|送 0 個 > III|送 4 個 > IV|送 2 個，把電子給**氧**變成水
 ::img b0743|1280x942@Texas A&M University 生物系|電子傳遞鏈和 ATP 合成酶|紅箭頭是 H⁺ 被打到膜間腔。注意複合體 II 沒有紅箭頭，它不打 H⁺。最右邊 H⁺ 流回來，推動 ATP 合成酶。

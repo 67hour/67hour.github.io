@@ -34,6 +34,8 @@
 
 【必背】Southern 看 ==DNA==、Northern 看 ==RNA==、Western 看==蛋白質==、footprinting 看==蛋白質坐在 DNA 哪裡==。
 
+【必背】亞硝酸（nitrous acid）讓 cytosine ==去胺（deamination）==，變成 ==U==。
+
 ## 定序比較
 
 | | Sanger | NGS | Nanopore |

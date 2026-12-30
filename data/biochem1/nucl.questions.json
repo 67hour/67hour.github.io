@@ -374,5 +374,126 @@
    "U 在 RNA。",
    "DNA 多半是雙股。"
   ]
+ },
+ {
+  "id": "c3m-27",
+  "source": "113 學年期中考古",
+  "num": 27,
+  "stem": "Regarding the comparison of the A, B and Z forms of DNA, which of the following statements is incorrect?",
+  "options": [
+   "Helix diameter : A > B > Z",
+   "A form DNA is a left-handed helix",
+   "Z form DNA has both syn and anti form glycosidic bonds",
+   "A form DNA exists under dehydration conditions"
+  ],
+  "answer": 1,
+  "explain": "**A 和 B 都是右手，只有 Z 是左手**。",
+  "tags": [
+   "核酸與分子生物技術"
+  ],
+  "zh": "比較 A、B、Z 型 DNA，哪個敘述錯誤？",
+  "ozh": [
+   "螺旋直徑：A > B > Z",
+   "A 型是左手螺旋",
+   "Z 型同時有 syn 和 anti 糖苷鍵",
+   "A 型在缺水時出現"
+  ],
+  "why": [
+   "對，A 又短又胖，Z 又細又長。",
+   "",
+   "對，兩種輪流出現，所以骨架走鋸齒形。",
+   "對，DNA 脫水時會變成 A 型。"
+  ],
+  "note": "原詳解寫「全部都是右手螺旋」是錯的，Z 型是左手。"
+ },
+ {
+  "id": "c3m-30",
+  "source": "113 學年期中考古",
+  "num": 30,
+  "stem": "Which of the following has the highest Tm?",
+  "options": [
+   "ACTTAC",
+   "GCCGGC",
+   "ATTTAA",
+   "GCAATA"
+  ],
+  "answer": 1,
+  "explain": "G–C 有三個氫鍵，疊得也比較穩。**GC 愈多，Tm 愈高**。B 六個全是 G 或 C。",
+  "tags": [
+   "核酸與分子生物技術"
+  ],
+  "zh": "哪一段 DNA 的 Tm 最高？",
+  "ozh": [
+   "ACTTAC",
+   "GCCGGC",
+   "ATTTAA",
+   "GCAATA"
+  ],
+  "why": [
+   "只有 2 個 C。",
+   "",
+   "沒有 G 或 C，Tm 最低。",
+   "只有 2 個 G、C。"
+  ]
+ },
+ {
+  "id": "c3m-32",
+  "source": "113 學年期中考古",
+  "num": 32,
+  "stem": "Which of the following compounds induces conversion of cytosine to uracil?",
+  "options": [
+   "Nitrogen mustard",
+   "Dimethylnitrosamine",
+   "Dimethyl Sulfide",
+   "Nitrous acid"
+  ],
+  "answer": 3,
+  "explain": "**亞硝酸**會拿掉鹼基上的胺基（deamination，去胺）。C 掉了胺基就變成 U。",
+  "tags": [
+   "核酸與分子生物技術"
+  ],
+  "zh": "哪個化合物會讓 cytosine 變成 uracil？",
+  "ozh": [
+   "氮芥",
+   "二甲基亞硝胺",
+   "二甲基硫",
+   "亞硝酸"
+  ],
+  "why": [
+   "在鹼基上加烷基，還會把兩股黏在一起。",
+   "代謝後在鹼基上加甲基。",
+   "不是造成去胺的藥劑。實驗室用來替 G 加甲基的是名字很像的 dimethyl **sulfate**。",
+   ""
+  ]
+ },
+ {
+  "id": "c3m-33",
+  "source": "113 學年期中考古",
+  "num": 33,
+  "stem": "Which of the following biotechnologies is suitable for large-scale genetic sequencing?",
+  "options": [
+   "Short Tandem Repeat analysis (STR)",
+   "RT-qPCR",
+   "Next Generation Sequencing",
+   "Sanger sequencing"
+  ],
+  "answer": 2,
+  "explain": "**NGS** 一次同時讀幾億條短片段，所以能做整個基因體。",
+  "tags": [
+   "核酸與分子生物技術"
+  ],
+  "zh": "哪一種技術適合大規模定序？",
+  "ozh": [
+   "短片段重複序列分析（STR）",
+   "反轉錄定量 PCR",
+   "次世代定序",
+   "Sanger 定序"
+  ],
+  "why": [
+   "看重複次數，用在親子鑑定和法醫。",
+   "量某段 RNA 有多少，不讀順序。",
+   "",
+   "一次只讀一小段，很準但很慢。"
+  ]
  }
 ]

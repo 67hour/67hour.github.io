@@ -80,6 +80,8 @@ window.Cell={
       box.replaceChildren(el("div",{class:"two"},el("section",{},seg("calm","平時的他"),demo("calm")),el("section",{},seg("sprint","衝刺的他"),demo("sprint"))),
         el("div",{class:"fld",role:"group","aria-label":"做題時多常說話"},el("span",{},"做題時多常說話"),el("div",{class:"tabs"},[["some","幾題一次"],["often","每題都說"]].map(([k,t])=>el("button",{type:"button","aria-pressed":String(C.freq===k),onclick(){C.freq=k;draw()}},t)))),
         el("label",{class:"sw"},el("input",{type:"checkbox",role:"switch",checked:!!C.warm,onchange(){C.warm=this.checked;draw()}}),el("i",{"aria-hidden":"true"}),el("span",{},"偶爾也鼓勵我")),
+        el("label",{class:"sw"},el("input",{type:"checkbox",role:"switch",checked:Dress.on(),onchange(){C.wear=this.checked;draw()}}),el("i",{"aria-hidden":"true"}),el("span",{},"跟著季節和節日換造型")),
+        Dress.on()?el("details",{class:"unit"},el("summary",{},el("b",{},"他的衣櫃"),el("span",{class:"mut"},"　現在："+Dress.now().t)),el("ul",{class:"closet"},Dress.all.map(o=>el("li",{},rbc(0,o),el("b",{},o.t),el("small",{},o.w))))):"",
         rec.length?el("section",{},el("h2",{},"他最近說過的"),el("ul",{class:"wrongs"},rec.map(act))):"",
         C.no.length?el("details",{class:"unit"},el("summary",{},el("b",{},`關掉的 ${C.no.length} 句`)),el("ul",{class:"wrongs"},C.no.map(by).filter(Boolean).map(act))):"",
         el("p",{class:"mut"},"他只在首頁、答完題和結算時說話。題目、教材和詳解裡不會插話。"));

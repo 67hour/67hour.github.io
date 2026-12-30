@@ -78,5 +78,15 @@
   "k": "renal-endo-repro/renal-physio/re-2-24",
   "w": "醛固酮最有名的作用是增加 ENaC（D）。考古答案是 Na⁺/H⁺ 交換（B）。",
   "q": "circulatory aldosterone 加速的是 ENaC 還是 Na⁺/H⁺ 交換？兩個都有的話怎麼選？"
+ },
+ {
+  "k": "biochem1/prot/c3m-12",
+  "w": "考古解答是 A（胞吐）。但囊泡要靠微管搬運才到得了細胞膜，而肌肉收縮靠 actin 和 myosin，和微管沒有直接關係，C 比較符合課本。",
+  "q": "「哪一個和微管無關」的答案是不是 C（肌肉收縮）？選 A 的理由是什麼？"
+ },
+ {
+  "k": "biochem1/memb/c3m-44",
+  "w": "同一份檔案裡，答案表寫 A，詳解寫 B。Caveolin 讓膜往內凹，所以 B 是錯誤敘述，本站用 B。",
+  "q": "113 期中第 44 題的正式答案是不是 B？"
  }
 ]

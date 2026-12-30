@@ -277,5 +277,65 @@
    "",
    "只會變成更多乳酸。"
   ]
+ },
+ {
+  "id": "c3f-34",
+  "source": "113 學年期末考古",
+  "num": 34,
+  "stem": "What type of energy is produced when succinate turns into fumarate in TCA cycle (procedure 4)？",
+  "options": [
+   "ATP",
+   "GTP",
+   "NADH",
+   "FADH2"
+  ],
+  "answer": 3,
+  "explain": "這一步的電子推力不夠把 NAD⁺ 還原，所以交給 **FAD**，得到 **FADH₂**。酵素是 succinate dehydrogenase，也就是 Complex II。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "TCA 循環裡，succinate 變成 fumarate 時得到哪一種能量？",
+  "ozh": [
+   "ATP",
+   "GTP",
+   "NADH",
+   "FADH₂"
+  ],
+  "why": [
+   "TCA 循環不直接做 ATP（有些組織的 succinyl-CoA 那步可以）。",
+   "前一步 succinyl-CoA → succinate 才有。",
+   "isocitrate、α-ketoglutarate、malate 那三步才有。",
+   ""
+  ]
+ },
+ {
+  "id": "c3f-35",
+  "source": "113 學年期末考古",
+  "num": 35,
+  "stem": "What type of energy is produced when malate turns into oxaloacetate in TCA cycle(procedure 5)？",
+  "options": [
+   "ATP",
+   "GTP",
+   "NADH",
+   "FADH2"
+  ],
+  "answer": 2,
+  "explain": "最後一步由 malate dehydrogenase 把電子交給 **NAD⁺**，得到 **NADH**，也把 OAA 做回來，可以再轉一圈。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "TCA 循環裡，malate 變成 oxaloacetate 時得到哪一種能量？",
+  "ozh": [
+   "ATP",
+   "GTP",
+   "NADH",
+   "FADH₂"
+  ],
+  "why": [
+   "這一步沒有做 ATP。",
+   "succinyl-CoA → succinate 才有。",
+   "",
+   "succinate → fumarate 才有。"
+  ]
  }
 ]

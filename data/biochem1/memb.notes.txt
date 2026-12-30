@@ -26,3 +26,9 @@
 【臨床連結】Digoxin 擋 Na⁺/K⁺-ATPase → 細胞內 Na⁺↑ → Na⁺/Ca²⁺ 交換變慢 → ==Ca²⁺↑、心臟收縮變強==。
 
 【必背】釘在膜外面的脂質是 ==GPI==；Ras 靠 ==prenylation== 釘在膜的細胞質面。
+
+【必背】Caveolin 讓膜==往內凹==，做成小窩（caveolae），那裡==膽固醇==多。
+
+【必背】Niemann–Pick 病：缺 ==sphingomyelinase==，堆 ==sphingomyelin==。
+
+【必背】沒有膜的胞器：==核糖體、蛋白酶體（proteasome）、中心體==。

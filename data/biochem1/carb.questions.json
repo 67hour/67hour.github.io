@@ -327,5 +327,219 @@
    "amylase 只切 α 鍵。",
    ""
   ]
+ },
+ {
+  "id": "c3m-2",
+  "source": "113 學年期中考古",
+  "num": 2,
+  "stem": "Which of the following biomolecules is the main focus of glycomics?",
+  "options": [
+   "Lipids",
+   "Amino acids",
+   "Carbohydrates",
+   "Nucleic acids",
+   "Enzymes"
+  ],
+  "answer": 2,
+  "explain": "字根 **glyco-** 是糖，**-omics** 是「把整套都研究一遍」。所以 glycomics 是研究整套醣類。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "醣體學（glycomics）主要研究哪一種生物分子？",
+  "ozh": [
+   "脂質",
+   "胺基酸",
+   "醣類",
+   "核酸",
+   "酵素"
+  ],
+  "why": [
+   "那是 lipidomics（脂質體學）。",
+   "蛋白質整套的研究是 proteomics。",
+   "",
+   "基因整套是 genomics，RNA 整套是 transcriptomics。",
+   "酵素多半是蛋白質，歸在 proteomics。"
+  ]
+ },
+ {
+  "id": "c3m-7",
+  "source": "113 學年期中考古",
+  "num": 7,
+  "stem": "Prosthetic groups in the class of proteins known as glycoproteins are composed of",
+  "options": [
+   "carbohydrates",
+   "lipids",
+   "metals",
+   "phosphates"
+  ],
+  "answer": 0,
+  "explain": "輔基（prosthetic group）是牢牢接在蛋白質上、又不是胺基酸的部分。**醣**蛋白接的就是醣。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "醣蛋白（glycoprotein）的輔基是什麼做的？",
+  "ozh": [
+   "醣類",
+   "脂質",
+   "金屬",
+   "磷酸"
+  ],
+  "why": [
+   "",
+   "那是脂蛋白（lipoprotein）。",
+   "那是金屬蛋白（metalloprotein）。",
+   "那是磷蛋白（phosphoprotein）。"
+  ]
+ },
+ {
+  "id": "c3f-1",
+  "source": "113 學年期末考古",
+  "num": 1,
+  "stem": "Which of the following is a six-carbon ketose?",
+  "options": [
+   "Dihydroxyacetone",
+   "Glyceraldehyde",
+   "Galactose",
+   "Fructose"
+  ],
+  "answer": 3,
+  "explain": "**Fructose** 六個碳，C＝O 在第二個碳，是酮糖。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "哪一個是六碳的酮糖？",
+  "ozh": [
+   "二羥丙酮",
+   "甘油醛",
+   "半乳糖",
+   "果糖"
+  ],
+  "why": [
+   "是酮糖，但只有三個碳。",
+   "三個碳，是醛糖。",
+   "六個碳，但是醛糖。",
+   ""
+  ]
+ },
+ {
+  "id": "c3f-4",
+  "source": "113 學年期末考古",
+  "num": 4,
+  "stem": "How is sucrose linked?",
+  "options": [
+   "Glu α1- β2 Fru",
+   "Glu α1- α1 Glu",
+   "Gal α1- α4 Glu",
+   "Glu β1- β4 Glu"
+  ],
+  "answer": 0,
+  "explain": "蔗糖是葡萄糖的 1 號碳接果糖的 2 號碳。兩個變旋碳都用掉了，所以**不是還原糖**。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "蔗糖是怎麼接的？",
+  "ozh": [
+   "Glc α1→β2 Fru",
+   "Glc α1→α1 Glc",
+   "Gal α1→α4 Glc",
+   "Glc β1→β4 Glc"
+  ],
+  "why": [
+   "",
+   "那是海藻糖（trehalose）。",
+   "乳糖是 Gal **β**1→4 Glc。",
+   "那是纖維雙糖（cellobiose）的接法。"
+  ],
+  "note": "原題把葡萄糖縮寫成 Glu；Glu 通常是麩胺酸，葡萄糖應寫 Glc。"
+ },
+ {
+  "id": "c3f-8",
+  "source": "113 學年期末考古",
+  "num": 8,
+  "stem": "Serves in a wide variety of cell-cell recognition, signaling, and adhesion process and in intracellular targeting of newly synthesized proteins.",
+  "options": [
+   "Lectin",
+   "Chitin",
+   "Agarose",
+   "Hyaluronate"
+  ],
+  "answer": 0,
+  "explain": "**Lectin** 是專門認糖的蛋白質。例如 selectin 讓白血球黏在血管壁，M6P 受體把酵素送去溶酶體。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "哪一個參與細胞辨識、傳訊、黏附，也幫剛做好的蛋白質送到正確的地方？",
+  "ozh": [
+   "凝集素",
+   "幾丁質",
+   "瓊脂糖",
+   "玻尿酸"
+  ],
+  "why": [
+   "",
+   "昆蟲外殼和真菌細胞壁的多醣。",
+   "從海藻來，實驗室拿來跑膠。",
+   "抓水的長糖鏈，在關節液和軟骨。"
+  ]
+ },
+ {
+  "id": "c3f-9",
+  "source": "113 學年期末考古",
+  "num": 9,
+  "stem": "Cellulose is an abundant carbohydrate found in all plants as the major structural component of the cell walls consisting of:",
+  "options": [
+   "α-1,4-linked glucose residues",
+   "β-1,4-linked glucose residues",
+   "β-1,6-linked glucose residues",
+   "β-1,4-linked mannose residues"
+  ],
+  "answer": 1,
+  "explain": "**β1→4 的葡萄糖**拉成直線，一排排用氫鍵疊起來，所以很硬。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "纖維素是由什麼組成的？",
+  "ozh": [
+   "α-1,4 接的葡萄糖",
+   "β-1,4 接的葡萄糖",
+   "β-1,6 接的葡萄糖",
+   "β-1,4 接的甘露糖"
+  ],
+  "why": [
+   "那是澱粉和肝醣的主鏈。",
+   "",
+   "纖維素沒有這種接法。",
+   "糖換成甘露糖就不是纖維素了。"
+  ]
+ },
+ {
+  "id": "c3f-10",
+  "source": "113 學年期末考古",
+  "num": 10,
+  "stem": "N-linked glycosylation primarily involves the attachment of sugars to which amino acid residues on the proteins?",
+  "options": [
+   "serine",
+   "tyrosine",
+   "asparagine",
+   "aspartate"
+  ],
+  "answer": 2,
+  "explain": "N 指的是**氮**，**Asn** 側鏈的醯胺上有氮。認的序列是 Asn–X–Ser/Thr。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "N-linked 醣基化是把糖接在哪個胺基酸上？",
+  "ozh": [
+   "絲胺酸",
+   "酪胺酸",
+   "天門冬醯胺",
+   "天門冬胺酸"
+  ],
+  "why": [
+   "Ser 和 Thr 有 OH，是 **O**-linked。",
+   "酪胺酸接糖很少見，肝醣的起頭蛋白 glycogenin 是例子。",
+   "",
+   "Asp 側鏈是羧基，沒有氮。名字和 Asn 很像，別看錯。"
+  ]
  }
 ]

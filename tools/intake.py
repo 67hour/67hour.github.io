@@ -12,7 +12,9 @@ sys.path.insert(0, str(T))
 import cover
 
 LOCK = re.compile(r"請勿(分享|外傳|轉傳|散布|公開)|不要外傳|禁止(外傳|轉載|散布)|勿外流|僅供.{0,20}(參考|使用)")
-PRIV = re.compile(r"(組長|組員|製稿|審稿|審核|勘誤組?員?|學藝|授課老師|授課教師|講師|共筆組?)\s*[:：]\s*[^\s，。]{2,12}|\b[bBmM]\d{9}\b|[\w.+-]+@[\w-]+\.[\w.]+|09\d{2}-?\d{3}-?\d{3}|[一-鿿]{2,4}\s*(老師|教授|醫師)(?=[^一-鿿]|$)")
+PRIV = re.compile(r"(組長|組員|製稿|審稿|審核|勘誤組?員?|學藝|授課老師|授課教師|講師|共筆組?)[ \t]*[:：][一-鿿、,，/／:：|&· \t]{2,80}|\b[bBmM]\d{9}\b|[\w.+-]+@[\w-]+\.[\w.]+|09\d{2}-?\d{3}-?\d{3}|[一-鿿]{2,4}\s*(老師|教授|醫師)(?=[^一-鿿]|$)")
+# 網站擁有者說可以放的（2026-12-30）：113 生化考古那個資料夾，以及 114-1、114-2、115-1 的教材。姓名一樣要遮
+OKAY = re.compile(r"1132\s*考古|114\s*-?\s*[12](?!\d)|115\s*-?\s*1(?!\d)")
 EXT = {"pptx", "pdf", "docx", "txt", "md", "srt", "vtt"}
 
 def log():
@@ -35,9 +37,9 @@ def pick(files, since=""):
     for f in files:
         for x in json.loads(pathlib.Path(f).read_text(encoding="utf-8")).get("files", []):
             if x["mimeType"].endswith("folder"):
-                if LOCK.search(x["title"]): lock.append("資料夾：" + x["title"])
+                if LOCK.search(x["title"]) and not OKAY.search(x["title"]): lock.append("資料夾：" + x["title"])
                 continue
-            if LOCK.search(x["title"] + " " + names.get(x.get("parentId", ""), "")): lock.append(x["title"]); continue
+            if LOCK.search(w := x["title"] + " " + names.get(x.get("parentId", ""), "")) and not OKAY.search(w): lock.append(x["title"]); continue
             if x["modifiedTime"][:10] < since: continue
             e = x.get("fileExtension", "").lower()
             if e not in EXT: other.append(x["title"]); continue
@@ -51,7 +53,7 @@ def pick(files, since=""):
         if rank(x["title"], "")[0] == 0: print("            ↑ 還沒審過，內容可能會改")
     print(f"\n要處理 {len(todo)} 份")
     if other: print("另外看（表格、文件、圖片）：" + "、".join(other[:20]))
-    if lock: print("寫明不能外傳，不放上公開網站：" + "、".join(sorted(set(lock))))
+    if lock: print("寫明不能外傳，要先問擁有者：" + "、".join(sorted(set(lock))))
 
 # ── 抽文字
 def ocr(img):
@@ -163,7 +165,7 @@ def read(files, sid, cid):
         d = OUT/h; d.mkdir(parents=True, exist_ok=True)
         (d/"text.txt").write_text("".join(f"\n===== 第 {i} 頁{'（文字辨識，要對原圖）' if o else ''} =====\n{t.strip()}\n" for i, (t, (_, o)) in enumerate(zip(P, raw), 1)), encoding="utf-8")
         o = [f"# {f.name}", "", f"共 {len(P)} 頁，文字辨識 {sum(x[1] for x in raw)} 頁，遮掉姓名或聯絡方式 {hid} 處。", f"最像的章：" + "、".join(f"{a}（{b:.0f}）" for a, b in g[:3]), "比對的章：" + (main or "一份跨很多章，每頁各自比對"), "全文：" + str((d/"text.txt").relative_to(R)), ""]
-        if LOCK.search(f.name + "\n" + "\n".join(P[:3])): o += ["**這份寫明不能外傳：不要放上公開網站。**", ""]
+        if LOCK.search(f.name + "\n" + "\n".join(P[:3])): o += ["**這份寫明不能外傳：擁有者說可以才放。**", ""]
         if k:
             if not main: o += ["## 每頁像哪一章", ""] + [f"- 第 {a}{f'–{b}' if b > a else ''} 頁：{c}" for a, b, c in spans(each)] + [""]
             S = body  # 同科別章也找一次，免得重複補

@@ -326,5 +326,249 @@
    "",
    "是 PepT1 用的。"
   ]
+ },
+ {
+  "id": "c3m-1",
+  "source": "113 學年期中考古",
+  "num": 1,
+  "stem": "Which organelle in the cell is primarily responsible for energy production and cellular respiration?",
+  "options": [
+   "Golgi apparatus",
+   "Mitochondrion",
+   "Lysosome",
+   "Ribosome",
+   "Centrosome"
+  ],
+  "answer": 1,
+  "explain": "TCA 循環、電子傳遞鏈和 ATP synthase 都在**粒線體**，大部分的 ATP 在這裡做。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "細胞裡主要負責產生能量和細胞呼吸的是哪個胞器？",
+  "ozh": [
+   "高基氏體",
+   "粒線體",
+   "溶酶體",
+   "核糖體",
+   "中心體"
+  ],
+  "why": [
+   "負責加工、分類和寄送蛋白質。",
+   "",
+   "裝酵素的垃圾場，拆大分子。",
+   "做蛋白質的機器，沒有膜。",
+   "組織微管，細胞分裂時用。"
+  ]
+ },
+ {
+  "id": "c3m-11",
+  "source": "113 學年期中考古",
+  "num": 11,
+  "stem": "Compartmentalized organelles are membrane-surrounded structures in eukaryotes, that do NOT include",
+  "options": [
+   "proteasome",
+   "nucleus",
+   "chloroplast",
+   "mitochondrion"
+  ],
+  "answer": 0,
+  "explain": "**蛋白酶體**是一大團蛋白質組成的桶子，專拆貼了泛素的蛋白質，**外面沒有膜**。核糖體也沒有膜。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "真核細胞裡有膜包住的胞器，不包括哪一個？",
+  "ozh": [
+   "蛋白酶體",
+   "細胞核",
+   "葉綠體",
+   "粒線體"
+  ],
+  "why": [
+   "",
+   "有雙層核膜。",
+   "有雙層膜。",
+   "有內外兩層膜。"
+  ]
+ },
+ {
+  "id": "c3m-42",
+  "source": "113 學年期中考古",
+  "num": 42,
+  "stem": "下列 membrane lipids 何者可經由修飾而成為辨別血型的依據？",
+  "options": [
+   "Phosphatidylserines",
+   "Glycosphingolipids",
+   "Galactolipids",
+   "Plasmalogens"
+  ],
+  "answer": 1,
+  "explain": "ABO 血型看的是紅血球表面**糖鏈的最後一顆**。這些糖鏈接在**醣神經鞘脂**和膜蛋白上，朝向細胞外面。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "哪一種膜脂質接上不同的糖後，可以用來分辨血型？",
+  "ozh": [
+   "磷脂醯絲胺酸",
+   "醣神經鞘脂",
+   "半乳糖脂",
+   "縮醛磷脂"
+  ],
+  "why": [
+   "沒有糖鏈，平常在膜的內側。",
+   "",
+   "主要在植物葉綠體的膜。",
+   "一種醚鍵磷脂，心臟和神經較多，沒有糖鏈。"
+  ]
+ },
+ {
+  "id": "c3m-43",
+  "source": "113 學年期中考古",
+  "num": 43,
+  "stem": "Which membrane lipid serves as a reservoir of messenger molecules for signal transduction?",
+  "options": [
+   "Taurocholic acid",
+   "Phosphatidylserine",
+   "Phosphatidylinositol 4,5-bisphosphate",
+   "Thromboxane"
+  ],
+  "answer": 2,
+  "explain": "**PIP₂** 平常待在膜的內側，被 PLC 一切，就變成 **IP₃ 和 DAG** 兩個傳訊者。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "哪一種膜脂質是傳訊分子的倉庫？",
+  "ozh": [
+   "牛磺膽酸",
+   "磷脂醯絲胺酸",
+   "PIP₂",
+   "血栓素"
+  ],
+  "why": [
+   "膽鹽，用來消化油。",
+   "翻到外面是「請吃掉我」的訊號，本身不會切成傳訊者。",
+   "",
+   "它是做好的訊號分子，不是膜上的倉庫。"
+  ]
+ },
+ {
+  "id": "c3m-44",
+  "source": "113 學年期中考古",
+  "num": 44,
+  "stem": "Which statement about caveolin is false?",
+  "options": [
+   "Caveolin is an integral membrane protein.",
+   "Caveolin induces outward membrane curvature.",
+   "Caveolin associates with cholesterol-rich regions.",
+   "Caveolin is involved in membrane trafficking and cellular signaling."
+  ],
+  "answer": 1,
+  "explain": "Caveolin 讓膜**往內凹**，做出燒瓶狀的小坑，叫**小窩（caveolae）**。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "關於 caveolin（小窩蛋白），哪個敘述錯誤？",
+  "ozh": [
+   "是嵌入膜蛋白",
+   "讓細胞膜往外凸",
+   "和富含膽固醇的區域結合",
+   "參與膜的運輸和訊息傳遞"
+  ],
+  "why": [
+   "對，它像髮夾一樣插在內側那層膜裡。",
+   "",
+   "對，小窩是脂筏的一種，膽固醇很多。",
+   "對。"
+  ],
+  "note": "原檔的答案表寫 A，但詳解寫 B，內容也支持 B，這裡用 B。"
+ },
+ {
+  "id": "c3m-46",
+  "source": "113 學年期中考古",
+  "num": 46,
+  "stem": "Which statement does not describe a characteristic of the fluid mosaic model of membranes?",
+  "options": [
+   "hydrophobic interactions predominate between lipids in the membrane",
+   "proteins and lipids are able to move laterally at different rates",
+   "protein structures are able to move easily from one leaflet to another",
+   "noncovalent forces predominate in intermolecular interactions"
+  ],
+  "answer": 2,
+  "explain": "在同一面上**側向漂很容易**，**翻到另一面很難**，因為親水的部分要硬穿過油。蛋白質幾乎不會翻。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "哪一個不是流體鑲嵌模型的特徵？",
+  "ozh": [
+   "脂質之間以疏水作用為主",
+   "蛋白質和脂質都能側向移動，速度不同",
+   "蛋白質很容易從一面翻到另一面",
+   "分子之間以非共價力為主"
+  ],
+  "why": [
+   "對。",
+   "對，脂質漂得比蛋白質快。",
+   "",
+   "對，所以膜才會流動。"
+  ]
+ },
+ {
+  "id": "c3m-49",
+  "source": "113 學年期中考古",
+  "num": 49,
+  "stem": "Which of the following is used to drive glucose uptake by intestinal epithelial cells?",
+  "options": [
+   "potassium gradient across the blood vessel/epithelial cell membrane",
+   "potassium gradient across the intestinal lumen/epithelial cell membrane",
+   "sodium gradient across the blood vessel/epithelial cell membrane",
+   "sodium gradient across the intestinal lumen/epithelial cell membrane"
+  ],
+  "answer": 3,
+  "explain": "**SGLT1** 裝在朝**腸腔**的那面。鈉順著濃度衝進細胞，順便把葡萄糖帶進來。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "小腸上皮細胞靠什麼力量把葡萄糖拉進來？",
+  "ozh": [
+   "血管側的鉀濃度差",
+   "腸腔側的鉀濃度差",
+   "血管側的鈉濃度差",
+   "腸腔側的鈉濃度差"
+  ],
+  "why": [
+   "葡萄糖不靠鉀。",
+   "葡萄糖不靠鉀。",
+   "血管側是鈉鉀幫浦把鈉打出去，葡萄糖則走 GLUT2 自己出去。",
+   ""
+  ]
+ },
+ {
+  "id": "c3m-50",
+  "source": "113 學年期中考古",
+  "num": 50,
+  "stem": "Niemann-Pick disease is caused by a deficiency of _____ which results in an accumulation of _____",
+  "options": [
+   "Sphingomyelinase; sphingomyelin",
+   "Ceramidase; ceramide",
+   "α-Galactosidase A; GMI ganglioside",
+   "Lysosomal N-acetylhexosaminidase A; GM2 ganglioside"
+  ],
+  "answer": 0,
+  "explain": "缺 **sphingomyelinase**，拆不掉**鞘磷脂**，堆在溶酶體裡。肝脾腫大、神經退化，眼底可能有櫻桃紅斑。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "Niemann–Pick 病是缺少____，造成____堆積。",
+  "ozh": [
+   "鞘磷脂酶；鞘磷脂",
+   "神經醯胺酶；神經醯胺",
+   "α-半乳糖苷酶 A；GM1",
+   "溶酶體的 N-乙醯己醣胺酶 A；GM2"
+  ],
+  "why": [
+   "",
+   "那是 Farber 病。",
+   "α-半乳糖苷酶 A 缺乏是 Fabry 病，堆的是 Gb3，不是 GM1。",
+   "那是 Tay–Sachs 病。"
+  ]
  }
 ]

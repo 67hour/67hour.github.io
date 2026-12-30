@@ -811,3 +811,26 @@ Bohr|波耳效應|血變酸、CO₂ 變多時，血紅素比較容易放氧。
 Wernicke@biochem1|Wernicke 腦病變|缺 B1 造成的走路不穩、眼睛動不了、意識混亂。
 Sertoli|塞托利細胞|細精管裡照顧精子的保母，聽 FSH。
 Leydig|萊狄氏細胞|細精管外面做睪固酮的細胞，聽 LH。
+# ── 113 生化考古補的（v66）
+GAP@biochem1/glyc|甘油醛-3-磷酸|糖解第 6 步的原料，三個碳，也寫 G3P。
+Kd@biochem1/prot|解離常數|一半位置被占住時的濃度。愈大，抓得愈鬆。
+chaperone,HSP70|分子伴護蛋白|扶著還沒摺好的蛋白質，不讓它們黏成一團。
+caveolin|小窩蛋白|插在膜裡，把膜往內拉出小坑。
+caveolae|小窩|細胞膜往內凹的小坑，像燒瓶。
+coiled-coil|捲曲螺旋|兩條以上的 α 螺旋像繩子纏在一起。
+proteasome|蛋白酶體|蛋白質組成的桶子，把貼了標籤的舊蛋白質拆掉。
+ubiquitin|泛素|貼在蛋白質上的標籤，意思是「可以拆了」。
+deamination|去胺|把分子上的胺基拿掉。C 去胺就變成 U。
+nitrous acid|亞硝酸|會讓 DNA 的鹼基去胺，把字改掉。
+prosthetic group|輔基|牢牢接在蛋白質上、又不是胺基酸的部分，例如血基質。
+glycomics|醣體學|把細胞裡整套醣類都研究一遍。
+fibroin|絲蛋白|蠶絲的主要蛋白，一層層 β 摺板疊起來。
+biotin–avidin|生物素和抗生物素蛋白|抓得最緊的一對，實驗室拿來當膠水。
+Edman 降解|艾德曼降解|從 N 端一個一個切下胺基酸來認，讀出順序。
+AlphaFold|蛋白質結構預測程式|用人工智慧，從順序猜出立體形狀。
+NGS|次世代定序|一次同時讀幾億條短片段，適合讀大量序列。
+sphingomyelinase|鞘磷脂酶|在溶酶體拆鞘磷脂。缺了就是 Niemann–Pick 病。
+Niemann–Pick|尼曼–匹克病|鞘磷脂拆不掉，堆在肝、脾和神經。
+microtubule|微管|細胞裡最粗的骨架，像鐵軌，搬東西、拉開染色體都靠它。
+payoff phase|回收期|糖解後半段，開始賺 NADH 和 ATP。
+preparatory phase|準備期|糖解前半段，先花 2 個 ATP。

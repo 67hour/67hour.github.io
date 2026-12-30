@@ -33,3 +33,6 @@ ther/d-bio-ther-1	A reaction has ΔG°′ = +5 kJ/mol. What is the most effectiv
 ther/d-bio-ther-2	What mainly supplies ATP during the first few seconds of intense exercise?	TCA	Gluconeogenesis	Fat	Phosphocreatine
 prot/bm-14	Vitamin C (Ascorbate) deficiency leads to scurvy because it is required for:	The formation of disulfide bonds in keratin.	The binding of heme in myoglobin.	The hydroxylation of Proline in collagen.	The formation of peptide bonds during protein synthesis.
 prot/bm-29	Which neurotransmitter does not make up the “love cocktail” that causes extreme excitement, boundless energy, and makes a person blind to their partner’s flaws during the initial stage of falling in love?	Norepinephrine	Dopamine	PEA	Serotonin
+enzy/c3m-40	According to the international classification, which pairing of enzymes and EC numbers is correct?	=	=	=	=
+enzy/c3m-41	On a Lineweaver–Burk plot, which type of inhibition markedly increases Km but has no obvious effect on Vmax?	=	=	=	=
+memb/c3m-42	Which of the following membrane lipids can be modified to become the basis for identifying blood type?	=	=	=	=

@@ -326,5 +326,215 @@
    "",
    "數目不變。"
   ]
+ },
+ {
+  "id": "c3m-35",
+  "source": "113 學年期中考古",
+  "num": 35,
+  "stem": "Which inhibition would combine with the active site?",
+  "options": [
+   "competitive inhibition",
+   "uncompetitive inhibition",
+   "mixed inhibition",
+   "noncompetitve inhibition"
+  ],
+  "answer": 0,
+  "explain": "**競爭型**長得像受質，和它搶同一個位置，所以受質夠多就能把它擠掉。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪一種抑制劑會接在活性中心？",
+  "ozh": [
+   "競爭型",
+   "反競爭型",
+   "混合型",
+   "非競爭型"
+  ],
+  "why": [
+   "",
+   "只接在已經抓到受質的酵素（ES）上，位置在別處。",
+   "接在別處，有沒有受質都能接。",
+   "接在別處，等於少了幾個能用的酵素。"
+  ]
+ },
+ {
+  "id": "c3m-36",
+  "source": "113 學年期中考古",
+  "num": 36,
+  "stem": "Which following would affect the activity of enzyme?",
+  "options": [
+   "temperature",
+   "substrate concentration",
+   "pH",
+   "above all"
+  ],
+  "answer": 3,
+  "explain": "溫度和 pH 會改變酵素的形狀和帶電，受質濃度決定有多少酵素在忙。三個都會影響速率。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪些因素會影響酵素的反應？",
+  "ozh": [
+   "溫度",
+   "受質濃度",
+   "pH",
+   "以上皆是"
+  ],
+  "why": [
+   "對，但不只這個。",
+   "對，但不只這個。",
+   "對，但不只這個。",
+   ""
+  ]
+ },
+ {
+  "id": "c3m-37",
+  "source": "113 學年期中考古",
+  "num": 37,
+  "stem": "What is the main purpose of the Lineweaver-Burk plot in enzyme kinetics?",
+  "options": [
+   "To determine the molecular weight of the enzyme",
+   "To linearize the Michaelis-Menten equation",
+   "To determine the pH dependency of an enzyme",
+   "To determine the amino acid sequence of an enzyme"
+  ],
+  "answer": 1,
+  "explain": "兩邊取倒數就變成**直線**，從截距直接讀出 Vmax 和 Km。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "畫 Lineweaver–Burk 圖的主要目的是什麼？",
+  "ozh": [
+   "測酵素的分子量",
+   "把 Michaelis–Menten 公式變成直線",
+   "看酵素怕不怕 pH 改變",
+   "測胺基酸順序"
+  ],
+  "why": [
+   "分子量用 SDS-PAGE 或膠體過濾。",
+   "",
+   "要在不同 pH 下量活性。",
+   "用 Edman 降解或質譜。"
+  ]
+ },
+ {
+  "id": "c3m-38",
+  "source": "113 學年期中考古",
+  "num": 38,
+  "stem": "What is a common type of covalent enzyme regulation?",
+  "options": [
+   "phosphorylation",
+   "competitive inhibition",
+   "allosteric regulation",
+   "feedback control"
+  ],
+  "answer": 0,
+  "explain": "**磷酸化**是把磷酸用共價鍵接上酵素，kinase 接上、phosphatase 拿掉。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪一個是常見的共價調控？",
+  "ozh": [
+   "磷酸化",
+   "競爭型抑制",
+   "異位調控",
+   "回饋控制"
+  ],
+  "why": [
+   "",
+   "抑制劑只是暫時占位置，不是共價鍵。",
+   "小分子用弱作用力接在別的地方。",
+   "是「產物回頭管前面」的策略，多半靠異位調控。"
+  ]
+ },
+ {
+  "id": "c3m-39",
+  "source": "113 學年期中考古",
+  "num": 39,
+  "stem": "Based on the kinetic parameters given below: Enzyme A: kcat 500 s⁻¹, Km 250 μM; Enzyme B: kcat 900 s⁻¹, Km 300 μM; Enzyme C: kcat 200 s⁻¹, Km 50 μM; Enzyme D: kcat 200 s⁻¹, Km 400 μM. Which of the following has the best Enzyme efficiency?",
+  "options": [
+   "Enzyme A",
+   "Enzyme B",
+   "Enzyme C",
+   "Enzyme D"
+  ],
+  "answer": 2,
+  "explain": "比 **kcat/Km**：A ＝ 2、B ＝ 3、**C ＝ 4**、D ＝ 0.5。kcat 最大的 B 不是最好的，因為它抓得比較鬆。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "依下列數據，哪個酵素效率最好？A：kcat 500、Km 250；B：900、300；C：200、50；D：200、400（kcat 單位 s⁻¹，Km 單位 μM）",
+  "ozh": [
+   "酵素 A",
+   "酵素 B",
+   "酵素 C",
+   "酵素 D"
+  ],
+  "why": [
+   "500 ÷ 250 ＝ 2。",
+   "900 ÷ 300 ＝ 3，只看 kcat 會選錯。",
+   "",
+   "200 ÷ 400 ＝ 0.5，最差。"
+  ]
+ },
+ {
+  "id": "c3m-40",
+  "source": "113 學年期中考古",
+  "num": 40,
+  "stem": "依據 International classification，下列酵素與其 EC number 的配對何者正確？",
+  "options": [
+   "EC 1.1.1.1: Oxidoreductases, EC 2.7.1.1: Transferases, EC 3.2.1.1: Hydrolases, EC 4.2.1.1: Lyases",
+   "EC 1.1.1.1: Hydrolases, EC 2.7.1.1: Lyases, EC 3.2.1.1: Oxidoreductases, EC 4.2.1.1: Transferases",
+   "EC 1.1.1.1: Lyases, EC 2.7.1.1: Oxidoreductases, EC 3.2.1.1: Transferases, EC 4.2.1.1: Hydrolases",
+   "EC 1.1.1.1: Transferases, EC 2.7.1.1: Hydrolases, EC 3.2.1.1: Lyases, EC 4.2.1.1: Oxidoreductases"
+  ],
+  "answer": 0,
+  "explain": "只看**第一個數字**：1 氧化還原、2 轉移、3 水解、4 裂解、5 異構、6 連接、7 轉位。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "依國際分類，酵素和 EC 編號的配對何者正確？",
+  "ozh": [
+   "1 氧化還原、2 轉移、3 水解、4 裂解",
+   "1 水解、2 裂解、3 氧化還原、4 轉移",
+   "1 裂解、2 氧化還原、3 轉移、4 水解",
+   "1 轉移、2 水解、3 裂解、4 氧化還原"
+  ],
+  "why": [
+   "",
+   "第 1 類是氧化還原，不是水解。",
+   "第 1 類是氧化還原，不是裂解。",
+   "第 1 類是氧化還原，不是轉移。"
+  ]
+ },
+ {
+  "id": "c3m-41",
+  "source": "113 學年期中考古",
+  "num": 41,
+  "stem": "由 Lineweaver-Burk plot，何者是會使 Km 有顯著的提升但對 Vmax 無明顯作用？",
+  "options": [
+   "Competitive Inhibition",
+   "Uncompetitive Inhibition",
+   "Non-competitive Inhibition",
+   "Mixed Inhibition"
+  ],
+  "answer": 0,
+  "explain": "**競爭型**：兩條線交在 **y 軸**（1/Vmax 一樣），表示 Vmax 沒變；x 截距往 0 靠近，表示 Km 變大。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "在 Lineweaver–Burk 圖上，哪一種會讓 Km 明顯變大、Vmax 幾乎不變？",
+  "ozh": [
+   "競爭型抑制",
+   "反競爭型抑制",
+   "非競爭型抑制",
+   "混合型抑制"
+  ],
+  "why": [
+   "",
+   "Km 和 Vmax 都變小，兩條線平行。",
+   "Km 不變、Vmax 變小，交在 x 軸。",
+   "Vmax 一定變小。"
+  ]
  }
 ]

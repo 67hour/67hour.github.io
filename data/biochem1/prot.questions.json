@@ -739,5 +739,491 @@
    "試管裡沒有核糖體。",
    "試管裡沒有加 ATP。"
   ]
+ },
+ {
+  "id": "c3m-3",
+  "source": "113 學年期中考古",
+  "num": 3,
+  "stem": "Which of the following molecules assists newly synthesized proteins in folding into their correct functional shape?",
+  "options": [
+   "Ribosome",
+   "Esterase",
+   "Heat shock protein HSP70",
+   "Cytoskeleton",
+   "Plastid"
+  ],
+  "answer": 2,
+  "explain": "**HSP70** 是分子伴護蛋白（chaperone）：先抓住還沒摺好、露在外面的疏水段，不讓它們黏成一團，再讓蛋白質慢慢摺好。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪個分子會幫剛做好的蛋白質摺成正確的形狀？",
+  "ozh": [
+   "核糖體",
+   "酯酶",
+   "熱休克蛋白 HSP70",
+   "細胞骨架",
+   "色素體"
+  ],
+  "why": [
+   "只負責把胺基酸接成鏈。",
+   "切酯鍵的酵素。",
+   "",
+   "支撐細胞、運東西。",
+   "植物細胞的胞器，葉綠體是其中一種。"
+  ]
+ },
+ {
+  "id": "c3m-4",
+  "source": "113 學年期中考古",
+  "num": 4,
+  "stem": "What are the interaction forces that support the beta-sheet?",
+  "options": [
+   "hydrogen bond",
+   "hydrophobic interaction",
+   "ionic bond",
+   "disulfide bond"
+  ],
+  "answer": 0,
+  "explain": "二級結構靠**主鏈的氫鍵**：一股的 C＝O 接到旁邊那股的 N–H。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "撐住 β 摺板的是哪一種作用力？",
+  "ozh": [
+   "氫鍵",
+   "疏水作用",
+   "離子鍵",
+   "雙硫鍵"
+  ],
+  "why": [
+   "",
+   "主要讓整條蛋白質摺起來，屬於三級結構。",
+   "發生在帶電的側鏈之間。",
+   "兩個 Cys 的側鏈連起來。"
+  ]
+ },
+ {
+  "id": "c3m-5",
+  "source": "113 學年期中考古",
+  "num": 5,
+  "stem": "What is the main secondary structure of Myoglobin?",
+  "options": [
+   "alpha-helix",
+   "beta-sheet",
+   "random coil",
+   "polyproline helix"
+  ],
+  "answer": 0,
+  "explain": "肌紅素由 **8 段 α 螺旋**摺成，約四分之三的胺基酸在螺旋裡，中間夾著一個血基質。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "肌紅素（myoglobin）主要是哪種二級結構？",
+  "ozh": [
+   "α 螺旋",
+   "β 摺板",
+   "不規則捲曲",
+   "聚脯胺酸螺旋"
+  ],
+  "why": [
+   "",
+   "肌紅素幾乎沒有 β 摺板。抗體才是以 β 摺板為主。",
+   "只有轉彎的地方是。",
+   "那是膠原單股的樣子。"
+  ]
+ },
+ {
+  "id": "c3m-6",
+  "source": "113 學年期中考古",
+  "num": 6,
+  "stem": "Amino acid-x has two amino group (pKa=9.0、12.5) and one carboxyl group (pKa = 2.2)",
+  "options": [
+   "10.75",
+   "5.6",
+   "7.35",
+   "9.35"
+  ],
+  "answer": 0,
+  "explain": "有兩個胺基，是鹼性胺基酸，pI 取**兩個高的**平均：（9.0＋12.5）÷ 2 ＝ **10.75**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "胺基酸 X 有兩個胺基（pKa 9.0、12.5）和一個羧基（pKa 2.2），它的等電點是多少？",
+  "ozh": [
+   "10.75",
+   "5.6",
+   "7.35",
+   "9.35"
+  ],
+  "why": [
+   "",
+   "這是 2.2 和 9.0 的平均，中性胺基酸才這樣算。",
+   "這是 2.2 和 12.5 的平均，跳過中間那個就錯了。",
+   "不是任何兩個 pKa 的平均。"
+  ],
+  "note": "原題漏寫問什麼，看選項是問等電點。"
+ },
+ {
+  "id": "c3m-12",
+  "source": "113 學年期中考古",
+  "num": 12,
+  "stem": "Which one does not get involved in microtubule?",
+  "options": [
+   "exocytosis",
+   "cell division",
+   "muscle contraction",
+   "flagellar rotation"
+  ],
+  "answer": 0,
+  "explain": "考古解答寫 A，沒有附理由。照一般課本，囊泡要沿著**微管**搬到細胞膜附近才能胞吐，而**肌肉收縮靠 actin 和 myosin**，和微管沒有直接關係，C 比較像對的答案。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個和微管無關？",
+  "ozh": [
+   "胞吐",
+   "細胞分裂",
+   "肌肉收縮",
+   "鞭毛擺動"
+  ],
+  "why": [
+   "",
+   "紡錘絲就是微管。",
+   "靠 actin 和 myosin 互相滑動，不靠微管。照課本，它才是和微管無關的。",
+   "真核細胞的鞭毛是 9＋2 排列的微管。"
+  ],
+  "note": "解答有疑慮，暫時照考古計分。"
+ },
+ {
+  "id": "c3m-13",
+  "source": "113 學年期中考古",
+  "num": 13,
+  "stem": "A sarcomere is shown. When contracts, what will happen?",
+  "options": [
+   "The I band gets wilder.",
+   "The Z lines move closer.",
+   "The A band gets smaller width.",
+   "The thin filaments remain unchanged in distance."
+  ],
+  "answer": 1,
+  "explain": "粗絲和細絲**長度都不變**，只是互相滑進去。所以兩條 Z 線靠近，I 帶和 H 帶變窄。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "肌節收縮時會發生什麼事？",
+  "ozh": [
+   "I 帶變寬",
+   "Z 線互相靠近",
+   "A 帶變窄",
+   "兩邊細絲的距離不變"
+  ],
+  "why": [
+   "I 帶是只有細絲的地方，會變窄。",
+   "",
+   "A 帶等於粗絲的長度，不會變。",
+   "兩邊的細絲會往中間滑，距離變近。"
+  ],
+  "note": "原題附圖沒有收錄；選項 A 的 wilder 應為 wider。"
+ },
+ {
+  "id": "c3m-14",
+  "source": "113 學年期中考古",
+  "num": 14,
+  "stem": "Which bond of a peptide backbone is not permitted to rotate?",
+  "options": [
+   "N-C alpha",
+   "C alpha-C",
+   "C-N"
+  ],
+  "answer": 2,
+  "explain": "**C–N 就是胜肽鍵**，因為共振有一點雙鍵的性質，轉不動。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "胜肽主鏈上哪一根鍵不能轉？",
+  "ozh": [
+   "N–Cα",
+   "Cα–C",
+   "C–N（胜肽鍵）"
+  ],
+  "why": [
+   "這根是 φ 角，可以轉。",
+   "這根是 ψ 角，可以轉。",
+   ""
+  ],
+  "note": "原卷的選項 D 和 A 一模一樣，這裡拿掉。"
+ },
+ {
+  "id": "c3m-15",
+  "source": "113 學年期中考古",
+  "num": 15,
+  "stem": "Many biological molecules are polymers that assemble from relatively simple precursors. Which of the following is not a building block of biological molecules?",
+  "options": [
+   "C60 fullerene",
+   "Aspartate",
+   "Adenine",
+   "Ribose"
+  ],
+  "answer": 0,
+  "explain": "**C60** 是 60 個碳排成的球，屬於材料化學，生物不用它。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個不是組成生物分子的零件？",
+  "ozh": [
+   "C60 富勒烯",
+   "天門冬胺酸",
+   "腺嘌呤",
+   "核糖"
+  ],
+  "why": [
+   "",
+   "蛋白質的零件。",
+   "DNA、RNA 的鹼基。",
+   "RNA 的糖。"
+  ]
+ },
+ {
+  "id": "c3m-16",
+  "source": "113 學年期中考古",
+  "num": 16,
+  "stem": "Which one is not the determination of protein 3D structure?",
+  "options": [
+   "Edman reaction",
+   "Cryo electron microscopy",
+   "Nuclear magnetic resonance",
+   "Alpha fold"
+  ],
+  "answer": 0,
+  "explain": "**Edman 降解**是從 N 端一個一個切下來認胺基酸，讀到的是**順序（一級結構）**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個不是用來知道蛋白質立體結構的？",
+  "ozh": [
+   "Edman 反應",
+   "冷凍電子顯微鏡",
+   "核磁共振",
+   "AlphaFold"
+  ],
+  "why": [
+   "",
+   "看大的蛋白質或複合體。",
+   "在溶液裡看小的蛋白質。",
+   "用人工智慧從順序預測立體結構，是推算，不是實驗量到的。"
+  ]
+ },
+ {
+  "id": "c3m-19",
+  "source": "113 學年期中考古",
+  "num": 19,
+  "stem": "Which of the following parts of the IgG molecule are not involved in binding to an antigen?",
+  "options": [
+   "Heavy",
+   "Fc",
+   "Light chain",
+   "Fab"
+  ],
+  "answer": 1,
+  "explain": "抓抗原的是兩隻手的尖端，由**重鏈和輕鏈的可變區**一起組成。**Fc 是柄**，負責叫補體和吞噬細胞。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "IgG 的哪一部分不參與抓抗原？",
+  "ozh": [
+   "重鏈",
+   "Fc",
+   "輕鏈",
+   "Fab"
+  ],
+  "why": [
+   "重鏈前端的可變區有參與。",
+   "",
+   "輕鏈的可變區有參與。",
+   "就是抓抗原的手。"
+  ]
+ },
+ {
+  "id": "c3m-20",
+  "source": "113 學年期中考古",
+  "num": 20,
+  "stem": "What is not the examples of coiled-coil proteins?",
+  "options": [
+   "Tropomyosin",
+   "Myosin",
+   "Fibroin",
+   "Keratin"
+  ],
+  "answer": 2,
+  "explain": "捲曲螺旋是兩條以上的 **α 螺旋**像繩子一樣纏在一起。**絲蛋白（fibroin）是 β 摺板**疊起來的，所以蠶絲軟又拉不長。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個不是捲曲螺旋（coiled-coil）蛋白？",
+  "ozh": [
+   "原肌凝蛋白",
+   "肌凝蛋白",
+   "絲蛋白",
+   "角蛋白"
+  ],
+  "why": [
+   "兩條 α 螺旋纏在一起，躺在細絲上。",
+   "尾巴是兩條 α 螺旋纏在一起。",
+   "",
+   "頭髮和指甲的 α-角蛋白，是典型的例子。"
+  ]
+ },
+ {
+  "id": "c3m-21",
+  "source": "113 學年期中考古",
+  "num": 21,
+  "stem": "Which one reveals weakest binding affinity?",
+  "options": [
+   "Enzyme-substrate",
+   "Antibody-antigen",
+   "Protein-DNA",
+   "Biotin-avidin"
+  ],
+  "answer": 0,
+  "explain": "看 **Kd**，愈大抓得愈鬆。酵素要一直抓、放、再抓，所以抓得最鬆；biotin–avidin 是已知最緊的非共價結合之一。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一對抓得最鬆？",
+  "ozh": [
+   "酵素和受質",
+   "抗體和抗原",
+   "蛋白質和 DNA",
+   "生物素和 avidin"
+  ],
+  "why": [
+   "",
+   "抓得緊，才擋得住敵人。",
+   "認對序列時抓得很緊。",
+   "Kd 約 10⁻¹⁵ M，幾乎不放。"
+  ]
+ },
+ {
+  "id": "c3m-22",
+  "source": "113 學年期中考古",
+  "num": 22,
+  "stem": "Which force predominates contributions of weak interaction to protein stability?",
+  "options": [
+   "Hydrophobic interaction",
+   "Ionic interaction",
+   "Hydrogen bond",
+   "disulfide bond"
+  ],
+  "answer": 0,
+  "explain": "疏水的側鏈躲到裡面，把原本圍著它們的水放出來，水變亂，熵上升。這是蛋白質摺疊的**主要推力**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "弱作用力裡，對蛋白質穩定貢獻最大的是哪一個？",
+  "ozh": [
+   "疏水作用",
+   "離子作用",
+   "氫鍵",
+   "雙硫鍵"
+  ],
+  "why": [
+   "",
+   "數量少，在水裡也會被水分子分散。",
+   "摺起來前後都有氫鍵（原本和水接），淨賺不多。",
+   "它是共價鍵，不算弱作用力。"
+  ]
+ },
+ {
+  "id": "c3m-23",
+  "source": "113 學年期中考古",
+  "num": 23,
+  "stem": "What is the length, in nm, of a polypeptide with 100 amino acid residues in a continuous α-helix?",
+  "options": [
+   "150",
+   "15",
+   "540",
+   "54"
+  ],
+  "answer": 1,
+  "explain": "α 螺旋每圈 3.6 個胺基酸、上升 0.54 nm，所以**每個胺基酸 0.15 nm**。100 × 0.15 ＝ **15 nm**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "100 個胺基酸全部排成一條 α 螺旋，長度是幾奈米？",
+  "ozh": [
+   "150",
+   "15",
+   "540",
+   "54"
+  ],
+  "why": [
+   "單位錯了，150 是埃（Å）。",
+   "",
+   "把一圈的 5.4 Å 當成一個胺基酸的長度。",
+   "把一圈的 0.54 nm 當成一個胺基酸的長度。"
+  ]
+ },
+ {
+  "id": "c3m-24",
+  "source": "113 學年期中考古",
+  "num": 24,
+  "stem": "The recent news stories in Taiwan about importing American beef has undoubtedly created lots of controversy. The likely causative agents of madcow disease that produce lethal decline of cognitive and motor function",
+  "options": [
+   "are a novel infectious nucleic acid, termed prions.",
+   "The conversion of the cellular form (PrPSC) into the infectious form (PrPC) is the key event in induced neurodegenerations.",
+   "This process is involved a conformational transition from a β-sheet-rich state to an α-helix form.",
+   "PrPSC exhibits as an aggregated multimer."
+  ],
+  "answer": 3,
+  "explain": "正常的是 **PrPᶜ**（α 螺旋多），變壞的是 **PrPˢᶜ**（β 摺板多）。變壞的會黏在一起聚成一團，還會帶壞正常的。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "關於狂牛症的病原，哪個敘述正確？",
+  "ozh": [
+   "是一種新的感染性核酸，叫 prion",
+   "關鍵是細胞型（PrPSC）變成感染型（PrPC）",
+   "過程是從很多 β 摺板變成 α 螺旋",
+   "PrPSC 會聚集成一大團"
+  ],
+  "why": [
+   "prion 是蛋白質，沒有核酸。",
+   "兩個名字寫反了：正常是 PrPᶜ，感染型是 PrPˢᶜ。",
+   "方向反了，是 α 螺旋變成 β 摺板。",
+   ""
+  ],
+  "note": "原檔註明選項僅供參考。"
+ },
+ {
+  "id": "c3m-8",
+  "source": "113 學年期中考古",
+  "num": 8,
+  "stem": "An amino acid with pKa 2.2, 9.0 and 10.0, which amino acid would it be?",
+  "options": [
+   "Lys",
+   "Asp",
+   "Leu",
+   "Ser"
+  ],
+  "answer": 0,
+  "explain": "2.2 是羧基，9.0 是胺基，剩下的 **10.0 是側鏈**，很高，表示側鏈是鹼性的。四個選項裡只有 **Lys**（側鏈約 10.5）符合。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "某胺基酸的 pKa 是 2.2、9.0、10.0，它最可能是哪一個？",
+  "ozh": [
+   "離胺酸",
+   "天門冬胺酸",
+   "白胺酸",
+   "絲胺酸"
+  ],
+  "why": [
+   "",
+   "側鏈是羧基，pKa 約 3.7。",
+   "側鏈是碳氫鏈，不放質子，只會有兩個 pKa。",
+   "側鏈的 OH 在一般 pH 不放質子，只會有兩個 pKa。"
+  ],
+  "note": "原題遺失，這是考生憑印象寫下的版本。Tyr 的側鏈 pKa 也約 10，不過沒有在選項裡。"
  }
 ]
