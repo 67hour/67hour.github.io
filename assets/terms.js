@@ -35,6 +35,7 @@ const Terms=(()=>{
     return src.replace(E,(m,e,pl,b,at)=>{
       /* 不用 lookbehind：舊的 iPhone 看不懂 */
       if(inH(h2,at)||/[A-Za-z0-9α-ω\-.’']$/.test(src.slice(0,at)))return m;
+      /* 有機的 –OR 是官能基，不是勝算比 */if(e==="OR"&&key.startsWith("orgo"))return m;
       const z=TERM_EN[e]||(e.length>4?TERM_EN[e.toLowerCase()]:0),before=src.slice(0,at),after=src.slice(at+m.length);
       if(!z||seen.has(z)||row.includes(z)||/^\s?[（(]/.test(after)||/^ ?(?!==)[A-Za-z+=]/.test(after)||/[A-Za-z][.,]? \*{0,2}$/.test(before)||before.slice(-14).includes(z)||after.slice(0,8).includes(z))return m;
       seen.add(z);return`${m}（${z}）`}).replace(/） (?=[\u4e00-\u9fff])/g,"）").replace(/([\u4e00-\u9fff])\*\*(?=[A-Za-z])/g,(m,c,at,all)=>all.slice(0,at+1).split("**").length%2?c+" **":c+"** ")};
