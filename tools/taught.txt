@@ -60,6 +60,20 @@ biochem1/tcac/s3: 110-1-1-095 111-1-1-100 112-1-1-096 112-2-1-095 113-1-1-095 11
 biochem1/tcac/s4: 111-2-1-096
 biochem1/tcac/s5: 110-2-1-096 113-2-1-096
 biochem1/ther/s4: 110-2-1-090 114-2-1-087
+biostat/anov/s4: 111-1-2-036
+biostat/cate/s2: 111-2-2-036 115-2-2-039
+biostat/cate/s3: 110-2-2-036
+biostat/corr/s1: 111-2-2-037 112-2-2-038
+biostat/corr/s2: 111-1-2-037 113-1-2-037
+biostat/corr/s6: 112-1-2-036
+biostat/desc/s1: 110-1-2-037
+biostat/desc/s4: 112-1-2-039
+biostat/esti/s1: 113-2-2-036
+biostat/esti/s2: 114-1-2-037
+biostat/esti/s5: 110-1-2-038
+biostat/esti/s6: 112-2-2-036 114-1-2-036 114-2-2-037
+biostat/twos/s3: 113-1-2-036 113-2-2-037
+biostat/twos/s4: 115-2-2-036
 cardiopulmonary/arteries/s1: 110-2-1-023 113-2-1-016 115-1-1-017 115-2-1-018
 cardiopulmonary/arteries/s2: 110-1-1-019 110-2-1-003 113-1-1-008 113-2-1-010 114-1-1-011 115-2-1-014
 cardiopulmonary/arteries/s5: 110-2-1-007 111-2-1-018
@@ -156,6 +170,45 @@ digestive/skin/s3: 114-2-1-044
 digestive/skin/s4: 114-1-1-040 114-1-1-045
 digestive/skin/s6: 113-1-1-044
 digestive/skin/s8: 115-2-1-044
+epidemiology/bias/s3: 112-1-2-037 114-2-2-039
+epidemiology/bias/s4: 110-2-2-038 114-2-2-036
+epidemiology/bias/s5: 115-1-2-037 115-1-2-039
+epidemiology/caus/s3: 111-1-2-038
+epidemiology/desi/s2: 110-1-2-036 111-2-2-038
+epidemiology/desi/s3: 115-1-2-036
+epidemiology/desi/s4: 112-1-2-038
+epidemiology/desi/s5: 110-2-2-037
+epidemiology/dyna/s2: 111-2-2-039
+epidemiology/dyna/s3: 114-2-2-043
+epidemiology/envi/s1: 110-2-2-039 113-1-2-041 113-2-2-040 113-2-2-043 114-1-2-042 114-2-2-042
+epidemiology/envi/s2: 110-1-2-040 110-2-2-040 111-2-2-043 112-1-2-041 112-2-2-041 115-1-2-042
+epidemiology/envi/s3: 110-1-2-041 111-2-2-042 112-2-2-040 112-2-2-043 113-2-2-042 114-1-2-041 115-2-2-041 115-2-2-043
+epidemiology/envi/s4: 110-2-2-042 111-1-2-041 111-1-2-043 111-2-2-041 111-2-2-050 113-1-2-042 113-2-2-041 114-2-2-041 115-2-2-040
+epidemiology/envi/s5: 110-1-2-039 111-1-2-040 112-1-2-040 112-2-2-042 113-1-2-040 115-1-2-040 115-1-2-041
+epidemiology/envi/s6: 110-1-2-042 110-2-2-041 111-1-2-042 111-2-2-040 112-1-2-042 112-1-2-043 113-1-2-043 114-1-2-039 114-2-2-040 115-2-2-042
+epidemiology/epin/s1: 110-1-2-047
+epidemiology/epin/s3: 112-2-2-048 113-2-2-047 114-1-2-047 115-2-2-046
+epidemiology/heal/s1: 111-1-2-044 111-2-2-045 112-1-2-045 114-2-2-045 115-1-2-044 115-2-2-044
+epidemiology/heal/s2: 110-1-2-043 111-2-2-044 112-2-2-045 113-1-2-044 113-1-2-046 114-1-2-045 114-2-2-046 115-1-2-045 115-1-2-046
+epidemiology/heal/s3: 110-1-2-044 110-1-2-046 110-2-2-044 110-2-2-045 111-2-2-046 112-1-2-044 112-1-2-046 113-1-2-045 113-2-2-045 115-2-2-045
+epidemiology/heal/s4: 113-2-2-046 114-1-2-043 114-1-2-044 114-1-2-046 114-2-2-044 115-2-2-047
+epidemiology/heal/s5: 110-1-2-045 111-1-2-046 111-1-2-047 111-2-2-047 112-2-2-046 113-2-2-044 115-2-2-048
+epidemiology/meas/s1: 115-1-2-038
+epidemiology/meas/s3: 111-1-2-039 115-2-2-037
+epidemiology/meas/s4: 112-2-2-037
+epidemiology/meas/s5: 110-2-2-048 112-2-2-039 112-2-2-050
+epidemiology/poli/s1: 111-1-2-048 113-2-2-049 115-1-2-050
+epidemiology/poli/s2: 110-1-2-048 111-2-2-049 112-1-2-048 113-1-2-048 114-1-2-048 115-2-2-049
+epidemiology/poli/s3: 110-1-2-050 110-2-2-049 111-1-2-045 111-1-2-049 111-2-2-048 112-1-2-050 112-2-2-049 113-1-2-049 113-2-2-048 113-2-2-050 114-1-2-050 114-2-2-050
+epidemiology/poli/s4: 110-1-2-049 112-1-2-049 112-2-2-044 113-1-2-047 114-2-2-048 115-1-2-047
+epidemiology/poli/s5: 110-2-2-046 110-2-2-047 112-2-2-047 113-1-2-050 114-1-2-040 114-1-2-049 114-2-2-047 114-2-2-049 115-1-2-048
+epidemiology/poli/s6: 110-2-2-043 110-2-2-050 111-1-2-050 112-1-2-047 115-1-2-049 115-2-2-050
+epidemiology/risk/s3: 114-2-2-038
+epidemiology/scre/s1: 115-1-2-043
+epidemiology/scre/s2: 113-1-2-038 114-1-2-038
+epidemiology/scre/s4: 113-2-2-038
+epidemiology/tria/s1: 113-1-2-039 113-2-2-039
+epidemiology/tria/s2: 115-2-2-038
 genbio/gene/s1: 112-2-1-083 115-1-1-091
 genbio/gene/s2: 110-1-1-083 111-1-1-091 112-1-1-085 112-2-1-086 113-2-1-086 114-2-1-085 114-2-1-086 115-1-1-088 115-2-1-085
 genbio/gene/s4: 111-1-1-088
@@ -195,6 +248,128 @@ intro-human/week3-folding/s4: 111-1-1-032 113-1-1-032
 intro-human/week3-folding/s5: 112-2-1-032 113-2-1-032
 intro-human/week3-folding/s6: 110-2-1-033 111-1-1-033
 intro-human/week3-folding/s8: 112-1-1-032 114-2-1-032
+micro-immuno/antb/s1: 110-1-2-023 112-2-2-021 112-2-2-023 114-2-2-019
+micro-immuno/antb/s2: 110-1-2-024 113-1-2-022
+micro-immuno/antb/s3: 110-1-2-021 110-2-2-020 111-1-2-024 113-1-2-020 113-2-2-021 114-1-2-021 114-2-2-021 115-1-2-023
+micro-immuno/antb/s4: 111-1-2-026 114-1-2-024 115-1-2-022 115-2-2-024
+micro-immuno/auto/s1: 111-2-2-023 111-2-2-026 112-1-2-026 112-2-2-024 113-1-2-026 113-2-2-026 114-2-2-022 114-2-2-023 115-2-2-027
+micro-immuno/auto/s3: 110-2-2-026 112-2-2-022 112-2-2-026 114-1-2-026 115-2-2-020 115-2-2-023
+micro-immuno/auto/s5: 114-2-2-025
+micro-immuno/bacl/s2: 110-1-2-005 113-1-2-001
+micro-immuno/bacl/s4: 111-1-2-003 111-2-2-007
+micro-immuno/bacl/s5: 110-1-2-003 112-2-2-007 115-1-2-007
+micro-immuno/bact/s1: 115-2-2-003
+micro-immuno/bact/s2: 110-1-2-002 110-2-2-004 111-2-2-003 113-1-2-006 113-2-2-006 115-1-2-003
+micro-immuno/bact/s3: 114-2-2-006
+micro-immuno/bact/s5: 111-2-2-016 112-2-2-008 114-2-2-001 114-2-2-007
+micro-immuno/bact/s6: 110-2-2-005 111-2-2-004
+micro-immuno/bact/s7: 111-2-2-005 115-1-2-012
+micro-immuno/bact/s9: 110-2-2-003 111-1-2-004 112-2-2-003 112-2-2-004 113-1-2-004 113-1-2-009 113-2-2-003 113-2-2-009 114-1-2-001 115-1-2-001 115-1-2-002 115-2-2-006 115-2-2-007 115-2-2-010
+micro-immuno/clos/s1: 110-2-2-008 111-1-2-002
+micro-immuno/clos/s2: 110-2-2-009 112-1-2-008 113-2-2-002 113-2-2-005 115-2-2-008
+micro-immuno/clos/s5: 112-2-2-009 113-1-2-008 114-2-2-005
+micro-immuno/clos/s7: 110-2-2-001 111-2-2-008
+micro-immuno/ente/s1: 114-2-2-002
+micro-immuno/ente/s3: 113-1-2-003 115-1-2-013
+micro-immuno/ente/s4: 110-2-2-007 113-1-2-002 114-2-2-018
+micro-immuno/ente/s5: 110-1-2-007 112-1-2-007 114-1-2-005
+micro-immuno/ente/s6: 112-2-2-002
+micro-immuno/fibu/s2: 111-2-2-011 112-1-2-011 112-2-2-012
+micro-immuno/fibu/s3: 110-2-2-016 111-1-2-014
+micro-immuno/fibu/s4: 113-1-2-015 114-2-2-014
+micro-immuno/fibu/s5: 111-2-2-012
+micro-immuno/fung/s1: 110-1-2-015 111-1-2-016 112-1-2-016 112-2-2-016 113-1-2-017 114-1-2-017
+micro-immuno/fung/s2: 110-1-2-016 113-2-2-017 115-1-2-010
+micro-immuno/fung/s3: 111-2-2-017
+micro-immuno/fung/s4: 110-2-2-017 111-1-2-017 112-2-2-017 113-2-2-016 114-1-2-016 115-2-2-005
+micro-immuno/fung/s5: 112-1-2-017 113-1-2-016 115-1-2-011
+micro-immuno/fung/s6: 110-1-2-014 114-2-2-017 115-2-2-017
+micro-immuno/gpos/s2: 110-1-2-001 111-2-2-001 112-2-2-006
+micro-immuno/gpos/s3: 110-1-2-004 113-2-2-008
+micro-immuno/gpos/s4: 111-1-2-008 111-2-2-006 112-1-2-001 113-2-2-023 114-2-2-009
+micro-immuno/gpos/s5: 111-1-2-007
+micro-immuno/haem/s1: 113-1-2-007
+micro-immuno/haem/s3: 110-1-2-017
+micro-immuno/haem/s4: 111-1-2-009 112-1-2-005 112-2-2-005 113-2-2-004
+micro-immuno/hepa/s1: 110-1-2-012 114-1-2-012 115-2-2-013
+micro-immuno/hepa/s4: 112-1-2-012 115-2-2-022
+micro-immuno/hepa/s5: 112-1-2-015 115-1-2-009
+micro-immuno/hepa/s6: 111-2-2-015 112-1-2-010 114-2-2-012
+micro-immuno/herp/s1: 111-1-2-013 111-2-2-014
+micro-immuno/herp/s2: 114-1-2-013
+micro-immuno/herp/s4: 112-2-2-013
+micro-immuno/herp/s5: 110-1-2-011 111-2-2-027 113-1-2-028 113-2-2-011 114-2-2-011 115-2-2-012
+micro-immuno/herp/s6: 113-1-2-011
+micro-immuno/hype/s2: 110-2-2-025 111-1-2-028 111-2-2-025 112-2-2-025 113-1-2-025
+micro-immuno/hype/s3: 113-2-2-025
+micro-immuno/hype/s5: 115-2-2-026
+micro-immuno/infe/s1: 110-1-2-018 113-1-2-019 115-1-2-017 115-1-2-024
+micro-immuno/infe/s3: 111-1-2-023 111-2-2-019 113-1-2-024 113-2-2-024
+micro-immuno/inna/s1: 113-1-2-023 114-1-2-018 114-2-2-024 115-1-2-019 115-2-2-018
+micro-immuno/inna/s2: 111-1-2-022 112-1-2-019 112-2-2-019 114-1-2-019
+micro-immuno/inna/s3: 110-1-2-019 110-2-2-018 113-2-2-019
+micro-immuno/inna/s4: 111-1-2-018
+micro-immuno/inna/s7: 111-2-2-018 112-1-2-018 112-2-2-018 113-1-2-018 113-2-2-018 114-1-2-022 115-2-2-025
+micro-immuno/myco/s1: 111-1-2-001 111-1-2-005 112-1-2-009
+micro-immuno/myco/s2: 110-1-2-006 110-1-2-025 114-1-2-025
+micro-immuno/myco/s3: 114-1-2-023 115-1-2-004 115-2-2-001
+micro-immuno/myco/s4: 113-2-2-001 114-1-2-004
+micro-immuno/myco/s5: 114-1-2-008 114-2-2-004 115-1-2-005
+micro-immuno/myco/s6: 110-2-2-002 112-2-2-001
+micro-immuno/myco/s7: 114-1-2-007
+micro-immuno/neis/s1: 112-1-2-006
+micro-immuno/neis/s3: 112-1-2-004
+micro-immuno/neis/s4: 113-2-2-007
+micro-immuno/orpa/s1: 111-2-2-013
+micro-immuno/orpa/s2: 114-2-2-013
+micro-immuno/orpa/s3: 111-1-2-027
+micro-immuno/orpa/s4: 113-2-2-013 114-2-2-015
+micro-immuno/orpa/s5: 110-2-2-014
+micro-immuno/path/s1: 112-1-2-024 115-1-2-025
+micro-immuno/path/s2: 114-1-2-003
+micro-immuno/path/s3: 113-1-2-005
+micro-immuno/path/s5: 114-1-2-006
+micro-immuno/pico/s1: 110-2-2-015 112-1-2-013 115-1-2-016
+micro-immuno/pico/s3: 113-2-2-012 114-1-2-014 115-1-2-015
+micro-immuno/pico/s5: 112-2-2-015 113-2-2-014
+micro-immuno/reto/s1: 110-1-2-009 112-2-2-014
+micro-immuno/reto/s2: 110-1-2-013 111-1-2-011
+micro-immuno/reto/s3: 110-2-2-013 113-2-2-015
+micro-immuno/reto/s4: 112-1-2-025
+micro-immuno/reto/s6: 110-1-2-008
+micro-immuno/reto/s7: 110-1-2-010 113-1-2-010 113-1-2-012
+micro-immuno/spir/s1: 111-2-2-009 112-1-2-002 114-1-2-002 115-2-2-011
+micro-immuno/spir/s3: 115-2-2-009
+micro-immuno/spir/s4: 111-1-2-006 114-2-2-003
+micro-immuno/spir/s5: 111-2-2-002 112-1-2-003 115-1-2-006
+micro-immuno/spir/s6: 110-2-2-006 114-1-2-009 114-2-2-008 115-2-2-002
+micro-immuno/tact/s3: 110-2-2-022 111-1-2-025 112-1-2-022 115-1-2-021 115-2-2-021
+micro-immuno/tact/s4: 110-2-2-023 111-1-2-019 112-1-2-023 113-2-2-022
+micro-immuno/tact/s5: 111-2-2-021
+micro-immuno/tdev/s1: 110-1-2-020 110-2-2-019 113-1-2-021 114-1-2-020 114-2-2-020 115-1-2-020 115-2-2-019
+micro-immuno/tdev/s2: 112-1-2-020 113-2-2-020
+micro-immuno/tdev/s3: 112-1-2-021
+micro-immuno/tdev/s4: 111-2-2-020 112-2-2-020
+micro-immuno/tofl/s1: 111-1-2-015
+micro-immuno/tofl/s4: 112-1-2-014
+micro-immuno/tofl/s6: 110-2-2-011 110-2-2-012 114-2-2-016
+micro-immuno/tran/s3: 115-1-2-027
+micro-immuno/tran/s4: 110-1-2-027 112-2-2-027 113-2-2-028
+micro-immuno/tran/s5: 112-1-2-027
+micro-immuno/tran/s6: 110-2-2-028 114-2-2-027
+micro-immuno/tumo/s1: 113-1-2-027 114-2-2-026
+micro-immuno/tumo/s2: 110-1-2-026
+micro-immuno/tumo/s3: 110-1-2-028 113-2-2-027 115-1-2-028
+micro-immuno/tumo/s4: 111-1-2-021 114-1-2-027 114-2-2-028
+micro-immuno/tumo/s5: 110-1-2-022 110-2-2-021 110-2-2-027 112-2-2-028 114-1-2-028 115-1-2-026 115-2-2-028
+micro-immuno/tumo/s6: 111-1-2-020 112-1-2-028
+micro-immuno/tumo/s8: 111-2-2-028
+micro-immuno/vacc/s1: 110-2-2-024 111-2-2-024 115-1-2-018
+micro-immuno/vacc/s3: 111-2-2-022
+micro-immuno/vacc/s6: 114-1-2-015
+micro-immuno/viro/s2: 111-1-2-012 113-1-2-014 113-2-2-010 114-1-2-011 114-2-2-010 115-1-2-008 115-1-2-014
+micro-immuno/viro/s3: 111-2-2-010 112-2-2-010 113-1-2-013 115-2-2-014 115-2-2-015
+micro-immuno/viro/s5: 110-2-2-010 111-1-2-010 112-2-2-011 114-1-2-010 115-2-2-004 115-2-2-016
 musculoskeletal/appendicular/s2: 110-2-1-031 113-1-1-012
 musculoskeletal/appendicular/s3: 110-1-1-030
 musculoskeletal/appendicular/s4: 112-2-1-026 113-1-1-026
@@ -345,6 +520,44 @@ neuroscience/sensory/s4: 110-1-1-015 110-2-1-014 112-2-1-002 113-1-1-005
 neuroscience/sensory/s5: 110-2-1-050 113-2-1-005 115-1-1-003 115-2-1-005
 neuroscience/sensory/s6: 110-1-1-016
 neuroscience/sensory/s10: 112-2-1-054 113-1-1-051 115-2-1-054
+parasitology/arth/s1: 114-1-2-035
+parasitology/arth/s3: 112-1-2-035
+parasitology/arth/s4: 110-2-2-034 111-1-2-035 111-2-2-035 113-2-2-035 115-2-2-035
+parasitology/arth/s5: 110-2-2-035 112-2-2-035 114-2-2-035
+parasitology/arth/s6: 112-2-2-034 113-1-2-035
+parasitology/blop/s1: 110-2-2-032 111-1-2-033 112-1-2-034
+parasitology/blop/s2: 110-1-2-033 111-1-2-034 115-1-2-035
+parasitology/blop/s3: 113-1-2-034 113-2-2-033 115-1-2-033
+parasitology/blop/s4: 112-2-2-032
+parasitology/blop/s5: 110-1-2-035 112-1-2-033 114-1-2-033 115-1-2-034 115-2-2-034
+parasitology/blop/s6: 111-2-2-033 112-1-2-032 113-1-2-033
+parasitology/cest/s1: 110-1-2-034
+parasitology/cest/s3: 111-1-2-032 114-1-2-032 115-1-2-031
+parasitology/cest/s4: 111-1-2-031 115-2-2-031
+parasitology/cest/s5: 110-1-2-031 114-2-2-031
+parasitology/cest/s6: 110-2-2-031 114-1-2-031
+parasitology/intp/s1: 115-2-2-033
+parasitology/intp/s3: 114-1-2-034 114-2-2-034
+parasitology/intp/s4: 115-1-2-032
+parasitology/intp/s5: 110-2-2-033 113-2-2-034 114-2-2-033
+parasitology/intp/s6: 112-2-2-033
+parasitology/intr/s1: 111-2-2-031 113-2-2-029
+parasitology/intr/s2: 111-2-2-032 114-2-2-029
+parasitology/nemi/s1: 113-1-2-030 115-2-2-029
+parasitology/nemi/s3: 111-2-2-029 113-1-2-029
+parasitology/nemi/s4: 111-1-2-030 114-1-2-030
+parasitology/nemi/s5: 112-2-2-030
+parasitology/nemi/s7: 110-1-2-029 113-2-2-030
+parasitology/nemt/s1: 114-2-2-030
+parasitology/nemt/s2: 110-1-2-030 111-1-2-029 111-2-2-030 112-1-2-029 112-2-2-029 115-2-2-030
+parasitology/nemt/s3: 110-2-2-030 115-1-2-029
+parasitology/nemt/s4: 114-1-2-029
+parasitology/nemt/s5: 110-2-2-029 111-2-2-034
+parasitology/trem/s2: 110-1-2-032 112-1-2-031 113-1-2-032 113-2-2-032 115-2-2-032
+parasitology/trem/s3: 114-2-2-032
+parasitology/trem/s4: 112-1-2-030
+parasitology/trem/s5: 115-1-2-030
+parasitology/trem/s6: 112-2-2-031 113-1-2-031 113-2-2-031
 renal-endo-repro/endo-anat/s1: 113-2-1-046
 renal-endo-repro/endo-anat/s2: 110-1-1-045 112-1-1-046
 renal-endo-repro/endo-anat/s3: 114-2-1-045

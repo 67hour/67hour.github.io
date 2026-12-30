@@ -49,7 +49,8 @@ const get=async(u,json)=>{if(VER&&u.startsWith("data/"))u+="?v="+VER;let r;for(l
 /* 期中、期末：章節標 exam，科目標 now（預設看哪一段） */
 const partOf=s=>{const c=s.chapters.map(x=>x.exam).filter(Boolean);if(!c.length)return "all";const p=S.part[s.id]??s.now??"all";return p==="all"||c.includes(p)?p:"all"};
 const inPart=(s,l,p=partOf(s))=>p==="all"?l:l.filter(c=>!c.exam||c.exam===p);
-const parts=s=>{const e=[...new Set(s.chapters.map(c=>c.exam).filter(Boolean))].sort((a,b)=>["期中","期末"].indexOf(a)-["期中","期末"].indexOf(b));return e.length?el("div",{class:"seg3",role:"group","aria-label":"考試範圍"},[...e,"all"].map(p=>el("button",{type:"button","aria-pressed":String(partOf(s)===p),onclick(){S.part[s.id]=p;save();route()}},p==="all"?"全部":p))):null};
+const byPart=(a,b)=>["期中","期末","國考"].indexOf(a)-["期中","期末","國考"].indexOf(b);
+const parts=s=>{const e=[...new Set(s.chapters.map(c=>c.exam).filter(Boolean))].sort(byPart);return e.length?el("div",{class:"seg3",role:"group","aria-label":"考試範圍"},[...e,"all"].map(p=>el("button",{type:"button","aria-pressed":String(partOf(s)===p),onclick(){S.part[s.id]=p;save();route()}},p==="all"?"全部":p))):null};
 const scope=s=>el("div",{class:"scope"},parts(s),both(s)?natSwitch():null);
 /* 國考題要不要混進平時練習和段考衝刺，由使用者決定（S.natq）。只有國考題的科目一律顯示 */
 const both=s=>{const l=chapters(s).filter(c=>c.ready);return l.some(c=>c.nat)&&l.some(c=>!c.nat)};
@@ -138,7 +139,9 @@ function countdown(){
 /* 平時不掛數字，想上來學新東西時才不會先看到欠債。想看可以在複習頁打開 */
 function badge(){const e=$("#due");if(e)e.textContent=S.dueN?due().length||"":""}
 
-const html=(h,svg)=>DOMPurify.sanitize(h,svg?{USE_PROFILES:{svg:true}}:{});
+/* 次方寫成上標（e^β₁、10^(a−b)）；表格裡短短的數字不要從中間斷行 */
+const sup=h=>h.replace(/(\be|\d)\^(\((?:[^()<]|\([^()<]*\))*\)|[−-]?[\w.β₀-₉]+)/g,(m,a,b)=>`${a}<sup>${b[0]==="("?b.slice(1,-1):b}</sup>`).replace(/<td>((?:<strong>)?(?:&[lg]t; ?)?[−+\-]?\d[\d.,]*%?(?:<\/strong>)?)<\/td>/g,'<td class="nb">$1</td>');
+const html=(h,svg)=>svg?DOMPurify.sanitize(h,{USE_PROFILES:{svg:true}}):sup(DOMPurify.sanitize(h));
 function md(t){
   const d=el("div",{class:"md"});
   d.innerHTML=html(marked.parse(t.replace(/==(.+?)==/g,"<mark>$1</mark>")).replace(/【([^】\n]{2,6})】/g,(m,w)=>`<span class="k ${/必背|高頻/.test(w)?"r":/必懂|臨床/.test(w)?"b":""}">${w}</span>`));
@@ -584,7 +587,7 @@ async function runEnd(R){
 const wrongsNow=()=>wrongs().filter(onNow);
 const wrongs=sid=>Object.keys(S.q).filter(k=>S.q[k].l===0&&(!sid||k.startsWith(sid+"/")));
 const wrongCard=sid=>{const n=wrongs(sid).length;return n?el("a",{class:"sc",href:"#/wrong"+(sid?"/"+sid:"")},el("small",{},"錯題本"),el("b",{},n+" 題"),el("span",{},"最近一次答對就離開")):null};
-const SETS={slide:q=>q.slide,rep:q=>q.rep?.length&&!q.slide,f114:q=>/114 期末/.test(q.source||""),y114:q=>/今年期中/.test(q.source||""),y113:q=>/113 級期中/.test(q.source||""),em:q=>/114 (級|學年)期中考古/.test(q.source||""),ef:q=>/114 (級|學年)期末考古/.test(q.source||"")};
+const SETS={slide:q=>q.slide,rep:q=>q.rep?.length&&!q.slide,f114:q=>/114 期末/.test(q.source||""),y114:q=>/今年期中/.test(q.source||""),y113:q=>/113 級期中/.test(q.source||""),em:q=>/114 (級|學年)期中考古/.test(q.source||""),ef:q=>/114 (級|學年)期末考古/.test(q.source||""),bm:q=>/^114-2 期中/.test(q.source||""),bf:q=>/^114-2 期末/.test(q.source||""),cm:q=>/^113-2 期中/.test(q.source||""),cf:q=>/^113-2 期末/.test(q.source||"")};
 const sets=(s,qs,more)=>{const l=(s.sets||[]).map(t=>[t,qs.filter(SETS[t.key]||(()=>0))]).filter(x=>x[1].length),w=wrongCard(s.id);if(!l.length&&!w)return null;
   return el("section",{},el("h2",{},"考前先做這幾組"),el("div",{class:"scs"},l.map(([t,q])=>{const d=q.filter(x=>S.q[x.key]).length,g=q.filter(x=>S.q[x.key]?.l).length;return el("a",{class:"sc",href:`#/set/${s.id}/${t.key}`},el("small",{},t.title),el("b",{},`${q.length} 題`),el("span",{},t.note),el("span",{},d?`做過 ${d} 題，最近答對 ${g} 題`:"還沒做過"))}),w))};
 /* 有認圖題的科目 */
@@ -812,7 +815,7 @@ async function maker(ready,id){
   const box=el("div",{class:"start filter"});
   const draw=async()=>{const sid=m.sid,s=subject(sid),{qs}=await bank(sid,partOf(s));if(sid!==m.sid)return;save();
     const pool0=qs.filter(q=>!isMulti(q)&&!q.accept),pool=langPool(pool0),has=new Set(pool.map(chOf)),cs=inPart(s,withNat(s,chapters(s))).filter(c=>has.has(c.id)),ch=(m.ch[sid]||[]).filter(x=>has.has(x));
-    const h=pool.filter(q=>(!ch.length||ch.includes(chOf(q)))&&(m.src==="all"||(m.src==="past"?isPast(q)&&!isNat(q):S.q[q.key]?.l!==1))),n=Math.min(+m.n,h.length),e=[...new Set(s.chapters.map(c=>c.exam).filter(Boolean))].sort((a,b)=>a==="期中"?-1:1);
+    const h=pool.filter(q=>(!ch.length||ch.includes(chOf(q)))&&(m.src==="all"||(m.src==="past"?isPast(q)&&!isNat(q):S.q[q.key]?.l!==1))),n=Math.min(+m.n,h.length),e=[...new Set(s.chapters.map(c=>c.exam).filter(Boolean))].sort(byPart);
     const set=k=>v=>{m[k]=v;draw()},pt=partOf(s),name=ch.length===1?cs.find(c=>c.id===ch[0]).title:(pt==="all"?"":pt)+(ch.length?`自選 ${ch.length} 章`:"模擬考");
     const od=box.querySelector(".opts");if(od)MKO=od.open;box.replaceChildren(
       el("div",{class:"fld"},el("label",{for:"ms"},"科目"),el("select",{id:"ms",onchange(){m.sid=this.value;draw()}},ready.map(([x])=>el("option",{value:x.id,selected:x.id===sid},x.title)))),

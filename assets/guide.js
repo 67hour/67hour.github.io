@@ -1,6 +1,7 @@
 /* 圖解課、考點卡：資料在 data/<科目>/guide.json */
 window.Guide=(()=>{
-  const bold=t=>{const d=el("span");String(t).split(/\*\*(.+?)\*\*/).forEach((x,i)=>x&&d.append(i%2?el("b",{},x):x));return d};
+  const up=x=>x.split(/(?<=\be|\d)\^(\((?:[^()]|\([^()]*\))*\)|[−-]?[\w.β₀-₉]+)/).map((y,i)=>i%2?el("sup",{},y[0]==="("?y.slice(1,-1):y):y).filter(y=>y!=="");
+  const bold=t=>{const d=el("span");String(t).split(/\*\*(.+?)\*\*/).forEach((x,i)=>x&&d.append(...(i%2?[el("b",{},...up(x))]:up(x))));return d};
   const load=async s=>s.guide||s.know?(await bag(s.id))["guide.json"]:null;
   /* 一張分步圖：點步驟或按下一步，圖一塊一塊亮起來 */
   function fig(f){

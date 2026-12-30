@@ -11,6 +11,12 @@
 | Flucytosine | 核酸合成 |
 真菌是**真核**、沒有葉綠素，多半喜歡 25–30°C、偏酸。組織裡用 **PAS**（紫紅）或銀染（黑）找。
 ::img m1403|1280x708@“Maya and Rike”/Wikimedia Commons|抗黴菌藥打哪裡|ergosterol：polyene 直接戳洞、azole 擋它被做出來。細胞壁：echinocandin 擋 β-glucan。核：flucytosine 擋 DNA、RNA。
+| 藥 | 擋哪裡 | 記什麼 |
+|---|---|---|
+| **Polyene**（amphotericin B、nystatin） | 直接接麥角固醇，戳洞 | 電解質漏光 |
+| Azole（ketoconazole、voriconazole…） | 擋麥角固醇合成（CYP51） | 麴菌 **CYP51A 突變**就抗藥 |
+| Echinocandin | 細胞壁 β-glucan | 念珠菌、**麴菌**有效 |
+| **Griseofulvin** | **微管**，細胞分不開 | 只用在皮癬 |
 ::q m8-5,mid-113-38,m8-15
 ## 2. 兩種樣子，和會變身的
 ::flow 酵母|單顆、出芽：Candida、Cryptococcus > 黴菌|長絲：Aspergillus、毛黴 > 雙型性|外面 25°C 是黴菌，體內 37°C 是酵母
@@ -24,6 +30,8 @@
 | Chlamydospore | 菌絲**細胞壁變厚** | 白色念珠菌 |
 無性世代叫 **anamorph**，有性世代叫 teleomorph。分類記代表：**擔子菌**有 *Cryptococcus、Malassezia、Trichosporon*；*Aspergillus* 和皮癬菌是**子囊菌**；沒有隔的是**接合菌**。
 白色念珠菌在 37°C 同時有酵母和菌絲，不是隨溫度換，所以不算典型的雙型性。
+菌絲兩種：**有隔（septate）**：麴菌、皮癬菌；**沒有隔（coenocytic，多核體）**：毛黴、Rhizopus。
+**C. glabrata** 是念珠菌裡的例外，**只有單顆酵母**，不長假菌絲。
 ::q m8-33,m8-23
 ## 3. 看菌絲分兩種致命黴菌
 ::vs Aspergillus|細、**有分隔**、45° 分枝;白血球低下的人;侵犯血管 → 肺栓塞壞死;舊空洞裡長菌球 || 毛黴 Mucor、Rhizopus|寬、**沒有分隔**、90° 分枝;糖尿病酮酸中毒;從鼻竇往眼睛、腦壞死;要馬上清創
@@ -39,14 +47,25 @@
 AIDS 最具代表性的肺炎是 ***Pneumocystis jirovecii***，現在歸在真菌。
 ::img m2204|1100x456@Centers for Disease Control and Prevention|隱球菌|(a) 銀染的組織，黑色的是菌，有的正在出芽。(b) 墨汁染：每顆外面透明的一圈是厚莢膜。
 ::img m2305|700x474@Centers for Disease Control and Prevention|念珠菌|同一張看到三種：圓圓的 blastospore、拉長連在一起的 pseudohypha、厚壁的 chlamydospore。
+**Cryptococcus gattii** 和 neoformans 不同：住在樹上，會感染**健康人**，腦和肺常長成團塊，神經症狀**比較重**。
+**Rhodotorula（紅酵母）**菌落是**粉紅到橘紅**，因為有類胡蘿蔔素，偶爾造成導管感染。
 ::q mid-y-49,m8-25,m8-44
 ## 5. 地方性雙型真菌：用故事認
 ::vs 吸進去的|Histoplasma：蝙蝠洞、塞滿巨噬細胞;Coccidioides：沙漠、球囊;Blastomyces：寬基底出芽;Paracoccidioides：舵輪狀 || 其他|Sporothrix：玫瑰刺，沿淋巴管一顆一顆;Talaromyces marneffei：東南亞、AIDS
+**Talaromyces marneffei** 是 AIDS 病人、東南亞和華南的病：25°C 是黴菌，會放**紅色色素**；在巨噬細胞裡是中間有橫隔、**一分為二**的酵母（不是出芽）。
+**Emergomyces** 是新認識的雙型真菌，多半在南非的 HIV 病人。
 ::q mid-y-48,mid-y-47,m8-13
 ## 6. 只在表面的
 皮癬菌吃角蛋白，所以只在皮膚、頭髮、指甲。Malassezia 造成花斑癬，顯微鏡像義大利麵加肉丸。
 **著色芽生菌病**：切片看到厚壁、棕色的圓形小體（Medlar bodies），像銅板。
 真菌**毒素**中毒是吃到的（黃麴毒素致肝癌、麥角），有地區和季節性，**不會傳染**。
+**皮癬菌三屬看孢子和長在哪**：
+| 屬 | 長在 | 大、小分生孢子 |
+|---|---|---|
+| Trichophyton | 皮、髮、甲 | 小的很多 |
+| Microsporum | 皮、髮 | 大的多，壁粗糙 |
+| **Epidermophyton** | 皮、甲（不長頭髮） | 只有大的，**沒有小的** |
+**Malassezia 愛油**，培養要加**橄欖油**；只有 *M. pachydermatis*（狗耳朵常見）不加油也能長。
 ::q m8-54
 ## 7. 想深一層
 ::ask 為什麼 amphotericin B 有效卻很毒？ || 它在麥角固醇上打洞，但人的**膽固醇長得太像**，腎小管的膜也被打洞，鉀和鎂就漏掉。Echinocandin 擋 β-glucan 合成，人沒有細胞壁，就安全得多。選靶點就是選副作用。

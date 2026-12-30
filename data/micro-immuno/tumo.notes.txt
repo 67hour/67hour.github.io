@@ -99,3 +99,5 @@
 【必背】 AFP：懷孕時升高，男性或非懷孕女性升高要懷疑癌症。胎盤免疫特權：trophoblast 沒有 MHC-I／II（避開 T cell），但有 HLA-G（避開 NK）；另有 IDO、IL-10、neurokinin B、Treg；血型抗體 IgM 太大過不了胎盤。
 
 【易錯陷阱】 Hallmarks 圖把 avoiding immune destruction 放在後面，但老師強調免疫辨識從基因變異一開始就啟動。
+
+【必背】CML：==Bcr-Abl== 酪胺酸激酶，用 ==imatinib==。

@@ -147,6 +147,100 @@
    "know": true
   },
   {
+   "id": "biostat",
+   "title": "生物統計學",
+   "en": "Biostatistics",
+   "term": "1-2",
+   "chapters": [
+    {
+     "id": "desc",
+     "title": "描述資料",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "prob",
+     "title": "機率、分配與抽樣",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "esti",
+     "title": "估計與假設檢定",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "twos",
+     "title": "單樣本與雙樣本檢定",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "anov",
+     "title": "三組以上：變異數分析",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "cate",
+     "title": "類別變項的檢定",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "corr",
+     "title": "相關與簡單線性迴歸",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "logi",
+     "title": "RR、OR 與邏輯斯迴歸",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "mult",
+     "title": "多變項迴歸",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    }
+   ],
+   "now": "期末",
+   "sets": [
+    {
+     "title": "114-2 期中",
+     "note": "自己這屆的回憶題，答案逐題算過",
+     "key": "bm"
+    },
+    {
+     "title": "114-2 期末",
+     "note": "自己這屆的回憶題，缺字的題沒有收",
+     "key": "bf"
+    },
+    {
+     "title": "113-2 期中",
+     "note": "上一屆，答案逐題算過",
+     "key": "cm"
+    },
+    {
+     "title": "113-2 期末",
+     "note": "上一屆，缺圖缺表的題沒有收",
+     "key": "cf"
+    }
+   ]
+  },
+  {
    "id": "micro-immuno",
    "guide": true,
    "title": "微生物與免疫學",
@@ -691,6 +785,27 @@
      "title": "因果推論",
      "ready": true,
      "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "envi",
+     "title": "環境與職業醫學",
+     "ready": true,
+     "exam": "國考",
+     "teach": true
+    },
+    {
+     "id": "heal",
+     "title": "健康行為與健康促進",
+     "ready": true,
+     "exam": "國考",
+     "teach": true
+    },
+    {
+     "id": "poli",
+     "title": "衛生政策、健保與法規",
+     "ready": true,
+     "exam": "國考",
      "teach": true
     },
     {

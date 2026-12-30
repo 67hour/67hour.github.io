@@ -2139,3 +2139,42 @@ A 型肝炎|hepatitis A
 鞘脂|sphingolipid
 磷脂酶|phospholipase
 醣鞘脂|glycosphingolipid
+標準誤|standard error
+標準差|standard deviation
+中位數|median
+四分位距|interquartile range
+自由度|degrees of freedom
+虛無假設|null hypothesis
+對立假設|alternative hypothesis
+顯著水準|significance level
+型一錯誤|type I error
+型二錯誤|type II error
+檢力|power
+決定係數|coefficient of determination
+截距|intercept
+殘差|residual
+最小平方法|least squares
+最大概似|maximum likelihood
+邏輯斯迴歸|logistic regression
+線性迴歸|linear regression
+列聯表|contingency table
+費雪精確檢定|Fisher's exact test
+卡方檢定|chi-square test
+事後檢定|post-hoc test
+變異數分析|analysis of variance
+中央極限定理|central limit theorem
+抽樣分配|sampling distribution
+卜瓦松分配|Poisson distribution
+二項式分配|binomial distribution
+常態分配|normal distribution
+盒鬚圖|box plot
+直方圖|histogram
+長條圖|bar chart
+散佈圖|scatter plot
+界外值|outlier
+健康信念模式|health belief model
+自我效能|self-efficacy
+社會資本|social capital
+健康識能|health literacy
+論量計酬|fee for service
+論人計酬|capitation

@@ -53,3 +53,5 @@
 ## 抗菌胜肽
 
 【必背】AMP（defensin、cathelicidin）==帶正電==，破壞帶負電的微生物膜，也能調節免疫。腸道由==Paneth 細胞==分泌。M 細胞負責把抗原==搬進== Peyer's patch。
+
+【必背】Wiskott–Aldrich 壞在 ==WASP==；共濟失調微血管擴張壞在 ==ATM==，影響 V(D)J 重組。

@@ -58,6 +58,12 @@
 
 【必懂】氧氣與酵素：絕對厭氧菌缺==SOD 與 catalase==，氧自由基清不掉。兼性厭氧菌==有氧時長得較快==。
 
+【必背】Aminoglycoside 要==有氧==才進得去，==厭氧菌==天生抗藥。
+
+【必背】Quinolone 打 ==DNA gyrase==；linezolid 打 ==50S 核糖體==；metronidazole 弄壞 ==DNA==。
+
+【必懂】磺胺對人沒毒，因為人==不自己合成葉酸==。
+
 ## 基因調控
 
 - **可誘導（lac operon）**：有受質時，受質把 repressor 拉下來，開始轉錄。

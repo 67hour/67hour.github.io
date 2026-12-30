@@ -9,6 +9,8 @@
 = h|Cardiovascular Pathophysiology for Pre-Clinical Students|Virginia Tech（Binks）|CC BY-NC-SA 4.0
 = n|Neuroscience for Pre-Clinical Students|Virginia Tech（LeClair）|CC BY-NC-SA 4.0
 = e|Foundations of Epidemiology|Oregon State University（Bovbjerg）|CC BY-NC 4.0
+= S|OpenStax Introductory Statistics 2e|OpenStax|CC BY-NC-SA 4.0
+= O|Introductory Statistics for the Life and Biomedical Sciences|OpenIntro|免費 PDF
 = u|Neuroscience Online|UTHealth McGovern Medical School|免費閱讀，版權屬該校
 = d|Digital Histology|Virginia Commonwealth University|CC BY-NC-SA 4.0
 = w|UNSW Embryology|UNSW（Hill）|免費閱讀，不可轉載
@@ -513,3 +515,25 @@ A|17.2 Hormones|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-
 A|17.5 The Parathyroid Glands|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands
 A|17.9 The Endocrine Pancreas|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
 A|6.7 Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-7-calcium-homeostasis-interactions-of-the-skeletal-system-and-other-organ-systems
+# epidemiology/envi
+P|14.2 Environmental Exposure and Health Outcomes|https://openstax.org/books/population-health/pages/14-2-environmental-exposure-and-health-outcomes
+P|14.4 Climate Change and Population Health|https://openstax.org/books/population-health/pages/14-4-climate-change-and-population-health
+# epidemiology/heal
+P|15.3 Theories and Models|https://openstax.org/books/population-health/pages/15-3-theories-and-models
+# biostat/desc
+S|2 Descriptive Statistics|https://openstax.org/books/introductory-statistics-2e/pages/2-introduction
+# biostat/prob
+S|6 The Normal Distribution|https://openstax.org/books/introductory-statistics-2e/pages/6-introduction
+# biostat/esti
+S|8 Confidence Intervals|https://openstax.org/books/introductory-statistics-2e/pages/8-introduction
+S|9 Hypothesis Testing with One Sample|https://openstax.org/books/introductory-statistics-2e/pages/9-introduction
+# biostat/twos
+S|10 Hypothesis Testing with Two Samples|https://openstax.org/books/introductory-statistics-2e/pages/10-introduction
+# biostat/anov
+S|13 F Distribution and One-Way ANOVA|https://openstax.org/books/introductory-statistics-2e/pages/13-introduction
+# biostat/cate
+S|11 The Chi-Square Distribution|https://openstax.org/books/introductory-statistics-2e/pages/11-introduction
+# biostat/corr
+S|12 Linear Regression and Correlation|https://openstax.org/books/introductory-statistics-2e/pages/12-introduction
+# biostat/mult
+O|7 Multiple Linear Regression（免費 PDF）|https://openintro.org/book/biostat

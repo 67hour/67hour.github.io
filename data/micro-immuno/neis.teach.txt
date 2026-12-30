@@ -17,6 +17,7 @@ B 型的莢膜像人的 sialic acid，抗原性差，要改用**蛋白質**疫�
 **相位變異**是開或關（slipped-strand mispairing），**抗原變異**是換樣子（基因重組）。
 ::img m2612|500x339@the Centers for Disease Control and Prevention|腦膜炎雙球菌|箭頭指的一對一對小點就是，旁邊大的是嗜中性球。
 ::img m0213|900x709@Centers for Disease Control and Prevention; b Centers for Disease Control and Prevention|螢光染色|(a) 發亮的是淋病雙球菌，抗體直接帶螢光。(b) 是間接法。(c) 比較兩種：直接法一個抗體，間接法兩個。
+**播散性淋病**：發燒、皮膚小膿疱或紅疹、關節和肌腱痛，多見於年輕女性。要用**巧克力瓊脂**（或加抗生素的 Thayer–Martin）才養得出來。
 ::q mid-y-23,m7-24,m7-9
 ## 2. Campylobacter：雞肉和麻痺
 雞的體溫約 42°C，所以它**喜歡 42°C**，又要微需氧。沒煮熟的雞肉 → 血便。

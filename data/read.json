@@ -122,5 +122,17 @@
 "renal-endo-repro/male-repro": "2026-12-24",
 "renal-endo-repro/female-repro": "2026-12-24",
 "renal-endo-repro/endo-anat": "2026-12-24",
-"renal-endo-repro/endo-physio": "2026-12-24"
+"renal-endo-repro/endo-physio": "2026-12-24",
+"epidemiology/envi": "2026-12-31",
+"epidemiology/heal": "2026-12-31",
+"epidemiology/poli": "2026-12-31",
+"biostat/desc": "2026-12-31",
+"biostat/prob": "2026-12-31",
+"biostat/esti": "2026-12-31",
+"biostat/twos": "2026-12-31",
+"biostat/anov": "2026-12-31",
+"biostat/cate": "2026-12-31",
+"biostat/corr": "2026-12-31",
+"biostat/logi": "2026-12-31",
+"biostat/mult": "2026-12-31"
 }
