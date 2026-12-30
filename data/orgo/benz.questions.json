@@ -1,0 +1,347 @@
+[
+ {
+  "id": "og-c9-1",
+  "source": "有機考古 Ch9",
+  "num": 1,
+  "stem": "苯、萘（naphthalene）、蒽（anthracene）各有幾個 Kekulé 結構？",
+  "options": [
+   "3、4、4",
+   "2、3、4",
+   "2、4、4",
+   "3、3、4"
+  ],
+  "answer": 1,
+  "explain": "一排 n 個環，有 **n ＋ 1** 個。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "苯只有 2。",
+   "",
+   "萘是 3。",
+   "苯只有 2。"
+  ]
+ },
+ {
+  "id": "og-c9-3",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 3,
+  "stem": "imidazole、adenine、caffeine 的芳香系統，π 電子各幾顆？",
+  "options": [
+   "5、10、5",
+   "6、9、6",
+   "6、10、6",
+   "4、9、5"
+  ],
+  "answer": 2,
+  "explain": "imidazole：兩個雙鍵 ＋ 一對孤對。caffeine 算的是五圓的那個環。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "π 電子要是偶數。",
+   "adenine 是 10。",
+   "",
+   "都不對。"
+  ]
+ },
+ {
+  "id": "og-c9-53",
+  "source": "有機考古 Ch9（是非改選擇） 是非",
+  "num": 3,
+  "stem": "1,3,5-cycloheptatriene 為什麼沒有芳香性？",
+  "options": [
+   "π 電子是 4 顆",
+   "有一顆碳是 sp³，電子圈斷掉了",
+   "環太小",
+   "沒有雙鍵"
+  ],
+  "answer": 1,
+  "explain": "拿走那顆碳上的 H⁻，變成 **tropylium**，就有芳香性了。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "是 6 顆。",
+   "",
+   "7 圓可以。",
+   "有三個。"
+  ]
+ },
+ {
+  "id": "og-c9-7",
+  "source": "有機考古 Ch9",
+  "num": 7,
+  "stem": "萘（naphthalene）接一個溴，有幾種產物？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explain": "**1 號**（靠近接縫）和 **2 號**。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "兩種位置不一樣。",
+   "",
+   "那是蒽。",
+   "對稱的算同一個。"
+  ]
+ },
+ {
+  "id": "og-c9-9",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 9,
+  "stem": "苯硝化的親電子基是？",
+  "options": [
+   "NO₃⁻",
+   "NO₂⁺",
+   "NO⁺",
+   "HNO₂"
+  ],
+  "answer": 1,
+  "explain": "HNO₃ 被 H₂SO₄ 加 H⁺，**丟掉水**。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "帶負電。",
+   "",
+   "那是亞硝酸，和胺反應用的。",
+   "那是亞硝酸。"
+  ]
+ },
+ {
+  "id": "og-c9-25",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 25,
+  "stem": "苯 ＋ cyclohexene，加 H₃PO₄，產物是？",
+  "options": [
+   "cyclohexylbenzene",
+   "1,2-diphenylcyclohexane",
+   "biphenyl",
+   "cyclohexanol"
+  ],
+  "answer": 0,
+  "explain": "H⁺ 加到烯上做出**碳陽離子**，苯去打它。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "",
+   "只接一個。",
+   "那是兩個苯。",
+   "沒有水來接。"
+  ]
+ },
+ {
+  "id": "og-c9-55",
+  "source": "有機考古 Ch9（是非改選擇） 是非",
+  "num": 5,
+  "stem": "isopropylbenzene ＋ chromic acid，加熱，產物是？",
+  "options": [
+   "acetophenone（methyl phenyl ketone）",
+   "benzoic acid",
+   "phenol",
+   "不反應"
+  ],
+  "answer": 1,
+  "explain": "整條側鏈**只留一顆碳**，變 –COOH。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "不會停在酮。",
+   "",
+   "那是另一條路。",
+   "苄基碳有 H。"
+  ]
+ },
+ {
+  "id": "og-c9-10",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 10,
+  "stem": "硝化由快到慢：acetanilide（–NHCOCH₃）、anisole（–OCH₃）、benzoic acid（–COOH）、benzenesulfonic acid（–SO₃H）",
+  "options": [
+   "acetanilide、benzoic acid、benzenesulfonic acid、anisole",
+   "benzoic acid、anisole、acetanilide、benzenesulfonic acid",
+   "anisole、acetanilide、benzoic acid、benzenesulfonic acid",
+   "benzenesulfonic acid、anisole、benzoic acid、acetanilide"
+  ],
+  "answer": 2,
+  "explain": "**有孤對的先排**；醯胺的孤對被 C＝O 分走，所以比 –OCH₃ 慢。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "anisole 很快。",
+   "COOH 是拉的。",
+   "",
+   "SO₃H 最慢。"
+  ]
+ },
+ {
+  "id": "og-c9-14",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 14,
+  "stem": "EAS 由慢到快：chlorobenzene、toluene、phenol、acetophenone",
+  "options": [
+   "phenol、toluene、chlorobenzene、acetophenone",
+   "chlorobenzene、acetophenone、toluene、phenol",
+   "acetophenone、toluene、chlorobenzene、phenol",
+   "acetophenone、chlorobenzene、toluene、phenol"
+  ],
+  "answer": 3,
+  "explain": "拉 → 鹵素 → 弱推 → 強推。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "那是由快到慢。",
+   "acetophenone 最慢。",
+   "鹵素比甲基慢。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c9-60",
+  "source": "有機考古 Ch9（是非改選擇） 是非",
+  "num": 10,
+  "stem": "toluene ＋ 濃 HNO₃／H₂SO₄，主要產物是？",
+  "options": [
+   "m-nitrotoluene",
+   "o- 和 p-nitrotoluene",
+   "benzoic acid",
+   "nitrobenzene"
+  ],
+  "answer": 1,
+  "explain": "甲基**推電子**，去鄰對。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "甲基不是間位。",
+   "",
+   "那是氧化。",
+   "甲基還在。"
+  ]
+ },
+ {
+  "id": "og-c9-20",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 20,
+  "stem": "苯先 HNO₃／H₂SO₄，再 Cl₂／FeCl₃，主要產物是？",
+  "options": [
+   "1-chloro-4-nitrobenzene",
+   "1-chloro-3-nitrobenzene",
+   "1-chloro-2-nitrobenzene",
+   "鄰位和對位的混合"
+  ],
+  "answer": 1,
+  "explain": "–NO₂ 先在，**指向間位**。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "那要先氯化。",
+   "",
+   "那要先氯化。",
+   "那要先氯化。"
+  ]
+ },
+ {
+  "id": "og-c9-23",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 23,
+  "stem": "從苯做 m-nitrobenzoic acid，最好的順序是？",
+  "options": [
+   "CH₃Cl／AlCl₃ → K₂Cr₂O₇ → HNO₃／H₂SO₄",
+   "CH₃Cl／AlCl₃ → HNO₃／H₂SO₄ → K₂Cr₂O₇",
+   "HNO₃／H₂SO₄ → CH₃Cl／AlCl₃ → K₂Cr₂O₇",
+   "K₂Cr₂O₇ → CH₃Cl／AlCl₃ → HNO₃／H₂SO₄"
+  ],
+  "answer": 0,
+  "explain": "要間位，就**先把甲基變成 –COOH**。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "",
+   "會到鄰對位。",
+   "有硝基就接不上甲基。",
+   "苯不會被氧化。"
+  ]
+ },
+ {
+  "id": "og-c9-19",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 19,
+  "stem": "苯依序用 CH₃Cl／AlCl₃、Cl₂／FeCl₃、K₂Cr₂O₇／H₂SO₄，主要產物是？",
+  "options": [
+   "只有 para-chlorobenzoic acid",
+   "meta-chlorobenzoic acid",
+   "meta 和 para 的混合",
+   "ortho 和 para 的 chlorobenzoic acid 混合"
+  ],
+  "answer": 3,
+  "explain": "接 Cl 的時候環上是**甲基**，去鄰對。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "鄰位也有。",
+   "那要先氧化。",
+   "不會有間位。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c9-28",
+  "source": "有機考古 Ch9",
+  "num": 28,
+  "stem": "怎麼分辨 phenol 和 cyclohexanol？",
+  "options": [
+   "看溶不溶於水",
+   "看溶不溶於鹽酸",
+   "看溶不溶於 NaHCO₃",
+   "看溶不溶於 NaOH"
+  ],
+  "answer": 3,
+  "explain": "酚 pKa 10，**NaOH 才拔得動**；醇拔不動。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "兩個都溶一點點。",
+   "都不反應。",
+   "酚不夠酸，兩個都不溶。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c9-27",
+  "source": "有機考古 Ch9（圖改文字）",
+  "num": 27,
+  "stem": "酸性由弱到強：cyclohexanol、phenol、benzoic acid、acetic acid",
+  "options": [
+   "cyclohexanol、phenol、benzoic acid、acetic acid",
+   "benzoic acid、acetic acid、phenol、cyclohexanol",
+   "cyclohexanol、phenol、acetic acid、benzoic acid",
+   "phenol、cyclohexanol、benzoic acid、acetic acid"
+  ],
+  "answer": 2,
+  "explain": "pKa：約 18、10、4.8、4.2。",
+  "tags": [
+   "苯和它的取代"
+  ],
+  "why": [
+   "苯甲酸比乙酸強。",
+   "那是由強到弱。",
+   "",
+   "醇最弱。"
+  ]
+ }
+]

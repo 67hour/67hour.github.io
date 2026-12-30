@@ -1,0 +1,255 @@
+[
+ {
+  "id": "og-c1-1",
+  "source": "有機考古 Ch1",
+  "num": 1,
+  "stem": "Mg²⁺ 的電子組態是？",
+  "options": [
+   "1s² 2s²",
+   "1s² 2s² 2p⁶",
+   "1s² 2s² 2p⁶ 3s²",
+   "1s² 2s² 2p⁶ 3s² 3p⁶"
+  ],
+  "answer": 1,
+  "explain": "12 顆丟掉最外面 2 顆，剩 **10 顆**，和 Ne 一樣。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "那是 Be。",
+   "",
+   "那是還沒丟電子的 Mg。",
+   "那是 Ar。"
+  ]
+ },
+ {
+  "id": "og-c1-5",
+  "source": "有機考古 Ch1",
+  "num": 5,
+  "stem": "碳有幾顆價電子？",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explain": "2s² 2p²，**4 顆**，所以接 4 根鍵。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "只算了 2p。",
+   "",
+   "那是全部的電子。",
+   "那是接滿之後。"
+  ]
+ },
+ {
+  "id": "og-c1-3",
+  "source": "有機考古 Ch1",
+  "num": 3,
+  "stem": "哪個離子的電子組態是 1s² 2s² 2p⁶ 3s² 3p²？",
+  "options": [
+   "Mg⁺",
+   "Al⁺",
+   "Si⁺",
+   "P⁺"
+  ],
+  "answer": 3,
+  "explain": "數起來 **14 顆**，又帶 ＋1，所以質子是 15，是磷。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "11 顆。",
+   "12 顆。",
+   "13 顆。",
+   ""
+  ]
+ },
+ {
+  "id": "og-grou-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "CH₃CH₂–OH 裡，哪一顆碳最容易被「電子多的東西」攻擊？",
+  "options": [
+   "接 OH 的那顆碳",
+   "CH₃ 的碳",
+   "兩顆一樣",
+   "都不會，只有 H 會"
+  ],
+  "answer": 0,
+  "explain": "O 把電子拉走，那顆碳變 **δ⁺**。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "",
+   "旁邊沒有拉電子的原子。",
+   "只有一顆直接接 O。",
+   "C–O 的碳也缺電子。"
+  ]
+ },
+ {
+  "id": "og-c1-28",
+  "source": "有機考古 Ch1（改單選）",
+  "num": 28,
+  "stem": "CH₃⁺、CH₃⁻、CH₄ 的碳，混成各是？",
+  "options": [
+   "sp²、sp³、sp³",
+   "sp³、sp²、sp³",
+   "sp³、sp³、sp³",
+   "sp²、sp²、sp³"
+  ],
+  "answer": 0,
+  "explain": "CH₃⁺ 是**平面**的，上面一個空的 p 軌域，等著收電子。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "",
+   "正離子和負離子放反了。",
+   "CH₃⁺ 只有 3 團。",
+   "CH₃⁻ 有孤對，是 4 團。"
+  ]
+ },
+ {
+  "id": "og-c1-19",
+  "source": "有機考古 Ch1",
+  "num": 19,
+  "stem": "依 VSEPR，CH₃⁻ 的電子團怎麼排？",
+  "options": [
+   "Linear（直線）",
+   "Tetrahedral（四面體）",
+   "Bent（彎）",
+   "Triangular（三角平面）"
+  ],
+  "answer": 1,
+  "explain": "3 根鍵 ＋ 1 對孤對 ＝ **4 團**，和 NH₃ 一樣。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "那是 2 團。",
+   "",
+   "那是原子的形狀，不是電子團。",
+   "那是 3 團。"
+  ]
+ },
+ {
+  "id": "og-c1-36",
+  "source": "有機考古 Ch1",
+  "num": 36,
+  "stem": "關於共振結構（contributing structures），哪一句不正確？",
+  "options": [
+   "要遵守共價鍵的規則",
+   "每個畫法的價電子總數一樣",
+   "原子核的位置會改變",
+   "只有電子的分布不同"
+  ],
+  "answer": 2,
+  "explain": "共振裡**只有電子在動**。原子動了就是另一個分子。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "正確。",
+   "正確。",
+   "",
+   "正確。"
+  ]
+ },
+ {
+  "id": "og-c1-29",
+  "source": "有機考古 Ch1（圖改文字）",
+  "num": 29,
+  "stem": "哪一個是三級（3°）醇？",
+  "options": [
+   "CH₃CH₂CH₂CH₂OH",
+   "(CH₃)₃C–OH",
+   "CH₃CH(OH)CH₂CH₃",
+   "(CH₃)₂CH–CH₂OH"
+  ],
+  "answer": 1,
+  "explain": "接 OH 的碳上有**三顆碳**。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "一級。",
+   "",
+   "二級。",
+   "接 OH 的碳只接一顆碳，是一級。"
+  ]
+ },
+ {
+  "id": "og-c1-33",
+  "source": "有機考古 Ch1（圖改文字）",
+  "num": 33,
+  "stem": "testosterone（睪固酮）、methadone、hydrocodone 三個都有酮基。哪一個有羥基（hydroxyl）？",
+  "options": [
+   "只有 testosterone",
+   "只有 hydrocodone",
+   "methadone 和 hydrocodone",
+   "三個都有"
+  ],
+  "answer": 0,
+  "explain": "睪固酮的 17 號碳上有 **OH**。有胺基的是另外兩個。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "",
+   "它的 O 是醚和酮。",
+   "都沒有 OH。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-c1-34",
+  "source": "有機考古 Ch1（圖改文字）",
+  "num": 34,
+  "stem": "aspirin、acetaminophen（paracetamol）、ibuprofen，哪些有羧基（–COOH）？",
+  "options": [
+   "只有 aspirin",
+   "aspirin 和 ibuprofen",
+   "acetaminophen 和 ibuprofen",
+   "三個都有"
+  ],
+  "answer": 1,
+  "explain": "兩個 **NSAID 都是酸**，所以傷胃；普拿疼不是。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "ibuprofen 也有。",
+   "",
+   "acetaminophen 有的是醯胺和酚。",
+   "acetaminophen 沒有。"
+  ]
+ },
+ {
+  "id": "og-grou-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "(CH₃)₂CH–NH₂ 是幾級胺？",
+  "options": [
+   "一級",
+   "二級",
+   "三級",
+   "四級"
+  ],
+  "answer": 0,
+  "explain": "N 只接**一顆**碳，還有兩個 H。",
+  "tags": [
+   "鍵、混成與官能基"
+  ],
+  "why": [
+   "",
+   "那是用醇的方法數。",
+   "N 要接三顆碳。",
+   "那是銨鹽。"
+  ]
+ }
+]

@@ -626,3 +626,43 @@ C|12 Kinetics|https://openstax.org/books/chemistry-2e/pages/12-introduction
 C|21 Nuclear Chemistry|https://openstax.org/books/chemistry-2e/pages/21-introduction
 # chem/coor
 C|19 Transition Metals and Coordination Chemistry|https://openstax.org/books/chemistry-2e/pages/19-introduction
+# orgo/grou
+G|1 Structure and Bonding|https://openstax.org/books/organic-chemistry/pages/1-why-this-chapter
+# orgo/acba
+G|2 Polar Covalent Bonds; Acids and Bases|https://openstax.org/books/organic-chemistry/pages/2-why-this-chapter
+# orgo/alka
+G|3 Organic Compounds: Alkanes and Their Stereochemistry|https://openstax.org/books/organic-chemistry/pages/3-why-this-chapter
+G|4 Cycloalkanes|https://openstax.org/books/organic-chemistry/pages/4-why-this-chapter
+# orgo/alke
+G|7 Alkenes: Structure and Reactivity|https://openstax.org/books/organic-chemistry/pages/7-why-this-chapter
+G|9 Alkynes|https://openstax.org/books/organic-chemistry/pages/9-why-this-chapter
+# orgo/adde
+G|8 Alkenes: Reactions and Synthesis|https://openstax.org/books/organic-chemistry/pages/8-why-this-chapter
+G|9 Alkynes|https://openstax.org/books/organic-chemistry/pages/9-why-this-chapter
+# orgo/chir
+G|5 Stereochemistry at Tetrahedral Centers|https://openstax.org/books/organic-chemistry/pages/5-why-this-chapter
+# orgo/halo
+G|10 Organohalides|https://openstax.org/books/organic-chemistry/pages/10-why-this-chapter
+G|11 Reactions of Alkyl Halides|https://openstax.org/books/organic-chemistry/pages/11-why-this-chapter
+# orgo/alco
+G|17 Alcohols and Phenols|https://openstax.org/books/organic-chemistry/pages/17-why-this-chapter
+G|18 Ethers and Epoxides; Thiols and Sulfides|https://openstax.org/books/organic-chemistry/pages/18-why-this-chapter
+# orgo/benz
+G|15 Benzene and Aromaticity|https://openstax.org/books/organic-chemistry/pages/15-why-this-chapter
+G|16 Chemistry of Benzene: EAS|https://openstax.org/books/organic-chemistry/pages/16-why-this-chapter
+# orgo/amin
+G|24 Amines and Heterocycles|https://openstax.org/books/organic-chemistry/pages/24-why-this-chapter
+# orgo/spec
+G|12 Mass Spectrometry and Infrared Spectroscopy|https://openstax.org/books/organic-chemistry/pages/12-why-this-chapter
+G|13 Nuclear Magnetic Resonance Spectroscopy|https://openstax.org/books/organic-chemistry/pages/13-why-this-chapter
+# orgo/carb
+G|19 Aldehydes and Ketones|https://openstax.org/books/organic-chemistry/pages/19-why-this-chapter
+# orgo/carx
+G|20 Carboxylic Acids and Nitriles|https://openstax.org/books/organic-chemistry/pages/20-why-this-chapter
+# orgo/deri
+G|21 Carboxylic Acid Derivatives|https://openstax.org/books/organic-chemistry/pages/21-why-this-chapter
+# orgo/enol
+G|22 Carbonyl Alpha-Substitution Reactions|https://openstax.org/books/organic-chemistry/pages/22-why-this-chapter
+G|23 Carbonyl Condensation Reactions|https://openstax.org/books/organic-chemistry/pages/23-why-this-chapter
+# orgo/poly
+G|31 Synthetic Polymers|https://openstax.org/books/organic-chemistry/pages/31-why-this-chapter

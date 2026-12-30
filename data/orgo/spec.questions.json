@@ -1,0 +1,554 @@
+[
+ {
+  "id": "og-c11-10",
+  "source": "有機考古 Ch11",
+  "num": 10,
+  "stem": "波長 5 μm 的紅外光，波數是？",
+  "options": [
+   "500 cm⁻¹",
+   "1000 cm⁻¹",
+   "2000 cm⁻¹",
+   "5000 cm⁻¹"
+  ],
+  "answer": 2,
+  "explain": "1 ÷ 0.0005 cm。**快算：10000 ÷ μm**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "那是 20 μm。",
+   "那是 10 μm。",
+   "",
+   "那是 2 μm。"
+  ]
+ },
+ {
+  "id": "og-c11-5",
+  "source": "有機考古 Ch11",
+  "num": 5,
+  "stem": "紅外線的能量大約是多少？",
+  "options": [
+   "50 到 100 kcal/mol",
+   "10 到 50 kcal/mol",
+   "2 到 10 kcal/mol",
+   "0.01 到 0.1 kcal/mol"
+  ],
+  "answer": 2,
+  "explain": "等於 **8.4～42 kJ/mol**，只夠讓鍵抖動。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "那夠把鍵打斷。",
+   "太大。",
+   "",
+   "太小。"
+  ]
+ },
+ {
+  "id": "og-c11-7",
+  "source": "有機考古 Ch11",
+  "num": 7,
+  "stem": "伸縮頻率由低到高：C＝N、C＝O、C＝C、C＝S",
+  "options": [
+   "C＝O、C＝N、C＝S、C＝C",
+   "C＝N、C＝O、C＝S、C＝C",
+   "C＝C、C＝N、C＝O、C＝S",
+   "C＝S、C＝C、C＝N、C＝O"
+  ],
+  "answer": 3,
+  "explain": "S **重**，最慢；C＝O **最緊**，最快。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "C＝O 最高。",
+   "C＝S 最低。",
+   "S 很重，最低。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c11-20",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 20,
+  "stem": "C₅H₁₀O，在 1100 和 3350 cm⁻¹ 有強吸收。最可能是？",
+  "options": [
+   "cyclopentanol",
+   "cyclopentyl methyl ether",
+   "2-pentanone",
+   "pentanal"
+  ],
+  "answer": 0,
+  "explain": "**3350 是 O–H，1100 是 C–O**；少 2 個 H，有一個環。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "",
+   "那是 6 顆碳，也沒有 OH。",
+   "要有 1700。",
+   "要有 1700。"
+  ]
+ },
+ {
+  "id": "og-c11-23",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 23,
+  "stem": "C₅H₈O，1710 cm⁻¹ 有很強的峰，3000～3050 沒有峰。最可能是？",
+  "options": [
+   "cyclopentanone",
+   "3-penten-2-one",
+   "2-cyclopenten-1-ol",
+   "3,4-dihydro-2H-pyran"
+  ],
+  "answer": 0,
+  "explain": "有 C＝O、**沒有雙鍵的 H**，剩下那個不飽和度是環。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "",
+   "有 ＝C–H，3000 以上會有峰。",
+   "沒有 C＝O。",
+   "沒有 C＝O。"
+  ]
+ },
+ {
+  "id": "og-c11-19",
+  "source": "有機考古 Ch11",
+  "num": 19,
+  "stem": "哪一段可以分辨 acetylcholine 和 4-aminobutanoic acid（GABA）？",
+  "options": [
+   "2900～3000 cm⁻¹",
+   "1360～1380 cm⁻¹",
+   "1700～1750 cm⁻¹",
+   "2400～3500 cm⁻¹"
+  ],
+  "answer": 3,
+  "explain": "GABA 有 **–COOH**，會有一片超寬的。acetylcholine 沒有 O–H。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "兩個都有 C–H。",
+   "兩個都有。",
+   "兩個都有 C＝O。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c11-16",
+  "source": "有機考古 Ch11",
+  "num": 16,
+  "stem": "液態的醇，O–H 的峰為什麼那麼寬？",
+  "options": [
+   "混到水",
+   "偶極太強",
+   "氫鍵",
+   "峰和峰重疊"
+  ],
+  "answer": 2,
+  "explain": "每個 O–H 被拉的程度不一樣。**變成氣體，氫鍵沒了，就變尖**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "不是主要原因。",
+   "那讓它變深，不是變寬。",
+   "",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-c11-35",
+  "source": "有機考古 Ch11",
+  "num": 35,
+  "stem": "哪一段可以分辨 benzylamine 和 benzamide？",
+  "options": [
+   "1475 和 1600 cm⁻¹",
+   "3030 cm⁻¹",
+   "3100～3500 cm⁻¹",
+   "1630～1690 cm⁻¹"
+  ],
+  "answer": 3,
+  "explain": "benzamide 有 **C＝O**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "兩個都有苯環。",
+   "兩個都有苯環。",
+   "兩個都有 NH₂。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c11-1",
+  "source": "有機考古 Ch11",
+  "num": 1,
+  "stem": "N 顆原子、不是直線的分子，有幾種基本振動？",
+  "options": [
+   "3N",
+   "3N − 6",
+   "3N − 3",
+   "3N − 5"
+  ],
+  "answer": 1,
+  "explain": "扣掉 3 個移動、3 個轉動。苯 12 顆原子，**30 種**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "還沒扣掉整個移動和轉動。",
+   "",
+   "只扣了移動。",
+   "那是直線分子。"
+  ]
+ },
+ {
+  "id": "og-c11-14",
+  "source": "有機考古 Ch11",
+  "num": 14,
+  "stem": "C₇H₅Cl₂NO 的不飽和度（IHD）是？",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explain": "（14 ＋ 2 ＋ 1 − 5 − 2）÷ 2 ＝ **5**。一個苯環加一個 C＝O。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "忘了加 N。",
+   "",
+   "算多了。",
+   "Cl 要當 H 扣。"
+  ]
+ },
+ {
+  "id": "og-c11-15",
+  "source": "有機考古 Ch11",
+  "num": 15,
+  "stem": "C₁₂H₁₃Br₂NO₂ 的不飽和度是？",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 1,
+  "explain": "（24 ＋ 2 ＋ 1 − 13 − 2）÷ 2 ＝ **6**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "少算。",
+   "",
+   "Br 要扣。",
+   "Br 要扣，O 不用管。"
+  ]
+ },
+ {
+  "id": "og-c11-40",
+  "source": "有機考古 Ch11",
+  "num": 40,
+  "stem": "2-propanol 有幾組等效的氫？",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer": 1,
+  "explain": "**6 個 CH₃ 的 H、1 個 CH、1 個 OH**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "漏了 OH。",
+   "",
+   "兩個 CH₃ 是一樣的。",
+   "那是 H 的總數。"
+  ]
+ },
+ {
+  "id": "og-c11-41",
+  "source": "有機考古 Ch11",
+  "num": 41,
+  "stem": "diisopropyl ether 的 ¹H NMR 有幾組訊號？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "左右一樣，只剩 **CH₃ 和 CH**，比 12：2。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "CH₃ 和 CH 不同。",
+   "",
+   "左右對稱。",
+   "太多。"
+  ]
+ },
+ {
+  "id": "og-c11-71",
+  "source": "有機考古 Ch11",
+  "num": 71,
+  "stem": "¹³C 有兩個訊號、¹H 只有一個。最可能是？",
+  "options": [
+   "dimethyl ether",
+   "diethyl ether",
+   "2,2-dimethylpropane",
+   "methyl ethanoate"
+  ],
+  "answer": 2,
+  "explain": "中間那顆碳**沒有 H**，四個 CH₃ 都一樣。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "¹³C 只有一個。",
+   "¹H 有兩個。",
+   "",
+   "¹³C 有三個。"
+  ]
+ },
+ {
+  "id": "og-c11-72",
+  "source": "有機考古 Ch11",
+  "num": 72,
+  "stem": "¹³C 有三個訊號、¹H 有兩個。最可能是？",
+  "options": [
+   "bromobenzene",
+   "para-dibromobenzene",
+   "ortho-dibromobenzene",
+   "meta-dibromobenzene"
+  ],
+  "answer": 2,
+  "explain": "中間切一刀，兩邊一樣，**6 顆碳變 3 種**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "¹³C 4 個、¹H 3 個。",
+   "¹³C 2 個、¹H 1 個。",
+   "",
+   "¹³C 4 個、¹H 3 個。"
+  ]
+ },
+ {
+  "id": "og-c11-51",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 51,
+  "stem": "CH₃ 的化學位移由小到大：CH₃F、CH₃OH、CH₃Br、CH₃I",
+  "options": [
+   "CH₃F、CH₃OH、CH₃Br、CH₃I",
+   "CH₃I、CH₃Br、CH₃OH、CH₃F",
+   "CH₃Br、CH₃I、CH₃F、CH₃OH",
+   "CH₃OH、CH₃F、CH₃I、CH₃Br"
+  ],
+  "answer": 1,
+  "explain": "**拉得愈兇，傘愈小，δ 愈大**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "那是由大到小。",
+   "",
+   "順序亂了。",
+   "順序亂了。"
+  ]
+ },
+ {
+  "id": "og-c11-39",
+  "source": "有機考古 Ch11",
+  "num": 39,
+  "stem": "NMR 為什麼會有化學位移？",
+  "options": [
+   "測的時候磁場一直變",
+   "分子裡的電子產生小磁場，擋掉一部分",
+   "元素有好幾種同位素",
+   "隔壁的核互相干擾"
+  ],
+  "answer": 1,
+  "explain": "電子就是那把**傘**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "磁場很穩。",
+   "",
+   "不是這個原因。",
+   "那是分裂。"
+  ]
+ },
+ {
+  "id": "og-c11-55",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 55,
+  "stem": "(CH₃)₂CH–O– 裡的 CH，會裂成幾根？",
+  "options": [
+   "7（septet）",
+   "4（quartet）",
+   "2（doublet）",
+   "1（singlet）"
+  ],
+  "answer": 0,
+  "explain": "兩個 CH₃，**6 個一樣的鄰居，6 ＋ 1**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "",
+   "那是只有 3 個鄰居。",
+   "那是旁邊的 CH₃。",
+   "它有鄰居。"
+  ]
+ },
+ {
+  "id": "og-c11-56",
+  "source": "有機考古 Ch11",
+  "num": 56,
+  "stem": "2,2-dibromopropane 的 H 會裂成？",
+  "options": [
+   "septet",
+   "quartet",
+   "doublet",
+   "singlet"
+  ],
+  "answer": 3,
+  "explain": "中間的碳**沒有 H**，兩個 CH₃ 又一樣。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "鄰居沒有 6 個。",
+   "鄰居沒有 H。",
+   "鄰居沒有 H。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c11-57",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 57,
+  "stem": "C₃H₅OCl，¹H NMR 只有一個 quartet 和一個 triplet。最可能是？",
+  "options": [
+   "CH₃–CO–CH₂Cl",
+   "ClCH₂–CHO 加一個 CH₂",
+   "CH₃CH₂–COCl",
+   "epichlorohydrin（環氧氯丙烷）"
+  ],
+  "answer": 2,
+  "explain": "quartet ＋ triplet ＝ **乙基**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "兩個都是 singlet。",
+   "不會只有這兩組。",
+   "",
+   "有好幾組。"
+  ]
+ },
+ {
+  "id": "og-c11-50",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 50,
+  "stem": "¹H NMR 有兩組訊號，面積比 6：1。最可能是？",
+  "options": [
+   "diethyl ether",
+   "diisopropyl ketone",
+   "ethyl acetate",
+   "tert-butyl methyl ether"
+  ],
+  "answer": 1,
+  "explain": "兩個一樣的異丙基，**12：2**。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "3：2。",
+   "",
+   "三組，3：2：3。",
+   "3：1（9：3）。"
+  ]
+ },
+ {
+  "id": "og-c11-47",
+  "source": "有機考古 Ch11",
+  "num": 47,
+  "stem": "2-chloro-3-methylbutane 的 ¹H NMR，積分比是？（照考古的答案）",
+  "options": [
+   "9：1：1",
+   "6：3：2",
+   "6：3：1：1",
+   "3：3：3：3"
+  ],
+  "answer": 2,
+  "explain": "(CH₃)₂ 6、CH₃ 3、CH 1、CHCl 1。**嚴格說**旁邊有手性中心，那兩個 CH₃ 不等效，會是 3：3：3：1：1；考古用的是比較簡單的算法。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "三個 CH₃ 不是都一樣。",
+   "兩個 CH 不同。",
+   "",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-c11-62",
+  "source": "有機考古 Ch11（圖改文字）",
+  "num": 62,
+  "stem": "一對鏡像異構物，¹H NMR 哪裡不同？",
+  "options": [
+   "chemical shift",
+   "splitting",
+   "integration",
+   "都一樣，看不出來"
+  ],
+  "answer": 3,
+  "explain": "照鏡子之後，每個 H 的鄰居都沒變。要用**有手性的東西**才分得出來。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "一樣。",
+   "一樣。",
+   "一樣。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c11-63",
+  "source": "有機考古 Ch11（答案依詳解更正）",
+  "num": 63,
+  "stem": "一對非鏡像異構物，¹H NMR 最可能哪裡不同？",
+  "options": [
+   "chemical shift",
+   "積分",
+   "完全一樣",
+   "訊號會消失"
+  ],
+  "answer": 0,
+  "explain": "它們是**不同的東西**，H 之間的距離不同，δ 就不同。",
+  "tags": [
+   "光譜：IR 和 NMR"
+  ],
+  "why": [
+   "",
+   "H 的數目一樣。",
+   "那是鏡像。",
+   "不會。"
+  ]
+ }
+]

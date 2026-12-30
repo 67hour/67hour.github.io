@@ -1,0 +1,439 @@
+[
+ {
+  "id": "og-c13-1",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 1,
+  "stem": "CH₃–CO–CH₂CH₂CH₂–COOH 的 IUPAC 名稱是？",
+  "options": [
+   "2-oxohexanoic acid",
+   "5-oxohexanoic acid",
+   "4-ketopentanoic acid",
+   "methyl butyroxo ketone"
+  ],
+  "answer": 1,
+  "explain": "COOH 是 1 號，C＝O 在 **5 號**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "從 COOH 那頭數。",
+   "",
+   "是 6 顆碳。",
+   "酸優先。"
+  ]
+ },
+ {
+  "id": "og-c13-26",
+  "source": "有機考古 Ch13",
+  "num": 26,
+  "stem": "哪一個是 propanedioic acid？",
+  "options": [
+   "Oxalic acid",
+   "Malonic acid",
+   "Succinic acid",
+   "Adipic acid"
+  ],
+  "answer": 1,
+  "explain": "Oh **My**：第二個，3 顆碳。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "2 顆碳。",
+   "",
+   "4 顆碳。",
+   "6 顆碳。"
+  ]
+ },
+ {
+  "id": "og-c13-5",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 5,
+  "stem": "哪一個俗名配對正確？",
+  "options": [
+   "CH₃COOH，formic acid",
+   "HOOC–CH₂–COOH，malonic acid",
+   "HOOC–COOH，succinic acid",
+   "HCOOH，acetic acid"
+  ],
+  "answer": 1,
+  "explain": "3 顆碳的雙羧酸。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "那是 acetic。",
+   "",
+   "那是 oxalic。",
+   "那是 formic。"
+  ]
+ },
+ {
+  "id": "og-c13-9",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 9,
+  "stem": "沸點由低到高：2-butanone、2-butanol、propanoic acid、sodium propanoate",
+  "options": [
+   "2-butanol、2-butanone、propanoic acid、sodium propanoate",
+   "sodium propanoate、propanoic acid、2-butanol、2-butanone",
+   "2-butanone、2-butanol、propanoic acid、sodium propanoate",
+   "2-butanone、propanoic acid、2-butanol、sodium propanoate"
+  ],
+  "answer": 2,
+  "explain": "極性 → 一條氫鍵 → 兩條氫鍵 → **離子**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "酮沒有氫鍵。",
+   "那是由高到低。",
+   "",
+   "酸比醇高。"
+  ]
+ },
+ {
+  "id": "og-c13-10",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 10,
+  "stem": "哪一個沸點最高？",
+  "options": [
+   "butanoic acid",
+   "hexanoic acid",
+   "butanedioic acid",
+   "hexanedioic acid"
+  ],
+  "answer": 3,
+  "explain": "**兩個 COOH** 又最大。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "一個 COOH。",
+   "一個 COOH。",
+   "兩個 COOH，但碳比較少。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c13-12",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 12,
+  "stem": "酸性由弱到強：lactic acid、propanoic acid、benzoic acid、chloroacetic acid",
+  "options": [
+   "benzoic、propanoic、lactic、chloroacetic",
+   "propanoic、lactic、benzoic、chloroacetic",
+   "propanoic、benzoic、lactic、chloroacetic",
+   "chloroacetic、lactic、benzoic、propanoic"
+  ],
+  "answer": 2,
+  "explain": "pKa 4.9、4.2、3.9、2.9。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "丙酸最弱。",
+   "乳酸比苯甲酸強。",
+   "",
+   "那是由強到弱。"
+  ]
+ },
+ {
+  "id": "og-c13-13",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 13,
+  "stem": "苯甲酸對位接哪一個，酸性最強？",
+  "options": [
+   "CH₃",
+   "H",
+   "Cl",
+   "NO₂"
+  ],
+  "answer": 3,
+  "explain": "–NO₂ **拉得最兇**，負電最舒服。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "推電子，變弱。",
+   "沒有幫忙。",
+   "拉一點。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c13-15",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 15,
+  "stem": "哪些混合物可以用 NaOH 水溶液分開？I. phenol 和 benzyl alcohol　II. benzoic acid 和 phenylacetic acid　III. benzoic acid 和 benzyl alcohol　IV. benzoic acid 和 phenol",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "II 和 IV",
+   "I 和 III"
+  ],
+  "answer": 3,
+  "explain": "要**一個會變鹽、一個不會**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "II 兩個都是酸。",
+   "IV 兩個都會溶。",
+   "都不行。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c13-14",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 14,
+  "stem": "哪一個反應不會發生？",
+  "options": [
+   "CH₃COOH ＋ NaOH",
+   "CH₃COOH ＋ Na₂CO₃",
+   "CH₃COOH ＋ NaHSO₄",
+   "CH₃COOH ＋ NH₃"
+  ],
+  "answer": 2,
+  "explain": "要倒過來做出 **H₂SO₄**，比乙酸強太多，走不動。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "強鹼，會。",
+   "會冒 CO₂。",
+   "",
+   "會變銨鹽。"
+  ]
+ },
+ {
+  "id": "og-c13-24",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 24,
+  "stem": "aniline、benzoic acid、acetophenone 的混合物，依序用 1 M HCl、1 M NaOH、乙醚。NaOH 那層裡有？",
+  "options": [
+   "aniline",
+   "benzoic acid",
+   "acetophenone",
+   "三個都有"
+  ],
+  "answer": 1,
+  "explain": "羧酸和鹼變**鹽**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "在 HCl 那層。",
+   "",
+   "留在乙醚。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-carx-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "lysine 的 pKa 是 2.18（COOH）、8.95（α-NH₃⁺）、10.53（側鏈 NH₃⁺）。pI 是？",
+  "options": [
+   "5.57",
+   "6.36",
+   "7.22",
+   "9.74"
+  ],
+  "answer": 3,
+  "explain": "從 ＋1 變到 −1，**夾著 0 的是 8.95 和 10.53**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "那是前兩個平均。",
+   "那是第一個和第三個平均。",
+   "那是三個平均。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c13-54",
+  "source": "有機考古 Ch13（填充改選擇） 填充",
+  "num": 4,
+  "stem": "3-oxobutanoic acid 要變成 3-hydroxybutanoic acid，用什麼？",
+  "options": [
+   "LiAlH₄",
+   "NaBH₄",
+   "H₂CrO₄",
+   "SOCl₂"
+  ],
+  "answer": 1,
+  "explain": "**只動酮，不動酸**。在肝臟裡這一步用 NADH。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "連 COOH 一起還原。",
+   "",
+   "那是氧化。",
+   "會變醯氯。"
+  ]
+ },
+ {
+  "id": "og-c13-59",
+  "source": "有機考古 Ch13（填充改選擇） 填充",
+  "num": 9,
+  "stem": "1-cyclohexenecarboxylic acid 要變成 cyclohexanecarboxylic acid，用什麼？",
+  "options": [
+   "H₂／Pt",
+   "NaBH₄",
+   "LiAlH₄",
+   "PCC"
+  ],
+  "answer": 0,
+  "explain": "**只加 C＝C**，COOH 不動。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "",
+   "不動 C＝C。",
+   "會把酸變醇。",
+   "那是氧化。"
+  ]
+ },
+ {
+  "id": "og-c13-19",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 19,
+  "stem": "要做 propyl ethanoate，用？",
+  "options": [
+   "propanoic acid ＋ methanol，H⁺",
+   "propanoic acid ＋ ethanol，H⁺",
+   "acetic acid ＋ 1-propanol，H⁺",
+   "sodium ethanoate ＋ 1-propanol"
+  ],
+  "answer": 2,
+  "explain": "名字**前面是醇，後面是酸**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "會變 methyl propanoate。",
+   "會變 ethyl propanoate。",
+   "",
+   "沒有酸不會反應。"
+  ]
+ },
+ {
+  "id": "og-c13-20",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 20,
+  "stem": "dimethyl phthalate（鄰位兩個 –COOCH₃）用 Fischer 酯化，要從？",
+  "options": [
+   "1,2-dihydroxybenzene ＋ methanol",
+   "salicylic acid ＋ methanol",
+   "phthalic acid ＋ methanol",
+   "benzoic acid ＋ methanol"
+  ],
+  "answer": 2,
+  "explain": "兩個 COOH，**兩倍的甲醇**。它是塑化劑的一種。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "那會是醚。",
+   "只有一個 COOH。",
+   "",
+   "只有一個 COOH。"
+  ]
+ },
+ {
+  "id": "og-carx-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "Fischer 酯化放出來的水，O 是從哪裡來的？",
+  "options": [
+   "醇的 O",
+   "羧酸的 OH",
+   "硫酸",
+   "空氣"
+  ],
+  "answer": 1,
+  "explain": "醇的 O 打進去，**羧酸的 OH 變水離開**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "醇的 O 留在酯裡。",
+   "",
+   "它是催化劑。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-c13-22",
+  "source": "有機考古 Ch13",
+  "num": 22,
+  "stem": "怎麼把 pentanoic acid 變成 pentanoyl chloride？",
+  "options": [
+   "HCl",
+   "NaCl",
+   "SOCl₂",
+   "LiAlH₄ 再 HCl"
+  ],
+  "answer": 2,
+  "explain": "**SOCl₂ 或 PCl₅**。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "OH 換不掉。",
+   "不反應。",
+   "",
+   "那會變 1-chloropentane。"
+  ]
+ },
+ {
+  "id": "og-c13-57",
+  "source": "有機考古 Ch13（是非改選擇） 是非",
+  "num": 7,
+  "stem": "哪一個稍微加熱就會放出 CO₂？",
+  "options": [
+   "butanoic acid",
+   "4-oxopentanoic acid",
+   "3-oxobutanoic acid",
+   "2-hydroxypropanoic acid"
+  ],
+  "answer": 2,
+  "explain": "C＝O 要在 **β 位**，才能圍成六圓環。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "一般的酸不會。",
+   "C＝O 太遠。",
+   "",
+   "沒有 β 位的 C＝O。"
+  ]
+ },
+ {
+  "id": "og-c13-23",
+  "source": "有機考古 Ch13（圖改文字）",
+  "num": 23,
+  "stem": "加熱哪一個會得到 acetophenone（C₆H₅–CO–CH₃）？",
+  "options": [
+   "C₆H₅–CH₂–COOH",
+   "C₆H₅–CO–CH₂–COOH",
+   "C₆H₅–CO–CH₂CH₂–COOH",
+   "C₆H₅–COOH"
+  ],
+  "answer": 1,
+  "explain": "把 COOH 換成 H，就是答案。",
+  "tags": [
+   "羧酸"
+  ],
+  "why": [
+   "會剩 toluene，而且很難。",
+   "",
+   "C＝O 太遠。",
+   "很難。"
+  ]
+ }
+]

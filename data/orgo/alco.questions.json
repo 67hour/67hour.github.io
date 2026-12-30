@@ -1,0 +1,347 @@
+[
+ {
+  "id": "og-c8-1",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 1,
+  "stem": "六圓環上有一個 OH，雙鍵在 3 號和 4 號碳之間（OH 那顆是 1 號）。名稱是？",
+  "options": [
+   "cyclohexanol",
+   "3-cyclohexen-1-ol",
+   "1-cyclohexen-4-ol",
+   "4-cyclohexenol"
+  ],
+  "answer": 1,
+  "explain": "**OH 是 1 號**，再往雙鍵近的方向數。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "沒有寫到雙鍵。",
+   "",
+   "OH 要優先。",
+   "雙鍵號碼要小。"
+  ]
+ },
+ {
+  "id": "og-c8-29",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 29,
+  "stem": "沸點由低到高：二甲醚、水、乙醇、乙硫醇",
+  "options": [
+   "水、二甲醚、乙醇、乙硫醇",
+   "二甲醚、乙硫醇、水、乙醇",
+   "乙硫醇、二甲醚、乙醇、水",
+   "二甲醚、乙硫醇、乙醇、水"
+  ],
+  "answer": 3,
+  "explain": "沒氫鍵的先排，再看大小：−24、35、78、100 °C。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "水最高。",
+   "水比乙醇高。",
+   "乙硫醇比較重，比二甲醚高。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c8-7",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 7,
+  "stem": "2-methyl-1-propanol 要變成 1-chloro-2-methylpropane，最好用？",
+  "options": [
+   "NaCl",
+   "SOCl₂／pyridine",
+   "HCl，室溫",
+   "Cl₂／FeCl₃"
+  ],
+  "answer": 1,
+  "explain": "1° 醇用 **SOCl₂**，不會重排，副產物是氣體。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "OH⁻ 走不開。",
+   "",
+   "1° 醇太慢。",
+   "那是苯環氯化。"
+  ]
+ },
+ {
+  "id": "og-c8-18",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 18,
+  "stem": "4-(2-hydroxyethyl)-1-methylcyclohexanol 有一個 3° OH 和一個 1° OH。在 5 °C 通 HBr，主要會？",
+  "options": [
+   "只有 1° OH 變成 Br",
+   "只有 3° OH 變成 Br",
+   "兩個都變成 Br",
+   "都不變"
+  ],
+  "answer": 1,
+  "explain": "**3° 走 SN1，冷的也行**。升到 125 °C 就兩個都換。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "1° 要濃又要熱。",
+   "",
+   "那要高溫。",
+   "3° 很快。"
+  ]
+ },
+ {
+  "id": "og-c8-57",
+  "source": "有機考古 Ch8（是非改選擇） 是非",
+  "num": 7,
+  "stem": "3-methyl-2-butanol 和熱的濃硫酸，主要產物是？",
+  "options": [
+   "3-methyl-1-butene",
+   "2-methyl-2-butene",
+   "2-methyl-1-butene",
+   "2-methylbutane"
+  ],
+  "answer": 1,
+  "explain": "Zaitsev：雙鍵上**接三個碳**的最穩。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "取代比較少。",
+   "",
+   "要先重排，又是取代少的。",
+   "那是還原。"
+  ]
+ },
+ {
+  "id": "og-c8-14",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 14,
+  "stem": "要把 1° 醇（OH 在末端）變成 OH 在 2 號的醇，最好的方法是？",
+  "options": [
+   "先 H₃PO₄ 加熱，再加稀 H₂SO₄ 和水",
+   "H₂／Pt",
+   "PCC",
+   "過氧酸"
+  ],
+  "answer": 0,
+  "explain": "**脫水變烯，再照 Markovnikov 加水**。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "",
+   "醇不會反應。",
+   "變成醛。",
+   "不和醇反應。"
+  ]
+ },
+ {
+  "id": "og-c8-10",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 10,
+  "stem": "一個分子有一個 1° OH 和一個 2° OH，加過量 K₂Cr₂O₇／H₂SO₄，會變成？",
+  "options": [
+   "醛和酮",
+   "羧酸和醇",
+   "羧酸和酮",
+   "兩個羧酸"
+  ],
+  "answer": 2,
+  "explain": "1° **一路到底**，2° **到酮就停**。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "那是 PCC。",
+   "2° 也會氧化。",
+   "",
+   "2° 只到酮。"
+  ]
+ },
+ {
+  "id": "og-c8-11",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 11,
+  "stem": "同一個分子改用 PCC，會變成？",
+  "options": [
+   "醛和酮",
+   "羧酸和酮",
+   "醛和醇",
+   "都不變"
+  ],
+  "answer": 0,
+  "explain": "PCC 沒有水，**醛不會再往上走**。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "",
+   "那是強氧化劑。",
+   "2° 也會變。",
+   "會反應。"
+  ]
+ },
+ {
+  "id": "og-c8-55",
+  "source": "有機考古 Ch8（是非改選擇） 是非",
+  "num": 5,
+  "stem": "1-propanol ＋ PCC 的主要產物是？",
+  "options": [
+   "propanoic acid",
+   "propanal",
+   "propanone",
+   "propene"
+  ],
+  "answer": 1,
+  "explain": "1° ＋ PCC ＝ **醛**。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "要強氧化劑。",
+   "",
+   "那是 2-propanol。",
+   "那是脫水。"
+  ]
+ },
+ {
+  "id": "og-c8-23",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 23,
+  "stem": "cyclohexene oxide 用酸催化加水，主要產物是？",
+  "options": [
+   "cis-1,2-cyclohexanediol",
+   "trans-1,2-cyclohexanediol",
+   "cyclohexanol",
+   "cyclohexanone"
+  ],
+  "answer": 1,
+  "explain": "水從 O 的**背面**打。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "兩個 OH 不會同一面。",
+   "",
+   "要接兩個 OH。",
+   "沒有氧化。"
+  ]
+ },
+ {
+  "id": "og-c8-25",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 25,
+  "stem": "cis-2-butene ＋ mCPBA，產物是？",
+  "options": [
+   "甲基在同一面的環氧化合物",
+   "甲基在不同面的環氧化合物",
+   "2-butanol",
+   "2,3-butanediol"
+  ],
+  "answer": 0,
+  "explain": "O **一次蓋上去**，本來 cis 就還是 cis。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "",
+   "那要從 trans 開始。",
+   "那是加水。",
+   "那是再打開。"
+  ]
+ },
+ {
+  "id": "og-c8-24",
+  "source": "有機考古 Ch8（圖改文字，補上鹼性條件）",
+  "num": 24,
+  "stem": "2-methyl-2,3-epoxypentane 用 HS⁻（鹼性）打開，主要產物是？",
+  "options": [
+   "2-mercapto-2-methyl-3-pentanol",
+   "3-mercapto-2-methyl-2-pentanol",
+   "2-methyl-2,3-pentanediol",
+   "2-methyl-2-pentanol"
+  ],
+  "answer": 1,
+  "explain": "強親核基打**不擠的 3 號碳**，O 留在 2 號。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "那是打在擠的碳。",
+   "",
+   "那是水。",
+   "沒有接 S。"
+  ]
+ },
+ {
+  "id": "og-c8-32",
+  "source": "有機考古 Ch8",
+  "num": 32,
+  "stem": "CH₃CH₂S–SCH₂CH₃ → 2 CH₃CH₂SH，這是？",
+  "options": [
+   "oxidation（氧化）",
+   "reduction（還原）",
+   "都不是",
+   "兩個都是"
+  ],
+  "answer": 1,
+  "explain": "S 上**加了 H**。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "那是反過來。",
+   "",
+   "有加 H。",
+   "只有一邊。"
+  ]
+ },
+ {
+  "id": "og-c8-35",
+  "source": "有機考古 Ch8（圖改文字）",
+  "num": 35,
+  "stem": "酸性由弱到強：異丙硫醇、異丙胺、H₂S、異丙醇",
+  "options": [
+   "異丙胺、異丙醇、異丙硫醇、H₂S",
+   "H₂S、異丙硫醇、異丙醇、異丙胺",
+   "異丙醇、異丙胺、H₂S、異丙硫醇",
+   "異丙硫醇、異丙醇、異丙胺、H₂S"
+  ],
+  "answer": 0,
+  "explain": "N ＜ O ＜ S；**碳會推電子，讓硫醇比 H₂S 弱**。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "",
+   "那是由強到弱。",
+   "N–H 最弱。",
+   "順序亂了。"
+  ]
+ },
+ {
+  "id": "og-alco-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "nitroglycerin 為什麼能緩解心絞痛？",
+  "options": [
+   "阻斷 β 受體",
+   "放出 NO，cGMP 增加，血管平滑肌放鬆",
+   "抑制 PDE5",
+   "直接讓心肌收縮變強"
+  ],
+  "answer": 1,
+  "explain": "NO 是**氣體信差**，活化 guanylate cyclase。",
+  "tags": [
+   "醇、醚、環氧、硫醇"
+  ],
+  "why": [
+   "那是 β-blocker。",
+   "",
+   "那是 sildenafil。",
+   "不是。"
+  ]
+ }
+]

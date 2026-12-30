@@ -1,0 +1,416 @@
+[
+ {
+  "id": "og-c7-2",
+  "source": "有機考古 Ch7",
+  "num": 2,
+  "stem": "哪些俗名是對的？I. CH₂＝CH–CH₂F，allyl fluoride　II. (CH₃)₂CH–CH₂Br，isobutyl bromide　III. CHCl₃，methylene chloride　IV. CH₃–CHI–CH₂–CH₃，isopropyl iodide",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "I 和 III",
+   "II 和 IV"
+  ],
+  "answer": 0,
+  "explain": "methylene chloride 是 CH₂Cl₂。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "",
+   "III 是 chloroform；IV 是 sec-butyl。",
+   "III 是 chloroform。",
+   "IV 有 4 顆碳。"
+  ]
+ },
+ {
+  "id": "og-c7-9",
+  "source": "有機考古 Ch7",
+  "num": 9,
+  "stem": "哪些是二級（2°）鹵烷？I. isobutyl bromide　II. 2-iodobutane　III. isopropyl fluoride　IV. neopentyl chloride",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "II 和 III",
+   "I 和 IV"
+  ],
+  "answer": 2,
+  "explain": "isobutyl 和 neopentyl 都是「**–CH₂–X**」，雖然旁邊很擠。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "I 是 1°。",
+   "IV 是 1°。",
+   "",
+   "都是 1°。"
+  ]
+ },
+ {
+  "id": "og-c7-18",
+  "source": "有機考古 Ch7",
+  "num": 18,
+  "stem": "哪些在說 SN2？I. 速率決定步驟有鹵烷和親核基　II. 反應性 CH₃ ＞ 1° ＞ 2° ＞ 3°　III. 速率決定步驟只有鹵烷　IV. 有碳陽離子",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "I 和 IV",
+   "II 和 IV"
+  ],
+  "answer": 0,
+  "explain": "**2 是兩個分子**，而且怕擠。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "",
+   "那是 SN1。",
+   "SN2 沒有中間物。",
+   "SN2 沒有中間物。"
+  ]
+ },
+ {
+  "id": "og-c7-27",
+  "source": "有機考古 Ch7（圖改文字）",
+  "num": 27,
+  "stem": "(R)-2-bromobutane 用 NaSH 在丙酮裡走 SN2，產物是？",
+  "options": [
+   "(R)-2-butanethiol",
+   "(S)-2-butanethiol",
+   "左右各半",
+   "2-butene"
+  ],
+  "answer": 1,
+  "explain": "名次順序沒變（S 和 Br 都是第一），所以 **R → S**。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "背後打會反轉。",
+   "",
+   "那是 SN1。",
+   "HS⁻ 是弱鹼，主要不是脫去。"
+  ]
+ },
+ {
+  "id": "og-c7-13",
+  "source": "有機考古 Ch7（圖改文字）",
+  "num": 13,
+  "stem": "和 KI／丙酮反應，哪一個 SN2 最快？",
+  "options": [
+   "(CH₃)₃C–Cl",
+   "CH₃CHCl–CH₂CH₃",
+   "CH₃CH₂CH₂CH₂–Br",
+   "CH₃CH₂CH₂CH₂–Cl"
+  ],
+  "answer": 2,
+  "explain": "**1°** 又是**比較好的離去基**。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "3° 進不去。",
+   "2° 比較擠。",
+   "",
+   "Cl 比 Br 難走。"
+  ]
+ },
+ {
+  "id": "og-c7-17",
+  "source": "有機考古 Ch7",
+  "num": 17,
+  "stem": "哪些在說 SN1？I. 速率決定步驟有鹵烷和親核基　II. 反應性 CH₃ ＞ 1° ＞ 2° ＞ 3°　III. 速率決定步驟只有鹵烷　IV. 有碳陽離子",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "I 和 IV",
+   "只有 III"
+  ],
+  "answer": 1,
+  "explain": "**1 是一個分子**，先自己斷開。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "那是 SN2。",
+   "",
+   "I 是 SN2。",
+   "IV 也對。"
+  ]
+ },
+ {
+  "id": "og-c7-58",
+  "source": "有機考古 Ch7（是非改選擇） 是非",
+  "num": 8,
+  "stem": "(R)-2-bromobutane 在水裡走 SN1，產物是？",
+  "options": [
+   "只有 (R)-2-butanol",
+   "只有 (S)-2-butanol",
+   "R 和 S 的 2-butanol 都有",
+   "1-butanol"
+  ],
+  "answer": 2,
+  "explain": "碳陽離子是**平的**，水從兩面都能接。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "兩邊都能進。",
+   "那是 SN2。",
+   "",
+   "位置不會跑到末端。"
+  ]
+ },
+ {
+  "id": "og-c7-22",
+  "source": "有機考古 Ch7",
+  "num": 22,
+  "stem": "哪些是極性非質子（polar aprotic）溶劑？I. DMSO　II. H₂O　III. acetone　IV. formic acid",
+  "options": [
+   "II 和 III",
+   "III 和 IV",
+   "I 和 III",
+   "II 和 IV"
+  ],
+  "answer": 2,
+  "explain": "有極性，但是**沒有 O–H、N–H** 可以給氫鍵。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "水有 O–H。",
+   "甲酸有 O–H。",
+   "",
+   "都有 O–H。"
+  ]
+ },
+ {
+  "id": "og-c7-24",
+  "source": "有機考古 Ch7",
+  "num": 24,
+  "stem": "哪些是極性質子（polar protic）溶劑？I. ethanol　II. hexane　III. DMSO　IV. water",
+  "options": [
+   "III 和 IV",
+   "II 和 III",
+   "I 和 IV",
+   "I 和 III"
+  ],
+  "answer": 2,
+  "explain": "都有 **O–H**。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "DMSO 沒有 O–H。",
+   "都不是。",
+   "",
+   "DMSO 沒有 O–H。"
+  ]
+ },
+ {
+  "id": "og-c7-19",
+  "source": "有機考古 Ch7（圖改文字）",
+  "num": 19,
+  "stem": "親核基由弱到強：NH₃、H₂O、OH⁻、CH₃O⁻",
+  "options": [
+   "NH₃、H₂O、OH⁻、CH₃O⁻",
+   "CH₃O⁻、OH⁻、NH₃、H₂O",
+   "H₂O、NH₃、OH⁻、CH₃O⁻",
+   "H₂O、OH⁻、NH₃、CH₃O⁻"
+  ],
+  "answer": 2,
+  "explain": "不帶電的先排，**N 比 O 肯給**；帶負電的後面。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "水比 NH₃ 弱。",
+   "那是由強到弱。",
+   "",
+   "帶負電的比較強。"
+  ]
+ },
+ {
+  "id": "og-c7-8",
+  "source": "有機考古 Ch7（圖改文字）",
+  "num": 8,
+  "stem": "哪一組最適合 SN1？",
+  "options": [
+   "CH₃CH₂Cl ＋ HS⁻，丙酮",
+   "CH₃CH₂Br ＋ I⁻，DMSO",
+   "CH₃Br ＋ CN⁻，DMF",
+   "(CH₃)₃CCl ＋ CH₃CH₂OH，甲醇"
+  ],
+  "answer": 3,
+  "explain": "**3°、弱親核基、質子性溶劑**，三個都到齊。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "1°、強親核基、非質子，是 SN2。",
+   "SN2。",
+   "SN2。",
+   ""
+  ]
+ },
+ {
+  "id": "og-halo-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪一個是最好的離去基？",
+  "options": [
+   "OH⁻",
+   "F⁻",
+   "Cl⁻",
+   "I⁻"
+  ],
+  "answer": 3,
+  "explain": "HI 是最強的酸，所以 **I⁻ 是最弱的鹼**，最願意走。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "強鹼，走不開。",
+   "C–F 太牢。",
+   "可以，但不是最好。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c7-31",
+  "source": "有機考古 Ch7",
+  "num": 31,
+  "stem": "2-bromopentane 脫去，主要產物是？",
+  "options": [
+   "1-pentene",
+   "cis-2-pentene",
+   "trans-2-pentene",
+   "cis 和 trans 一樣多"
+  ],
+  "answer": 2,
+  "explain": "Zaitsev 加上 **trans 比較不擠**。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "取代比較少。",
+   "兩邊擠在一起。",
+   "",
+   "trans 比較穩。"
+  ]
+ },
+ {
+  "id": "og-c7-29",
+  "source": "有機考古 Ch7",
+  "num": 29,
+  "stem": "哪些在說 E1？I. 速率決定步驟只有鹵烷　II. 速率決定步驟有鹵烷和鹼　III. 有碳陽離子　IV. 反應性 1° ＞ 2° ＞ 3°",
+  "options": [
+   "I 和 III",
+   "只有 II",
+   "I、III、IV",
+   "II 和 IV"
+  ],
+  "answer": 0,
+  "explain": "E1 和 SN1 **第一步一模一樣**，所以常常一起出現。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "",
+   "那是 E2。",
+   "IV 顛倒。",
+   "都不對。"
+  ]
+ },
+ {
+  "id": "og-c7-57",
+  "source": "有機考古 Ch7（是非改選擇） 是非",
+  "num": 7,
+  "stem": "(R)-2-bromobutane ＋ NaI，在丙酮裡，主要產物是？",
+  "options": [
+   "(R)-2-iodobutane",
+   "(S)-2-iodobutane",
+   "外消旋的 2-iodobutane",
+   "trans-2-butene"
+  ],
+  "answer": 1,
+  "explain": "2°，**強親核基、弱鹼、非質子溶劑**，SN2。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "會反轉。",
+   "",
+   "丙酮利 SN2。",
+   "I⁻ 是很弱的鹼。"
+  ]
+ },
+ {
+  "id": "og-c7-60",
+  "source": "有機考古 Ch7（是非改選擇） 是非",
+  "num": 10,
+  "stem": "bromocyclohexane ＋ potassium tert-butoxide，主要產物是？",
+  "options": [
+   "cyclohexene",
+   "cyclohexyl tert-butyl ether",
+   "cyclohexanol",
+   "bicyclohexyl"
+  ],
+  "answer": 0,
+  "explain": "tert-butoxide 就是**拿來只做脫去**的。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "",
+   "它太胖，進不去。",
+   "沒有 OH⁻。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-c7-33",
+  "source": "有機考古 Ch7（圖改文字）",
+  "num": 33,
+  "stem": "要做 isopropyl methyl ether，哪一組最好？",
+  "options": [
+   "(CH₃)₂CHBr ＋ CH₃O⁻",
+   "CH₃Br ＋ (CH₃)₂CHO⁻",
+   "(CH₃)₂CHBr ＋ CH₃OH",
+   "CH₃OH ＋ (CH₃)₂CHOH"
+  ],
+  "answer": 1,
+  "explain": "CH₃Br **最不擠**，又沒有 β-H 可以脫去。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "2° 遇強鹼，會脫去變丙烯。",
+   "",
+   "很慢，又會脫去。",
+   "沒有好的離去基。"
+  ]
+ },
+ {
+  "id": "og-halo-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "(CH₃)₃C–Br ＋ NaOCH₃（強鹼），主要產物是？",
+  "options": [
+   "(CH₃)₃C–OCH₃",
+   "CH₂＝C(CH₃)₂",
+   "(CH₃)₃C–OH",
+   "CH₃–O–CH₃"
+  ],
+  "answer": 1,
+  "explain": "**3° 加強鹼就是 E2**。",
+  "tags": [
+   "鹵烷：取代和脫去"
+  ],
+  "why": [
+   "3° 不能 SN2。",
+   "",
+   "沒有水。",
+   "不會。"
+  ]
+ }
+]

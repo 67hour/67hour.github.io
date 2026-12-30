@@ -1,0 +1,59 @@
+> 身體用兩顆碳的小積木，蓋出十六顆碳的脂肪酸和二十七顆碳的膽固醇。接的方法就在這一章：C＝O 隔壁的碳丟掉 H，變成會打人的碳。
+依據：114 學年有機共筆 Ch15、有機考古 Ch15。
+## 1. α-H 為什麼會酸
+C–H 平常完全不酸（pKa 50）。但是在 **C＝O 隔壁（α 碳）**，丟掉 H 之後，負電可以**跑到 O 上**。這叫 **enolate（烯醇負離子）**。
+| α-H 在哪 | pKa |
+|---|---|
+| **夾在兩個酮中間**（β-diketone） | **9** |
+| β-ketoester | 11 |
+| 夾在兩個酯中間（malonate） | 13 |
+| （比較）水、醇 | 16 |
+| **醛、酮** | **約 20** |
+| **酯** | **25** |
+**夾在兩個 C＝O 中間的最酸，比醇還酸**。
+**酮比酯酸**：酯的 OR 已經在推電子給 C＝O 了。
+enolate 有兩個畫法，**碳帶負電**（會打人的）和**氧帶負電**（比較穩的）。
+::q og-c15-1,og-c15-2,og-enol-1
+## 2. Aldol：醛酮的碳打另一個醛酮
+::draw aldol|Aldol：α 碳去打別人的 C＝O|得到 β-hydroxy，加熱再丟水
+::flow ① OH⁻ 拔 α-H，**enolate** > ② α 碳打另一個 **C＝O** > ③ O⁻ 收 H⁺ > **β-hydroxy 醛或酮** > 加熱丟水|**α,β-不飽和**
+**aldol ＝ ald**ehyde ＋ alcoh**ol**。OH⁻ 是催化劑。
+**丟水很容易**，因為新的雙鍵和 C＝O 共軛。
+**條件：至少一個要有 α-H**。
+| 沒有 α-H 的 | 只能**被打** |
+|---|---|
+| formaldehyde、benzaldehyde | |
+**交叉 aldol**：兩個都有 α-H，會得到 **4 種**，很亂；一個沒有 α-H 就乾淨。
+**自己打自己**：做成 **5 或 6 圓環**。2,7-octanedione → 五圓環。
+::q og-c15-7,og-c15-9,og-c15-51,og-enol-2
+## 3. Claisen：酯打酯
+::flow ① **RO⁻** 拔 α-H > ② 打另一個酯的 C＝O > ③ **踢走 RO⁻** > **β-ketoester** > ④ 中間的 H 又被拔掉，把反應拉到底 > ⑤ 加酸
+::vs **Aldol**|醛、酮。**加成**，得 β-**OH**，鹼是催化劑 || **Claisen**|**酯**。**取代**，得 β-**C＝O**，鹼會**用掉**
+**鹼要用和酯一樣的 RO⁻**（ethyl ester 用 NaOEt）。用 NaOH 會把酯水解掉。
+**Dieckmann**：同一個分子的兩個酯，關成 5、6 圓環。
+**交叉 Claisen**：挑一個沒有 α-H 的：**formate、oxalate、benzoate、carbonate**。
+::q og-c15-15,og-c15-14,og-c15-20
+## 4. Claisen 之後：脫羧做酮
+::flow β-ketoester > NaOH，再 HCl|**β-keto acid** > 加熱|**酮 ＋ CO₂**
+ethyl 3-phenylpropanoate 走一輪 → 1,5-diphenyl-3-pentanone。左右對稱，中間是 C＝O。
+**malonic ester** 也一樣：最後得到「多兩顆碳的羧酸」。
+::q og-c15-19,og-c15-21
+## 5. Michael：打遠一點的 β 碳
+**α,β-不飽和的 C＝O**，β 碳也缺電子（共振過去的）。**穩定的** enolate 或胺會打 **β 碳**，叫**共軛加成**。
+::flow Nu 打 **β 碳** > 電子推到 O，變 enolate > 收 H⁺，C＝O 還在
+dimethylamine ＋ 3-buten-2-one → 4-(dimethylamino)-2-butanone。
+::ask 普拿疼吃太多為什麼傷肝？ || 肝把一小部分變成 **NAPQI**，它就是一個很缺電子的 α,β-不飽和 C＝O。平時 **glutathione 的 –SH** 用 Michael 加成接住它；用完了，它就去打肝細胞的蛋白質。解藥 **N-acetylcysteine** 就是補 –SH。
+::q og-c15-60,og-enol-3
+## 6. 身體裡的版本
+| 反應 | 哪裡 |
+|---|---|
+| **Claisen** | 2 acetyl-CoA → **acetoacetyl-CoA**；脂肪酸合成每次加 2 碳 |
+| **Aldol** | acetoacetyl-CoA ＋ acetyl-CoA → **HMG-CoA** |
+| Aldol | DHAP ＋ G3P → **fructose 1,6-bisphosphate**（aldolase） |
+| 反過來的 Aldol | 糖解把 F1,6BP **切成兩半** |
+| 脫羧 | acetoacetate → acetone |
+**膽固醇**：
+::flow HMG-CoA > **HMG-CoA reductase**，2 NADPH|**速率決定步驟** > mevalonate > IPP（5 碳） > squalene > 膽固醇
+**statin** 長得像 mevalonate 的中間物，**卡住 HMG-CoA reductase**。
+**為什麼用 acetyl-CoA（硫酯）**：S 不太會把電子推給 C＝O，所以 α-H 比一般酯酸，C＝O 也比較好打，**兩邊都方便**。
+::q og-c15-30,og-c15-31,og-c15-58,og-enol-4

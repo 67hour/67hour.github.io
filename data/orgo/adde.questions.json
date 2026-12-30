@@ -1,0 +1,416 @@
+[
+ {
+  "id": "og-c5-3",
+  "source": "有機考古 Ch5",
+  "num": 3,
+  "stem": "哪一句不是在說過渡態（transition state）？",
+  "options": [
+   "有一定的形狀",
+   "在能量圖的最高點",
+   "結構可以用實驗確認",
+   "沒辦法分離出來"
+  ],
+  "answer": 2,
+  "explain": "它只存在一瞬間，**抓不到**，形狀是推測的。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "是。",
+   "是。",
+   "",
+   "是。"
+  ]
+ },
+ {
+  "id": "og-c5-5",
+  "source": "有機考古 Ch5（改單選）",
+  "num": 5,
+  "stem": "中間物（intermediate）在能量圖的哪裡？",
+  "options": [
+   "整張圖的最高點",
+   "兩個過渡態之間的低點",
+   "起點和終點的差",
+   "最後的終點"
+  ],
+  "answer": 1,
+  "explain": "一個**小山谷**，前面做出來，後面用掉。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那是過渡態。",
+   "",
+   "那是反應熱。",
+   "那是產物。"
+  ]
+ },
+ {
+  "id": "og-c5-9",
+  "source": "有機考古 Ch5（圖改文字）",
+  "num": 9,
+  "stem": "碳陽離子由最不穩到最穩：",
+  "options": [
+   "(CH₃)₃C⁺、(CH₃)₂CH⁺、CH₃CH₂⁺、CH₃⁺",
+   "CH₃⁺、CH₃CH₂⁺、(CH₃)₂CH⁺、(CH₃)₃C⁺",
+   "CH₃CH₂⁺、CH₃⁺、(CH₃)₃C⁺、(CH₃)₂CH⁺",
+   "CH₃⁺、(CH₃)₂CH⁺、CH₃CH₂⁺、(CH₃)₃C⁺"
+  ],
+  "answer": 1,
+  "explain": "旁邊的碳愈多，**推過來的電子愈多**。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那是由穩到不穩。",
+   "",
+   "順序亂了。",
+   "2° 比 1° 穩。"
+  ]
+ },
+ {
+  "id": "og-adde-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "(CH₃)₃C–CH＝CH₂ ＋ HCl，主要產物是？（共筆的例子）",
+  "options": [
+   "1-chloro-3,3-dimethylbutane",
+   "2-chloro-3,3-dimethylbutane",
+   "2-chloro-2,3-dimethylbutane",
+   "3-chloro-2,2-dimethylbutane"
+  ],
+  "answer": 2,
+  "explain": "先做出 2° 碳陽離子，隔壁的 **CH₃ 搬過來變 3°**，Cl 再接上去，占 83%。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那是反 Markovnikov。",
+   "這是沒有重排的，只有約 17%。",
+   "",
+   "這和沒有重排的那個是同一個，名字編錯。"
+  ]
+ },
+ {
+  "id": "og-c5-7",
+  "source": "有機考古 Ch5（圖改文字）",
+  "num": 7,
+  "stem": "1-methylcyclohexene ＋ HCl，Cl 主要接在哪裡？",
+  "options": [
+   "有甲基的那顆碳（1 號）",
+   "雙鍵的另一顆碳（2 號）",
+   "3 號碳",
+   "甲基上"
+  ],
+  "answer": 0,
+  "explain": "H⁺ 加在 2 號，正電留在 1 號，**是 3°**。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "",
+   "那要經過比較不穩的 2°。",
+   "雙鍵不在那裡。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-c5-13",
+  "source": "有機考古 Ch5（圖改文字）",
+  "num": 13,
+  "stem": "1-methylcyclohexene ＋ H₂O／H₂SO₄ 的產物是？",
+  "options": [
+   "2-methylcyclohexanol",
+   "cyclohexylmethanol",
+   "1-methylcyclohexanol",
+   "methylcyclohexane"
+  ],
+  "answer": 2,
+  "explain": "Markovnikov，OH 接在 **3° 碳**。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那是 BH₃ 那條路。",
+   "OH 不會到甲基上。",
+   "",
+   "那是加 H₂。"
+  ]
+ },
+ {
+  "id": "og-c5-14",
+  "source": "有機考古 Ch5",
+  "num": 14,
+  "stem": "2-methyl-2-pentene 用酸催化加水，主要產物是？",
+  "options": [
+   "2-methyl-3-pentanol",
+   "2-methyl-2-pentanol",
+   "4-methyl-2-pentanol",
+   "3-methyl-3-pentanol"
+  ],
+  "answer": 1,
+  "explain": "3 號碳有一個 H，H 加在那裡；**2 號是 3°**，接 OH。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那要經過 2°。",
+   "",
+   "位置不對。",
+   "骨架不對。"
+  ]
+ },
+ {
+  "id": "og-c5-16",
+  "source": "有機考古 Ch5（圖改文字）",
+  "num": 16,
+  "stem": "cyclopentene ＋ Br₂／CCl₄ 的主要產物是？",
+  "options": [
+   "cis-1,2-dibromocyclopentane",
+   "trans-1,2-dibromocyclopentane",
+   "1,1-dibromocyclopentane",
+   "bromocyclopentane"
+  ],
+  "answer": 1,
+  "explain": "第一個 Br 擋住一面，第二個從**背後**來。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "兩個不會同一面。",
+   "",
+   "兩個碳各接一個。",
+   "那是加 HBr。"
+  ]
+ },
+ {
+  "id": "og-c5-11",
+  "source": "有機考古 Ch5",
+  "num": 11,
+  "stem": "propene 先加 BH₃，再加 NaOH／H₂O₂，主要產物是？",
+  "options": [
+   "1-propanol",
+   "2-propanol",
+   "1,2-propanediol",
+   "1,3-propanediol"
+  ],
+  "answer": 0,
+  "explain": "**反 Markovnikov**，OH 在末端。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "",
+   "那是 H₂O／H⁺。",
+   "只接一個 OH。",
+   "只接一個 OH。"
+  ]
+ },
+ {
+  "id": "og-c5-24",
+  "source": "有機考古 Ch5",
+  "num": 24,
+  "stem": "關於硼氫化，哪一句不正確？",
+  "options": [
+   "過渡態是四個原子圍成的環",
+   "部分正電在取代比較多的碳上時，能量比較低",
+   "部分正電在取代比較多的碳上時，能量比較高",
+   "B 和 H 同時從同一面加"
+  ],
+  "answer": 2,
+  "explain": "取代多的碳**比較撐得住正電**，能量低。所以 B 去另一邊。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "正確。",
+   "正確。",
+   "",
+   "正確。"
+  ]
+ },
+ {
+  "id": "og-c5-19",
+  "source": "有機考古 Ch5",
+  "num": 19,
+  "stem": "2-methyl-1-butene 和哪些反應會變成醇？I. HBr　II. BH₃ 再 H₂O₂／NaOH　III. H₂／Pt　IV. Br₂　V. H⁺／H₂O",
+  "options": [
+   "I 和 II",
+   "II 和 III",
+   "I 和 IV",
+   "II 和 V"
+  ],
+  "answer": 3,
+  "explain": "兩個都加水，**OH 的位置不同**。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "I 變鹵烷。",
+   "III 變烷。",
+   "都變鹵烷。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c5-22",
+  "source": "有機考古 Ch5",
+  "num": 22,
+  "stem": "2-methyl-1-hexene 和哪些反應會照 Markovnikov？I. HBr　II. H₂O／H₂SO₄　III. Br₂　IV. BH₃ 再 H₂O₂／NaOH",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "II 和 IV",
+   "II、III、IV"
+  ],
+  "answer": 0,
+  "explain": "有 **H⁺ 先加、做出碳陽離子**的才是。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "",
+   "III 兩邊都是 Br；IV 是反的。",
+   "IV 是反的。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-c5-20",
+  "source": "有機考古 Ch5",
+  "num": 20,
+  "stem": "哪些是 syn 加成？I. Cl₂　II. Br₂　III. H₂／Pt　IV. BH₃ 再 H₂O₂／NaOH",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "II 和 III",
+   "I 和 IV"
+  ],
+  "answer": 1,
+  "explain": "金屬表面和 BH₃ 都是**同時從一面**給。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "這兩個是 anti。",
+   "",
+   "II 是 anti。",
+   "I 是 anti。"
+  ]
+ },
+ {
+  "id": "og-c5-28",
+  "source": "有機考古 Ch5（圖改文字）",
+  "num": 28,
+  "stem": "1,2-dimethylcyclohexene ＋ D₂／Pt，兩個 D 會在？",
+  "options": [
+   "環的同一面",
+   "環的不同面",
+   "同一顆碳上",
+   "甲基上"
+  ],
+  "answer": 0,
+  "explain": "syn。所以兩個甲基也**被推到同一面**，是 cis。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "",
+   "那是 Br₂。",
+   "各接一個。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-adde-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "哪一個烯加氫放的熱最少（本身最穩）？",
+  "options": [
+   "CH₂＝CH–CH₂CH₃",
+   "cis-2-butene",
+   "trans-2-butene",
+   "2,3-dimethyl-2-butene"
+  ],
+  "answer": 3,
+  "explain": "雙鍵上**接了四個碳**，最穩。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "只有一個取代。",
+   "兩個，但擠在同邊。",
+   "兩個。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c5-30",
+  "source": "有機考古 Ch5",
+  "num": 30,
+  "stem": "1-pentyne 用硫酸和 Hg²⁺ 催化加水，主要產物是？",
+  "options": [
+   "1-pentene",
+   "pentan-2-one",
+   "pentanal",
+   "pentane"
+  ],
+  "answer": 1,
+  "explain": "OH 接 2 號碳，變烯醇，再轉成**甲基酮**。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那是加 H₂。",
+   "",
+   "那要反 Markovnikov。",
+   "那是加兩個 H₂。"
+  ]
+ },
+ {
+  "id": "og-c5-31",
+  "source": "有機考古 Ch5（圖改文字）",
+  "num": 31,
+  "stem": "ethynylcyclohexane（環己基–C≡CH）用硫酸和 Hg²⁺ 催化加水，主要產物是？",
+  "options": [
+   "環己基–CH₂–CHO",
+   "環己基–CO–CH₃",
+   "環己基–CH(OH)–CH₂OH",
+   "環己基–COOH"
+  ],
+  "answer": 1,
+  "explain": "又是**甲基酮**。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "那是反 Markovnikov。",
+   "",
+   "只加一個水。",
+   "那是切斷氧化。"
+  ]
+ },
+ {
+  "id": "og-adde-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "要把 2-butyne 變成 cis-2-butene，用什麼？",
+  "options": [
+   "H₂／Pt",
+   "H₂／Lindlar catalyst",
+   "HBr",
+   "Br₂"
+  ],
+  "answer": 1,
+  "explain": "Lindlar 是**被毒過、比較弱**的 Pd，加一次 H₂ 就停，又是 syn。",
+  "tags": [
+   "烯和炔的反應"
+  ],
+  "why": [
+   "停不住，會到丁烷。",
+   "",
+   "會接 Br。",
+   "會接 Br。"
+  ]
+ }
+]

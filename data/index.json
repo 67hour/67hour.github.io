@@ -343,6 +343,117 @@
    ]
   },
   {
+   "id": "orgo",
+   "title": "有機化學",
+   "en": "Organic Chemistry",
+   "term": "1-1",
+   "chapters": [
+    {
+     "id": "grou",
+     "title": "鍵、混成與官能基",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "acba",
+     "title": "有機的酸和鹼",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "alka",
+     "title": "烷和環烷",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "alke",
+     "title": "烯和炔：構造與命名",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "adde",
+     "title": "烯和炔的反應",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "chir",
+     "title": "手性：左手和右手的分子",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "halo",
+     "title": "鹵烷：取代和脫去",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "alco",
+     "title": "醇、醚、環氧、硫醇",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "benz",
+     "title": "苯和它的取代",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "amin",
+     "title": "胺：會收 H⁺ 的氮",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "spec",
+     "title": "光譜：IR 和 NMR",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "carb",
+     "title": "醛和酮",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "carx",
+     "title": "羧酸",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "deri",
+     "title": "羧酸衍生物：酯、醯胺和親戚",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "enol",
+     "title": "烯醇負離子：把碳接起來",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "poly",
+     "title": "高分子：把小分子串成塑膠",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": [
+    {
+     "title": "有機考古",
+     "note": "沒有標年份。要看結構圖的題目改成用文字和化學式就能答",
+     "key": "oc"
+    }
+   ]
+  },
+  {
    "id": "biochem1",
    "title": "生物化學（一）",
    "en": "Biochemistry I",

@@ -1,0 +1,21 @@
+烯炔反應
+  能量圖
+    山頂過渡態
+    山谷中間物
+  碳陽離子
+    3° 最穩
+    會重排
+  加 HX、水
+    Markovnikov
+  加 Br₂
+    溴鎓
+    anti
+  BH₃
+    反 Markovnikov
+    syn
+  加 H₂
+    syn
+  炔
+    Lindlar → cis
+    加水 → 酮
+    接長碳鏈

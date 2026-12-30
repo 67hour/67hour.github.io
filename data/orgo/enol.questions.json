@@ -1,0 +1,416 @@
+[
+ {
+  "id": "og-c15-1",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 1,
+  "stem": "α-H 酸性由強到弱：2,4-pentanedione、ethyl 3-oxobutanoate、acetone、ethyl acetate",
+  "options": [
+   "ethyl acetate、acetone、ethyl 3-oxobutanoate、2,4-pentanedione",
+   "2,4-pentanedione、ethyl 3-oxobutanoate、acetone、ethyl acetate",
+   "acetone、2,4-pentanedione、ethyl acetate、ethyl 3-oxobutanoate",
+   "ethyl 3-oxobutanoate、ethyl acetate、2,4-pentanedione、acetone"
+  ],
+  "answer": 1,
+  "explain": "pKa **9、11、20、25**。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "那是由弱到強。",
+   "",
+   "夾在兩個中間的先。",
+   "兩個酮最強。"
+  ]
+ },
+ {
+  "id": "og-c15-2",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 2,
+  "stem": "酸性由弱到強：ethyl acetate 的 α-H、acetone 的 α-H、ethanol、acetic acid",
+  "options": [
+   "acetic acid、ethanol、acetone、ethyl acetate",
+   "acetone、ethyl acetate、ethanol、acetic acid",
+   "ethanol、acetone、ethyl acetate、acetic acid",
+   "ethyl acetate、acetone、ethanol、acetic acid"
+  ],
+  "answer": 3,
+  "explain": "25、20、16、4.8。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "那是由強到弱。",
+   "酯比酮弱。",
+   "醇比酮酸。",
+   ""
+  ]
+ },
+ {
+  "id": "og-enol-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "2-butanone 有幾個 α-H？",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "8"
+  ],
+  "answer": 2,
+  "explain": "C＝O 兩邊：**CH₃ 3 個 ＋ CH₂ 2 個**。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "只算了 CH₂。",
+   "只算了 CH₃。",
+   "",
+   "那是全部的 H。"
+  ]
+ },
+ {
+  "id": "og-c15-7",
+  "source": "有機考古 Ch15",
+  "num": 7,
+  "stem": "哪些可以自己和自己做 aldol，得到 5 顆碳以上的產物？I. ethanol　II. propanone　III. benzaldehyde　IV. acetophenone",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "I 和 III",
+   "II 和 IV"
+  ],
+  "answer": 3,
+  "explain": "要**有 C＝O，也有 α-H**。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "I 沒有 C＝O。",
+   "III 沒有 α-H。",
+   "都不行。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c15-9",
+  "source": "有機考古 Ch15",
+  "num": 9,
+  "stem": "acetone 和 ethanal 在鹼裡混合，兩兩反應，最多幾種 aldol 產物？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explain": "自己打自己 2 種，**A 打 B、B 打 A** 又 2 種。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "太少。",
+   "只算了交叉的。",
+   "少算。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c15-51",
+  "source": "有機考古 Ch15（填充改選擇） 填充",
+  "num": 1,
+  "stem": "Aldol 的產物加熱丟掉水之後，會有什麼？",
+  "options": [
+   "一個 α,β-不飽和的 C＝O",
+   "一個酯",
+   "兩個 OH",
+   "一個醚"
+  ],
+  "answer": 0,
+  "explain": "C＝C 和 C＝O **接在一起**，共軛。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "",
+   "沒有。",
+   "丟掉了。",
+   "沒有。"
+  ]
+ },
+ {
+  "id": "og-enol-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "2,7-octanedione 在鹼裡自己打自己，主要做成？",
+  "options": [
+   "五圓環",
+   "七圓環",
+   "四圓環",
+   "兩分子接成長鏈"
+  ],
+  "answer": 0,
+  "explain": "**3 號碳**打另一邊的 C＝O，圍起來剛好五顆。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "",
+   "不穩。",
+   "太擠。",
+   "分子內比較快。"
+  ]
+ },
+ {
+  "id": "og-c15-15",
+  "source": "有機考古 Ch15",
+  "num": 15,
+  "stem": "哪一組最適合做交叉 Claisen？",
+  "options": [
+   "ethyl propanoate 和 ethyl ethanoate",
+   "ethyl benzoate 和 ethyl methanoate",
+   "ethyl ethanoate 和 diethyl oxalate",
+   "ethyl nicotinate 和 diethyl phthalate"
+  ],
+  "answer": 2,
+  "explain": "**一個有、一個沒有**。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "兩個都有 α-H，會有 4 種。",
+   "兩個都沒有 α-H。",
+   "",
+   "兩個都沒有 α-H。"
+  ]
+ },
+ {
+  "id": "og-c15-14",
+  "source": "有機考古 Ch15（答案依詳解更正）",
+  "num": 14,
+  "stem": "ethyl propanoate 和 ethyl methanoate（formate）加 sodium ethoxide，會得到幾種 β-carbonyl ester？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explain": "只有 propanoate 能當打人的，**打自己或打 formate**。考古答案表寫 4，詳解已說有誤。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "propanoate 也會打自己。",
+   "",
+   "太多。",
+   "那是兩個都有 α-H 的情況。"
+  ]
+ },
+ {
+  "id": "og-c15-20",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 20,
+  "stem": "ethyl 2-ethyl-3-oxohexanoate 是哪一個酯自己做 Claisen 得到的？",
+  "options": [
+   "ethyl 2-methylpropanoate",
+   "ethyl butanoate",
+   "butyl ethanoate",
+   "2-methylpropyl ethanoate"
+  ],
+  "answer": 1,
+  "explain": "從 α 碳和 β 碳中間**切開**，兩邊都是四顆碳。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "只有一個 α-H，骨架不同。",
+   "",
+   "會得 butyl 3-oxobutanoate。",
+   "骨架不同。"
+  ]
+ },
+ {
+  "id": "og-c15-19",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 19,
+  "stem": "哪一個加熱會脫羧？",
+  "options": [
+   "ethyl 3-oxobutanoate",
+   "2-ethyl-3-oxobutanoic acid",
+   "pentanoic acid",
+   "butanedioic acid"
+  ],
+  "answer": 1,
+  "explain": "要是 **β-keto acid**，不是 ester。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "是酯，沒有 COOH。",
+   "",
+   "沒有 β 位 C＝O。",
+   "兩個 COOH 隔太遠。"
+  ]
+ },
+ {
+  "id": "og-c15-21",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 21,
+  "stem": "ethyl 3-phenylpropanoate 依序：① NaOEt ② NaOH ③ HCl ④ 加熱。產物是？",
+  "options": [
+   "3-phenylpropanoic acid",
+   "1,3-diphenyl-2-propanone",
+   "ethyl 2-benzyl-3-oxo-5-phenylpentanoate",
+   "1,5-diphenyl-3-pentanone"
+  ],
+  "answer": 3,
+  "explain": "Claisen → 水解 → **丟 CO₂**，變對稱的酮。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "有接起來。",
+   "少兩顆碳。",
+   "那是第一步。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c15-60",
+  "source": "有機考古 Ch15（是非改選擇） 是非",
+  "num": 10,
+  "stem": "dimethylamine ＋ 3-buten-2-one（CH₂＝CH–CO–CH₃）的 Michael 產物是？",
+  "options": [
+   "(CH₃)₂N–CH₂CH₂–CO–CH₃",
+   "CH₃–CH(N(CH₃)₂)–CO–CH₃",
+   "CH₂＝CH–C(OH)(CH₃)–N(CH₃)₂",
+   "CH₂＝CH–CO–N(CH₃)₂"
+  ],
+  "answer": 0,
+  "explain": "N 接在 **β 碳**，C＝O 還在。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "",
+   "那是接在 α 碳。",
+   "那是打 C＝O。",
+   "C–C 不會斷。"
+  ]
+ },
+ {
+  "id": "og-enol-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "acetaminophen 過量時，glutathione 怎麼解 NAPQI 的毒？",
+  "options": [
+   "用 –SH 做 Michael 加成接上去",
+   "把它水解",
+   "把它還原成糖",
+   "讓它脫羧"
+  ],
+  "answer": 0,
+  "explain": "所以解藥給 **N-acetylcysteine**，補 –SH 的來源。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "",
+   "它沒有酯。",
+   "不會。",
+   "它沒有 COOH。"
+  ]
+ },
+ {
+  "id": "og-c15-30",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 30,
+  "stem": "DHAP ＋ glyceraldehyde 3-phosphate → fructose 1,6-bisphosphate，是哪一種反應？",
+  "options": [
+   "aldol reaction",
+   "aldol 加上脫水",
+   "Claisen condensation",
+   "Dieckmann condensation"
+  ],
+  "answer": 0,
+  "explain": "酮的 α 碳打醛的 C＝O，**酵素就叫 aldolase**。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "",
+   "OH 還在，沒有丟水。",
+   "沒有酯。",
+   "沒有酯。"
+  ]
+ },
+ {
+  "id": "og-c15-31",
+  "source": "有機考古 Ch15（圖改文字）",
+  "num": 31,
+  "stem": "兩個 acetyl-CoA → acetoacetyl-CoA ＋ CoA–SH，是哪一種反應？",
+  "options": [
+   "Claisen condensation",
+   "Dieckmann condensation",
+   "aldol addition",
+   "Michael addition"
+  ],
+  "answer": 0,
+  "explain": "**CoA–SH 離開**，是取代。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "",
+   "不是同一個分子。",
+   "有東西被踢走。",
+   "沒有 C＝C。"
+  ]
+ },
+ {
+  "id": "og-c15-58",
+  "source": "有機考古 Ch15（是非改選擇） 是非",
+  "num": 8,
+  "stem": "acetoacetyl-CoA ＋ acetyl-CoA → HMG-CoA，C–C 是用哪一種反應接的？",
+  "options": [
+   "Claisen",
+   "Aldol",
+   "Michael",
+   "Dieckmann"
+  ],
+  "answer": 1,
+  "explain": "打到 **3 號的酮**，變成 OH，HMG 的 H 就是 hydroxy。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "被打的是酮，沒有東西離開。",
+   "",
+   "沒有共軛的 C＝C。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-enol-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "statin 抑制哪一個酵素？",
+  "options": [
+   "HMG-CoA synthase",
+   "HMG-CoA reductase",
+   "HMG-CoA lyase",
+   "squalene synthase"
+  ],
+  "answer": 1,
+  "explain": "HMG-CoA → **mevalonate**，膽固醇合成最慢的一步。",
+  "tags": [
+   "烯醇負離子：把碳接起來"
+  ],
+  "why": [
+   "那是做 HMG-CoA 的。",
+   "",
+   "那是做酮體的。",
+   "在後面。"
+  ]
+ }
+]

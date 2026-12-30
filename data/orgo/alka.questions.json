@@ -1,0 +1,370 @@
+[
+ {
+  "id": "og-c3-12",
+  "source": "有機考古 Ch3（圖改文字）",
+  "num": 12,
+  "stem": "CH₃CH₂–CH(CH₃)–CH(CH₃)–CH₂CH₃ 的 IUPAC 名稱是？",
+  "options": [
+   "2-ethyl-3-methylpentane",
+   "3,4-dimethylhexane",
+   "2,3-diethylbutane",
+   "3-methyl-4-ethylpentane"
+  ],
+  "answer": 1,
+  "explain": "最長鏈是 **6 顆**，3、4 號各一個甲基。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "沒有找到最長的鏈。",
+   "",
+   "最長不是 4 顆碳。",
+   "主鏈和順序都錯。"
+  ]
+ },
+ {
+  "id": "og-c3-13",
+  "source": "有機考古 Ch3（圖改文字）",
+  "num": 13,
+  "stem": "環戊烷上有一個乙基，和兩個甲基，乙基在 1 號，甲基在 2 號和 4 號。名稱怎麼寫才對？",
+  "options": [
+   "2,4-dimethyl-1-ethylcyclopentane",
+   "1,3-dimethyl-5-ethylcyclopentane",
+   "1-ethyl-2,4-dimethylcyclopentane",
+   "4-ethyl-1,3-dimethylcyclopentane"
+  ],
+  "answer": 2,
+  "explain": "排字母時**忽略 di**，比 e 和 m。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "ethyl 要寫在 methyl 前面。",
+   "數字總和比較大。",
+   "",
+   "數字總和比較大。"
+  ]
+ },
+ {
+  "id": "og-c3-17",
+  "source": "有機考古 Ch3（選項重訂）",
+  "num": 17,
+  "stem": "(CH₃)₂CH–CH₂CH₂CH₂CH₃ 有幾個二級氫（secondary hydrogen）？",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "9"
+  ],
+  "answer": 2,
+  "explain": "三個 CH₂，各 2 個 H ＝ **6**。原題選項只有 2～5，考古詳解也寫「答案有誤，應為 6」，這裡把選項改成有正確答案。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "只算了一個 CH₂。",
+   "少算一個 CH₂。",
+   "",
+   "那是一級氫。"
+  ]
+ },
+ {
+  "id": "og-alka-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "(CH₃)₃C–CH₂–CH₃ 有幾顆四級碳？",
+  "options": [
+   "0",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explain": "中間那顆接了 **3 個甲基加 1 個 CH₂**。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "有一顆接了四顆碳。",
+   "",
+   "那是同一顆碳上的甲基數。",
+   "那是一級碳數。"
+  ]
+ },
+ {
+  "id": "og-c3-2",
+  "source": "有機考古 Ch3",
+  "num": 2,
+  "stem": "哪些和 4-isopropyloctane 是結構異構物？I. 3-ethyl-2,4,5-trimethyloctane　II. isobutylcyclohexane　III. 4-ethyl-2,2-dimethylheptane　IV. 4-ethyl-2-methyloctane",
+  "options": [
+   "I 和 IV",
+   "II 和 III",
+   "I 和 II",
+   "III 和 IV"
+  ],
+  "answer": 3,
+  "explain": "4-isopropyloctane 是 8 ＋ 3 ＝ **11 顆碳**。III：7 ＋ 2 ＋ 2；IV：8 ＋ 2 ＋ 1。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "I 有 13 顆碳。",
+   "II 有 10 顆碳又有環。",
+   "碳數都不對。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c3-4",
+  "source": "有機考古 Ch3",
+  "num": 4,
+  "stem": "結構異構物之間，哪些不一樣？I. 分子式　II. 分子量　III. 原子的接法　IV. 物理性質",
+  "options": [
+   "I 和 IV",
+   "II 和 III",
+   "I 和 II",
+   "III 和 IV"
+  ],
+  "answer": 3,
+  "explain": "接法不同，**沸點那些就不同**。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "分子式一樣。",
+   "分子量一樣。",
+   "這兩個都一樣。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c3-52",
+  "source": "有機考古 Ch3（是非改選擇）",
+  "num": 2,
+  "stem": "哪一組是結構異構物？",
+  "options": [
+   "propanal 和 propanol",
+   "pentane 和 cyclopentane",
+   "propanal 和 propanone（acetone）",
+   "cis- 和 trans-1,2-dimethylcyclopentane"
+  ],
+  "answer": 2,
+  "explain": "都是 **C₃H₆O**，一個 C＝O 在末端，一個在中間。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "C₃H₆O 和 C₃H₈O，H 數不同。",
+   "C₅H₁₂ 和 C₅H₁₀，H 數不同。",
+   "",
+   "那是立體異構物。"
+  ]
+ },
+ {
+  "id": "og-c3-20",
+  "source": "有機考古 Ch3（圖改文字）",
+  "num": 20,
+  "stem": "戊烷沿著 C2–C3 看，哪一種構形最穩？",
+  "options": [
+   "CH₃ 和 C₂H₅ 夾 0°",
+   "CH₃ 和 C₂H₅ 夾 60°",
+   "CH₃ 和 C₂H₅ 夾 120°",
+   "CH₃ 和 C₂H₅ 夾 180°"
+  ],
+  "answer": 3,
+  "explain": "**anti**：交錯，而且兩個最大的離最遠。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "完全重疊，最不穩。",
+   "gauche，還有點擠。",
+   "鍵重疊。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c3-29",
+  "source": "有機考古 Ch3",
+  "num": 29,
+  "stem": "trans-1,4-dimethylcyclohexane 最穩的構形，兩個甲基在？",
+  "options": [
+   "都是軸向（axial）",
+   "一個赤道、一個軸向",
+   "都是赤道向（equatorial）",
+   "都可以，一樣穩"
+  ],
+  "answer": 2,
+  "explain": "1,4 的 **trans** 可以兩個都往外。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "那是翻過去的，最不穩。",
+   "那是 cis-1,4。",
+   "",
+   "差很多。"
+  ]
+ },
+ {
+  "id": "og-c3-30",
+  "source": "有機考古 Ch3",
+  "num": 30,
+  "stem": "cis-1,3-dimethylcyclohexane 最穩的構形，兩個甲基在？",
+  "options": [
+   "都是軸向",
+   "一個赤道、一個軸向",
+   "都是赤道向",
+   "不能決定"
+  ],
+  "answer": 2,
+  "explain": "1,3 的 **cis** 可以兩個都往外。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "兩個會在同一邊撞在一起，很不穩。",
+   "那是 trans-1,3。",
+   "",
+   "可以。"
+  ]
+ },
+ {
+  "id": "og-c3-28",
+  "source": "有機考古 Ch3（圖改文字）",
+  "num": 28,
+  "stem": "哪一個有 cis／trans 異構物？",
+  "options": [
+   "1,1-dimethylcyclohexane",
+   "methylcyclohexane",
+   "1,3-dimethylcyclobutane",
+   "cyclopentane"
+  ],
+  "answer": 2,
+  "explain": "兩顆**不同**的碳都有取代基。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "兩個在同一顆碳。",
+   "只有一個取代基。",
+   "",
+   "沒有取代基。"
+  ]
+ },
+ {
+  "id": "og-c3-34",
+  "source": "有機考古 Ch3（圖改文字）",
+  "num": 34,
+  "stem": "哪一個沸點最低？",
+  "options": [
+   "正己烷 hexane",
+   "2-methylpentane",
+   "3-methylpentane",
+   "2,2-dimethylbutane"
+  ],
+  "answer": 3,
+  "explain": "都是 6 顆碳，**最圓**的碰到的面積最小，50 °C 就滾；己烷要 69 °C。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "最直，最高。",
+   "只有一個分岔。",
+   "只有一個分岔。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c3-25",
+  "source": "有機考古 Ch3",
+  "num": 25,
+  "stem": "石油分餾，哪一個在最高溫才蒸出來？",
+  "options": [
+   "Gasoline（汽油）",
+   "Gases（石油氣）",
+   "Fuel oil（燃料油）",
+   "Kerosene（煤油）"
+  ],
+  "answer": 2,
+  "explain": "這四個裡它的碳最多，約 **250～400 °C**。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "約 20～200 °C。",
+   "最低。",
+   "",
+   "約 175～275 °C。"
+  ]
+ },
+ {
+  "id": "og-c3-37",
+  "source": "有機考古 Ch3",
+  "num": 37,
+  "stem": "每莫耳燃燒熱最大（最負）的是？",
+  "options": [
+   "Methane",
+   "Ethane",
+   "Propane",
+   "Butane"
+  ],
+  "answer": 3,
+  "explain": "**燃料多，熱就多**。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "碳最少。",
+   "2 顆碳。",
+   "3 顆碳。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c3-36",
+  "source": "有機考古 Ch3",
+  "num": 36,
+  "stem": "把乙烷變成乙烯的過程叫？",
+  "options": [
+   "combustion（燃燒）",
+   "fractional distillation（分餾）",
+   "thermal cracking（熱裂解）",
+   "catalytic reformation（催化重組）"
+  ],
+  "answer": 2,
+  "explain": "加熱到幾百度，**打斷 C–C 和 C–H**。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "會變成 CO₂。",
+   "只是分開，沒有變。",
+   "",
+   "那是把直鏈變成有分岔或芳香環。"
+  ]
+ },
+ {
+  "id": "og-c3-38",
+  "source": "有機考古 Ch3（圖改文字）",
+  "num": 38,
+  "stem": "平衡：C₆H₁₄ ＋ x O₂ → y CO₂ ＋ z H₂O",
+  "options": [
+   "x ＝ 9.5，y ＝ 6，z ＝ 7",
+   "x ＝ 18，y ＝ 12，z ＝ 14",
+   "x ＝ 6，y ＝ 6，z ＝ 4",
+   "x ＝ 7，y ＝ 6，z ＝ 7"
+  ],
+  "answer": 0,
+  "explain": "C：6；H：14 ÷ 2 ＝ 7；O：12 ＋ 7 ＝ 19，÷ 2 ＝ **9.5**。",
+  "tags": [
+   "烷和環烷"
+  ],
+  "why": [
+   "",
+   "那是寫 2 個己烷，而且 O₂ 要 19。",
+   "H 和 O 都不平。",
+   "O 不平。"
+  ]
+ }
+]

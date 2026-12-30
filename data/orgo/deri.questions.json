@@ -1,0 +1,347 @@
+[
+ {
+  "id": "og-c14-4",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 4,
+  "stem": "HCON(CH₃)₂ 是哪一類？",
+  "options": [
+   "amine",
+   "amide",
+   "ester",
+   "lactam"
+  ],
+  "answer": 1,
+  "explain": "N,N-dimethylformamide，就是 **DMF**，常用的溶劑。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "N 旁邊是 C＝O。",
+   "",
+   "沒有 OR。",
+   "沒有成環。"
+  ]
+ },
+ {
+  "id": "og-c14-5",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 5,
+  "stem": "親核醯基取代，反應性由高到低：methyl ethanoate、ethanoyl chloride、ethanamide、ethanoic anhydride",
+  "options": [
+   "ethanoyl chloride、ethanoic anhydride、methyl ethanoate、ethanamide",
+   "ethanamide、ethanoic anhydride、methyl ethanoate、ethanoyl chloride",
+   "ethanoic anhydride、methyl ethanoate、ethanoyl chloride、ethanamide",
+   "methyl ethanoate、ethanoyl chloride、ethanamide、ethanoic anhydride"
+  ],
+  "answer": 0,
+  "explain": "Cl⁻ ＞ RCOO⁻ ＞ RO⁻ ＞ NH₂⁻，**愈弱的鹼愈好走**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "",
+   "醯胺最懶。",
+   "醯氯最快。",
+   "醯氯最快。"
+  ]
+ },
+ {
+  "id": "og-c14-9",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 9,
+  "stem": "哪些在室溫就會往右走？I. CH₃COCl ＋ H₂O → CH₃COOH ＋ HCl　II. CH₃CONH₂ ＋ HCl → CH₃COCl ＋ NH₃　III. (CH₃CO)₂O ＋ CH₃NH₂ → 醯胺　IV. HCOOC₂H₅ → CH₃COOH",
+  "options": [
+   "I 和 II",
+   "I 和 III",
+   "II 和 III",
+   "II 和 IV"
+  ],
+  "answer": 1,
+  "explain": "**從樓上往樓下**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "II 是往上爬。",
+   "",
+   "II 是往上爬。",
+   "都不行。"
+  ]
+ },
+ {
+  "id": "og-c14-57",
+  "source": "有機考古 Ch14（是非改選擇） 是非",
+  "num": 7,
+  "stem": "propenamide（醯胺）＋ ethanol，會得到？",
+  "options": [
+   "ethyl propenoate",
+   "不反應",
+   "propenoic acid",
+   "propylamine"
+  ],
+  "answer": 1,
+  "explain": "**醇打不動醯胺**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "往上爬，不會。",
+   "",
+   "沒有水。",
+   "那是還原。"
+  ]
+ },
+ {
+  "id": "og-c14-15",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 15,
+  "stem": "室溫下和 NH₃ 混合，哪些不會得到 nicotinamide？I. nicotinoyl chloride　II. nicotinic acid　III. nicotinic 的酸酐　IV. methyl nicotinate",
+  "options": [
+   "I 和 II",
+   "II 和 IV",
+   "II 和 III",
+   "III 和 IV"
+  ],
+  "answer": 1,
+  "explain": "II 只變成**銨鹽**；IV 是酯，要**加熱**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "I 會。",
+   "",
+   "III 會。",
+   "III 會。"
+  ]
+ },
+ {
+  "id": "og-c14-18",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 18,
+  "stem": "哪一個不能做出 cyclohexyl benzoate（酯）？",
+  "options": [
+   "benzoyl chloride ＋ cyclohexanol",
+   "benzoic anhydride ＋ cyclohexanol",
+   "benzamide ＋ cyclohexanol",
+   "benzoic acid ＋ cyclohexanol，H⁺"
+  ],
+  "answer": 2,
+  "explain": "醯胺**在樓下**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "可以。",
+   "可以。",
+   "",
+   "可以，Fischer。"
+  ]
+ },
+ {
+  "id": "og-c14-16",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 16,
+  "stem": "4-aminophenol ＋ 1 份 acetic anhydride，主要產物是？",
+  "options": [
+   "4-aminophenyl acetate",
+   "N-(4-hydroxyphenyl)acetamide",
+   "兩邊都乙醯化",
+   "4-nitrophenol"
+  ],
+  "answer": 1,
+  "explain": "**N 比 O 好的親核基**。這就是**普拿疼（acetaminophen）**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "OH 比 NH₂ 不會打。",
+   "",
+   "只有 1 份。",
+   "不會氧化。"
+  ]
+ },
+ {
+  "id": "og-c14-13",
+  "source": "有機考古 Ch14",
+  "num": 13,
+  "stem": "哪些水解後會得到 benzoic acid？I. benzyl ethanoate　II. benzamide　III. phenyl ethanoate　IV. methyl benzoate",
+  "options": [
+   "I 和 II",
+   "III 和 IV",
+   "I 和 III",
+   "II 和 IV"
+  ],
+  "answer": 3,
+  "explain": "看**苯環直接接的是不是 C＝O**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "I 得 benzyl alcohol 和乙酸。",
+   "III 得 phenol 和乙酸。",
+   "都是乙酸的酯。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c14-55",
+  "source": "有機考古 Ch14（是非改選擇） 是非",
+  "num": 5,
+  "stem": "5-pentanolactam（六圓的內醯胺）加酸和熱，產物是？",
+  "options": [
+   "5-aminopentanoic acid（質子化的）",
+   "pentanoic acid ＋ NH₃",
+   "5-hydroxypentanoic acid",
+   "piperidine"
+  ],
+  "answer": 0,
+  "explain": "環打開，**一頭 COOH、一頭 NH₃⁺**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "",
+   "C–N 斷的是 C＝O 那邊，N 還連著。",
+   "那是 lactone。",
+   "那是 LiAlH₄。"
+  ]
+ },
+ {
+  "id": "og-deri-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "為什麼用 NaOH 水解酯（皂化）不會倒回去？",
+  "options": [
+   "NaOH 是催化劑",
+   "產物變成羧酸根，沒有親核基要打它",
+   "醇會蒸發",
+   "酯的活性最低"
+  ],
+  "answer": 1,
+  "explain": "最後那步是**酸鹼反應**，往右走很遠。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "它會用掉。",
+   "",
+   "不是主要原因。",
+   "醯胺更低。"
+  ]
+ },
+ {
+  "id": "og-c14-22",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 22,
+  "stem": "ethyl benzoate ＋ 2 份 CH₃MgBr，加酸後得到？",
+  "options": [
+   "acetophenone",
+   "2-phenyl-2-propanol",
+   "1-phenylethanol",
+   "benzyl alcohol"
+  ],
+  "answer": 1,
+  "explain": "接 OH 的碳有**一個苯基、兩個甲基**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "停不住。",
+   "",
+   "那是醛加一份。",
+   "那是還原。"
+  ]
+ },
+ {
+  "id": "og-c14-24",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 24,
+  "stem": "ethyl butanoate 要變成 1-butanol，用什麼？",
+  "options": [
+   "NaBH₄",
+   "LiAlH₄，再加水",
+   "C₂H₅MgBr",
+   "NH₃"
+  ],
+  "answer": 1,
+  "explain": "酯**兩邊都變醇**，另一個是乙醇。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "打不動酯。",
+   "",
+   "會變 3° 醇。",
+   "會變醯胺。"
+  ]
+ },
+ {
+  "id": "og-c14-25",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 25,
+  "stem": "ethyl 3-oxobutanoate 只要還原酮、留住酯，用什麼？",
+  "options": [
+   "NaBH₄",
+   "LiAlH₄",
+   "H₂O／H⁺",
+   "CH₃MgBr"
+  ],
+  "answer": 0,
+  "explain": "**溫和的只動醛酮**。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "",
+   "兩個都還原。",
+   "那是水解。",
+   "那是加碳。"
+  ]
+ },
+ {
+  "id": "og-c14-19",
+  "source": "有機考古 Ch14（圖改文字）",
+  "num": 19,
+  "stem": "ethyl benzoate 依序：① H₂SO₄／水加熱 ② SOCl₂ ③ ethylamine。最後是？",
+  "options": [
+   "benzylamine",
+   "N-ethylbenzamide",
+   "benzoyl chloride",
+   "ethyl benzoate"
+  ],
+  "answer": 1,
+  "explain": "酯 → 酸 → **醯氯** → 醯胺。先爬上去再走下來。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "沒有還原。",
+   "",
+   "那是第二步。",
+   "第三步是胺，不是醇。"
+  ]
+ },
+ {
+  "id": "og-deri-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "penicillin 怎麼殺菌？",
+  "options": [
+   "β-lactam 環被轉肽酶打開，黏住酵素，細胞壁做不好",
+   "溶解細胞膜",
+   "擋住 DNA 複製",
+   "把乙醯基給 COX"
+  ],
+  "answer": 0,
+  "explain": "四圓環**張力大又很好打**，是假的受質。",
+  "tags": [
+   "羧酸衍生物：酯、醯胺和親戚"
+  ],
+  "why": [
+   "",
+   "那是 polymyxin。",
+   "那是 quinolone。",
+   "那是 aspirin。"
+  ]
+ }
+]

@@ -183,5 +183,20 @@
   "k": "chem/coor/gc-coo-12",
   "w": "考古附的答案直接用看到的顏色排。換成吸收的互補色，順序是 Br⁻ ＜ NH₃ ＜ CO ＜ CN⁻。",
   "q": "這題要用互補色來排嗎？"
+ },
+ {
+  "k": "orgo/spec/og-c11-47",
+  "w": "考古答案是 6：3：1：1，但是 3 號碳旁邊有手性中心，兩個 CH₃ 是非鏡像關係（diastereotopic），實際上會分開，是 3：3：3：1：1。",
+  "q": "2-chloro-3-methylbutane 異丙基的兩個 CH₃，考試要當成等效嗎？"
+ },
+ {
+  "k": "orgo/spec/og-c11-63",
+  "w": "考古的答案表寫 (D) none of the above，詳解後半又寫答案是 (A) chemical shift。非鏡像異構物的化學位移一般不同，這裡用 (A)。",
+  "q": "非鏡像異構物的 NMR，考試答案是「位移不同」還是「都一樣」？"
+ },
+ {
+  "k": "orgo/enol/og-c15-14",
+  "w": "考古答案表是 (D) 4 種；詳解註明有誤，應為 (B) 2 種，因為 ethyl methanoate 沒有 α-H，不能當親核基。",
+  "q": "ethyl propanoate 和 ethyl formate 的交叉 Claisen，答案是 2 種還是 4 種？"
  }
 ]

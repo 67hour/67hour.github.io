@@ -1120,3 +1120,73 @@ M／s|每秒濃度變多少。
 Lewis 酸鹼|收電子對的是酸，給電子對的是鹼。
 錯離子（complex ion）|金屬加上抓住它的配位基，整個帶電。
 光學活性|會把偏振光轉一個角度。
+# orgo/grou
+< chem/bond
+R|「剩下的碳鏈」，不重要的時候用它代替。
+羰基（carbonyl）|C＝O，碳用兩根鍵接氧。
+δ⁺、δ⁻|一點點正、一點點負。
+# orgo/acba
+< orgo/grou
+< chem/acid
+pKa|−log Ka，愈小愈酸。差 1 差 10 倍。
+誘導效應|電負度大的原子，隔著鍵把電子拉過去。
+# orgo/alka
+< orgo/grou
+取代基（substituent）|代替 H 接在主鏈上的東西。
+飽和|全部是單鍵，不能再加 H。
+# orgo/alke
+< orgo/alka
+原子序|質子數。愈大的原子名次愈高。
+CIP|三個化學家的姓，訂了排名次的規則。
+# orgo/adde
+< orgo/alke
+< orgo/acba
+加成（addition）|π 鍵打開，兩邊各接一樣東西，沒有東西掉下來。
+syn、anti|兩樣東西從同一面加，或從相反的兩面加。
+親電子基（electrophile）|缺電子、想要電子的。
+# orgo/chir
+< orgo/alke
+偏光|只往一個方向振動的光。
+CIP|排名次的規則，見「烯和炔」第 4 節。
+# orgo/halo
+< orgo/adde
+< orgo/chir
+親核基（nucleophile）|電子多、會去打缺電子碳的。
+離去基（leaving group）|帶著一對電子離開的那一塊。
+# orgo/alco
+< orgo/halo
+氧化（有機的說法）|碳接的 O 變多，或 H 變少。
+PCC|溫和的氧化劑，吡啶加上鉻。
+# orgo/benz
+< orgo/adde
+EAS|Electrophilic Aromatic Substitution，親電子的東西換掉苯環上的 H。
+拉電子基、推電子基|把環上的電子拉走，或把電子送進環裡。
+# orgo/amin
+< orgo/benz
+< orgo/acba
+孤對（lone pair）|沒有拿去做鍵的一對電子。
+重氮（diazo）|兩個 N 連在一起，N≡N。
+# orgo/spec
+< orgo/grou
+ppm|百萬分之一。NMR 差很小，用這個單位。
+# orgo/carb
+< orgo/alco
+α 碳|C＝O 隔壁的那顆碳，上面的 H 叫 α-H。
+H⁻（hydride）|帶兩顆電子的氫，很強的親核基。
+# orgo/carx
+< orgo/carb
+< orgo/acba
+TCAI|tetrahedral carbonyl addition intermediate，C＝O 被打之後暫時變成的四面體。
+等電點（pI）|整個分子淨電荷是 0 的 pH。
+# orgo/deri
+< orgo/carx
+醯基（acyl）|R–C＝O 這一整塊。
+皂化（saponification）|用鹼切酯，做肥皂的反應。
+# orgo/enol
+< orgo/deri
+< orgo/carb
+enolate|α 碳丟掉 H 之後的負離子。
+共軛|單雙鍵交錯，電子可以跑來跑去，比較穩。
+# orgo/poly
+< orgo/deri
+自由基（radical）|有一顆單獨電子的東西，很兇，會搶別人的。

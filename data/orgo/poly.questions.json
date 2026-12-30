@@ -1,0 +1,370 @@
+[
+ {
+  "id": "og-c16-2",
+  "source": "有機考古 Ch16",
+  "num": 2,
+  "stem": "哪些名詞和定義對得起來？I. Plastic：很多小單位接成的長鏈　II. Polymer：熱的時候能塑形，冷了維持形狀　III. Thermoplastic：熱的時候能塑形，冷了維持形狀　IV. Thermosetting plastic：剛做好時能塑形，冷了就永遠硬掉",
+  "options": [
+   "III 和 IV",
+   "II 和 III",
+   "I 和 II",
+   "I 和 IV"
+  ],
+  "answer": 0,
+  "explain": "I、II **互換**就對了。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "",
+   "II 是 plastic 的定義。",
+   "兩個放反了。",
+   "I 是 polymer 的定義。"
+  ]
+ },
+ {
+  "id": "og-c16-3",
+  "source": "有機考古 Ch16",
+  "num": 3,
+  "stem": "結晶度高的聚合物有哪些特性？I. 規則緊密　II. Tm 高　III. 分子間力弱　IV. 有彈性",
+  "options": [
+   "I 和 III",
+   "I 和 II",
+   "III 和 IV",
+   "II 和 IV"
+  ],
+  "answer": 1,
+  "explain": "排得整齊，**拉得緊，難融**。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "分子間力是強的。",
+   "",
+   "那是結晶度低。",
+   "彈性是結晶度低。"
+  ]
+ },
+ {
+  "id": "og-c16-5",
+  "source": "有機考古 Ch16（改單選）",
+  "num": 5,
+  "stem": "從「硬又脆」變成「軟有彈性」的溫度叫？",
+  "options": [
+   "Tm",
+   "Tg",
+   "沸點",
+   "分解溫度"
+  ],
+  "answer": 1,
+  "explain": "**g 是 glass**，像玻璃。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "那是結晶區融化。",
+   "",
+   "聚合物不會沸騰。",
+   "那是壞掉。"
+  ]
+ },
+ {
+  "id": "og-c16-6",
+  "source": "有機考古 Ch16",
+  "num": 6,
+  "stem": "0 °C 時，哪些會是脆的？（Tg 是題目給的）I. Tg ＝ 83 °C　II. Tg ＝ 200 °C　III. Tg ＝ −80 °C　IV. Tg ＝ −100 °C",
+  "options": [
+   "III 和 IV",
+   "II 和 III",
+   "I 和 II",
+   "II 和 IV"
+  ],
+  "answer": 2,
+  "explain": "0 °C **低於它的 Tg** 就脆。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "它們早就軟了。",
+   "III 是軟的。",
+   "",
+   "IV 是軟的。"
+  ]
+ },
+ {
+  "id": "og-c16-8",
+  "source": "有機考古 Ch16",
+  "num": 8,
+  "stem": "哪一種 PET 最強？",
+  "options": [
+   "結晶度 0%",
+   "結晶度 20%",
+   "結晶度 35%",
+   "結晶度 55%"
+  ],
+  "answer": 3,
+  "explain": "**愈整齊愈強**。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "這個最有彈性。",
+   "還好。",
+   "還好。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c16-18",
+  "source": "有機考古 Ch16",
+  "num": 18,
+  "stem": "哪些是逐步聚合（step-growth）？I. nylon　II. HDPE　III. Teflon　IV. PET",
+  "options": [
+   "I 和 II",
+   "II 和 III",
+   "I 和 IV",
+   "III 和 IV"
+  ],
+  "answer": 2,
+  "explain": "**醯胺和酯**，都是兩種官能基反應、掉小分子。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "II 是鏈鎖。",
+   "都是鏈鎖。",
+   "",
+   "III 是鏈鎖。"
+  ]
+ },
+ {
+  "id": "og-c16-22",
+  "source": "有機考古 Ch16",
+  "num": 22,
+  "stem": "鏈鎖聚合（chain-growth）會放出什麼小分子？",
+  "options": [
+   "H₂O",
+   "NH₃",
+   "methanol",
+   "都不會"
+  ],
+  "answer": 3,
+  "explain": "只是**打開雙鍵接上去**，原子一顆都沒少。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "那是逐步。",
+   "不會。",
+   "那是逐步。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c16-15",
+  "source": "有機考古 Ch16",
+  "num": 15,
+  "stem": "逐步聚合有哪些特徵？I. 一開始有很多短的 oligomer　II. 到最後分子量才很大　III. 兩種單體不是 1：1，就長不大　IV. 任何時候都有很長的鏈在長",
+  "options": [
+   "I 和 II",
+   "II 和 III",
+   "I、II、III",
+   "II 和 IV"
+  ],
+  "answer": 2,
+  "explain": "先兩兩牽手，**最後才大家連成一串**。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "III 也對。",
+   "I 也對。",
+   "",
+   "IV 是鏈鎖。"
+  ]
+ },
+ {
+  "id": "og-c16-25",
+  "source": "有機考古 Ch16",
+  "num": 25,
+  "stem": "哪一個不是鏈鎖聚合的步驟？",
+  "options": [
+   "initiation",
+   "propagation",
+   "proliferation",
+   "termination"
+  ],
+  "answer": 2,
+  "explain": "那是細胞**增生**的詞。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "起始，是。",
+   "增長，是。",
+   "",
+   "終止，是。"
+  ]
+ },
+ {
+  "id": "og-c16-17",
+  "source": "有機考古 Ch16",
+  "num": 17,
+  "stem": "逐步聚合做聚醯胺，機轉是哪一類？",
+  "options": [
+   "nucleophilic acyl addition",
+   "nucleophilic acyl substitution",
+   "electrophilic addition",
+   "radical substitution"
+  ],
+  "answer": 1,
+  "explain": "胺打 C＝O，**踢走水**，就是上一章。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "離去基會走，不是加成。",
+   "",
+   "那是烯。",
+   "沒有自由基。"
+  ]
+ },
+ {
+  "id": "og-c16-30",
+  "source": "有機考古 Ch16",
+  "num": 30,
+  "stem": "哪些材料和用途配對正確？I. Kevlar，容器　II. PMMA，壓克力玻璃　III. PTFE，不沾鍋　IV. PET，防彈衣",
+  "options": [
+   "I 和 III",
+   "II 和 III",
+   "II 和 IV",
+   "III 和 IV"
+  ],
+  "answer": 1,
+  "explain": "I 和 IV **放反了**。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "I 是防彈衣。",
+   "",
+   "IV 是寶特瓶。",
+   "IV 是寶特瓶。"
+  ]
+ },
+ {
+  "id": "og-c16-26",
+  "source": "有機考古 Ch16（改單選）",
+  "num": 26,
+  "stem": "關於 Ziegler–Natta 做出來的聚乙烯，哪一句正確？",
+  "options": [
+   "是低密度（LDPE）",
+   "要靠自由基",
+   "比其他方法做的強",
+   "會有很多分岔"
+  ],
+  "answer": 2,
+  "explain": "直鏈**排得緊**，HDPE。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "是高密度。",
+   "那是舊方法。",
+   "",
+   "直鏈。"
+  ]
+ },
+ {
+  "id": "og-poly-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "可吸收縫線（PLA、PGA）在體內怎麼消失？",
+  "options": [
+   "酯鍵慢慢水解",
+   "被白血球吃掉整條",
+   "溶在血裡，沒有斷",
+   "變成聚乙烯"
+  ],
+  "answer": 0,
+  "explain": "變成**乳酸和甘醇酸**，身體本來就會用。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "",
+   "不是主要的方法。",
+   "要先斷。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-c16-10",
+  "source": "有機考古 Ch16",
+  "num": 10,
+  "stem": "為什麼 nylon 不能當鉛酸電池的絕緣？",
+  "options": [
+   "PbO₂ 會把它氧化",
+   "硫酸會水解醯胺鍵",
+   "硫酸只會把它溶掉",
+   "Pb 會把它還原"
+  ],
+  "answer": 1,
+  "explain": "**醯胺 ＋ 強酸 ＋ 水**，慢慢變回羧酸和胺。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "不是主要原因。",
+   "",
+   "鍵會斷。",
+   "不會。"
+  ]
+ },
+ {
+  "id": "og-c16-35",
+  "source": "有機考古 Ch16",
+  "num": 35,
+  "stem": "keratin（角蛋白）和哪一類聚合物最像？",
+  "options": [
+   "polyesters，例如 PET",
+   "polyamides，例如 nylon",
+   "polyalkenes，例如聚丙烯",
+   "polyurethanes"
+  ],
+  "answer": 1,
+  "explain": "**胜肽鍵就是醯胺鍵**。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "沒有酯。",
+   "",
+   "有 C＝O 和 N。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-c16-31",
+  "source": "有機考古 Ch16",
+  "num": 31,
+  "stem": "回收時怎麼分辨 PET 和 polystyrene？",
+  "options": [
+   "看 IR 光譜和密度",
+   "只看顏色",
+   "看結晶度就好",
+   "聞味道"
+  ],
+  "answer": 0,
+  "explain": "PET 有 **1720 附近的 C＝O**，密度也大（1.38 比 1.05），會沉。",
+  "tags": [
+   "高分子：把小分子串成塑膠"
+  ],
+  "why": [
+   "",
+   "染料都一樣。",
+   "同一種塑膠也會不同。",
+   "不可靠。"
+  ]
+ }
+]

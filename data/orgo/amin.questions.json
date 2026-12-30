@@ -1,0 +1,370 @@
+[
+ {
+  "id": "og-c10-2",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 2,
+  "stem": "procaine 有兩個胺：I. –CH₂–N(C₂H₅)₂　II. 苯環上的 –NH₂。分類是？",
+  "options": [
+   "I：1° 脂肪；II：1° 芳香",
+   "I：3° 脂肪；II：1° 芳香",
+   "I：3° 脂肪；II：3° 芳香",
+   "I：3° 芳香；II：3° 脂肪"
+  ],
+  "answer": 1,
+  "explain": "有兩個 N，**各看各的**。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "I 接三顆碳。",
+   "",
+   "II 只接一顆碳。",
+   "放反了。"
+  ]
+ },
+ {
+  "id": "og-c10-3",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 3,
+  "stem": "dopamine 是 (HO)₂C₆H₃–CH₂CH₂–NH₂。它的胺是？",
+  "options": [
+   "primary aromatic（1° 芳香）",
+   "primary aliphatic（1° 脂肪）",
+   "secondary aromatic（2° 芳香）",
+   "tertiary aliphatic（3° 脂肪）"
+  ],
+  "answer": 1,
+  "explain": "看 **N 旁邊那顆碳**，是 CH₂。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "N 沒有直接接苯環。",
+   "",
+   "N 只接一顆碳。",
+   "N 只接一顆碳。"
+  ]
+ },
+ {
+  "id": "og-c10-1",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 1,
+  "stem": "acetylcholine 的 N 接了四顆碳，帶正電。它是？",
+  "options": [
+   "1°",
+   "2°",
+   "3°",
+   "4°"
+  ],
+  "answer": 3,
+  "explain": "四級銨**永遠帶正電**，過不了血腦障壁。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "只接一顆碳。",
+   "接兩顆。",
+   "接三顆。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c10-10",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 10,
+  "stem": "苯環上對位有一個 –NH₂ 和一個 –COOH。名稱是？",
+  "options": [
+   "4-carboxyaniline",
+   "1-amino-4-carboxybenzene",
+   "benzylamine carboxylic acid",
+   "4-aminobenzoic acid"
+  ],
+  "answer": 3,
+  "explain": "**酸最大**，胺當配角。這就是 PABA。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "COOH 優先。",
+   "有俗名要用俗名。",
+   "沒有 CH₂。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c10-13",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 13,
+  "stem": "沸點由低到高：methylamine、ethylamine、propylamine、cyclohexylamine",
+  "options": [
+   "cyclohexylamine、propylamine、ethylamine、methylamine",
+   "methylamine、ethylamine、propylamine、cyclohexylamine",
+   "propylamine、ethylamine、methylamine、cyclohexylamine",
+   "ethylamine、methylamine、cyclohexylamine、propylamine"
+  ],
+  "answer": 1,
+  "explain": "都是 1° 胺，看**碳數**。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "那是由高到低。",
+   "",
+   "碳愈多愈高。",
+   "碳愈多愈高。"
+  ]
+ },
+ {
+  "id": "og-c10-20",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 20,
+  "stem": "哪一個是最強的鹼？",
+  "options": [
+   "p-nitroaniline",
+   "p-chloroaniline",
+   "aniline",
+   "p-methoxyaniline"
+  ],
+  "answer": 3,
+  "explain": "–OCH₃ **推電子**進環，N 的孤對比較有空。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "硝基拉電子。",
+   "Cl 拉電子。",
+   "沒有人推。",
+   ""
+  ]
+ },
+ {
+  "id": "og-amin-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪一個 N 幾乎不是鹼？",
+  "options": [
+   "piperidine 的 N",
+   "pyridine 的 N",
+   "acetamide（CH₃CONH₂）的 N",
+   "ethylamine 的 N"
+  ],
+  "answer": 2,
+  "explain": "孤對被 **C＝O** 拉去共振。胜肽鍵的 N 也是這樣。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "很鹼，pKa 11。",
+   "還可以，pKa 5。",
+   "",
+   "很鹼。"
+  ]
+ },
+ {
+  "id": "og-c10-21",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 21,
+  "stem": "鹼性由弱到強：aniline、p-toluidine（對甲基苯胺）、benzylamine",
+  "options": [
+   "benzylamine、p-toluidine、aniline",
+   "p-toluidine、aniline、benzylamine",
+   "aniline、p-toluidine、benzylamine",
+   "aniline、benzylamine、p-toluidine"
+  ],
+  "answer": 2,
+  "explain": "pKa：4.6、5.1、9.3。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "那是由強到弱。",
+   "甲基會推電子。",
+   "",
+   "benzylamine 是脂肪胺，最強。"
+  ]
+ },
+ {
+  "id": "og-c10-22",
+  "source": "有機考古 Ch10",
+  "num": 22,
+  "stem": "pH 5.0 時，morpholine 和 morpholinium（帶正電）的比是 1：1622。morpholine 的 pKb 是？",
+  "options": [
+   "3.21",
+   "5.79",
+   "8.21",
+   "9.25"
+  ],
+  "answer": 1,
+  "explain": "pKa ＝ 5.0 ＋ 3.21 ＝ 8.21，**pKb ＝ 14 − 8.21**。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "那是 log 1622。",
+   "",
+   "那是 pKa。",
+   "那是 NH₄⁺。"
+  ]
+ },
+ {
+  "id": "og-c10-23",
+  "source": "有機考古 Ch10",
+  "num": 23,
+  "stem": "guanidine 的 pKb 是 0.4。血 pH 7.4 時，guanidine 對共軛酸的比是？",
+  "options": [
+   "10⁻⁶·²：1",
+   "10⁶·²：1",
+   "1：1",
+   "2.5：1"
+  ],
+  "answer": 0,
+  "explain": "pKa ＝ 13.6，7.4 − 13.6 ＝ **−6.2**。精胺酸在身體裡永遠帶正電。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "",
+   "顛倒了。",
+   "那要 pH ＝ pKa。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "og-amin-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "amphetamine 的 pKb 是 3.2。血 pH 7.4 時，不帶電：帶電約是？（共筆例題）",
+  "options": [
+   "1：2500",
+   "1：1000",
+   "2500：1",
+   "1000：1"
+  ],
+  "answer": 0,
+  "explain": "pKa 10.8，差 **3.4**，10³·⁴ 約 2500。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "",
+   "差 3 才是 1000。",
+   "顛倒了。",
+   "顛倒了。"
+  ]
+ },
+ {
+  "id": "og-c10-26",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 26,
+  "stem": "aniline、phenol、cumene（異丙苯）的混合物，先用 1 M HCl、再用 1 M NaOH、最後用乙醚萃取。HCl 那層裡有？",
+  "options": [
+   "aniline",
+   "phenol",
+   "cumene",
+   "都沒有"
+  ],
+  "answer": 0,
+  "explain": "只有**胺**會和酸變成鹽。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "",
+   "在 NaOH 那層。",
+   "留在乙醚。",
+   "有。"
+  ]
+ },
+ {
+  "id": "og-c10-30",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 30,
+  "stem": "TNT（2,4,6-trinitrotoluene）加很多 H₂／Ni，產物是？",
+  "options": [
+   "2,4,6-triaminotoluene",
+   "1-methylcyclohexane",
+   "2,4,6-trihydroxytoluene",
+   "toluene"
+  ],
+  "answer": 0,
+  "explain": "三個 –NO₂ **都變 –NH₂**。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "",
+   "苯環很難還原。",
+   "不會變 OH。",
+   "C–N 不會斷。"
+  ]
+ },
+ {
+  "id": "og-c10-33",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 33,
+  "stem": "p-toluidine（對甲基苯胺）先 NaNO₂／HCl，再 H₃PO₂，產物是？",
+  "options": [
+   "p-cresol（對甲酚）",
+   "aniline",
+   "toluene",
+   "p-chlorotoluene"
+  ],
+  "answer": 2,
+  "explain": "H₃PO₂ 把 N₂⁺ **換成 H**。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "那是加水。",
+   "拿掉的是 NH₂，不是 CH₃。",
+   "",
+   "那要 CuCl。"
+  ]
+ },
+ {
+  "id": "og-c10-59",
+  "source": "有機考古 Ch10（填充、是非改選擇） 填充",
+  "num": 9,
+  "stem": "m-aminobenzoic acid 先 NaNO₂／HCl，再加水加熱，產物是？",
+  "options": [
+   "benzoic acid",
+   "m-hydroxybenzoic acid",
+   "m-chlorobenzoic acid",
+   "m-nitrobenzoic acid"
+  ],
+  "answer": 1,
+  "explain": "**重氮鹽加水加熱就是酚**。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "那要 H₃PO₂。",
+   "",
+   "那要 CuCl。",
+   "不會變回硝基。"
+  ]
+ },
+ {
+  "id": "og-c10-31",
+  "source": "有機考古 Ch10（圖改文字）",
+  "num": 31,
+  "stem": "adenosine 和亞硝酸鈉在酸裡反應，放出 N₂。鹼基上發生什麼事？",
+  "options": [
+   "糖被切掉",
+   "–NH₂ 換成 –OH（變成 inosine）",
+   "多了一個 –NO₂",
+   "環打開"
+  ],
+  "answer": 1,
+  "explain": "重氮化之後被**水**頂替。這就是亞硝酸造成**突變**的方法。",
+  "tags": [
+   "胺：會收 H⁺ 的氮"
+  ],
+  "why": [
+   "N₂ 不是從那裡來。",
+   "",
+   "不是硝化。",
+   "不會。"
+  ]
+ }
+]

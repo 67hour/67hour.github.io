@@ -1,0 +1,21 @@
+> **依據：** 114 學年有機共筆 Ch15、有機考古 Ch15。
+
+## 一頁重點
+
+【必背】α-H 的 pKa：兩個酮中間 ==9==、醛酮 ==20==、酯 ==25==。
+
+【必背】Aldol：醛酮，==加成==，得 ==β-hydroxy==，加熱丟水變 ==α,β-不飽和==。
+
+【必背】Claisen：酯，==取代==，得 ==β-ketoester==，鹼用 ==RO⁻==，不能用 NaOH。
+
+【必背】Dieckmann：==分子內==的 Claisen，做 ==5、6== 圓環。
+
+【必背】Michael：打 ==β== 碳。
+
+【必背】2 acetyl-CoA → acetoacetyl-CoA 是 ==Claisen==；→ HMG-CoA 是 ==Aldol==。
+
+【必背】statin 抑制 ==HMG-CoA reductase==，是膽固醇的==速率決定步驟==。
+
+【必懂】β-keto acid 加熱變==酮 ＋ CO₂==。
+
+【易錯陷阱】兩個都有 α-H 的交叉 aldol 會得 ==4== 種，不好用。

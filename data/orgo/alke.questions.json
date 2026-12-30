@@ -1,0 +1,347 @@
+[
+ {
+  "id": "og-c4-2",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 2,
+  "stem": "C＝C 雙鍵是由哪些軌域形成的？",
+  "options": [
+   "sp³–sp³",
+   "sp³–sp³ 和 2p–2p",
+   "sp²–sp² 和 2p–2p",
+   "sp–sp 和 sp–sp"
+  ],
+  "answer": 2,
+  "explain": "一根 σ（頭對頭）、一根 π（肩並肩）。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "那是單鍵。",
+   "雙鍵的碳是 sp²。",
+   "",
+   "那不是雙鍵。"
+  ]
+ },
+ {
+  "id": "og-c4-1",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 1,
+  "stem": "CH₃–CH＝CH–CH₃ 裡，雙鍵碳和 CH₃ 碳的鍵角各約是？",
+  "options": [
+   "109°、109°",
+   "120°、180°",
+   "120°、109°",
+   "109°、120°"
+  ],
+  "answer": 2,
+  "explain": "sp² 120°，sp³ 109°。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "雙鍵碳是 sp²。",
+   "CH₃ 不是直線。",
+   "",
+   "放反了。"
+  ]
+ },
+ {
+  "id": "og-c4-3",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 3,
+  "stem": "CH₂＝CH–C(CH₃)₃ 的 IUPAC 名稱是？",
+  "options": [
+   "3,3-dimethyl-4-pentene",
+   "3-methyl-3-ethyl-1-butene",
+   "2,2-dimethyl-3-butene",
+   "3,3-dimethyl-1-butene"
+  ],
+  "answer": 3,
+  "explain": "從雙鍵那頭數，雙鍵是 **1**。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "碳數和編號都錯。",
+   "沒有乙基。",
+   "雙鍵號碼要最小。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c4-4",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 4,
+  "stem": "環己烯，雙鍵碳是 1、2 號，甲基在 3 號和 5 號。名稱是？",
+  "options": [
+   "1,3-dimethylcyclohexene",
+   "2,4-dimethylcyclohexene",
+   "3,5-dimethylcyclohexene",
+   "4,6-dimethylcyclohexene"
+  ],
+  "answer": 2,
+  "explain": "雙鍵一定是 1、2，**再讓取代基最小**。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "那是甲基接在雙鍵碳上。",
+   "從另一種方向編錯了。",
+   "",
+   "另一個方向數，比較大。"
+  ]
+ },
+ {
+  "id": "og-c4-6",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 6,
+  "stem": "CH₃–C≡C–CH₃ 的 IUPAC 名稱是？",
+  "options": [
+   "dimethyl acetylene",
+   "3-butyne",
+   "2-butene",
+   "2-butyne"
+  ],
+  "answer": 3,
+  "explain": "4 顆碳，三鍵從 **2** 號開始。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "那是俗名。",
+   "號碼要最小。",
+   "那是雙鍵。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c4-11",
+  "source": "有機考古 Ch4",
+  "num": 11,
+  "stem": "哪一個有順反異構？",
+  "options": [
+   "1-hexene",
+   "2-hexene",
+   "2-methyl-2-pentene",
+   "2,3-dimethyl-2-butene"
+  ],
+  "answer": 1,
+  "explain": "兩顆雙鍵碳都是「**一個 H、一個碳鏈**」。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "末端碳是兩個 H。",
+   "",
+   "一邊是兩個甲基。",
+   "兩邊都是兩個甲基。"
+  ]
+ },
+ {
+  "id": "og-c4-14",
+  "source": "有機考古 Ch4",
+  "num": 14,
+  "stem": "哪些有順反異構？I. 2,5-dimethyl-3-hexene　II. 2,4-dimethyl-2-pentene　III. 2,4-dimethyl-1-pentene　IV. 4,5-dimethyl-2-hexene",
+  "options": [
+   "I 和 II",
+   "II 和 III",
+   "I 和 IV",
+   "II 和 IV"
+  ],
+  "answer": 2,
+  "explain": "看雙鍵的兩顆碳：I 是 3、4 號，IV 是 2、3 號，**都各有一個 H**。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "II 的 2 號碳有兩個甲基。",
+   "都沒有。",
+   "",
+   "II 沒有。"
+  ]
+ },
+ {
+  "id": "og-c4-7",
+  "source": "有機考古 Ch4",
+  "num": 7,
+  "stem": "哪一個環烯有順反異構？",
+  "options": [
+   "cyclobutene",
+   "cyclopentene",
+   "cyclohexene",
+   "cyclooctene"
+  ],
+  "answer": 3,
+  "explain": "環要夠大，**trans 才繞得過去**，8 圓是門檻。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "環太小。",
+   "環太小。",
+   "環太小。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c4-21",
+  "source": "有機考古 Ch4",
+  "num": 21,
+  "stem": "2,4,6-octatriene 有幾種順反異構物？",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "8"
+  ],
+  "answer": 2,
+  "explain": "2³ ＝ 8，但**頭尾一樣**：順順反 ＝ 反順順、順反反 ＝ 反反順，扣 2。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "太少。",
+   "少算了。",
+   "",
+   "沒有扣掉對稱的。"
+  ]
+ },
+ {
+  "id": "og-c4-8",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 8,
+  "stem": "依名次由低到高：–CH₂CH₃、–CH₂NH₂、–CH₂Br、–CH₂OH",
+  "options": [
+   "–CH₂CH₃、–CH₂NH₂、–CH₂OH、–CH₂Br",
+   "–CH₂Br、–CH₂OH、–CH₂NH₂、–CH₂CH₃",
+   "–CH₂CH₃、–CH₂OH、–CH₂NH₂、–CH₂Br",
+   "–CH₂NH₂、–CH₂CH₃、–CH₂OH、–CH₂Br"
+  ],
+  "answer": 0,
+  "explain": "第一顆都是 C，看下一圈：**C ＜ N ＜ O ＜ Br**。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "",
+   "那是由高到低。",
+   "O 比 N 大。",
+   "C 比 N 小。"
+  ]
+ },
+ {
+  "id": "og-c4-9",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 9,
+  "stem": "依名次由低到高：–CH＝CH₂、–C≡CH、–C≡N、–COOCH₃",
+  "options": [
+   "–COOCH₃、–C≡N、–C≡CH、–CH＝CH₂",
+   "–CH＝CH₂、–C≡CH、–C≡N、–COOCH₃",
+   "–C≡N、–COOCH₃、–CH＝CH₂、–C≡CH",
+   "–C≡CH、–CH＝CH₂、–C≡N、–COOCH₃"
+  ],
+  "answer": 1,
+  "explain": "下一圈：(C,C,H) ＜ (C,C,C) ＜ (N,N,N) ＜ **(O,O,O)**。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "那是由高到低。",
+   "",
+   "N 比 C 大。",
+   "三鍵算 3 個 C，比較大。"
+  ]
+ },
+ {
+  "id": "og-c4-5",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 5,
+  "stem": "3-methyl-2-pentene，2 號碳上的 CH₃ 和 3 號碳上的 CH₂CH₃ 在雙鍵的不同邊。它是？",
+  "options": [
+   "Z-3-methyl-2-pentene",
+   "E-3-methyl-2-pentene",
+   "沒有 E／Z",
+   "E-2-ethyl-2-butene"
+  ],
+  "answer": 1,
+  "explain": "2 號碳：CH₃ ＞ H；3 號碳：**CH₂CH₃ ＞ CH₃**。兩個第一名在不同邊。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "名次高的在不同邊，是 E。",
+   "",
+   "兩顆碳上都是兩個不同的東西。",
+   "主鏈要 5 顆碳。"
+  ]
+ },
+ {
+  "id": "og-c4-10",
+  "source": "有機考古 Ch4（圖改文字）",
+  "num": 10,
+  "stem": "七顆碳的鏈，2 號和 5 號有雙鍵，甲基在 3 號，兩個雙鍵名次高的都在不同邊。名稱是？",
+  "options": [
+   "(2E,5E)-5-methyl-2,5-heptadiene",
+   "(2E,5E)-3-methyl-2,5-heptadiene",
+   "(2Z,5E)-3-methyl-2,5-heptadiene",
+   "(2E,5Z)-3-methyl-2,5-heptadiene"
+  ],
+  "answer": 1,
+  "explain": "兩頭雙鍵號碼一樣，就讓**甲基**的號碼小。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "甲基號碼要最小。",
+   "",
+   "都在不同邊是 E。",
+   "都在不同邊是 E。"
+  ]
+ },
+ {
+  "id": "og-c4-32",
+  "source": "有機考古 Ch4（改單選）",
+  "num": 32,
+  "stem": "都是 C₆H₁₂，哪一個沸點最低？",
+  "options": [
+   "2-hexene",
+   "3-hexene",
+   "4-methyl-2-pentene",
+   "3,3-dimethyl-1-butene"
+  ],
+  "answer": 3,
+  "explain": "**最圓**，41 °C；直的約 67 °C。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "直的。",
+   "直的。",
+   "一個分岔。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c4-34",
+  "source": "有機考古 Ch4",
+  "num": 34,
+  "stem": "維生素 A 有 20 顆碳，是由幾個 isoprene 單位組成？",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer": 2,
+  "explain": "20 ÷ 5 ＝ **4**。",
+  "tags": [
+   "烯和炔：構造與命名"
+  ],
+  "why": [
+   "10 顆碳。",
+   "15 顆碳。",
+   "",
+   "40 顆碳，那是 β-胡蘿蔔素。"
+  ]
+ }
+]

@@ -1,0 +1,347 @@
+[
+ {
+  "id": "og-c12-1",
+  "source": "有機考古 Ch12",
+  "num": 1,
+  "stem": "C₆H₁₂O 的酮，有幾種有手性？",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "只有 **3-methyl-2-pentanone**，3 號碳接四個不同。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "",
+   "只有一種接法。",
+   "太多。",
+   "那是酮的總數。"
+  ]
+ },
+ {
+  "id": "og-c12-53",
+  "source": "有機考古 Ch12（是非改選擇） 是非",
+  "num": 3,
+  "stem": "差不多大的分子，沸點由低到高？",
+  "options": [
+   "醇、羧酸、醚、醛",
+   "醚、醛、醇、羧酸",
+   "醛、醚、羧酸、醇",
+   "羧酸、醇、醛、醚"
+  ],
+  "answer": 1,
+  "explain": "沒極性 → 有極性 → 一條氫鍵 → **兩條氫鍵**。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "醚最低。",
+   "",
+   "醚比醛低。",
+   "那是由高到低。"
+  ]
+ },
+ {
+  "id": "og-c12-11",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 11,
+  "stem": "cyclopentanol 先用 SOCl₂，再用 Mg／乙醚，再加 ethanal，最後加酸。產物是？",
+  "options": [
+   "1-cyclopentylethanol",
+   "2-cyclopentylethanol",
+   "cyclopentyl methyl ketone",
+   "cyclopentylmethanol"
+  ],
+  "answer": 0,
+  "explain": "環戊基 Grignard 打**乙醛**，得 2° 醇。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "",
+   "那是用環氧乙烷。",
+   "醇沒有氧化。",
+   "那是甲醛。"
+  ]
+ },
+ {
+  "id": "og-c12-12",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 12,
+  "stem": "CH₃CH₂MgBr ＋ propiophenone（ethyl phenyl ketone），加酸後得到？",
+  "options": [
+   "3-phenyl-3-pentanol",
+   "1-phenyl-1-propanol",
+   "2-phenyl-2-butanol",
+   "3-phenyl-2-pentanol"
+  ],
+  "answer": 0,
+  "explain": "中間那顆碳接了 **OH、苯基、兩個乙基**。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "",
+   "那是從醛來的。",
+   "那是甲基 Grignard。",
+   "OH 位置不對。"
+  ]
+ },
+ {
+  "id": "og-c12-13",
+  "source": "有機考古 Ch12",
+  "num": 13,
+  "stem": "哪一組做不出 3-methyl-3-hexanol？",
+  "options": [
+   "2-butanone ＋ propyl magnesium bromide",
+   "3-hexanone ＋ methyl magnesium bromide",
+   "2-pentanone ＋ ethyl magnesium bromide",
+   "3-pentanone ＋ ethyl magnesium bromide"
+  ],
+  "answer": 3,
+  "explain": "接 OH 的碳要有**甲基、乙基、丙基**各一。最後一組是三個乙基。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "可以。",
+   "可以。",
+   "可以。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c12-16",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 16,
+  "stem": "哪一個是縮醛（acetal）？",
+  "options": [
+   "CH₃CH(OH)OCH₃",
+   "CH₃CH(OCH₃)₂",
+   "CH₃OCH₂CH₂OCH₃",
+   "CH₃COOCH₃"
+  ],
+  "answer": 1,
+  "explain": "**同一顆碳上兩個 OR**。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "那是半縮醛。",
+   "",
+   "兩個 OR 在不同的碳。",
+   "那是酯。"
+  ]
+ },
+ {
+  "id": "og-c12-17",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 17,
+  "stem": "1,3-dioxane（六圓環，兩個 O 夾一個 CH₂）用酸和水打開，變成？",
+  "options": [
+   "兩分子 ethanal",
+   "1,3-propanediol ＋ formaldehyde",
+   "1,3-propanediol ＋ formic acid",
+   "ethylene glycol ＋ acetone"
+  ],
+  "answer": 1,
+  "explain": "夾在兩個 O 中間的 **CH₂ 就是原來的甲醛**。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "碳數不對。",
+   "",
+   "沒有氧化。",
+   "那是另一個環。"
+  ]
+ },
+ {
+  "id": "og-c12-20",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 20,
+  "stem": "1-hexene 先加稀硫酸，再加 K₂Cr₂O₇／H₂SO₄，再加 methanol／HCl。最後是？",
+  "options": [
+   "2-hexanol",
+   "2,2-dimethoxyhexane",
+   "1,1-dimethoxyhexane",
+   "methyl hexanoate"
+  ],
+  "answer": 1,
+  "explain": "2-hexanol → 2-hexanone → **縮酮**（酮的版本，也叫 acetal）。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "那是第一步。",
+   "",
+   "那要從醛來。",
+   "沒有變酸。"
+  ]
+ },
+ {
+  "id": "og-c12-38",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 38,
+  "stem": "citral（有兩個 C＝C 和一個 CHO）先加 ethylene glycol／H⁺，再 H₂／Pt，再加酸和水。最後會？",
+  "options": [
+   "CHO 還在，兩個 C＝C 變單鍵",
+   "CHO 變醇，C＝C 還在",
+   "全部都還原",
+   "全部都沒變"
+  ],
+  "answer": 0,
+  "explain": "先把 CHO **穿上縮醛的衣服**，加完氫再脫掉。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "",
+   "那是 NaBH₄。",
+   "CHO 有被保護。",
+   "C＝C 會加氫。"
+  ]
+ },
+ {
+  "id": "og-c12-55",
+  "source": "有機考古 Ch12（是非改選擇） 是非",
+  "num": 5,
+  "stem": "要讓醛完全變成縮醛，可以怎麼做？",
+  "options": [
+   "加很多水",
+   "加很多醇，並把水拿走",
+   "改成鹼性",
+   "降低醇的量"
+  ],
+  "answer": 1,
+  "explain": "可逆反應，**加反應物、拿走產物**。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "會倒回去。",
+   "",
+   "要酸催化第二步。",
+   "會倒回去。"
+  ]
+ },
+ {
+  "id": "og-c12-28",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 28,
+  "stem": "2-pentanone 的 enol，哪一個比較穩？",
+  "options": [
+   "CH₂＝C(OH)–CH₂CH₂CH₃",
+   "CH₃–C(OH)＝CH–CH₂CH₃",
+   "CH₃–CH(OH)–CH＝CH–CH₃",
+   "CH₃–CO–CH＝CH–CH₃"
+  ],
+  "answer": 1,
+  "explain": "雙鍵**取代多**的那邊，Zaitsev 的道理。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "取代少。",
+   "",
+   "那不是它的 enol。",
+   "那不是 enol。"
+  ]
+ },
+ {
+  "id": "og-c12-30",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 30,
+  "stem": "(S)-2-methylpentanal 放在稀的鹼裡，會變成？",
+  "options": [
+   "只有 S",
+   "只有 R",
+   "R 和 S 各半",
+   "2-methylpentanoic acid"
+  ],
+  "answer": 2,
+  "explain": "α 碳變成**平的** enolate，H 從兩邊都能回來。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "會動到 α 碳。",
+   "兩邊機會一樣。",
+   "",
+   "沒有氧化劑。"
+  ]
+ },
+ {
+  "id": "og-c12-34",
+  "source": "有機考古 Ch12（圖改文字）",
+  "num": 34,
+  "stem": "分子裡有 C＝O（酮）和 C＝C，用 NaBH₄／醇處理，會？",
+  "options": [
+   "只有 C＝O 變成 CH–OH",
+   "只有 C＝C 變成單鍵",
+   "兩個都還原",
+   "都不變"
+  ],
+  "answer": 0,
+  "explain": "H⁻ 只打**缺電子的碳**，C＝C 電子很多，不理它。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "",
+   "那是低溫的 H₂。",
+   "那是 H₂／Pt 用力加。",
+   "酮會。"
+  ]
+ },
+ {
+  "id": "og-c12-60",
+  "source": "有機考古 Ch12（是非改選擇） 是非",
+  "num": 10,
+  "stem": "benzaldehyde ＋ Tollens’ reagent，產物是？",
+  "options": [
+   "benzyl alcohol",
+   "benzoic acid",
+   "phenol",
+   "不反應"
+  ],
+  "answer": 1,
+  "explain": "醛被氧化，**Ag⁺ 變成銀鏡**。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "那是還原。",
+   "",
+   "不會。",
+   "醛會。"
+  ]
+ },
+ {
+  "id": "og-carb-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "很多東亞人喝酒會臉紅，是哪一個酵素活性低，堆了什麼？",
+  "options": [
+   "ADH，乙醇",
+   "ALDH2，乙醛",
+   "ALDH2，乙酸",
+   "catalase，H₂O₂"
+  ],
+  "answer": 1,
+  "explain": "第二步卡住，**乙醛**讓血管擴張。",
+  "tags": [
+   "醛和酮"
+  ],
+  "why": [
+   "乙醇還是會代謝。",
+   "",
+   "乙酸是它的產物。",
+   "不是主要的路。"
+  ]
+ }
+]

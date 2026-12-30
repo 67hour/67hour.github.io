@@ -1,0 +1,255 @@
+[
+ {
+  "id": "og-c2-22",
+  "source": "有機考古 Ch2（圖改文字）",
+  "num": 22,
+  "stem": "(CH₃CH₂)₂O ＋ BF₃ → (CH₃CH₂)₂O⁺–BF₃⁻。乙醚的角色是？",
+  "options": [
+   "Lewis acid",
+   "Lewis base",
+   "Brønsted acid",
+   "Brønsted base"
+  ],
+  "answer": 1,
+  "explain": "O 的**孤對給了 B**。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "收電子對的是 BF₃。",
+   "",
+   "沒有給 H⁺。",
+   "沒有收 H⁺。"
+  ]
+ },
+ {
+  "id": "og-c2-26",
+  "source": "有機考古 Ch2",
+  "num": 26,
+  "stem": "哪一個是 Arrhenius 酸？",
+  "options": [
+   "HCl",
+   "NaOH",
+   "NH₃",
+   "Ca(OH)₂"
+  ],
+  "answer": 0,
+  "explain": "在水裡產生 **H₃O⁺**。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "",
+   "產生 OH⁻，是鹼。",
+   "讓水產生 OH⁻，是鹼。",
+   "產生 OH⁻，是鹼。"
+  ]
+ },
+ {
+  "id": "og-c2-6",
+  "source": "有機考古 Ch2",
+  "num": 6,
+  "stem": "哪一個的 pKa 最大（最弱的酸）？",
+  "options": [
+   "CH₃COOH",
+   "H₂O",
+   "NH₄⁺",
+   "HCl"
+  ],
+  "answer": 1,
+  "explain": "水 **15.7**。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "4.8。",
+   "",
+   "9.2。",
+   "−7，最強。"
+  ]
+ },
+ {
+  "id": "og-c2-9",
+  "source": "有機考古 Ch2（圖改文字）",
+  "num": 9,
+  "stem": "哪一個離子是最強的鹼？",
+  "options": [
+   "Cl⁻",
+   "CH₃COO⁻",
+   "CH₃CH₂O⁻",
+   "CH₃CH₂⁻"
+  ],
+  "answer": 3,
+  "explain": "它的共軛酸是**乙烷**（pKa 約 50），最不想當酸，所以最想把 H 拿回來。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "HCl 很強，它就很弱。",
+   "弱鹼。",
+   "強，但不是最強。",
+   ""
+  ]
+ },
+ {
+  "id": "og-c2-14",
+  "source": "有機考古 Ch2",
+  "num": 14,
+  "stem": "哪些敘述正確？I. pKa 是 Ka 取負 log　II. 酸愈強 pKa 愈小　III. 鹼愈強，它的共軛酸 pKa 愈小",
+  "options": [
+   "I 和 III",
+   "I 和 II",
+   "II 和 III",
+   "都對"
+  ],
+  "answer": 1,
+  "explain": "鹼愈強，共軛酸愈**弱**，pKa 愈**大**。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "III 錯。",
+   "",
+   "III 錯。",
+   "III 錯。"
+  ]
+ },
+ {
+  "id": "og-c2-10",
+  "source": "有機考古 Ch2（圖改文字）",
+  "num": 10,
+  "stem": "哪些平衡明顯偏右？I. CH₃COOH ＋ NH₃　II. CH₃COO⁻ ＋ H₂O　III. NH₄⁺ ＋ OH⁻　IV. HCN ＋ OH⁻",
+  "options": [
+   "II 和 III",
+   "I、III、IV",
+   "III 和 IV",
+   "I、II、III"
+  ],
+  "answer": 1,
+  "explain": "II 的右邊是 CH₃COOH（4.8）和 OH⁻，比左邊**更強**，所以不走。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "II 偏左。",
+   "",
+   "I 也是。",
+   "II 偏左。"
+  ]
+ },
+ {
+  "id": "og-c2-12",
+  "source": "有機考古 Ch2（圖改文字）",
+  "num": 12,
+  "stem": "HC≡CH ＋ NH₂⁻ ⇌ HC≡C⁻ ＋ NH₃，平衡常數遠大於 1。這裡比較強的酸是？",
+  "options": [
+   "HC≡CH",
+   "NH₂⁻",
+   "HC≡C⁻",
+   "NH₃"
+  ],
+  "answer": 0,
+  "explain": "往右走，**左邊的酸比較強**。乙炔 25，NH₃ 38。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "",
+   "它是鹼。",
+   "它是鹼。",
+   "它是比較弱的酸（pKa 38）。"
+  ]
+ },
+ {
+  "id": "og-c2-17",
+  "source": "有機考古 Ch2",
+  "num": 17,
+  "stem": "依酸性由弱到強排：C–H、O–H、F–H、N–H",
+  "options": [
+   "O–H、F–H、N–H、C–H",
+   "F–H、C–H、O–H、N–H",
+   "C–H、N–H、O–H、F–H",
+   "N–H、F–H、O–H、C–H"
+  ],
+  "answer": 2,
+  "explain": "同一橫列，看**電負度**：C ＜ N ＜ O ＜ F。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "C–H 最弱。",
+   "F–H 最強。",
+   "",
+   "C–H 最弱。"
+  ]
+ },
+ {
+  "id": "og-c2-18",
+  "source": "有機考古 Ch2",
+  "num": 18,
+  "stem": "依酸性由強到弱排：HF、HBr、HCl、HI",
+  "options": [
+   "HF、HCl、HBr、HI",
+   "HI、HBr、HCl、HF",
+   "HBr、HCl、HI、HF",
+   "HF、HBr、HCl、HI"
+  ],
+  "answer": 1,
+  "explain": "同一直行，看**大小**：I⁻ 最大，負電最舒服。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "那是電負度的順序。",
+   "",
+   "HI 最強。",
+   "HF 最弱。"
+  ]
+ },
+ {
+  "id": "og-acba-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪一個酸最強？",
+  "options": [
+   "CH₃CH₂CH₂COOH",
+   "4-氯丁酸",
+   "3-氯丁酸",
+   "2-氯丁酸"
+  ],
+  "answer": 3,
+  "explain": "Cl 在 –COOH **隔壁**，拉最用力。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "沒有拉電子的。",
+   "Cl 離太遠。",
+   "隔一顆碳。",
+   ""
+  ]
+ },
+ {
+  "id": "og-acba-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "aspirin（pKa 3.5）中毒，給碳酸氫鈉讓尿變鹼。為什麼有用？",
+  "options": [
+   "把 aspirin 直接分解掉",
+   "aspirin 在尿裡變帶電，不能再吸收回去",
+   "讓腎絲球過濾變多",
+   "讓 aspirin 變得不帶電"
+  ],
+  "answer": 1,
+  "explain": "pH 比 pKa 高很多，都變成 **–COO⁻**，回不了細胞膜。",
+  "tags": [
+   "有機的酸和鹼"
+  ],
+  "why": [
+   "沒有分解。",
+   "",
+   "主要不是這個。",
+   "剛好相反。"
+  ]
+ }
+]
