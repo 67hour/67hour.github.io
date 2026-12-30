@@ -11,6 +11,7 @@
 = e|Foundations of Epidemiology|Oregon State University（Bovbjerg）|CC BY-NC 4.0
 = S|OpenStax Introductory Statistics 2e|OpenStax|CC BY-NC-SA 4.0
 = O|Introductory Statistics for the Life and Biomedical Sciences|OpenIntro|免費 PDF
+= Y|OpenStax Psychology 2e|OpenStax|CC BY 4.0
 = u|Neuroscience Online|UTHealth McGovern Medical School|免費閱讀，版權屬該校
 = d|Digital Histology|Virginia Commonwealth University|CC BY-NC-SA 4.0
 = w|UNSW Embryology|UNSW（Hill）|免費閱讀，不可轉載
@@ -537,3 +538,30 @@ S|11 The Chi-Square Distribution|https://openstax.org/books/introductory-statist
 S|12 Linear Regression and Correlation|https://openstax.org/books/introductory-statistics-2e/pages/12-introduction
 # biostat/mult
 O|7 Multiple Linear Regression（免費 PDF）|https://openintro.org/book/biostat
+# psych/intr
+Y|1 Introduction to Psychology|https://openstax.org/books/psychology-2e/pages/1-introduction
+# psych/brai
+Y|3 Biopsychology|https://openstax.org/books/psychology-2e/pages/3-introduction
+# psych/lear
+Y|6 Learning|https://openstax.org/books/psychology-2e/pages/6-introduction
+# psych/pers
+Y|11 Personality|https://openstax.org/books/psychology-2e/pages/11-introduction
+# psych/deve
+Y|9 Lifespan Development|https://openstax.org/books/psychology-2e/pages/9-introduction
+# psych/atte
+Y|8 Memory|https://openstax.org/books/psychology-2e/pages/8-introduction
+Y|5 Sensation and Perception|https://openstax.org/books/psychology-2e/pages/5-introduction
+# psych/moti
+Y|10 Emotion and Motivation|https://openstax.org/books/psychology-2e/pages/10-introduction
+# psych/stre
+Y|14 Stress, Lifestyle, and Health|https://openstax.org/books/psychology-2e/pages/14-introduction
+# psych/perc
+Y|5 Sensation and Perception|https://openstax.org/books/psychology-2e/pages/5-introduction
+# psych/inte
+Y|7 Thinking and Intelligence|https://openstax.org/books/psychology-2e/pages/7-introduction
+# psych/path
+Y|15 Psychological Disorders|https://openstax.org/books/psychology-2e/pages/15-introduction
+# psych/soci
+Y|12 Social Psychology|https://openstax.org/books/psychology-2e/pages/12-introduction
+# psych/coun
+Y|16 Therapy and Treatment|https://openstax.org/books/psychology-2e/pages/16-introduction

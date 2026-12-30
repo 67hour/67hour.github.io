@@ -2,6 +2,116 @@
  "title": "67Hour",
  "subjects": [
   {
+   "id": "psych",
+   "title": "普通心理學",
+   "en": "General Psychology",
+   "term": "1-1",
+   "chapters": [
+    {
+     "id": "intr",
+     "title": "心理學是什麼",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "brai",
+     "title": "大腦與行為",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "lear",
+     "title": "學習與行為主義",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "pers",
+     "title": "人格",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "deve",
+     "title": "人類發展",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "atte",
+     "title": "注意力與記憶",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "moti",
+     "title": "動機與情緒",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "stre",
+     "title": "壓力、因應與健康",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "perc",
+     "title": "感覺與知覺",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "inte",
+     "title": "智力與智力測驗",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "comp",
+     "title": "比較心理學",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "path",
+     "title": "精神病理與精神疾病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "soci",
+     "title": "社會心理學",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "dive",
+     "title": "多元、共融與權力",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "coun",
+     "title": "諮商與心理治療",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": [
+    {
+     "title": "114-1 隨堂考",
+     "note": "自己這屆每週的隨堂考",
+     "key": "w114"
+    },
+    {
+     "title": "113-1 隨堂考",
+     "note": "上一屆，是非題合併成選擇題",
+     "key": "w113"
+    }
+   ]
+  },
+  {
    "id": "biochem1",
    "title": "生物化學（一）",
    "en": "Biochemistry I",

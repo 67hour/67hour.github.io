@@ -134,5 +134,20 @@
 "biostat/cate": "2026-12-31",
 "biostat/corr": "2026-12-31",
 "biostat/logi": "2026-12-31",
-"biostat/mult": "2026-12-31"
+"biostat/mult": "2026-12-31",
+"psych/intr": "2026-12-31",
+"psych/brai": "2026-12-31",
+"psych/lear": "2026-12-31",
+"psych/pers": "2026-12-31",
+"psych/deve": "2026-12-31",
+"psych/atte": "2026-12-31",
+"psych/moti": "2026-12-31",
+"psych/stre": "2026-12-31",
+"psych/perc": "2026-12-31",
+"psych/inte": "2026-12-31",
+"psych/comp": "2026-12-31",
+"psych/path": "2026-12-31",
+"psych/soci": "2026-12-31",
+"psych/dive": "2026-12-31",
+"psych/coun": "2026-12-31"
 }
