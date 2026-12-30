@@ -12,6 +12,7 @@
 = S|OpenStax Introductory Statistics 2e|OpenStax|CC BY-NC-SA 4.0
 = O|Introductory Statistics for the Life and Biomedical Sciences|OpenIntro|免費 PDF
 = Y|OpenStax Psychology 2e|OpenStax|CC BY 4.0
+= Q|OpenStax College Physics 2e|OpenStax|CC BY-NC-SA 4.0
 = u|Neuroscience Online|UTHealth McGovern Medical School|免費閱讀，版權屬該校
 = d|Digital Histology|Virginia Commonwealth University|CC BY-NC-SA 4.0
 = w|UNSW Embryology|UNSW（Hill）|免費閱讀，不可轉載
@@ -565,3 +566,26 @@ Y|15 Psychological Disorders|https://openstax.org/books/psychology-2e/pages/15-i
 Y|12 Social Psychology|https://openstax.org/books/psychology-2e/pages/12-introduction
 # psych/coun
 Y|16 Therapy and Treatment|https://openstax.org/books/psychology-2e/pages/16-introduction
+# phys/elec
+Q|20 Electric Current, Resistance, and Ohm's Law|https://openstax.org/books/college-physics-2e/pages/20-introduction-to-electric-current-resistance-and-ohms-law
+# phys/capa
+Q|19 Electric Potential and Electric Field|https://openstax.org/books/college-physics-2e/pages/19-introduction-to-electric-potential-and-electric-energy
+# phys/wave
+Q|27 Wave Optics|https://openstax.org/books/college-physics-2e/pages/27-introduction-to-wave-optics
+# phys/geom
+Q|25 Geometric Optics|https://openstax.org/books/college-physics-2e/pages/25-introduction-to-geometric-optics
+# phys/flui
+Q|12 Fluid Dynamics and Its Biological and Medical Applications|https://openstax.org/books/college-physics-2e/pages/12-introduction-to-fluid-dynamics-and-its-biological-and-medical-applications
+# phys/radi
+Q|31 Radioactivity and Nuclear Physics|https://openstax.org/books/college-physics-2e/pages/31-introduction-to-radioactivity-and-nuclear-physics
+# phys/rabi
+Q|32 Medical Applications of Nuclear Physics|https://openstax.org/books/college-physics-2e/pages/32-introduction-to-applications-of-nuclear-physics
+# phys/stat
+Q|9 Statics and Torque|https://openstax.org/books/college-physics-2e/pages/9-introduction-to-statics-and-torque
+# phys/mate
+Q|5 Further Applications of Newton's Laws: Friction, Drag, and Elasticity|https://openstax.org/books/college-physics-2e/pages/5-introduction-further-applications-of-newtons-laws
+# phys/magn
+Q|22 Magnetism|https://openstax.org/books/college-physics-2e/pages/22-introduction-to-magnetism
+# phys/heat
+Q|15 Thermodynamics|https://openstax.org/books/college-physics-2e/pages/15-introduction-to-thermodynamics
+Q|14 Heat and Heat Transfer Methods|https://openstax.org/books/college-physics-2e/pages/14-introduction-to-heat-and-heat-transfer-methods

@@ -149,5 +149,16 @@
 "psych/path": "2026-12-31",
 "psych/soci": "2026-12-31",
 "psych/dive": "2026-12-31",
-"psych/coun": "2026-12-31"
+"psych/coun": "2026-12-31",
+"phys/elec": "2026-12-31",
+"phys/capa": "2026-12-31",
+"phys/wave": "2026-12-31",
+"phys/geom": "2026-12-31",
+"phys/flui": "2026-12-31",
+"phys/radi": "2026-12-31",
+"phys/rabi": "2026-12-31",
+"phys/stat": "2026-12-31",
+"phys/mate": "2026-12-31",
+"phys/magn": "2026-12-31",
+"phys/heat": "2026-12-31"
 }

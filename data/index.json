@@ -112,6 +112,104 @@
    ]
   },
   {
+   "id": "phys",
+   "title": "普通物理學",
+   "en": "General Physics",
+   "term": "1-1",
+   "chapters": [
+    {
+     "id": "elec",
+     "title": "電壓、電流、電阻",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "capa",
+     "title": "電容與細胞膜",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "wave",
+     "title": "光、偏振與螢光",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "geom",
+     "title": "折射、透鏡與解析度",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "flui",
+     "title": "流體與血流",
+     "ready": true,
+     "exam": "期中",
+     "teach": true
+    },
+    {
+     "id": "radi",
+     "title": "放射物理：核種與衰變",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "rabi",
+     "title": "放射與人體",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "stat",
+     "title": "靜力學與人體力學",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "mate",
+     "title": "材料力學：應力與應變",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "magn",
+     "title": "電磁學與 MRI",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    },
+    {
+     "id": "heat",
+     "title": "熱力學與醫學應用",
+     "ready": true,
+     "exam": "期末",
+     "teach": true
+    }
+   ],
+   "now": "期末",
+   "sets": [
+    {
+     "title": "歷年期中考古",
+     "note": "106～114 學年，簡答和計算改成選擇題",
+     "key": "pm"
+    },
+    {
+     "title": "歷年期末考古",
+     "note": "106～113 學年，簡答和計算改成選擇題",
+     "key": "pf"
+    }
+   ]
+  },
+  {
    "id": "biochem1",
    "title": "生物化學（一）",
    "en": "Biochemistry I",
