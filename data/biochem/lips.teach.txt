@@ -8,6 +8,9 @@
 共筆標「記」的兩點：ACC 是**去磷酸化才活化**，活化時一個一個接成**長絲**。AMPK、PKA 把它磷酸化就關掉。
 磷酸化會關掉的還有：glycogen synthase、pyruvate kinase（肝）、PDH。都是「吃飽才要用的」。
 ::img o2941|1280x1446|脂肪酸合成|左邊起頭的兩碳，右邊 malonyl-CoA 是每次加進來的兩碳（加上去時丟掉 CO₂）。後面三步是還原、脫水、還原，用 NADPH，剛好是 β 氧化倒過來。
+**做一個 palmitate（16 碳）要付多少？** 要接 7 次，每次還原兩步，各用一個 NADPH，所以是 **14 NADPH**，再加 7 ATP。
+**縮合（condensation）**是把兩塊碳接起來的那種反應：ACP 上的 β-ketoacyl synthase、做膽固醇的 HMG-CoA synthase、thiolase 倒著走都是。名字裡有 **reductase** 的是加氫，不是縮合。
+ACC 聽 citrate、palmitoyl-CoA、胰島素、AMPK 的，**不聽 CoA 本身**。
 ::q b2m1-18,b2m1-19,b2m1-27
 ## 2. 必需脂肪酸與發炎
 人不能在第 9 碳之後加雙鍵，所以 ω-6、ω-3 要用吃的。ω-6 會變成 arachidonic acid，走兩條路：
@@ -23,6 +26,9 @@ Arachidonic acid 平時綁在細胞膜磷脂質的**第二個碳**，要 **PLA2*
 | 白三烯 | 縮氣管 | montelukast |
 只擋 COX-2：PGI₂ 少了，血小板的 TXA₂ 還在，所以**血栓風險上升**。
 ::img o2741|1066x890|eicosanoid 的長相|最上面是原料 arachidonic acid，20 個碳。有五元環的是 prostaglandin，有六元含氧環的是 thromboxane，直的、接著 Cys 的是 leukotriene。圖中的 PGE₁ 例外，它的原料是少一個雙鍵的 DGLA。
+**原料從哪裡來？** 花生四烯酸不是臨時做的，是用 **PLA₂ 從膜的磷脂切下來**的。
+**Aspirin 把 COX 乙醯化**（不是甲基化），而且 COX-1、COX-2 都擋，所以叫非選擇性。
+氣喘要擋的是**白三烯受體**；擋 COX 反而可能讓花生四烯酸都往白三烯走，有些人吃 aspirin 會氣喘發作。
 ::q b2m2-1,b2m2-5,b2m1-20
 ## 3. 膽固醇：細胞自己有溫控器
 ::flow 細胞內膽固醇少|SREBP 進核 > 多做兩樣東西|HMG-CoA reductase、LDL 受體 > 膽固醇回升|SREBP 留在 ER > 兩樣都減少
@@ -32,6 +38,8 @@ Arachidonic acid 平時綁在細胞膜磷脂質的**第二個碳**，要 **PLA2*
 LDL 進細胞的順序：受體抓住 apoB-100 → 內吞 → 內體變酸，受體放手回到膜上 → 溶酶體拆開，放出膽固醇。
 老師說會考「哪一個**不是**膽固醇做的」。膽固醇做：膽鹽、類固醇激素、維生素 D。**前列腺素不是**，它來自花生四烯酸。
 ::img o2754|962x1500|膽固醇的前半段|3 個 acetyl-CoA 變成 HMG-CoA，第 3 步用 2 個 NADPH 還原成 mevalonate。這一步的酵素就是 HMG-CoA reductase，statin 擋這裡。
+**膽固醇不能拿來燒**：它的環我們拆不掉，只能**變成膽酸排出去**，或做成類固醇和維生素 D。這就是為什麼要從膽汁下手降膽固醇。
+**膽酸怎麼做？** 肝用 **7α-hydroxylase**（一種 cytochrome P450）做第一步，也是最慢的一步。膽酸一頭親水、一頭親油（**兩性，不是非極性**），幫忙吸收的是**脂肪和脂溶性維生素**，不是水溶性維生素。
 ::q b2m2-3,b2m2-11,b2m1-26,b2m1-21
 ## 4. 脂蛋白：四種貨車
 ::flow 乳糜微粒|腸 → 全身，載飲食的油，apoB-48 > VLDL|肝 → 全身，載肝做的油，apoB-100 > LDL|VLDL 卸完油，剩膽固醇，給組織 > HDL|把多的膽固醇收回肝，apoA-I
@@ -44,6 +52,8 @@ HDL 上的 apoA-I 會活化 **LCAT**，把撿到的膽固醇加上脂肪酸變�
 | β 脂蛋白缺乏 | 做不出 apoB | 脂肪瀉、維生素 E 缺乏 |
 ::img 2512|1228x981|脂蛋白的長相|外面一層磷脂，親水頭朝外；裡面裝三酸甘油酯。藍色的 apolipoprotein 就是「車票」，決定給誰認。
 ::draw lipo|四種貨車的路線|綠色把油往外送，紅色 LDL 送膽固醇，黑色 HDL 往回收。LDL 是 VLDL 卸完油變成的。
+**腸子做的是乳糜微粒**（apoB-48），肝做的是 VLDL（apoB-100）。乳糜微粒卸完油，剩下的殘骸由肝靠 apoE 收走。115-1 有一題問「主要在小腸形成、把三酸甘油酯送到肝臟的是哪個」，考選部最後沒有公布單一答案；它最接近的描述是乳糜微粒，只是它主要把油送到肌肉和脂肪，到肝的是殘骸。
+**家族性高膽固醇血症**：LDL 受體**不夠**（基因突變，或做好了送不到膜上），LDL 才會高。說「受體過度表達」方向就反了。
 ::q b2m1-22,b2m1-32
 ## 5. 膜脂拆不掉：溶酶體儲積症
 膜脂每天都在更新。溶酶體少一把剪刀，那一段就堆起來，堆在哪裡就哪裡壞。
@@ -56,6 +66,10 @@ HDL 上的 apoA-I 會活化 **LCAT**，把撿到的膽固醇加上脂肪酸變�
 磷脂在**平滑內質網**做，再用小泡或轉運蛋白送到膜上。
 PE 有兩條路：**原核**把 PS 脫羧；**哺乳類**主要走 CDP-ethanolamine，也可以 PS 脫羧。PI 是**真核**的特色。
 **Tay–Sachs** 缺 hexosaminidase A，堆 GM₂。
+**鞘脂怎麼搭起來？** ceramide 當底，加上不同的頭：
+::flow ceramide > ＋磷酸膽鹼|鞘磷脂 > ＋一顆糖|cerebroside，糖由 **UDP**-glucose 或 UDP-galactose 送來 > ＋很多糖和唾液酸|ganglioside
+拆的時候一顆一顆倒著拆，都在**溶酶體**。所以 Gaucher（缺 glucocerebrosidase）、Tay–Sachs、Niemann–Pick 都屬於**鞘脂（sphingolipid）**代謝的病。題目說「在內質網拆不掉」就是錯的。
+**PE 變 PC** 要三個甲基，由 **S-adenosylmethionine（SAM）**給。
 ::q b2m2-4,b2m2-14,b2m2-9,b2m2-10
 ## 6. 想深一層
 ::ask 為什麼吃 statin 真正降血脂的，不只是少做膽固醇？ || 細胞裡膽固醇少了，**SREBP 進核**，多做 LDL 受體，把血中的 LDL 抓進來。PCSK9 會拆這個受體，所以抗 PCSK9 能再加強。沒有受體的同合子，兩種藥都效果差。

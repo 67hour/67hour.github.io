@@ -40,7 +40,7 @@ window.Guide=(()=>{
   function teach(src,g,flow,qs,nat){
     src=Terms.lesson(src,Guide.sid+"/"+(Guide.cid||""));
     const box=el("article",{class:"teach"}),heads=[];let buf=[];const st=Object.fromEntries(secStats(qs||[]).map(x=>[x.k.split("/s").pop(),x]));
-    /* 解剖、胚胎、組織、生理的國考題逐題對過課文，說「考過」；其他是用文字比對的，說「可能相關」 */
+    /* 解剖、胚胎、組織、生理、生化的國考題逐題對過課文，說「考過」；其他是用文字比對的，說「可能相關」 */
     const natbar=i=>{const L=nat?.["s"+i];if(!L)return;const run=(l,note)=>async()=>{const it=[];for(const k of l){const q=await find(k);q&&usable(q)&&it.push({q})}goRun(it,{title:"國考："+heads[i-1].dataset.t,back:[location.hash,"回教材"],note})},a=L.filter(natSure),b=L.filter(k=>!natSure(k)),bar=box.lastElementChild;
       if(a.length)bar.append(el("button",{type:"button",class:"lnk",onclick:run(a,"這幾題考的就是這一節。")},`國考考過 ${a.length} 題`));if(b.length)bar.append(el("button",{type:"button",class:"lnk",onclick:run(b,"和這一節可能相關的國考題。")},`國考可能相關 ${b.length} 題`))};
     /* 每一節讀完，接著練這一節的題目 */
@@ -69,6 +69,11 @@ window.Guide=(()=>{
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }
     flush();close();
+    /* ::order 讀的順序：檔案裡的節號不動（學習紀錄和考題都記著它），只換畫面上的先後，前面要用到的先講 */
+    const ord=/^::order ([\d,]+)$/m.exec(src)?.[1].split(",").map(Number);heads.forEach((h,i)=>h.dataset.n=i+1);
+    if(ord&&ord.length===heads.length&&new Set(ord).size===heads.length){
+      const g=heads.map(h=>{const l=[h];for(let e=h.nextSibling;e&&!(e.nodeName==="H2");e=e.nextSibling)l.push(e);return l});
+      const o=ord.map(n=>heads[n-1]);ord.forEach((n,i)=>{box.append(...g[n-1]);o[i].textContent=`${i+1}. ${o[i].dataset.t}`});heads.splice(0,heads.length,...o)}
     box.querySelector(".route")?.append(el("b",{},"這章的路線"),el("ol",{},heads.map(h=>el("li",{},el("button",{type:"button",onclick:()=>h.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},h.textContent.replace(/^\d+\. /,""))))));
     return box;
   }

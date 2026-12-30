@@ -552,3 +552,19 @@ html[data-mode][data-theme]{
   & .pfl .opts>.fld,& .pfl .opts>.sw{margin:0 0 16px}& .pfl .opts>summary+.fld{margin-top:8px}& .pfl .chs>.tabs{margin:4px 0 12px}& .pfl :is(.opts,.chs){margin:0}& .filter.pfl{display:block;margin-top:18px}& .filter.pfl>.filter{display:grid;gap:20px}& .pfl .fld{gap:6px;margin:0}& .pfl .tabs{margin:0}& .pfl .chs p{margin:0 0 8px;font-size:15px}& .pfl .opts input[type=search]{width:100%;max-width:420px}
 }
 @media(max-width:760px){html[data-mode][data-theme]{& .lvb>.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}& .cfb.lvb .tabs button{flex-direction:column;justify-content:center;padding:8px 2px;gap:0;white-space:nowrap;font-size:14.5px}& .pfl [aria-label=題數] .tabs{gap:6px}& .pfl [aria-label=題數] button{padding-inline:10px}}}
+/* 從零開始、點一下看解釋、開放教材 */
+html[data-mode][data-theme]{
+  & .zero{margin:18px 0 22px;border-left:4px solid var(--subc);padding:2px 0 2px 18px}
+  & .zero>summary{cursor:pointer;list-style:none;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;font-size:16px}& .zero>summary::-webkit-details-marker{display:none}
+  & .zero>summary b{font:var(--w-head) 20px/1.4 var(--f-head)}& .zero>summary span{color:var(--mut);font-size:15px}& .zero>summary::after{content:"＋";margin-left:auto;color:var(--mut)}& .zero[open]>summary::after{content:"－"}
+  & .zero dl{margin:4px 0 8px;display:grid;gap:12px}& .zero dl>div{display:grid;grid-template-columns:minmax(8em,11em) minmax(0,1fr);gap:4px 18px}
+  & .zero dt{color:var(--ink);font-weight:700;font-size:16.5px;line-height:1.7}& .zero dd{margin:0;color:var(--ink);font-size:16.5px;line-height:1.75}& .zero>p{margin:10px 0 4px;font-size:15px}
+  & main button.gl{all:unset;cursor:pointer;display:inline;padding:.55em .12em;margin-inline:-.12em;text-decoration:underline dotted color-mix(in srgb,var(--mut) 75%,transparent) 1.5px;text-underline-offset:.24em;-webkit-tap-highlight-color:transparent}
+  & main button.gl:hover,& main button.gl[aria-expanded=true]{color:var(--subc);text-decoration-color:currentColor}& main button.gl:focus-visible{outline:2px solid var(--subc);outline-offset:2px;border-radius:3px}
+  & .glcard{position:absolute;z-index:60;box-sizing:border-box;width:max-content;max-width:min(340px,calc(100vw - 24px));padding:12px 16px 13px;border-radius:12px;background:var(--card);color:var(--ink);box-shadow:var(--sh2);font-size:15.5px;line-height:1.7}
+  & .glcard>b{font-size:16.5px;margin-right:10px}& .glcard p{margin:4px 0 0}
+  & .more .mbook{margin:0 0 14px}& .more .mbook p{margin:0 0 2px}& .more .mbook small{display:block;color:var(--mut);font-size:14px}& .more ul{margin:0;padding-left:1.2em}& .more li{padding:5px 0;line-height:1.55}
+}
+@media(max-width:760px){html[data-mode][data-theme]{& .zero{padding-left:14px}& .zero dl>div{grid-template-columns:1fr;gap:0}& .zero dl{gap:14px}& .zero>summary::after{margin-left:0}& .zero>summary span{flex:1}}}
+@media print{html .glcard{display:none}}
+@media(max-width:760px){html[data-mode][data-theme]{& .teach .md :is(th,td):first-child{min-width:3.1em}}}

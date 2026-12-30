@@ -1,5 +1,6 @@
 > 胺基酸不只做蛋白質，還是**神經傳導物質、荷爾蒙和血基質的原料**。把每個原料接到產品，再看哪一步斷掉會得什麼病。
 依據：今年生化（二）共筆第 7 週、生化二 Ch20–21 考古。
+::order 1,2,3,4,5,7,6
 ## 1. 從 tyrosine 出發：一條線做三個荷爾蒙
 ::flow Phe → Tyr|需要 BH₄ > DOPA|tyrosine hydroxylase，速率決定 > Dopamine|脫羧，PLP（B6） > NE|維生素 C、銅 > Epinephrine|SAM 給甲基
 這條線斷在不同地方，就是不同的病。巴金森氏症缺 dopamine，但 dopamine 過不了血腦障壁，所以要吃上游的 **DOPA**。
@@ -20,6 +21,8 @@ BH₄ 是三個羥化酶共用的輔因子：Phe、Tyr、Trp hydroxylase，還�
 老師說常考 **GABA 的前驅物**：是 **glutamate**，不是 glutamine。脫羧一次，要 PLP。
 **Glutathione** ＝ Glu＋Cys＋Gly，保護紅血球不被氧化；用過要靠 **NADPH**（不是 NADH 或 ATP）還原。
 **NO** 由 Arg 做，活化 guanylyl cyclase，血管放鬆。
+**NO** 由 **arginine** 做，是氣體，也是自由基，直接穿過膜，去接細胞質的 **guanylyl cyclase**，cGMP 上升。說它由 glutamine 做是錯的。
+**Trp** 做 serotonin、melatonin、niacin，**不做 dopamine**，dopamine 是 Tyr 做的。Trp hydroxylase 被擋住，serotonin 不夠，和憂鬱有關聯。
 ::q b2m4-31,b2m4-66,b2m4-83,b2m4-58
 ## 3. 代謝疾病：看堆什麼、缺什麼
 ::flow Phe 堆積|PKU：智力障礙、老鼠味、皮膚白 > Tyr 代謝中段斷|黑尿症：尿變黑、關節痛 > 支鏈 keto acid 堆積|楓糖尿病：尿像楓糖 > Homocysteine 堆積|水晶體往下脫位、血栓、高瘦
@@ -42,6 +45,7 @@ Val、Ile、Met、Thr 走到 methylmalonyl-CoA 卡住，就是 **MMA**：缺 B12
 ::flow Glycine＋succinyl-CoA|粒線體 > ALA|ALA synthase（PLP），速率決定 > 中間幾步|細胞質 > 裝上鐵|ferrochelatase，回粒線體
 **鉛中毒**擋兩步：ALA dehydratase 和 ferrochelatase。所以 ALA 堆積、血基質不足、小球性貧血。
 Heme 自己會回頭抑制 ALA synthase。所以急性紫質症發作時給 **hemin**，叫它不要再做。
+Heme 的碳全部來自 **succinyl-CoA 和 glycine**。頭尾在**粒線體**、中間在細胞質，最後裝鐵也在粒線體，所以「在細胞質完成」是錯的。第一步的 ALA synthase 要 PLP，缺 B₆ 也會貧血。
 ::q b2m4-39
 ## 5. 拆血基質：黃疸是怎麼來的
 ::flow Heme|巨噬細胞拆老紅血球 > Biliverdin|綠色，同時放出 CO 和鐵 > Bilirubin|黃色、不溶於水，搭 albumin > 肝|接上糖醛酸，變水溶性 > 腸|urobilinogen，便便的顏色
@@ -59,3 +63,16 @@ Heme 自己會回頭抑制 ALA synthase。所以急性紫質症發作時給 **he
 ::ask 為什麼鉛中毒會貧血，又肚子痛、手腕垂？ || 鉛擋 **ALA dehydratase 和 ferrochelatase**：血基質做不出來，所以小球性貧血、鹼性斑點；堆積的 ALA 對神經有毒，所以腹痛和垂腕。一條路卡住，要同時想「少了什麼」和「堆了什麼」。
 用這幾題確認你真的懂：
 ::q d-bio-deri-1,d-bio-deri-2
+
+## 7. 核苷酸：怎麼做、怎麼拆、怎麼擋
+DNA 和 RNA 的零件，細胞可以自己做（de novo），也可以撿回收的（salvage）。兩條路都從 **PRPP（活化的核糖）**拿糖。
+::vs 嘌呤 purine（A、G）|**在糖上面**一塊一塊蓋;原料：**Gly、Asp、Gln**、一碳（N¹⁰-formyl-THF）、CO₂;先做成 IMP，再分成 AMP 或 GMP || 嘧啶 pyrimidine（C、U、T）|**先做好環，再裝到糖上**;原料：**Asp**、Gln、CO₂;先做成 UMP，再變 CTP（**胺基由 Gln 給**）
+所以做 CTP 用到的胺基酸是 **Asp 和 Gln**。**Azaserine** 長得像 Gln，擋住這些用 Gln 的步驟，嘌呤就做不出來。
+嘧啶有一步在粒線體內膜：**dihydroorotate dehydrogenase（DHODH）**，把電子交給 CoQ。所以**電子傳遞鏈一停，嘧啶也做不出來**。類風濕藥 leflunomide 擋的就是它。
+**從 RNA 的零件變成 DNA 的零件，要兩步**：
+::flow **核糖核苷酸還原酶**|拿掉 2′-OH，NDP → dNDP；hydroxyurea 擋這裡 > **胸苷酸合成酶**|dUMP＋甲基 → dTMP，甲基來自 N⁵,N¹⁰-methylene-THF
+癌細胞一直做 DNA，所以藥都打這裡：**5-FU 變成 FdUMP，黏住胸苷酸合成酶**；methotrexate 擋 DHFR，讓 THF 回收不了。
+**拆掉以後變成什麼？**
+::vs 嘌呤|→ xanthine → **尿酸**;xanthine oxidase 動手，**allopurinol** 擋它;不太溶，堆在關節就是**痛風** || 嘧啶|C、U → β-alanine;**T → β-aminoisobutyrate**，從尿排掉;很好溶，不會痛風
+**痛風的酵素原因**，都是讓嘌呤做太多：**PRPP synthetase 過度活躍**，或 **HGPRT 不夠**，不能回收。
+**Lesch–Nyhan 症候群**：X 染色體上的 **HGPRT** 完全沒有。hypoxanthine 和 guanine 撿不回來，PRPP 又堆著，**de novo 反而做更多**，尿酸很高，還有智力障礙和咬自己的行為。所以「不能用 de novo 做 guanine」是錯的，壞的是**回收**。

@@ -188,7 +188,7 @@ const openRun=(items,o)=>{const id=newRun(items,o);history.replaceState(history.
 const rank=q=>!S.q[q.key]?0:S.q[q.key].l===0?1:2,byNeed=l=>shuffle(l).sort((a,b)=>rank(a)-rank(b)||isPast(b)-isPast(a));
 /* 每題都對到上課的某一節：r＝[科目/章/s節, 節名]。國考題是用文字比對的，不算進章節統計 */
 /* 逐題讀過、確定課文有教的國考科目 */
-const natSure=k=>/^nat-1\/(anat|embryo|histo|physio)\//.test(k);
+const natSure=k=>/^nat-1\/(anat|embryo|histo|physio|biochem)\//.test(k);
 const secKey=q=>q.r&&!q.key.startsWith("nat-1/")&&/\/s\d+$/.test(q.r[0])?q.r[0]:null;
 function secStats(qs){
   const m={};for(const q of qs){const k=secKey(q);if(!k)continue;const x=m[k]||=({k,t:q.r[1],qs:[],past:0,done:0,good:0});x.qs.push(q);x.past+=isPast(q);const h=S.q[q.key];if(h){x.done++;x.good+=h.l}}
@@ -388,7 +388,7 @@ function examPage(s,c,d,kn){
   const list=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([n,v])=>`${n} ${v}`).join("、"),rep=qs.filter(q=>q.rep?.length);
   const N=Object.entries(d.nat||{}).map(([k0,l])=>({k0,l,t:k0?plain(d.teach.split(/^## /m)[+k0.slice(1)]?.split("\n")[0].replace(/^\d+\. /,"")||"整章"):"整章"})).sort((a,b)=>b.l.length-a.l.length),nn=N.reduce((a,x)=>a+x.l.length,0),nm=Math.max(1,...N.map(x=>x.l.length));
   const natrun=(l,t)=>async()=>{const it=[];for(const x of l){const q=await find(x);q&&usable(q)&&it.push({q})}goRun(it.slice(0,20),{title:"國考："+t,back:["#/"+k+"/aim","回考點"],note:l.every(natSure)?"這幾題考的就是這一節。":"和這一節有關的國考題。"})};
-  const nats=nn?el("section",{class:"exam1"},el("h2",{},"國考落在哪幾節"),el("p",{class:"mut"},(sn=>(sn?`近年一階國考考過這章 ${sn} 題`:"")+(nn>sn?`${sn?"，另有":"近年一階國考有"} ${nn-sn} 題可能相關`:"")+"。點一列就練。")(N.reduce((a,x)=>a+x.l.filter(natSure).length,0))),el("ol",{class:"exlist"},N.map(x=>el("li",{},el("button",{type:"button",class:"exgo",onclick:natrun(x.l,x.t)},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.l.length/nm*100}%`})),el("small",{},`國考 ${x.l.length} 題`)),x.k0?el("a",{class:"lnk",href:`#/${k}/${x.k0}`,"aria-label":"讀「"+x.t+"」"},"讀這節"):null))),el("p",{class:"mut"},"解剖、胚胎、組織、生理是逐題對過課文的；其他科用文字比對，少數可能不準。")):null;
+  const nats=nn?el("section",{class:"exam1"},el("h2",{},"國考落在哪幾節"),el("p",{class:"mut"},(sn=>(sn?`近年一階國考考過這章 ${sn} 題`:"")+(nn>sn?`${sn?"，另有":"近年一階國考有"} ${nn-sn} 題可能相關`:"")+"。點一列就練。")(N.reduce((a,x)=>a+x.l.filter(natSure).length,0))),el("ol",{class:"exlist"},N.map(x=>el("li",{},el("button",{type:"button",class:"exgo",onclick:natrun(x.l,x.t)},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.l.length/nm*100}%`})),el("small",{},`國考 ${x.l.length} 題`)),x.k0?el("a",{class:"lnk",href:`#/${k}/${x.k0}`,"aria-label":"讀「"+x.t+"」"},"讀這節"):null))),el("p",{class:"mut"},"解剖、胚胎、組織、生理、生化是逐題對過課文的；其他科用文字比對，少數可能不準。")):null;
   return [P.length?el("section",{class:"exam1"},el("h2",{},"考古落在哪幾節"),el("p",{class:"mut"},`這章收錄考古 ${P.length} 題，另有練習題 ${qs.length-P.length} 題。點一列就練那一節。`),
       el("ol",{class:"exlist"},st.map(x=>el("li",{},el("a",{class:"exgo",href:`#/sec/${x.k}`},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.past/mx*100}%`})),el("small",{},`考古 ${x.past} 題，可練 ${x.qs.length} 題，${told(x)}`)),el("a",{class:"lnk",href:"#/"+x.k,"aria-label":"讀「"+x.t+"」"},"讀這節")))),
       el("p",{class:"mut"},"怎麼問：",list(K),"。題源：",list(src),"。題目是依內容自動歸到各節，少數可能放錯。只反映收錄的考古，不代表今年會考。"),
@@ -707,6 +707,7 @@ function teachTree(src,sts,base){
     else if(k==="vary")cur.ch.push(N("兩種說法",x.split("||").map(p=>cut(p,"|")).filter(p=>p[0]!=="來源"&&p[1]).map(p=>N(`${p[0]}：${p[1]}`))));
     else if(k==="ask"){const [q,a]=cut(x,"||");cur.ch.push(Object.assign(N(q),{tag:"ask",ch:sent(a).map(y=>N(y))}))}
   }
+  const ord=/^::order ([\d,]+)$/m.exec(src)?.[1].split(",").map(Number);if(ord&&ord.length===out.length)out.sort((a,b)=>ord.indexOf(a.sec)-ord.indexOf(b.sec));
   return out;
 }
 /* 心智圖（markmap）。有上課內容就用上課內容長，另外留一張精簡版 */
@@ -902,8 +903,8 @@ const acts=(l,h)=>{l=l.filter(Boolean);return l.length?el("section",{},h?el("h2"
 const LAND=matchMedia("(max-height:480px) and (min-width:560px) and (orientation:landscape)"),PADL=matchMedia("(pointer:coarse) and (min-height:481px) and (min-width:900px) and (orientation:landscape)");
 /* 平板橫放：題目在左頁不動，詳解出現在右頁；題目已經捲過頭才拉回來 */
 const padTop=(box,o)=>{o.scrollTop=0;const c=box.querySelector(".stem,.fxq")||o,y=c.getBoundingClientRect().top;if(y<70)scrollBy({top:y-90,behavior:"instant"});o.style.maxHeight=Math.max(320,innerHeight-Math.max(12,o.getBoundingClientRect().top)-14)+"px"};
-/* 轉向後字會重排，回到轉之前畫面最上面的那一段。做題、心智圖這種一頁就看得完的不用管 */
-{let top1=null,h1="",tm;const mark=()=>{const m=document.querySelector(".rdmain,.teach,.md");top1=null;h1=location.hash;if(!m||scrollY<120)return;const x=m.getBoundingClientRect().left+24;for(let y=70;y<innerHeight*.7&&!top1;y+=22)top1=document.elementsFromPoint(x,y).find(e=>m.contains(e)&&e.matches("p,li,h2,h3,tr,figure,dd,dt,summary"))||null};
+/* 轉向後字會重排，回到轉之前畫面最上面的那一段（只剩一小條的不算）。做題、心智圖這種一頁就看得完的不用管 */
+{let top1=null,h1="",tm;const mark=()=>{const m=document.querySelector(".rdmain,.teach,.md");top1=null;h1=location.hash;if(!m||scrollY<120)return;const x=m.getBoundingClientRect().left+24;for(let y=70;y<innerHeight*.7&&!top1;y+=22)top1=document.elementsFromPoint(x,y).find(e=>m.contains(e)&&e.matches("p,li,h2,h3,tr,figure,dd,dt,summary")&&e.getBoundingClientRect().bottom>112)||null};
 addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(mark,140)},{passive:true});
 matchMedia("(orientation:landscape)").addEventListener("change",()=>{const e=top1;clearTimeout(tm);if(!e?.isConnected||h1!==location.hash)return;const go=()=>{if(e.isConnected)scrollBy({top:e.getBoundingClientRect().top-(LAND.matches?14:64),behavior:"instant"})};requestAnimationFrame(()=>requestAnimationFrame(go));setTimeout(go,320)})}
 const plain=t=>t.replace(/\*\*|==/g,"");
@@ -1165,12 +1166,13 @@ const V={
     else if(tab==="quiz")body=chQuiz(k,c,qs,()=>nx("quiz"));
     else if((calm||sec)&&d.teach&&!tab){
       const w=el("p",{class:"cta"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"));const q=window.Cell?.quip("read",{sid:s.id});if(q)w.after(q)}},S.step[k]?.teach?"再讀完一次了":"這章讀懂了"));
-      Guide.sid=s.id;Guide.cid=c.id;Guide.occ=d.occ;const t=Guide.teach(d.teach,g,d.flow,d.qs,d.nat),R=lastRun()||runs().filter(x=>!x.done&&x.cur).sort((a,b)=>b.t-a.t)[0];
-      body=reader(t,s,c,[w,beside(s,c),el("p",{class:"mut src"},"教材來源："+(/^依據/m.test(d.teach)?"見這一頁開頭的「依據」":"課程講義、上課內容、共筆和歷屆考題")+"。"+(d.upd?`最後更新 ${d.upd}。`:"")+"內容由 AI 協助整理，還沒有老師校對，和老師說的不同時以老師為準。"),Trust.foot(s,c)]);
+      Guide.sid=s.id;Guide.cid=c.id;Guide.occ=d.occ;await Learn.load();const t=Guide.teach(d.teach,g,d.flow,d.qs,d.nat),z0=Learn.zero(k),R=lastRun()||runs().filter(x=>!x.done&&x.cur).sort((a,b)=>b.t-a.t)[0];
+      Learn.mark(t,k);if(z0)t.querySelector(".route")?.before(z0);
+      body=reader(t,s,c,[w,beside(s,c),Learn.more(k),el("p",{class:"mut src"},"教材來源："+(/^依據/m.test(d.teach)?"見這一頁開頭的「依據」":"課程講義、上課內容、共筆和歷屆考題")+"。"+(d.upd?`最後更新 ${d.upd}。`:"")+"內容由 AI 協助整理，還沒有老師校對，和老師說的不同時以老師為準。"),Trust.foot(s,c)]);
       if(sec){const ret=S.ret&&Date.now()-S.ret.t<36e5?S.ret.h:R?.cur?"#/run/"+R.id:null;if(ret)body.push(el("div",{class:"retbar"},el("a",{class:"btn pri",href:ret},ret==="#/go"?"回到這回合":ret==="#/power"?"回到實力":"回到剛才那一題")));
-        if(BACKY==null)setTimeout(()=>{const h=t.querySelectorAll(":scope>h2")[sec-1];if(h){h.classList.add("aim");h.scrollIntoView({block:"start"})}},120)}
+        if(BACKY==null)setTimeout(()=>{const h=t.querySelector(`:scope>h2[data-n="${sec}"]`);if(h){h.classList.add("aim");h.scrollIntoView({block:"start"})}},120)}
     }
-    else body=calm?reader(md(Terms.lesson(d.notes,k)),s,c,[el("p",{class:"cta"},el("button",{class:"pri",onclick(){mark(k,"read");this.replaceWith(nx("read"))}},"我讀完了")),beside(s,c)])
+    else body=calm?reader(await Learn.load().then(()=>{const m=md(Terms.lesson(d.notes,k));Learn.mark(m,k);return m}),s,c,[el("p",{class:"cta"},el("button",{class:"pri",onclick(){mark(k,"read");this.replaceWith(nx("read"))}},"我讀完了")),beside(s,c)])
       :[short?md(Terms.lesson(short,k)):el("p",{},"這一章的重點還沒有標記【必背】等標籤，先看完整版。"),short?el("details",{},el("summary",{},"看完整重點"),md(Terms.lesson(d.notes,k))):md(Terms.lesson(d.notes,k))];
     const did=d.qs.filter(q=>S.q[q.key]),good=did.filter(q=>S.q[q.key].l).length;
     return [...head,el("p",{class:"mut chmeta"},[past.length?`考古 ${past.length} 題`:null,`可練 ${d.qs.length} 題`,did.length?`做過 ${did.length} 題：第一次就答對 ${did.filter(q=>S.q[q.key].f).length}，現在會 ${good}`:"未測"].filter(Boolean).join("．")),nav,...body];

@@ -14,6 +14,7 @@
 | GDH | Glu → α-KG ＋ NH₄⁺ | NAD(P)⁺ |
 **Ser** 從糖解的 3-phosphoglycerate 來，再變成 Gly、Cys。
 ::img o2993|1054x1500|轉胺怎麼靠 PLP|從上往下：胺基酸的胺基先接到 PLP 上，碳架變成 keto acid 離開，PLP 暫時變成 PMP（帶著胺基）。圖只畫到這裡；接著 PMP 會把胺基交給下一個 keto acid。
+**ALT、AST 為什麼要 PLP？** PLP 平常和酵素的 **Lys** 形成 Schiff base。胺基酸來了就換手，把胺基留在 PLP 上，碳架離開；下一個酮酸進來，再把胺基接走。所以它是「暫放胺基的托盤」。
 ::q b2m4-3,b2m4-21
 ## 2. 氨有毒，要包裝才能運
 ::vs 肌肉|用 alanine;順便送碳去肝做糖 || 其他組織（尤其腦）|用 glutamine;一次帶兩個氮;到肝、腎再放出來
@@ -37,6 +38,8 @@
 一圈花 **4 個高能鍵**（3 個 ATP，其中一個拆成 AMP）。**N-acetylglutamate** 由 acetyl-CoA 和 glutamate 做，arginine 會促進。
 Ornithine 還可以做**多胺（polyamine）**，和細胞生長有關。
 ::img b4141|1117x1243|尿素循環|黃圈是粒線體：前兩步在裡面，其他在細胞質。兩個氮的入口：上面的 NH₃，和右邊的 Asp。左下 arginase 切出 urea，ornithine 回去再轉一圈。
+**兩個地點要背**：glutamate 放出 NH₄⁺、做 carbamoyl phosphate 都在**粒線體**；最後切下**尿素在細胞質**。
+**Aspartate 是最忙的胺基酸**：尿素的第二個氮、嘌呤的一個氮、嘧啶的一大塊，都由它給。
 ::q b2m4-22,b2m4-63,b2m4-23
 ## 4. 同名不同命：CPS I 和 CPS II
 ::vs CPS I|粒線體;做尿素;氮來自氨 || CPS II|細胞質;做嘧啶;氮來自 glutamine
@@ -48,6 +51,10 @@ Ornithine 還可以做**多胺（polyamine）**，和細胞生長有關。
 老師的口訣 **3T2LIP** 記「會生酮的」：Thr、Trp、Tyr、Leu、Lys、Ile、Phe。P 是 **Phe**，不是 Pro。其中只有 Leu、Lys 是純生酮。
 再加 **HMV**（His、Met、Val）就涵蓋九種必需胺基酸，但 **Tyr 是條件式必需**，可以由 Phe 變來，要扣掉。
 變成 succinyl-CoA 的四個：Ile、Met、Thr、Val。變成 α-ketoglutarate 的：Arg、Gln、His、Pro。
+**誰變成 pyruvate？** Ala（轉胺）、**Ser（serine dehydratase 直接脫胺）**、**Cys（同時放出硫化氫 H₂S）**、Gly、Thr、Trp 的一部分。
+**誰和 glutamate 是一家？** **Pro、Arg、Gln** 都由 glutamate 做，也都拆回 glutamate。
+**Asn** 拆掉一個氮就是 **Asp**，再變成 OAA，所以是**生糖**的非必需胺基酸。急性淋巴性白血病的細胞自己做不出 Asn，用 **asparaginase** 把血裡的 Asn 拆光，它就餓死了。
+**支鏈胺基酸（BCAA）是 Leu、Ile、Val**，沒有 Lys。第一步的轉胺在**肌肉**做，肝幾乎沒有這個酵素；第二步氧化脫羧壞掉就是楓糖尿病。途中會做出 NADH 和 FADH₂。
 ::q b2m4-7,b2m4-9,b2m4-36
 ## 6. 一碳單位：葉酸和 B12 的合作
 葉酸（THF）負責搬一個碳，做 dTMP 和嘌呤，也就是 **DNA 的原料**。缺了 DNA 做不出來，紅血球長太大又分不開，變成巨母紅血球性貧血。
@@ -59,6 +66,9 @@ Ornithine 還可以做**多胺（polyamine）**，和細胞生長有關。
 | Homocysteine | 高 | 高 |
 | Methylmalonic acid | 正常 | **高** |
 | 神經症狀 | 沒有 | **有** |
+**Homocysteine 從 Met 來**：Met → SAM → 給出甲基 → homocysteine。它有兩個去處：
+::vs 加甲基，變回 Met|要**葉酸**和 **B₁₂** || 往下做 Cys|要 **B₆**，酵素是 cystathionine β-synthase
+任何一條塞住，homocysteine 就升高，和血管疾病有關。補葉酸能把數值降下來；能不能因此減少心臟病，大型試驗的結果多半是否定的，對中風可能有一點幫助。國考的敘述採用「葉酸可以降低它並減少風險」。
 ::q b2m4-27,b2m4-25
 ## 7. 想深一層
 ::ask 肝硬化病人吃一塊大牛排或腸胃出血後會神智不清，為什麼？ || 血也是蛋白質。腸內菌把它變成**氨**，肝處理不了，又有側枝繞過肝。Lactulose 讓腸道變酸，NH₃ 變 NH₄⁺ 就吸不回去，跟著大便走。

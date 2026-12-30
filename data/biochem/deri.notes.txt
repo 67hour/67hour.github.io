@@ -18,6 +18,14 @@
 
 【臨床連結】鉛中毒擋 ==ALA dehydratase 和 ferrochelatase==。INH 會讓 B6 不足。
 
+【必背】嘌呤和嘧啶、新做和回收，都要用 ==PRPP==。
+
+【必背】T 拆完是 ==β-aminoisobutyrate==，嘌呤拆完是==尿酸==。
+
+【必懂】Lesch–Nyhan 壞的是==回收（HGPRT）==，==de novo== 反而做更多。
+
+【必背】5-FU 變成 FdUMP，黏住==胸苷酸合成酶（thymidylate synthase）==。
+
 ## 代謝疾病
 
 | 病 | 缺 | 線索 |

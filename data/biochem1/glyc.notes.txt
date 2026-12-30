@@ -20,6 +20,8 @@
 
 【臨床連結】G6PD 缺乏 → NADPH 不足 → glutathione 無法還原 → ==蠶豆、磺胺類、primaquine 後溶血==，看得到 ==Heinz body==。
 
+【必懂】胰島素讓 ==GSK3 被磷酸化而停工==，所以 glycogen synthase 維持去磷酸化、活化。
+
 ## 開關一張表
 
 | 酵素 | 活化 | 抑制 |

@@ -12,6 +12,14 @@
 
 【易錯陷阱】Kinase ==加==磷酸，phosphatase ==拿掉==磷酸。磷酸化不一定是活化。
 
+【必背】PI3K 把 ==PIP₂ 變成 PIP₃==；PLC 把 PIP₂ 切成 ==IP₃ 和 DAG==；ANP、NO 用 ==cGMP==。
+
+【必懂】致癌的 Ras 一直停在 ==GTP== 型，因為切不掉 GTP；幫它關掉的是 ==GAP==。
+
+【必懂】p53 活化 → ==p21== → 擋住 CDK → 停在 ==G1==；Rb 被磷酸化才會放開 ==E2F==。
+
+【必背】凋亡時從粒線體漏出來的是 ==cytochrome c==，和 ==Apaf-1== 組成 apoptosome；caspase 切在 ==Asp== 後面。
+
 | 受體 | 怎麼動 | 例子 |
 |---|---|---|
 | GPCR | 換 GTP 活化 G 蛋白 | 腎上腺素、升糖素 |

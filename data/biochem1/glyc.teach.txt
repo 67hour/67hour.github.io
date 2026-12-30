@@ -4,19 +4,39 @@
 加一個磷酸，葡萄糖就出不去，而且能階變高，比較容易反應。
 ::vs Hexokinase I–III：全身|Km 低，血糖低也抓得到;被 G6P 抑制 || Glucokinase（IV）：肝|Km 高，血糖高才認真;不怕 G6P;曲線是 S 形
 所以吃飽時肝才大量收糖，平常讓給別人。
+**FDG 為什麼會留在癌細胞裡？** FDG 是第 2 個碳換成 ¹⁸F 的葡萄糖。它照樣被 hexokinase 加上磷酸，變成 **FDG-6-phosphate**，出不去；可是第 2 個碳沒有 OH，下一步的異構酶做不下去。進得來、出不去、又燒不掉，就一直堆著發光。
 ## 2. 糖解：先花 2，再賺 4
 ::flow 第 1 步|花 ATP（hexokinase） > 第 3 步|花 ATP（**PFK-1，總開關**） > 第 4 步|一個六碳切成兩個三碳 > 第 6 步|得 NADH > 第 7、10 步|各得 ATP
 ::img o2951|1097x1486|糖解前半：花 2 ATP|看右側的 ATP → ADP：第 1 步和第 3 步各花一個。第 4 步把六碳切成兩個三碳，第 5 步把 DHAP 變成 G3P。
 ::img o2952|1050x1175|糖解後半：賺 4 ATP|第 6 步得 NADH，第 7 步和第 10 步得 ATP。圖上只畫一個三碳，一個葡萄糖有兩個，所以全部乘二。
+**十步排成一張表**，先看右邊那欄有寫字的：
+| 步 | 變成什麼 | 酵素 | 記什麼 |
+|---|---|---|---|
+| 1 | Glucose → G6P | Hexokinase／glucokinase | 花 ATP，**不可逆** |
+| 2 | G6P → F6P | Phosphoglucose isomerase | 醛糖變酮糖 |
+| 3 | F6P → F1,6BP | **PFK-1** | 花 ATP，**不可逆**，總開關 |
+| 4 | F1,6BP → DHAP ＋ G3P | Aldolase | 六碳切成兩個三碳 |
+| 5 | DHAP → G3P | Triose phosphate isomerase | 兩個三碳都能往下走 |
+| 6 | G3P → 1,3-BPG | G3P dehydrogenase | 得 **NADH** |
+| 7 | 1,3-BPG → 3-PG | Phosphoglycerate kinase | 得 **ATP** |
+| 8 | 3-PG → 2-PG | Phosphoglycerate mutase | 磷酸換位置 |
+| 9 | 2-PG → PEP | Enolase | 拿掉一個水 |
+| 10 | PEP → pyruvate | **Pyruvate kinase** | 得 **ATP**，**不可逆** |
 三碳有兩個，所以後半段都乘二：賺 4 花 2，**淨得 2 ATP、2 NADH**。
 **不可逆的三步：1、3、10**。
+**糖解裡唯一把電子交給 NAD⁺ 的是第 6 步，glyceraldehyde-3-phosphate dehydrogenase**。
+**算 NADH**：一個葡萄糖到 2 個 pyruvate，得 2 個；再經 PDC 變成 2 個 acetyl-CoA，又得 2 個。所以到 acetyl-CoA 為止共 **4 個**。
+真正管速度的是三個不可逆的：hexokinase、PFK-1、pyruvate kinase。**Enolase 是可逆的，不是控制點**。
 ::q bn-15,bn-16,bn-17,n-bio-3
 ## 3. 沒有氧氣時：發酵是為了 NAD⁺
 第 6 步需要 NAD⁺。沒有氧氣，NADH 送不出去，NAD⁺ 用完糖解就停。把 pyruvate 變成乳酸，就能**換回 NAD⁺**，不是為了多賺 ATP。
 ::img b0752|1280x960@Texas A&M University 生物系|乳酸發酵|看中間的圈：糖解把 NAD⁺ 變成 NADH，做乳酸再把 NADH 變回 NAD⁺。多做的不是 ATP，是 NAD⁺。
 **紅血球**沒有粒線體，只能靠糖解。Pyruvate kinase 缺乏時 ATP 不夠，紅血球破掉，就是溶血性貧血；共筆補充現在有藥 mitapivat 能把它固定在活性形狀。
 **Pyruvate kinase** 缺乏時，前面的 **2,3-BPG 堆積**，氧解離曲線右移，組織比較容易拿到氧，所以貧血的症狀比想像中輕。
+**紅血球裡的葡萄糖有三條路**：變成乳酸（拿 ATP）、走 PPP（拿 NADPH，讓 glutathione 保持還原）、繞一小圈做 2,3-BPG。它**沒有粒線體，pyruvate 不能變成 acetyl-CoA**。
+**Cori cycle**：肌肉和紅血球把葡萄糖做成乳酸，送到**肝臟做糖質新生**變回葡萄糖，再送出去。
 ## 4. 糖質新生：繞過三個單行道
+**用什麼做？** 三種原料：**乳酸**（紅血球和肌肉送來的）、**甘油**（脂肪拆下來的，從 DHAP 那裡進來）、**胺基酸**（主要是 alanine）。偶數碳的脂肪酸不行，因為它只會變成 acetyl-CoA，回不到 pyruvate。
 倒著走不行，因為 1、3、10 步是單行道，要繞路。老師說最有趣的是第一個：
 ::flow Pyruvate → OAA|粒線體裡，pyruvate carboxylase，**biotin**、ATP > OAA → PEP|PEPCK，**GTP** > F1,6BP → F6P|FBPase-1 > G6P → 葡萄糖|G6Pase，主要在肝和腎（小腸也有一點），肌肉沒有
 OAA 出不了粒線體，要先變成 **malate** 搭車出去，順便把 NADH 帶到細胞質給後面用。
@@ -28,22 +48,37 @@ OAA 出不了粒線體，要先變成 **malate** 搭車出去，順便把 NADH �
 ## 5. 誰在指揮：F2,6BP
 糖解和糖質新生不能同時開，不然白白燒掉 ATP。
 ::vs 胰島素：吃飽|F2,6BP 上升;打開 PFK-1、關掉 FBPase-1;燒 || 升糖素：餓|F2,6BP 下降;反過來;做糖
+**F2,6BP 從哪裡來？** 它不在糖解那十步裡，是專門做來傳話的。做它的是 **PFK-2**，拆它的是 **FBPase-2**，兩個其實是**同一個蛋白質的兩頭**。在肝裡，升糖素叫 PKA 替它接上磷酸，PFK-2 就停、FBPase-2 就動，F2,6BP 跟著下降。胰島素相反。
 PFK-1 的開關：**F2,6BP（最強）、AMP** 打開；**ATP、citrate** 關掉。
+**兩個訊號同時管 pyruvate 這個路口**：
+- **F1,6BP 往前叫醒 pyruvate kinase**（前饋）：前面已經開工，後面要準備好。說它抑制是錯的。
+- **Acetyl-CoA 很多**：關掉 pyruvate kinase，打開 pyruvate carboxylase，於是停止燒、改做糖。
+- F2,6BP 打開 PFK-1。
 ::q n-bio-13
 ## 6. 肝醣：分支多，才拆得快
 ::flow 拆|glycogen phosphorylase 從**非還原端**拆，得 **G1P** > 碰到分支|debranching enzyme 移走，最後一顆放出游離葡萄糖 > G1P → G6P > 肝：變葡萄糖送血液；肌肉：自己燒
 Phosphorylase 用的是 Pi 不是水，所以拆下來就帶著磷酸，**省一個 ATP**。
 做的時候要先接上 **UTP** 變成 UDP-glucose。
+::flow G6P → G1P > 接上 UTP|變成 **UDP-glucose** > **Glycogen synthase**|用 α1→4 一顆一顆接長 > **Branching enzyme**|剪下一小段，用 α1→6 接成分支
+Glycogen synthase 不會從零開始，最前面那一小段由 **glycogenin** 這個蛋白質自己做好，再交給它。
 共筆用一張表說明放大效果：一點點升糖素 → cAMP 二十倍 → 一路磷酸化 → 上萬個 G1P。
 | 病 | 缺 | 看到 |
 |---|---|---|
 | von Gierke（I） | G6Pase | 空腹低血糖、肝大、乳酸高 |
 | Pompe（II） | 溶酶體 α-葡萄糖苷酶 | 心臟 |
 | McArdle（V） | 肌肉 phosphorylase | 運動抽筋 |
+**Glycogen phosphorylase 的開關有兩層**：
+::vs 磷酸化（荷爾蒙管）|phosphorylase kinase 加磷酸 → 變成活性的 a 型;餓、緊張時 || 異位調控（細胞自己管）|**AMP**：能量不夠，推向活性的 R 態;**G6P、ATP**：夠用了，推向不活性的 T 態
+產物是 **G1P**，不是 G6P。
+**胰島素怎麼打開肝醣合成酶（GS）？** 用「關掉關它的人」：
+::flow 胰島素 > PI3K → PKB（Akt） > **把 GSK3 磷酸化**|GSK3 就停工 > 沒人再磷酸化 GS|**GS 活化**，開始存肝醣
+GSK3 要動 GS 之前，還得先由 **casein kinase II** 加上第一個磷酸當把手，這叫**引導磷酸化（priming）**。
 ::q bn-24,bn-25,bn-26
 ## 7. 五碳糖路徑：不做 ATP
 ::vs 氧化期|G6PD 是總開關;得 **2 NADPH**、CO₂、五碳糖;不可逆 || 非氧化期|老師說像洗牌;transketolase（B1）搬 2 個碳、transaldolase 搬 3 個;缺什麼做什麼
 NADPH 用來做脂肪，也用來把 glutathione 還原，保護紅血球。**G6PD 缺乏**的人平常沒事，吃蠶豆、磺胺類或 primaquine 時氧化壓力太大，就溶血。
+**PPP 在細胞質**，不在粒線體。粒線體裡做的是 PDC、TCA、β 氧化、氧化磷酸化。
+如果細胞只想要 NADPH、不要五碳糖，就用 **transketolase 和 transaldolase** 把 ribulose-5-phosphate 重新拼回 F6P，再變成 **G6P**，重跑一次。
 ::q bn-21,bn-23,n-bio-14
 ::ask 肌肉有很多肝醣，為什麼不能救低血糖？ || 沒有 G6Pase，G6P 出不了細胞，只能自己燒成乳酸或 CO₂。
 ## 8. 想深一層

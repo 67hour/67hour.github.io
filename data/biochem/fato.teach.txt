@@ -26,6 +26,10 @@
 例：月桂酸 12 碳 → 5 刀、6 個 acetyl-CoA；棕櫚酸 16 碳 → 7 刀，也要 7 個水。
 ::img o2931|970x1208|β 氧化的四步|1 做雙鍵（FADH₂），2 加水，3 再氧化（NADH），4 用 CoA 切下 acetyl-CoA。粉紅色就是被切下來的兩個碳。
 ::img o2939|1017x684|14 碳要切幾刀|上面的箭頭是切的位置。14 碳切 6 刀，得 7 個 acetyl-CoA：最後一刀一次得到兩個，所以刀數永遠比 acetyl-CoA 少一。
+**有雙鍵的脂肪酸，要多請幫手**。β 氧化只認得 trans-Δ² 的雙鍵，天然的卻是 cis，位置也不對。
+::vs 一個雙鍵（oleate 18:1、palmitoleate 16:1）|只要 **enoyl-CoA isomerase**，把雙鍵移到對的位置 || 兩個以上（**linoleate** 18:2）|isomerase 之外，還要 **2,4-dienoyl-CoA reductase**，用 NADPH 消掉一個雙鍵
+脂肪酸也有別的燒法：**ω 氧化**從另一頭開始，在**內質網**，用 P450，平常很少用；中鏈卡住（MCAD 缺乏）時會變多，尿裡出現二羧酸。支鏈的 phytanic acid 走過氧化體的 α 氧化。
+**誰會調節 β 氧化？** acetyl-CoA（產物）、malonyl-CoA（關大門）、cAMP（叫脂肪出庫）。**NADPH 是給合成用的**，和燒脂肪關係最小。
 ::q b2m1-24,b2m1-33,b2m1-17
 ## 4. 奇數碳的尾巴
 最後剩 3 個碳（propionyl-CoA），不能再剪。用 **biotin** 加一個碳，再用 **B12** 重排成 **succinyl-CoA**，進 TCA。所以缺 B12 時 methylmalonic acid 會升高。
@@ -42,6 +46,7 @@
 尿液試紙只測 **acetoacetate**。酮酸中毒時多半是 β-hydroxybutyrate，所以試紙可能只有弱陽性，看血比較準。
 ::img 2514|1280x366|做酮體|兩個 acetyl-CoA 先接起來，再加一個變成 HMG-CoA，切掉一個 acetyl-CoA 就是 acetoacetate，還原後是 β-hydroxybutyrate。全部在肝的粒線體。
 ::img 2515|1280x1100|用酮體|肝以外的組織把它倒著拆：變回兩個 acetyl-CoA，進 TCA。肝沒有把 CoA 接到 acetoacetate 的那個酵素，所以只能做、不能用。
+**哪個胺基酸最容易變成酮體？** 純生酮的 **Leu**（和 Lys）。餓的時候拆肌肉，Leu 直接變成 acetyl-CoA 和 acetoacetate。Arg、Glu、Pro、Met 都是生糖的。
 ::q b2m1-16,b2m1-25,b2m1-11
 ## 6. 想深一層
 ::ask 第一型糖尿病會酮酸中毒，第二型通常不會，差在哪？ || 擋住脂肪分解只要**一點點胰島素**。第二型還有一點，第一型完全沒有，脂肪酸大量進肝，malonyl-CoA 又低，粒線體大門全開。

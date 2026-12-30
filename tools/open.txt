@@ -1,0 +1,515 @@
+# 每章最後的「開放教材」。= 代號|書名|出版者|授權；# 科目/章；代號|節名|網址。網址都從各書目錄帶出來或打開確認過。跑 tools/learn.py
+= A|OpenStax Anatomy and Physiology 2e|OpenStax|CC BY-NC-SA 4.0
+= B|OpenStax Biology 2e|OpenStax|CC BY-NC-SA 4.0
+= M|OpenStax Microbiology|OpenStax|CC BY-NC-SA 4.0
+= P|OpenStax Population Health for Nurses|OpenStax|CC BY-NC-SA 4.0
+= N|OpenStax Nutrition for Nurses|OpenStax|CC BY-NC-SA 4.0
+= c|Cell Biology, Genetics, and Biochemistry for Pre-Clinical Students|Virginia Tech（LeClair）|CC BY-NC-SA 4.0
+= l|Pulmonary Physiology for Pre-Clinical Students|Virginia Tech（Binks）|CC BY-NC-SA 4.0
+= h|Cardiovascular Pathophysiology for Pre-Clinical Students|Virginia Tech（Binks）|CC BY-NC-SA 4.0
+= n|Neuroscience for Pre-Clinical Students|Virginia Tech（LeClair）|CC BY-NC-SA 4.0
+= e|Foundations of Epidemiology|Oregon State University（Bovbjerg）|CC BY-NC 4.0
+= u|Neuroscience Online|UTHealth McGovern Medical School|免費閱讀，版權屬該校
+= d|Digital Histology|Virginia Commonwealth University|CC BY-NC-SA 4.0
+= w|UNSW Embryology|UNSW（Hill）|免費閱讀，不可轉載
+= x|DPDx|美國 CDC|多數為公有領域
+# biochem1/prot
+c|Biochemistry basics: amino acids and enzyme kinetics|https://pressbooks.lib.vt.edu/cellbio/chapter/chapter-1/
+A|2.5 Organic Compounds Essential to Human Functioning|https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning
+B|3.4 Proteins|https://openstax.org/books/biology-2e/pages/3-4-proteins
+# biochem1/memb
+B|5.1 Components and Structure|https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
+B|5.2 Passive Transport|https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+B|5.3 Active Transport|https://openstax.org/books/biology-2e/pages/5-3-active-transport
+c|Plasma membrane|https://pressbooks.lib.vt.edu/cellbio/chapter/plasma-membrane/
+# biochem1/enzy
+c|Biochemistry basics: amino acids and enzyme kinetics|https://pressbooks.lib.vt.edu/cellbio/chapter/chapter-1/
+B|6.5 Enzymes|https://openstax.org/books/biology-2e/pages/6-5-enzymes
+c|Basic laboratory measurements and vitamins|https://pressbooks.lib.vt.edu/cellbio/chapter/chapter-2/
+N|3.1 Vitamins|https://openstax.org/books/nutrition/pages/3-1-vitamins
+# biochem1/nucl
+B|14.2 DNA Structure and Sequencing|https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+B|14.5 DNA Replication in Eukaryotes|https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes
+B|14.6 DNA Repair|https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+c|Genes, genomes, and DNA|https://pressbooks.lib.vt.edu/cellbio/chapter/genes-genomes-and-dna/
+B|17.1 Biotechnology|https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+# biochem1/carb
+B|3.2 Carbohydrates|https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
+M|7.2 Carbohydrates|https://openstax.org/books/microbiology/pages/7-2-carbohydrates
+# biochem1/ther
+B|6.2 Potential, Kinetic, Free, and Activation Energy|https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy
+B|6.3 The Laws of Thermodynamics|https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics
+B|6.4 ATP: Adenosine Triphosphate|https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate
+# biochem1/glyc
+B|7.2 Glycolysis|https://openstax.org/books/biology-2e/pages/7-2-glycolysis
+c|Fuel for now|https://pressbooks.lib.vt.edu/cellbio/chapter/fuel-for-now/
+c|Fuel for later|https://pressbooks.lib.vt.edu/cellbio/chapter/fuel-for-later/
+c|Pentose phosphate pathway, purine and pyrimidine metabolism|https://pressbooks.lib.vt.edu/cellbio/chapter/pentose-phosphate-pathway-ppp-purine-and-pyrimidine-metabolism/
+# biochem1/tcac
+B|7.3 Oxidation of Pyruvate and the Citric Acid Cycle|https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+B|7.4 Oxidative Phosphorylation|https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+c|Fuel for now|https://pressbooks.lib.vt.edu/cellbio/chapter/fuel-for-now/
+# genbio/ener
+B|7.1 Energy in Living Systems|https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems
+B|7.2 Glycolysis|https://openstax.org/books/biology-2e/pages/7-2-glycolysis
+B|7.4 Oxidative Phosphorylation|https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+B|7.5 Metabolism without Oxygen|https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+# genbio/sign
+B|9.1 Signaling Molecules and Cellular Receptors|https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors
+B|9.2 Propagation of the Signal|https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal
+B|9.3 Response to the Signal|https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal
+B|10.3 Control of the Cell Cycle|https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle
+c|Cellular signaling|https://pressbooks.lib.vt.edu/cellbio/chapter/cellular-signaling/
+# genbio/gene
+B|15.3 Eukaryotic Transcription|https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription
+B|15.4 RNA Processing in Eukaryotes|https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes
+B|15.5 Ribosomes and Protein Synthesis|https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+B|16.2 Prokaryotic Gene Regulation|https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation
+c|Transcription and translation|https://pressbooks.lib.vt.edu/cellbio/chapter/transcription-and-translation/
+# genbio/tiss
+B|33.2 Animal Primary Tissues|https://openstax.org/books/biology-2e/pages/33-2-animal-primary-tissues
+A|4.1 Types of Tissues|https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues
+# genbio/homeo
+B|33.3 Homeostasis|https://openstax.org/books/biology-2e/pages/33-3-homeostasis
+B|37.2 How Hormones Work|https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work
+A|1.5 Homeostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis
+# genbio/neur
+B|35.1 Neurons and Glial Cells|https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells
+B|35.2 How Neurons Communicate|https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+u|Introduction to Neurons and Neural Networks|https://nba.uth.tmc.edu/neuroscience/s1/introduction.html
+# genbio/excr
+B|41.1 Osmoregulation and Osmotic Balance|https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance
+B|41.2 The Kidneys and Osmoregulatory Organs|https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
+B|41.4 Nitrogenous Wastes|https://openstax.org/books/biology-2e/pages/41-4-nitrogenous-wastes
+B|41.5 Hormonal Control of Osmoregulatory Functions|https://openstax.org/books/biology-2e/pages/41-5-hormonal-control-of-osmoregulatory-functions
+# genbio/immu
+B|42.1 Innate Immune Response|https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response
+B|42.2 Adaptive Immune Response|https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
+B|43.4 Hormonal Control of Human Reproduction|https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
+# micro-immuno/bact
+M|3.3 Unique Characteristics of Prokaryotic Cells|https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells
+M|2.4 Staining Microscopic Specimens|https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
+M|9.1 How Microbes Grow|https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
+M|11.6 How Asexual Prokaryotes Achieve Genetic Diversity|https://openstax.org/books/microbiology/pages/11-6-how-asexual-prokaryotes-achieve-genetic-diversity
+M|14.3 Mechanisms of Antibacterial Drugs|https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
+# micro-immuno/path
+M|15.2 How Pathogens Cause Disease|https://openstax.org/books/microbiology/pages/15-2-how-pathogens-cause-disease
+M|15.3 Virulence Factors of Bacterial and Viral Pathogens|https://openstax.org/books/microbiology/pages/15-3-virulence-factors-of-bacterial-and-viral-pathogens
+# micro-immuno/inna
+M|17.2 Chemical Defenses|https://openstax.org/books/microbiology/pages/17-2-chemical-defenses
+M|17.4 Pathogen Recognition and Phagocytosis|https://openstax.org/books/microbiology/pages/17-4-pathogen-recognition-and-phagocytosis
+M|17.5 Inflammation and Fever|https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever
+A|21.2 Barrier Defenses and the Innate Immune Response|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response
+# micro-immuno/antb
+M|18.1 Overview of Specific Adaptive Immunity|https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
+M|18.4 B Lymphocytes and Humoral Immunity|https://openstax.org/books/microbiology/pages/18-4-b-lymphocytes-and-humoral-immunity
+A|21.4 The Adaptive Immune Response: B-lymphocytes and Antibodies|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+# micro-immuno/tdev
+M|18.2 Major Histocompatibility Complexes and Antigen-Presenting Cells|https://openstax.org/books/microbiology/pages/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells
+M|18.3 T Lymphocytes and Cellular Immunity|https://openstax.org/books/microbiology/pages/18-3-t-lymphocytes-and-cellular-immunity
+A|21.3 The Adaptive Immune Response: T lymphocytes and Their Functional Types|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+# micro-immuno/tact
+M|18.3 T Lymphocytes and Cellular Immunity|https://openstax.org/books/microbiology/pages/18-3-t-lymphocytes-and-cellular-immunity
+A|21.3 The Adaptive Immune Response: T lymphocytes and Their Functional Types|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+# micro-immuno/infe
+M|19.4 Immunodeficiency|https://openstax.org/books/microbiology/pages/19-4-immunodeficiency
+A|21.6 Diseases Associated with Depressed or Overactive Immune Responses|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses
+# micro-immuno/gpos
+M|4.4 Gram-Positive Bacteria|https://openstax.org/books/microbiology/pages/4-4-gram-positive-bacteria
+M|21.2 Bacterial Infections of the Skin and Eyes|https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes
+M|22.2 Bacterial Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-2-bacterial-infections-of-the-respiratory-tract
+# micro-immuno/bacl
+M|4.4 Gram-Positive Bacteria|https://openstax.org/books/microbiology/pages/4-4-gram-positive-bacteria
+M|25.2 Bacterial Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems
+M|26.2 Bacterial Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-2-bacterial-diseases-of-the-nervous-system
+# micro-immuno/ente
+M|4.2 Proteobacteria|https://openstax.org/books/microbiology/pages/4-2-proteobacteria
+M|24.3 Bacterial Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-3-bacterial-infections-of-the-gastrointestinal-tract
+# micro-immuno/neis
+M|4.2 Proteobacteria|https://openstax.org/books/microbiology/pages/4-2-proteobacteria
+M|23.3 Bacterial Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-3-bacterial-infections-of-the-reproductive-system
+M|26.2 Bacterial Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-2-bacterial-diseases-of-the-nervous-system
+# micro-immuno/fung
+M|5.3 Fungi|https://openstax.org/books/microbiology/pages/5-3-fungi
+M|22.4 Respiratory Mycoses|https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses
+M|21.4 Mycoses of the Skin|https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin
+M|14.4 Mechanisms of Other Antimicrobial Drugs|https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs
+# micro-immuno/viro
+M|6.1 Viruses|https://openstax.org/books/microbiology/pages/6-1-viruses
+M|6.2 The Viral Life Cycle|https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
+M|14.4 Mechanisms of Other Antimicrobial Drugs|https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs
+# micro-immuno/herp
+M|21.3 Viral Infections of the Skin and Eyes|https://openstax.org/books/microbiology/pages/21-3-viral-infections-of-the-skin-and-eyes
+M|23.4 Viral Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-4-viral-infections-of-the-reproductive-system
+M|25.3 Viral Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+# micro-immuno/pico
+M|22.3 Viral Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-3-viral-infections-of-the-respiratory-tract
+M|26.3 Acellular Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-3-acellular-diseases-of-the-nervous-system
+# micro-immuno/orpa
+M|22.3 Viral Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-3-viral-infections-of-the-respiratory-tract
+# micro-immuno/fibu
+M|25.3 Viral Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+M|24.4 Viral Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-4-viral-infections-of-the-gastrointestinal-tract
+# micro-immuno/tofl
+M|25.3 Viral Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+M|26.3 Acellular Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-3-acellular-diseases-of-the-nervous-system
+# micro-immuno/hepa
+M|24.4 Viral Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-4-viral-infections-of-the-gastrointestinal-tract
+# micro-immuno/reto
+M|25.3 Viral Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+M|6.4 Viroids, Virusoids, and Prions|https://openstax.org/books/microbiology/pages/6-4-viroids-virusoids-and-prions
+# micro-immuno/auto
+M|19.2 Autoimmune Disorders|https://openstax.org/books/microbiology/pages/19-2-autoimmune-disorders
+A|21.6 Diseases Associated with Depressed or Overactive Immune Responses|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses
+# micro-immuno/tran
+M|19.3 Organ Transplantation and Rejection|https://openstax.org/books/microbiology/pages/19-3-organ-transplantation-and-rejection
+A|21.7 Transplantation and Cancer Immunology|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-7-transplantation-and-cancer-immunology
+# micro-immuno/hype
+M|19.1 Hypersensitivities|https://openstax.org/books/microbiology/pages/19-1-hypersensitivities
+A|21.6 Diseases Associated with Depressed or Overactive Immune Responses|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-6-diseases-associated-with-depressed-or-overactive-immune-responses
+# micro-immuno/tumo
+M|19.5 Cancer Immunobiology and Immunotherapy|https://openstax.org/books/microbiology/pages/19-5-cancer-immunobiology-and-immunotherapy
+A|21.7 Transplantation and Cancer Immunology|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-7-transplantation-and-cancer-immunology
+# micro-immuno/vacc
+M|18.5 Vaccines|https://openstax.org/books/microbiology/pages/18-5-vaccines
+# micro-immuno/haem
+M|22.2 Bacterial Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-2-bacterial-infections-of-the-respiratory-tract
+M|4.2 Proteobacteria|https://openstax.org/books/microbiology/pages/4-2-proteobacteria
+# micro-immuno/myco
+M|22.2 Bacterial Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-2-bacterial-infections-of-the-respiratory-tract
+M|4.4 Gram-Positive Bacteria|https://openstax.org/books/microbiology/pages/4-4-gram-positive-bacteria
+M|2.4 Staining Microscopic Specimens|https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
+# micro-immuno/clos
+M|26.2 Bacterial Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-2-bacterial-diseases-of-the-nervous-system
+M|24.3 Bacterial Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-3-bacterial-infections-of-the-gastrointestinal-tract
+M|25.2 Bacterial Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems
+# micro-immuno/spir
+M|4.3 Nonproteobacteria Gram-Negative Bacteria and Phototrophic Bacteria|https://openstax.org/books/microbiology/pages/4-3-nonproteobacteria-gram-negative-bacteria-and-phototrophic-bacteria
+M|23.3 Bacterial Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-3-bacterial-infections-of-the-reproductive-system
+M|25.2 Bacterial Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems
+# biochem/fato
+A|24.3 Lipid Metabolism|https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism
+c|Fuel for later|https://pressbooks.lib.vt.edu/cellbio/chapter/fuel-for-later/
+# biochem/lips
+c|Lipoprotein metabolism and cholesterol synthesis|https://pressbooks.lib.vt.edu/cellbio/chapter/lipoprotein-metabolism-and-cholesterol-synthesis/
+c|Fuel for now|https://pressbooks.lib.vt.edu/cellbio/chapter/fuel-for-now/
+A|24.3 Lipid Metabolism|https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism
+# biochem/orga
+c|Fed and fasted state|https://pressbooks.lib.vt.edu/cellbio/chapter/fed-and-fasted-state/
+A|24.5 Metabolic States of the Body|https://openstax.org/books/anatomy-and-physiology-2e/pages/24-5-metabolic-states-of-the-body
+# biochem/amin
+c|Amino acid metabolism and heritable disorders|https://pressbooks.lib.vt.edu/cellbio/chapter/amino-acid-metabolism-and-heritable-disorders-of-degradation/
+c|Fuel for later|https://pressbooks.lib.vt.edu/cellbio/chapter/fuel-for-later/
+A|24.4 Protein Metabolism|https://openstax.org/books/anatomy-and-physiology-2e/pages/24-4-protein-metabolism
+# biochem/deri
+n|4 Amino acid metabolism and specialized products|https://pressbooks.lib.vt.edu/neuroscience/chapter/amino-acid-metabolism-and-specialized-products/
+c|Amino acid metabolism and heritable disorders|https://pressbooks.lib.vt.edu/cellbio/chapter/amino-acid-metabolism-and-heritable-disorders-of-degradation/
+c|Pentose phosphate pathway, purine and pyrimidine metabolism|https://pressbooks.lib.vt.edu/cellbio/chapter/pentose-phosphate-pathway-ppp-purine-and-pyrimidine-metabolism/
+# parasitology/intr
+M|5.1 Unicellular Eukaryotic Parasites|https://openstax.org/books/microbiology/pages/5-1-unicellular-eukaryotic-parasites
+M|5.2 Parasitic Helminths|https://openstax.org/books/microbiology/pages/5-2-parasitic-helminths
+M|15.4 Virulence Factors of Eukaryotic Pathogens|https://openstax.org/books/microbiology/pages/15-4-virulence-factors-of-eukaryotic-pathogens
+# parasitology/nemi
+x|Ascariasis|https://www.cdc.gov/dpdx/ascariasis/index.html
+x|Trichuriasis|https://www.cdc.gov/dpdx/trichuriasis/index.html
+x|Hookworm|https://www.cdc.gov/dpdx/hookworm/index.html
+x|Strongyloidiasis|https://www.cdc.gov/dpdx/strongyloidiasis/index.html
+x|Enterobiasis|https://www.cdc.gov/dpdx/enterobiasis/index.html
+x|Capillariasis|https://www.cdc.gov/dpdx/intestinalcapillariasis/index.html
+# parasitology/nemt
+x|Toxocariasis|https://www.cdc.gov/dpdx/toxocariasis/index.html
+x|Angiostrongyliasis|https://www.cdc.gov/dpdx/angiostrongyliasis_can/index.html
+x|Anisakiasis|https://www.cdc.gov/dpdx/anisakiasis/index.html
+x|Gnathostomiasis|https://www.cdc.gov/dpdx/gnathostomiasis/index.html
+x|Trichinellosis|https://www.cdc.gov/dpdx/trichinellosis/index.html
+x|Lymphatic filariasis|https://www.cdc.gov/dpdx/lymphaticfilariasis/index.html
+x|Onchocerciasis|https://www.cdc.gov/dpdx/onchocerciasis/index.html
+x|Loiasis|https://www.cdc.gov/dpdx/loiasis/index.html
+# parasitology/trem
+x|Clonorchiasis|https://www.cdc.gov/dpdx/clonorchiasis/index.html
+x|Fascioliasis|https://www.cdc.gov/dpdx/fascioliasis/index.html
+x|Fasciolopsiasis|https://www.cdc.gov/dpdx/fasciolopsiasis/index.html
+x|Paragonimiasis|https://www.cdc.gov/dpdx/paragonimiasis/index.html
+x|Schistosomiasis|https://www.cdc.gov/dpdx/schistosomiasis/index.html
+# parasitology/cest
+x|Taeniasis|https://www.cdc.gov/dpdx/taeniasis/index.html
+x|Cysticercosis|https://www.cdc.gov/dpdx/cysticercosis/index.html
+x|Diphyllobothriasis|https://www.cdc.gov/dpdx/diphyllobothriasis/index.html
+x|Echinococcosis|https://www.cdc.gov/dpdx/echinococcosis/index.html
+x|Hymenolepiasis|https://www.cdc.gov/dpdx/hymenolepiasis/index.html
+# parasitology/intp
+x|Amebiasis|https://www.cdc.gov/dpdx/amebiasis/index.html
+x|Giardiasis|https://www.cdc.gov/dpdx/giardiasis/index.html
+x|Trichomoniasis|https://www.cdc.gov/dpdx/trichomoniasis/index.html
+x|Cryptosporidiosis|https://www.cdc.gov/dpdx/cryptosporidiosis/index.html
+x|Free-living amebic infections|https://www.cdc.gov/dpdx/freelivingamebic/index.html
+# parasitology/blop
+x|Malaria|https://www.cdc.gov/dpdx/malaria/index.html
+x|Toxoplasmosis|https://www.cdc.gov/dpdx/toxoplasmosis/index.html
+x|Trypanosomiasis, African|https://www.cdc.gov/dpdx/trypanosomiasisafrican/index.html
+x|Trypanosomiasis, American|https://www.cdc.gov/dpdx/trypanosomiasisamerican/index.html
+x|Leishmaniasis|https://www.cdc.gov/dpdx/leishmaniasis/index.html
+x|Babesiosis|https://www.cdc.gov/dpdx/babesiosis/index.html
+# parasitology/arth
+x|Ticks|https://www.cdc.gov/dpdx/ticks/index.html
+x|Fleas|https://www.cdc.gov/dpdx/fleas/index.html
+x|Pediculosis|https://www.cdc.gov/dpdx/pediculosis/index.html
+x|Scabies|https://www.cdc.gov/dpdx/scabies/index.html
+# epidemiology/epin
+e|1 What is Epidemiology?|https://open.oregonstate.education/epidemiology/chapter/what-is-epidemiology/
+P|12.1 Epidemiology Defined|https://openstax.org/books/population-health/pages/12-1-epidemiology-defined
+P|2.5 Levels of Prevention|https://openstax.org/books/population-health/pages/2-5-levels-of-prevention
+# epidemiology/meas
+e|2 Measures of Disease Frequency|https://open.oregonstate.education/epidemiology/chapter/measures-of-disease-frequency/
+P|12.5 Epidemiologic Measures|https://openstax.org/books/population-health/pages/12-5-epidemiologic-measures
+M|16.1 The Language of Epidemiologists|https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists
+# epidemiology/dyna
+M|16.2 Tracking Infectious Diseases|https://openstax.org/books/microbiology/pages/16-2-tracking-infectious-diseases
+M|16.3 Modes of Disease Transmission|https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission
+P|13.2 Types of Infectious Disease Outbreaks|https://openstax.org/books/population-health/pages/13-2-types-of-infectious-disease-outbreaks
+e|3 Surveillance|https://open.oregonstate.education/epidemiology/chapter/surveillance/
+# epidemiology/scre
+e|11 Screening and Diagnostic Testing|https://open.oregonstate.education/epidemiology/chapter/screening-and-diagnostic-testing/
+# epidemiology/tria
+e|9 Study Designs Revisited|https://open.oregonstate.education/epidemiology/chapter/study-designs-revisited/
+P|12.4 Types of Study Design|https://openstax.org/books/population-health/pages/12-4-types-of-study-design
+# epidemiology/desi
+e|4 2 x 2 Tables, Study Design, and Measures of Association|https://open.oregonstate.education/epidemiology/chapter/introduction-to-2x2-tables-epidemiologic-study-design-and-measures-of-association/
+e|9 Study Designs Revisited|https://open.oregonstate.education/epidemiology/chapter/study-designs-revisited/
+P|12.4 Types of Study Design|https://openstax.org/books/population-health/pages/12-4-types-of-study-design
+# epidemiology/risk
+e|4 2 x 2 Tables, Study Design, and Measures of Association|https://open.oregonstate.education/epidemiology/chapter/introduction-to-2x2-tables-epidemiologic-study-design-and-measures-of-association/
+e|5 Random Error|https://open.oregonstate.education/epidemiology/chapter/random-error/
+# epidemiology/bias
+e|6 Bias|https://open.oregonstate.education/epidemiology/chapter/bias/
+e|7 Confounding|https://open.oregonstate.education/epidemiology/chapter/confounding/
+e|8 Effect Modification|https://open.oregonstate.education/epidemiology/chapter/effect-modification/
+# epidemiology/caus
+e|10 Causality and Causal Thinking in Epidemiology|https://open.oregonstate.education/epidemiology/chapter/causality-and-causal-thinking-in-epidemiology/
+# intro-human/body-overview
+A|1.2 Structural Organization of the Human Body|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body
+A|1.6 Anatomical Terminology|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology
+A|1.7 Medical Imaging|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging
+# intro-human/gamete-week12
+A|28.1 Fertilization|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization
+A|28.2 Embryonic Development|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development
+B|11.1 The Process of Meiosis|https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
+# intro-human/week3-folding
+A|28.2 Embryonic Development|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development
+w|Week 3|https://embryology.med.unsw.edu.au/embryology/index.php/Week_3
+# intro-human/cavity-week48
+A|28.2 Embryonic Development|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development
+A|28.3 Fetal Development|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development
+# intro-human/fetal-placenta
+A|28.3 Fetal Development|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development
+A|28.4 Changes During Pregnancy, Labor, and Birth|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth
+# intro-human/pharyngeal-arch
+w|Pharyngeal arches|https://embryology.med.unsw.edu.au/embryology/index.php/Pharyngeal_arches
+# intro-human/synapse
+A|12.5 Communication Between Neurons|https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons
+u|1.5 Mechanisms of Neurotransmitter Release|https://nba.uth.tmc.edu/neuroscience/s1/chapter05.html
+u|1.6 Synaptic Transmission in the Central Nervous System|https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html
+n|2 Neurotransmitters: ACh, glutamate, GABA, and glycine|https://pressbooks.lib.vt.edu/neuroscience/chapter/neurotransmitters-ach-glutamate-gaba-and-glycine/
+# intro-human/histo-general
+A|4.2 Epithelial Tissue|https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue
+A|4.3 Connective Tissue Supports and Protects|https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects
+d|Chapter 1 Tissue Preparation and Microscopy|https://digitalhistology.org/review-textbook/
+d|Chapter 3 Epithelial Tissues|https://digitalhistology.org/review-textbook/
+d|Chapter 4 Connective Tissue|https://digitalhistology.org/review-textbook/
+# musculoskeletal/bone-skull
+A|7.2 The Skull|https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull
+A|6.2 Bone Classification|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification
+A|9.1 Classification of Joints|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints
+# musculoskeletal/axial
+A|7.3 The Vertebral Column|https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column
+A|7.4 The Thoracic Cage|https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage
+A|8.3 The Pelvic Girdle and Pelvis|https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis
+# musculoskeletal/appendicular
+A|8.2 Bones of the Upper Limb|https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb
+A|8.4 Bones of the Lower Limb|https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb
+A|9.5 Types of Body Movements|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
+A|9.6 Anatomy of Selected Synovial Joints|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints
+# musculoskeletal/membrane
+A|3.1 The Cell Membrane|https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane
+A|12.4 The Action Potential|https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential
+u|1.1 Resting Potentials & Action Potentials|https://nba.uth.tmc.edu/neuroscience/s1/chapter01.html
+u|1.2 Ionic Mechanisms of Action Potentials|https://nba.uth.tmc.edu/neuroscience/s1/chapter02.html
+# musculoskeletal/muscle-general
+A|11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
+A|11.2 Naming Skeletal Muscles|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-2-naming-skeletal-muscles
+# musculoskeletal/head-back
+A|11.3 Axial Muscles of the Head, Neck, and Back|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back
+# musculoskeletal/upper-limb
+A|11.5 Muscles of the Pectoral Girdle and Upper Limbs|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+# musculoskeletal/trunk
+A|11.4 Axial Muscles of the Abdominal Wall, and Thorax|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax
+# musculoskeletal/lower-limb
+A|11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs
+# musculoskeletal/bone-histo
+A|6.3 Bone Structure|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure
+A|6.4 Bone Formation and Development|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development
+A|6.5 Fractures: Bone Repair|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair
+d|Chapter 5 Supporting Connective Tissue (Cartilage and Bone)|https://digitalhistology.org/review-textbook/
+# musculoskeletal/muscle-histo
+A|10.2 Skeletal Muscle|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle
+A|10.7 Cardiac Muscle Tissue|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue
+A|10.8 Smooth Muscle|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-8-smooth-muscle
+d|Chapter 7 Muscle Tissue|https://digitalhistology.org/review-textbook/
+# musculoskeletal/muscle-physio
+A|10.3 Muscle Fiber Contraction and Relaxation|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+A|10.4 Nervous System Control of Muscle Tension|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension
+A|10.5 Types of Muscle Fibers|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers
+u|1.4 Synaptic Transmission at the Skeletal Neuromuscular Junction|https://nba.uth.tmc.edu/neuroscience/s1/chapter04.html
+# musculoskeletal/msk-embryo
+A|7.5 Embryonic Development of the Axial Skeleton|https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton
+A|8.5 Development of the Appendicular Skeleton|https://openstax.org/books/anatomy-and-physiology-2e/pages/8-5-development-of-the-appendicular-skeleton
+A|10.9 Development and Regeneration of Muscle Tissue|https://openstax.org/books/anatomy-and-physiology-2e/pages/10-9-development-and-regeneration-of-muscle-tissue
+# cardiopulmonary/cardiac-cycle
+A|19.2 Cardiac Muscle and Electrical Activity|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity
+A|19.3 Cardiac Cycle|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
+A|19.4 Cardiac Physiology|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+A|20.2 Blood Flow, Blood Pressure, and Resistance|https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance
+h|5 Heart Sounds and Murmurs|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-5-heart-sounds-and-murmurs/
+# cardiopulmonary/heart-anat
+A|19.1 Heart Anatomy|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+h|7 Ischemic Heart Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-7-ischemic-heart-disease/
+# cardiopulmonary/arteries
+A|20.5 Circulatory Pathways|https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways
+# cardiopulmonary/cv-histo
+A|20.1 Structure and Function of Blood Vessels|https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels
+d|Chapter 10 Cardiovascular System|https://digitalhistology.org/review-textbook/
+# cardiopulmonary/cv-embryo
+A|19.5 Development of the Heart|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-5-development-of-the-heart
+A|20.6 Development of Blood Vessels and Fetal Circulation|https://openstax.org/books/anatomy-and-physiology-2e/pages/20-6-development-of-blood-vessels-and-fetal-circulation
+h|6 Congenital Heart Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-6-congenital-heart-disease/
+# cardiopulmonary/blood
+A|18.3 Erythrocytes|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
+A|18.4 Leukocytes and Platelets|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets
+A|18.5 Hemostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis
+d|Chapter 6 Blood and Hemopoiesis|https://digitalhistology.org/review-textbook/
+# cardiopulmonary/lymphatic
+A|21.1 Anatomy of the Lymphatic and Immune Systems|https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems
+d|Chapter 14 Lymphatic System|https://digitalhistology.org/review-textbook/
+# cardiopulmonary/resp-anat
+A|22.1 Organs and Structures of the Respiratory System|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system
+A|22.2 The Lungs|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs
+# cardiopulmonary/resp-histo
+A|22.1 Organs and Structures of the Respiratory System|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system
+A|22.7 Embryonic Development of the Respiratory System|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-7-embryonic-development-of-the-respiratory-system
+d|Chapter 13 Respiratory System|https://digitalhistology.org/review-textbook/
+# cardiopulmonary/resp-physio
+A|22.3 The Process of Breathing|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+A|22.5 Transport of Gases|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases
+l|2 Mechanics of the Lungs|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/mechanics-of-the-lungs/
+l|13 Ventilation and Perfusion|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/ventilation-and-perfusion/
+l|14 The Alveolar Gas Equation and Alveolar–Arterial PO2 Difference|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/the-alveolar-gas-equation-and-alveolar-arterial-po2-difference/
+l|16 Gas Transport|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/gas-transport/
+# cardiopulmonary/resp-control
+l|17 Control of Breathing|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/control-of-breathing/
+l|3 Lung Volumes and Compliance|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/lung-volumes-and-compliance/
+A|22.6 Modifications in Respiratory Functions|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-6-modifications-in-respiratory-functions
+# neuroscience/neuro-intro
+A|13.1 The Embryologic Perspective|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective
+A|13.2 The Central Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system
+A|13.3 Circulation and the Central Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system
+u|2.1 Overview of the Nervous System|https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html
+# neuroscience/cn-eye
+A|16.3 The Cranial Nerve Exam|https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam
+A|15.2 Autonomic Reflexes and Homeostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis
+u|3.7 Ocular Motor System|https://nba.uth.tmc.edu/neuroscience/s3/chapter07.html
+# neuroscience/cn-578
+A|16.3 The Cranial Nerve Exam|https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam
+A|13.4 The Peripheral Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system
+# neuroscience/cn-9to12
+A|16.3 The Cranial Nerve Exam|https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam
+A|13.4 The Peripheral Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system
+# neuroscience/pns
+A|13.4 The Peripheral Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system
+u|2.3 Anatomy of the Spinal Cord|https://nba.uth.tmc.edu/neuroscience/s2/chapter03.html
+# neuroscience/memory
+u|4.7 Learning and Memory|https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html
+u|4.8 Higher Cortical Functions: Language|https://nba.uth.tmc.edu/neuroscience/s4/chapter08.html
+u|4.9 Higher Cortical Functions: Association and Executive Processing|https://nba.uth.tmc.edu/neuroscience/s4/chapter09.html
+u|1.7 Synaptic Plasticity|https://nba.uth.tmc.edu/neuroscience/s1/chapter07.html
+# neuroscience/eye
+A|14.1 Sensory Perception|https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception
+u|2.14 Visual Processing: Eye and Retina|https://nba.uth.tmc.edu/neuroscience/s2/chapter14.html
+u|2.15 Visual Processing: Cortical Pathways|https://nba.uth.tmc.edu/neuroscience/s2/chapter15.html
+d|Chapter 19 Eye|https://digitalhistology.org/review-textbook/
+# neuroscience/ear
+u|2.12 Auditory System: Structure and Function|https://nba.uth.tmc.edu/neuroscience/s2/chapter12.html
+u|2.13 Auditory System: Pathways and Reflexes|https://nba.uth.tmc.edu/neuroscience/s2/chapter13.html
+u|2.10 Vestibular System: Structure and Function|https://nba.uth.tmc.edu/neuroscience/s2/chapter10.html
+d|Chapter 20 Ear|https://digitalhistology.org/review-textbook/
+# neuroscience/ans
+A|15.1 Divisions of the Autonomic Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system
+A|15.2 Autonomic Reflexes and Homeostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis
+A|15.4 Drugs that Affect the Autonomic System|https://openstax.org/books/anatomy-and-physiology-2e/pages/15-4-drugs-that-affect-the-autonomic-system
+u|4.3 Central Control of the Autonomic Nervous System & Thermoregulation|https://nba.uth.tmc.edu/neuroscience/s4/chapter03.html
+# neuroscience/motor
+u|3.1 Motor Units and Muscle Receptors|https://nba.uth.tmc.edu/neuroscience/s3/chapter01.html
+u|3.2 Spinal Reflexes and Descending Motor Pathways|https://nba.uth.tmc.edu/neuroscience/s3/chapter02.html
+u|3.4 Basal Ganglia|https://nba.uth.tmc.edu/neuroscience/s3/chapter04.html
+u|3.5 Cerebellum|https://nba.uth.tmc.edu/neuroscience/s3/chapter05.html
+A|14.3 Motor Responses|https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses
+# neuroscience/sensory
+A|14.2 Central Processing|https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing
+u|2.4 Somatosensory Pathways|https://nba.uth.tmc.edu/neuroscience/s2/chapter04.html
+u|2.6 Pain Principles|https://nba.uth.tmc.edu/neuroscience/s2/chapter06.html
+u|2.9 Chemical Senses: Olfaction and Gustation|https://nba.uth.tmc.edu/neuroscience/s2/chapter09.html
+# neuroscience/limbic
+u|4.1 Hypothalamus: Structural Organization|https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html
+u|4.4 Central Control of Feeding Behavior|https://nba.uth.tmc.edu/neuroscience/s4/chapter04.html
+u|4.5 Limbic System: Hippocampus|https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html
+u|4.6 Limbic System: Amygdala|https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html
+# neuroscience/eeg
+A|16.2 The Mental Status Exam|https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam
+u|1.6 Synaptic Transmission in the Central Nervous System|https://nba.uth.tmc.edu/neuroscience/s1/chapter06.html
+# digestive/skin
+A|5.1 Layers of the Skin|https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
+A|5.2 Accessory Structures of the Skin|https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin
+d|Chapter 11 Skin (Integumentary System)|https://digitalhistology.org/review-textbook/
+# digestive/gi-anat-1
+A|23.3 The Mouth, Pharynx, and Esophagus|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus
+A|23.4 The Stomach|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach
+A|23.1 Overview of the Digestive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system
+# digestive/gi-anat-2
+A|23.5 The Small and Large Intestines|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines
+A|23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+# digestive/gi-histo
+A|23.1 Overview of the Digestive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system
+A|23.5 The Small and Large Intestines|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines
+d|Chapter 12 Digestive System|https://digitalhistology.org/review-textbook/
+# digestive/gi-physio
+A|23.2 Digestive System Processes and Regulation|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation
+A|23.4 The Stomach|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach
+A|23.7 Chemical Digestion and Absorption: A Closer Look|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look
+# renal-endo-repro/renal-anat
+A|25.2 Gross Anatomy of Urine Transport|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport
+A|25.3 Gross Anatomy of the Kidney|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney
+# renal-endo-repro/renal-histo
+A|25.4 Microscopic Anatomy of the Kidney|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney
+d|Chapter 15 Urinary System|https://digitalhistology.org/review-textbook/
+# renal-endo-repro/renal-physio
+A|25.5 Physiology of Urine Formation|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation
+A|25.6 Tubular Reabsorption|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption
+A|25.8 Endocrine Regulation of Kidney Function|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function
+A|26.4 Acid-Base Balance|https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance
+l|12 Alkalosis and Acidosis|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/alkalosis-and-acidosis/
+# renal-endo-repro/male-repro
+A|27.1 Anatomy and Physiology of the Testicular Reproductive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+d|Chapter 17 Male Reproductive System|https://digitalhistology.org/review-textbook/
+# renal-endo-repro/female-repro
+A|27.2 Anatomy and Physiology of the Ovarian Reproductive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system
+A|27.3 Development of the Male and Female Reproductive Systems|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-3-development-of-the-male-and-female-reproductive-systems
+d|Chapter 18 Female Reproductive System|https://digitalhistology.org/review-textbook/
+# renal-endo-repro/endo-anat
+A|17.3 The Pituitary Gland and Hypothalamus|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus
+A|17.4 The Thyroid Gland|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland
+A|17.6 The Adrenal Glands|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands
+d|Chapter 16 Endocrine System|https://digitalhistology.org/review-textbook/
+# renal-endo-repro/endo-physio
+A|17.2 Hormones|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones
+A|17.5 The Parathyroid Glands|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands
+A|17.9 The Endocrine Pancreas|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
+A|6.7 Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-7-calcium-homeostasis-interactions-of-the-skeletal-system-and-other-organ-systems

@@ -30,3 +30,5 @@
 | SAM | 幾乎所有甲基化 |
 
 【必背】B12 兩個反應：==methionine synthase、methylmalonyl-CoA mutase==。葉酸缺乏==沒有 methylmalonic acid 升高==，B12 缺乏才有。
+
+【必背】拆成 pyruvate 又放出 H₂S 的是 ==Cys==；Pro、Arg 由 ==glutamate== 做。

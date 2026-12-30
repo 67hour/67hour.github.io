@@ -62,4 +62,11 @@ if shutil.which("node"):
     for f in [*(R.parent/"assets").glob("*.js"), R.parent/"sw.js"]:
         r = subprocess.run(["node", "--check", str(f)], capture_output=True, text=True)
         if r.returncode: bad.append(f"程式語法錯誤 {f.name}：{r.stderr.splitlines()[-4:]}")
+for f in R.glob("*/*.teach.txt"):
+    t = f.read_text(encoding="utf-8")
+    if m := re.search(r"^::order (.*)$", t, re.M):
+        if sorted(m[1].split(","), key=int) != [str(i + 1) for i in range(len(re.findall(r"^## ", t, re.M)))]: bad.append(f"節的順序不對 {f.name}")
+import learn
+z = learn.zero(); g = learn.gloss(z); b, o = learn.more(); bad += learn.bad
+if (R / "learn.json").read_text(encoding="utf-8") != json.dumps({"zero": z, "gloss": g, "books": b, "open": o}, ensure_ascii=False, separators=(",", ":")): bad.append("learn.json 不是最新的，先跑 tools/learn.py")
 print("\n".join(bad) or f"通過，共 {n} 題，另有認圖 {occ} 題、課文圖 {pics} 張"); sys.exit(bool(bad))

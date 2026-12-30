@@ -14,6 +14,12 @@
 
 【易錯陷阱】Kinase 是==轉移酶==，phosphatase 是==水解酶==。
 
+【必背】[S] ≫ Km 是==零級==反應；[S] ≪ Km 時的速率常數是 ==kcat/Km==。
+
+【易錯陷阱】Biotin、lipoate、PLP 都接在酵素的 ==Lys== 上，不是 Cys。
+
+【必背】照光後 ==11-cis==-retinal 變成 ==all-trans==-retinal；維生素 K 讓 Glu 能抓住 ==Ca²⁺==。
+
 ## 三種可逆抑制
 
 | | 接在哪 | Km | Vmax | 雙倒數圖 |

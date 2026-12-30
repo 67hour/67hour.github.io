@@ -24,3 +24,5 @@
 | 次級主動 | 用離子梯度 | SGLT1、Na⁺/Ca²⁺ 交換器 |
 
 【臨床連結】Digoxin 擋 Na⁺/K⁺-ATPase → 細胞內 Na⁺↑ → Na⁺/Ca²⁺ 交換變慢 → ==Ca²⁺↑、心臟收縮變強==。
+
+【必背】釘在膜外面的脂質是 ==GPI==；Ras 靠 ==prenylation== 釘在膜的細胞質面。

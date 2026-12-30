@@ -7,13 +7,30 @@ Pyruvate 進粒線體，被 PDC 剪掉一個碳，變成 acetyl-CoA。**回不�
 ::vs 關：磷酸化|kinase 動手;ATP、NADH、acetyl-CoA 多，表示能量夠 || 開：去磷酸化|phosphatase 動手;Ca²⁺（肌肉在動）、胰島素（有糖）
 Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打開 pyruvate carboxylase，改去做 OAA。
 **PDC 缺乏**的孩子 pyruvate 走不進 TCA，乳酸堆積，要吃**高脂生酮飲食**，從 acetyl-CoA 進去。B₁ 缺乏也卡在這裡。
+**PDC 三個酵素接力，產物依序出來**：
+::flow E1（TPP）|放出 **CO₂** > E2（**lipoate**）|搬乙醯基給 CoA，放出 **acetyl-CoA** > E3（FAD）|把 lipoate 變回氧化型，最後把電子給 **NAD⁺ → NADH**
+**Lipoate** 用醯胺鍵接在 E2 的 **Lys** 上，像一隻手臂在三個酵素間擺動。它的兩個硫：氧化時連成雙硫鍵，接了乙醯基就還原成兩個 −SH。把它再氧化的是 E3 的 **FAD**，電子最後給 **NAD⁺，不是 NADP**。不用 PLP。
+**開關再理一次**：NADH、acetyl-CoA、ATP 叫 **PDH kinase** 動手，PDC 關。**胰島素、Ca²⁺ 叫 PDH phosphatase 動手，PDC 開**。所以胰島素不會透過 phosphatase 抑制它。
 ::q bn-27,bn-28
 ::ask 酒癮病人昏迷，為什麼要先給 B1 再給葡萄糖？ || 沒有 TPP，PDC 動不了。先給糖會把剩下的 B1 用光，腦部更缺能量，可能引發 Wernicke 腦病變。
 ## 2. TCA：轉一圈，收四次電子
 ::flow 2C＋4C|citrate（6C） > 5C|放 CO₂、NADH > 4C|放 CO₂、NADH > 回到 OAA|GTP、FADH₂、NADH
 一圈：**3 NADH、1 FADH₂、1 GTP、2 CO₂**。
+| 步 | 變成什麼 | 酵素 | 得到／記什麼 |
+|---|---|---|---|
+| 1 | OAA ＋ acetyl-CoA → citrate | Citrate synthase | **不可逆** |
+| 2 | Citrate → isocitrate | Aconitase | OH 換位置 |
+| 3 | Isocitrate → α-ketoglutarate | **Isocitrate dehydrogenase** | **NADH**、CO₂；**不可逆**，主要的開關 |
+| 4 | α-Ketoglutarate → succinyl-CoA | α-Ketoglutarate dehydrogenase | **NADH**、CO₂；**不可逆**；五個輔因子和 PDC 一樣 |
+| 5 | Succinyl-CoA → succinate | Succinyl-CoA synthetase | **GTP** |
+| 6 | Succinate → fumarate | Succinate dehydrogenase | **FADH₂** |
+| 7 | Fumarate → malate | Fumarase | 加一個水 |
+| 8 | Malate → OAA | Malate dehydrogenase | **NADH**，回到起點 |
 ::img o2971|1270x1406|檸檬酸循環|3、4、8 得 NADH，6 得 FADH₂，5 得 GTP。3 和 4 同時放出 CO₂。粉紅色是剛進來的兩個碳：第一圈放掉的不是它們。
 控制在三個不可逆步驟：citrate synthase、**isocitrate dehydrogenase**、α-ketoglutarate dehydrogenase。能量多（ATP、NADH）就慢下來。Succinate → fumarate 是可逆的。
+**Aconitase 怎麼把 citrate 變成 isocitrate？** 先**拿掉一個水**，再從另一邊**加回水**，OH 就換了位置。為什麼要換？因為 citrate 的 OH 在三級碳上，不能氧化；換成 isocitrate 才能走下一步。
+**三個不可逆**的開頭就是 **citrate synthase**。Aconitase、fumarase、succinyl-CoA synthetase 都可逆。
+**Succinate dehydrogenase** 是唯一嵌在**粒線體內膜**上的 TCA 酵素，它同時就是電子傳遞鏈的 **complex II**。
 ::q n-bio-15,bn-33
 **Aconitase** 用鐵硫簇當活性中心，這就是考古說的 Fe。
 ::q bn-34
@@ -29,9 +46,17 @@ NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈
 | 脂肪酸 β 氧化的 FADH₂ | ETF → CoQ |
 | 甘油-3-磷酸穿梭 | CoQ |
 所以「都從 I 進來」是錯的。
+**細胞質的 NADH 怎麼進粒線體？** NADH 自己過不了內膜，只能把**電子**託人帶進去。有兩種接駁車：
+::vs 蘋果酸–天門冬胺酸穿梭（malate–aspartate shuttle）|肝、腎、心臟;電子進去後還是 **NADH**，從 I 開始走;約 2.5 ATP || 甘油-3-磷酸穿梭（glycerol-3-phosphate shuttle）|骨骼肌、腦;電子直接交給 **CoQ**，跳過 I;約 1.5 ATP
+所以一個葡萄糖完全燒掉是 **30 或 32 個 ATP**，差別就在糖解那 2 個 NADH 坐哪一台車。
+**電子順著走一遍**：NADH → I →（CoQ）→ III →（**cytochrome c**）→ IV → O₂。CoQ 和 cytochrome c 是兩個會跑的搬運工。
+**Complex IV 又叫 cytochrome c oxidase**：cytochrome c 在這裡把電子交出去，自己被**氧化**；氧拿到電子變成**水**。
+**塞住某一站，看上游和下游**：上游的都塞滿電子，停在**還原態**；下游的電子都流光，停在**氧化態**。例如擋住 complex III：**NADH、CoQ 是還原態**，cytochrome c 是氧化態。
 ::q bn-36,bn-37
 ## 4. ATP synthase：水車
 質子累積在外面，想流回來。流過 ATP synthase 時推它轉，轉的力量主要是讓做好的 ATP **放開**。
+**做一個 ATP 要幾個 H⁺？** 看水車的構造：c-ring 有幾個 c，轉一圈就要幾個 H⁺；上面有幾組 αβ，轉一圈就做幾個 ATP。
+題目給 c 有 12 個、αβ 有 6 組：12 ÷ 6 ＝ **2 個 H⁺ 做 1 個 ATP**。人的是 c 8 個、αβ 3 組，約 2.7 個，再加上搬 Pi 進來的 1 個，大約 4 個。這就是 NADH（推 10 個）約等於 2.5 ATP 的由來。
 ## 5. 堵住和漏水：看耗氧就會分
 ::vs 堵住：耗氧下降|I：rotenone;III：antimycin A;IV：CN⁻、CO;ATP synthase：oligomycin || 漏水：耗氧上升|DNP、UCP1（棕色脂肪）;質子漏回來，沒經過水車;ATP 少、**發熱**
 **Oligomycin** 堵水車，質子塞住，耗氧停；再加 **DNP** 讓質子漏掉，電子又能走，**耗氧恢復還更快**，但不做 ATP。
