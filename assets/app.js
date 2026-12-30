@@ -187,6 +187,8 @@ const openRun=(items,o)=>{const id=newRun(items,o);history.replaceState(history.
 /* 沒做過的先，再來答錯過的，最後是答對過的；同一類裡考古優先 */
 const rank=q=>!S.q[q.key]?0:S.q[q.key].l===0?1:2,byNeed=l=>shuffle(l).sort((a,b)=>rank(a)-rank(b)||isPast(b)-isPast(a));
 /* 每題都對到上課的某一節：r＝[科目/章/s節, 節名]。國考題是用文字比對的，不算進章節統計 */
+/* 逐題讀過、確定課文有教的國考科目 */
+const natSure=k=>/^nat-1\/(anat|embryo|histo|physio)\//.test(k);
 const secKey=q=>q.r&&!q.key.startsWith("nat-1/")&&/\/s\d+$/.test(q.r[0])?q.r[0]:null;
 function secStats(qs){
   const m={};for(const q of qs){const k=secKey(q);if(!k)continue;const x=m[k]||=({k,t:q.r[1],qs:[],past:0,done:0,good:0});x.qs.push(q);x.past+=isPast(q);const h=S.q[q.key];if(h){x.done++;x.good+=h.l}}
@@ -308,7 +310,7 @@ const inl=(tag,t)=>{const e=el(tag,{});e.innerHTML=html(marked.parseInline(Strin
 const extra=x=>[x.note?el("p",{},el("b",{},"校對備註　"),inl("span",x.note)):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null,x.by?el("p",{class:"mut"},Guide.credit(x.by,x.lic,x.page)):null,Trust.q(x)];
 const whys=(x,sel)=>x.why?el("ul",{class:"whys"},x.why.map((t,i)=>t?el("li",{class:x.ans.includes(i)?"ok":sel?.includes(i)?"no":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),inl("span",Terms.fix(t,x.key))):null)):null;
 /* 答完題回到教材的那一節；國考題是用文字比對找的，所以說「可能相關」 */
-const backto=(x,ok,more)=>el("div",{class:"backto"},x.r?el("a",{href:"#/"+x.r[0]},el("small",{},x.key.startsWith("nat-1/")?"可能相關的上課內容":ok?"上課在這一節":"回去讀這一節"),el("b",{},x.r[1])):null,ok&&!more?null:el("p",{class:"mut"},(ok?"":"已放進錯題本。")+(more||"")));
+const backto=(x,ok,more)=>el("div",{class:"backto"},x.r?el("a",{href:"#/"+x.r[0]},el("small",{},x.r[2]?"這題考的在這一節":x.key.startsWith("nat-1/")?"可能相關的上課內容":ok?"上課在這一節":"回去讀這一節"),el("b",{},x.r[1])):null,ok&&!more?null:el("p",{class:"mut"},(ok?"":"已放進錯題本。")+(more||"")));
 /* 順序固定：對錯和正解、為什麼、每個選項、回教材、出處 */
 const explain=(x,ok,plain,sel,here,more)=>(x.occ&&occOpen(x.key),el("div",{class:"ex"},plain?inl("p","正解 "+letters(x)):el("p",{class:"verdict "+(ok?"ok":"no")},el("b",{},ok?"答對了":"答錯了"),ok?null:el("span",{},"正解 "+letters(x))),x.any?el("p",{},isNat(x)?"官方公告這些答案都給分。":"這幾個答案都算對。"):null,x.explain?inl("p","**為什麼**　"+Terms.fix(x.explain,x.key)):isNat(x)?el("p",{class:"mut"},"這題還沒有詳解"+(x.r?"，先看下面這一節。":"。")):null,whys(x,sel),plain||here?null:backto(x,ok,more),...extra(x)));
 const letters=x=>x.ans.map(i=>"ABCDEFGH"[i]).join(x.any?" 或 ":"、");
@@ -384,10 +386,9 @@ function examPage(s,c,d,kn){
   const k=s.id+"/"+c.id,qs=d.qs.filter(q=>!isNat(q)||isPast(q)),P=qs.filter(isPast),st=secStats(qs).sort((a,b)=>b.past-a.past||b.qs.length-a.qs.length),mx=Math.max(1,...st.map(x=>x.past)),src={};
   P.forEach(q=>{const n=q.source.replace(/^考古[ （(]*/,"").replace(/[）)]$/,"")||"考古";src[n]=(src[n]||0)+1});const K={};P.forEach(q=>{const n=KIND[kind(q)]||"一般題";K[n]=(K[n]||0)+1});
   const list=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([n,v])=>`${n} ${v}`).join("、"),rep=qs.filter(q=>q.rep?.length);
-  /* 國考：用文字比對對到各節，所以只說「可能相關」 */
   const N=Object.entries(d.nat||{}).map(([k0,l])=>({k0,l,t:k0?plain(d.teach.split(/^## /m)[+k0.slice(1)]?.split("\n")[0].replace(/^\d+\. /,"")||"整章"):"整章"})).sort((a,b)=>b.l.length-a.l.length),nn=N.reduce((a,x)=>a+x.l.length,0),nm=Math.max(1,...N.map(x=>x.l.length));
-  const natrun=(l,t)=>async()=>{const it=[];for(const x of l){const q=await find(x);q&&usable(q)&&it.push({q})}goRun(it.slice(0,20),{title:"國考："+t,back:["#/"+k+"/aim","回考點"],note:"可能相關的國考題。"})};
-  const nats=nn?el("section",{class:"exam1"},el("h2",{},"國考落在哪幾節"),el("p",{class:"mut"},`近年一階國考有 ${nn} 題可能和這章有關。點一列就練。`),el("ol",{class:"exlist"},N.map(x=>el("li",{},el("button",{type:"button",class:"exgo",onclick:natrun(x.l,x.t)},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.l.length/nm*100}%`})),el("small",{},`國考 ${x.l.length} 題`)),x.k0?el("a",{class:"lnk",href:`#/${k}/${x.k0}`,"aria-label":"讀「"+x.t+"」"},"讀這節"):null))),el("p",{class:"mut"},"用題目文字和教材比對出來的，少數可能不準。")):null;
+  const natrun=(l,t)=>async()=>{const it=[];for(const x of l){const q=await find(x);q&&usable(q)&&it.push({q})}goRun(it.slice(0,20),{title:"國考："+t,back:["#/"+k+"/aim","回考點"],note:l.every(natSure)?"這幾題考的就是這一節。":"和這一節有關的國考題。"})};
+  const nats=nn?el("section",{class:"exam1"},el("h2",{},"國考落在哪幾節"),el("p",{class:"mut"},(sn=>(sn?`近年一階國考考過這章 ${sn} 題`:"")+(nn>sn?`${sn?"，另有":"近年一階國考有"} ${nn-sn} 題可能相關`:"")+"。點一列就練。")(N.reduce((a,x)=>a+x.l.filter(natSure).length,0))),el("ol",{class:"exlist"},N.map(x=>el("li",{},el("button",{type:"button",class:"exgo",onclick:natrun(x.l,x.t)},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.l.length/nm*100}%`})),el("small",{},`國考 ${x.l.length} 題`)),x.k0?el("a",{class:"lnk",href:`#/${k}/${x.k0}`,"aria-label":"讀「"+x.t+"」"},"讀這節"):null))),el("p",{class:"mut"},"解剖、胚胎、組織、生理是逐題對過課文的；其他科用文字比對，少數可能不準。")):null;
   return [P.length?el("section",{class:"exam1"},el("h2",{},"考古落在哪幾節"),el("p",{class:"mut"},`這章收錄考古 ${P.length} 題，另有練習題 ${qs.length-P.length} 題。點一列就練那一節。`),
       el("ol",{class:"exlist"},st.map(x=>el("li",{},el("a",{class:"exgo",href:`#/sec/${x.k}`},el("b",{},x.t),el("span",{class:"exbar","aria-hidden":"true"},el("i",{style:`width:${x.past/mx*100}%`})),el("small",{},`考古 ${x.past} 題，可練 ${x.qs.length} 題，${told(x)}`)),el("a",{class:"lnk",href:"#/"+x.k,"aria-label":"讀「"+x.t+"」"},"讀這節")))),
       el("p",{class:"mut"},"怎麼問：",list(K),"。題源：",list(src),"。題目是依內容自動歸到各節，少數可能放錯。只反映收錄的考古，不代表今年會考。"),

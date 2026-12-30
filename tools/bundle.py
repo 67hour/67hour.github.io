@@ -16,7 +16,7 @@ NAT = {}
 def nat(sid):
     """國考題對到這一科哪一節：{章:{節:[題號…]}}。是用文字比對的，畫面會寫「可能相關」"""
     if not NAT:
-        for (s, i), (path, _) in REF().items():
+        for (s, i), (path, *_) in REF().items():
             if s != "nat-1": continue
             a = path.split("/")
             if len(a) > 1: NAT.setdefault(a[0], {}).setdefault(a[1], {}).setdefault(a[2] if len(a) > 2 else f"s{ref.SEC[i]}" if ref.SEC.get(i) else "", []).append(NK[i])

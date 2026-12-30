@@ -8,6 +8,7 @@
 三種肌纖維外面都有**肌內膜**。心肌核的兩端聚著肝醣和粒線體。間盤有三種接合：fascia adherens、desmosome、**gap junction**，沒有 tight junction。
 ::img 414|635x1068@切片：University of Michigan Medical School|三種肌肉的切片|(a) 骨骼肌：長、有橫紋、核在邊邊。(b) 平滑肌：沒有橫紋，核在中間。(c) 心肌：會分枝，核在中間，看得到深色的 intercalated disc。
 ::pic 1,2
+**肌梭（muscle spindle）**是藏在肌肉裡的長度計。它有自己的包膜，裡面裝的是**梭內肌纖維**：核袋纖維（nuclear bag）和核鏈纖維（nuclear chain），中間繞著 Ia 感覺神經的**環螺旋末梢（annulospiral ending）**。考題說的**運動終板（motor end plate）**，指的是 α 運動神經元在外面大條肌纖維（梭外肌）上的接頭，不在包膜裡。梭內肌由 γ 運動神經元另外管。
 ::q ms-9-12,ms-10-9
 ## 2. 三層包裝
 ::flow Epimysium|包整塊；緻密不規則 > Perimysium|包一束 > Endomysium|包一條；疏鬆

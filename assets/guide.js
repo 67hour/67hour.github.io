@@ -40,15 +40,16 @@ window.Guide=(()=>{
   function teach(src,g,flow,qs,nat){
     src=Terms.lesson(src,Guide.sid+"/"+(Guide.cid||""));
     const box=el("article",{class:"teach"}),heads=[];let buf=[];const st=Object.fromEntries(secStats(qs||[]).map(x=>[x.k.split("/s").pop(),x]));
-    /* 國考題是用文字比對對到這一節的，所以說「可能相關」 */
-    const natbar=i=>{const l=nat?.["s"+i];if(l)box.lastElementChild.append(el("button",{type:"button",class:"lnk",onclick:async()=>{const it=[];for(const k of l){const q=await find(k);q&&usable(q)&&it.push({q})}goRun(it,{title:"國考：這一節",back:[location.hash,"回教材"],note:"和這一節可能相關的國考題。"})}},`國考可能相關 ${l.length} 題`))};
+    /* 解剖、胚胎、組織、生理的國考題逐題對過課文，說「考過」；其他是用文字比對的，說「可能相關」 */
+    const natbar=i=>{const L=nat?.["s"+i];if(!L)return;const run=(l,note)=>async()=>{const it=[];for(const k of l){const q=await find(k);q&&usable(q)&&it.push({q})}goRun(it,{title:"國考："+heads[i-1].dataset.t,back:[location.hash,"回教材"],note})},a=L.filter(natSure),b=L.filter(k=>!natSure(k)),bar=box.lastElementChild;
+      if(a.length)bar.append(el("button",{type:"button",class:"lnk",onclick:run(a,"這幾題考的就是這一節。")},`國考考過 ${a.length} 題`));if(b.length)bar.append(el("button",{type:"button",class:"lnk",onclick:run(b,"和這一節可能相關的國考題。")},`國考可能相關 ${b.length} 題`))};
     /* 每一節讀完，接著練這一節的題目 */
     const close=()=>{const x=st[heads.length];if(x?.past>=3)heads[heads.length-1].dataset.p=`考古 ${x.past} 題`;if(!x||heads[heads.length-1].textContent.includes("想深一層")){if(nat?.["s"+heads.length]){box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"國考考過這一節"))));natbar(heads.length)}return}box.append(el("div",{class:"secbar"},el("p",{},el("b",{},"這一節考過什麼"),el("span",{},(x.past?`考古 ${x.past} 題`:`練習 ${x.qs.length} 題`)+"，"+(x.done?`現在會 ${x.good} / ${x.done}`:"你還沒測過"))),el("a",{class:"btn",href:"#/sec/"+x.k},`練 ${Math.min(10,x.qs.length)} 題`)));natbar(heads.length)};
     const cut=(t,c)=>{const i=t.indexOf(c);return i<0?[t.trim(),""]:[t.slice(0,i).trim(),t.slice(i+c.length).trim()]};
     const flush=()=>{const t=buf.join("\n").trim();buf=[];if(t)box.append(md(t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/^([^\n>#|-].*)$/gm,"$1\n").replace(/^(\|.*)\n(?=[^\n|])/gm,"$1\n\n").replace(/^(- .*)\n(?=[^\n -])/gm,"$1\n\n")))};
     for(const l of src.split("\n")){
       const m=/^::(\w+) ?(.*)$/.exec(l);
-      if(l.startsWith("## ")){flush();if(heads.length)close();const h=el("h2",{},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
+      if(l.startsWith("## ")){flush();if(heads.length)close();const h=el("h2",{"data-t":plain(l.slice(3).replace(/^\d+\. /,""))},l.slice(3));heads.push(h);box.append(h);if(heads.length===1)h.before(el("div",{class:"route"}));continue}
       if(l.startsWith("> ")){box.append(el("p",{class:"lead"},bold(l.slice(2))));continue}
       if(!m){buf.push(l);continue}
       flush();const [,k,x]=m;

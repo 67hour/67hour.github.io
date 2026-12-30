@@ -37,6 +37,11 @@ def build():
             if sc > top[0]: top = (sc, k)
         return top[1], top[0]/full, top[0]
     out = {}
+    PIN, have = {}, {k: k for k, _ in S}
+    for l in (R.parent/"tools/pins.txt").read_text(encoding="utf-8").splitlines():
+        if l and l[0] != "#":
+            s, i, p = l.split(); a, n = p.rsplit("/s", 1); k = next((x for x in have if x[0]+"/"+x[1] == a and x[2] == int(n)), None)
+            if k: PIN[(s, i)] = k
     for f in sorted(R.glob("*/*.questions.json")):
         sid, cid = f.parent.name, f.name.split(".")[0]
         for q in json.loads(f.read_text(encoding="utf-8")):
@@ -46,8 +51,14 @@ def build():
                 if cid in ("path", "pharm"): to = BODY+["micro-immuno"]
                 k, r, sc = best(q, lambda k: k[0] in to)
                 if r < (.75 if cid in ("path", "pharm") else TH) or sc < SC: SEC[q["id"]] = k and k[2]; k = (k[0], k[1], 0, TT[k[:2]]) if k and cid not in ("path", "pharm", "micro") and r > .27 and sc > 14 else None
-            elif not k: k = best(q, lambda k: k[:2] == (sid, cid))[0]
+            elif not k: k = PIN.get((sid, q["id"])) or best(q, lambda k: k[:2] == (sid, cid))[0]
             if k: out[(sid, q["id"])] = [f"{k[0]}/{k[1]}"+(f"/s{k[2]}" if k[2] else ""), k[3]]
+    # 逐題讀過、確定課文有教的（tools/taught.txt），蓋掉用文字比對的結果。第三個值 1＝對過
+    T = {f"{s}/{c}/s{i}": t for (s, c, i, t), _ in S}
+    for l in (R.parent/"tools/taught.txt").read_text(encoding="utf-8").splitlines():
+        if l.startswith("#") or ":" not in l: continue
+        k, ids = l.split(":")
+        for x in ids.split(): out[("nat-1", x)] = [k, T[k], 1]; SEC.pop(x, None)
     return out
 if __name__ == "__main__":
     import random; o = build(); T = collections.Counter(k[0] for k in o); print(T)

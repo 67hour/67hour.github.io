@@ -2122,3 +2122,15 @@ A 型肝炎|hepatitis A
 血吸蟲卵|schistosome egg
 蛔蟲卵|Ascaris egg
 癲癇波|epileptiform discharge
+額葉眼動區|frontal eye field
+核仁|nucleolus
+蛋白酶體|proteasome
+頂蓋前區|pretectal area
+內側縱束|medial longitudinal fasciculus
+終紋|stria terminalis
+疑核|nucleus ambiguus
+屈拇趾長肌|flexor hallucis longus
+載距突|sustentaculum tali
+會陰深隙|deep perineal pouch
+淨過濾壓|net filtration pressure
+前脈絡叢動脈|anterior choroidal artery
