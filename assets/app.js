@@ -904,7 +904,7 @@ const LAND=matchMedia("(max-height:480px) and (min-width:560px) and (orientation
 /* 平板橫放：題目在左頁不動，詳解出現在右頁；題目已經捲過頭才拉回來 */
 const padTop=(box,o)=>{o.scrollTop=0;const c=box.querySelector(".stem,.fxq")||o,y=c.getBoundingClientRect().top;if(y<70)scrollBy({top:y-90,behavior:"instant"});o.style.maxHeight=Math.max(320,innerHeight-Math.max(12,o.getBoundingClientRect().top)-14)+"px"};
 /* 轉向後字會重排，回到轉之前畫面最上面的那一段（只剩一小條的不算）。做題、心智圖這種一頁就看得完的不用管 */
-{let top1=null,h1="",tm;const mark=()=>{const m=document.querySelector(".rdmain,.teach,.md");top1=null;h1=location.hash;if(!m||scrollY<120)return;const x=m.getBoundingClientRect().left+24;for(let y=70;y<innerHeight*.7&&!top1;y+=22)top1=document.elementsFromPoint(x,y).find(e=>m.contains(e)&&e.matches("p,li,h2,h3,tr,figure,dd,dt,summary")&&e.getBoundingClientRect().bottom>112)||null};
+{let top1=null,h1="",tm;const mark=()=>{const m=document.querySelector(".rdmain,.teach,.md");top1=null;h1=location.hash;if(!m||scrollY<120)return;const x=m.getBoundingClientRect().left+24;const t0=LAND.matches?14:70;for(let y=t0;y<innerHeight*.7&&!top1;y+=22)top1=document.elementsFromPoint(x,y).find(e=>m.contains(e)&&e.matches("p,li,h2,h3,tr,figure,dd,dt,summary")&&e.getBoundingClientRect().bottom>t0+42)||null};
 addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(mark,140)},{passive:true});
 matchMedia("(orientation:landscape)").addEventListener("change",()=>{const e=top1;clearTimeout(tm);if(!e?.isConnected||h1!==location.hash)return;const go=()=>{if(e.isConnected)scrollBy({top:e.getBoundingClientRect().top-(LAND.matches?14:64),behavior:"instant"})};requestAnimationFrame(()=>requestAnimationFrame(go));setTimeout(go,320)})}
 const plain=t=>t.replace(/\*\*|==/g,"");
