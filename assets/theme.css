@@ -89,7 +89,7 @@ html[data-mode=calm][data-theme]{
   & .front,& .front.one{display:block;padding:20px 0 24px}
   & .head{font-size:clamp(29px,8.6vw,38px)}& .setup .head{font-size:clamp(26px,7.6vw,33px);margin-bottom:14px}& .kick{margin-bottom:8px;font-size:14px}
   & .deck{font-size:17px;line-height:1.75;margin-bottom:18px}& .cta .pri{flex:1 1 auto}& .cta .lnk{flex:none}
-  & .setup .fld{margin-bottom:12px}& .setup .cta{margin-top:10px}& .setup .tabs button{padding:8px 14px}
+  & .setup .fld{margin-bottom:12px}& .setup .cta{margin-top:10px}& .setup .tabs button{padding:8px 14px}& .setup .fld[aria-label^="學期"] .tabs{gap:4px}& .setup .fld[aria-label^="學期"] .tabs button{padding:8px}
   & .side{border-left:0;padding:22px 0 0;margin-top:24px;border-top:1px solid var(--line)}& .goal p .mut{display:inline;margin-left:10px}& .goal p b{font-size:32px}
   
   & .front:not(.one) .todo2 li:last-child{border-bottom:1px solid var(--line)}

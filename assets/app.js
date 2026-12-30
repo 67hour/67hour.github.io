@@ -889,7 +889,7 @@ function setup(){
   const draw=()=>{const l=IX.subjects.filter(s=>s.term===term&&chapters(s).some(c=>c.ready));if(!l.some(s=>s.id===me.sid))me.sid="";const ex=S.exam[me.sid],d=ex>Date.now()?new Date(ex):0,pad=n=>String(n).padStart(2,"0");
     const day=el("input",{type:"date",id:"sd",onchange(){typed[me.sid]=this.value},value:me.sid in typed?typed[me.sid]:d?`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`:""});
     const pick=(name,o,v,f)=>el("div",{class:"fld",role:"group","aria-label":name},el("span",{},name),el("div",{class:"tabs"},o.map(([k,t])=>el("button",{type:"button","aria-pressed":String(k===v),onclick(){f(k);draw()}},t))));
-    box.replaceChildren(el("p",{class:"kick"},EDIT?"調整計畫":"第一次來"),EDIT?"":el("p",{class:"deck intro"},"北醫大一下到大二下的課文、考古題和錯題複習，不用註冊就能用。",el("a",{href:"#/start"},"先看怎麼用")),el("h2",{class:"head"},"你正在準備什麼？"),
+    box.replaceChildren(el("p",{class:"kick"},EDIT?"調整計畫":"第一次來"),EDIT?"":el("p",{class:"deck intro"},"北醫大一上到大二下的課文、考古題和錯題複習，不用註冊就能用。",el("a",{href:"#/start"},"先看怎麼用")),el("h2",{class:"head"},"你正在準備什麼？"),
       pick("學期或考試",IX.terms.filter(x=>IX.subjects.some(s=>s.term===x.id&&chapters(s).some(c=>c.ready))).map(x=>[x.id,x.title]),term,v=>term=v),
       l.length>1?pick("先讀哪一科",[["","都可以"],...l.map(s=>[s.id,s.title])],me.sid,v=>me.sid=v):"",
       el("details",{class:"opt2",open:more||EDIT||null,ontoggle(){more=this.open}},el("summary",{},"考試日期和每天時間（可不填）"),
