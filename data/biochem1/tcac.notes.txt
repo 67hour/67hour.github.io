@@ -21,3 +21,23 @@
 【臨床連結】缺 B1 時先給葡萄糖會讓 PDC 更缺 TPP，==先給 thiamine==。
 
 【必懂】電子傳遞鏈被擋住時，上游停在==還原態==，下游停在==氧化態==。
+
+【必背】ATP synthase 的三種形狀：==Loose、Tight、Open==；ATP 在 ==Tight== 做好，在 ==Open== 放出來。
+
+【必背】把 ATP 換出、ADP 換進的是 ==ANT==，被 ==atractyloside== 擋住。
+
+【必背】Antimycin A 擋 ==Complex III==；rotenone 擋 ==Complex I==；CN⁻、CO 擋 ==Complex IV==。
+
+【必背】Malonate 擋 ==succinate dehydrogenase==，堆積 ==succinate==；fluoroacetate 擋 ==aconitase==，堆積 ==citrate==。
+
+【必背】哺乳類最重要的補充反應：==pyruvate → OAA==，酵素 ==pyruvate carboxylase（biotin）==。
+
+【必懂】Acetyl-CoA 的羧基碳在第 ==2== 圈放出，甲基碳第 ==3== 圈才開始。
+
+【必背】清除活性氧：superoxide →（==SOD==）→ H₂O₂ →（==glutathione peroxidase==）→ 水。
+
+【必背】CoQ 在==膜裡==跑（脂溶性）；cytochrome c 在==膜間腔側==跑（水溶性）。
+
+【必懂】Q cycle 淨帳：1 個 QH₂ → ==2== 個電子給 cytochrome c，打出 ==4== 個 H⁺。
+
+【必背】粒線體 DNA：==母系==遺傳；做 ==13== 個蛋白質，都是呼吸鏈的零件。

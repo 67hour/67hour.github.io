@@ -184,5 +184,338 @@
    "太慢，要氧。",
    ""
   ]
+ },
+ {
+  "id": "o-13a-1",
+  "source": "歷屆考古（百十四整理）",
+  "num": 1,
+  "stem": "Aside from maintaining the integrity of its hereditary material, the most important general metabolic concern of a cell is:",
+  "options": [
+   "Keeping its glucose levels high.",
+   "Maintaining a constant supply and concentration of ATP.",
+   "Preserving its ability to carry out oxidative phosphorylation.",
+   "Running all its major metabolic pathways at maximum efficiency."
+  ],
+  "answer": 1,
+  "explain": "ATP 是細胞付帳的零錢，斷了就什麼都做不了。所以代謝的調控幾乎都看**能量夠不夠**。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "除了維持遺傳物質完整，細胞代謝最重要的事是什麼？",
+  "ozh": [
+   "讓血糖一直很高",
+   "維持 ATP 穩定供應和濃度",
+   "保住氧化磷酸化的能力",
+   "讓所有代謝路徑都全速跑"
+  ],
+  "why": [
+   "太高太低都有害，要的是穩定。",
+   "",
+   "這只是做 ATP 的其中一個方法，糖解也可以。",
+   "合成和分解一起全速，只會白白燒掉 ATP。"
+  ]
+ },
+ {
+  "id": "o-13a-2",
+  "source": "歷屆考古（百十四整理）",
+  "num": 2,
+  "stem": "Which of following is not a high energy compound according to standard free energy?",
+  "options": [
+   "UDP-Glucose",
+   "Acetyl-CoA",
+   "1,3-bisphosphoglycerate",
+   "Creatinine"
+  ],
+  "answer": 3,
+  "explain": "**Creatinine（肌酸酐）**是肌酸代謝後的廢物，沒有磷酸，從尿排掉。高能的是名字很像的 **creatine phosphate（磷酸肌酸）**。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "依標準自由能，哪一個不是高能化合物？",
+  "ozh": [
+   "UDP-葡萄糖",
+   "乙醯輔酶 A",
+   "1,3-雙磷酸甘油酸",
+   "肌酸酐（creatinine）"
+  ],
+  "why": [
+   "是高能的，所以能把葡萄糖交給肝醣。",
+   "硫酯鍵，是高能的。",
+   "可以把磷酸給 ADP，是高能的。",
+   ""
+  ]
+ },
+ {
+  "id": "o-13a-3",
+  "source": "歷屆考古（百十四整理）",
+  "num": 3,
+  "stem": "Malate dehydrogenase catalyzes the “dehydrogenation” of malate toward oxaloacetate that the equilibrium(ΔG=+29.7 kJ/mol)lies far toward malate under standard conditions. Why can this reaction proceed forward?",
+  "options": [
+   "Rapid utilization of product",
+   "Substrate level phosphorylation",
+   "Additive of free energy of glycolysis",
+   "Production of ATP"
+  ],
+  "answer": 0,
+  "explain": "OAA 一做出來，就被 citrate synthase 拿去接 acetyl-CoA。產物很少，Q 很小，**ΔG 變成負的**，反應就被往前拉。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "Malate 變成 oxaloacetate 的標準自由能是 +29.7 kJ/mol，平衡偏向 malate。為什麼在細胞裡還能往前走？",
+  "ozh": [
+   "產物馬上被用掉",
+   "受質層次磷酸化",
+   "糖解的自由能加進來",
+   "有做出 ATP"
+  ],
+  "why": [
+   "",
+   "這一步沒有做 ATP。",
+   "兩條路不在同一個地方，也沒有綁在一起。",
+   "這一步得到的是 NADH。"
+  ]
+ },
+ {
+  "id": "o-13a-4",
+  "source": "歷屆考古（百十四整理）",
+  "num": 4,
+  "stem": "Which of the following pairs of pathways, if active at the same time, would be considered a futile cycle?",
+  "options": [
+   "Fatty acid synthesis and glycolysis",
+   "Fatty acid synthesis and citric acid cycle",
+   "Gluconeogenesis and citric acid cycle",
+   "Glycolysis and gluconeogenesis."
+  ],
+  "answer": 3,
+  "explain": "一條把葡萄糖拆掉，一條又做回來，走一圈什麼都沒得到，只**白白燒掉 ATP**。所以細胞用 F2,6BP 讓它們一開一關。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "哪一對路徑同時進行，會變成無效循環（futile cycle）？",
+  "ozh": [
+   "脂肪酸合成和糖解",
+   "脂肪酸合成和 TCA 循環",
+   "糖質新生和 TCA 循環",
+   "糖解和糖質新生"
+  ],
+  "why": [
+   "糖解供應原料給脂肪酸合成，常常一起進行。",
+   "TCA 供應 citrate 當原料。",
+   "不是互相抵消的兩條路。",
+   ""
+  ]
+ },
+ {
+  "id": "o-13a-6",
+  "source": "歷屆考古（百十四整理）",
+  "num": 6,
+  "stem": "The average adult human synthesizes ATP(C10H16N5O13P3) at a rate of nearly 10²¹ molecules per second. Calculate how many ATP produced a day.",
+  "options": [
+   "79 kg",
+   "144 g",
+   "864 g",
+   "26 kg"
+  ],
+  "answer": 0,
+  "explain": "10²¹ × 86,400 秒 ÷ 6.02×10²³ ≈ 143 mol，再乘 507 g/mol ≈ 73 公斤，和選項的 **79 公斤**最接近（考古詳解算出 79）。重點是：一天做的 ATP 差不多和體重一樣重，因為同一顆 ATP 一直**回收再用**。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "一個人每秒約做 10²¹ 個 ATP（分子量約 507），一天大約做多少？",
+  "ozh": [
+   "79 公斤",
+   "144 公克",
+   "864 公克",
+   "26 公斤"
+  ],
+  "why": [
+   "",
+   "這接近莫耳數（約 143 mol），還要乘分子量。",
+   "只是把 86,400 秒看成重量。",
+   "算錯了，少了三倍。"
+  ]
+ },
+ {
+  "id": "o-13a-9",
+  "source": "歷屆考古（百十四整理）",
+  "num": 9,
+  "stem": "Which compound below contains the highest energy?",
+  "options": [
+   "ATP",
+   "G1P",
+   "CrP",
+   "PEP"
+  ],
+  "answer": 3,
+  "explain": "**PEP 約 −62 kJ/mol**，是常考化合物裡最高的，所以能把磷酸給 ADP。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "哪一個化合物能量最高？",
+  "ozh": [
+   "ATP",
+   "G1P",
+   "磷酸肌酸",
+   "PEP"
+  ],
+  "why": [
+   "水解約 −30.5 kJ/mol。",
+   "約 −21 kJ/mol，比 ATP 低。",
+   "約 −43 kJ/mol，比 ATP 高，但輸給 PEP。",
+   ""
+  ]
+ },
+ {
+  "id": "o-13a-10",
+  "source": "歷屆考古（百十四整理）",
+  "num": 10,
+  "stem": "Which of the following is not the application of metabolomics?",
+  "options": [
+   "Biomarker discovery",
+   "Detecting gene mutation",
+   "Disease diagnosis",
+   "Predicting drug response"
+  ],
+  "answer": 1,
+  "explain": "代謝體學量的是**小分子代謝物**，不讀 DNA。找突變要用定序，屬於 genomics。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "哪一個不是代謝體學（metabolomics）的用途？",
+  "ozh": [
+   "找生物標記",
+   "偵測基因突變",
+   "診斷疾病",
+   "預測藥物反應"
+  ],
+  "why": [
+   "看疾病時哪些代謝物變多或變少。",
+   "",
+   "可以，例如新生兒篩檢的代謝物。",
+   "可以，看用藥前後的代謝物。"
+  ]
+ },
+ {
+  "id": "o-13a-12",
+  "source": "歷屆考古（百十四整理）",
+  "num": 12,
+  "stem": "Concerning substrate-level phosphorylation, which of the following enzymes does not involve in?",
+  "options": [
+   "Phosphoglycerate kinase",
+   "Pyruvate kinase",
+   "Succinyl-CoA synthetase",
+   "Glycerol kinase"
+  ],
+  "answer": 3,
+  "explain": "受質層次磷酸化是**做出** ATP 或 GTP。**Glycerol kinase 是花掉** ATP，把磷酸接到甘油上。名字都有 kinase，要看方向。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "哪個酵素和受質層次磷酸化無關？",
+  "ozh": [
+   "磷酸甘油酸激酶",
+   "丙酮酸激酶",
+   "Succinyl-CoA 合成酶",
+   "甘油激酶"
+  ],
+  "why": [
+   "把 1,3-BPG 的磷酸給 ADP。",
+   "把 PEP 的磷酸給 ADP。",
+   "TCA 裡做 GTP 的那一步。",
+   ""
+  ]
+ },
+ {
+  "id": "o-13a-16",
+  "source": "歷屆考古（百十四整理）",
+  "num": 16,
+  "stem": "During glycolysis, glucose-1-phosphate is converted to fructose-6-phosphate in two successive reactions： Glucose-1-phosphate → Glucose-6-phosphate ΔG = -7.1KJ/mol Glucose-6-phosphate → Fructose-6-phosphate ΔG = +1.7KJ/mol ΔG for the overall reaction is：",
+  "options": [
+   "-8.8 KJ/mol",
+   "-7.1 KJ/mol",
+   "-5.4 KJ/mol",
+   "+5.4 KJ/mol",
+   "+8.8 KJ/mol"
+  ],
+  "answer": 2,
+  "explain": "連續的反應，**自由能直接相加**：−7.1 ＋ 1.7 ＝ **−5.4**。所以第二步雖然是正的，整段還是能往前走。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "G1P → G6P 是 −7.1，G6P → F6P 是 +1.7 kJ/mol。兩步合起來是多少？",
+  "ozh": [
+   "−8.8",
+   "−7.1",
+   "−5.4",
+   "+5.4",
+   "+8.8"
+  ],
+  "why": [
+   "正負號看錯，1.7 是正的。",
+   "只算了第一步。",
+   "",
+   "大小對，正負號反了。",
+   "兩個數字相加又看錯正負號。"
+  ]
+ },
+ {
+  "id": "o-19b-4",
+  "source": "歷屆考古（百十四整理）",
+  "num": 4,
+  "stem": "The average adult human synthesizes ATP at a rate of 10²¹ molecules per second. Calculate how much glucose at least needed to produce ATP for a day if all ATPs are generated?",
+  "options": [
+   "810 g",
+   "180 g",
+   "864 g",
+   "79 g"
+  ],
+  "answer": 0,
+  "explain": "一天約 143 mol ATP，÷ 32 ≈ 4.5 mol 葡萄糖，× 180 ≈ **810 公克**。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "每秒做 10²¹ 個 ATP，一天至少要多少葡萄糖（以 32 ATP 計）？",
+  "ozh": [
+   "810 公克",
+   "180 公克",
+   "864 公克",
+   "79 公克"
+  ],
+  "why": [
+   "",
+   "這只有 1 莫耳，做 32 莫耳 ATP。",
+   "只是秒數。",
+   "太少。"
+  ]
+ },
+ {
+  "id": "o-u6-1",
+  "source": "歷屆考古（單元考古）",
+  "num": 1,
+  "stem": "The degree of randomness or disorder of a system is measured by a function of state called the ________.",
+  "options": [
+   "Free energy",
+   "Entropy",
+   "Enthalpy",
+   "Equilibrium"
+  ],
+  "answer": 1,
+  "explain": "**S 是熵**，愈亂愈大。ΔG ＝ ΔH − TΔS。",
+  "tags": [
+   "生物能量學"
+  ],
+  "zh": "系統有多亂，用哪個量來表示？",
+  "ozh": [
+   "自由能",
+   "熵（entropy）",
+   "焓（enthalpy）",
+   "平衡"
+  ],
+  "why": [
+   "是能拿來做功的能量。",
+   "",
+   "是含有的熱。",
+   "是一種狀態，不是量。"
+  ]
  }
 ]

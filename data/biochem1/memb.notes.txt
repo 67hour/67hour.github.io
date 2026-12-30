@@ -32,3 +32,11 @@
 【必背】Niemann–Pick 病：缺 ==sphingomyelinase==，堆 ==sphingomyelin==。
 
 【必背】沒有膜的胞器：==核糖體、蛋白酶體（proteasome）、中心體==。
+
+【必背】反式脂肪讓 LDL ==上升==、HDL ==下降==。
+
+【必背】PLA₂ 切第 ==2== 條脂肪酸，放出 ==花生四烯酸（arachidonic acid）==；PLC 切 PIP₂ 得 ==IP₃ 和 DAG==。
+
+【必背】肺表面張力素主要是 ==PC==；凋亡時翻到外面的是 ==PS==；梅毒篩檢用 ==cardiolipin==。
+
+【必背】Ceramide ＝ sphingosine ＋ ==脂肪酸（醯胺鍵）==；再接磷膽鹼 ＝ ==sphingomyelin==。

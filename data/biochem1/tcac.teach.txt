@@ -1,5 +1,6 @@
 > 前面拆出來的碳都集中到 **acetyl-CoA**。這章把它燒成 CO₂，把電子收下來，最後換成大部分的 ATP。
-依據：今年生化（一）期末共筆 Ch16、114 期末考古；電子傳遞鏈依課本。
+依據：今年生化（一）期末共筆 Ch16、114 期末考古；電子傳遞鏈：共筆 Ch19。
+::order 1,2,7,3,8,4,5,9,6
 ## 1. 大門：PDC 是單行道
 Pyruvate 進粒線體，被 PDC 剪掉一個碳，變成 acetyl-CoA。**回不去**，所以脂肪酸不能淨做葡萄糖。
 ::img b0780|470x352|pyruvate 進粒線體|1 拿掉一個碳變成 CO₂，2 電子交給 NAD⁺，3 接上 CoA。三件事都在 PDC 上做完。
@@ -11,8 +12,11 @@ Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打
 ::flow E1（TPP）|放出 **CO₂** > E2（**lipoate**）|搬乙醯基給 CoA，放出 **acetyl-CoA** > E3（FAD）|把 lipoate 變回氧化型，最後把電子給 **NAD⁺ → NADH**
 **Lipoate** 用醯胺鍵接在 E2 的 **Lys** 上，像一隻手臂在三個酵素間擺動。它的兩個硫：氧化時連成雙硫鍵，接了乙醯基就還原成兩個 −SH。把它再氧化的是 E3 的 **FAD**，電子最後給 **NAD⁺，不是 NADP**。不用 PLP。
 **開關再理一次**：NADH、acetyl-CoA、ATP 叫 **PDH kinase** 動手，PDC 關。**胰島素、Ca²⁺ 叫 PDH phosphatase 動手，PDC 開**。所以胰島素不會透過 phosphatase 抑制它。
+**砷為什麼毒？** **亞砷酸（arsenite）**抓住靠很近的兩個 −SH，也就是 **lipoate**，所以 PDC 和 α-KGDH 停工。**砷酸（arsenate）**冒充磷酸，讓糖解第 6 步做不出 ATP。
+**誰開誰關，看原料和產物**：pyruvate、ADP、NAD⁺、CoA 多，PDH kinase 就停，PDC 打開。
 ::q bn-27,bn-28
 ::ask 酒癮病人昏迷，為什麼要先給 B1 再給葡萄糖？ || 沒有 TPP，PDC 動不了。先給糖會把剩下的 B1 用光，腦部更缺能量，可能引發 Wernicke 腦病變。
+::q o-16a-6,o-16a-23,o-16a-30,o-16a-34,o-16a-48,o-16n-1,o-16n-2,o-16n-6,o-16n-10,o-19b-15
 ## 2. TCA：轉一圈，收四次電子
 ::flow 2C＋4C|citrate（6C） > 5C|放 CO₂、NADH > 4C|放 CO₂、NADH > 回到 OAA|GTP、FADH₂、NADH
 一圈：**3 NADH、1 FADH₂、1 GTP、2 CO₂**。
@@ -36,6 +40,7 @@ Pyruvate 站在岔路：能量少走 PDC 去燒；**acetyl-CoA 很多**時會打
 ::q bn-34
 植物和細菌有 **glyoxylate cycle**，跳過兩個放 CO₂ 的步驟，所以能把脂肪變成糖。人沒有。
 ::q c3f-34,c3f-35
+::q o-14a-17,o-16a-2,o-16a-3,o-16a-5,o-16a-13,o-16a-37,o-16a-40,o-16a-42,o-16a-43,o-16n-3,o-19b-16,o-19b-24
 ## 3. 電子傳遞鏈：下樓梯，順便把水打上去
 ::flow NADH → I|送 4 個 H⁺ > FADH₂ → II|送 0 個 > III|送 4 個 > IV|送 2 個，把電子給**氧**變成水
 ::img b0743|1280x942@Texas A&M University 生物系|電子傳遞鏈和 ATP 合成酶|紅箭頭是 H⁺ 被打到膜間腔。注意複合體 II 沒有紅箭頭，它不打 H⁺。最右邊 H⁺ 流回來，推動 ATP 合成酶。
@@ -54,17 +59,80 @@ NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈
 **Complex IV 又叫 cytochrome c oxidase**：cytochrome c 在這裡把電子交出去，自己被**氧化**；氧拿到電子變成**水**。
 **塞住某一站，看上游和下游**：上游的都塞滿電子，停在**還原態**；下游的電子都流光，停在**氧化態**。例如擋住 complex III：**NADH、CoQ 是還原態**，cytochrome c 是氧化態。
 ::q bn-36,bn-37
+::q o-16n-14,o-19b-6,o-19b-39,o-19n-3,o-19n-6,o-19n-7
 ## 4. ATP synthase：水車
 質子累積在外面，想流回來。流過 ATP synthase 時推它轉，轉的力量主要是讓做好的 ATP **放開**。
 **做一個 ATP 要幾個 H⁺？** 看水車的構造：c-ring 有幾個 c，轉一圈就要幾個 H⁺；上面有幾組 αβ，轉一圈就做幾個 ATP。
 題目給 c 有 12 個、αβ 有 6 組：12 ÷ 6 ＝ **2 個 H⁺ 做 1 個 ATP**。人的是 c 8 個、αβ 3 組，約 2.7 個，再加上搬 Pi 進來的 1 個，大約 4 個。這就是 NADH（推 10 個）約等於 2.5 ATP 的由來。
+**ATP 怎麼做出來？** F1 頭上有三個 β，輪流換三種形狀：
+::flow **Loose（鬆）**|ADP 和 Pi 進來 > **Tight（緊）**|壓成 ATP > **Open（開）**|ATP 掉出來
+中間的 **γ 軸**每轉 120° 換一次，轉一圈做 **3 個 ATP**。老師的算法：一圈 12 個 H⁺ 做 3 個，所以 **4 個 H⁺ 換 1 個 ATP**。
+::flow **F₀**|嵌在膜裡：a 是水門，c-ring 會轉 > **F₁**|頭朝**基質**：α₃β₃ 不轉，β 做 ATP
+做好的 ATP 由 **ANT（adenine nucleotide translocase）**換出去：一個 ATP 出去，一個 ADP 進來。毒藥 **atractyloside** 擋的就是它。磷酸則由另一個載體帶著 H⁺ 一起進來。
+**受質層次磷酸化在兩個地方**：糖解在細胞質，succinyl-CoA 那步在粒線體。
+::q o-14a-71,o-19n-2,o-19n-5,o-19n-8
 ## 5. 堵住和漏水：看耗氧就會分
 ::vs 堵住：耗氧下降|I：rotenone;III：antimycin A;IV：CN⁻、CO;ATP synthase：oligomycin || 漏水：耗氧上升|DNP、UCP1（棕色脂肪）;質子漏回來，沒經過水車;ATP 少、**發熱**
 **Oligomycin** 堵水車，質子塞住，耗氧停；再加 **DNP** 讓質子漏掉，電子又能走，**耗氧恢復還更快**，但不做 ATP。
 ::draw oxy|耗氧的曲線怎麼讀|線往下愈陡，耗氧愈快。oligomycin 讓線變平；DNP 讓它又往下掉，而且更陡；最後 CN⁻ 擋住複合體 IV，加什麼都沒用。圖是示意。
+| 擋哪裡 | 藥或毒 |
+|---|---|
+| Complex I | rotenone、amytal、piericidin A |
+| Complex II | malonate |
+| Complex III | **antimycin A** |
+| Complex IV | **CN⁻、CO、H₂S** |
+| ATP synthase | oligomycin、venturicidin |
+**漏水的兩種做法**：DNP 和 **FCCP** 直接帶 H⁺ 回來；**valinomycin** 帶 K⁺ 進來，把電位差抵掉。棕色脂肪的 **UCP1 又叫 thermogenin**。
+漏水時：耗氧上升、NADH 用得更快、產熱上升、**ATP 下降**。
+**先加 succinate 再加 ADP**：只有 succinate 時耗氧不太動，因為水壩滿了；加了 ADP 和 Pi，水車能轉，耗氧才上升。
+**P/O 比**是每用一個氧原子做幾個 ATP：NADH 約 **2.5**，succinate 約 **1.5**。
 ::q n-bio-17,n-bio-16
 ::ask 加了 oligomycin 後耗氧停下來，再加 DNP 耗氧又恢復，為什麼？ || Oligomycin 堵住水車，質子回不來，電子推不動。DNP 讓質子從別處漏回來，壓力解除，電子又能跑，但不做 ATP。
+::q o-19b-2,o-19b-3,o-19b-22
 ## 6. 想深一層
 ::ask 氰化物中毒的人血液鮮紅、乳酸高，怎麼連起來？ || 它鎖住 **complex IV**，細胞用不了氧，靜脈血還帶滿氧，所以紅。電子鏈停 → NADH 堆 → TCA 停 → 只能做乳酸。給 nitrite 做出 Fe³⁺ 的血紅素，就是找替身把氰化物引走。
 用這幾題確認你真的懂：
 ::q d-bio-tcac-1,d-bio-tcac-2
+
+## 7. TCA 的考法：補貨、毒藥、追碳
+**中間物會被拿去做別的東西**，要補回來才轉得動，叫**補充反應（anaplerotic reaction）**：
+::flow **Pyruvate → OAA**|pyruvate carboxylase，哺乳類最重要 > Glutamate → α-KG|轉胺或去胺 > Aspartate → OAA|轉胺 > PEP → OAA|PEP carboxylase，植物和細菌
+有 **α-酮基**的才能一步轉胺：**OAA ⇄ aspartate、α-KG ⇄ glutamate**。Citrate 拿去細胞質做脂肪酸，是**拿走**，不是補充。
+**兩種毒藥**：
+::vs **Malonate**|像 succinate，搶 succinate dehydrogenase 的位子（競爭型）;**succinate 堆積** || **Fluoroacetate**（老鼠藥 1080）|細胞自己把它做成 fluorocitrate，卡死 **aconitase**;**citrate 堆積**
+**追標記的碳**：
+::flow Pyruvate 的 C1（羧基）|在 PDC 就變成 CO₂ > Acetyl 的羧基碳|第 1 圈留著，**第 2 圈**全部放掉 > Acetyl 的甲基碳|**第 3 圈**才開始放
+為什麼第一圈不放？第一圈丟的兩個 CO₂ 都來自原本的 OAA。走到 succinate，分子左右對稱，標記就分到兩邊。
+**Succinyl-CoA synthetase** 先把硫酯鍵的能量存在自己的 **His** 上（磷酸組胺酸），再交給 GDP 做成 GTP。
+**C–C 變 C＝C 用 FAD，C–OH 變 C＝O 用 NAD⁺**。這條規則 β 氧化也適用。
+**透析後缺什麼？** NAD⁺ 是跑來跑去的小分子，會被洗掉；FAD、TPP、lipoate 接在酵素上，還在。
+**Glyoxylate cycle 細一點**：isocitrate lyase 把 isocitrate 切成 **succinate** 和 glyoxylate，malate synthase 再接一個 acetyl-CoA 做成 malate。每圈進來 2 個 acetyl-CoA，丟 0 個 CO₂。發芽的種子靠它把油變成糖。
+::q o-14a-16,o-16a-10,o-16a-14,o-16a-15,o-16a-16,o-16a-21,o-16a-31,o-16a-35,o-16a-38,o-16a-39,o-16a-44,o-16n-9,o-19b-36
+
+## 8. 搬電子的人，和漏出來的電子
+**誰一次帶幾個？**
+::vs 帶兩個|NADH、FADH₂、QH₂ || 一次一個|**鐵硫中心（Fe–S）**、**cytochrome**（Fe³⁺ ⇄ Fe²⁺）;FMN、CoQ 一個或兩個都可以，剛好當轉接頭
+- **FMN** 是 Complex I 第一個接 NADH 電子的人。
+- **CoQ（ubiquinone）**的尾巴是 10 個**異戊二烯（isoprene）**，很油，在**膜裡面**跑。
+- **Cytochrome c** 是水溶性的小蛋白，在**膜間腔**那面跑。細胞要凋亡時它會漏到細胞質。
+- 鐵硫中心多半由四個 **Cys** 抓住鐵；Complex III 的 **Rieske 中心**例外，有一個鐵由兩個 **His** 抓。
+- **CoA 不搬電子**，它搬醯基。
+**Complex II 不打 H⁺**，它就是 TCA 的 succinate dehydrogenase，有 FAD 和鐵硫。它的基因壞掉會得**副神經節瘤（paraganglioma）**。
+**Q cycle 在解決什麼？** QH₂ 帶兩個電子，cytochrome c 一次只收一個。所以 Complex III 分兩次：一個電子往前走給 cytochrome c，另一個先繞回去還給 Q。做完兩輪，淨帳是**用掉一個 QH₂，送出 2 個電子，打出 4 個 H⁺**。
+**Complex IV** 有血基質 a、a3 和兩組銅（CuA、CuB）。氧在 a3 和 CuB 中間收滿 **4 個電子**，才變成 2 個水。
+電子愈往後，還原電位愈高：NADH < FMN < CoQ < cytochrome b < c < **a3** < O₂。
+**電子漏出來會怎樣？** 在 Complex I 和 III 提早碰到氧，變成**超氧陰離子（superoxide）**，這是活性氧（ROS）的開頭。細胞用接力清掉它：
+::flow O₂⁻ > **SOD**|變成 H₂O₂ > **Glutathione peroxidase**|用 GSH 變成水 > **Glutathione reductase**|用 **NADPH** 把 GSSG 變回 GSH
+H₂O₂ 碰到 Fe²⁺ 會變成最兇的**氫氧自由基（·OH）**。超氧碰到 NO 會變成 peroxynitrite。所以說 SOD 做出 ·OH 是錯的。
+::q o-13a-8,o-13a-14,o-13a-17,o-14a-70,o-16n-5,o-19a-39,o-19b-8
+
+## 9. 粒線體自己的 DNA
+粒線體有自己的小環狀 DNA，只有 **37 個基因**，做 **13 個蛋白質**，都是呼吸鏈的零件。**其他大多數**零件由細胞核的基因做，再送進來。Complex II 全部由細胞核做。
+它**只從媽媽遺傳**，因為受精卵的粒線體來自卵子。所以爸爸有病不會傳給小孩，媽媽有病，小孩不分男女都可能得。
+一個細胞有很多粒線體，好的壞的混在一起，叫**異質性（heteroplasmy）**。壞的比例愈高愈嚴重，所以同一家人輕重差很多。最先出事的是最耗能的**腦、肌肉、眼睛、心臟**。
+| 病 | 壞在哪 | 看到 |
+|---|---|---|
+| **LHON** | 多半是 Complex I 的基因，少數是 cytochrome b | 年輕人突然視力變差 |
+| **MERRF** | tRNA-Lys | 肌躍型癲癇、肌肉有破碎紅纖維 |
+| **MELAS** | tRNA-Leu | 像中風的發作、乳酸高 |
+::q o-19b-7

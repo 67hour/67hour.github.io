@@ -337,5 +337,1593 @@
    "",
    "succinate → fumarate 才有。"
   ]
+ },
+ {
+  "id": "o-13a-8",
+  "source": "歷屆考古（百十四整理）",
+  "num": 8,
+  "stem": "Q as a role of electron carrier freely moves in the inner membrane, because of:",
+  "options": [
+   "linked to a number of isoprene units",
+   "dragonfly like structure",
+   "redox reactions between ubiquinone and semiquinone",
+   "antioxidant"
+  ],
+  "answer": 0,
+  "explain": "人的 CoQ 尾巴有 **10 個異戊二烯（isoprene）**，所以叫 Q10。這條尾巴很油，整顆就能溶在膜裡漂。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "CoQ 為什麼能在內膜裡自由移動、搬電子？",
+  "ozh": [
+   "尾巴接了很多個異戊二烯",
+   "長得像蜻蜓",
+   "在 ubiquinone 和 semiquinone 之間氧化還原",
+   "是抗氧化劑"
+  ],
+  "why": [
+   "",
+   "形狀不是原因。",
+   "這是它能搬電子的原因，不是能在膜裡跑的原因。",
+   "有這個作用，但和移動無關。"
+  ]
+ },
+ {
+  "id": "o-13a-14",
+  "source": "歷屆考古（百十四整理）",
+  "num": 14,
+  "stem": "Which cannot receive electrons in biological oxidation-reduction?",
+  "options": [
+   "NAD⁺",
+   "Lipoate",
+   "CoA",
+   "FMN"
+  ],
+  "answer": 2,
+  "explain": "**CoA 搬的是醯基**，不是電子。它尾端的 −SH 用來抓 acetyl。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪一個不能接電子？",
+  "ozh": [
+   "NAD⁺",
+   "硫辛酸",
+   "CoA",
+   "FMN"
+  ],
+  "why": [
+   "接了變 NADH。",
+   "兩個硫接電子，變成兩個 −SH。",
+   "",
+   "接了變 FMNH₂。"
+  ]
+ },
+ {
+  "id": "o-13a-17",
+  "source": "歷屆考古（百十四整理）",
+  "num": 17,
+  "stem": "Which of the following concerning the Rieske Fe-S center is correct?",
+  "options": [
+   "In cytochrome b-c1 complex",
+   "Chelated by four cysteine",
+   "A path of Q cycle",
+   "Accept two electrons from ubiquinone"
+  ],
+  "answer": 0,
+  "explain": "Rieske 蛋白在 **Complex III（cytochrome bc1 複合體）**，QH₂ 的其中一個電子先給它，再傳到 cytochrome c1。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於 Rieske 鐵硫中心，哪個正確？",
+  "ozh": [
+   "在 cytochrome bc1 複合體裡",
+   "由四個 Cys 抓住",
+   "是 Q cycle 的一條路",
+   "從 ubiquinone 接兩個電子"
+  ],
+  "why": [
+   "",
+   "一般的鐵硫中心才是。Rieske 有一個鐵是由兩個 **His** 抓住。",
+   "考古算它錯；不過很多課本說 QH₂ 的第一個電子就是先交給它。",
+   "鐵硫中心一次只能接一個電子。"
+  ]
+ },
+ {
+  "id": "o-14a-16",
+  "source": "歷屆考古（百十四整理）",
+  "num": 16,
+  "stem": "Once oxaloacetate is in shortage, which of the following anaplerotic reactions replenishes to maintain the flux of the cycle?",
+  "options": [
+   "Pyruvate is catalyzed by pyruvate carboxylase",
+   "PEP is catalyzed by PEP carboxykinase",
+   "Aspartate is catalyzed by aspartate decarboxylase",
+   "Pyruvate is catalyzed by malate carboxylase"
+  ],
+  "answer": 0,
+  "explain": "替 TCA 補中間物，叫**補充反應（anaplerotic reaction）**。哺乳類最重要的就是 **pyruvate carboxylase**，由 acetyl-CoA 叫醒。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "OAA 不夠時，哪個補充反應讓 TCA 循環繼續？",
+  "ozh": [
+   "Pyruvate carboxylase 把 pyruvate 變成 OAA",
+   "PEPCK 作用在 PEP",
+   "Aspartate decarboxylase 作用在 aspartate",
+   "Malate carboxylase 作用在 pyruvate"
+  ],
+  "why": [
+   "",
+   "它平常是把 OAA 拿走去做糖。",
+   "沒有這條補充路線；aspartate 是用**轉胺**變成 OAA。",
+   "沒有這個酵素。"
+  ]
+ },
+ {
+  "id": "o-14a-17",
+  "source": "歷屆考古（百十四整理）",
+  "num": 17,
+  "stem": "Which of the following metabolic reactions in citric acid cycle will be interfered in beriberi (腳氣病) patients?",
+  "options": [
+   "Pyruvate dehydrogenase",
+   "α-ketoglutarate dehydrogenase",
+   "Transketolase",
+   "Pyruvate decarboxylase"
+  ],
+  "answer": 1,
+  "explain": "腳氣病是缺 **B1（TPP）**。要 TPP 的有 PDC、α-KGDH、transketolase，只有 **α-KGDH** 在 TCA 循環裡。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "腳氣病病人的 TCA 循環裡，哪個反應會受影響？",
+  "ozh": [
+   "丙酮酸去氫酶",
+   "α-酮戊二酸去氫酶",
+   "Transketolase",
+   "丙酮酸脫羧酶"
+  ],
+  "why": [
+   "也會受影響，但它在 TCA **之前**，不算循環裡的。",
+   "",
+   "也要 B1，但它在五碳糖路徑。",
+   "是酵母菌做酒用的，人沒有。"
+  ]
+ },
+ {
+  "id": "o-14a-70",
+  "source": "歷屆考古（百十四整理）",
+  "num": 70,
+  "stem": "Which of the following oxidant has the highest standard reduction potential?",
+  "options": [
+   "Cytochrome b (+3)",
+   "Ubiquinone (oxidized)",
+   "FAD",
+   "Cytochrome a3 (+3)"
+  ],
+  "answer": 3,
+  "explain": "電子從低電位往高電位掉，**愈靠近氧的電位愈高**。Cytochrome a3 在 Complex IV，下一站就是氧。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪一個氧化劑的標準還原電位最高？",
+  "ozh": [
+   "Cytochrome b（Fe³⁺）",
+   "Ubiquinone（氧化態）",
+   "FAD",
+   "Cytochrome a3（Fe³⁺）"
+  ],
+  "why": [
+   "在 Complex III，中間。",
+   "比較前面。",
+   "很前面，電位低。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-71",
+  "source": "歷屆考古（百十四整理）",
+  "num": 71,
+  "stem": "The complex V of electron transport chain in a new species contains 12 c subunit in the c-ring of F0, and 4 αβ dimers in FI complex. What is the predicted ratio of ATP formed per FADH₂ oxidized?",
+  "options": [
+   "1.5",
+   "2.5",
+   "3.5",
+   "4"
+  ],
+  "answer": 0,
+  "explain": "轉一圈 12 個 H⁺ 做 4 個 ATP，一個要 3 個；搬 ADP、Pi 再花 1 個，共 **4 個 H⁺ 換 1 ATP**。FADH₂ 推 6 個，6 ÷ 4 ＝ **1.5**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "某新物種的 Complex V，c-ring 有 12 個 c，F1 有 4 組 αβ。每氧化一個 FADH₂ 可以做幾個 ATP？",
+  "ozh": [
+   "1.5",
+   "2.5",
+   "3.5",
+   "4"
+  ],
+  "why": [
+   "",
+   "這是 NADH 的答案。",
+   "太多。",
+   "這是轉一圈做的 ATP 數。"
+  ]
+ },
+ {
+  "id": "o-16a-2",
+  "source": "歷屆考古（百十四整理）",
+  "num": 2,
+  "stem": "Which of the following concerning the activity of succinyl-CoA synthetase is incorrect?",
+  "options": [
+   "histidine in the active site",
+   "inorganic phosphate incorporation",
+   "GTP production",
+   "inhibited by malonate"
+  ],
+  "answer": 3,
+  "explain": "**Malonate** 長得像 succinate，擋的是下一個酵素 **succinate dehydrogenase**，是競爭型。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於 succinyl-CoA synthetase，哪個敘述錯誤？",
+  "ozh": [
+   "活性中心有 histidine",
+   "會用到無機磷酸",
+   "會做出 GTP",
+   "會被 malonate 抑制"
+  ],
+  "why": [
+   "對，His 會暫時接住磷酸。",
+   "對。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16a-3",
+  "source": "歷屆考古（百十四整理）",
+  "num": 3,
+  "stem": "Which of the following concerning the activity of α-ketoglutarate dehydrogenase complex is incorrect?",
+  "options": [
+   "NADH production",
+   "inhibited by Ca²⁺",
+   "Decarboxylation",
+   "lipoate as a succinyl carrier"
+  ],
+  "answer": 1,
+  "explain": "肌肉收縮時 **Ca²⁺ 上升，表示要用能量**，所以它會**打開** PDC、isocitrate dehydrogenase 和 α-KGDH。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於 α-酮戊二酸去氫酶複合體，哪個敘述錯誤？",
+  "ozh": [
+   "會產生 NADH",
+   "會被 Ca²⁺ 抑制",
+   "會脫羧",
+   "由 lipoate 搬 succinyl"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對，放出 CO₂。",
+   "對，和 PDC 搬 acetyl 一樣。"
+  ]
+ },
+ {
+  "id": "o-16a-5",
+  "source": "歷屆考古（百十四整理）",
+  "num": 5,
+  "stem": "Which of the following is an inhibitor of citrate synthase, isocitrate dehydrogenase, and α-ketoglutarate dehydrogenase?",
+  "options": [
+   "Succinyl-CoA",
+   "ATP",
+   "NADH",
+   "Acetyl-CoA"
+  ],
+  "answer": 2,
+  "explain": "**NADH** 多，表示電子已經滿了，TCA 的三個開關一起關小。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪一個會同時抑制 citrate synthase、isocitrate dehydrogenase 和 α-KGDH？",
+  "ozh": [
+   "Succinyl-CoA",
+   "ATP",
+   "NADH",
+   "Acetyl-CoA"
+  ],
+  "why": [
+   "擋 α-KGDH 和 citrate synthase，不擋 isocitrate dehydrogenase。",
+   "主要擋前兩個。",
+   "",
+   "它是 citrate synthase 的原料。"
+  ]
+ },
+ {
+  "id": "o-16a-6",
+  "source": "歷屆考古（百十四整理）",
+  "num": 6,
+  "stem": "Which metabolism below does not occur in the mitochondria?",
+  "options": [
+   "Fatty acid synthesis",
+   "Oxidative phosphorylation",
+   "Citric acid cycle",
+   "Pyruvate oxidation"
+  ],
+  "answer": 0,
+  "explain": "**做脂肪在細胞質，燒脂肪在粒線體**。分開放才不會邊做邊拆。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪個代謝不在粒線體？",
+  "ozh": [
+   "脂肪酸合成",
+   "氧化磷酸化",
+   "TCA 循環",
+   "丙酮酸氧化"
+  ],
+  "why": [
+   "",
+   "在內膜。",
+   "在基質。",
+   "在基質，由 PDC 做。"
+  ]
+ },
+ {
+  "id": "o-16a-10",
+  "source": "歷屆考古（百十四整理）",
+  "num": 10,
+  "stem": "Which of the following citric acid cycle enzymes is bypassed in the glyoxylate cycle?",
+  "options": [
+   "Aconitase",
+   "Isocitrate dehydrogenase",
+   "Succinate dehydrogenase",
+   "Fumarase"
+  ],
+  "answer": 1,
+  "explain": "它跳過**兩個放 CO₂ 的步驟**：isocitrate dehydrogenase 和 α-KGDH。碳沒有丟掉，才能把脂肪變成糖。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "Glyoxylate cycle 跳過 TCA 的哪個酵素？",
+  "ozh": [
+   "Aconitase",
+   "Isocitrate dehydrogenase",
+   "Succinate dehydrogenase",
+   "Fumarase"
+  ],
+  "why": [
+   "還是會用到。",
+   "",
+   "做出來的 succinate 之後還會用到它。",
+   "同上。"
+  ]
+ },
+ {
+  "id": "o-16a-13",
+  "source": "歷屆考古（百十四整理）",
+  "num": 13,
+  "stem": "The two reactions of citric acid cycle where CO₂ is produced are catalyzed by ________ and ________.",
+  "options": [
+   "Isocitrate dehydrogenase；malate dehydrogenase",
+   "Isocitrate dehydrogenase；α-ketoglutarate dehydrogenase",
+   "Succinate dehydrogenase；malate dehydrogenase",
+   "α-Ketoglutarate dehydrogenase；succinate dehydrogenase"
+  ],
+  "answer": 1,
+  "explain": "看碳數：6C → **5C**（isocitrate DH）→ **4C**（α-KGDH），各丟一個 CO₂。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "TCA 循環裡，哪兩個酵素的反應會放出 CO₂？",
+  "ozh": [
+   "Isocitrate DH；malate DH",
+   "Isocitrate DH；α-ketoglutarate DH",
+   "Succinate DH；malate DH",
+   "α-ketoglutarate DH；succinate DH"
+  ],
+  "why": [
+   "malate 那步沒有丟碳。",
+   "",
+   "兩個都沒有丟碳。",
+   "succinate 那步沒有丟碳。"
+  ]
+ },
+ {
+  "id": "o-16a-14",
+  "source": "歷屆考古（百十四整理）",
+  "num": 14,
+  "stem": "While a molecule of CH₃¹⁴CO-CoA entering into TCA cycle, in which turn of the cyclic metabolism the ¹⁴C starts to become ¹⁴CO₂?",
+  "options": [
+   "1st",
+   "2nd",
+   "3rd",
+   "4th"
+  ],
+  "answer": 1,
+  "explain": "剛進來的兩個碳第一圈**留著**。走到 succinate 時分子左右對稱，兩邊分不出來，第 2 圈羧基碳就全部變成 CO₂。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "用 ¹⁴C 標記 acetyl-CoA 的羧基碳，進入 TCA 後，第幾圈開始變成 ¹⁴CO₂？",
+  "ozh": [
+   "第 1 圈",
+   "第 2 圈",
+   "第 3 圈",
+   "第 4 圈"
+  ],
+  "why": [
+   "這一圈放掉的是原本 OAA 的碳。",
+   "",
+   "那是**甲基**碳才開始放。",
+   "太晚。"
+  ]
+ },
+ {
+  "id": "o-16a-15",
+  "source": "歷屆考古（百十四整理）",
+  "num": 15,
+  "stem": "Suppose you have prepared a mitochondrial extract that contains all of the soluble enzyme of matrix but has lost (by dialysis) all the low molecule weight cofactor. What must you add to extract so that the preparation will oxidize acetyl-CoA to produce CO₂?",
+  "options": [
+   "FAD",
+   "NAD⁺",
+   "Ca²⁺",
+   "Thiamine pyrophosphate"
+  ],
+  "answer": 1,
+  "explain": "**NAD⁺ 是跑來跑去的小分子**，透析會洗掉。FAD、TPP、lipoate 都接在酵素上，還在。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "粒線體基質抽出液把小分子輔因子都透析掉了。要加什麼，才能把 acetyl-CoA 氧化成 CO₂？",
+  "ozh": [
+   "FAD",
+   "NAD⁺",
+   "Ca²⁺",
+   "TPP"
+  ],
+  "why": [
+   "牢牢接在 succinate dehydrogenase 上，洗不掉。",
+   "",
+   "只是幫忙調快，不是必要。",
+   "和 α-KGDH 綁得很緊，不容易洗掉。"
+  ]
+ },
+ {
+  "id": "o-16a-16",
+  "source": "歷屆考古（百十四整理）",
+  "num": 16,
+  "stem": "Concerning covalent catalysis by the succinyl-CoA synthetase reaction, which of the following compounds transiently phosphorylated in the active site conserve the energy of the thioester of succinyl- CoA?",
+  "options": [
+   "Ser",
+   "Cys",
+   "His",
+   "GTP"
+  ],
+  "answer": 2,
+  "explain": "Succinyl-CoA 的能量先交給 **His** 變成磷酸組胺酸，His 再把磷酸交給 GDP，做出 GTP。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "Succinyl-CoA synthetase 的活性中心，哪個東西會暫時接上磷酸，把硫酯鍵的能量留住？",
+  "ozh": [
+   "Ser",
+   "Cys",
+   "His",
+   "GTP"
+  ],
+  "why": [
+   "phosphoglucomutase 用的是它。",
+   "G3P 去氫酶用它抓受質。",
+   "",
+   "它是最後的產物，不在活性中心。"
+  ]
+ },
+ {
+  "id": "o-16a-21",
+  "source": "歷屆考古（百十四整理）",
+  "num": 21,
+  "stem": "Concerning glyoxylate cycle, which of the following statements is incorrect?",
+  "options": [
+   "Two enzymes, isocitrate lyase and malate synthase, bypass CO₂-generating reactions of the citric acid cycle",
+   "Two acetyl-CoA molecules enter the cycle",
+   "It allows plants and animals to carry out net conversion of fat to carbohydrate",
+   "Fatty acids released in lipid bodies are oxidized in glyoxysomes to acetyl-CoA"
+  ],
+  "answer": 2,
+  "explain": "**動物沒有**這兩個酵素，所以人不能用偶數碳脂肪酸淨做葡萄糖。發芽的種子可以。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於 glyoxylate cycle，哪個敘述錯誤？",
+  "ozh": [
+   "Isocitrate lyase 和 malate synthase 繞過放 CO₂ 的反應",
+   "每圈進來兩個 acetyl-CoA",
+   "讓植物和動物把脂肪淨變成糖",
+   "脂肪酸在 glyoxysome 變成 acetyl-CoA"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-16a-23",
+  "source": "歷屆考古（百十四整理）",
+  "num": 23,
+  "stem": "________ activates ________, thereby inhibiting pyruvate dehydrogenase.",
+  "options": [
+   "Ca²⁺；pyruvate dehydrogenase phosphatase",
+   "NAD⁺；pyruvate dehydrogenase kinase",
+   "ATP；pyruvate dehydrogenase kinase",
+   "Pyruvate；pyruvate dehydrogenase kinase"
+  ],
+  "answer": 2,
+  "explain": "ATP、NADH、acetyl-CoA 多 → **PDH kinase** 動手加磷酸 → PDH 關。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "_____ 活化 _____，因此抑制丙酮酸去氫酶。",
+  "ozh": [
+   "Ca²⁺；PDH 磷酸酶",
+   "NAD⁺；PDH 激酶",
+   "ATP；PDH 激酶",
+   "Pyruvate；PDH 激酶"
+  ],
+  "why": [
+   "這會**打開** PDH。",
+   "活化激酶的是 **NADH**。",
+   "",
+   "pyruvate 會**抑制**激酶，原料來了要開工。"
+  ]
+ },
+ {
+  "id": "o-16a-30",
+  "source": "歷屆考古（百十四整理）",
+  "num": 30,
+  "stem": "Which of the following linked with dihydrolipoyl transacetylase (E2) acts as an acetyl carrier?",
+  "options": [
+   "Lipoate",
+   "CoA",
+   "TPP",
+   "FAD"
+  ],
+  "answer": 0,
+  "explain": "**Lipoate** 用 Lys 接在 E2 上，像一隻長手臂，從 E1 接過 acetyl，再交給 CoA。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "在 E2（dihydrolipoyl transacetylase）上，誰負責搬 acetyl？",
+  "ozh": [
+   "Lipoate",
+   "CoA",
+   "TPP",
+   "FAD"
+  ],
+  "why": [
+   "",
+   "它是最後把 acetyl 接走的人，不黏在 E2 上。",
+   "在 E1。",
+   "在 E3。"
+  ]
+ },
+ {
+  "id": "o-16a-31",
+  "source": "歷屆考古（百十四整理）",
+  "num": 31,
+  "stem": "If 0.01M sodium malonate is added to actively respiring mitochondria that are using pyruvate as fuel source, respiration soon stops and a metabolic intermediate accumulates. What is the intermediate?",
+  "options": [
+   "succinate",
+   "oxaloacetate",
+   "NADH",
+   "Pyruvate"
+  ],
+  "answer": 0,
+  "explain": "**Malonate** 擋住 succinate dehydrogenase，前面的 **succinate** 過不去就堆起來。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "正在燒 pyruvate 的粒線體加入 malonate，呼吸停下來，哪個中間物會堆積？",
+  "ozh": [
+   "Succinate",
+   "Oxaloacetate",
+   "NADH",
+   "Pyruvate"
+  ],
+  "why": [
+   "",
+   "在下游，會變少。",
+   "不是中間物，而且循環停了就不再產生。",
+   "題目問循環的中間物。"
+  ]
+ },
+ {
+  "id": "o-16a-34",
+  "source": "歷屆考古（百十四整理）",
+  "num": 34,
+  "stem": "Which of the following coenzymes is required for the decarboxylation of pyruvate by the pyruvate dehydrogenase complex?",
+  "options": [
+   "Thiamine pyrophosphate",
+   "Lipoic acid",
+   "NAD⁺",
+   "FAD"
+  ],
+  "answer": 0,
+  "explain": "丟 CO₂ 的是 **E1**，要 **TPP（維生素 B1）**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "PDC 讓 pyruvate 脫羧時，需要哪個輔酶？",
+  "ozh": [
+   "TPP",
+   "Lipoic acid",
+   "NAD⁺",
+   "FAD"
+  ],
+  "why": [
+   "",
+   "下一步接 acetyl 用的。",
+   "最後收電子。",
+   "把 lipoate 變回氧化型。"
+  ]
+ },
+ {
+  "id": "o-16a-35",
+  "source": "歷屆考古（百十四整理）",
+  "num": 35,
+  "stem": "Fluoroacetate blocks the citric acid cycle by its metabolic conversion to 2-fluoroacetate, which is a potent mechanism-based, or suicide, inhibitor of___",
+  "options": [
+   "Aconitase",
+   "Isocitrate dehydrogenase",
+   "Succinate dehydrogenase",
+   "Fumarase"
+  ],
+  "answer": 0,
+  "explain": "老鼠藥 **fluoroacetate**（compound 1080）先被接成 **fluorocitrate**，再卡死 **aconitase**，citrate 就堆起來。毒的是細胞自己做出來的那個，所以叫自殺型抑制劑。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "Fluoroacetate 在體內會變成抑制劑，擋住哪個酵素？",
+  "ozh": [
+   "Aconitase",
+   "Isocitrate dehydrogenase",
+   "Succinate dehydrogenase",
+   "Fumarase"
+  ],
+  "why": [
+   "",
+   "在下游，沒有直接被擋。",
+   "擋它的是 malonate。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "o-16a-37",
+  "source": "歷屆考古（百十四整理）",
+  "num": 37,
+  "stem": "Which oxidation reaction requires the coenzyme FAD because it involves oxidation of a carbon-carbon single bond to a double bond?",
+  "options": [
+   "Oxidation of alpha-ketoglutarate to succinyl-CoA",
+   "Oxidation of pyruvate to acetyl-CoA",
+   "Oxidation of malate to oxaloacetate",
+   "Oxidation of succinate to fumarate"
+  ],
+  "answer": 3,
+  "explain": "**C–C 變 C＝C 用 FAD，C–OH 變 C＝O 用 NAD⁺**。β 氧化的第一步和第三步也是這個規則。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪個氧化反應要用 FAD，因為是把碳碳單鍵變成雙鍵？",
+  "ozh": [
+   "α-ketoglutarate → succinyl-CoA",
+   "Pyruvate → acetyl-CoA",
+   "Malate → oxaloacetate",
+   "Succinate → fumarate"
+  ],
+  "why": [
+   "用 NAD⁺。",
+   "最後交給 NAD⁺。",
+   "把 OH 變成 C＝O，用 NAD⁺。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16a-38",
+  "source": "歷屆考古（百十四整理）",
+  "num": 38,
+  "stem": "Which of the following reactions is commonly used to replenish intermediates of the citric acid cycle?",
+  "options": [
+   "from citrate to oxaloacetate and acetyl CoA",
+   "from oxaloacetate to aspartate",
+   "from glutamate to alpha-ketoglutarate",
+   "from malate to pyruvate"
+  ],
+  "answer": 2,
+  "explain": "**看箭頭方向**：變成循環裡的東西才是補充。Glutamate 拿掉胺基就是 α-ketoglutarate。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪個反應常用來補充 TCA 的中間物？",
+  "ozh": [
+   "Citrate → OAA ＋ acetyl-CoA",
+   "OAA → aspartate",
+   "Glutamate → α-ketoglutarate",
+   "Malate → pyruvate"
+  ],
+  "why": [
+   "這是把 citrate **拿走**去做脂肪酸。",
+   "這是拿走。",
+   "",
+   "這是拿走，順便做 NADPH。"
+  ]
+ },
+ {
+  "id": "o-16a-39",
+  "source": "歷屆考古（百十四整理）",
+  "num": 39,
+  "stem": "Which of the following molecules is generated from glyoxylate cycle to replenish the intermediate in citric acid cycle?",
+  "options": [
+   "Oxaloacetate",
+   "Malate",
+   "Citrate",
+   "Succinate"
+  ],
+  "answer": 3,
+  "explain": "Isocitrate lyase 把 isocitrate 切成 **succinate** 和 glyoxylate。Succinate 送去粒線體補 TCA，再變成 OAA 做葡萄糖。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "Glyoxylate cycle 做出哪個分子，用來補充 TCA 的中間物？",
+  "ozh": [
+   "Oxaloacetate",
+   "Malate",
+   "Citrate",
+   "Succinate"
+  ],
+  "why": [
+   "留在自己的圈子裡用。",
+   "會變回 OAA，繼續轉。",
+   "是圈子裡的第二步。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16a-40",
+  "source": "歷屆考古（百十四整理）",
+  "num": 40,
+  "stem": "Conversion of 1 mol of acetyl-CoA to 2 mol of CO₂ and CoA via the citric acid cycle results in the net production of:",
+  "options": [
+   "7 mol of GTP",
+   "1 mol of FADH",
+   "1 mol of NADH",
+   "15 mol of ATP"
+  ],
+  "answer": 1,
+  "explain": "一圈：**3 NADH、1 FADH₂、1 GTP、2 CO₂**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "一莫耳 acetyl-CoA 走完 TCA 循環，淨得什麼？",
+  "ozh": [
+   "7 mol GTP",
+   "1 mol FADH₂",
+   "1 mol NADH",
+   "15 mol ATP"
+  ],
+  "why": [
+   "只有 1 mol。",
+   "",
+   "有 3 mol。",
+   "循環本身不做這麼多；加上電子傳遞鏈約 10 個。"
+  ]
+ },
+ {
+  "id": "o-16a-42",
+  "source": "歷屆考古（百十四整理）",
+  "num": 42,
+  "stem": "The reaction of the citric acid cycle that produces an ATP equivalent (in the form of GTP) by substrate level phosphorylation is the conversion of:",
+  "options": [
+   "Fumarate to malate",
+   "Malate to oxaloacetate",
+   "Succinate to fumarate",
+   "Succinyl-CoA to succinate"
+  ],
+  "answer": 3,
+  "explain": "**硫酯鍵**斷掉放出的能量，剛好夠做一個 **GTP**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "TCA 循環裡，用受質層次磷酸化做出 GTP 的是哪一步？",
+  "ozh": [
+   "Fumarate → malate",
+   "Malate → oxaloacetate",
+   "Succinate → fumarate",
+   "Succinyl-CoA → succinate"
+  ],
+  "why": [
+   "只是加水。",
+   "得 NADH。",
+   "得 FADH₂。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16a-43",
+  "source": "歷屆考古（百十四整理）",
+  "num": 43,
+  "stem": "Entry of acetyl-Cod into the citric acid cycle is decreased when:",
+  "options": [
+   "[AMP] is high",
+   "The ratio of [ATP]/[ADP] is high",
+   "The ratio of [NAD⁺]/[NADH] is high",
+   "NADH is rapidly oxidized through the respiratory chain"
+  ],
+  "answer": 1,
+  "explain": "能量夠了就關小。看到 **ATP 高、NADH 高**都是慢下來。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "什麼時候 acetyl-CoA 進入 TCA 的量會減少？",
+  "ozh": [
+   "AMP 高",
+   "ATP/ADP 比值高",
+   "NAD⁺/NADH 比值高",
+   "NADH 很快被呼吸鏈用掉"
+  ],
+  "why": [
+   "表示缺能量，會增加。",
+   "",
+   "表示電子有地方去，會增加。",
+   "會增加。"
+  ]
+ },
+ {
+  "id": "o-16a-44",
+  "source": "歷屆考古（百十四整理）",
+  "num": 44,
+  "stem": "The glyoxylate cycle is:",
+  "options": [
+   "A means of using fatty acids for both energy and biosynthetic precursors",
+   "An alternative path of glucose metabolism in cells that do not have enough oxygen",
+   "Defective in people with phenylketonuria",
+   "The most direct way of providing the precursors for synthesis of nucleic acids"
+  ],
+  "answer": 0,
+  "explain": "種子發芽時還不能行光合作用，就靠它把存的**脂肪變成糖**，拿來蓋細胞壁。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "Glyoxylate cycle 是什麼？",
+  "ozh": [
+   "把脂肪酸同時拿來當能量和合成原料的方法",
+   "缺氧時葡萄糖的另一條路",
+   "苯酮尿症病人缺的",
+   "提供核酸原料最直接的路"
+  ],
+  "why": [
+   "",
+   "那是發酵。",
+   "苯酮尿症是缺 phenylalanine hydroxylase。",
+   "那是五碳糖路徑。"
+  ]
+ },
+ {
+  "id": "o-16a-48",
+  "source": "歷屆考古（百十四整理）",
+  "num": 48,
+  "stem": "Arsenic poisoning has found in many reactions of carbohydrate metabolism. Which of the following is not interfered with arsenic compound?",
+  "options": [
+   "Glyceraldehyde-3-phosphate dehydrogenase",
+   "Dihydrolipoyl transacetylase",
+   "α-Ketoglutarate dehydrogenase complex",
+   "Isocitrate dehydrogenase"
+  ],
+  "answer": 3,
+  "explain": "**亞砷酸專抓靠很近的兩個 −SH**，所以用 **lipoate** 的 PDC 和 α-KGDH 都會停。Isocitrate dehydrogenase 沒有 lipoate。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "砷會干擾很多醣類代謝的酵素。哪一個不受影響？",
+  "ozh": [
+   "G3P 去氫酶",
+   "Dihydrolipoyl transacetylase（E2）",
+   "α-酮戊二酸去氫酶複合體",
+   "Isocitrate 去氫酶"
+  ],
+  "why": [
+   "砷酸（arsenate）會冒充磷酸，做不出 1,3-BPG。",
+   "亞砷酸（arsenite）會卡住 lipoate 的兩個 −SH。",
+   "也用 lipoate，一樣被卡住。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16n-1",
+  "source": "歷屆考古（醫師一階 106-2）",
+  "num": 1,
+  "stem": "丙酮酸脫氫酶複合物（pyruvate dehydrogenase complex）含有下列那些輔酶參與其催化反應？",
+  "options": [
+   "thiamine pyrophosphate（TPP）、NAD⁺及硫辛酸（lipoic acid）",
+   "FAD、NAD⁺及生物素（biotin）",
+   "thiamine pyrophosphate（TPP）、FAD 及輔酶 Q（coenzyme Q）",
+   "thiamine pyrophosphate（TPP）、NAD⁺及生物素（biotin）"
+  ],
+  "answer": 0,
+  "explain": "五個：**TPP、lipoate、CoA、FAD、NAD⁺**。它是**丟** CO₂，所以不會有 biotin。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "",
+   "biotin 是加 CO₂ 用的。",
+   "CoQ 在電子傳遞鏈。",
+   "biotin 是加 CO₂ 用的。"
+  ]
+ },
+ {
+  "id": "o-16n-2",
+  "source": "歷屆考古（醫師一階 106-2）",
+  "num": 2,
+  "stem": "新生兒發生非常嚴重乳酸中毒（lactic acidosis），進一步檢查發現有丙酮酸脫氫酵素（pyruvate dehydrogenase）缺乏，下列敘述何者正確？",
+  "options": [
+   "在有氧狀況下，丙酮酸轉化為乳酸（lactic acid）及乙醇（ethanol）",
+   "在無氧狀況下，丙酮酸在粒線體轉化為乙醯輔酶 A（acetyl-CoA）",
+   "丙酮酸脫氫酵素是由三種酵素複合體結合而成",
+   "神經系統不會受到影響"
+  ],
+  "answer": 2,
+  "explain": "PDC 是 **E1、E2、E3 三種酵素**靠在一起，產物直接交給下一個，不會漂走。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "人不會做乙醇。",
+   "要有氧才走這條。",
+   "",
+   "受影響最大，腦幾乎只靠葡萄糖。"
+  ]
+ },
+ {
+  "id": "o-16n-3",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 3,
+  "stem": "下列關於克式循環（Krebs cycle，亦稱 citric acid cycle 或 TCA cycle）的敘述，何者正確？",
+  "options": [
+   "在克式循環過程中，oxaloacetate 淨消耗（net consumption）為零",
+   "在克式循環過程中，不涉及受質階層磷酸化（substrate-level phosphorylation）",
+   "一次的克式循環會產生一個分子的二氧化碳",
+   "一次的克式循環會產生四個分子的 FADH₂"
+  ],
+  "answer": 0,
+  "explain": "OAA 一開始用掉，最後又**做回來**，像催化劑，所以少量就能一直轉。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "",
+   "有，succinyl-CoA → succinate 做 GTP。",
+   "兩個。",
+   "一個。"
+  ]
+ },
+ {
+  "id": "o-16n-5",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 5,
+  "stem": "粒線體氧化磷酸化的過程所產生 H₂O₂ ，可由下列那一種酵素去除？",
+  "options": [
+   "glutathione reductase",
+   "glutathione peroxidase",
+   "superoxide dismutase",
+   "pyruvate dehydrogenase"
+  ],
+  "answer": 1,
+  "explain": "接力：O₂⁻ →（**SOD**）→ H₂O₂ →（**glutathione peroxidase**）→ 水。GSH 用掉後，再由 reductase 加 NADPH 變回來。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "它負責把 GSSG 變回 GSH，不直接碰 H₂O₂。",
+   "",
+   "它**產生** H₂O₂。",
+   "和這個無關。"
+  ]
+ },
+ {
+  "id": "o-16n-6",
+  "source": "歷屆考古（醫師一階 108-1）",
+  "num": 6,
+  "stem": "缺乏維生素 B1 （thiamine）而引起的代謝性乳酸中毒（lactic acidosis）與下列那個酵素的功能異常有關？",
+  "options": [
+   "異檸檬酸脫氫酶（isocitrate dehydrogenase）",
+   "乳酸脫氫酶（lactate dehydrogenase）",
+   "蘋果酸脫氫酶（malate dehydrogenase）",
+   "丙酮酸脫氫酶複合體（pyruvate dehydrogenase complex）"
+  ],
+  "answer": 3,
+  "explain": "B1 做成 **TPP**。沒有它，PDC 動不了，pyruvate 只好變成**乳酸**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "用 NAD⁺，不用 B1。",
+   "它功能正常，所以才會把 pyruvate 都做成乳酸。",
+   "用 NAD⁺。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16n-9",
+  "source": "歷屆考古（醫師一階 109-1）",
+  "num": 9,
+  "stem": "那兩個克氏循環（TCA cycle）的中間產物皆可直接經由一次轉胺反應（transamination）合成胺基酸？",
+  "options": [
+   "草醯乙酸（oxaloacetate）與 α-酮基戊二酸（α-ketoglutarate）",
+   "檸檬酸（citrate）與琥珀酸（succinate）",
+   "琥珀酸（succinate）與蘋果酸（malate）",
+   "α-酮基戊二酸（α-ketoglutarate）與異檸檬酸（isocitrate）"
+  ],
+  "answer": 0,
+  "explain": "轉胺要有 **α-酮基**。OAA → **aspartate**，α-ketoglutarate → **glutamate**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "",
+   "都沒有酮基。",
+   "都沒有酮基。",
+   "isocitrate 沒有酮基。"
+  ]
+ },
+ {
+  "id": "o-16n-10",
+  "source": "歷屆考古（醫師一階 109-1）",
+  "num": 10,
+  "stem": "下列那種酶所催化之反應不產生二氧化碳？",
+  "options": [
+   "異檸檬酸脫氫酶（isocitrate dehydrogenase）",
+   "3-磷酸甘油醛脫氫酶（glyceraldehyde-3-phosphate dehydrogenase）",
+   "α-酮戊二酸脫氫酶（α-ketoglutarate dehydrogenase）",
+   "丙酮酸脫氫酶（pyruvate dehydrogenase）"
+  ],
+  "answer": 1,
+  "explain": "**數碳就知道**：G3P 是三碳，1,3-BPG 也是三碳，沒有丟碳。整個糖解都不放 CO₂。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "會，6C 變 5C。",
+   "",
+   "會，5C 變 4C。",
+   "會，3C 變 2C。"
+  ]
+ },
+ {
+  "id": "o-16n-14",
+  "source": "歷屆考古（醫師一階 109-2）",
+  "num": 14,
+  "stem": "下列那一種克式循環（Krebs cycle，亦稱 citric acid cycle 或 TCA cycle）的中間產物可以不經由 NADH 的產生，而將其電子直接傳遞給電子傳遞鏈中的複合體 II（complex II）進行氧化？",
+  "options": [
+   "succinate",
+   "citrate",
+   "α-ketoglutarate",
+   "malate"
+  ],
+  "answer": 0,
+  "explain": "Complex II 就是 **succinate dehydrogenase**，電子由 succinate → FAD → 鐵硫 → CoQ。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "",
+   "不是直接氧化的那一步。",
+   "產生 NADH，走 Complex I。",
+   "產生 NADH，走 Complex I。"
+  ]
+ },
+ {
+  "id": "o-19a-39",
+  "source": "歷屆考古（百十四整理）",
+  "num": 39,
+  "stem": "Which of the following is not capable to carry two electrons in respiratory chain?",
+  "options": [
+   "NADH",
+   "FADH₂",
+   "QH₂",
+   "cytochrome c1"
+  ],
+  "answer": 3,
+  "explain": "Cytochrome 靠血基質的鐵 **Fe³⁺ ⇄ Fe²⁺**，一次只能一個。兩個電子的 QH₂ 要交給一次一個的 cytochrome，才需要 **Q cycle**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "呼吸鏈裡，哪一個不能一次帶兩個電子？",
+  "ozh": [
+   "NADH",
+   "FADH₂",
+   "QH₂",
+   "Cytochrome c1"
+  ],
+  "why": [
+   "帶兩個。",
+   "帶兩個。",
+   "帶兩個。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19b-2",
+  "source": "歷屆考古（百十四整理）",
+  "num": 2,
+  "stem": "Which of the following will cause the uncoupled mitochondria to generate heat for polar bear in winter?",
+  "options": [
+   "Thermogenin",
+   "Oligomycin",
+   "Valinomycin",
+   "FCCP"
+  ],
+  "answer": 0,
+  "explain": "**Thermogenin 就是 UCP1**，在**棕色脂肪**。新生兒和冬眠動物也靠它。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "冬天北極熊的粒線體靠什麼「漏水」來產熱？",
+  "ozh": [
+   "Thermogenin",
+   "Oligomycin",
+   "Valinomycin",
+   "FCCP"
+  ],
+  "why": [
+   "",
+   "是堵水車，不會發熱。",
+   "是抗生素，帶 K⁺ 過膜。",
+   "也會漏質子，但它是人工的化學藥品。"
+  ]
+ },
+ {
+  "id": "o-19b-3",
+  "source": "歷屆考古（百十四整理）",
+  "num": 3,
+  "stem": "Oxygen consumption is usually considered as the rate of electron transport. What will cause the speeding up of oxygen utility?",
+  "options": [
+   "Addition of oligomycin",
+   "Addition of DNP",
+   "Hypoxia",
+   "Addition of CO"
+  ],
+  "answer": 1,
+  "explain": "**DNP** 把質子偷偷帶回來，電子不用再頂著壓力走，**愈跑愈快**，但做不出 ATP，全部變成熱。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "什麼會讓耗氧變快？",
+  "ozh": [
+   "加 oligomycin",
+   "加 DNP",
+   "缺氧",
+   "加 CO"
+  ],
+  "why": [
+   "堵水車，變慢。",
+   "",
+   "沒有氧可用，變慢。",
+   "擋住 Complex IV，變慢。"
+  ]
+ },
+ {
+  "id": "o-19b-6",
+  "source": "歷屆考古（百十四整理）",
+  "num": 6,
+  "stem": "Concerning the delivery of cytosolic NADH into mitochondria, which of the following organs is via glycerol-3-phosphate shuttle?",
+  "options": [
+   "Liver",
+   "Kidney",
+   "Brain",
+   "Heart"
+  ],
+  "answer": 2,
+  "explain": "**腦和骨骼肌**用甘油-3-磷酸穿梭：快，但電子從 CoQ 進去，只換 1.5 ATP。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪個器官用甘油-3-磷酸穿梭，把細胞質 NADH 的電子送進粒線體？",
+  "ozh": [
+   "肝",
+   "腎",
+   "腦",
+   "心臟"
+  ],
+  "why": [
+   "用蘋果酸–天門冬胺酸穿梭。",
+   "用蘋果酸–天門冬胺酸穿梭。",
+   "",
+   "用蘋果酸–天門冬胺酸穿梭。"
+  ]
+ },
+ {
+  "id": "o-19b-7",
+  "source": "歷屆考古（百十四整理）",
+  "num": 7,
+  "stem": "Concerning the mitochondrial genome and disease, which of the following statements is incorrect?",
+  "options": [
+   "The mtDNA-encoded subunits are more than the nuclear-encoded subunits in the respiratory chain.",
+   "The mitochondrial genome is maternal inherited.",
+   "The point mutation at cytochrome b gene causes LHON.",
+   "Point mutation at transfer RNA may cause MERRF."
+  ],
+  "answer": 0,
+  "explain": "粒線體 DNA 只做 **13 個蛋白質**，呼吸鏈其他八十幾個都由**細胞核**的基因做，再送進來。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於粒線體基因體和疾病，哪個敘述錯誤？",
+  "ozh": [
+   "呼吸鏈裡，由粒線體 DNA 做的次單元比細胞核做的多",
+   "粒線體基因由母親遺傳",
+   "Cytochrome b 基因的點突變會造成 LHON",
+   "tRNA 的點突變可能造成 MERRF"
+  ],
+  "why": [
+   "",
+   "對。",
+   "對，不過更常見的是 Complex I 的基因。",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-19b-8",
+  "source": "歷屆考古（百十四整理）",
+  "num": 8,
+  "stem": "Concerning superoxide anion, which of the following statements is incorrect?",
+  "options": [
+   "Oxygen receives a leaky electron to be superoxide anion.",
+   "Hypoxia causes the “shut-down” of electron transport chain and superoxide anion formation.",
+   "Superoxide dismutase can dismutate superoxide anion into hydroxyl radical.",
+   "Superoxide anion reacts with nitric oxide to be peroxynitrite."
+  ],
+  "answer": 2,
+  "explain": "**SOD 把它變成 H₂O₂ 和 O₂**。H₂O₂ 碰到 Fe²⁺ 才會變成最兇的 ·OH（Fenton 反應）。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於超氧陰離子（superoxide），哪個敘述錯誤？",
+  "ozh": [
+   "氧接到漏出來的電子就變成它",
+   "缺氧會讓電子傳遞鏈卡住，產生它",
+   "SOD 把它變成氫氧自由基（·OH）",
+   "它和一氧化氮反應變成 peroxynitrite"
+  ],
+  "why": [
+   "對。",
+   "對，電子塞在 Complex I、III 容易漏。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-19b-15",
+  "source": "歷屆考古（百十四整理）",
+  "num": 15,
+  "stem": "Which of the following is not true of the reaction catalyzed by the pyruvate dehydrogenase complex?",
+  "options": [
+   "Biotin participates in the decarboxylation.",
+   "Both NAD⁺ and a flavin nucleotide act as electron carriers.",
+   "The reaction occurs in the mitochondrial matrix.",
+   "The substrate is held by the lipoyl-lysine “swinging arm”",
+   "Two different cofactors containing -SH groups participate."
+  ],
+  "answer": 0,
+  "explain": "脫羧靠的是 **TPP**。**Biotin 是加 CO₂**，方向相反。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於 PDC 催化的反應，哪個不正確？",
+  "ozh": [
+   "脫羧時 biotin 參與",
+   "NAD⁺ 和黃素核苷酸都是電子載體",
+   "在粒線體基質",
+   "受質由 lipoyl-lysine 擺動臂抓著",
+   "有兩個含 −SH 的輔因子"
+  ],
+  "why": [
+   "",
+   "對，FAD 接了再給 NAD⁺。",
+   "對。",
+   "對。",
+   "對，lipoate 和 CoA。"
+  ]
+ },
+ {
+  "id": "o-19b-16",
+  "source": "歷屆考古（百十四整理）",
+  "num": 16,
+  "stem": "Which of the following is not true of the citric acid cycle?",
+  "options": [
+   "All enzymes of the cycle are located into cytoplasm, except succinate dehydrogenase, which is bound to the inner mitochondrial membrane.",
+   "In the presence of malonate, one would expect succinate to accumulate.",
+   "Oxaloacetate is used as a substrate but is not consumed in the cycle.",
+   "Succinate dehydrogenase channels electrons directly into the electron transfer chain.",
+   "The condensing enzyme is subject to allosteric regulation by ATP and NADH."
+  ],
+  "answer": 0,
+  "explain": "其他酵素在**粒線體基質**，不是細胞質。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "關於 TCA 循環，哪個不正確？",
+  "ozh": [
+   "除了 succinate dehydrogenase 在內膜，其他酵素都在細胞質",
+   "有 malonate 時 succinate 會堆積",
+   "OAA 是受質，但不會被消耗",
+   "Succinate dehydrogenase 直接把電子送進電子傳遞鏈",
+   "Citrate synthase 受 ATP 和 NADH 異位調控"
+  ],
+  "why": [
+   "",
+   "對。",
+   "對，最後會做回來。",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-19b-22",
+  "source": "歷屆考古（百十四整理）",
+  "num": 22,
+  "stem": "Concerning the electron transport chain, which of the following complex/inhibitor combinations is incorrect?",
+  "options": [
+   "NADH dehydrogenase / rotenone",
+   "Cytochrome c oxidase / cyanide",
+   "Cytochrome c complex / antimycin A",
+   "Complex II / malonate"
+  ],
+  "answer": 2,
+  "explain": "**Antimycin A 擋的是 Complex III（cytochrome bc1 複合體）**，不是 cytochrome c。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪一組「複合體／抑制劑」配對錯誤？",
+  "ozh": [
+   "NADH 去氫酶／rotenone",
+   "Cytochrome c oxidase／cyanide",
+   "Cytochrome c 複合體／antimycin A",
+   "Complex II／malonate"
+  ],
+  "why": [
+   "對，Complex I。",
+   "對，Complex IV。",
+   "",
+   "對，長得像 succinate。"
+  ]
+ },
+ {
+  "id": "o-19b-24",
+  "source": "歷屆考古（百十四整理）",
+  "num": 24,
+  "stem": "Which of the following enzymes catalyzes the isomerization reaction involving successive dehydration and hydration?",
+  "options": [
+   "Enolase",
+   "6-Phosphogluconolactonase",
+   "Aconitase",
+   "Fumarase"
+  ],
+  "answer": 2,
+  "explain": "**Aconitase**：citrate → cis-aconitate（丟水）→ isocitrate（從另一邊加回來）。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "哪個酵素用「先拿掉水、再加回水」來做異構？",
+  "ozh": [
+   "Enolase",
+   "6-Phosphogluconolactonase",
+   "Aconitase",
+   "Fumarase"
+  ],
+  "why": [
+   "只拿掉水。",
+   "加水把環打開。",
+   "",
+   "只加水。"
+  ]
+ },
+ {
+  "id": "o-19b-36",
+  "source": "歷屆考古（百十四整理）",
+  "num": 36,
+  "stem": "Consider the fate of pyruvate labeled with ¹⁴C on the following position: carbon 1 (carboxyl), carbon 2 (carbonyl), carbon 3 (methyl). Which carbon still exists after 1 turn of citric acid cycle?",
+  "options": [
+   "Carbon 1 and 2",
+   "Carbon 2",
+   "Carbon 3",
+   "Carbon 2 and 3"
+  ],
+  "answer": 3,
+  "explain": "**C1 在 PDC 就丟掉**。C2、C3 變成 acetyl-CoA，第一圈都留在 OAA 裡，第二圈以後才開始放。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "Pyruvate 的 C1（羧基）、C2（羰基）、C3（甲基）都標記。走完 TCA 一圈後，哪些碳還在？",
+  "ozh": [
+   "C1 和 C2",
+   "只有 C2",
+   "只有 C3",
+   "C2 和 C3"
+  ],
+  "why": [
+   "C1 在 PDC 就變成 CO₂ 了。",
+   "C3 也還在。",
+   "C2 也還在。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19b-39",
+  "source": "歷屆考古（百十四整理）",
+  "num": 39,
+  "stem": "In our brain, 10 G6P are incubated in an aerobic environment, how many ATP can it produce?",
+  "options": [
+   "300",
+   "310",
+   "320",
+   "330"
+  ],
+  "answer": 1,
+  "explain": "腦用甘油-3-磷酸穿梭，一個葡萄糖 30 個；G6P 省下 1 個，是 **31**，乘 10 ＝ 310。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "腦部有氧環境下，10 個 G6P 可以做幾個 ATP？",
+  "ozh": [
+   "300",
+   "310",
+   "320",
+   "330"
+  ],
+  "why": [
+   "這是從葡萄糖開始算的。",
+   "",
+   "這是用另一種穿梭、從葡萄糖開始。",
+   "這是用另一種穿梭、從 G6P 開始。"
+  ]
+ },
+ {
+  "id": "o-19n-2",
+  "source": "歷屆考古（醫師一階 106-2）",
+  "num": 2,
+  "stem": "下列關於人類細胞內受質階層磷酸化（substrate-level phosphorylation）與氧化磷酸化（oxidative phosphorylation）生化反應進行之位點（compartments）分布，何者正確？",
+  "options": [
+   "受質階層磷酸化只在粒線體中進行，氧化磷酸化在細胞質中進行",
+   "受質階層磷酸化只在細胞質中進行，氧化磷酸化在粒線體中進行",
+   "受質階層磷酸化可分別在細胞質及粒線體中進行，氧化磷酸化在粒線體中進行",
+   "受質階層磷酸化與氧化磷酸化皆只在粒線體中進行"
+  ],
+  "answer": 2,
+  "explain": "糖解的兩步在**細胞質**，TCA 的 succinyl-CoA 那步在**粒線體**。氧化磷酸化靠內膜，只在粒線體。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "兩個都錯。",
+   "漏了 TCA 的 GTP 那步。",
+   "",
+   "糖解在細胞質也有。"
+  ]
+ },
+ {
+  "id": "o-19n-3",
+  "source": "歷屆考古（醫師一階 107-2）",
+  "num": 3,
+  "stem": "在粒線體中，NADH 經由電子傳遞鏈（electron transport chain）進行氧化時，氫離子（H⁺）如何移轉？",
+  "options": [
+   "由粒線體內外膜間的間隙運送至細胞質",
+   "由細胞質運送至粒線體內外膜間的間隙",
+   "由粒線體內外膜間的間隙運送至粒線體基質（matrix）",
+   "由粒線體基質（matrix）運送至粒線體內外膜間的間隙"
+  ],
+  "answer": 3,
+  "explain": "電子往下掉放出的能量，把 H⁺ 從**基質打到膜間腔**，外面就又酸又帶正電。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "外膜有孔，這不是推動的方向。",
+   "不是。",
+   "這是**流回來**做 ATP 的方向。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19n-5",
+  "source": "歷屆考古（醫師一階 108-1）",
+  "num": 5,
+  "stem": "下列關於 ATP synthase 的敘述，何者錯誤？",
+  "options": [
+   "位於粒線體內膜",
+   "使用粒線體內膜兩側的氫離子濃度差合成 ATP",
+   "ATP 會在粒線體內膜及外膜之間的間隙中形成",
+   "合成 ATP 的過程中涉及 ATP synthase 之四級結構變化"
+  ],
+  "answer": 2,
+  "explain": "F1 那顆頭朝**基質**，ATP 在基質做好，再由 ANT 換出去。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對，三個 β 輪流換形狀。"
+  ]
+ },
+ {
+  "id": "o-19n-6",
+  "source": "歷屆考古（醫師一階 108-1）",
+  "num": 6,
+  "stem": "下列關於電子傳遞鏈的敘述，何者錯誤？",
+  "options": [
+   "氧分子（O₂ ）為電子最終的接受者",
+   "NADH 的氧化發生於 complex I",
+   "Coenzyme Q（CoQ）可協助將電子由 complex I 傳遞至 complex II",
+   "Cytochrome c（Cyt c）可協助將電子由 complex III 傳遞至 complex IV"
+  ],
+  "answer": 2,
+  "explain": "I 和 II 是**兩個不同的入口**，CoQ 從它們收電子，都送到 **III**。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-19n-7",
+  "source": "歷屆考古（醫師一階 108-2）",
+  "num": 7,
+  "stem": "下列粒線體電子傳遞鏈中，那一種酵素參與電子傳遞鏈最後階段的反應？",
+  "options": [
+   "cytochrome oxidase",
+   "succinate dehydrogenase",
+   "ubiquinone:cytochrome c oxidoreductase",
+   "NADH dehydrogenase"
+  ],
+  "answer": 0,
+  "explain": "**Complex IV（cytochrome c oxidase）**把電子交給氧，變成水。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "",
+   "Complex II，是入口。",
+   "Complex III，中間。",
+   "Complex I，是入口。"
+  ]
+ },
+ {
+  "id": "o-19n-8",
+  "source": "歷屆考古（醫師一階 109-1）",
+  "num": 8,
+  "stem": "人類細胞之氧化磷酸化反應（oxidative phosphorylation）中，參與電子傳遞鏈（electron transport chain）與 ATP 合成的酵素位於何處？",
+  "options": [
+   "電子傳遞鏈位於粒線體外膜；ATP 合成的酵素位於粒線體內膜",
+   "電子傳遞鏈位於粒線體內膜；ATP 合成的酵素位於粒線體外膜",
+   "皆位於粒線體外膜",
+   "皆位於粒線體內膜"
+  ],
+  "answer": 3,
+  "explain": "都在**內膜**。內膜很密，H⁺ 漏不過去，才存得住壓力。內膜摺成皺褶，是為了裝更多。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "why": [
+   "外膜有大孔，留不住 H⁺。",
+   "同上。",
+   "同上。",
+   ""
+  ]
  }
 ]

@@ -834,3 +834,45 @@ Niemann–Pick|尼曼–匹克病|鞘磷脂拆不掉，堆在肝、脾和神經�
 microtubule|微管|細胞裡最粗的骨架，像鐵軌，搬東西、拉開染色體都靠它。
 payoff phase|回收期|糖解後半段，開始賺 NADH 和 ATP。
 preparatory phase|準備期|糖解前半段，先花 2 個 ATP。
+# ── 生化（一）共筆 Ch9–11、Ch19 補的（v67）
+eicosanoid|類二十碳酸|由花生四烯酸做成的訊號分子：前列腺素、血栓素、白三烯素。
+cardiolipin|心磷脂|兩個磷脂共用一個甘油，在粒線體內膜。梅毒篩檢拿它當抗原。
+ceramide|神經醯胺|鞘胺醇接上一條脂肪酸，是鞘脂的共同起點。
+permease|通透酶|抓住東西再變形，把它搬過膜的載體。
+IPTG|乳糖的替身|加進去打開基因開關，細菌又吃不掉它。
+nickase|切口酶|只剪一股的 Cas9。
+sgRNA|單一引導 RNA|告訴 Cas9 要剪哪裡。
+sticky end|黏端|切口留下一小段單股，容易和互補的接起來。
+creatinine|肌酸酐|肌酸的廢物，從尿排掉。
+GKRP|glucokinase 調節蛋白|把 glucokinase 關在細胞核的看守。
+GALT|半乳糖-1-磷酸尿苷轉移酶|缺了就是典型半乳糖血症。
+FoxO1|胰島素管的轉錄因子|在核裡會打開做葡萄糖的基因；接上磷酸就離開。
+PP1|磷蛋白磷酸酶 1|專門把蛋白質上的磷酸拿掉。
+avidin|抗生物素蛋白|生蛋白裡的蛋白質，會緊緊抓住 biotin。
+Rieske|Rieske 鐵硫中心|Complex III 裡的鐵硫中心，有一個鐵由 His 抓住。
+isoprene|異戊二烯|五個碳的油性小單位，接成一串就是 CoQ 的尾巴。
+GSSG|氧化型麩胱甘肽|兩個 GSH 用硫連起來，用過的樣子。
+ANT@biochem1/tcac|ATP/ADP 交換器|把做好的 ATP 換出粒線體，把 ADP 換進來。
+atractyloside|蒼朮苷|植物毒素，擋住 ATP/ADP 交換器。
+FCCP|人工解偶聯劑|把質子偷偷帶回粒線體裡，只發熱、不做 ATP。
+LHON|雷伯氏遺傳性視神經病變|粒線體 DNA 突變，年輕人突然視力變差。
+MERRF|肌躍型癲癇合併破碎紅纖維|粒線體 tRNA 突變。
+MELAS|粒線體腦肌病變、乳酸中毒、類中風發作|粒線體 tRNA 突變。
+futile cycle|無效循環|拆和做同時進行，只燒掉 ATP。
+LDH|乳酸去氫酶|pyruvate 和乳酸互換的酵素，細胞破掉會流到血裡。
+# ── 微免 W10-2 補的（v67）
+ISVP|感染性次病毒顆粒|外殼被消化掉一部分的病毒，感染力反而更強。
+ZMapp|三種單株抗體的混合藥|2014 年伊波拉疫情時的實驗藥。
+CCHF|克里米亞–剛果出血熱|蜱傳的出血熱，碰到病畜的血也會得。
+SFTS|發熱伴血小板減少症候群|蜱傳的病毒病，發燒又掉血小板。
+Oropouche|歐羅普切病毒|南美的發燒病，由蠓傳播。
+Nairovirus|奈洛病毒|CCHF 病毒那一屬，靠蜱傳播。
+Phlebovirus|白蛉病毒|裂谷熱病毒那一屬。
+Coltivirus|科羅拉多壁蝨熱病毒那一屬|呼腸孤病毒科，12 段。
+matrix protein|基質蛋白|撐在病毒套膜下面的蛋白。
+zwitterion|兩性離子|同時有正電和負電，加起來是零。
+abzyme|催化性抗體|會當酵素用的抗體。
+enteropeptidase|腸肽酶|小腸裡第一個切開 trypsinogen 的酵素。
+ATCase|天門冬胺酸轉胺甲醯酶|做嘧啶的第一步，被 CTP 擋、被 ATP 催。
+amyloid|澱粉樣蛋白|摺錯的蛋白質疊成的硬纖維，分解不掉。
+residue|殘基|接在鏈裡的一個胺基酸。

@@ -427,5 +427,1930 @@
    "",
    "還在準備期，第 4 步才把它切成兩半。"
   ]
+ },
+ {
+  "id": "o-13a-11",
+  "source": "歷屆考古（百十四整理）",
+  "num": 11,
+  "stem": "If a molecule of glucose can be metabolized aerobically and generate 32 molecules of ATP, how many of ATPs will be generate if a molecule of glycerol was metabolized anaerobically?",
+  "options": [
+   "1",
+   "2",
+   "15",
+   "16"
+  ],
+  "answer": 0,
+  "explain": "甘油先花 1 個 ATP 變成 glycerol-3-phosphate，再變成 DHAP，走糖解後半得 2 個。2 − 1 ＝ **1**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "葡萄糖有氧時可做 32 個 ATP。一個甘油在無氧下代謝，可以淨得幾個 ATP？",
+  "ozh": [
+   "1",
+   "2",
+   "15",
+   "16"
+  ],
+  "why": [
+   "",
+   "忘了扣掉 glycerol kinase 先花的那一個。",
+   "這是有氧才有的量。",
+   "只是把 32 除以 2。"
+  ]
+ },
+ {
+  "id": "o-14a-2",
+  "source": "歷屆考古（百十四整理）",
+  "num": 2,
+  "stem": "Muscle hexokinase I and II are allosterically inhibited by ________.",
+  "options": [
+   "ATP",
+   "NADH",
+   "Fructose-6-phosphate",
+   "Glucose-6-phosphate"
+  ],
+  "answer": 3,
+  "explain": "產物 **G6P** 太多就回頭擋住，表示後面用不完。肝臟的 hexokinase IV（glucokinase）不怕 G6P。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "肌肉的 hexokinase I、II 會被什麼異位抑制？",
+  "ozh": [
+   "ATP",
+   "NADH",
+   "果糖-6-磷酸",
+   "葡萄糖-6-磷酸"
+  ],
+  "why": [
+   "它是這個酵素的受質。",
+   "和這一步無關。",
+   "它透過調節蛋白管的是肝臟的 glucokinase。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-4",
+  "source": "歷屆考古（百十四整理）",
+  "num": 4,
+  "stem": "The hormonal regulation of glycolysis and gluconeogenesis is mediated by which of the following? (An allosteric effector for PFK-1 and FBPase-1,6)",
+  "options": [
+   "ATP",
+   "cAMP",
+   "Ca²⁺",
+   "Fructose-2,6-bisphosphate"
+  ],
+  "answer": 3,
+  "explain": "**F2,6BP** 打開 PFK-1、關掉 FBPase-1。胰島素讓它變多，升糖素讓它變少。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "荷爾蒙透過哪個分子，同時調控 PFK-1 和 FBPase-1？",
+  "ozh": [
+   "ATP",
+   "cAMP",
+   "Ca²⁺",
+   "果糖-2,6-雙磷酸"
+  ],
+  "why": [
+   "會擋 PFK-1，但不是荷爾蒙派來的。",
+   "是更上游的傳話者，不直接碰這兩個酵素。",
+   "主要管肌肉的肝醣分解。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-7",
+  "source": "歷屆考古（百十四整理）",
+  "num": 7,
+  "stem": "Fructose in liver is metabolized faster than glucose in glycolysis because fructose does not need the catalysis step of",
+  "options": [
+   "Fructokinase",
+   "Phosphofructokinase-1",
+   "pyruvate kinase",
+   "triose phosphate isomerase"
+  ],
+  "answer": 1,
+  "explain": "果糖變成 F1P，再被 aldolase B 切成 DHAP 和 glyceraldehyde，**直接從 PFK-1 後面插隊**，沒有總開關管。所以吃太多果糖容易變成脂肪。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "肝臟裡果糖比葡萄糖更快走完糖解，因為果糖不用經過哪個酵素？",
+  "ozh": [
+   "果糖激酶（fructokinase）",
+   "PFK-1",
+   "丙酮酸激酶",
+   "磷酸丙糖異構酶"
+  ],
+  "why": [
+   "果糖就是靠它進門。",
+   "",
+   "還是要經過。",
+   "還是會用到。"
+  ]
+ },
+ {
+  "id": "o-14a-8",
+  "source": "歷屆考古（百十四整理）",
+  "num": 8,
+  "stem": "NADPH inhibits the oxidative phase in pentose phosphate pathway at the catalysis step of",
+  "options": [
+   "Glucose-6 phosphate dehydrogenase",
+   "lactonase",
+   "pyruvate kinase",
+   "triose phosphate isomerase"
+  ],
+  "answer": 0,
+  "explain": "**G6PD** 是第一步，也是總開關。NADPH 夠了就和 NADP⁺ 搶位置，路就關起來。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "NADPH 會抑制五碳糖路徑氧化期的哪一步？",
+  "ozh": [
+   "G6P 去氫酶（G6PD）",
+   "內酯酶",
+   "丙酮酸激酶",
+   "磷酸丙糖異構酶"
+  ],
+  "why": [
+   "",
+   "不是控制點。",
+   "是糖解的酵素。",
+   "是糖解的酵素。"
+  ]
+ },
+ {
+  "id": "o-14a-9",
+  "source": "歷屆考古（百十四整理）",
+  "num": 9,
+  "stem": "Which factor decides if the step of pyruvate to phosphoenolpyruvate is predominated by mitochondrial PEP carboxykinase?",
+  "options": [
+   "[NADH] / [NAD⁺]",
+   "[ATP] / [ADP]",
+   "[ATP] / [AMP]",
+   "[Acetyl CoA] / [pyruvate]"
+  ],
+  "answer": 0,
+  "explain": "後面 GAPDH 倒著走需要細胞質的 NADH。原料是 pyruvate 時，細胞質缺 NADH，就讓 OAA 變成 **malate 帶 NADH 出去**。原料是乳酸時，細胞質已經有 NADH，就直接在粒線體做成 PEP 送出去。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "Pyruvate 變 PEP 時，什麼決定要不要走粒線體的 PEPCK？",
+  "ozh": [
+   "[NADH]/[NAD⁺]",
+   "[ATP]/[ADP]",
+   "[ATP]/[AMP]",
+   "[Acetyl-CoA]/[pyruvate]"
+  ],
+  "why": [
+   "",
+   "影響整條路快慢，不決定走哪一條。",
+   "同上。",
+   "決定 pyruvate carboxylase 開不開。"
+  ]
+ },
+ {
+  "id": "o-14a-10",
+  "source": "歷屆考古（百十四整理）",
+  "num": 10,
+  "stem": "How many NADPHs can be generated if fully oxidized one molecule of glucose-6-phosphate by the pentose phosphate pathway?",
+  "options": [
+   "12",
+   "8",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explain": "每走一次放掉一個碳（CO₂）得 2 個 NADPH。六個碳全部放完要六次，6 × 2 ＝ **12**。五碳糖每次都重新拼回 G6P 再走。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "一個 G6P 用五碳糖路徑完全氧化，最多得幾個 NADPH？",
+  "ozh": [
+   "12",
+   "8",
+   "4",
+   "3"
+  ],
+  "why": [
+   "",
+   "少算了。",
+   "這是兩個 G6P 走一次氧化期的量。",
+   "一次就有 2 個，不會是單數。"
+  ]
+ },
+ {
+  "id": "o-14a-14",
+  "source": "歷屆考古（百十四整理）",
+  "num": 14,
+  "stem": "In animals, glycerol first enters the glycolytic pathway by the action in liver of glycerol kinase, and then oxidized by glycerol-3-phosphate dehydrogenase to yield:",
+  "options": [
+   "Glycerol-3-phosphate",
+   "dihydroxyacetone phosphate",
+   "acetyl-CoA",
+   "glyceraldehyde-3-phosphate"
+  ],
+  "answer": 1,
+  "explain": "甘油 → glycerol-3-phosphate（花 ATP）→ **DHAP**（得 NADH）。從這裡可以往下燒，也可以往上做葡萄糖。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "肝臟把甘油加上磷酸後，再由 glycerol-3-phosphate dehydrogenase 氧化，得到什麼？",
+  "ozh": [
+   "甘油-3-磷酸",
+   "二羥丙酮磷酸（DHAP）",
+   "乙醯輔酶 A",
+   "甘油醛-3-磷酸"
+  ],
+  "why": [
+   "這是第一步的產物。",
+   "",
+   "還要走很遠。",
+   "要再經過磷酸丙糖異構酶。"
+  ]
+ },
+ {
+  "id": "o-14a-15",
+  "source": "歷屆考古（百十四整理）",
+  "num": 15,
+  "stem": "Which of following enzymes catalyzes an ATP-dependent conversion and will be inhibited by addition of avidin?",
+  "options": [
+   "Pyruvate carboxylase",
+   "Pyruvate dehydrogenase complex",
+   "PFK-1",
+   "PEPCK"
+  ],
+  "answer": 0,
+  "explain": "**Avidin** 會緊緊抓住 **biotin**。要 biotin 的是**加 CO₂ 的羧化酶**：pyruvate carboxylase、acetyl-CoA carboxylase、propionyl-CoA carboxylase。生蛋白含 avidin，吃太多會缺 biotin。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個酵素要用 ATP，而且加了 avidin 會被抑制？",
+  "ozh": [
+   "Pyruvate carboxylase",
+   "PDC",
+   "PFK-1",
+   "PEPCK"
+  ],
+  "why": [
+   "",
+   "不用 biotin，也不用 ATP。",
+   "用 ATP，但沒有 biotin。",
+   "用的是 GTP，也沒有 biotin。"
+  ]
+ },
+ {
+  "id": "o-14a-20",
+  "source": "歷屆考古（百十四整理）",
+  "num": 20,
+  "stem": "Scientists found a new micro-organism in Mars which has the same glycolysis pathway as earth’s organisms and a molecule of glucose can be metabolized to generate 80 molecules of ATP aerobically. How many of ATPs will be generated if a molecule of glucose 6 phosphate was metabolized?",
+  "options": [
+   "32",
+   "12",
+   "81",
+   "60"
+  ],
+  "answer": 2,
+  "explain": "G6P 已經上過鎖，**省下 hexokinase 那 1 個 ATP**，所以是 80 ＋ 1 ＝ 81。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "某生物一個葡萄糖有氧代謝可做 80 個 ATP。如果從 G6P 開始，可以做幾個？",
+  "ozh": [
+   "32",
+   "12",
+   "81",
+   "60"
+  ],
+  "why": [
+   "這是人的數字。",
+   "沒有根據。",
+   "",
+   "沒有根據。"
+  ]
+ },
+ {
+  "id": "o-14a-25",
+  "source": "歷屆考古（百十四整理）",
+  "num": 25,
+  "stem": "The anaerobic conversion of 1 mol of glucose to 2 mol of lactate by fermentation is accompanied by a net gain of:",
+  "options": [
+   "1 mol of ATP",
+   "1 mol of NADH",
+   "2 mol of ATP",
+   "2 mol of NADH"
+  ],
+  "answer": 2,
+  "explain": "賺 4 花 2，淨得 **2 ATP**。NADH 剛好歸零，這樣 NAD⁺ 才能一直用下去。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "一莫耳葡萄糖無氧變成兩莫耳乳酸，淨得什麼？",
+  "ozh": [
+   "1 mol ATP",
+   "1 mol NADH",
+   "2 mol ATP",
+   "2 mol NADH"
+  ],
+  "why": [
+   "少算了一半。",
+   "NADH 都還給 pyruvate 了。",
+   "",
+   "糖解做出來的 2 個，在做乳酸時全部用掉。"
+  ]
+ },
+ {
+  "id": "o-14a-26",
+  "source": "歷屆考古（百十四整理）",
+  "num": 26,
+  "stem": "The conversion of 1 mol of fructose-1,6-bisphosphate to 2 mol of pyruvate by the glycolytic pathway results in a net formation of：",
+  "options": [
+   "1 mol of NAD⁺ and 2 mol of ATP",
+   "1 mol of NADH and 1 mol of ATP",
+   "2 mol of NAD⁺ and 4 mol of ATP",
+   "2 mol of NADH and 2 mol of ATP",
+   "2 mol of NADH and 4 mol of ATP"
+  ],
+  "answer": 4,
+  "explain": "F1,6BP 已經付完 2 個 ATP，後面只賺不花：**4 ATP、2 NADH**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "一莫耳 F1,6BP 走糖解變成兩莫耳 pyruvate，淨得什麼？",
+  "ozh": [
+   "1 mol NAD⁺ 和 2 mol ATP",
+   "1 mol NADH 和 1 mol ATP",
+   "2 mol NAD⁺ 和 4 mol ATP",
+   "2 mol NADH 和 2 mol ATP",
+   "2 mol NADH 和 4 mol ATP"
+  ],
+  "why": [
+   "NAD⁺ 是用掉的。",
+   "忘了乘二。",
+   "是 NADH，不是 NAD⁺。",
+   "這是從**葡萄糖**開始的答案。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-27",
+  "source": "歷屆考古（百十四整理）",
+  "num": 27,
+  "stem": "Glycolysis in the erythrocyte produces pyruvate that is further metabolized to:",
+  "options": [
+   "CO₂",
+   "ethanol",
+   "glucose",
+   "hemoglobin",
+   "lactate"
+  ],
+  "answer": 4,
+  "explain": "成熟紅血球**沒有粒線體**，只能把 pyruvate 變成**乳酸**，換回 NAD⁺。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "紅血球糖解做出來的 pyruvate，接著變成什麼？",
+  "ozh": [
+   "CO₂",
+   "乙醇",
+   "葡萄糖",
+   "血紅素",
+   "乳酸"
+  ],
+  "why": [
+   "要粒線體才行。",
+   "酵母菌才會。",
+   "糖質新生在肝和腎。",
+   "和 pyruvate 無關。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-28",
+  "source": "歷屆考古（百十四整理）",
+  "num": 28,
+  "stem": "Cellular isozymes of pyruvate kinase are allosterically inhibited by",
+  "options": [
+   "high concentrations of AMP",
+   "high concentrations of ATP",
+   "high concentrations of citrate",
+   "low concentrations of acetyl-CoA",
+   "low concentrations of ATP"
+  ],
+  "answer": 1,
+  "explain": "能量夠了就不用再燒：**ATP、acetyl-CoA、alanine** 會關掉 pyruvate kinase；F1,6BP 會打開它。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "丙酮酸激酶會被什麼異位抑制？",
+  "ozh": [
+   "高濃度 AMP",
+   "高濃度 ATP",
+   "高濃度 citrate",
+   "低濃度 acetyl-CoA",
+   "低濃度 ATP"
+  ],
+  "why": [
+   "AMP 高表示缺能量，不會去擋它。",
+   "",
+   "它擋的是 PFK-1。",
+   "擋它的是**高**濃度的 acetyl-CoA。",
+   "缺能量時應該打開。"
+  ]
+ },
+ {
+  "id": "o-14a-29",
+  "source": "歷屆考古（百十四整理）",
+  "num": 29,
+  "stem": "If you found that abundant Lactate dehydrogenase 1 (LDH-1) appeared in the serum, what will be considered?",
+  "options": [
+   "Hepatitis",
+   "Rhabdomyolysis(橫紋肌溶解症)",
+   "Pancreatitis",
+   "Myocardial infarction"
+  ],
+  "answer": 3,
+  "explain": "LDH 有五種。**LDH-1 主要在心肌和紅血球**，細胞破掉就流出來。現在診斷心肌梗塞用 **troponin**，LDH 是以前的方法；溶血也會讓 LDH-1 上升。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "血清裡 LDH-1 大量出現，要想到什麼？",
+  "ozh": [
+   "肝炎",
+   "橫紋肌溶解症",
+   "胰臟炎",
+   "心肌梗塞"
+  ],
+  "why": [
+   "肝臟主要是 LDH-5。",
+   "骨骼肌主要是 LDH-5，也會看到 CK-MM 很高。",
+   "看的是 lipase、amylase。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-30",
+  "source": "歷屆考古（百十四整理）",
+  "num": 30,
+  "stem": "Which of the following represents a correct compartmentation of a biochemical process with its cellular location?",
+  "options": [
+   "Gluconeogenesis: lysosome",
+   "Fatty acid oxidation: endoplasmic reticulum",
+   "Citric acid cycle: mitochondria",
+   "RNA synthesis: Golgi complex"
+  ],
+  "answer": 2,
+  "explain": "TCA 循環在**粒線體基質**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個生化反應和位置配對正確？",
+  "ozh": [
+   "糖質新生：溶酶體",
+   "脂肪酸氧化：內質網",
+   "TCA 循環：粒線體",
+   "RNA 合成：高基氏體"
+  ],
+  "why": [
+   "在粒線體和細胞質，最後一步在內質網。",
+   "主要在粒線體。",
+   "",
+   "在細胞核。"
+  ]
+ },
+ {
+  "id": "o-14a-34",
+  "source": "歷屆考古（百十四整理）",
+  "num": 34,
+  "stem": "Which gene expression is decreased by insulin?",
+  "options": [
+   "Hexokinase II",
+   "Phosphofructokinase-1",
+   "Glucose-6-phosphatase",
+   "Fatty acid synthase complex"
+  ],
+  "answer": 2,
+  "explain": "胰島素要降血糖，所以關掉**放糖出去**的酵素：**G6Pase**、PEPCK。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "胰島素會讓哪個基因表現變少？",
+  "ozh": [
+   "Hexokinase II",
+   "PFK-1",
+   "G6P 磷酸酶",
+   "脂肪酸合成酶"
+  ],
+  "why": [
+   "會變多，肌肉要用糖。",
+   "會變多。",
+   "",
+   "會變多，把糖存成脂肪。"
+  ]
+ },
+ {
+  "id": "o-14a-36",
+  "source": "歷屆考古（百十四整理）",
+  "num": 36,
+  "stem": "G6P to F6P, catalyzed by glucose-6-phosphate isomerase is reversible via an enediolate intermediate. Which of the following catalysis has the similar mechanism?",
+  "options": [
+   "triose phosphate isomerase",
+   "aconitase",
+   "phosphopentose epimerase",
+   "UDP-glucose pyrophosphorylase"
+  ],
+  "answer": 0,
+  "explain": "兩個都是**醛糖和酮糖互換**：G6P ⇄ F6P、G3P ⇄ DHAP。做法都是先變成烯二醇，再把氫放到另一個碳。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "G6P 變 F6P 會經過烯二醇（enediolate）中間物。哪個反應的機轉很像？",
+  "ozh": [
+   "磷酸丙糖異構酶",
+   "Aconitase",
+   "磷酸五碳糖差向異構酶",
+   "UDP-葡萄糖焦磷酸化酶"
+  ],
+  "why": [
+   "",
+   "是先拿掉水再加回來。",
+   "它只翻轉一個碳的方向，不是醛酮互換。",
+   "是把 UTP 接上去。"
+  ]
+ },
+ {
+  "id": "o-14a-40",
+  "source": "歷屆考古（百十四整理）",
+  "num": 40,
+  "stem": "After a carbohydrate rich meal, when blood glucose is high, glucose enters the hepatocyte via which of the following and activates hexokinase IV (glucokinase)?",
+  "options": [
+   "GLUT1",
+   "GLUT2",
+   "GLUT3",
+   "GLUT4"
+  ],
+  "answer": 1,
+  "explain": "肝、胰臟 β 細胞、腎和小腸用 **GLUT2**。它 Km 高、容量大，所以血糖多少，細胞裡就跟著多少，再交給 glucokinase。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "吃完大餐血糖高時，葡萄糖從哪一種通道進肝細胞？",
+  "ozh": [
+   "GLUT1",
+   "GLUT2",
+   "GLUT3",
+   "GLUT4"
+  ],
+  "why": [
+   "紅血球、腦血管障壁，平常就一直開。",
+   "",
+   "神經細胞，抓得很緊。",
+   "肌肉和脂肪，要胰島素叫它到膜上。"
+  ]
+ },
+ {
+  "id": "o-14a-43",
+  "source": "歷屆考古（百十四整理）",
+  "num": 43,
+  "stem": "Extreme exercise may cause",
+  "options": [
+   "Lactic acidosis",
+   "Von Gierke’s disease",
+   "Cori’s disease",
+   "McArdle disease"
+  ],
+  "answer": 0,
+  "explain": "氧氣來不及，肌肉靠糖解，**乳酸**堆積。後三個都是遺傳的肝醣儲積症。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "劇烈運動可能造成什麼？",
+  "ozh": [
+   "乳酸酸中毒",
+   "Von Gierke 病",
+   "Cori 病",
+   "McArdle 病"
+  ],
+  "why": [
+   "",
+   "先天缺 G6Pase，不是運動造成的。",
+   "先天缺 debranching enzyme。",
+   "先天缺肌肉的 phosphorylase，這種人運動會抽筋。"
+  ]
+ },
+ {
+  "id": "o-14a-44",
+  "source": "歷屆考古（百十四整理）",
+  "num": 44,
+  "stem": "Glucagon triggers a continuous signal transduction by protein phosphorylation. Which of the following enzymes after phosphorylated is inactive?",
+  "options": [
+   "Fructose-1,6-biphosphatase",
+   "Glycogen phosphorylase",
+   "Pyruvate kinase",
+   "Glucose-6-phosphatase"
+  ],
+  "answer": 2,
+  "explain": "肝臟的 **pyruvate kinase** 被 PKA 接上磷酸就停，這樣 PEP 才會往上做葡萄糖，不會又被燒掉。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "升糖素讓很多酵素接上磷酸。哪一個接上磷酸後會停工？",
+  "ozh": [
+   "FBPase-1",
+   "肝醣磷酸化酶",
+   "丙酮酸激酶",
+   "G6P 磷酸酶"
+  ],
+  "why": [
+   "靠 F2,6BP 變少而打開，不是直接接磷酸。",
+   "接上磷酸就**開工**。",
+   "",
+   "主要靠基因表現調控。"
+  ]
+ },
+ {
+  "id": "o-14a-46",
+  "source": "歷屆考古（百十四整理）",
+  "num": 46,
+  "stem": "Which of the following enzyme is responsible for anaplerotic replenishment of TCA cycle intermediate and initiation of gluconeogenesis?",
+  "options": [
+   "Malate dehydrogenase",
+   "Pyruvate carboxylase",
+   "Phosphoenolpyruvate carboxylase",
+   "Phosphoenolpyruvate carboxykinase"
+  ],
+  "answer": 1,
+  "explain": "Pyruvate ＋ CO₂ → **OAA**。OAA 可以留下來補 TCA，也可以拿去做葡萄糖，看細胞缺什麼。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個酵素既能補充 TCA 的中間物，又是糖質新生的第一步？",
+  "ozh": [
+   "Malate dehydrogenase",
+   "Pyruvate carboxylase",
+   "PEP carboxylase",
+   "PEPCK"
+  ],
+  "why": [
+   "只是把 malate 和 OAA 互換。",
+   "",
+   "植物和細菌才有。",
+   "是糖質新生的第二步，會把 OAA 拿走。"
+  ]
+ },
+ {
+  "id": "o-14a-47",
+  "source": "歷屆考古（百十四整理）",
+  "num": 47,
+  "stem": "Concerning the metabolic feedback inhibition, which of the following enzyme/inhibitor combinations is incorrect?",
+  "options": [
+   "Pyruvate dehydrogenase / acetyl-CoA",
+   "α-Ketoglutarate dehydrogenase/succinyl-CoA",
+   "Hexokinase IV / glucose-6-phosphate",
+   "Phosphofructokinase / ATP"
+  ],
+  "answer": 2,
+  "explain": "**Glucokinase（hexokinase IV）不怕 G6P**，所以吃飽時肝臟能一直收糖。怕 G6P 的是 I–III。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "下面酵素和回饋抑制劑的配對，哪一組錯誤？",
+  "ozh": [
+   "丙酮酸去氫酶／acetyl-CoA",
+   "α-酮戊二酸去氫酶／succinyl-CoA",
+   "Hexokinase IV／G6P",
+   "PFK／ATP"
+  ],
+  "why": [
+   "對，產物抑制。",
+   "對，產物抑制。",
+   "",
+   "對，能量夠就關。"
+  ]
+ },
+ {
+  "id": "o-14a-48",
+  "source": "歷屆考古（百十四整理）",
+  "num": 48,
+  "stem": "Insulin down-regulates glucose-6-phosphatase gene through ________ a transcriptional factor, FoxO1, to remove it from DNA.",
+  "options": [
+   "Phosphorylation",
+   "Ribosylation",
+   "Dephosphorylation",
+   "Adenylation"
+  ],
+  "answer": 0,
+  "explain": "胰島素 → **Akt（PKB）** 替 FoxO1 **接上磷酸** → 被帶出細胞核、分解掉 → G6Pase 和 PEPCK 的基因關掉。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "胰島素透過什麼方式，讓轉錄因子 FoxO1 離開 DNA，關掉 G6P 磷酸酶基因？",
+  "ozh": [
+   "磷酸化",
+   "核糖基化",
+   "去磷酸化",
+   "腺苷酸化"
+  ],
+  "why": [
+   "",
+   "細菌毒素才常用。",
+   "去掉磷酸後 FoxO1 會**回到**核裡工作。",
+   "不是這裡用的方法。"
+  ]
+ },
+ {
+  "id": "o-14a-49",
+  "source": "歷屆考古（百十四整理）",
+  "num": 49,
+  "stem": "In the mammalian liver, hexokinase IV is sequestered in ________ when glucose concentrations are low. When glucose concentrations are high, it is found in the cytosol bound to the enzyme ________.",
+  "options": [
+   "Endoplasmic reticulum ; PFK-2",
+   "Golgi apparatus ; PFK-1",
+   "Golgi apparatus ; PFK-2",
+   "Nucleus ; PFK-2"
+  ],
+  "answer": 3,
+  "explain": "沒事做時，**調節蛋白 GKRP** 把它關在**細胞核**。血糖一高就放出來到細胞質，和 PFK-2/FBPase-2 靠在一起。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "血糖低時，肝臟的 hexokinase IV 被關在 ____；血糖高時，它在細胞質和 ____ 結合。",
+  "ozh": [
+   "內質網；PFK-2",
+   "高基氏體；PFK-1",
+   "高基氏體；PFK-2",
+   "細胞核；PFK-2"
+  ],
+  "why": [
+   "關的地方不對。",
+   "兩個都不對。",
+   "關的地方不對。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-50",
+  "source": "歷屆考古（百十四整理）",
+  "num": 50,
+  "stem": "Which of the following enzymes is used by the gluconeogenic pathway but not the glycolytic pathway?",
+  "options": [
+   "Glyceraldehyde-3-phosphate dehydrogenase",
+   "Triose phosphate isomerase",
+   "Pyruvate kinase",
+   "Phosphoenolpyruvate carboxykinase"
+  ],
+  "answer": 3,
+  "explain": "糖質新生專屬四個：pyruvate carboxylase、**PEPCK**、FBPase-1、G6Pase。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個酵素糖質新生會用、糖解不用？",
+  "ozh": [
+   "G3P 去氫酶",
+   "磷酸丙糖異構酶",
+   "丙酮酸激酶",
+   "PEPCK"
+  ],
+  "why": [
+   "兩邊都用，只是方向相反。",
+   "兩邊都用。",
+   "糖解專用。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-51",
+  "source": "歷屆考古（百十四整理）",
+  "num": 51,
+  "stem": "What is the link between glutathione and the pentose phosphate pathway(PPP)?",
+  "options": [
+   "NADPH from the PPP is needed to keep glutathione in its reduced state",
+   "During the oxidative phase, thiol groups on glucose-6-phosphate dehydrogenase become oxidized and must be reduced by glutathione",
+   "Glutathione acts as an inhibitor of glucose-6-phosphate dehydrogenase",
+   "Phosphopentose epimerase often produces free radicals that are quenched by glutathione."
+  ],
+  "answer": 0,
+  "explain": "**NADPH** 把氧化的 GSSG 還原成 **GSH**，GSH 再去清掉 H₂O₂。紅血球只有這條路可以做 NADPH，所以缺 G6PD 就容易溶血。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "麩胱甘肽（glutathione）和五碳糖路徑有什麼關係？",
+  "ozh": [
+   "五碳糖路徑做的 NADPH，讓 glutathione 保持還原態",
+   "氧化期裡 G6PD 的硫被氧化，要 glutathione 還原",
+   "Glutathione 抑制 G6PD",
+   "差向異構酶會產生自由基，由 glutathione 清掉"
+  ],
+  "why": [
+   "",
+   "不是這個關係。",
+   "抑制 G6PD 的是 NADPH。",
+   "這個酵素不會產生自由基。"
+  ]
+ },
+ {
+  "id": "o-14a-53",
+  "source": "歷屆考古（百十四整理）",
+  "num": 53,
+  "stem": "Under conditions of strenuous exercise, gluconeogenesis occurs primarily in the ________ using ________ formed in the skeletal muscle.",
+  "options": [
+   "Heart；alanine",
+   "Muscle；glycerol",
+   "Kidney；acetyl-CoA",
+   "Liver；lactate"
+  ],
+  "answer": 3,
+  "explain": "肌肉的**乳酸**送到**肝臟**變回葡萄糖，再送回肌肉，叫 **Cori cycle**。肝臟等於替肌肉付 ATP。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "劇烈運動時，糖質新生主要在哪裡、用什麼當原料？",
+  "ozh": [
+   "心臟；alanine",
+   "肌肉；甘油",
+   "腎臟；acetyl-CoA",
+   "肝臟；乳酸"
+  ],
+  "why": [
+   "心臟不做糖質新生。",
+   "肌肉沒有 G6Pase。",
+   "acetyl-CoA 不能淨做葡萄糖。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-56",
+  "source": "歷屆考古（百十四整理）",
+  "num": 56,
+  "stem": "Which of the following activators is correctly paired with the glycolytic or gluconeogenic enzyme that it activates?",
+  "options": [
+   "fructose-2,6-bisphosphate/phosphofructokinase",
+   "ATP/pyruvate kinase",
+   "glucose-6-phosphate/hexokinase",
+   "AMP/fructose-1,6-bisphosphatase"
+  ],
+  "answer": 0,
+  "explain": "**F2,6BP** 是 PFK-1 最強的活化劑。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪一組「活化劑／酵素」配對正確？",
+  "ozh": [
+   "F2,6BP／PFK",
+   "ATP／丙酮酸激酶",
+   "G6P／hexokinase",
+   "AMP／FBPase-1"
+  ],
+  "why": [
+   "",
+   "ATP 是抑制。",
+   "G6P 是抑制。",
+   "AMP 是抑制；它打開的是 PFK-1。"
+  ]
+ },
+ {
+  "id": "o-14a-62",
+  "source": "歷屆考古（百十四整理）",
+  "num": 62,
+  "stem": "If a residue of glucose in glycogen is removed from the glycogen molecule and then allowed to proceed through glycolysis to pyruvate, what is the net production of ATP?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explain": "Phosphorylase 用 Pi 切，拆下來就是 G1P，**省掉 hexokinase 的 1 個 ATP**。賺 4 花 1 ＝ **3**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "從肝醣拆下一顆葡萄糖，走糖解到 pyruvate，淨得幾個 ATP？",
+  "ozh": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "why": [
+   "沒有扣掉 PFK-1 那一個。",
+   "這是從**游離葡萄糖**開始的答案。",
+   "",
+   "多算了。"
+  ]
+ },
+ {
+  "id": "o-14a-63",
+  "source": "歷屆考古（百十四整理）",
+  "num": 63,
+  "stem": "A defect caused by mutation in loss of the cAMP-binding activity on the regulatory subunit of protein kinase A (PKA), which of the following enzyme is fail to be activated in response to the triggers of glucagon?",
+  "options": [
+   "PFK-2",
+   "FBPase-1",
+   "glycogen synthase kinase-3",
+   "glycogen phosphorylase"
+  ],
+  "answer": 3,
+  "explain": "升糖素 → cAMP → **PKA** → phosphorylase kinase → **glycogen phosphorylase**。PKA 開不了，肝醣就拆不動。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "PKA 的調節次單元不能接 cAMP。升糖素來的時候，哪個酵素沒辦法被活化？",
+  "ozh": [
+   "PFK-2",
+   "FBPase-1",
+   "GSK-3",
+   "肝醣磷酸化酶"
+  ],
+  "why": [
+   "在肝臟，PKA 本來就會讓它停工。",
+   "不是直接由 PKA 接磷酸來打開。",
+   "它由胰島素那條路（PKB）關掉。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-65",
+  "source": "歷屆考古（百十四整理）",
+  "num": 65,
+  "stem": "Gluconeogenesis must use \"bypass reactions\" to circumvent three reactions in the glycolytic pathway that are highly exergonic and essentially irreversible. Glycolytic reactions carried out by which three of the enzymes listed must be bypassed in the gluconeogenic pathway? (1) Hexokinase (2) PEP carboxykinase (3) Phosphofructokinase-I (4) Pyruvate kinase (5) glucose 6-phosphatase",
+  "options": [
+   "1, 2, 4",
+   "1, 4, 5",
+   "1, 3, 4",
+   "2, 3, 5"
+  ],
+  "answer": 2,
+  "explain": "糖解不可逆的是第 1、3、10 步：**hexokinase、PFK-1、pyruvate kinase**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "糖質新生要繞過糖解的哪三個酵素？（1）Hexokinase（2）PEPCK（3）PFK-1（4）Pyruvate kinase（5）G6Pase",
+  "ozh": [
+   "1、2、4",
+   "1、4、5",
+   "1、3、4",
+   "2、3、5"
+  ],
+  "why": [
+   "PEPCK 是繞路用的，不是被繞過的。",
+   "G6Pase 是繞路用的。",
+   "",
+   "2 和 5 都是繞路用的。"
+  ]
+ },
+ {
+  "id": "o-14a-66",
+  "source": "歷屆考古（百十四整理）",
+  "num": 66,
+  "stem": "In normal body condition, when the concentration of blood glucose decreased, which of the activity of below enzyme will be up-regulated?",
+  "options": [
+   "Glycogen synthase, GS",
+   "Phosphofructokinase-1, PFK-1",
+   "Pyruvate kinase",
+   "Fructose 1,6-bisphosphatase, FBPase-1"
+  ],
+  "answer": 3,
+  "explain": "血糖低 → 升糖素 → F2,6BP 下降 → **FBPase-1** 打開，開始做葡萄糖。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "血糖下降時，哪個酵素的活性會上升？",
+  "ozh": [
+   "肝醣合成酶",
+   "PFK-1",
+   "丙酮酸激酶",
+   "FBPase-1"
+  ],
+  "why": [
+   "缺糖時不存，會下降。",
+   "肝臟要省糖，會下降。",
+   "肝臟會被 PKA 關掉。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14a-68",
+  "source": "歷屆考古（百十四整理）",
+  "num": 68,
+  "stem": "In normal body condition, which regulatory mechanism is correct when the concentration of blood glucose is low?",
+  "options": [
+   "the hormone concentration of glucagon decreased.",
+   "the second messenger cAMP increased.",
+   "the activity of FBPase-2 decreased.",
+   "stimulates glycolysis."
+  ],
+  "answer": 1,
+  "explain": "升糖素 → **cAMP 上升** → PKA → PFK-2 停、FBPase-2 動 → F2,6BP 下降 → 做糖。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "血糖低時，哪個調控正確？",
+  "ozh": [
+   "升糖素下降",
+   "第二傳訊者 cAMP 上升",
+   "FBPase-2 活性下降",
+   "促進糖解"
+  ],
+  "why": [
+   "會上升。",
+   "",
+   "會上升，把 F2,6BP 拆掉。",
+   "肝臟的糖解會變慢。"
+  ]
+ },
+ {
+  "id": "o-14n-1",
+  "source": "歷屆考古（醫師一階 106-2）",
+  "num": 1,
+  "stem": "病人無法進食時，因為肝臟可以進行 gluconeogenesis，一般仍不至於發生低血糖，下列何種物質無法被轉化為 glucose？",
+  "options": [
+   "lactate",
+   "alanine",
+   "glycerol",
+   "ethanol"
+  ],
+  "answer": 3,
+  "explain": "**乙醇只會變成 acetyl-CoA**，回不到 pyruvate。而且代謝乙醇會產生很多 NADH，把 pyruvate 推成乳酸，反而讓血糖更低。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "先變成 pyruvate，可以。",
+   "轉胺後變成 pyruvate，可以。",
+   "從 DHAP 進去，可以。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14n-2",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 2,
+  "stem": "下列關於戊糖磷酸途徑（pentose phosphate pathway）的敘述，何者錯誤？",
+  "options": [
+   "產生 NADPH 供還原反應使用",
+   "產物可轉換成 ribose-5-phosphate 供核苷酸合成使用",
+   "反應中 glucose-6-phosphate dehydrogenase 缺乏會導致蠶豆症的發生",
+   "該反應速率限制酵素（rate limiting enzyme）為 6-phospho-gluco-lactonase"
+  ],
+  "answer": 3,
+  "explain": "總開關是第一步的 **G6PD**，不是 lactonase。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14n-3",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 3,
+  "stem": "在動物細胞內，下列何者為葡萄糖進行無氧糖解（anaerobic glycolysis）之淨產物？",
+  "options": [
+   "ATP 和 pyruvate",
+   "ATP 和 lactate",
+   "NAD⁺ 和 ethanol",
+   "ATP 和 acetyl-CoA"
+  ],
+  "answer": 1,
+  "explain": "得 2 ATP 和 2 **乳酸**，NADH 用回去了，沒有淨增加。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "沒有氧，pyruvate 會繼續變成乳酸。",
+   "",
+   "酵母菌才會，而且 NAD⁺ 沒有淨增加。",
+   "要有氧和粒線體。"
+  ]
+ },
+ {
+  "id": "o-14n-5",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 5,
+  "stem": "血中腎上腺素（epineprine）濃度上升時會抑制肝臟或肌肉的何種代謝作用？",
+  "options": [
+   "肝臟的糖解作用（glycolysis）",
+   "肌肉的糖解作用（glycolysis）",
+   "肝臟的葡萄糖新生作用（gluconeogenesis）",
+   "肌肉的肝糖分解作用（glycogenolysis）"
+  ],
+  "answer": 0,
+  "explain": "緊急時**肝臟省、肌肉用**。肝臟停止燒糖，把糖送出去；肌肉加快燒糖。同一個荷爾蒙，兩個器官的 PFK-2 反應相反。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "",
+   "會加快，肌肉要用。",
+   "會加快。",
+   "會加快。"
+  ]
+ },
+ {
+  "id": "o-14n-6",
+  "source": "歷屆考古（醫師一階 107-2）",
+  "num": 6,
+  "stem": "將一莫耳（mole）葡萄糖經由糖解作用（glycolysis）產生兩莫耳丙酮酸（pyruvate）的過程中，淨需要：",
+  "options": [
+   "四莫耳 ATP",
+   "一莫耳 NAD⁺",
+   "一莫耳磷酸根（inorganic phosphate）",
+   "兩莫耳 ADP"
+  ],
+  "answer": 3,
+  "explain": "總反應：葡萄糖 ＋ **2 NAD⁺ ＋ 2 ADP ＋ 2 Pi** → 2 pyruvate ＋ 2 NADH ＋ 2 ATP。全部都是 2。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "4 是賺到的，不是需要的。",
+   "要 2 mol。",
+   "要 2 mol。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14n-8",
+  "source": "歷屆考古（醫師一階 108-2）",
+  "num": 8,
+  "stem": "有關胰島素（insulin）之作用，下列何者正確？",
+  "options": [
+   "抑制 phosphodiesterase 活性，使 cAMP 無法轉變成 AMP",
+   "減少肝細胞之 fructose-2,6-bisphosphate 濃度",
+   "抑制肝細胞之糖解作用（glycolysis）",
+   "刺激葡萄糖被送入肌肉細胞"
+  ],
+  "answer": 3,
+  "explain": "胰島素讓肌肉和脂肪把 **GLUT4** 送到細胞膜，葡萄糖才進得去。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "相反，它**打開** phosphodiesterase，讓 cAMP 變少。",
+   "會增加。",
+   "會促進。",
+   ""
+  ]
+ },
+ {
+  "id": "o-14n-9",
+  "source": "歷屆考古（醫師一階 109-1）",
+  "num": 9,
+  "stem": "細胞在無氧狀態下（anaerobic condition）進行葡萄糖糖解作用（glycolysis）時，下列相關敘述何者正確？",
+  "options": [
+   "可進行完整的糖解作用，產生兩分子乳酸（lactate）",
+   "僅能生成 NADH，但不會產生 ATP",
+   "能同時生成 ATP 及 NADH",
+   "無法進行糖解作用"
+  ],
+  "answer": 0,
+  "explain": "糖解不用氧，但需要 NAD⁺。做**乳酸**就能把 NAD⁺ 換回來，所以可以一直走。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "",
+   "有 2 個 ATP。",
+   "NADH 在做乳酸時用掉了，沒有淨得。",
+   "糖解本身不需要氧。"
+  ]
+ },
+ {
+  "id": "o-15a-1",
+  "source": "歷屆考古（百十四整理）",
+  "num": 1,
+  "stem": "In sequestration model, hexokinase IV is bound with a regulatory protein in the nucleus when _____ concentration in liver is high.?",
+  "options": [
+   "Glucose",
+   "Glucose 6-phosphate",
+   "Fructose 6-phosphate",
+   "ADP"
+  ],
+  "answer": 2,
+  "explain": "**F6P** 多，表示後面的中間物已經夠了，GKRP 就把 glucokinase 關回細胞核。葡萄糖（和 F1P）則會叫它放手。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "肝臟裡哪個東西濃度高時，hexokinase IV 會被調節蛋白抓在細胞核裡？",
+  "ozh": [
+   "葡萄糖",
+   "葡萄糖-6-磷酸",
+   "果糖-6-磷酸",
+   "ADP"
+  ],
+  "why": [
+   "高的時候反而把它**放出來**。",
+   "它不會影響 glucokinase。",
+   "",
+   "和這個機制無關。"
+  ]
+ },
+ {
+  "id": "o-15a-4",
+  "source": "歷屆考古（百十四整理）",
+  "num": 4,
+  "stem": "_____, which is allosterically activated by cAMP, catalyzes the phosphorylation of inactive phosphorylase b kinase to yield the active form.",
+  "options": [
+   "Protein Kinase A (PKA)",
+   "PKB",
+   "PKC",
+   "Glycogen synthase (GS)"
+  ],
+  "answer": 0,
+  "explain": "cAMP 接上 PKA 的調節次單元，催化次單元就放開，去替 **phosphorylase kinase** 加磷酸。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個酵素被 cAMP 異位活化，再替 phosphorylase b kinase 加上磷酸？",
+  "ozh": [
+   "蛋白激酶 A（PKA）",
+   "PKB",
+   "PKC",
+   "肝醣合成酶"
+  ],
+  "why": [
+   "",
+   "由胰島素那條路活化。",
+   "由 DAG 和 Ca²⁺ 活化。",
+   "它是被管的，不是管別人的。"
+  ]
+ },
+ {
+  "id": "o-15a-11",
+  "source": "歷屆考古（百十四整理）",
+  "num": 11,
+  "stem": "Which one of the following results in the activation of glycogen synthase?",
+  "options": [
+   "Dephosphorylation of PI-3K",
+   "Dephosphorylation of PKB",
+   "Phosphorylation of GSK3",
+   "The presence of epinephrine"
+  ],
+  "answer": 2,
+  "explain": "**GSK3 接上磷酸就停工**，沒有人再去關肝醣合成酶，它就活化。考古的詳解寫反了，但答案 C 是對的。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪一個會讓肝醣合成酶活化？",
+  "ozh": [
+   "PI3K 去磷酸化",
+   "PKB 去磷酸化",
+   "GSK3 接上磷酸",
+   "有腎上腺素"
+  ],
+  "why": [
+   "會停掉胰島素的訊號。",
+   "PKB 要接上磷酸才工作。",
+   "",
+   "會讓肝醣分解。"
+  ]
+ },
+ {
+  "id": "o-15a-13",
+  "source": "歷屆考古（百十四整理）",
+  "num": 13,
+  "stem": "Which of the following enzymes is activated when acted on by phosphoprotein phosphatase 1?",
+  "options": [
+   "glycogen synthase",
+   "phosphorylase kinase",
+   "phosphoprotein phosphatase inhibitor 1",
+   "glycogen phosphorylase"
+  ],
+  "answer": 0,
+  "explain": "PP1 專門**拿掉磷酸**。合成酶沒有磷酸才工作，分解的那一組有磷酸才工作，所以 PP1 一出手就是「開始存、停止拆」。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個酵素被 PP1（磷蛋白磷酸酶 1）作用後會活化？",
+  "ozh": [
+   "肝醣合成酶",
+   "Phosphorylase kinase",
+   "PP1 抑制蛋白 1",
+   "肝醣磷酸化酶"
+  ],
+  "why": [
+   "",
+   "拿掉磷酸就停工。",
+   "拿掉磷酸就不能抑制 PP1 了。",
+   "拿掉磷酸就停工。"
+  ]
+ },
+ {
+  "id": "o-15a-18",
+  "source": "歷屆考古（百十四整理）",
+  "num": 18,
+  "stem": "In muscle, the rate of glycogen breakdown is decreasing when which of the following added?",
+  "options": [
+   "phosphorylase kinase and ATP",
+   "PP1",
+   "Epinephrine",
+   "G protein and GTP"
+  ],
+  "answer": 1,
+  "explain": "**PP1** 把 phosphorylase 和 phosphorylase kinase 的磷酸拿掉，分解就慢下來。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "肌肉裡加入哪一個，肝醣分解會變慢？",
+  "ozh": [
+   "Phosphorylase kinase 和 ATP",
+   "PP1",
+   "腎上腺素",
+   "G 蛋白和 GTP"
+  ],
+  "why": [
+   "會替 phosphorylase 加磷酸，變快。",
+   "",
+   "會變快。",
+   "把訊號往下傳，變快。"
+  ]
+ },
+ {
+  "id": "o-15a-19",
+  "source": "歷屆考古（百十四整理）",
+  "num": 19,
+  "stem": "Concerning the cellular glucose concentration, which statement of the following is correct?",
+  "options": [
+   "The concentration in myocyte is much lower than in the blood plasma.",
+   "We can use G6P instead glucose via intravenous administration for nutrition.",
+   "G6P can be dephosphorylated in golgi body by phosphatase.",
+   "Glucose can transport freely through cell membrane to balance osmosis."
+  ],
+  "answer": 0,
+  "explain": "葡萄糖一進肌肉就被 hexokinase 變成 G6P，所以裡面的游離葡萄糖一直很低，外面的才會一直順著濃度進來。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "關於細胞裡的葡萄糖濃度，哪個正確？",
+  "ozh": [
+   "肌肉細胞裡的濃度比血漿低很多",
+   "可以用靜脈打 G6P 代替葡萄糖",
+   "G6P 在高基氏體去磷酸",
+   "葡萄糖可以自由穿過細胞膜"
+  ],
+  "why": [
+   "",
+   "G6P 帶負電，進不了細胞。",
+   "是在**內質網**。",
+   "要靠 GLUT。"
+  ]
+ },
+ {
+  "id": "o-15a-20",
+  "source": "歷屆考古（百十四整理）",
+  "num": 20,
+  "stem": "Concerning the regulation at high blood sugar level, which of the following enzymes is inactivated?",
+  "options": [
+   "Protein phosphatase 1",
+   "Glycogen synthase kinase 3",
+   "Protein kinase B",
+   "Phosphofructokinase-2"
+  ],
+  "answer": 1,
+  "explain": "胰島素 → PKB → **GSK3 接上磷酸，停工** → 肝醣合成酶活化。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "血糖高的時候，哪個酵素會被關掉？",
+  "ozh": [
+   "PP1",
+   "GSK3",
+   "PKB",
+   "PFK-2"
+  ],
+  "why": [
+   "會打開，幫忙存肝醣。",
+   "",
+   "會打開，它是胰島素的手下。",
+   "會打開，多做 F2,6BP。"
+  ]
+ },
+ {
+  "id": "o-15n-1",
+  "source": "歷屆考古（醫師一階 106-2）",
+  "num": 1,
+  "stem": "下列那種酶在肌細胞中含量較低，無法有效進行糖合成作用（gluconeogenesis）？",
+  "options": [
+   "丙酮酸脫氫酶（pyruvate dehydrogenase）",
+   "磷酸果糖磷激酶-1（phosphofructokinase-1）",
+   "肝醣合成酶（glycogen synthase）",
+   "葡萄糖 6-磷酸酶（glucose 6-phosphatase）"
+  ],
+  "answer": 3,
+  "explain": "肌肉幾乎沒有 **G6Pase**，G6P 變不回葡萄糖，出不了細胞，只能自己燒。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "肌肉很多，但和糖質新生無關。",
+   "肌肉很多，是糖解用的。",
+   "肌肉有，用來存肝醣。",
+   ""
+  ]
+ },
+ {
+  "id": "o-15n-2",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 2,
+  "stem": "動物緊張時，血糖可能會升高，此生理反應包含一聯串的訊息傳遞過程，包括 protein kinase A 磷酸化，以致於活化 glycogenolysis，下列有關此訊息傳遞過程之敘述何者錯誤？",
+  "options": [
+   "norepinephrine 及 epinephrine 作用於細胞膜上受體",
+   "受體直接活化 Ras",
+   "活化 G protein，進而活化 adenylyl cyclase",
+   "增加 cAMP，進而活化 protein kinase A"
+  ],
+  "answer": 1,
+  "explain": "腎上腺素走 **GPCR → Gs → adenylyl cyclase → cAMP → PKA**。Ras 是生長因子走**酪胺酸激酶受體（RTK）**那條路用的。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-15n-4",
+  "source": "歷屆考古（醫師一階 108-1）",
+  "num": 4,
+  "stem": "有關肝醣合成酶（glycogen synthase）參與肝醣合成之敘述，下列何者正確？",
+  "options": [
+   "此酵素被磷酸化後可被活化",
+   "此酵素只存在於肝臟",
+   "利用 glucose-6-phosphate 做為葡萄糖單元的供給者",
+   "將葡萄糖殘基以（α1→4）鍵結至肝醣鏈（glycogen chain）之非還原端"
+  ],
+  "answer": 3,
+  "explain": "加長和拆短都在**非還原端**，分支多，末端就多，做得快也拆得快。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "why": [
+   "相反，**去**磷酸才活化。",
+   "肌肉也有。",
+   "用的是 **UDP-glucose**。",
+   ""
+  ]
+ },
+ {
+  "id": "o-16a-9",
+  "source": "歷屆考古（百十四整理）",
+  "num": 9,
+  "stem": "Concerning the enzyme catalysis, which of the following enzyme/inhibitor combinations is correct?",
+  "options": [
+   "Citrate synthase/acetyl-CoA",
+   "Glyceraldehyde-3-phophaphate dehydrogenase/Iodoacetate",
+   "Citrate dehydratase/compound 1080",
+   "Succinate dehydrogenase/malate"
+  ],
+  "answer": 1,
+  "explain": "**Iodoacetate** 會和活性中心的 **Cys（−SH）** 形成共價鍵，永久關掉 G3P dehydrogenase。注意：citrate dehydratase 是 aconitase 的別名，所以 C 也說得通，考古答案是 B。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪一組「酵素／抑制劑」配對正確？",
+  "ozh": [
+   "Citrate synthase／acetyl-CoA",
+   "G3P 去氫酶／iodoacetate",
+   "Citrate dehydratase／compound 1080",
+   "Succinate dehydrogenase／malate"
+  ],
+  "why": [
+   "acetyl-CoA 是原料。",
+   "",
+   "compound 1080 是 fluoroacetate，變成 fluorocitrate 後擋 **aconitase**；考古算這組不對。",
+   "擋它的是 **malonate**，差一個字母。"
+  ]
+ },
+ {
+  "id": "o-16a-19",
+  "source": "歷屆考古（百十四整理）",
+  "num": 19,
+  "stem": "Concerning oxidative decarboxylation, which of the following enzymes does not involve in?",
+  "options": [
+   "6-phosphogluconate dehydrogenase",
+   "Pyruvate decarboxylase",
+   "A-ketoglutarate dehydrogenase",
+   "Isocitrate dehydrogenase"
+  ],
+  "answer": 1,
+  "explain": "氧化脫羧是**一邊丟 CO₂、一邊把電子交給 NAD⁺ 或 NADP⁺**。酵母菌的 **pyruvate decarboxylase** 只丟 CO₂，沒有氧化。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "哪個酵素和「氧化脫羧」無關？",
+  "ozh": [
+   "6-phosphogluconate 去氫酶",
+   "丙酮酸脫羧酶",
+   "α-酮戊二酸去氫酶",
+   "Isocitrate 去氫酶"
+  ],
+  "why": [
+   "有，PPP 放 CO₂ 的那步。",
+   "",
+   "有。",
+   "有。"
+  ]
+ },
+ {
+  "id": "o-19a-3",
+  "source": "歷屆考古（百十四整理）",
+  "num": 3,
+  "stem": "In the normal diet, which of the following nutrients is first consumed for energy by brain neuron cells?",
+  "options": [
+   "Glucose",
+   "Fatty acids",
+   "Amino acids",
+   "Sucrose"
+  ],
+  "answer": 0,
+  "explain": "腦平常幾乎只燒**葡萄糖**。餓好幾天以後，才改用一部分**酮體**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "正常飲食時，腦細胞先用哪個養分當能量？",
+  "ozh": [
+   "葡萄糖",
+   "脂肪酸",
+   "胺基酸",
+   "蔗糖"
+  ],
+  "why": [
+   "",
+   "過不了血腦障壁，腦幾乎不用。",
+   "不是主要的燃料。",
+   "要先在小腸切成單醣才能吸收。"
+  ]
+ },
+ {
+  "id": "o-19a-4",
+  "source": "歷屆考古（百十四整理）",
+  "num": 4,
+  "stem": "Concerning galactose metabolism, which of the following statements is correct?",
+  "options": [
+   "UDP-glucose is added to the non-reducing end of galactose to form lactose",
+   "Lactose intolerance is a metabolic disorder when diet with lactose free milk",
+   "Lactose is a competitive inhibitor of Galactose metabolism.",
+   "Galactosemia is caused by the deficiency of uridylyltransferase or galactokinase"
+  ],
+  "answer": 3,
+  "explain": "**半乳糖血症（galactosemia）**：缺 GALT（uridylyltransferase）最嚴重，肝壞、白內障、智能受損；缺 galactokinase 主要只有白內障。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "關於半乳糖代謝，哪個正確？",
+  "ozh": [
+   "UDP-glucose 接到半乳糖的非還原端做成乳糖",
+   "喝無乳糖牛奶會發生乳糖不耐",
+   "乳糖是半乳糖代謝的競爭型抑制劑",
+   "半乳糖血症是缺少 uridylyltransferase 或 galactokinase"
+  ],
+  "why": [
+   "做乳糖是把 **UDP-galactose** 的半乳糖接到葡萄糖。",
+   "喝**有**乳糖的才會。",
+   "不是，酵素認的東西不同。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19a-5",
+  "source": "歷屆考古（百十四整理）",
+  "num": 5,
+  "stem": "Glucose-1-phosphate in liver can enter glycolysis to replenish blood glucose via catalysis of phosphoglucomutase. Which amino acid in active site to catalyze the phosphate transfer?",
+  "options": [
+   "His",
+   "Cys",
+   "Ser",
+   "Lys"
+  ],
+  "answer": 2,
+  "explain": "**Phosphoglucomutase 用 Ser**，phosphoglycerate mutase 用 His。兩個名字很像，常一起考。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "G1P 靠 phosphoglucomutase 換位置。活性中心由哪個胺基酸搬磷酸？",
+  "ozh": [
+   "His",
+   "Cys",
+   "Ser",
+   "Lys"
+  ],
+  "why": [
+   "那是 **phosphoglycerate** mutase。",
+   "常用在抓醛基，例如 G3P 去氫酶。",
+   "",
+   "常用來形成 Schiff base，例如 aldolase。"
+  ]
+ },
+ {
+  "id": "o-19a-8",
+  "source": "歷屆考古（百十四整理）",
+  "num": 8,
+  "stem": "Concerning regulation of Glycolysis and Gluconeogenesis. Which of the following statements is incorrect?",
+  "options": [
+   "Fructose-2,6-bisphosphate decrease the apparent KM for substrate fructose-6-phosphate.",
+   "ATP decrease the apparent KM for substrate fructose-6-phosphate.",
+   "Fructose-2,6-bisphosphate is synthesized and degraded by different forms of the same enzyme.",
+   "Citrate is an allosteric regulator."
+  ],
+  "answer": 1,
+  "explain": "**ATP 太多會讓 PFK-1 抓不緊 F6P，Km 變大**。它既是原料，也是告訴酵素「夠了」的訊號。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "關於糖解和糖質新生的調控，哪個敘述錯誤？",
+  "ozh": [
+   "F2,6BP 讓 PFK-1 對 F6P 的 Km 變小",
+   "ATP 讓 PFK-1 對 F6P 的 Km 變小",
+   "F2,6BP 由同一個酵素的不同形式製造和分解",
+   "Citrate 是異位調節者"
+  ],
+  "why": [
+   "對，抓得更緊。",
+   "",
+   "對，PFK-2/FBPase-2。",
+   "對，它會擋 PFK-1。"
+  ]
+ },
+ {
+  "id": "o-19a-11",
+  "source": "歷屆考古（百十四整理）",
+  "num": 11,
+  "stem": "In the branching process of glycogen synthesis, which enzyme of the following involves in 1,6 branching?",
+  "options": [
+   "Amylo-(1,4 → 1,6)-transglycosylase",
+   "Glycogen synthase",
+   "α(1 → 6)-glucosidase",
+   "Glucose-1-phosphate glycotransferase"
+  ],
+  "answer": 0,
+  "explain": "這就是 **branching enzyme**：剪下約 6–7 顆的一小段，改用 **α1→6** 接到旁邊。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "做肝醣分支時，哪個酵素負責 α1→6？",
+  "ozh": [
+   "Amylo-(1,4→1,6)-transglycosylase",
+   "肝醣合成酶",
+   "α(1→6)-glucosidase",
+   "G1P glycotransferase"
+  ],
+  "why": [
+   "",
+   "只會接 α1→4。",
+   "這是**拆**分支的。",
+   "不是這裡的酵素。"
+  ]
+ },
+ {
+  "id": "o-19a-12",
+  "source": "歷屆考古（百十四整理）",
+  "num": 12,
+  "stem": "How do you distinguish the hexokinase I from hexokinase IV?",
+  "options": [
+   "KM of hexokinase I has a low affinity to substrate glucose.",
+   "Hexokinase IV is negative feedback regulated with high glucose.",
+   "Hexokinase IV in liver with a sigmoidal dependence on glucose concentration.",
+   "High concentration of glucose permits hexokinase I to catalyze glucose-6-phosphate for synthesis of glycogen."
+  ],
+  "answer": 2,
+  "explain": "**Glucokinase 的曲線是 S 形**、Km 高、不怕 G6P，所以能感覺血糖高低。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "怎麼分辨 hexokinase I 和 hexokinase IV？",
+  "ozh": [
+   "Hexokinase I 對葡萄糖親和力低",
+   "Hexokinase IV 被高葡萄糖負回饋",
+   "肝臟的 hexokinase IV 對葡萄糖濃度呈 S 形",
+   "高葡萄糖時由 hexokinase I 供應 G6P 做肝醣"
+  ],
+  "why": [
+   "相反，I 的 Km 低，抓得緊。",
+   "血糖高它才認真工作。",
+   "",
+   "肝臟這時靠的是 IV。"
+  ]
+ },
+ {
+  "id": "o-19a-13",
+  "source": "歷屆考古（百十四整理）",
+  "num": 13,
+  "stem": "A patient develops vomiting and diarrhea after ingestion of milk. His blood is found to have a low concentration of glucose but a much higher than normal concentration of reducing sugars. The urine tests positive for galactose. What enzyme deficiency do you think?",
+  "options": [
+   "lactase in intestinal mucosa",
+   "galactose-1-phosphate uridylyltransferase",
+   "maltase in intestinal mucosa",
+   "glucokinase"
+  ],
+  "answer": 1,
+  "explain": "血裡的還原糖是**半乳糖**，表示吸收得進來但用不掉，是**半乳糖血症**。要立刻停母乳和一般奶粉。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "病人喝奶後嘔吐、腹瀉，血中葡萄糖低但還原糖很高，尿液有半乳糖。最可能缺哪個酵素？",
+  "ozh": [
+   "小腸的乳糖酶",
+   "Galactose-1-phosphate uridylyltransferase",
+   "小腸的麥芽糖酶",
+   "Glucokinase"
+  ],
+  "why": [
+   "那樣乳糖切不開，半乳糖不會進到血裡。",
+   "",
+   "和牛奶無關。",
+   "不會讓半乳糖升高。"
+  ]
+ },
+ {
+  "id": "o-19a-16",
+  "source": "歷屆考古（百十四整理）",
+  "num": 16,
+  "stem": "Which amino acid catalyzed the phosphate group transfer in the active site of phosphoglycerate mutase?",
+  "options": [
+   "Serine",
+   "Histidine",
+   "Cysteine",
+   "lysine"
+  ],
+  "answer": 1,
+  "explain": "糖解第 8 步，**His** 先把自己的磷酸給 C2，再把 C3 的磷酸收回來，3-PG 就變成 2-PG。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "Phosphoglycerate mutase 的活性中心，哪個胺基酸負責搬磷酸？",
+  "ozh": [
+   "Ser",
+   "His",
+   "Cys",
+   "Lys"
+  ],
+  "why": [
+   "那是 phospho**gluco**mutase。",
+   "",
+   "G3P 去氫酶用的。",
+   "aldolase 用的。"
+  ]
+ },
+ {
+  "id": "o-19b-12",
+  "source": "歷屆考古（百十四整理）",
+  "num": 12,
+  "stem": "Which one of the following statements about mammalian glycogen synthase is not correct?",
+  "options": [
+   "It is especially predominant in liver and muscle.",
+   "The donor molecule is a sugar nucleotide.",
+   "The phosphorylated form of this enzyme is inactive.",
+   "The enzyme adds glucose units to the nonreducing end of glycogen branches.",
+   "This enzyme adds the initial glucose unit to a tyrosine residue in glycogenin."
+  ],
+  "answer": 4,
+  "explain": "第一顆是 **glycogenin 自己**接上去的，它同時是底座和酵素。肝醣合成酶只會把已經有的鏈接長。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "關於哺乳類的肝醣合成酶，哪個敘述錯誤？",
+  "ozh": [
+   "肝和肌肉特別多",
+   "供應者是糖核苷酸",
+   "接上磷酸的是不活化型",
+   "把葡萄糖接到分支的非還原端",
+   "把第一顆葡萄糖接到 glycogenin 的酪胺酸"
+  ],
+  "why": [
+   "對。",
+   "對，UDP-glucose。",
+   "對。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19b-13",
+  "source": "歷屆考古（百十四整理）",
+  "num": 13,
+  "stem": "Glycogen phosphorylase a can be inhibited at an allosteric site by:",
+  "options": [
+   "AMP",
+   "calcium",
+   "GDP",
+   "glucagon",
+   "glucose"
+  ],
+  "answer": 4,
+  "explain": "肝臟的 phosphorylase a 是**血糖感應器**。葡萄糖接上去，磷酸就露出來，**PP1** 把它拿掉，分解就停。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "Glycogen phosphorylase a 會被什麼異位抑制？",
+  "ozh": [
+   "AMP",
+   "鈣",
+   "GDP",
+   "升糖素",
+   "葡萄糖"
+  ],
+  "why": [
+   "會活化（b 型）。",
+   "透過 phosphorylase kinase 讓分解加快。",
+   "無關。",
+   "讓分解加快。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19b-20",
+  "source": "歷屆考古（百十四整理）",
+  "num": 20,
+  "stem": "Which of the following statements regarding the general concept of metabolism is true?",
+  "options": [
+   "Once glucose is converted to pyruvate, there is no way to convert pyruvate back to glucose.",
+   "When triacylglycerols are used as fuel, only the fatty acid can be metabolized, the glycerol is a waste product.",
+   "The citric cycle is generally considered an anabolic pathway while gluconeogenesis is generally considered a catabolic pathway.",
+   "Amino acids serve as substrates for many pathways including glycolysis and the citric acid cycle."
+  ],
+  "answer": 3,
+  "explain": "胺基酸拿掉胺基後，剩下的碳架會變成 pyruvate、acetyl-CoA 或 TCA 的中間物。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "關於代謝的大觀念，哪個正確？",
+  "ozh": [
+   "葡萄糖變成 pyruvate 後就變不回來",
+   "三酸甘油酯只有脂肪酸能用，甘油是廢物",
+   "TCA 是合成、糖質新生是分解",
+   "胺基酸可以供應糖解、TCA 等很多路徑"
+  ],
+  "why": [
+   "可以，走糖質新生。",
+   "甘油可以變成 DHAP。",
+   "相反。而且 TCA 兩種都有。",
+   ""
+  ]
+ },
+ {
+  "id": "o-19b-23",
+  "source": "歷屆考古（百十四整理）",
+  "num": 23,
+  "stem": "Concerning the activity of glycogen synthase, which of the following statements is correct?",
+  "options": [
+   "Dephosphorylated glycogen synthase is an active form.",
+   "Insulin activated protein kinase B phosphorylates glycogen synthase to be an inactive form.",
+   "Casein kinase II phosphorylates glycogen synthase kinase 3 to be inactive.",
+   "Glucagon activated the protein phosphatase 1 dephosphorylating glycogen synthase kinase 3 to beactive."
+  ],
+  "answer": 0,
+  "explain": "肝醣合成酶 **a 型＝去磷酸＝工作**。肝醣磷酸化酶剛好相反。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "關於肝醣合成酶，哪個正確？",
+  "ozh": [
+   "去磷酸的才是活化型",
+   "胰島素活化的 PKB 替肝醣合成酶加磷酸，讓它停工",
+   "Casein kinase II 替 GSK3 加磷酸",
+   "升糖素活化 PP1"
+  ],
+  "why": [
+   "",
+   "PKB 加磷酸的對象是 **GSK3**。",
+   "它是替**肝醣合成酶**加第一個磷酸，當作把手。",
+   "升糖素讓 PP1 停工。"
+  ]
+ },
+ {
+  "id": "o-19b-31",
+  "source": "歷屆考古（百十四整理）",
+  "num": 31,
+  "stem": "How many ATP can be produced if a maltose is metabolized anaerobically?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "麥芽糖先用水切成 **2 個葡萄糖**，每個無氧淨得 2 個 ATP，共 **4**。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "一個麥芽糖無氧代謝，可以做幾個 ATP？",
+  "ozh": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "why": [
+   "算少了。",
+   "",
+   "算多了。",
+   "算多了。"
+  ]
  }
 ]

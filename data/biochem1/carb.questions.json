@@ -541,5 +541,566 @@
    "",
    "Asp 側鏈是羧基，沒有氮。名字和 Asn 很像，別看錯。"
   ]
+ },
+ {
+  "id": "o-7a-7",
+  "source": "歷屆考古（百十四整理）",
+  "num": 7,
+  "stem": "_____ is a linear homopolysaccharide, which may be the second most polysaccharide in the world.",
+  "options": [
+   "Cellulose",
+   "Chitin",
+   "Glycogen"
+  ],
+  "answer": 1,
+  "explain": "**Chitin（幾丁質）**由 N-acetylglucosamine 用 β1→4 接成直線，在昆蟲外殼和真菌細胞壁，數量只輸給纖維素。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "_____ 是直鏈的同質多醣，可能是世界上第二多的多醣。",
+  "ozh": [
+   "纖維素",
+   "幾丁質",
+   "肝醣"
+  ],
+  "why": [
+   "是最多的，排第一。",
+   "",
+   "有很多分支，不是直鏈。"
+  ]
+ },
+ {
+  "id": "o-7a-8",
+  "source": "歷屆考古（百十四整理）",
+  "num": 8,
+  "stem": "Which of the following statements about starch and glycogen is false?",
+  "options": [
+   "Amylose is unbranched; amylopectin and glycogen are branched.",
+   "Both are homopolymers of glucose.",
+   "Both starch and glycogen are stored intracellularly as insoluble granules.",
+   "Starch is more extensively branched than glycogen."
+  ],
+  "answer": 3,
+  "explain": "**肝醣分支比較密**：肝醣約每 8–12 個就分支，支鏈澱粉約每 24–30 個。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "關於澱粉和肝醣，哪個敘述錯誤？",
+  "ozh": [
+   "Amylose 沒有分支；amylopectin 和肝醣有",
+   "兩者都是葡萄糖的同質多醣",
+   "兩者都以不溶的顆粒存在細胞裡",
+   "澱粉的分支比肝醣多"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "對，這樣才不會把水吸進來。",
+   ""
+  ]
+ },
+ {
+  "id": "o-7a-9",
+  "source": "歷屆考古（百十四整理）",
+  "num": 9,
+  "stem": "Which of the following determines blood type B in the ABO blood typing system?",
+  "options": [
+   "the presence of only N-acetyl-D-galactosamine antigen.",
+   "the presence of only D-galactose antigen.",
+   "the presence of both N-acetyl-D-galactosamine antigen and D-galactose antigen.",
+   "the absence of both N-acetyl-D-galactosamine antigen and D-galactose antigen."
+  ],
+  "answer": 1,
+  "explain": "看紅血球糖鏈最後一顆：**A 是 GalNAc，B 是 Gal**，AB 兩種都有，O 兩種都沒有。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "ABO 血型裡，B 型的特徵是什麼？",
+  "ozh": [
+   "只有 N-乙醯半乳糖胺抗原",
+   "只有半乳糖抗原",
+   "兩種都有",
+   "兩種都沒有"
+  ],
+  "why": [
+   "這是 A 型。",
+   "",
+   "這是 AB 型。",
+   "這是 O 型。"
+  ]
+ },
+ {
+  "id": "o-7a-14",
+  "source": "歷屆考古（百十四整理）",
+  "num": 14,
+  "stem": "已知 maltose（glucose＋glucose）的鍵結是 α(1→4)。Cellobiose（glucose＋glucose）的鍵結 X 應為何？",
+  "options": [
+   "α(1 → 4)",
+   "β(1 → 4)",
+   "α(1 → 6)",
+   "β(1 → 3)"
+  ],
+  "answer": 1,
+  "explain": "**Cellobiose** 是纖維素切下來的雙糖，所以是 **β1→4**。它和麥芽糖都是兩個葡萄糖，只差 α 和 β，人就消化不了。",
+  "tags": [
+   "醣類"
+  ],
+  "why": [
+   "那是麥芽糖。",
+   "",
+   "那是澱粉和肝醣的分支點。",
+   "常見在醣胺聚糖裡。"
+  ]
+ },
+ {
+  "id": "o-7a-17",
+  "source": "歷屆考古（百十四整理）",
+  "num": 17,
+  "stem": "Chitin is the principal structural component of the exoskeleton of invertebrates such as insects. The structure of chitin is a homopolymer of:",
+  "options": [
+   "α-1,4-linked N–acetyl–D–glucosamine residues",
+   "β-1,4-linked N–acetyl–D–glucosamine residues",
+   "β-1,6-linked glucosamine residues",
+   "β-1,4-linked glucose residues"
+  ],
+  "answer": 1,
+  "explain": "幾丁質＝纖維素把每顆葡萄糖 C2 的 OH 換成 **−NHCOCH₃**，鍵一樣是 β1→4。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "昆蟲外骨骼的幾丁質，是哪一種東西接成的？",
+  "ozh": [
+   "α-1,4 接的 N-乙醯葡萄糖胺",
+   "β-1,4 接的 N-乙醯葡萄糖胺",
+   "β-1,6 接的葡萄糖胺",
+   "β-1,4 接的葡萄糖"
+  ],
+  "why": [
+   "零件對，但鍵錯。",
+   "",
+   "零件少了乙醯基，鍵也錯。",
+   "那是纖維素。"
+  ]
+ },
+ {
+  "id": "o-7a-21",
+  "source": "歷屆考古（百十四整理）",
+  "num": 21,
+  "stem": "Which of the following monosaccharides is not an aldose?",
+  "options": [
+   "erythrose",
+   "fructose",
+   "glucose",
+   "glyceraldehyde",
+   "ribose"
+  ],
+  "answer": 1,
+  "explain": "**Fructose 是酮糖**，C＝O 在第二個碳。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "哪一個單醣不是醛糖？",
+  "ozh": [
+   "赤藻糖",
+   "果糖",
+   "葡萄糖",
+   "甘油醛",
+   "核糖"
+  ],
+  "why": [
+   "四碳醛糖。",
+   "",
+   "六碳醛糖。",
+   "三碳醛糖，名字裡就有「醛」。",
+   "五碳醛糖。"
+  ]
+ },
+ {
+  "id": "o-7a-24",
+  "source": "歷屆考古（百十四整理）",
+  "num": 24,
+  "stem": "Which of the following pairs is interconverted in the process of mutarotation?",
+  "options": [
+   "D-glucose and D-fructose",
+   "D-glucose and D-galactose",
+   "D-glucose and D-glucosamine",
+   "D-glucose and L-glucose",
+   "α-D-glucose and β-D-glucose"
+  ],
+  "answer": 4,
+  "explain": "環在水裡會打開再關上，關的時候 C1 的 OH 可以朝上或朝下，所以 **α 和 β 一直互換**，旋光度跟著變，叫變旋。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "變旋（mutarotation）時，哪兩個會互相轉換？",
+  "ozh": [
+   "D-葡萄糖和 D-果糖",
+   "D-葡萄糖和 D-半乳糖",
+   "D-葡萄糖和葡萄糖胺",
+   "D-葡萄糖和 L-葡萄糖",
+   "α-D-葡萄糖和 β-D-葡萄糖"
+  ],
+  "why": [
+   "醛糖和酮糖，是異構酶在換。",
+   "是 C4 的 epimer，要酵素才能換。",
+   "少了一個 OH、多了一個胺基，是不同的分子。",
+   "是鏡像，不會自己互換。",
+   ""
+  ]
+ },
+ {
+  "id": "o-7a-25",
+  "source": "歷屆考古（百十四整理）",
+  "num": 25,
+  "stem": "From the abbreviated name of the compound Gal-β-1,4-Glc, we know that:",
+  "options": [
+   "C-4 of glucose is joined to C-1 of galactose by a glycosidic bond.",
+   "the compound is a D-enantiomer.",
+   "the galactose residue is at the reducing end.",
+   "the glucose is in its pyranose form.",
+   "the glucose residue is the β anomer."
+  ],
+  "answer": 0,
+  "explain": "讀法：左邊那顆的第 1 個碳，用 β 鍵接到右邊那顆的第 4 個碳。這就是乳糖。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "從縮寫 Gal-β-1,4-Glc，我們可以知道什麼？",
+  "ozh": [
+   "葡萄糖的 C4 用糖苷鍵接在半乳糖的 C1",
+   "它是 D 型",
+   "半乳糖在還原端",
+   "葡萄糖是六員環",
+   "葡萄糖是 β 型"
+  ],
+  "why": [
+   "",
+   "縮寫沒有寫，看不出來。",
+   "相反，半乳糖的 C1 已經用掉了，**葡萄糖那端**才是還原端。",
+   "縮寫沒有寫。",
+   "β 說的是半乳糖 C1 的鍵，葡萄糖自己的 C1 沒寫。"
+  ]
+ },
+ {
+  "id": "o-7a-26",
+  "source": "歷屆考古（百十四整理）",
+  "num": 26,
+  "stem": "Which of the following is a heteropolysaccharide?",
+  "options": [
+   "Cellulose",
+   "Chitin",
+   "Glycogen",
+   "Hyaluronate",
+   "Starch"
+  ],
+  "answer": 3,
+  "explain": "異質是「不只一種零件」。**Hyaluronate** 由 glucuronic acid 和 N-acetylglucosamine 輪流接成。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "哪一個是異質多醣（heteropolysaccharide）？",
+  "ozh": [
+   "纖維素",
+   "幾丁質",
+   "肝醣",
+   "玻尿酸",
+   "澱粉"
+  ],
+  "why": [
+   "只有葡萄糖。",
+   "只有 N-乙醯葡萄糖胺。",
+   "只有葡萄糖。",
+   "",
+   "只有葡萄糖。"
+  ]
+ },
+ {
+  "id": "o-7a-28",
+  "source": "歷屆考古（百十四整理）",
+  "num": 28,
+  "stem": "Which of the following is a dominant feature of the outer membrane of the cell wall of gram-negative bacteria?",
+  "options": [
+   "Amylose",
+   "Cellulose",
+   "Glycoproteins",
+   "Lipopolysaccharides",
+   "Lipoproteins"
+  ],
+  "answer": 3,
+  "explain": "外膜的外層是**脂多醣（LPS）**，裡面的 lipid A 就是內毒素，會引起發燒和敗血性休克。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "革蘭氏陰性菌外膜最主要的特徵是什麼？",
+  "ozh": [
+   "直鏈澱粉",
+   "纖維素",
+   "醣蛋白",
+   "脂多醣（LPS）",
+   "脂蛋白"
+  ],
+  "why": [
+   "植物存能量用的。",
+   "植物細胞壁。",
+   "有些細菌有，但不是代表特徵。",
+   "",
+   "有，負責把外膜拉住，但不是最主要的特徵。"
+  ]
+ },
+ {
+  "id": "o-7a-30",
+  "source": "歷屆考古（百十四整理）",
+  "num": 30,
+  "stem": "In the test for blood glucose which of the following is formed?",
+  "options": [
+   "D-glucitol",
+   "D-gluconolactone",
+   "D-glucuronic acid",
+   "D-glucosamine"
+  ],
+  "answer": 1,
+  "explain": "試紙上的 **glucose oxidase** 把葡萄糖的 C1 氧化成 **gluconolactone**，同時放出 H₂O₂，再用它讓染料變色，或直接量電流。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "驗血糖時，葡萄糖會變成什麼？",
+  "ozh": [
+   "D-葡萄糖醇（glucitol）",
+   "D-葡萄糖酸內酯（gluconolactone）",
+   "D-葡萄糖醛酸",
+   "D-葡萄糖胺"
+  ],
+  "why": [
+   "這是還原的產物，又叫 sorbitol。",
+   "",
+   "氧化的是 C6，不是驗血糖那一步。",
+   "是接上胺基。"
+  ]
+ },
+ {
+  "id": "o-7a-31",
+  "source": "歷屆考古（百十四整理）",
+  "num": 31,
+  "stem": "How many chiral carbons are present in the open-chain form of an aldohexose?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "對掌碳要接四種不同的東西。C1 是醛基、C6 是 CH₂OH，都不算，剩下 **C2–C5 共 4 個**，所以有 2⁴ ＝ 16 種立體異構物。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "直鏈的醛己糖有幾個對掌碳？",
+  "ozh": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "why": [
+   "那是六碳酮糖的數目。",
+   "",
+   "多算了 C1 或 C6。",
+   "不是每個碳都算。"
+  ]
+ },
+ {
+  "id": "o-7a-32",
+  "source": "歷屆考古（百十四整理）",
+  "num": 32,
+  "stem": "The two most common amino sugars, β-D-glucosamine and β-D-galactosamine are formed from their respective carbohydrates by substitution of an amine group for the hydroxyl on _____.",
+  "options": [
+   "C1",
+   "C2",
+   "C4",
+   "C6"
+  ],
+  "answer": 1,
+  "explain": "常見的胺基糖都換在 **C2**，再加乙醯基就是 GlcNAc、GalNAc。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "葡萄糖胺和半乳糖胺，是把哪一個碳上的 OH 換成胺基？",
+  "ozh": [
+   "C1",
+   "C2",
+   "C4",
+   "C6"
+  ],
+  "why": [
+   "這裡是變旋碳，用來接糖苷鍵。",
+   "",
+   "這是葡萄糖和半乳糖不同的地方。",
+   "這裡是 CH₂OH。"
+  ]
+ },
+ {
+  "id": "o-7a-33",
+  "source": "歷屆考古（百十四整理）",
+  "num": 33,
+  "stem": "Heparin .",
+  "options": [
+   "is a highly carboxyl glycosaminoglycan",
+   "appears to be a natural coagulant and is found in many body tissues",
+   "is an inhibitor of the thrombin involving in the blood clotting process",
+   "is a component of the extracellular matrix"
+  ],
+  "answer": 2,
+  "explain": "Heparin 抓住 **antithrombin**，讓它更快擋住 thrombin 和 Xa，血就不容易凝。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "關於肝素（heparin），哪個正確？",
+  "ozh": [
+   "是羧基很多的醣胺聚糖",
+   "是天然的凝血劑",
+   "抑制凝血過程裡的凝血酶（thrombin）",
+   "是細胞外基質的成分"
+  ],
+  "why": [
+   "它的特色是**硫酸根**特別多。",
+   "相反，是**抗**凝血。",
+   "",
+   "它存在肥大細胞的顆粒裡。基質裡的是很像的 heparan sulfate。"
+  ]
+ },
+ {
+  "id": "o-7a-34",
+  "source": "歷屆考古（百十四整理）",
+  "num": 34,
+  "stem": "Which of the following polysaccharides contains exclusively glucose in β (1→4) glycosidic bonds?",
+  "options": [
+   "starch",
+   "glycogen",
+   "chitin",
+   "cellulose"
+  ],
+  "answer": 3,
+  "explain": "**Cellulose** ＝ 葡萄糖 ＋ β1→4。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "哪一個多醣只有葡萄糖，而且全是 β(1→4)？",
+  "ozh": [
+   "澱粉",
+   "肝醣",
+   "幾丁質",
+   "纖維素"
+  ],
+  "why": [
+   "是 α1→4，分支是 α1→6。",
+   "是 α1→4，分支是 α1→6。",
+   "鍵對，但零件是 GlcNAc。",
+   ""
+  ]
+ },
+ {
+  "id": "o-7a-37",
+  "source": "歷屆考古（百十四整理）",
+  "num": 37,
+  "stem": "Which of the following correctly identifies key elements present on the exterior of Gram-negative (GN) and Gram-positive (GP) bacteria?",
+  "options": [
+   "GN: single lipid bilayer; GP: two lipid bilayers",
+   "GN: single peptidoglycan layer, GP: multiple peptidoglycan layers",
+   "GN; extensively crosslinked peptidoglycans, GP: uncrosslinked peptidoglycan",
+   "GN: contains both N-acetylmuramic acid and N-acetylglucosamine; GP: contains only N-acetylmuramic acid"
+  ],
+  "answer": 1,
+  "explain": "**肽聚醣**：GP 很厚，留得住結晶紫，染成紫色；GN 很薄，外面多一層有 LPS 的外膜。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "關於革蘭氏陰性（GN）和陽性（GP）菌的外層，哪個正確？",
+  "ozh": [
+   "GN 一層脂雙層；GP 兩層",
+   "GN 一層肽聚醣；GP 很多層",
+   "GN 交聯很多；GP 沒有交聯",
+   "GN 有 NAM 和 NAG；GP 只有 NAM"
+  ],
+  "why": [
+   "相反，GN 有內膜和外膜兩層，GP 只有一層。",
+   "",
+   "GP 也有交聯，而且很厚。",
+   "兩種菌的肽聚醣都是 NAG 和 NAM 輪流接。"
+  ]
+ },
+ {
+  "id": "o-7a-38",
+  "source": "歷屆考古（百十四整理）",
+  "num": 38,
+  "stem": "Which description of glycosaminoglycans below is false?",
+  "options": [
+   "are attached to extracellular proteins to form peptidoglycans",
+   "are components of the extracellular matrix which is composed of an interlocking meshwork of heteropolysaccharides and fibrous proteins",
+   "are negatively charged at neutral pH, which results from the combination of sulfate groups and carboxylate groups of the uronic acid residues",
+   "are a family of linear polymers composed of repeating disaccharide units"
+  ],
+  "answer": 0,
+  "explain": "GAG 接蛋白質叫**蛋白聚醣（proteoglycan）**。**肽聚醣（peptidoglycan）**是細菌細胞壁。兩個字很像，常拿來考。",
+  "tags": [
+   "醣類"
+  ],
+  "zh": "關於醣胺聚糖（GAG），哪個敘述錯誤？",
+  "ozh": [
+   "接在細胞外的蛋白質上，形成肽聚醣（peptidoglycan）",
+   "是細胞外基質的成分，和纖維蛋白交織成網",
+   "在中性 pH 帶負電，來自硫酸根和羧基",
+   "是直鏈，由兩個一組的糖重複接成"
+  ],
+  "why": [
+   "",
+   "對。",
+   "對，所以會吸水。",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-7n-2",
+  "source": "歷屆考古（醫師一階 107-1）",
+  "num": 2,
+  "stem": "D-glucose 是還原糖（reducing sugar），其 anomeric carbon 可被氧化，下列何者為其氧化產物？",
+  "options": [
+   "dextrose",
+   "D-sorbitol",
+   "D-gluconic acid",
+   "D-glucuronic acid"
+  ],
+  "answer": 2,
+  "explain": "C1 氧化是 **gluconic acid（葡萄糖酸）**，C6 氧化是 **glucuronic acid（葡萄糖醛酸）**。肝臟用後者來解毒。",
+  "tags": [
+   "醣類"
+  ],
+  "why": [
+   "這只是葡萄糖的別名。",
+   "這是被**還原**的產物。",
+   "",
+   "氧化的是 C6。"
+  ]
+ },
+ {
+  "id": "o-7n-4",
+  "source": "歷屆考古（醫師一階 108-2）",
+  "num": 4,
+  "stem": "琉璃醣醛酸（hyaluronic acid）是人體含量最多的黏多醣，其分子組成含有下列何種重複單位？",
+  "options": [
+   "galactose 和 N-acetylgalactosamine",
+   "glucose 和 fructose",
+   "D-glucuronic acid 和 N-acetylglucosamine",
+   "D-glucuronic acid 和 N-acetylgalactosamine"
+  ],
+  "answer": 2,
+  "explain": "玻尿酸是 **GlcA ＋ GlcNAc**，沒有硫酸根。換成 GalNAc 就是軟骨素，差一個字，別看錯。",
+  "tags": [
+   "醣類"
+  ],
+  "why": [
+   "不是 GAG 的組合。",
+   "那是蔗糖。",
+   "",
+   "那是**軟骨素**（chondroitin）。"
+  ]
  }
 ]

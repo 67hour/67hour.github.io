@@ -570,5 +570,38 @@
    "α-半乳糖苷酶 A 缺乏是 Fabry 病，堆的是 Gb3，不是 GM1。",
    "那是 Tay–Sachs 病。"
   ]
+ },
+ {
+  "id": "o-u5-18",
+  "source": "歷屆考古（單元考古）",
+  "num": 18,
+  "stem": "When comparing the sequence of a peripheral membrane protein with an integral membrane protein, which of the following amino acids would most likely be present in a higher percentage in the integral membrane protein？",
+  "options": [
+   "Aspartic acid",
+   "leucine",
+   "histidine",
+   "serine",
+   "none of the above"
+  ],
+  "answer": 1,
+  "explain": "穿膜那段泡在油裡，所以多是**疏水**的 Leu、Ile、Val、Phe。",
+  "tags": [
+   "細胞膜與運輸"
+  ],
+  "zh": "比較周邊膜蛋白和嵌入膜蛋白，哪個胺基酸在嵌入膜蛋白裡比例會比較高？",
+  "ozh": [
+   "Asp",
+   "Leu",
+   "His",
+   "Ser",
+   "以上皆非"
+  ],
+  "why": [
+   "帶電，怕油。",
+   "",
+   "極性。",
+   "極性。",
+   "有。"
+  ]
  }
 ]

@@ -875,8 +875,8 @@
    "muscle contraction",
    "flagellar rotation"
   ],
-  "answer": 0,
-  "explain": "考古解答寫 A，沒有附理由。照一般課本，囊泡要沿著**微管**搬到細胞膜附近才能胞吐，而**肌肉收縮靠 actin 和 myosin**，和微管沒有直接關係，C 比較像對的答案。",
+  "answer": 2,
+  "explain": "**肌肉收縮靠 actin 和 myosin** 互相滑動，和微管沒有直接關係。微管管的是搬囊泡、拉開染色體、擺動鞭毛和纖毛。",
   "tags": [
    "胺基酸與蛋白質"
   ],
@@ -888,12 +888,12 @@
    "鞭毛擺動"
   ],
   "why": [
-   "",
+   "囊泡要沿著微管搬到細胞膜附近，才能吐出去。",
    "紡錘絲就是微管。",
-   "靠 actin 和 myosin 互相滑動，不靠微管。照課本，它才是和微管無關的。",
+   "",
    "真核細胞的鞭毛是 9＋2 排列的微管。"
   ],
-  "note": "解答有疑慮，暫時照考古計分。"
+  "note": "原本的解答寫 A，共筆勘誤表已更正為 C。"
  },
  {
   "id": "c3m-13",
@@ -1225,5 +1225,1408 @@
    "側鏈的 OH 在一般 pH 不放質子，只會有兩個 pKa。"
   ],
   "note": "原題遺失，這是考生憑印象寫下的版本。Tyr 的側鏈 pKa 也約 10，不過沒有在選項裡。"
+ },
+ {
+  "id": "o-u3-2",
+  "source": "歷屆考古（單元考古）",
+  "num": 2,
+  "stem": "Lysine contain two amine groups（pKa values of 9.0 and 10.0）and a carboxylic acid group（pKa 2.2）. In a solution of pH 9.5, which of the following would best describe the protonation and the charge state of lysine？",
+  "options": [
+   "Carboxylic acid → deprotonated and neutral／both amines → protonated and positive",
+   "Carboxylic acid → deprotonated and negative／both amines → deprotonated and neutral",
+   "Carboxylic acid → deprotonated and negative／amine（pKa 9.0）→ deprotonated and neutral／ amine（pKa 10.0）→ protonated and positive",
+   "Carboxylic acid → deprotonated and negative／amine（pKa 9.0）→ deprotonated and positive／ amine（pKa 10.0）→ deprotonated and neutral",
+   "Carboxylic acid → deprotonated and neutral／amine（pKa 9.0）→ deprotonated and neutral／ amine（pKa 10.0）→ protonated and positive"
+  ],
+  "answer": 2,
+  "explain": "一個一個比：**pH 比 pKa 高就放掉質子**。羧基放掉變負電，胺基放掉變中性。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "Lysine 有兩個胺基（pKa 9.0、10.0）和一個羧基（pKa 2.2）。在 pH 9.5，它們各是什麼狀態？",
+  "ozh": [
+   "羧基放掉質子、中性；兩個胺基都帶正電",
+   "羧基放掉質子、帶負電；兩個胺基都放掉質子、中性",
+   "羧基放掉、帶負電；9.0 的胺基放掉、中性；10.0 的胺基留著、帶正電",
+   "羧基帶負電；9.0 的胺基放掉後帶正電；10.0 的放掉後中性",
+   "羧基放掉、中性；9.0 的中性；10.0 的帶正電"
+  ],
+  "why": [
+   "羧基放掉質子是帶**負**電。",
+   "pKa 10.0 的那個還沒放。",
+   "",
+   "胺基放掉質子是中性，不是正電。",
+   "羧基放掉質子是帶負電。"
+  ]
+ },
+ {
+  "id": "o-u3-3",
+  "source": "歷屆考古（單元考古）",
+  "num": 3,
+  "stem": "The conversion of _____ represents a conservative change（hint：性質相近）while the conversion of _____ represents nonconservative change（hint：性質相異）",
+  "options": [
+   "Asp to Arg；Ile to Ser",
+   "Tyr to Phe；Lys to Arg",
+   "Gln to Asn；Ser to Thr",
+   "Ile to Leu；Asn to Ala",
+   "Cys to His；Lys to Glu"
+  ],
+  "answer": 3,
+  "explain": "Ile 和 Leu 都是疏水長鏈，換了影響小，叫**保守取代（conservative）**。Asn 是極性，Ala 是疏水，換了影響大。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "why": [
+   "前面是酸變鹼，差很多。",
+   "後面都是鹼性，性質相近。",
+   "兩個都相近。",
+   "",
+   "前面就不相近。"
+  ]
+ },
+ {
+  "id": "o-u3-4",
+  "source": "歷屆考古（單元考古）",
+  "num": 4,
+  "stem": "Given the following peptide, what would be the overall charge at pH＝6？ Met–Glu–Ser–Arg–Phe–Pro–Asn–Ala–Glu–Cys–Ala–Ser",
+  "options": [
+   "＋2",
+   "＋1",
+   "0",
+   "–1",
+   "–2"
+  ],
+  "answer": 3,
+  "explain": "正電：N 端、Arg ＝ +2。負電：C 端、兩個 Glu ＝ −3。合起來 **−1**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "胜肽 Met-Glu-Ser-Arg-Phe-Pro-Asn-Ala-Glu-Cys-Ala-Ser 在 pH 6 的淨電荷是多少？",
+  "ozh": [
+   "+2",
+   "+1",
+   "0",
+   "−1",
+   "−2"
+  ],
+  "why": [
+   "沒算到酸性的。",
+   "少算了負電。",
+   "少算一個 Glu。",
+   "",
+   "忘了 N 端的正電。"
+  ]
+ },
+ {
+  "id": "o-u3-5",
+  "source": "歷屆考古（單元考古）",
+  "num": 5,
+  "stem": "Which of the following pairs of the amino acids could form a charge–charge interaction through their R group？",
+  "options": [
+   "methionine and histidine",
+   "glutamine and lysine",
+   "serine and glutamic acid",
+   "aspartic acid and arginine",
+   "threonine and asparagine"
+  ],
+  "answer": 3,
+  "explain": "**Asp 帶負電、Arg 帶正電**，相吸叫鹽橋（salt bridge）。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一對胺基酸的側鏈可以靠正負電相吸？",
+  "ozh": [
+   "Met 和 His",
+   "Gln 和 Lys",
+   "Ser 和 Glu",
+   "Asp 和 Arg",
+   "Thr 和 Asn"
+  ],
+  "why": [
+   "Met 不帶電。",
+   "Gln 不帶電。",
+   "Ser 不帶電。",
+   "",
+   "兩個都不帶電。"
+  ]
+ },
+ {
+  "id": "o-u3-6",
+  "source": "歷屆考古（單元考古）",
+  "num": 6,
+  "stem": "Which of the following events occurs after the formation of disulfide bonds during the conversion of preproinsulin to mature insulin？",
+  "options": [
+   "Folding of proinsulin into a stable conformation",
+   "Transport of the molecule through the membranes",
+   "Cleavage of the peptide sequence that joins the A and B chains",
+   "Cleavage of the leader sequence",
+   "Post translational modification of specific proline residues"
+  ],
+  "answer": 2,
+  "explain": "順序：進內質網、切訊號胜肽 → 摺好 → **雙硫鍵** → 在分泌顆粒裡**切掉 C 胜肽**。所以驗 C 胜肽就知道病人自己有沒有做胰島素。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "前胰島素原變成胰島素的過程中，哪件事發生在雙硫鍵形成之後？",
+  "ozh": [
+   "摺成穩定的形狀",
+   "穿過膜",
+   "切掉連接 A 鏈和 B 鏈的那段（C 胜肽）",
+   "切掉前導序列",
+   "Pro 的修飾"
+  ],
+  "why": [
+   "先摺好，雙硫鍵才接得到對的位置。",
+   "一開始就進內質網了。",
+   "",
+   "一進內質網就切。",
+   "那是膠原。"
+  ]
+ },
+ {
+  "id": "o-u3-11",
+  "source": "歷屆考古（單元考古）",
+  "num": 11,
+  "stem": "Citric acid is a triprotic acid with three carboxylic acid groups having pKa values of 3.1, 4.8, and 6.4. If a solution of citric acid has a pH of 5.5, what can be said about the predominant protonation state of the citric acid？",
+  "options": [
+   "1 carboxylic acid group is deprotonated, 2 are protonated",
+   "2 carboxylic acid groups are deprotonated, 1 is protonated",
+   "all 3 carboxylic acid groups are deprotonated",
+   "all 3 carboxylic acid groups are protonated"
+  ],
+  "answer": 1,
+  "explain": "pH 5.5 比 3.1 和 4.8 高，比 6.4 低，所以**前兩個放掉，最後一個留著**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "檸檬酸有三個羧基，pKa 3.1、4.8、6.4。在 pH 5.5 主要是什麼狀態？",
+  "ozh": [
+   "1 個放掉、2 個留著",
+   "2 個放掉、1 個留著",
+   "3 個都放掉",
+   "3 個都留著"
+  ],
+  "why": [
+   "那是 pH 3.1 到 4.8 之間。",
+   "",
+   "要 pH 高過 6.4。",
+   "要 pH 低於 3.1。"
+  ]
+ },
+ {
+  "id": "o-u3-13",
+  "source": "歷屆考古（單元考古）",
+  "num": 13,
+  "stem": "A typical amino acid has a carboxylic acid and an amine with pKa values of 2.3 and 9.6, respectively. In a solution of pH 4.5, which of the following best describes the protonation and charge state of amino acid？",
+  "options": [
+   "carboxylic acid → protonated and neutral／amine → deprotonated and negative",
+   "carboxylic acid → protonated and neutral／amine → protonated and neutral",
+   "carboxylic acid → deprotonated and negative／amine → protonated and neutral",
+   "carboxylic acid → deprotonated and negative／amine → protonated and positive"
+  ],
+  "answer": 3,
+  "explain": "一正一負，淨電荷零，這種樣子叫**兩性離子（zwitterion）**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "一般胺基酸的羧基 pKa 2.3、胺基 pKa 9.6。在 pH 4.5 是什麼狀態？",
+  "ozh": [
+   "羧基留著、中性；胺基放掉、帶負電",
+   "羧基留著、中性；胺基留著、中性",
+   "羧基放掉、帶負電；胺基留著、中性",
+   "羧基放掉、帶負電；胺基留著、帶正電"
+  ],
+  "why": [
+   "兩個都反了。",
+   "pH 高過 2.3，羧基會放掉。",
+   "胺基留著質子是帶**正**電。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u3-16",
+  "source": "歷屆考古（單元考古）",
+  "num": 16,
+  "stem": "Given the following peptide, what protease enzymes would be able to produce three smaller peptides？ Gly–Ser–Ala–His–Phe–Pro–Met–Arg–Asn–Ala–Val–Lys–Cys–Ala–Ser",
+  "options": [
+   "chymotrypsin",
+   "trypsin",
+   "CNBr",
+   "Pepsin"
+  ],
+  "answer": 1,
+  "explain": "**Trypsin 切 Arg 和 Lys 的 C 端**，切兩刀得三段。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "胜肽 Gly-Ser-Ala-His-Phe-Pro-Met-Arg-Asn-Ala-Val-Lys-Cys-Ala-Ser，哪個酵素能切成三段？",
+  "ozh": [
+   "Chymotrypsin",
+   "Trypsin",
+   "CNBr",
+   "Pepsin"
+  ],
+  "why": [
+   "它切 Phe 後面，但後面是 Pro，切不動。",
+   "",
+   "只有一個 Met，切成兩段；而且它是化學藥品，不是酵素。",
+   "切的位置比較亂，不是這題的答案。"
+  ]
+ },
+ {
+  "id": "o-u3-20",
+  "source": "歷屆考古（單元考古）",
+  "num": 20,
+  "stem": "All the amino acids that are found in proteins, except for proline, contain a(n) :",
+  "options": [
+   "thiol group",
+   "carboxyl group",
+   "carbonyl group",
+   "primary amino group"
+  ],
+  "answer": 3,
+  "explain": "Proline 的側鏈繞回來接在氮上，變成**二級胺**，所以特別硬，會打斷 α 螺旋。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "除了 proline，蛋白質裡的胺基酸都有什麼？",
+  "ozh": [
+   "硫醇基",
+   "羧基",
+   "羰基",
+   "一級胺"
+  ],
+  "why": [
+   "只有 Cys 有。",
+   "Pro 也有羧基，不是差別。",
+   "Pro 也有。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u3-25",
+  "source": "歷屆考古（單元考古）",
+  "num": 25,
+  "stem": "In a highly basic solution, pH＝13, the dominant form of glycine is:",
+  "options": [
+   "NH₂–CH₂–COOH",
+   "NH₂–CH₃⁺–COO⁻",
+   "NH₃⁺–CH₂–COO⁻",
+   "NH₂–CH₂–COO⁻"
+  ],
+  "answer": 3,
+  "explain": "pH 比兩個 pKa 都高，**兩個質子都放掉**：胺基中性，羧基帶負電。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "在很鹼的溶液（pH 13），glycine 主要是哪個樣子？",
+  "ozh": [
+   "NH₂–CH₂–COOH",
+   "NH₂–CH₃⁺–COO⁻",
+   "NH₃⁺–CH₂–COO⁻",
+   "NH₂–CH₂–COO⁻"
+  ],
+  "why": [
+   "羧基早就放掉質子了。",
+   "沒有這種結構。",
+   "這是中性 pH 的樣子。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u3-26",
+  "source": "歷屆考古（單元考古）",
+  "num": 26,
+  "stem": "For amino acids with neutral R groups, at any pH below the pI of the amino acid, the population of amino acids in solution will have:",
+  "options": [
+   "a net negative charge",
+   "positive and negative charges in equal concentration",
+   "no charged groups",
+   "a net positive charge"
+  ],
+  "answer": 3,
+  "explain": "pH 低表示質子多，胺基酸抓著質子，所以帶**正電**。記法：**低於 pI 正，高於 pI 負**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "側鏈不帶電的胺基酸，在 pH 低於 pI 時，整體帶什麼電？",
+  "ozh": [
+   "淨負電",
+   "正負相等",
+   "沒有帶電的基團",
+   "淨正電"
+  ],
+  "why": [
+   "那是 pH 高於 pI。",
+   "那是剛好等於 pI。",
+   "一定有。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u3-38",
+  "source": "歷屆考古（單元考古）",
+  "num": 38,
+  "stem": "What is a zwitterion?",
+  "options": [
+   "A molecule that has just a positive charge",
+   "A molecule that has no charge",
+   "A molecule that contains both a positive and a negative charge",
+   "A molecule that has just a negative charge"
+  ],
+  "answer": 2,
+  "explain": "**兩性離子**：−NH₃⁺ 和 −COO⁻ 同時存在，加起來是零。中性 pH 的胺基酸就是這樣。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "什麼是 zwitterion？",
+  "ozh": [
+   "只帶正電的分子",
+   "完全沒有帶電的分子",
+   "同時帶正電和負電的分子",
+   "只帶負電的分子"
+  ],
+  "why": [
+   "不是。",
+   "淨電荷是零，但不是沒有電。",
+   "",
+   "不是。"
+  ]
+ },
+ {
+  "id": "o-u3-39",
+  "source": "歷屆考古（單元考古）",
+  "num": 39,
+  "stem": "Which amino acid can stabilize protein structures by forming covalent cross–links between polypeptide chains？",
+  "options": [
+   "Met",
+   "Ser",
+   "Gln",
+   "Gly",
+   "Cys"
+  ],
+  "answer": 4,
+  "explain": "兩個 **Cys** 的 −SH 氧化後連成**雙硫鍵**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪個胺基酸能在胜肽鏈之間形成共價鍵，穩定結構？",
+  "ozh": [
+   "Met",
+   "Ser",
+   "Gln",
+   "Gly",
+   "Cys"
+  ],
+  "why": [
+   "有硫，但沒有 −SH。",
+   "形成氫鍵。",
+   "形成氫鍵。",
+   "側鏈只有 H。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u3-41",
+  "source": "歷屆考古（單元考古）",
+  "num": 41,
+  "stem": "Chymotrypsin 可水解含有下列哪一個 amino acid 的 peptide bond？",
+  "options": [
+   "Tyr",
+   "Arg",
+   "Glu",
+   "Met"
+  ],
+  "answer": 0,
+  "explain": "**Chymotrypsin 切芳香族**：Phe、Tyr、Trp 的 C 端。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "why": [
+   "",
+   "那是 trypsin。",
+   "不是。",
+   "那是 CNBr。"
+  ]
+ },
+ {
+  "id": "o-u3-43",
+  "source": "歷屆考古（單元考古）",
+  "num": 43,
+  "stem": "哪一個 amino acid 的 side chain 有 imidazole group",
+  "options": [
+   "Trp",
+   "Tyr",
+   "His",
+   "Arg"
+  ],
+  "answer": 2,
+  "explain": "**His 的 imidazole** pKa 約 6，靠近生理 pH，可以收也可以放質子，所以常出現在酵素的活性中心。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "why": [
+   "是 indole，兩個環。",
+   "是酚。",
+   "",
+   "是 guanidino。"
+  ]
+ },
+ {
+  "id": "o-u3-56",
+  "source": "歷屆考古（單元考古）",
+  "num": 56,
+  "stem": "The peptide alanyl–glutamyl–glycyl–alanyl–leucine has:",
+  "options": [
+   "a disulfide bridge",
+   "five peptide bonds",
+   "four peptide bonds",
+   "no free carboxyl groups",
+   "two free amino groups"
+  ],
+  "answer": 2,
+  "explain": "n 個胺基酸接成直鏈，有 **n − 1** 個胜肽鍵。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "胜肽 alanyl-glutamyl-glycyl-alanyl-leucine 有什麼？",
+  "ozh": [
+   "一個雙硫鍵",
+   "五個胜肽鍵",
+   "四個胜肽鍵",
+   "沒有游離羧基",
+   "兩個游離胺基"
+  ],
+  "why": [
+   "沒有 Cys。",
+   "五個胺基酸接起來只有四個。",
+   "",
+   "有 C 端和 Glu 的側鏈。",
+   "只有 N 端一個。"
+  ]
+ },
+ {
+  "id": "o-u3-60",
+  "source": "歷屆考古（單元考古）",
+  "num": 60,
+  "stem": "What is a residue?",
+  "options": [
+   "The portion of a protein which remains after one amino acid has been removed from the N-terminus.",
+   "Any individual amino acid in a protein or polypeptide.",
+   "An amino acid which has been severed from a protein.",
+   "The portion of a protein which remains after one amino acid has been removed from the C-terminus."
+  ],
+  "answer": 1,
+  "explain": "胺基酸接進鏈裡時會掉一個水，剩下的部分就叫**殘基**。說「第 6 個殘基」就是第 6 個胺基酸。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "什麼是殘基（residue）？",
+  "ozh": [
+   "從 N 端拿掉一個胺基酸後剩下的蛋白質",
+   "蛋白質或胜肽裡的任何一個胺基酸",
+   "從蛋白質切下來的胺基酸",
+   "從 C 端拿掉一個後剩下的蛋白質"
+  ],
+  "why": [
+   "不是。",
+   "",
+   "切下來就是游離胺基酸了。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "o-u4-2",
+  "source": "歷屆考古（單元考古）",
+  "num": 2,
+  "stem": "Which of the following causes denaturation of a protein when disulfide bonds are present?",
+  "options": [
+   "heat",
+   "pH changes",
+   "reducing agent",
+   "detergent",
+   "all of the above"
+  ],
+  "answer": 4,
+  "explain": "熱、酸鹼、清潔劑打亂**弱的力量**；**還原劑**拆開雙硫鍵。都會讓形狀散掉。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "有雙硫鍵的蛋白質，哪個會讓它變性？",
+  "ozh": [
+   "加熱",
+   "pH 改變",
+   "還原劑",
+   "清潔劑",
+   "以上皆是"
+  ],
+  "why": [
+   "對，但不只這個。",
+   "對，但不只這個。",
+   "對，它會打斷雙硫鍵，但不只這個。",
+   "對，但不只這個。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-3",
+  "source": "歷屆考古（單元考古）",
+  "num": 3,
+  "stem": "Which of the following statements regarding structural proteins is true?",
+  "options": [
+   "Collagen is composed of peptides that contain mostly α-helical structure with the exception of short sequences where the peptide folds back on itself",
+   "Keratin is composed of peptides containing majorly α-helical structure",
+   "Silk fibroin has its own helical structure where three individual peptides are wound around each other in a left-handed helix",
+   "Generally speaking, structural proteins are soluble in water"
+  ],
+  "answer": 1,
+  "explain": "**角蛋白 α 螺旋、膠原三股螺旋、絲蛋白 β 摺板**，三個一起記。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "關於結構蛋白，哪個正確？",
+  "ozh": [
+   "膠原大多是 α 螺旋",
+   "角蛋白主要是 α 螺旋",
+   "絲蛋白是三條胜肽互相纏成的螺旋",
+   "結構蛋白一般溶於水"
+  ],
+  "why": [
+   "不是，它有自己的三股螺旋，每股是左手。",
+   "",
+   "那是膠原；絲蛋白是 β 摺板。",
+   "不溶，頭髮洗了不會化掉。"
+  ]
+ },
+ {
+  "id": "o-u4-4",
+  "source": "歷屆考古（單元考古）",
+  "num": 4,
+  "stem": "Which of the following could not directly contribute to quaternary structure which is defined several polypeptide subunits interacting through non-covalent bonds to form one functional protein complex?",
+  "options": [
+   "charge-charge interaction between positive and negative amino acids",
+   "disulfide bond",
+   "hydrogen bond between threonine hydroxyl group and imidazole ring of histidine",
+   "hydrophobic interaction between phenylalanine and tryptophan"
+  ],
+  "answer": 1,
+  "explain": "**雙硫鍵是共價鍵**，不符合題目給的定義。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "四級結構是好幾條胜肽用非共價力湊在一起。哪一個不能直接算在裡面？",
+  "ozh": [
+   "正負電胺基酸相吸",
+   "雙硫鍵",
+   "Thr 的 OH 和 His 的氫鍵",
+   "Phe 和 Trp 的疏水作用"
+  ],
+  "why": [
+   "是非共價力。",
+   "",
+   "是非共價力。",
+   "是非共價力。"
+  ]
+ },
+ {
+  "id": "o-u4-5",
+  "source": "歷屆考古（單元考古）",
+  "num": 5,
+  "stem": "Which of the following is considered a dead-end complex (due to misfolding and resulting in resistance to proteolytic cleavage in the protein folding pathway)?",
+  "options": [
+   "disordered aggregate",
+   "molten globule state",
+   "prefibrillar species",
+   "amyloid fibril"
+  ],
+  "answer": 3,
+  "explain": "**Amyloid** 是很多 β 摺板整齊疊成的纖維，蛋白酶切不動，會堆在組織裡，例如阿茲海默症。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "蛋白質摺錯後，哪一種是回不去、也切不掉的死路？",
+  "ozh": [
+   "沒有秩序的聚集",
+   "熔球態（molten globule）",
+   "前纖維",
+   "澱粉樣纖維（amyloid fibril）"
+  ],
+  "why": [
+   "有些還能回頭。",
+   "是正常摺疊的中途站。",
+   "還可能被清掉。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-7",
+  "source": "歷屆考古（單元考古）",
+  "num": 7,
+  "stem": "The peptide portion of any protein without its prosthetic group bound is called?",
+  "options": [
+   "apoprotein",
+   "holoprotein",
+   "glycoprotein",
+   "metalloprotein"
+  ],
+  "answer": 0,
+  "explain": "**Apo ＝ 少了輔基，holo ＝ 完整**。酵素也一樣：apoenzyme ＋ 輔因子 ＝ holoenzyme。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "蛋白質拿掉輔基後，剩下的胜肽部分叫什麼？",
+  "ozh": [
+   "Apoprotein",
+   "Holoprotein",
+   "Glycoprotein",
+   "Metalloprotein"
+  ],
+  "why": [
+   "",
+   "這是**有**輔基、完整的。",
+   "接醣的蛋白。",
+   "有金屬的蛋白。"
+  ]
+ },
+ {
+  "id": "o-u4-10",
+  "source": "歷屆考古（單元考古）",
+  "num": 10,
+  "stem": "What kinds of amino acids are the most in collagen?",
+  "options": [
+   "Gly and Cys",
+   "Gly and Pro",
+   "Cys and Ala",
+   "Lys and Pro respectively."
+  ],
+  "answer": 1,
+  "explain": "**Gly–X–Y** 一直重複，X 常是 Pro，Y 常是 hydroxyproline。Gly 最小，才擠得進三股的中間。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "膠原裡最多的是哪兩種胺基酸？",
+  "ozh": [
+   "Gly 和 Cys",
+   "Gly 和 Pro",
+   "Cys 和 Ala",
+   "Lys 和 Pro"
+  ],
+  "why": [
+   "Cys 多的是角蛋白。",
+   "",
+   "都不是。",
+   "Lys 不多，但交聯要靠它。"
+  ]
+ },
+ {
+  "id": "o-u4-11",
+  "source": "歷屆考古（單元考古）",
+  "num": 11,
+  "stem": "The Amino acid-x is one of the least abundant amino acids, yet it is highly frequently in α-keratin. The Amino acid-x is ?",
+  "options": [
+   "Cys",
+   "Gly",
+   "Ala",
+   "Pro"
+  ],
+  "answer": 0,
+  "explain": "**Cys** 做出很多雙硫鍵，頭髮和指甲才硬。燙髮就是先拆開它們，再在新的位置接回去。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪個胺基酸平常很少，在 α-角蛋白裡卻很多？",
+  "ozh": [
+   "Cys",
+   "Gly",
+   "Ala",
+   "Pro"
+  ],
+  "why": [
+   "",
+   "膠原裡很多。",
+   "絲蛋白裡很多。",
+   "膠原裡很多。"
+  ]
+ },
+ {
+  "id": "o-u4-12",
+  "source": "歷屆考古（單元考古）",
+  "num": 12,
+  "stem": "The three-dimensional structure is determined primarily by",
+  "options": [
+   "electrostatic guidance from nucleic acid structure.",
+   "how many amino acids are in the protein.",
+   "hydrophobic interaction with lipids that provide a folding framework.",
+   "the sequence of amino acid in the protein."
+  ],
+  "answer": 3,
+  "explain": "**順序決定形狀**，這是 Anfinsen 的實驗證明的。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "蛋白質的立體形狀主要由什麼決定？",
+  "ozh": [
+   "核酸的靜電引導",
+   "有幾個胺基酸",
+   "和脂質的疏水作用",
+   "胺基酸的順序"
+  ],
+  "why": [
+   "和核酸無關。",
+   "數目一樣，順序不同，形狀就不同。",
+   "不需要脂質。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-16",
+  "source": "歷屆考古（單元考古）",
+  "num": 16,
+  "stem": "Which of the following pairs of bonds within a peptide backbone show free rotation around both bonds?（注意：Cα 不是 C）",
+  "options": [
+   "Cα–C and N–Cα",
+   "C＝O and N–C",
+   "C＝O and N–Cα",
+   "N–C and Cα–C"
+  ],
+  "answer": 0,
+  "explain": "N–Cα 是 **φ**，Cα–C 是 **ψ**。只有這兩根能轉。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "why": [
+   "",
+   "兩根都不能轉。",
+   "C＝O 是雙鍵。",
+   "N–C 是胜肽鍵，不能轉。"
+  ]
+ },
+ {
+  "id": "o-u4-17",
+  "source": "歷屆考古（單元考古）",
+  "num": 17,
+  "stem": "In an α helix, the R groups on the amino acid residues:",
+  "options": [
+   "are found on the outside of the helix spiral",
+   "cause only left-handed helices to form",
+   "stack within the interior of the helix",
+   "generate the hydrogen bonds that form the helix"
+  ],
+  "answer": 0,
+  "explain": "側鏈像刷子的毛一樣**朝外**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "α 螺旋裡，胺基酸的側鏈在哪裡、做什麼？",
+  "ozh": [
+   "在螺旋的外側",
+   "讓螺旋只能是左手",
+   "疊在螺旋中間",
+   "形成螺旋的氫鍵"
+  ],
+  "why": [
+   "",
+   "天然的是右手。",
+   "中間塞滿主鏈，沒有空間。",
+   "氫鍵是**主鏈**做的。"
+  ]
+ },
+ {
+  "id": "o-u4-20",
+  "source": "歷屆考古（單元考古）",
+  "num": 20,
+  "stem": "Experiments on denaturation and renaturation after the reduction and reoxidation of the –S–S– bonds in the enzyme ribonuclease (RNase) have shown that:",
+  "options": [
+   "folding of denatured RNase into the native, active conformation, requires the input of energy in the form of heat.",
+   "native ribonuclease does not have a unique secondary and tertiary structure.",
+   "the completely unfolded enzyme, with all –S–S– bonds broken, is still enzymatically active.",
+   "the enzyme, dissolved in water, is thermodynamically stable relative to the mixture of amino acids whose residues are contained in RNase.",
+   "the primary sequence of RNase is sufficient to determine its specific secondary and tertiary structure."
+  ],
+  "answer": 4,
+  "explain": "Anfinsen 把它打散再放著，它**自己摺回原樣，活性也回來**。資訊都在順序裡。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "核糖核酸酶（RNase）變性再復原的實驗，說明了什麼？",
+  "ozh": [
+   "復原需要加熱給能量",
+   "它沒有固定的二級、三級結構",
+   "雙硫鍵全斷、完全打開還是有活性",
+   "它在水裡比一堆胺基酸穩定",
+   "一級結構就足以決定二級和三級結構"
+  ],
+  "why": [
+   "不用，拿掉尿素就自己摺回去。",
+   "有。",
+   "沒有活性。",
+   "這個實驗沒有比較這件事。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-21",
+  "source": "歷屆考古（單元考古）",
+  "num": 21,
+  "stem": "Which of the following statements concerning the process of spontaneous folding of proteins is false?",
+  "options": [
+   "It may be an essentially random process",
+   "It may be defective in some human diseases",
+   "It may involve a gradually decreasing range of conformational species",
+   "It may involve initial formation of a highly compact state"
+  ],
+  "answer": 0,
+  "explain": "如果每種形狀都隨機試一遍，試到宇宙結束也試不完（**Levinthal 悖論**）。所以它一定是**一步一步往穩定的方向走**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "關於蛋白質自己摺疊，哪個敘述錯誤？",
+  "ozh": [
+   "可能是完全隨機的過程",
+   "在某些疾病會出錯",
+   "可能的形狀會愈來愈少",
+   "一開始可能先縮成一團"
+  ],
+  "why": [
+   "",
+   "對，例如囊性纖維化。",
+   "對，像漏斗一樣往下收。",
+   "對，疏水的先躲進去。"
+  ]
+ },
+ {
+  "id": "o-u4-22",
+  "source": "歷屆考古（單元考古）",
+  "num": 22,
+  "stem": "Which of the following is not known to be involved in the process of assisted folding of proteins?",
+  "options": [
+   "Chaperonins",
+   "Disulfide interchange",
+   "Heat shock proteins",
+   "Peptide bond hydrolysis"
+  ],
+  "answer": 3,
+  "explain": "切斷胜肽鍵是**拆掉**蛋白質，不是幫忙摺。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個不是幫忙蛋白質摺疊的？",
+  "ozh": [
+   "Chaperonin",
+   "雙硫鍵交換",
+   "熱休克蛋白",
+   "胜肽鍵水解"
+  ],
+  "why": [
+   "是，像一個桶子讓它在裡面慢慢摺。",
+   "是，把接錯的換成對的。",
+   "是。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-23",
+  "source": "歷屆考古（單元考古）",
+  "num": 23,
+  "stem": "在 α-helix 構造之特性中，氫鍵是由第 n 個 amino acid 之 carbonyl oxygen 與哪一個 amino acid 之 α-amino nitrogen 形成？",
+  "options": [
+   "n＋1",
+   "n＋2",
+   "n＋3",
+   "n＋4"
+  ],
+  "answer": 3,
+  "explain": "一圈 3.6 個，往上一圈剛好碰到 **n＋4**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "why": [
+   "太近。",
+   "太近。",
+   "那是比較緊的 3₁₀ 螺旋。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-26",
+  "source": "歷屆考古（單元考古）",
+  "num": 26,
+  "stem": "利用 trypsin 可水解胜肽為 A–A–W–G–K 及 T–N–V–K，利用 chymotrypsin 可水解胜肽為 T–N–V–K–A–A–W 及 G–K，則此胜肽為？(T＝thr, W＝trp, K＝lys, G＝gly, A ＝ala)",
+  "options": [
+   "V–K–A–A–W–T–N–G–K",
+   "T–N–V–K–A–A–W–G–K",
+   "A–A–W–G–K–T–N–V–K",
+   "G–K–T–N–V–K–A–A–W"
+  ],
+  "answer": 1,
+  "explain": "**找重疊**：chymotrypsin 的 T-N-V-K-A-A-W 把 trypsin 的兩段接起來，後面再接 G-K。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "why": [
+   "和片段對不起來。",
+   "",
+   "chymotrypsin 就會切出 A-A-W。",
+   "trypsin 會切出 G-K。"
+  ]
+ },
+ {
+  "id": "o-u4-49",
+  "source": "歷屆考古（單元考古）",
+  "num": 49,
+  "stem": "Which of the following does not occur when hemoglobin switches from the T (deoxy) state to the R (oxy) state?",
+  "options": [
+   "the F8 (proximal) histidine rotates about 8° to better align with the ferrous ion",
+   "movement of the F8 histidine causes a shift in the F helix, thus weakening interactions with other subunits",
+   "the ferrous ion is pulled into the plane of the heme group",
+   "the heme group goes from a flat conformation to a dome shaped（圓頂凸）conformation"
+  ],
+  "answer": 3,
+  "explain": "方向反了：**T 是圓頂，R 是平的**。氧把鐵拉進平面，血基質就變平。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "血紅素由 T 變成 R 時，哪件事不會發生？",
+  "ozh": [
+   "F8（近端）His 轉動約 8 度，對準鐵",
+   "F 螺旋跟著移動，和其他次單元的連結變弱",
+   "鐵被拉進血基質的平面",
+   "血基質從平的變成圓頂的"
+  ],
+  "why": [
+   "會。",
+   "會。",
+   "會。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u4-51",
+  "source": "歷屆考古（單元考古）",
+  "num": 51,
+  "stem": "Which level of protein structure is not affected by denaturation?",
+  "options": [
+   "primary",
+   "secondary",
+   "quaternary",
+   "tertiary"
+  ],
+  "answer": 0,
+  "explain": "變性只打斷弱的力量，**胜肽鍵還在**，所以順序不變。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "變性不會影響哪一級結構？",
+  "ozh": [
+   "一級",
+   "二級",
+   "四級",
+   "三級"
+  ],
+  "why": [
+   "",
+   "會散。",
+   "會散。",
+   "會散。"
+  ]
+ },
+ {
+  "id": "o-u4-56",
+  "source": "歷屆考古（單元考古）",
+  "num": 56,
+  "stem": "The Ramachandran plot is not for",
+  "options": [
+   "by making a Ramachandran plot, protein structural scientists can determine which torsional angles-phi (φ)and psi (ψ) - are permitted and can obtain insight into the structure of peptides.",
+   "The torsional angles of each residue in a peptide define the site of disulfide bond.",
+   "The plot was developed by plotting the φ values on the x-axis and the ψ values on the y-axis.",
+   "the torsional angles-phi (φ)and psi (ψ) - determine the conformation of the residues and the peptide."
+  ],
+  "answer": 1,
+  "explain": "這張圖只講**主鏈轉的角度**會不會撞到，和雙硫鍵沒有關係。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "關於 Ramachandran 圖，哪個敘述不對？",
+  "ozh": [
+   "可以看出哪些 φ、ψ 角度是允許的",
+   "每個殘基的角度可以定出雙硫鍵的位置",
+   "x 軸是 φ、y 軸是 ψ",
+   "φ、ψ 決定主鏈的形狀"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-u5-1",
+  "source": "歷屆考古（單元考古）",
+  "num": 1,
+  "stem": "In sickle cell hemoglobin, a Glu is mutated to a __________. This causes the formation of ________ between hemoglobin molecules, ultimately forming large aggregates.",
+  "options": [
+   "Arg ; salt bridges",
+   "Cys ; disulfide bonds",
+   "Val ; hydrophobic interactions",
+   "Pro ; disrupted α–helix",
+   "Val ; salt bridges"
+  ],
+  "answer": 2,
+  "explain": "β 鏈第 6 個 **Glu → Val**，多了一塊**疏水**的表面，去氧時互相黏住。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "鐮刀型血紅素把 Glu 換成 ____，分子之間形成 ____，串成一大團。",
+  "ozh": [
+   "Arg；鹽橋",
+   "Cys；雙硫鍵",
+   "Val；疏水作用",
+   "Pro；打斷 α 螺旋",
+   "Val；鹽橋"
+  ],
+  "why": [
+   "不是 Arg。",
+   "不是 Cys。",
+   "",
+   "不是 Pro。",
+   "Val 不帶電，沒有鹽橋。"
+  ]
+ },
+ {
+  "id": "o-u5-6",
+  "source": "歷屆考古（單元考古）",
+  "num": 6,
+  "stem": "When oxygen binds to a heme–containing protein, the two open coordination bonds of Fe²⁺ are occupied by :",
+  "options": [
+   "one O₂ molecule and one amino acid",
+   "one O atom and one amino acid",
+   "two O atoms",
+   "two O₂ molecules"
+  ],
+  "answer": 0,
+  "explain": "鐵有六個位置：四個給血基質，第五個給**近端 His**，第六個給 **O₂**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "氧接上含血基質的蛋白質時，Fe²⁺ 剩下的兩個位置由誰占？",
+  "ozh": [
+   "一個 O₂ 和一個胺基酸",
+   "一個氧原子和一個胺基酸",
+   "兩個氧原子",
+   "兩個 O₂"
+  ],
+  "why": [
+   "",
+   "接的是整個 O₂ 分子。",
+   "不是。",
+   "只接一個。"
+  ]
+ },
+ {
+  "id": "o-u5-8",
+  "source": "歷屆考古（單元考古）",
+  "num": 8,
+  "stem": "An allosteric interaction between a ligand and a protein is one in which:",
+  "options": [
+   "binding of a molecule to a binding site affects binding of additional molecules to the same site",
+   "binding of a molecule to a binding site affects binding properties of another site on the protein",
+   "binding of the ligand to the protein is covalent",
+   "two different ligands can bind to the same binding site"
+  ],
+  "answer": 1,
+  "explain": "Allo- 是「別的」。例如 2,3-BPG 接在血紅素中間，影響的是遠處血基質抓氧的能力。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "什麼是異位（allosteric）作用？",
+  "ozh": [
+   "接在一個位置，影響同一個位置再接別的",
+   "接在一個位置，影響蛋白質另一個位置的性質",
+   "用共價鍵接上去",
+   "兩種東西可以接同一個位置"
+  ],
+  "why": [
+   "不是。",
+   "",
+   "不是，是弱作用力。",
+   "那是競爭。"
+  ]
+ },
+ {
+  "id": "o-u5-9",
+  "source": "歷屆考古（單元考古）",
+  "num": 9,
+  "stem": "Which of the following is not correct concerning 2,3–bisphosphoglycerate（BPG） ?",
+  "options": [
+   "It binds a distance from the heme groups of hemoglobin",
+   "It binds with lower affinity to fetal hemoglobin than to adult hemoglobin",
+   "It is normally found associated with the hemoglobin extracted from red blood cell",
+   "It increases the affinity of hemoglobin for oxygen"
+  ],
+  "answer": 3,
+  "explain": "BPG 讓血紅素停在 **T 態**，抓氧**變鬆**，組織才拿得到。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "關於 2,3-BPG，哪個錯誤？",
+  "ozh": [
+   "接的地方離血基質有一段距離",
+   "和胎兒血紅素的親和力比成人低",
+   "從紅血球拿出來的血紅素通常帶著它",
+   "它增加血紅素對氧的親和力"
+  ],
+  "why": [
+   "對，在中間的洞。",
+   "對，所以胎兒抓氧比較緊。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u5-14",
+  "source": "歷屆考古（單元考古）",
+  "num": 14,
+  "stem": "Which one is not bound to heme iron？",
+  "options": [
+   "the His F8 (the 8th residue in helix F)",
+   "carbon monoxide (CO)",
+   "the His E7 (the 7th residue in helix E)",
+   "oxygen (O₂)"
+  ],
+  "answer": 2,
+  "explain": "**His E7 是遠端 His**，它不碰鐵，只用氫鍵扶住氧。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個不會接在血基質的鐵上？",
+  "ozh": [
+   "His F8",
+   "一氧化碳",
+   "His E7",
+   "氧"
+  ],
+  "why": [
+   "會，近端 His 直接抓鐵。",
+   "會，占氧的位置。",
+   "",
+   "會。"
+  ]
+ },
+ {
+  "id": "o-u5-19",
+  "source": "歷屆考古（單元考古）",
+  "num": 19,
+  "stem": "Protein S will rapidly fold into its native conformation when protein Q is present in the solution. However, protein Q can fold into its native conformation without protein S. Protein Q, therefore, may function as a for protein S.",
+  "options": [
+   "ligand",
+   "molecular chaperone",
+   "protein precursor",
+   "structural motif",
+   "supersecondary structural unit"
+  ],
+  "answer": 1,
+  "explain": "幫別人摺好、自己不變的，就是 **chaperone**。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "有蛋白 Q 在，蛋白 S 才能很快摺好；Q 自己不需要 S 也能摺好。Q 可能是什麼？",
+  "ozh": [
+   "配體",
+   "分子伴護蛋白",
+   "蛋白前驅物",
+   "結構模體",
+   "超二級結構"
+  ],
+  "why": [
+   "配體是被抓住的東西。",
+   "",
+   "前驅物是還沒切好的蛋白。",
+   "是一小段常見的摺法。",
+   "同上。"
+  ]
+ },
+ {
+  "id": "o-u5-20",
+  "source": "歷屆考古（單元考古）",
+  "num": 20,
+  "stem": "Which is incorrect about T → R form transition in hemoglobin？",
+  "options": [
+   "The subunits can change their tertiary conformation one at a time in response to oxygen binding.",
+   "The entire hemoglobin tetramer exhibits in an equilibrium between T and R form.",
+   "The T form of hemoglobin has higher affinity for O₂.",
+   "In the T form, heme has a dome shape（圓拱型）"
+  ],
+  "answer": 2,
+  "explain": "**R 態抓得緊，T 態抓得鬆**。記法：T 是 tense（緊繃），不想抓；R 是 relaxed（放鬆），抓得好。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "關於血紅素 T → R 的轉換，哪個錯誤？",
+  "ozh": [
+   "次單元可以一個一個改變三級結構",
+   "整個四聚體在 T 和 R 之間平衡",
+   "T 態對氧的親和力比較高",
+   "T 態的血基質是圓頂形"
+  ],
+  "why": [
+   "對，這是 KNF 模型。",
+   "對，這是 MWC 模型。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "o-u5-26",
+  "source": "歷屆考古（單元考古）",
+  "num": 26,
+  "stem": "What is the 9＋2 array seen in the axoneme？",
+  "options": [
+   "2 central microtubules ringed by 9 microtubule doublets",
+   "2 central microtubule doublets ringed by 9 microtubules",
+   "9 central microtubules with 2 microtubules attached to each central microtubule",
+   "9 central microtubules with 2 microtubule doublets attached to each central microtubule",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "真核細胞的**纖毛和鞭毛**都是這樣排。**Dynein** 用 ATP 讓相鄰的雙聯互相滑動，就會彎。壞掉的人會反覆肺部感染，叫 Kartagener 症候群。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "軸絲（axoneme）的「9＋2」是什麼意思？",
+  "ozh": [
+   "中間 2 根微管，外圍 9 組雙聯微管",
+   "中間 2 組雙聯，外圍 9 根",
+   "中間 9 根，每根連 2 根",
+   "中間 9 根，每根連 2 組雙聯",
+   "以上皆非"
+  ],
+  "why": [
+   "",
+   "反了。",
+   "不是。",
+   "不是。",
+   "有對的。"
+  ]
+ },
+ {
+  "id": "o-u5-34",
+  "source": "歷屆考古（單元考古）",
+  "num": 34,
+  "stem": "Which of the following is the best description of how actin and myosin work in cooperation to allow muscle contraction？",
+  "options": [
+   "myosin head groups push against actin filaments to lengthen the sarcomere",
+   "myosin head groups walk along the actin filament to shorten the sarcomere",
+   "myosin head groups interact with actin only when the sarcomere is fully lengthened",
+   "all myosin head groups move along the actin filament simultaneously to shorten the sarcomer"
+  ],
+  "answer": 1,
+  "explain": "很多頭**輪流**抓、拉、放，像一群人拉繩子，總有人抓著。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪個最能描述 actin 和 myosin 怎麼讓肌肉收縮？",
+  "ozh": [
+   "頭推開 actin，讓肌節變長",
+   "頭沿著 actin 走，讓肌節變短",
+   "只有肌節最長時才碰 actin",
+   "所有的頭同時一起動"
+  ],
+  "why": [
+   "收縮是變短。",
+   "",
+   "最長時反而碰不到。",
+   "不是同時，輪流動才會順。"
+  ]
+ },
+ {
+  "id": "o-u5-38",
+  "source": "歷屆考古（單元考古）",
+  "num": 38,
+  "stem": "In relaxed muscle, the myosin-binding site on actin is blocked by _____.",
+  "options": [
+   "titin",
+   "troponin",
+   "myoglobin",
+   "tropomyosin"
+  ],
+  "answer": 3,
+  "explain": "**Tropomyosin 擋路，troponin 感應鈣**。鈣接上 troponin C，tropomyosin 就被拉開。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "肌肉放鬆時，actin 上給 myosin 接的位置被誰擋住？",
+  "ozh": [
+   "Titin",
+   "Troponin",
+   "Myoglobin",
+   "Tropomyosin"
+  ],
+  "why": [
+   "它是彈簧，連著粗絲和 Z 線。",
+   "它負責感應鈣，再把擋路的拉開。",
+   "存氧用的。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u5-40",
+  "source": "歷屆考古（單元考古）",
+  "num": 40,
+  "stem": "A prion is a type of protein that can trigger normal proteins in the brain to fold abnormally. The common form of prion disease does not include ___.",
+  "options": [
+   "Creutzfeldt-Jakob disease (CJD)",
+   "Thalassemia",
+   "mad cow disease",
+   "scrapie"
+  ],
+  "answer": 1,
+  "explain": "**Thalassemia** 是血紅素的 α 或 β 鏈做太少的遺傳病，和 prion 無關。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "哪一個不是普利昂疾病？",
+  "ozh": [
+   "庫賈氏病（CJD）",
+   "地中海貧血",
+   "狂牛症",
+   "羊搔症（scrapie）"
+  ],
+  "why": [
+   "是，人的。",
+   "",
+   "是，牛的。",
+   "是，羊的，PrPˢᶜ 的 Sc 就是它。"
+  ]
+ },
+ {
+  "id": "o-u5-43",
+  "source": "歷屆考古（單元考古）",
+  "num": 43,
+  "stem": "Which portion of the myosin protein found in muscle is responsible for both ATP and actin binding?",
+  "options": [
+   "Essential light chain",
+   "Heavy-chain stalk",
+   "heavy-chain coiled-coiled tails",
+   "Heavy-chain globular head"
+  ],
+  "answer": 3,
+  "explain": "**頭**又抓 actin、又切 ATP，是真正出力的地方。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "肌凝蛋白的哪一部分同時抓 ATP 和 actin？",
+  "ozh": [
+   "必需輕鏈",
+   "重鏈的柄",
+   "重鏈的捲曲螺旋尾巴",
+   "重鏈的球狀頭"
+  ],
+  "why": [
+   "幫頭部的脖子撐住。",
+   "連接用。",
+   "負責排成粗絲。",
+   ""
+  ]
  }
 ]

@@ -22,6 +22,22 @@
 
 【必懂】胰島素讓 ==GSK3 被磷酸化而停工==，所以 glycogen synthase 維持去磷酸化、活化。
 
+【必背】胰島素管的是 ==GLUT4==（肌肉、脂肪）；肝和胰臟 β 細胞是 ==GLUT2==。
+
+【必懂】血糖低時 glucokinase 被 GKRP 關在 ==細胞核==；==F6P== 讓它繼續關，==葡萄糖==讓它放出來。
+
+【必背】典型半乳糖血症缺 ==GALT（galactose-1-phosphate uridylyltransferase）==。
+
+【必懂】果糖比葡萄糖快，因為跳過 ==PFK-1==。
+
+【必懂】腎上腺素：==肝臟==的糖解變慢，==肌肉==的糖解變快。
+
+【必背】胰島素讓 FoxO1 ==接上磷酸==離開細胞核，關掉 ==G6Pase、PEPCK== 的基因。
+
+【必懂】PP1 拿掉磷酸：肝醣合成酶==活化==，glycogen phosphorylase ==停工==。
+
+【必背】活性中心搬磷酸：phosphoglucomutase 用 ==Ser==；phosphoglycerate mutase 用 ==His==。
+
 ## 開關一張表
 
 | 酵素 | 活化 | 抑制 |

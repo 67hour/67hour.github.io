@@ -36,6 +36,12 @@
 
 【必背】亞硝酸（nitrous acid）讓 cytosine ==去胺（deamination）==，變成 ==U==。
 
+【必背】細菌做真核蛋白常摺不好，聚成 ==包涵體（inclusion body）==；需要轉譯後修飾要用 ==哺乳類細胞==。
+
+【必懂】T7 系統：==IPTG== 打開 lac 啟動子 → 做 ==T7 RNA 聚合酶== → 才開目標基因，避免==滲漏表現==。
+
+【必背】轉形（transformation）：==CaCl₂== 蓋住負電，再 ==熱休克（heat shock）==。
+
 ## 定序比較
 
 | | Sanger | NGS | Nanopore |

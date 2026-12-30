@@ -495,5 +495,58 @@
    "",
    "一次只讀一小段，很準但很慢。"
   ]
+ },
+ {
+  "id": "o-7n-3",
+  "source": "歷屆考古（醫師一階 108-2）",
+  "num": 3,
+  "stem": "人類雙股 DNA 在中性 pH 水溶液中，溫度由 37℃加熱到 95℃時，下列敘述何者錯誤？",
+  "options": [
+   "UV 260 nm 的吸光度增加",
+   "N-醣苷共價鍵（N-glycosidic bond）發生斷裂現象",
+   "雙股螺旋結構解開（unwinds）",
+   "DNA 不會由水溶液中沉澱出來"
+  ],
+  "answer": 1,
+  "explain": "加熱只打斷**氫鍵和鹼基堆疊**這些弱的力量。N-糖苷鍵和磷酸雙酯鍵是共價鍵，不會斷。",
+  "tags": [
+   "核酸與分子生物技術"
+  ],
+  "why": [
+   "對，鹼基不再疊著，叫增色效應。",
+   "",
+   "對。",
+   "對，磷酸帶負電，還是溶在水裡。"
+  ]
+ },
+ {
+  "id": "o-u3-59",
+  "source": "歷屆考古（單元考古）",
+  "num": 59,
+  "stem": "Which is the character of gene expression found in prokaryotes, but not in eukaryotes?",
+  "options": [
+   "polycistronic message",
+   "alternative splicing",
+   "intron",
+   "mRNA with poly-A tail"
+  ],
+  "answer": 0,
+  "explain": "原核把同一條路需要的基因排在一起，抄成**一條 mRNA**，一次做好幾個蛋白質，例如乳糖操縱組。",
+  "tags": [
+   "核酸與分子生物技術"
+  ],
+  "zh": "哪個特徵原核有、真核沒有？",
+  "ozh": [
+   "一條 mRNA 做好幾種蛋白（polycistronic）",
+   "選擇性剪接",
+   "Intron",
+   "mRNA 有 poly-A 尾巴"
+  ],
+  "why": [
+   "",
+   "真核的特徵。",
+   "真核才常見。",
+   "真核的特徵。"
+  ]
  }
 ]

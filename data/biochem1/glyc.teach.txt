@@ -1,10 +1,22 @@
 > 葡萄糖進細胞後，第一件事是變成 **G6P**。G6P 站在十字路口：**燒掉、存起來、拿去做 NADPH、或放回血裡**。這章就是四條路，和誰在指揮交通。
 依據：今年生化（一）期末共筆 Ch14–15、114 期末考古。
+::order 1,2,3,9,4,5,6,7,8
 ## 1. 進門先上鎖
 加一個磷酸，葡萄糖就出不去，而且能階變高，比較容易反應。
 ::vs Hexokinase I–III：全身|Km 低，血糖低也抓得到;被 G6P 抑制 || Glucokinase（IV）：肝|Km 高，血糖高才認真;不怕 G6P;曲線是 S 形
 所以吃飽時肝才大量收糖，平常讓給別人。
 **FDG 為什麼會留在癌細胞裡？** FDG 是第 2 個碳換成 ¹⁸F 的葡萄糖。它照樣被 hexokinase 加上磷酸，變成 **FDG-6-phosphate**，出不去；可是第 2 個碳沒有 OH，下一步的異構酶做不下去。進得來、出不去、又燒不掉，就一直堆著發光。
+**葡萄糖從哪個門進來？**
+| 通道 | 在哪裡 | 特色 |
+|---|---|---|
+| GLUT1 | 紅血球、血腦障壁 | 一直開著 |
+| **GLUT2** | **肝、胰臟 β 細胞**、腎、小腸 | Km 高，血糖多少就進多少 |
+| GLUT3 | 神經細胞 | 抓得很緊，腦優先 |
+| **GLUT4** | **肌肉、脂肪** | 要**胰島素**叫它到膜上 |
+進來馬上變成 G6P，所以肌肉細胞裡的游離葡萄糖很少，外面的才會一直順著濃度進來。
+**肝臟怎麼把 glucokinase 藏起來？** 沒事時，調節蛋白 **GKRP** 把它關在**細胞核**。**F6P** 多，就繼續關著；**葡萄糖**多，就放出來到細胞質工作。
+腦平常幾乎只燒**葡萄糖**，餓很多天才改用一部分酮體。
+::q o-14a-2,o-14a-40,o-14a-47,o-14a-49,o-15a-1,o-15a-19,o-19a-3,o-19a-12
 ## 2. 糖解：先花 2，再賺 4
 ::flow 第 1 步|花 ATP（hexokinase） > 第 3 步|花 ATP（**PFK-1，總開關**） > 第 4 步|一個六碳切成兩個三碳 > 第 6 步|得 NADH > 第 7、10 步|各得 ATP
 ::img o2951|1097x1486|糖解前半：花 2 ATP|看右側的 ATP → ADP：第 1 步和第 3 步各花一個。第 4 步把六碳切成兩個三碳，第 5 步把 DHAP 變成 G3P。
@@ -28,8 +40,12 @@
 **算 NADH**：一個葡萄糖到 2 個 pyruvate，得 2 個；再經 PDC 變成 2 個 acetyl-CoA，又得 2 個。所以到 acetyl-CoA 為止共 **4 個**。
 真正管速度的是三個不可逆的：hexokinase、PFK-1、pyruvate kinase。**Enolase 是可逆的，不是控制點**。
 **兩個階段從哪裡切？** 第 1 到 5 步是準備期（preparatory phase），花 2 個 ATP。第 6 步起是回收期（payoff phase），**第一個受質是 GAP**（甘油醛-3-磷酸，也寫 G3P）。
+**算淨帳看從哪裡開始**：從葡萄糖開始淨得 2 ATP；從肝醣或 G6P 開始，省掉第 1 步，得 **3**；從 F1,6BP 開始，兩步都省，得 **4**。
+**醛糖和酮糖互換**的兩步（G6P ⇄ F6P、DHAP ⇄ G3P）都先變成**烯二醇（enediol）**中間物。
+**活性中心誰在動手？** 第 6 步的 G3P 去氫酶用 **Cys** 抓住醛基，所以會被 iodoacetate 永久關掉。第 8 步的 phosphoglycerate mutase 用 **His** 搬磷酸。
 ::q bn-15,bn-16,bn-17,n-bio-3
 ::q c3f-18
+::q o-14a-26,o-14a-36,o-14n-6,o-16a-9,o-19a-16
 ## 3. 沒有氧氣時：發酵是為了 NAD⁺
 第 6 步需要 NAD⁺。沒有氧氣，NADH 送不出去，NAD⁺ 用完糖解就停。把 pyruvate 變成乳酸，就能**換回 NAD⁺**，不是為了多賺 ATP。
 ::img b0752|1280x960@Texas A&M University 生物系|乳酸發酵|看中間的圈：糖解把 NAD⁺ 變成 NADH，做乳酸再把 NADH 變回 NAD⁺。多做的不是 ATP，是 NAD⁺。
@@ -37,6 +53,9 @@
 **Pyruvate kinase** 缺乏時，前面的 **2,3-BPG 堆積**，氧解離曲線右移，組織比較容易拿到氧，所以貧血的症狀比想像中輕。
 **紅血球裡的葡萄糖有三條路**：變成乳酸（拿 ATP）、走 PPP（拿 NADPH，讓 glutathione 保持還原）、繞一小圈做 2,3-BPG。它**沒有粒線體，pyruvate 不能變成 acetyl-CoA**。
 **Cori cycle**：肌肉和紅血球把葡萄糖做成乳酸，送到**肝臟做糖質新生**變回葡萄糖，再送出去。
+**乳酸去氫酶（LDH）**做的就是 pyruvate ⇄ 乳酸。它有五種，**LDH-1 在心肌和紅血球**，LDH-5 在肝和骨骼肌。細胞破了會流到血裡，以前拿來診斷心肌梗塞，現在改看 troponin。
+**甘油沒有氧時賺多少？** 先花 1 個 ATP 變成 glycerol-3-phosphate，再變 DHAP，後半賺 2 個，淨得 **1**。麥芽糖切成 2 個葡萄糖，淨得 **4**。
+::q o-13a-11,o-14a-20,o-14a-25,o-14a-27,o-14a-29,o-14a-43,o-14a-53,o-14n-3,o-14n-9,o-19b-31
 ## 4. 糖質新生：繞過三個單行道
 **用什麼做？** 三種原料：**乳酸**（紅血球和肌肉送來的）、**甘油**（脂肪拆下來的，從 DHAP 那裡進來）、**胺基酸**（主要是 alanine）。偶數碳的脂肪酸不行，因為它只會變成 acetyl-CoA，回不到 pyruvate。
 倒著走不行，因為 1、3、10 步是單行道，要繞路。老師說最有趣的是第一個：
@@ -46,7 +65,11 @@ OAA 出不了粒線體，要先變成 **malate** 搭車出去，順便把 NADH �
 ::img o2983|1004x1500|糖質新生前半|第 1 步加 CO₂（biotin、ATP），第 2 步用 GTP 做出 PEP，這兩步合起來繞過 pyruvate kinase。第 3 到 7 步就是糖解倒著走。
 ::img o2984|1039x1398|糖質新生後半|第 9 步和第 11 步都是加水、拿掉磷酸，不會做出 ATP。它們分別繞過 PFK-1 和 hexokinase。
 數高能分子：從 2 個 pyruvate 做 1 個葡萄糖要 **4 ATP、2 GTP、2 NADH**，三種都用到。糖質新生的專屬四個酵素：pyruvate carboxylase、PEPCK、FBPase-1、G6Pase，用來繞過糖解的三個單行道；題目問哪一步不可逆，選 **pyruvate → OAA**。
+**同樣要用 biotin 的都是「加 CO₂」的羧化酶**：pyruvate carboxylase、acetyl-CoA carboxylase、propionyl-CoA carboxylase。生蛋白裡的 **avidin** 會把 biotin 抓走。
+**OAA 怎麼離開粒線體，看細胞質缺不缺 NADH**：原料是 pyruvate 時缺，就變成 malate 把 NADH 一起帶出去；原料是乳酸時不缺，直接在粒線體做成 PEP 送出去。
+**乙醇不能變成葡萄糖**，它只會變成 acetyl-CoA；而且產生很多 NADH，把 pyruvate 推成乳酸，空腹喝酒反而會**低血糖**。
 ::q bn-20,bn-29,bn-18
+::q o-14a-9,o-14a-14,o-14a-15,o-14a-46,o-14a-50,o-14a-65,o-14n-1,o-15n-1,o-19b-20
 ## 5. 誰在指揮：F2,6BP
 糖解和糖質新生不能同時開，不然白白燒掉 ATP。
 ::vs 胰島素：吃飽|F2,6BP 上升;打開 PFK-1、關掉 FBPase-1;燒 || 升糖素：餓|F2,6BP 下降;反過來;做糖
@@ -56,7 +79,13 @@ PFK-1 的開關：**F2,6BP（最強）、AMP** 打開；**ATP、citrate** 關掉
 - **F1,6BP 往前叫醒 pyruvate kinase**（前饋）：前面已經開工，後面要準備好。說它抑制是錯的。
 - **Acetyl-CoA 很多**：關掉 pyruvate kinase，打開 pyruvate carboxylase，於是停止燒、改做糖。
 - F2,6BP 打開 PFK-1。
+**胰島素也從基因下手**：Akt 替轉錄因子 **FoxO1 接上磷酸**，它就離開細胞核，**G6Pase 和 PEPCK** 的基因關掉。同時多做 glucokinase、PFK-1、pyruvate kinase 和脂肪酸合成酶。
+**肝臟的 pyruvate kinase** 被 PKA 接上磷酸就停；ATP、acetyl-CoA、alanine 也會關掉它。
+**同一個腎上腺素，肝和肌肉反應相反**：
+::vs 肝臟：把糖送出去|糖解**變慢**;糖質新生、肝醣分解變快 || 肌肉：自己要用|糖解、肝醣分解都**變快**
+沒有胰島素時，脂肪大量拆開，肝臟燒不完就做成**酮體**。
 ::q n-bio-13
+::q o-14a-4,o-14a-28,o-14a-34,o-14a-44,o-14a-48,o-14a-56,o-14a-66,o-14a-68,o-14n-5,o-14n-8,o-19a-8
 ## 6. 肝醣：分支多，才拆得快
 ::flow 拆|glycogen phosphorylase 從**非還原端**拆，得 **G1P** > 碰到分支|debranching enzyme 移走，最後一顆放出游離葡萄糖 > G1P → G6P > 肝：變葡萄糖送血液；肌肉：自己燒
 Phosphorylase 用的是 Pi 不是水，所以拆下來就帶著磷酸，**省一個 ATP**。
@@ -75,15 +104,36 @@ Glycogen synthase 不會從零開始，最前面那一小段由 **glycogenin** �
 **胰島素怎麼打開肝醣合成酶（GS）？** 用「關掉關它的人」：
 ::flow 胰島素 > PI3K → PKB（Akt） > **把 GSK3 磷酸化**|GSK3 就停工 > 沒人再磷酸化 GS|**GS 活化**，開始存肝醣
 GSK3 要動 GS 之前，還得先由 **casein kinase II** 加上第一個磷酸當把手，這叫**引導磷酸化（priming）**。
+**一條線走完**：升糖素（肝）或腎上腺素 → G 蛋白（Gs）→ adenylyl cyclase → **cAMP** → **PKA** → phosphorylase kinase → **glycogen phosphorylase**。這條路不經過 Ras，Ras 是生長因子用的。
+**PP1（phosphoprotein phosphatase 1）專門拿掉磷酸**，它是「開始存」的總指揮：
+::vs 沒有磷酸才工作|**肝醣合成酶**（a 型） || 有磷酸才工作|phosphorylase kinase;**glycogen phosphorylase**（a 型）
+記法：**合成酶怕磷酸，分解酶要磷酸**。所以 PP1 一來，合成打開、分解關掉。
+肝臟的 phosphorylase a 還是**血糖感應器**：葡萄糖接上去，磷酸就露出來讓 PP1 拿掉，分解就停。
+G1P ⇄ G6P 靠 **phosphoglucomutase**，活性中心用 **Ser** 搬磷酸。別和糖解的 phospho**glycerate** mutase（用 His）搞混。
+做分支的 **branching enzyme** 全名是 amylo-(1,4→1,6)-transglycosylase。
 ::q bn-24,bn-25,bn-26
+::q o-14a-62,o-14a-63,o-15a-4,o-15a-11,o-15a-13,o-15a-18,o-15a-20,o-15n-2,o-15n-4,o-19a-5,o-19a-11,o-19b-12,o-19b-13,o-19b-23
 ## 7. 五碳糖路徑：不做 ATP
 ::vs 氧化期|G6PD 是總開關;得 **2 NADPH**、CO₂、五碳糖;不可逆 || 非氧化期|老師說像洗牌;transketolase（B1）搬 2 個碳、transaldolase 搬 3 個;缺什麼做什麼
 NADPH 用來做脂肪，也用來把 glutathione 還原，保護紅血球。**G6PD 缺乏**的人平常沒事，吃蠶豆、磺胺類或 primaquine 時氧化壓力太大，就溶血。
 **PPP 在細胞質**，不在粒線體。粒線體裡做的是 PDC、TCA、β 氧化、氧化磷酸化。
 如果細胞只想要 NADPH、不要五碳糖，就用 **transketolase 和 transaldolase** 把 ribulose-5-phosphate 重新拼回 F6P，再變成 **G6P**，重跑一次。
+**六碳全部變成 CO₂ 要跑六次**，每次 2 個 NADPH，最多 **12 個**。
+**NADPH 太多會回頭擋住 G6PD**。Glutathione 的接力：H₂O₂ 被 GSH 清掉 → GSH 變成 GSSG → **NADPH** 把它變回 GSH。
+**氧化脫羧**是一邊丟 CO₂、一邊把電子交出去：6-phosphogluconate DH、isocitrate DH、α-KGDH、PDC。酵母菌做酒的 pyruvate **decarboxylase** 只丟 CO₂，不算。
 ::q bn-21,bn-23,n-bio-14
 ::ask 肌肉有很多肝醣，為什麼不能救低血糖？ || 沒有 G6Pase，G6P 出不了細胞，只能自己燒成乳酸或 CO₂。
+::q o-14a-8,o-14a-10,o-14a-30,o-14a-51,o-14n-2,o-16a-19
 ## 8. 想深一層
 ::ask 癌細胞有氧氣還是拚命做乳酸，圖什麼？ || 快速分裂要的不只 ATP，更要**材料**：糖解中間物可以拿去做核苷酸、脂肪、胺基酸。PET 用 FDG 找腫瘤，就是利用它搶葡萄糖。
 用這幾題確認你真的懂：
 ::q d-bio-glyc-1,d-bio-glyc-2
+
+## 9. 果糖和半乳糖怎麼插隊進來
+**果糖**在肝臟由 fructokinase 變成 F1P，再被 **aldolase B** 切成 DHAP 和甘油醛。它**跳過 PFK-1 這個總開關**，所以走得快，吃太多容易變成脂肪。
+::vs 缺 fructokinase|尿裡有果糖，**沒事** || 缺 aldolase B|F1P 塞住、磷酸被卡光;吃水果就低血糖、嘔吐、肝壞
+**半乳糖**先變成 galactose-1-phosphate，再靠 **GALT（uridylyltransferase）**和 UDP-glucose 交換，最後變成 G1P。
+**半乳糖血症（galactosemia）**：
+::vs 缺 galactokinase|只塞在半乳糖;主要是**白內障** || 缺 **GALT**|塞在 galactose-1-phosphate;嘔吐、黃疸、肝壞、智能受損;**立刻停母乳和一般奶粉**
+怎麼和乳糖不耐分開？**乳糖不耐**是乳糖切不開，留在腸子，血裡不會有半乳糖；**半乳糖血症**是切開了也吸收了，但用不掉，所以血和尿都有半乳糖。
+::q o-14a-7,o-19a-4,o-19a-13

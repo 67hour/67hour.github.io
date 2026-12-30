@@ -536,5 +536,531 @@
    "Km 不變、Vmax 變小，交在 x 軸。",
    "Vmax 一定變小。"
   ]
+ },
+ {
+  "id": "o-19a-1",
+  "source": "歷屆考古（百十四整理）",
+  "num": 1,
+  "stem": "Which one of the following types of mechanisms is not known to play a role in the reversible alteration of enzyme activity?",
+  "options": [
+   "Activation by cleavage of an inactive zymogen.",
+   "Allosteric response to a regulatory molecule.",
+   "Alteration of the synthesis or degradation rate of an enzyme.",
+   "Covalent modification of the enzyme"
+  ],
+  "answer": 0,
+  "explain": "**Zymogen 切了就接不回去**，例如 trypsinogen → trypsin、凝血因子。所以要另外準備抑制劑才停得下來。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪一個不是可逆的酵素調控？",
+  "ozh": [
+   "切開沒有活性的酶原（zymogen）",
+   "異位調控",
+   "改變酵素的製造或分解速度",
+   "共價修飾"
+  ],
+  "why": [
+   "",
+   "可逆，分子離開就變回來。",
+   "可以再調回來。",
+   "例如磷酸化，可以加也可以拿掉。"
+  ]
+ },
+ {
+  "id": "o-19a-20",
+  "source": "歷屆考古（百十四整理）",
+  "num": 20,
+  "stem": "All are coenzymes have an adenine nucleotide portion except:",
+  "options": [
+   "FADH₂",
+   "NADH",
+   "ATP",
+   "FMNH₂"
+  ],
+  "answer": 3,
+  "explain": "**FMN 只有 flavin ＋ 一個磷酸**。再接上 AMP 才變成 FAD。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪個輔酶裡面沒有腺嘌呤核苷酸？",
+  "ozh": [
+   "FADH₂",
+   "NADH",
+   "ATP",
+   "FMNH₂"
+  ],
+  "why": [
+   "F**A**D 的 A 就是 adenine。",
+   "N**A**D 的 A 就是 adenine。",
+   "本身就是。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u6-4",
+  "source": "歷屆考古（單元考古）",
+  "num": 4,
+  "stem": "An enzyme (EC 5.2.11.1) that catalyzes the intramolecular movement of a functional group from one carbon atom to another would be called a(n)?",
+  "options": [
+   "Isomerase",
+   "Transferase",
+   "Oxidoreductase",
+   "Kinase"
+  ],
+  "answer": 0,
+  "explain": "第一個數字 **5 就是異構酶**。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "一個酵素（EC 5.2.11.1）把官能基在同一個分子裡換位置，叫什麼？",
+  "ozh": [
+   "異構酶",
+   "轉移酶",
+   "氧化還原酶",
+   "Kinase"
+  ],
+  "why": [
+   "",
+   "是從一個分子搬到**另一個**。",
+   "搬電子。",
+   "搬 ATP 的磷酸。"
+  ]
+ },
+ {
+  "id": "o-u6-5",
+  "source": "歷屆考古（單元考古）",
+  "num": 5,
+  "stem": "The pyruvate carboxylase (EC 6.4.1.1) catalyzes pyruvate and carbon dioxide to form oxaloacetate. What type of this enzyme is classified?",
+  "options": [
+   "Oxidoreductases",
+   "Transferases",
+   "Hydrolases",
+   "Ligase"
+  ],
+  "answer": 3,
+  "explain": "第 6 類 **ligase**：花 ATP 把兩個東西接起來。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "Pyruvate carboxylase（EC 6.4.1.1）把 pyruvate 和 CO₂ 做成 OAA，屬於哪一類？",
+  "ozh": [
+   "氧化還原酶",
+   "轉移酶",
+   "水解酶",
+   "連接酶"
+  ],
+  "why": [
+   "第 1 類。",
+   "第 2 類。",
+   "第 3 類。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u6-7",
+  "source": "歷屆考古（單元考古）",
+  "num": 7,
+  "stem": "If the velocity of an enzyme is 9 mM/min, what is the VMAX if the substrate is present at 1/2 of the KM?",
+  "options": [
+   "3mM/min",
+   "4.5mM/min",
+   "18mM/min",
+   "27mM/min"
+  ],
+  "answer": 3,
+  "explain": "V ＝ Vmax × 0.5 ÷（1 ＋ 0.5）＝ Vmax ÷ 3。所以 Vmax ＝ 9 × 3 ＝ **27**。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "受質濃度是 Km 的一半時，速度是 9 mM/min。Vmax 是多少？",
+  "ozh": [
+   "3",
+   "4.5",
+   "18",
+   "27"
+  ],
+  "why": [
+   "算反了。",
+   "那是 9 的一半。",
+   "那是 [S] ＝ Km 的算法。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u6-8",
+  "source": "歷屆考古（單元考古）",
+  "num": 8,
+  "stem": "A plot of 1/V vs 1/[S] for an enzyme catalyzed reaction gave a line with an equation of y = 2x + 1. The same enzyme with an inhibitor present gave a line with an equation of y = 2x + 5. Which of the following statement is true?",
+  "options": [
+   "The type of inhibition is uncompetitive.",
+   "The type of inhibition is noncompetitive.",
+   "The VMAX with the inhibitor present is not changed.",
+   "The KM with the inhibitor present has increased."
+  ],
+  "answer": 0,
+  "explain": "**斜率一樣就是平行線**，平行線就是反競爭型：Vmax 和 Km 一起變小。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "雙倒數圖原本是 y＝2x＋1，加抑制劑後變成 y＝2x＋5。哪個正確？",
+  "ozh": [
+   "是反競爭型抑制",
+   "是非競爭型抑制",
+   "Vmax 沒有變",
+   "Km 變大"
+  ],
+  "why": [
+   "",
+   "那樣斜率會變。",
+   "y 截距由 1 變 5，Vmax 變小了。",
+   "Km ＝ 斜率 ÷ y 截距，由 2 變成 0.4，是變小。"
+  ]
+ },
+ {
+  "id": "o-u6-10",
+  "source": "歷屆考古（單元考古）",
+  "num": 10,
+  "stem": "The following are the KM / Kcat (M·s) value from different substrate catalyzed by enzyme A. Which substrate has the highest enzyme efficiency?",
+  "options": [
+   "Substrate A: 1.5 × 10⁻³",
+   "Substrate B: 1.0",
+   "Substrate C: 5 × 10⁵",
+   "Substrate D: 3 × 10³"
+  ],
+  "answer": 0,
+  "explain": "注意題目給的是**倒過來**的 Km/kcat。效率是 kcat/Km，所以這個數字**愈小愈好**。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "同一個酵素對不同受質的 Km/kcat 如下，哪個效率最高？",
+  "ozh": [
+   "A：1.5 × 10⁻³",
+   "B：1.0",
+   "C：5 × 10⁵",
+   "D：3 × 10³"
+  ],
+  "why": [
+   "",
+   "比較大。",
+   "最大，效率最差。",
+   "很大。"
+  ]
+ },
+ {
+  "id": "o-u6-13",
+  "source": "歷屆考古（單元考古）",
+  "num": 13,
+  "stem": "Both ATP and CTP are allosteric regulators of the enzyme aspartate transcarbamoylase. Which of the following correctly identifies the activities of these two regulators?",
+  "options": [
+   "ATP:activator;CTP:inhibitor",
+   "ATP:inhibitor;CTP:inhibitor",
+   "ATP:inhibitor;CTP:activator",
+   "ATP:activator;CTP:activator"
+  ],
+  "answer": 0,
+  "explain": "ATCase 是做嘧啶的第一步。**CTP 是最後的產物，太多就回饋抑制**。ATP 是嘌呤，太多表示嘧啶要趕上，就活化。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "ATP 和 CTP 都會調節 aspartate transcarbamoylase（ATCase）。各是什麼作用？",
+  "ozh": [
+   "ATP 活化；CTP 抑制",
+   "兩個都抑制",
+   "ATP 抑制；CTP 活化",
+   "兩個都活化"
+  ],
+  "why": [
+   "",
+   "ATP 是活化。",
+   "反了。",
+   "CTP 是抑制。"
+  ]
+ },
+ {
+  "id": "o-u6-14",
+  "source": "歷屆考古（單元考古）",
+  "num": 14,
+  "stem": "Which of the following description was NOT correct about zymogen?",
+  "options": [
+   "They are irreversible activation.",
+   "Proteolytic cleavage was needed to activate enzyme activity.",
+   "Tyrosinogen was a zymogen.",
+   "The structure of cleaved zymogen was hold by disulfide bonds."
+  ],
+  "answer": 2,
+  "explain": "沒有 tyrosinogen 這個酶原，正確的是 **trypsinogen**、chymotrypsinogen、pepsinogen。名字很像，故意騙人。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "關於酶原（zymogen），哪個錯誤？",
+  "ozh": [
+   "活化後不可逆",
+   "要切一段才會有活性",
+   "Tyrosinogen 是一種酶原",
+   "切開的部分由雙硫鍵拉住"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對，例如 chymotrypsin。"
+  ]
+ },
+ {
+  "id": "o-u6-19",
+  "source": "歷屆考古（單元考古）",
+  "num": 19,
+  "stem": "Which of the following model is not used to described the interaction of enzyme and substrate?",
+  "options": [
+   "Lock and key model",
+   "Induced fit model",
+   "Substrate binding model",
+   "Conformational selection model"
+  ],
+  "answer": 2,
+  "explain": "三個都是解釋「怎麼合得起來」。「受質結合」只是描述一件事，不是模型。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪一個不是描述酵素和受質結合的模型？",
+  "ozh": [
+   "鎖和鑰匙",
+   "誘導契合",
+   "受質結合模型",
+   "構形選擇"
+  ],
+  "why": [
+   "是，形狀本來就剛好。",
+   "是，抓住後再調整形狀。",
+   "",
+   "是，酵素本來就在很多形狀間變，受質挑對的那個。"
+  ]
+ },
+ {
+  "id": "o-u6-22",
+  "source": "歷屆考古（單元考古）",
+  "num": 22,
+  "stem": "Which of the following reaction is irreversible?",
+  "options": [
+   "Phosphorylation by Protein kinase",
+   "Trysin digestion",
+   "Competitive inhibitor",
+   "Allosteric regulation"
+  ],
+  "answer": 1,
+  "explain": "**胜肽鍵切斷**，細胞不會再接回去。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪個反應不可逆？",
+  "ozh": [
+   "Protein kinase 的磷酸化",
+   "Trypsin 切開蛋白質",
+   "競爭型抑制劑",
+   "異位調控"
+  ],
+  "why": [
+   "phosphatase 可以拿掉。",
+   "",
+   "離開就恢復。",
+   "離開就恢復。"
+  ]
+ },
+ {
+  "id": "o-u6-23",
+  "source": "歷屆考古（單元考古）",
+  "num": 23,
+  "stem": "An enzymatic reaction has a Vmax of 100 μM/min. At a substrate concentration of 5 μM, the velocity is 25 μM/min. Which KM is for the reaction?",
+  "options": [
+   "5 μM",
+   "10 μM",
+   "15 μM",
+   "20 μM"
+  ],
+  "answer": 2,
+  "explain": "25 ＝ 100 × 5 ÷（Km ＋ 5）→ Km ＋ 5 ＝ 20 → Km ＝ **15 μM**。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "Vmax 是 100 μM/min，受質 5 μM 時速度是 25 μM/min。Km 是多少？",
+  "ozh": [
+   "5",
+   "10",
+   "15",
+   "20"
+  ],
+  "why": [
+   "那樣速度會是 50。",
+   "那樣速度會是 33。",
+   "",
+   "那樣速度會是 20。"
+  ]
+ },
+ {
+  "id": "o-u6-26",
+  "source": "歷屆考古（單元考古）",
+  "num": 26,
+  "stem": "Which of the following enzyme is not regulated by protein kinase and phosphatase?",
+  "options": [
+   "Glycogen synthase",
+   "HMG CoA reductase",
+   "Phosphorylase b kinase",
+   "Chymotrypsin"
+  ],
+  "answer": 3,
+  "explain": "**Chymotrypsin** 是由 chymotrypsinogen **切開**來活化，不靠磷酸。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "哪個酵素不是由 kinase 和 phosphatase 調控？",
+  "ozh": [
+   "肝醣合成酶",
+   "HMG-CoA reductase",
+   "Phosphorylase b kinase",
+   "Chymotrypsin"
+  ],
+  "why": [
+   "是，接上磷酸就停。",
+   "是，AMPK 接上磷酸就停。",
+   "是，接上磷酸就開。",
+   ""
+  ]
+ },
+ {
+  "id": "o-u6-29",
+  "source": "歷屆考古（單元考古）",
+  "num": 29,
+  "stem": "On a Lineweaver-Burk plot, which of the following statement is true?",
+  "options": [
+   "The value of the X - intercept is equal to -1 / Km",
+   "The slop is equal to Vmax / Km",
+   "The value of the X - intercept is equal to Vmax",
+   "All of the above are true"
+  ],
+  "answer": 0,
+  "explain": "**y 截距 1/Vmax、x 截距 −1/Km、斜率 Km/Vmax**。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "關於 Lineweaver–Burk 圖，哪個正確？",
+  "ozh": [
+   "x 截距是 −1/Km",
+   "斜率是 Vmax/Km",
+   "x 截距是 Vmax",
+   "以上皆是"
+  ],
+  "why": [
+   "",
+   "反了，是 Km/Vmax。",
+   "不是。",
+   "只有一個對。"
+  ]
+ },
+ {
+  "id": "o-u6-40",
+  "source": "歷屆考古（單元考古）",
+  "num": 40,
+  "stem": "How is trypsinogen converted to trypsin?",
+  "options": [
+   "Two inactive trypsinogen dimers pair to form an active trypsin tetramer.",
+   "A protein kinase - catalyzed phosphorylation converts trypsinogen to trypsin.",
+   "Proteolysis of trypsinogen forms trypsin.",
+   "Trypsinogen dimers bind an allosteric modulator, cAMP, causing dissociation into active trypsin monomers."
+  ],
+  "answer": 2,
+  "explain": "小腸的 **enteropeptidase** 先切開它，trypsin 再去切開其他胰臟酶原，一個接一個。在胰臟裡提早切開，就是急性胰臟炎。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "Trypsinogen 怎麼變成 trypsin？",
+  "ozh": [
+   "兩個二聚體合成四聚體",
+   "由 protein kinase 加磷酸",
+   "切掉一小段",
+   "接上 cAMP 後拆成單體"
+  ],
+  "why": [
+   "不是。",
+   "不是。",
+   "",
+   "那是 PKA 的做法。"
+  ]
+ },
+ {
+  "id": "o-u6-41",
+  "source": "歷屆考古（單元考古）",
+  "num": 41,
+  "stem": "Non-competitive inhibition 時,下列哪一敘述是正確?",
+  "options": [
+   "Vm 增加,Km 增加",
+   "Vm 增加,Km 減少",
+   "Vm 減少,Km 不變",
+   "Vm 不變,Km 增加"
+  ],
+  "answer": 2,
+  "explain": "等於**少了幾個能用的酵素**：最高速度下降，剩下的酵素抓受質一樣緊。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "why": [
+   "抑制劑不會讓 Vmax 增加。",
+   "同上。",
+   "",
+   "那是競爭型。"
+  ]
+ },
+ {
+  "id": "o-u6-43",
+  "source": "歷屆考古（單元考古）",
+  "num": 43,
+  "stem": "只有在 substrate bind to enzyme 下,才會使 inhibitor 結合之抑制作用為: (註 C = competitive, N = non, U = un, I = inhibition)",
+  "options": [
+   "CI",
+   "NCI",
+   "UCI",
+   "沒有 inhibition"
+  ],
+  "answer": 2,
+  "explain": "**反競爭型（uncompetitive）只抓 ES**。所以受質愈多，它抑制得愈厲害。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "why": [
+   "它搶的是空的活性中心。",
+   "有沒有受質都能接。",
+   "",
+   "不對。"
+  ]
+ },
+ {
+  "id": "o-u6-52",
+  "source": "歷屆考古（單元考古）",
+  "num": 52,
+  "stem": "A monoclonal antibody with catalytic activity is called",
+  "options": [
+   "Cazyme",
+   "Ribozyme",
+   "Grazyme",
+   "Abzyme"
+  ],
+  "answer": 3,
+  "explain": "**Ab（抗體）＋ enzyme ＝ abzyme**。用過渡態的樣子當抗原，做出來的抗體就會穩住過渡態。",
+  "tags": [
+   "酵素與輔酶"
+  ],
+  "zh": "有催化活性的單株抗體叫什麼？",
+  "ozh": [
+   "Cazyme",
+   "Ribozyme",
+   "Grazyme",
+   "Abzyme"
+  ],
+  "why": [
+   "處理醣類的酵素。",
+   "會催化的 RNA。",
+   "不是這個意思；granzyme 是殺手 T 細胞的酵素。",
+   ""
+  ]
  }
 ]

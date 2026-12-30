@@ -80,13 +80,18 @@
   "q": "circulatory aldosterone 加速的是 ENaC 還是 Na⁺/H⁺ 交換？兩個都有的話怎麼選？"
  },
  {
-  "k": "biochem1/prot/c3m-12",
-  "w": "考古解答是 A（胞吐）。但囊泡要靠微管搬運才到得了細胞膜，而肌肉收縮靠 actin 和 myosin，和微管沒有直接關係，C 比較符合課本。",
-  "q": "「哪一個和微管無關」的答案是不是 C（肌肉收縮）？選 A 的理由是什麼？"
- },
- {
   "k": "biochem1/memb/c3m-44",
   "w": "同一份檔案裡，答案表寫 A，詳解寫 B。Caveolin 讓膜往內凹，所以 B 是錯誤敘述，本站用 B。",
   "q": "113 期中第 44 題的正式答案是不是 B？"
+ },
+ {
+  "k": "biochem1/glyc/o-16a-9",
+  "w": "考古答案是 B（iodoacetate）。但 citrate dehydratase 就是 aconitase 的別名，compound 1080 做成 fluorocitrate 後正好擋它，C 也說得通。",
+  "q": "C 錯在哪裡？是因為 compound 1080 本身不直接作用嗎？"
+ },
+ {
+  "k": "biochem1/tcac/o-13a-17",
+  "w": "考古算 C（Q cycle 的一條路）是錯的。課本多半說 QH₂ 的第一個電子就是先交給 Rieske 鐵硫中心，再到 cytochrome c1。",
+  "q": "Rieske 中心算不算 Q cycle 的一部分？"
  }
 ]

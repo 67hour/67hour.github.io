@@ -2134,3 +2134,8 @@ A 型肝炎|hepatitis A
 會陰深隙|deep perineal pouch
 淨過濾壓|net filtration pressure
 前脈絡叢動脈|anterior choroidal artery
+鞘磷脂|sphingomyelin
+甘油磷脂|glycerophospholipid
+鞘脂|sphingolipid
+磷脂酶|phospholipase
+醣鞘脂|glycosphingolipid
