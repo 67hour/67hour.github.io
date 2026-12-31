@@ -1,0 +1,49 @@
+> 三個傳話員：**serotonin、norepinephrine、dopamine**。憂鬱的藥讓前兩個留久一點；思覺失調的藥擋 dopamine；成癮的藥多半是「用溫和的代替兇的」。
+::story 精神疾病的樣子[[psych/path]]。||抗憂鬱藥當天就讓 serotonin 變多，為什麼要等好幾週才開心？||鴉片類止痛[[anes]]。
+::because 回收被擋住，突觸的 serotonin 馬上變多 > 但前面的自動煞車受體也被踩下，一開始反而放得少 > 過幾週，煞車受體變鈍，才真正變多 > 所以前兩週只有副作用，要先跟病人說
+依據：普心課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 抗憂鬱
+| 類 | 藥 | 做什麼 | 副作用 |
+|---|---|---|---|
+| **SSRI** | **fluoxetine、paroxetine、sertraline、citalopram** | 只擋 **serotonin 回收** | 性功能差、噁心、睡不好 |
+| **SNRI** | **venlafaxine、duloxetine** | serotonin＋NE | 血壓高；也治神經痛 |
+| **TCA** | **amitriptyline、imipramine** | 同上，但亂碰很多受體 | **口乾、便秘**、站起來暈、**心律不整**；老人不適合；過量給**碳酸氫鈉** |
+| **bupropion** | 單環 | 擋 **NE、dopamine** 回收 | **戒菸**；不影響性功能；**會降低抽搐門檻** |
+| **mirtazapine** | | **擋**突觸前 **α₂**，放更多 | 想睡、變胖 |
+| **trazodone** | | **擋 5-HT₂** | **很想睡**，拿來助眠；陰莖一直硬 |
+| **MAO 抑制劑** | phenelzine | 不讓它拆 | **起司 → 高血壓** |
+**serotonin 症候群**：SSRI ＋ MAO 抑制劑、tramadol、triptan、linezolid。發燒、抖、反射太強、肌肉一直抽。用 **cyproheptadine**。
+::q px-psyc-1,px-psyc-2
+## 2. 抗精神病藥
+::vs 第一代：**haloperidol**、chlorpromazine、fluphenazine|緊緊擋住 **D₂**;對幻覺有效;**錐體外症候群最明顯** || 第二代：**clozapine**、risperidone、olanzapine、quetiapine|擋 **5-HT₂A**，D₂ **擋得鬆**;**變胖、血糖高**
+**clozapine** 錐體外症狀最少，因為 **D₂ 擋得少**；對難治的有效，但會**白血球沒掉（顆粒球缺乏）**，要定期驗血。
+| 副作用 | 多久 | 怎麼辦 |
+|---|---|---|
+| 急性肌張力不全（脖子歪、眼睛往上吊） | 幾小時～幾天 | **benztropine、diphenhydramine** |
+| 坐不住 | 幾天～幾週 | propranolol |
+| 像帕金森 | 幾週～幾月 | benztropine |
+| **遲發性運動不能**（嘴巴一直動） | 幾年 | 停藥、valbenazine；**benztropine 會更糟** |
+| **惡性症候群 NMS** | 隨時 | 發燒、**像鉛管一樣硬**、CK 高；停藥、dantrolene |
+D₂ 被擋，**泌乳素也會升高**（乳汁、沒月經）。**止吐藥 metoclopramide 也擋 D₂**，一樣會錐體外症狀。
+::q px-psyc-3,px-psyc-4
+## 3. 躁鬱
+**lithium、valproate、carbamazepine**、第二代抗精神病藥。**躁期不要單獨給抗憂鬱藥（fluoxetine）**，會更躁。
+**lithium**：很窄；手抖、**腎因性尿崩**、甲狀腺低下、心臟畸形。**thiazide、NSAID、ACE 抑制劑**會讓它堆積。中毒用**洗腎**。
+## 4. 成癮和戒斷
+| 對象 | 藥 | 怎麼做 |
+|---|---|---|
+| **鴉片** | **methadone** | 長效 μ **致效**，**口服**；自己也會成癮、會戒斷 |
+| | buprenorphine | 部分致效 |
+| | **naltrexone** | 長效拮抗 |
+| | **naloxone** | **過量急救**；純拮抗，**不成癮** |
+| **酒** | **disulfiram** | 擋 **aldehyde dehydrogenase**，喝酒就臉紅、吐、頭痛 |
+| | acamprosate、naltrexone | 減少想喝 |
+| **菸** | **varenicline** | **菸鹼**受體部分致效（α₄β₂）；效果比 bupropion 好 |
+| | bupropion、貼片 | |
+容易成癮：鴉片、cocaine、尼古丁、安非他命。**迷幻藥和 ketamine 相對比較低**，但不是沒有。
+（metronidazole、某些頭孢菌素配酒也會像 disulfiram。）
+::q px-psyc-5,px-psyc-6
+## 5. 國考還會問
+排順序：SSRI → SNRI → TCA → 單環：**citalopram、duloxetine、imipramine、bupropion**。
+## 6. 臨床：打了一針，脖子歪掉
+::case 20 歲男性第一次發作幻聽，急診打 haloperidol。四小時後脖子歪向一邊、眼睛往上吊、講話卡住，但意識清楚。 || 該給什麼？以後怎麼換？ || haloperidol 緊緊擋住基底核的 D₂ > dopamine 一沒作用，那裡的 ACh 就變得太強 > 肌肉一直收縮，扭在那裡 > 給抗膽鹼藥把 ACh 壓下去，平衡就回來 || 打 benztropine 或 diphenhydramine，十幾分鐘就會好。年輕男性第一次用強效藥最容易發生，之後可以換第二代。 || 來源|

@@ -1,0 +1,102 @@
+basi/px-basi-1	A new antihypertensive is given to 100 patients to compare three doses for efficacy. Which phase is this?	Phase 2	Phase 1	Phase 3	Phase 4
+basi/px-basi-2	Aspirin is a weak acid (pKa about 3.5). Why alkalinize the urine in overdose?	It becomes uncharged and is excreted	It speeds hepatic metabolism	It binds albumin	It becomes charged and is not reabsorbed
+basi/px-basi-3	Nitroglycerin is given sublingually mainly to avoid	albumin binding	first-pass metabolism	renal excretion	the blood-brain barrier
+basi/px-basi-4	A woman on oral contraceptives starts rifampin and becomes pregnant 2 months later. Why?	Rifampin inhibits CYP	The contraceptive inhibits rifampin	Rifampin induces CYP and speeds contraceptive metabolism	They compete for albumin
+basi/px-basi-5	Before starting allopurinol in a Han Chinese patient, which test helps avoid severe skin reactions?	HLA-B*5801	HLA-B*5701	HLA-B27	CYP2C9
+basi/px-basi-6	Which drug acts most slowly because it must change gene transcription?	Epinephrine	Succinylcholine	Insulin	Prednisolone
+basi/px-basi-7	Drug A lowers BP by 20 at 1 mg, drug B needs 10 mg; the maximum is 25 for A and 40 for B. Which is true?	A has higher efficacy	A is more potent, B has higher efficacy	B is more potent	They are equal
+basi/px-basi-8	With an antagonist present, no amount of agonist restores the original maximum. The antagonist is	competitive	a partial agonist	noncompetitive	chemical
+symp/px-symp-1	Which is NOT a result of increased intracellular cAMP?	Detrusor contraction	Bronchial relaxation	Uterine relaxation	Reduced platelet aggregation
+symp/px-symp-2	After a bee sting, a patient has wheeze, hives and BP 70/40. Which drug first?	Diphenhydramine	Norepinephrine	Albuterol	Epinephrine
+symp/px-symp-3	A patient with Parkinson disease has orthostatic dizziness and needs an oral α1-agonist prodrug. Which one?	Clonidine	Midodrine	Dobutamine	Doxazosin
+symp/px-symp-4	Why not start with propranolol alone before pheochromocytoma surgery?	It causes hypoglycemia	It makes the tumor grow	Blocking β2 leaves α1 unopposed, so BP surges	It causes tachycardia
+symp/px-symp-5	Who should least receive propranolol?	A patient with asthma	A migraine sufferer	A patient with hyperthyroid palpitations	A person with stage tremor
+symp/px-symp-6	After a metoprolol overdose (HR 35, BP 70) unresponsive to atropine, why does glucagon work?	It displaces the drug	It lowers glucose	It speeds renal excretion	It raises cAMP through its own receptor
+symp/px-symp-7	After 6 months of eye drops for glaucoma, the iris darkens and lashes lengthen. Which drug?	Timolol	Latanoprost	Pilocarpine	Acetazolamide
+para/px-para-1	Which prevents release of ACh from the nerve terminal?	Hemicholinium	Vesamicol	Botulinum toxin	Neostigmine
+para/px-para-2	A child ate jimsonweed: fever, flushing, dry skin, delirium, dilated pupils. Which drug enters the brain and reverses this?	Physostigmine	Neostigmine	Atropine	Pralidoxime
+para/px-para-3	An organophosphate patient has dry lungs after atropine but remains weak and apneic. Why?	Atropine allergy	The atropine dose is too low	Atropine cannot enter the brain	Atropine does not act on nicotinic receptors
+para/px-para-4	A 70-year-old man with BPH uses a scopolamine patch for motion sickness. What is most likely next day?	Diarrhea	Urinary retention	Drooling	Pinpoint pupils
+para/px-para-5	Which drug is inhaled once daily for long-term COPD control?	Ipratropium	Pilocarpine	Tiotropium	Albuterol
+para/px-para-6	After succinylcholine and a volatile anesthetic, temperature rises to 40°C with rigidity. The key drug is	dantrolene	neostigmine	aspirin	baclofen
+para/px-para-7	Why avoid succinylcholine for intubation in a patient paralyzed for 6 months?	Mydriasis	Hypoglycemia	Too short a duration	Hyperkalemic cardiac arrest
+diur/px-diur-1	A diuretic causes hypercalcemia, hyperuricemia and hypokalemia. Where does it act?	Carbonic anhydrase in the proximal tubule	Na+/Cl- in the distal tubule	Na+/K+/2Cl- in the ascending limb	ENaC in the collecting duct
+diur/px-diur-2	Acute pulmonary edema needs diuresis within 20 minutes. Which drug?	Hydrochlorothiazide	Spironolactone	IV furosemide	Acetazolamide
+diur/px-diur-3	A patient with recurrent calcium stones has hypercalciuria. Which diuretic lowers urinary calcium?	A thiazide	Furosemide	Mannitol	Acetazolamide
+diur/px-diur-4	Why must sacubitril not be combined with enalapril?	Both cause hypokalemia	They cause bradycardia	They cancel each other	Both raise bradykinin, causing angioedema
+diur/px-diur-5	In which situation are ACE inhibitors most contraindicated?	Diabetic nephropathy	Pregnancy	Chronic heart failure	After myocardial infarction
+card/px-card-1	After 3 days of nitroprusside, a patient has altered consciousness and high lactate. This is most likely	hyperkalemia	drug-induced lupus	cyanide toxicity	reflex bradycardia
+card/px-card-2	Before giving nitroglycerin, which must be asked?	Did you take sildenafil yesterday?	Did you drink coffee?	Did you eat breakfast?	Are you allergic to iodine?
+card/px-card-3	Which drug does NOT prolong survival in chronic heart failure?	Carvedilol	Spironolactone	Sacubitril-valsartan	Digoxin
+card/px-card-4	The first step by which digoxin strengthens contraction is	activation of β1 receptors	inhibition of the Na+/K+ pump	inhibition of PDE3	opening of calcium channels
+card/px-card-5	A 24-year-old has a regular narrow-complex tachycardia at 190 unresponsive to carotid massage. Which IV drug?	Lidocaine	Nifedipine	Adenosine	Amiodarone
+card/px-card-6	A patient on a long-term antiarrhythmic has dry cough, thyroid dysfunction and blue-gray skin. Which drug?	Amiodarone	Sotalol	Verapamil	Lidocaine
+bloo/px-bloo-1	A patient stopped aspirin 1 day before a tooth extraction but still bleeds easily. Why?	Aspirin has a one-week half-life	Aspirin lowers the platelet count	Aspirin blocks vitamin K	Platelet COX is irreversibly inhibited until new platelets form
+bloo/px-bloo-2	A patient on dabigatran has an intracranial hemorrhage. The most specific antidote is	vitamin K	idarucizumab	protamine	andexanet alfa
+bloo/px-bloo-3	On day 3 of warfarin, a patient develops purple skin necrosis. Which protein fell first?	Factor II	Factor X	Protein C	Antithrombin
+bloo/px-bloo-4	In a dialysis patient given erythropoietin, what must be monitored most?	Blood pressure	Blood glucose	Leukocytosis	Bone loss
+bloo/px-bloo-5	Triglycerides are 1,200 after an episode of abdominal pain. Which class is best first?	Statin	Ezetimibe	Cholestyramine	Fibrate
+bloo/px-bloo-6	After 2 months of atorvastatin, a patient has thigh pain and tea-colored urine. What should be checked at once?	Glucose	Creatine kinase	Uric acid	INR
+cnsd/px-cnsd-1	Why is benzodiazepine overdose alone less likely to stop breathing than barbiturate overdose?	It cannot enter the brain	It blocks sodium channels	It needs GABA to open the channel	It has a shorter half-life
+cnsd/px-cnsd-2	A driver with chronic anxiety wants no sedation or dependence and can wait for the effect. Best choice?	Buspirone	Diazepam	Zolpidem	Phenobarbital
+cnsd/px-cnsd-3	A 7-year-old has brief staring spells with 3-Hz spike-and-wave EEG. First choice?	Phenytoin	Gabapentin	Carbamazepine	Ethosuximide
+cnsd/px-cnsd-4	Which should be avoided most in a woman with epilepsy planning pregnancy?	Lamotrigine	Valproate	Levetiracetam	Folic acid
+cnsd/px-cnsd-5	Why add carbidopa to levodopa?	It is converted to dopamine	It blocks brain MAO-B	It blocks peripheral conversion so more levodopa enters the brain	It activates D2 receptors
+cnsd/px-cnsd-6	Which Alzheimer drug has a different mechanism from the others?	Memantine	Rivastigmine	Galantamine	Donepezil
+psyc/px-psyc-1	A depressed patient worries about sexual side effects and wants to quit smoking; no seizures. Best choice?	Paroxetine	Venlafaxine	Amitriptyline	Bupropion
+psyc/px-psyc-2	A patient on phenelzine eats aged cheese and red wine, then has severe headache and BP 220/120. Why?	Alcohol blocks serotonin reuptake	Undegraded tyramine releases norepinephrine	Cheese contains serotonin	Milk allergy
+psyc/px-psyc-3	Two weeks after starting haloperidol: fever 40°C, lead-pipe rigidity, confusion, high CK. First step?	Increase haloperidol	Only give antibiotics	Stop haloperidol at once	Give fluoxetine
+psyc/px-psyc-4	Which must be monitored regularly in a patient on clozapine?	Neutrophils	Platelets	Potassium	Thyroid function
+psyc/px-psyc-5	A heroin overdose patient wakes after naloxone but is unconscious again in an hour. Why?	Naloxone did not enter the brain	Naloxone allergy	Naloxone is a partial agonist	Naloxone lasts shorter than the opioid
+psyc/px-psyc-6	How does varenicline help smoking cessation?	Blocks dopamine reuptake	Partially activates nicotinic receptors while blocking nicotine	Makes smoke smell bad	Blocks muscarinic receptors
+anes/px-anes-1	Lidocaine works poorly at an infected tooth mainly because	pus consumes the drug	bacteria degrade it	acidic tissue keeps it charged so it cannot enter the nerve	the patient is tolerant
+anes/px-anes-2	Which inhaled agent induces fastest? (blood/gas coefficient)	D: 0.42	B: 1.4	C: 0.65	A: 2.4
+anes/px-anes-3	A trauma patient with BP 75/40 and asthma needs intubation. Which induction drug suits best?	Propofol	Thiopental	High-dose midazolam	Ketamine
+anes/px-anes-4	In a cancer patient on long-term morphine, which effect persists?	Sleepiness	Constipation	Nausea	Euphoria
+anes/px-anes-5	A person gets no analgesia from codeine. Which enzyme is likely deficient?	MAO-B	CYP3A4	CYP2D6	Cholinesterase
+resp/px-resp-1	Which use is most dangerous in asthma?	Salmeterol daily without a corticosteroid	Albuterol for attacks	Budesonide daily	Albuterol before exercise
+resp/px-resp-2	A patient stable on theophylline starts ciprofloxacin and develops tremor, palpitations and vomiting. Why?	A direct effect of ciprofloxacin	Both block β2 receptors	Theophylline lost its effect	CYP1A2 inhibition raises theophylline levels
+resp/px-resp-3	Severe asthma with high eosinophils persists despite maximal inhalers. Which antibody is most direct?	Omalizumab	Mepolizumab	Infliximab	Rituximab
+resp/px-resp-4	A patient with nasal polyps wheezes 30 minutes after aspirin. The best mechanism is	IgE against aspirin	Aspirin activates M3	COX blockade shunts arachidonate to leukotrienes	Aspirin blocks β2
+resp/px-resp-5	A bus driver has allergic rhinitis and needs a non-sedating drug. Which one?	Fexofenadine	Diphenhydramine	Famotidine	Doxylamine
+gast/px-gast-1	Why take a PPI 30 minutes before breakfast?	Food makes it toxic	It avoids nausea	It dissolves only with food	It binds only active proton pumps
+gast/px-gast-2	A woman trying to conceive needs long-term NSAIDs and has an ulcer history. Which gastroprotective drug is contraindicated?	Omeprazole	Misoprostol	Famotidine	Sucralfate
+gast/px-gast-3	Nausea persists on days 2-5 after chemotherapy. Which drug best targets this?	Scopolamine	Diphenhydramine	Aprepitant	Loperamide
+gast/px-gast-4	Why avoid loperamide in a patient with fever and bloody diarrhea after raw chicken?	It retains toxins and bacteria in the bowel	It is addictive	It raises blood pressure	It binds antibiotics
+gast/px-gast-5	A cirrhotic patient has confusion, asterixis and high ammonia. Lactulose works by	repairing the liver	raising glucose	stopping diarrhea	acidifying the colon to trap ammonia as ammonium
+horm/px-horm-1	A patient with type 2 diabetes, heart failure and proteinuria benefits most from adding	pioglitazone	empagliflozin	glipizide	acarbose
+horm/px-horm-2	How do sulfonylureas release insulin from β-cells?	Open potassium channels	Activate GLP-1 receptors	Close potassium channels, depolarizing the cell so calcium enters	Block SGLT2
+horm/px-horm-3	After 1 month on methimazole, a patient has fever and severe sore throat. First step?	Stop the drug and check a white cell count	Treat as a cold	Double the dose	Switch to levothyroxine
+horm/px-horm-4	Which is NOT a result of long-term glucocorticoid use?	Osteoporosis	Cataract	Poor wound healing	Hypoglycemia
+horm/px-horm-5	A postmenopausal woman on tamoxifen for 4 years has vaginal bleeding. What is the main concern?	Cervix	Endometrium	Ovary	Bladder
+horm/px-horm-6	Why stay upright for 30 minutes after alendronate?	To avoid dizziness	To slow the effect	To prevent esophageal ulceration	Because gastric acid is low
+pain/px-pain-1	An 80-year-old on enalapril and furosemide takes ibuprofen for a week and creatinine doubles. What does the NSAID do?	Prevents afferent arteriole dilation	Prevents efferent constriction	Blocks tubules directly	Crystallizes uric acid
+pain/px-pain-2	Why does celecoxib increase thrombosis?	It raises platelet count	It blocks COX-1	It activates clotting factors	It blocks endothelial PGI2 but spares platelet TXA2
+pain/px-pain-3	A newborn with a duct-dependent heart defect needs the ductus kept open. Use	indomethacin	alprostadil (PGE1)	latanoprost	aspirin
+pain/px-pain-4	A kidney transplant patient on azathioprine is given allopurinol; 2 weeks later WBC is 800. Why?	Allopurinol kills marrow directly	Azathioprine is broken down faster	Xanthine oxidase is blocked so 6-MP accumulates	Uric acid is too low
+pain/px-pain-5	How does colchicine relieve gout pain?	Blocks microtubules so neutrophils cannot migrate	Lowers serum urate	Blocks COX-2	Converts urate to allantoin
+pain/px-pain-6	A 52-year-old man with a coronary stent has a migraine. Which is contraindicated?	Acetaminophen	Metoclopramide	Lasmiditan	Sumatriptan
+anti/px-anti-1	A skin abscess grows β-lactamase-producing, oxacillin-sensitive S. aureus. Best choice?	Penicillin G	Dicloxacillin	Ceftazidime	Vancomycin
+anti/px-anti-2	Why is VRE resistant to vancomycin?	It cleaves vancomycin	It has no cell wall	D-Ala-D-Ala is changed to D-Ala-D-Lac	It pumps out vancomycin
+anti/px-anti-3	Why is once-daily gentamicin effective and less nephrotoxic?	Concentration-dependent killing, post-antibiotic effect and a drug-free interval	Its half-life is 24 h	It is not renally excreted	It works only in the morning
+anti/px-anti-4	Two months into tuberculosis therapy, a patient cannot tell red from green. Which drug?	Isoniazid	Rifampin	Pyrazinamide	Ethambutol
+anti/px-anti-5	Acyclovir-resistant HSV most commonly lacks	reverse transcriptase	viral thymidine kinase	neuraminidase	human CYP450
+anti/px-anti-6	Which antiviral does NOT require phosphorylation?	Acyclovir	Ganciclovir	Foscarnet	Zidovudine
+canc/px-canc-1	Which drug arrests cells in M phase because microtubules cannot depolymerize?	Paclitaxel	Vincristine	Etoposide	Methotrexate
+canc/px-canc-2	Leucovorin given 24 h after high-dose methotrexate serves to	speed drug entry into cancer cells	prevent vomiting	help renal excretion	supply reduced folate that bypasses DHFR in normal cells
+canc/px-canc-3	A testicular cancer patient on BEP develops dyspnea and bibasilar reticular shadows. Which drug?	Etoposide	Bleomycin	Cisplatin	Ondansetron
+canc/px-canc-4	Which drug-toxicity-prevention set is correct?	Cyclophosphamide-heart-dexrazoxane	Cisplatin-lung-mesna	Doxorubicin-heart-dexrazoxane	Vincristine-bladder-leucovorin
+canc/px-canc-5	A 65-year-old postmenopausal woman with ER-positive breast cancer has had a DVT. Which hormonal drug suits best?	Anastrozole	Tamoxifen	Estrogen	Trastuzumab
+canc/px-canc-6	Before cetuximab for colorectal cancer, which gene must be confirmed wild-type?	BRCA1	HER2	BCR-ABL	KRAS
+canc/px-canc-7	Three months after nivolumab, a patient has 10 stools daily and lymphocytic colitis. First step?	Loperamide only	Stop the drug and give corticosteroids	Double the dose	Switch to pembrolizumab
+immu/px-immu-1	A kidney transplant patient has declining function without rejection. Which drug is the likely cause?	Sirolimus	Mycophenolate	Tacrolimus	Basiliximab
+immu/px-immu-2	Sirolimus and tacrolimus both bind FKBP-12. How do their final targets differ?	Sirolimus blocks mTOR, tacrolimus blocks calcineurin	Both block calcineurin	Sirolimus blocks the IL-2 receptor	Both block mTOR
+immu/px-immu-3	Why does mycophenolate preferentially affect lymphocytes?	Only lymphocytes have DNA	It binds CD3	It stays in lymph nodes	Lymphocytes depend on de novo purine synthesis, while other cells can salvage
+immu/px-immu-4	Which does NOT treat rheumatoid arthritis by blocking TNF?	Infliximab	Tocilizumab	Etanercept	Adalimumab
+immu/px-immu-5	A child develops fever, rash and joint pain with cold exposure due to an NLRP3 mutation. Which class fits best?	Anti-IL-5	Anti-CD20	IL-1 blockade (e.g., rilonacept)	Anti-IgE
+toxi/px-toxi-1	A young person arrives after a party: fever, HR 150, dilated pupils, drenched in sweat. Which toxidrome?	Sympathomimetic	Anticholinergic	Opioid	Cholinergic
+toxi/px-toxi-2	After 30 acetaminophen tablets, a patient is well at 6 hours. Is N-acetylcysteine needed?	No, no symptoms means no harm	Give fomepizole instead	Wait for jaundice	Yes, based on the level, and as early as possible
+toxi/px-toxi-3	A fire victim is comatose with very high lactate despite pure oxygen. Besides CO, consider	lead	cyanide	methanol	organophosphates
+toxi/px-toxi-4	A 3-year-old swallowed iron tablets, vomited blood, then looks better. What next?	Send home	Give activated charcoal	Admit; give deferoxamine if severe	Give vitamin C
+toxi/px-toxi-5	A child in an old house has abdominal pain, irritability, anemia and basophilic stippling. Which oral drug?	Succimer	Deferoxamine	Prussian blue	Penicillamine
+toxi/px-toxi-6	In which poisoning is hemodialysis most useful?	Digoxin	Tricyclic antidepressants	Iron	Lithium

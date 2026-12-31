@@ -1,0 +1,140 @@
+[
+ {
+  "id": "px-card-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "血壓緊急狀況用 nitroprusside 滴了三天，病人意識變差、乳酸升高。最可能是？",
+  "options": [
+   "高血鉀",
+   "類狼瘡",
+   "氰化物中毒",
+   "反射性心搏過慢"
+  ],
+  "answer": 2,
+  "explain": "nitroprusside 會放出**氰化物**，用太久或腎肝不好會堆積。",
+  "tags": [
+   "高血壓、心絞痛、心衰竭、心律不整的藥"
+  ],
+  "why": [
+   "不是它的問題。",
+   "hydralazine 才會。",
+   "",
+   "會是過快。"
+  ]
+ },
+ {
+  "id": "px-card-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "病人胸痛要含 nitroglycerin。哪一句話一定要先問？",
+  "options": [
+   "昨天有沒有吃 sildenafil",
+   "有沒有喝咖啡",
+   "有沒有吃早餐",
+   "有沒有對碘過敏"
+  ],
+  "answer": 0,
+  "explain": "兩個都讓 **cGMP** 變多，血壓會掉到危險。",
+  "tags": [
+   "高血壓、心絞痛、心衰竭、心律不整的藥"
+  ],
+  "why": [
+   "",
+   "影響小。",
+   "無關。",
+   "無關。"
+  ]
+ },
+ {
+  "id": "px-card-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "下列哪一種藥「不會」延長慢性心衰竭病人的壽命？",
+  "options": [
+   "carvedilol",
+   "spironolactone",
+   "sacubitril-valsartan",
+   "digoxin"
+  ],
+  "answer": 3,
+  "explain": "**digoxin** 讓症狀少一點、少住院，但壽命沒有變長。",
+  "tags": [
+   "高血壓、心絞痛、心衰竭、心律不整的藥"
+  ],
+  "why": [
+   "會。",
+   "會。",
+   "會。",
+   ""
+  ]
+ },
+ {
+  "id": "px-card-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "digoxin 讓心肌收縮變強，第一步是？",
+  "options": [
+   "打開 β₁ 受體",
+   "擋住 Na⁺/K⁺ 幫浦",
+   "擋住 PDE3",
+   "打開鈣通道"
+  ],
+  "answer": 1,
+  "explain": "鈉堆在裡面 → 鈣排不出去 → 收縮變強。",
+  "tags": [
+   "高血壓、心絞痛、心衰竭、心律不整的藥"
+  ],
+  "why": [
+   "那是 dobutamine。",
+   "",
+   "那是 milrinone。",
+   "是間接的結果。"
+  ]
+ },
+ {
+  "id": "px-card-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "24 歲女性突然心跳 190，心電圖是窄的 QRS、很規則。按摩頸動脈沒用。靜脈推哪個藥？",
+  "options": [
+   "lidocaine",
+   "nifedipine",
+   "adenosine",
+   "amiodarone"
+  ],
+  "answer": 2,
+  "explain": "**PSVT** 走房室結繞圈，**adenosine** 讓它停一下就斷了。病人會有幾秒「快死掉」的感覺，要先說。",
+  "tags": [
+   "高血壓、心絞痛、心衰竭、心律不整的藥"
+  ],
+  "why": [
+   "治心室的。",
+   "反而會讓心跳更快。",
+   "",
+   "不是第一選擇。"
+  ]
+ },
+ {
+  "id": "px-card-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "長期吃某種抗心律不整藥的人，乾咳、喘，甲狀腺也不正常，皮膚曬後變藍灰。是哪一個？",
+  "options": [
+   "amiodarone",
+   "sotalol",
+   "verapamil",
+   "lidocaine"
+  ],
+  "answer": 0,
+  "explain": "**amiodarone**：肺、肝、甲狀腺都要定期查。",
+  "tags": [
+   "高血壓、心絞痛、心衰竭、心律不整的藥"
+  ],
+  "why": [
+   "",
+   "主要是 QT 變長。",
+   "便秘、心跳慢。",
+   "中毒是神經症狀。"
+  ]
+ }
+]

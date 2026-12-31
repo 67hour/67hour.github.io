@@ -1,0 +1,25 @@
+> **依據：** 大二下心臟課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】最容易反射性心跳快：==nifedipine==。
+
+【必背】靜脈、最短效的鈣阻斷劑：==clevidipine==。
+
+【必背】會讓胰島素放不出來的降壓藥：==diazoxide==。
+
+【必背】nitroglycerin 主要開==靜脈==，降==前負荷==。
+
+【必背】milrinone 擋==PDE3==；tadalafil 擋==PDE5==；bosentan 擋==endothelin== 受體。
+
+【必背】sotalol 主要擋==鉀==通道；adenosine 不擋==鈉==通道。
+
+【必背】amiodarone 擋 ==T₄ 變 T₃==，也讓 ==warfarin== 變多。
+
+【必背】慢性心衰竭減慢心室擴大：==ACE 抑制劑==。
+
+【必懂】digoxin 遇到==低血鉀==更容易中毒；是==延遲==後去極化。
+
+【易錯陷阱】ranolazine 擋==晚期鈉電流==，不是鈣通道。
+
+【易錯陷阱】nicorandil 開的是==鉀==通道。

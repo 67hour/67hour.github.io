@@ -1,0 +1,75 @@
+> 殺微生物的訣竅是找**它有、我沒有**的東西：細胞壁、70S 核糖體、自己做葉酸、麥角固醇、病毒的酵素。記藥就照這五個目標排。
+::story 細菌的構造[[micro-immuno/bact]]，黴菌[[micro-immuno/fung]]。||為什麼同一種藥，換一隻菌就沒用？||抗癌藥也用同樣的想法[[canc]]。
+::because 菌一直分裂，總有幾隻突變 > 藥把其他的殺掉，剩下抗藥的長滿 > 它們會拆藥、改目標、把藥踢出去、不讓藥進來 > 所以結核和愛滋要好幾種藥一起，讓它來不及全部突變
+依據：微免課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 細胞壁
+| 類 | 藥 | 對誰 | 記住 |
+|---|---|---|---|
+| penicillin | G、V | 鏈球菌、梅毒 | 過敏 |
+| 耐酶的 | **dicloxacillin、nafcillin** | **會做 β-lactamase 的金黃色葡萄球菌**（MSSA） | nafcillin 走**膽**，不走腎 |
+| 廣效 | **ampicillin、amoxicillin** | 加上一些陰性菌 | 會被 **β-lactamase** 拆，加 clavulanate；**amoxicillin 不受食物影響，ampicillin 會** |
+| 綠膿 | piperacillin | | |
+| **頭孢 1 代** | cefazolin、cephalexin | 陽性菌 | |
+| **2 代** | **cefuroxime** | 加流感桿菌 | 不太進腦 |
+| **3 代** | **ceftriaxone、cefotaxime**；**ceftazidime、cefoperazone** | 陰性菌、**腦膜炎**；後兩個**有綠膿** | Enterobacter 會誘導出酵素，避免用 |
+| **4 代** | cefepime | 綠膿＋抗藥鏈球菌 | |
+| 5 代 | ceftaroline | **MRSA** | |
+| carbapenem | meropenem | 幾乎都有 | 被 **carbapenemase** 拆；要用 ceftazidime-**avibactam** |
+| **vancomycin** | | **MRSA**、腸球菌 | 紅人、腎；**VRE** 是 D-Ala-D-Ala 變 D-Ala-**D-Lac**，黏不上 |
+**telavancin** 可用在對 vancomycin 不太敏感的陽性菌；**dalbavancin 對 VRE（VanA）沒用**。
+**肺炎鏈球菌腦膜炎**：ceftriaxone ＋ vancomycin。
+::q px-anti-1,px-anti-2
+## 2. 蛋白質：70S
+| 擋 | 藥 | 記住 |
+|---|---|---|
+| **30S** | **aminoglycoside**（gentamicin） | **看濃度殺**、**殺完還有後效應**，所以**一天一次**；和 ampicillin 一起打腸球菌；**耳、腎**；不進腦；對厭氧菌沒用 |
+| | **tetracycline**：doxycycline、**omadacycline** | **牙齒變黃、8 歲以下不用**；別和牛奶、鐵一起 |
+| **50S** | **macrolide**：azithromycin | 非典型肺炎；QT 長、CYP |
+| | **clindamycin** | **厭氧菌**、陽性菌；**C. difficile**；**對好氧的陰性菌沒用** |
+| | **linezolid、tedizolid** | **MRSA、VRE**；血小板少、serotonin 症候群 |
+| | quinupristin-dalfopristin | 陽性菌；**E. faecium 有用、E. faecalis 沒用** |
+| | chloramphenicol | 灰嬰、再生不良性貧血 |
+::q px-anti-3
+## 3. 葉酸和 DNA
+::flow PABA|sulfamethoxazole 擋 **dihydropteroate synthase** > 二氫葉酸|**trimethoprim** 擋**細菌的 DHFR** > 四氫葉酸|才能做 DNA
+**TMP：SMZ ＝ 1：5**，因為 TMP 脂溶性高、分布大，這樣血裡剛好 1：20。用在**泌尿道、肺囊蟲（首選）**。副作用多半來自**磺胺**：疹子、SJS、**G6PD 溶血**、高血鉀。
+同樣擋 DHFR：trimethoprim（細菌）、pyrimethamine（原蟲）、methotrexate（人）。
+**fluoroquinolone**：擋 DNA gyrase；肌腱斷、QT。**metronidazole**：厭氧菌、原蟲；不能喝酒。
+**結核**：
+| 藥 | 副作用 |
+|---|---|
+| **isoniazid** | 肝、神經（補 B₆） |
+| **rifampin** | 擋 **RNA 聚合酶**（抗藥就是**它**變了，不是 DNA 聚合酶）；尿變橘；**誘導 CYP** |
+| pyrazinamide | 尿酸、肝 |
+| ethambutol | 眼睛分不清紅綠 |
+**活動性結核絕對不能只用一種**。
+::q px-anti-4
+## 4. 黴菌
+| 藥 | 目標 |
+|---|---|
+| **amphotericin B、nystatin** | **黏住 ergosterol 打洞**；發冷、傷腎 |
+| **azole**：**fluconazole**、voriconazole | 擋 **14α-去甲基酶（黴菌的 CYP450）** |
+| **terbinafine** | 擋 **squalene epoxidase**；**甲癬** |
+| echinocandin（-fungin） | β-葡聚糖（細胞壁） |
+| griseofulvin | 微管 |
+| flucytosine | DNA |
+## 5. 病毒
+| 病毒 | 藥 | 怎麼做 |
+|---|---|---|
+| **HSV、VZV** | **acyclovir** | **病毒自己的 thymidine kinase** 先加第一個磷酸；**潛伏的殺不掉**；對它抗藥，valacyclovir 也沒用 |
+| **CMV** | **ganciclovir** | UL97 加磷酸；骨髓抑制 |
+| | **foscarnet** | **不用磷酸化**，直接擋聚合酶；腎、低血鈣 |
+| | **cidofovir** | 靠**人的**酵素；**腎毒性**，別配 NSAID |
+| 流感 | oseltamivir | neuraminidase |
+| **HIV** | **zidovudine**、tenofovir、**abacavir**（NRTI） | 反轉錄酶；zidovudine 貧血；abacavir 驗 B*5701 |
+| | efavirenz、-navir、**-tegravir** | |
+| C 肝 | sofosbuvir | NS5B，九成五以上治好 |
+**ganciclovir 比 acyclovir 對 CMV 強很多**。
+::q px-anti-5,px-anti-6
+## 6. 瘧疾和蟲
+**chloroquine**：讓血基質在蟲裡堆成毒。**乾癬會惡化**、不要和制酸劑一起。抗藥的惡性瘧用 **artemisinin 合併療法**、mefloquine、atovaquone-proguanil。**mefloquine 和 quinine 不能一起**，心律不整和抽搐。**primaquine** 殺**肝裡睡著的**（間日瘧），先驗 **G6PD**。
+蟲：albendazole、ivermectin、praziquantel。
+## 7. 國考還會問
+::vary 考試|115 年考「有免疫調節作用、可治上呼吸道感染的天然藥物」，答案是 Echinacea（紫錐菊）。 || 現行|教科書把它列為常見草藥，但臨床試驗結果不一致，對預防或縮短感冒的效果很小，不是標準治療。 || 差在哪|記住名字和它的宣稱用途就好，不要當成有定論的療法。 || 來源|cochrane-echinacea
+## 8. 臨床：吃完抗生素，尿路感染又回來
+::case 25 歲女性一天尿十幾次、會痛。吃了三天別人剩下的 amoxicillin，沒好。培養是會做 β-lactamase 的大腸桿菌。 || amoxicillin 為什麼沒用？換什麼？ || 菌做的 β-lactamase 把藥的四角環切開 > 藥就黏不到做細胞壁的酵素 > 加 clavulanate 可以先把那個酵素占住，或換不同目標的藥 > TMP-SMX 走葉酸，nitrofurantoin 傷它的 DNA，都不怕這個酵素 || 單純膀胱炎用 nitrofurantoin 五天或 TMP-SMX 三天（當地抗藥不高時）。不要吃別人剩的抗生素。 || 來源|

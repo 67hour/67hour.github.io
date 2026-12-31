@@ -1,0 +1,20 @@
+心血管的藥
+  開血管
+    -dipine：心跳快
+    verapamil：心跳慢
+    hydralazine
+    nitroprusside
+  心絞痛
+    硝酸：靜脈
+    β 阻斷
+    ranolazine
+  心衰竭
+    活更久：ACEI、β、spiro、SGLT2
+    digoxin：症狀
+    milrinone：PDE3
+  心律
+    I 鈉
+    II β
+    III 鉀
+    IV 鈣
+    adenosine

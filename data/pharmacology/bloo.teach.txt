@@ -1,0 +1,59 @@
+> 血塊由兩種東西做成：**血小板**（動脈裡，白的）和**凝血因子加 fibrin**（靜脈和心房裡，紅的）。所以心肌梗塞用抗血小板，深層靜脈血栓用抗凝血。先分清楚這句。
+::story 止血的兩步[[cardiopulmonary/blood]]，血栓怎麼長[[pathology/hemo]]。||出血時要拿什麼來解？||吃藥前驗的基因[[basi]]。
+::because 血管破了，血小板先黏上去，放 ADP 和 TXA₂ 叫同伴 > 凝血因子一個叫醒一個，做出 thrombin > thrombin 把 fibrinogen 變成 fibrin 網子 > 之後 plasmin 再把網子拆掉
+依據：大二下血液課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 抗血小板
+| 藥 | 擋什麼 |
+|---|---|
+| **aspirin** | COX-1，做不出 TXA₂；**不可逆**，血小板一輩子（約 7～10 天）都壞 |
+| **clopidogrel、ticlopidine、prasugrel**（不可逆）、**ticagrelor**（可逆） | **ADP（P2Y₁₂）受體** |
+| **abciximab、tirofiban、eptifibatide** | **GP IIb/IIIa**，擋 fibrinogen 搭橋 |
+| dipyridamole、cilostazol | PDE，cAMP 變多 |
+| vorapaxar | PAR-1（thrombin 受體） |
+abciximab 是單株抗體，作用是 **GP IIb/IIIa**，不是 IIIb/IIa。
+clopidogrel 是前驅藥，要 **CYP2C19** 打開。
+::q px-bloo-1
+## 2. 抗凝血
+| 藥 | 擋什麼 | 怎麼看 | 解藥 |
+|---|---|---|---|
+| **heparin** | 幫 **antithrombin** 擋 IIa、Xa | **aPTT** | **protamine** |
+| **低分子量（enoxaparin）** | 主要 Xa | 多半不用驗 | protamine（部分） |
+| **warfarin** | 擋 **VKORC1**，II、VII、IX、X、protein C、S 做不好 | **INR** | **維生素 K**、凝血因子（PCC） |
+| **rivaroxaban、apixaban** | **Xa**，口服 | 不用 | **andexanet alfa** |
+| **dabigatran** | **thrombin（IIa）**，**口服** | 不用 | **idarucizumab** |
+| argatroban、bivalirudin | thrombin，靜脈 | aPTT | |
+**老人**腎功能差，rivaroxaban 的半衰期會**變長**。
+**warfarin** 要好幾天才有效，因為要等舊的因子用完。**一開始 protein C 先掉**，反而容易凝，所以要先搭 heparin；也可能皮膚壞死。**孕婦不能用 warfarin**，用 heparin。
+**HIT**：heparin 引起血小板低又長血栓，停掉改 argatroban。
+::q px-bloo-2,px-bloo-3
+## 3. 溶血栓
+**alteplase（t-PA）、tenecteplase**：把 **plasminogen 變成 plasmin**，比較愛黏在 fibrin 上的。**streptokinase** 是細菌的，要先和 plasminogen 抱在一起才有用，**容易過敏**。
+**直接打 plasmin 沒用**，血裡有抑制劑馬上擋掉。
+過量出血：**tranexamic acid**。
+**中風 4.5 小時內**、心肌梗塞、大片肺栓塞才用；剛開刀、腦出血過的人不能用。
+## 4. 讓血變多
+| 藥 | 做什麼 | 注意 |
+|---|---|---|
+| **EPO、darbepoetin** | 紅血球 | **腎衰竭**、化療貧血；**高血壓、血栓**；**血壓控制不好的不能用**；運動禁藥；走 **JAK2/STAT5** 為主 |
+| **filgrastim**（G-CSF） | 嗜中性球 | 骨頭痛 |
+| plerixafor | 把幹細胞趕到血裡（CXCR4） | **不會**讓血小板變多 |
+| **romiplostim、eltrombopag** | **TPO 受體**致效，血小板 | 慢性 **ITP**；eltrombopag 口服、會傷肝 |
+| **oprelvekin** | **IL-11**，血小板 | 水腫、心律不整、累 |
+| 鐵、B₁₂、葉酸 | | 只給葉酸會蓋住 B₁₂ 缺乏 |
+| **hydroxyurea** | 鐮刀型：**胎兒血紅素變多** | 擋 ribonucleotide reductase |
+**血友病**：A 型缺第八因子，**輕的可用 desmopressin**；B 型缺第九因子（長效的 **idelvion**）。eloctate 是第八因子。vWD 用 humate-P 或 desmopressin。
+::q px-bloo-4
+## 5. 降血脂
+| 藥 | 怎麼做 | 主要降 | 副作用 |
+|---|---|---|---|
+| **statin** | 擋 **HMG-CoA reductase**，肝的 LDL 受體變多 | **LDL** | **肌肉痛、橫紋肌溶解**、肝；孕婦不用 |
+| **evolocumab、alirocumab** | 抗體擋 **PCSK9**，受體不被拆 | **LDL、apoB 都降** | 打針、像感冒 |
+| ezetimibe | 腸子不吸收 | LDL | |
+| **cholestyramine、colestipol** | 綁膽酸 | LDL | 便秘、擋別的藥吸收 |
+| **fibrate**：gemfibrozil、fenofibrate | 開 **PPAR-α**，**LPL 變強** | **三酸甘油脂** | 肌肉、膽結石 |
+| niacin | 脂肪少放脂肪酸 | 升 HDL | **臉紅**、高血糖 |
+| **lomitapide** | 擋 **MTP**，肝放不出 VLDL | LDL | 脂肪肝 |
+**statin 加 gemfibrozil** 容易橫紋肌溶解。**niacin 不是 PPAR-α 的藥**。
+::q px-bloo-5,px-bloo-6
+## 6. 臨床：心房顫動，為什麼要吃抗凝血
+::case 72 歲女性有心房顫動、高血壓、糖尿病。她問：「我每天吃一顆阿斯匹靈，不夠嗎？」 || 為什麼阿斯匹靈擋不太住？ || 心房只會抖，血停在左心耳不動 > 停住的血長的是紅血栓，主要是凝血因子和 fibrin，不是血小板 > 阿斯匹靈只管血小板，所以效果差 > 掉出去的血塊會塞住腦 || 要用抗凝血藥，像 apixaban、dabigatran 或 warfarin。機械瓣膜的人只能用 warfarin。 || 來源|

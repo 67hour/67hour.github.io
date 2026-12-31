@@ -789,7 +789,7 @@ A 型肝炎|hepatitis A
 莖乳突孔|stylomastoid foramen
 眶上裂|superior orbital fissure
 眶下裂|inferior orbital fissure
-乳突|mastoid process|digestive=;micro-immuno=
+乳突|mastoid process|digestive=;micro-immuno=;pathology=;nat-1/path=
 莖突|styloid process
 海綿竇|cavernous sinus
 上矢狀竇|superior sagittal sinus
@@ -1373,7 +1373,7 @@ A 型肝炎|hepatitis A
 精原細胞|spermatogonium
 初級精母細胞|primary spermatocyte
 次級精母細胞|secondary spermatocyte
-間質細胞|interstitial cell|musculoskeletal=mesenchymal cell;intro-human=mesenchymal cell
+間質細胞|interstitial cell|musculoskeletal=mesenchymal cell;intro-human=mesenchymal cell;pathology=stromal cell
 頂體|acrosome
 卵子|ovum
 初級卵母細胞|primary oocyte
@@ -1432,7 +1432,7 @@ A 型肝炎|hepatitis A
 無腦症|anencephaly
 前腸|foregut
 中腸|midgut
-後腸|hindgut
+後腸|hindgut|pharmacology=;pathology=;nat-1/pharm=;nat-1/path=
 卵黃囊|yolk sac
 尿囊|allantois
 羊膜|amnion
@@ -1543,7 +1543,7 @@ A 型肝炎|hepatitis A
 氫鍵|hydrogen bond
 α 螺旋|α-helix
 β 摺板|β-sheet
-變性|denaturation
+變性|denaturation|pathology=
 核苷酸|nucleotide
 核酸|nucleic acid
 轉錄|transcription
@@ -2178,3 +2178,11 @@ A 型肝炎|hepatitis A
 健康識能|health literacy
 論量計酬|fee for service
 論人計酬|capitation
+# 合成詞自己一條，才不會只換到一半
+造骨細胞|osteoblast
+門脈壓|portal pressure
+三酸甘油脂|triglyceride
+攝護腺癌|prostate cancer
+血管平滑肌脂肪瘤|angiomyolipoma
+黑色素瘤|melanoma
+視網膜母細胞瘤|retinoblastoma

@@ -1,0 +1,25 @@
+> **依據：** 大二下消化課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】胃出血、壓力性潰瘍：==pantoprazole==（PPI）。
+
+【必背】H₂ 拮抗劑最強：==famotidine==；首渡代謝最少：==nizatidine==。
+
+【必背】misoprostol 是 ==PGE₁== 類似物，代謝物有活性。
+
+【必背】化療前預防嘔吐：==ondansetron==，擋==5-HT₃==；aprepitant 擋==NK₁==。
+
+【必背】lubiprostone：==PGE₁== 衍生物，治==便秘==型腸躁症。
+
+【必背】alosetron：==女性、腹瀉==型腸躁症。
+
+【必背】crofelemer 擋==CFTR==，治 HIV 藥引起的腹瀉。
+
+【必背】大腸鏡前配 PEG：==bisacodyl==。
+
+【必懂】octreotide 會==便秘==。
+
+【易錯陷阱】嘔吐反射是==5-HT₃==，不是 5-HT₂。
+
+【易錯陷阱】linaclotide 是==通==便的，腹瀉型不能用。

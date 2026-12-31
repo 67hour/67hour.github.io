@@ -1,0 +1,163 @@
+[
+ {
+  "id": "px-canc-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "哪一種藥讓癌細胞停在 M 期，因為微管「拆不掉」？",
+  "options": [
+   "paclitaxel",
+   "vincristine",
+   "etoposide",
+   "methotrexate"
+  ],
+  "answer": 0,
+  "explain": "**taxane** 把微管固定住，染色體拉不開。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "",
+   "是組不起來。",
+   "擋 topo II。",
+   "擋 DHFR，在 S 期。"
+  ]
+ },
+ {
+  "id": "px-canc-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "高劑量 methotrexate 打完 24 小時後給 leucovorin，是為了？",
+  "options": [
+   "讓 methotrexate 更快進癌細胞",
+   "止吐",
+   "幫腎把藥排掉",
+   "給正常細胞繞過 DHFR 的葉酸"
+  ],
+  "answer": 3,
+  "explain": "leucovorin 已經是**還原好的**葉酸，不用經過 DHFR。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "不是。",
+   "不是。",
+   "那要靠鹼化尿液和喝水。",
+   ""
+  ]
+ },
+ {
+  "id": "px-canc-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "睪丸癌病人打 BEP，後來喘、X 光兩邊肺底有網狀影。最可能是哪一個藥？",
+  "options": [
+   "etoposide",
+   "bleomycin",
+   "cisplatin",
+   "ondansetron"
+  ],
+  "answer": 1,
+  "explain": "**bleomycin** 的肺纖維化，因為肺裡拆它的酵素很少。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "主要是骨髓。",
+   "",
+   "主要是腎和耳朵。",
+   "是止吐藥。"
+  ]
+ },
+ {
+  "id": "px-canc-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "下列「藥物－主要毒性－預防」哪一組是對的？",
+  "options": [
+   "cyclophosphamide－心臟－dexrazoxane",
+   "cisplatin－肺－mesna",
+   "doxorubicin－心臟－dexrazoxane",
+   "vincristine－膀胱－leucovorin"
+  ],
+  "answer": 2,
+  "explain": "dexrazoxane 抓住**鐵**，自由基就少。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "它是膀胱、mesna。",
+   "它是腎耳，多喝水。",
+   "",
+   "它是神經。"
+  ]
+ },
+ {
+  "id": "px-canc-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "65 歲停經女性乳癌，ER 陽性，曾經深層靜脈血栓。哪一個荷爾蒙藥比較合適？",
+  "options": [
+   "anastrozole",
+   "tamoxifen",
+   "雌激素",
+   "trastuzumab"
+  ],
+  "answer": 0,
+  "explain": "**aromatase 抑制劑**血栓少，但要注意骨鬆。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "",
+   "會增加血栓。",
+   "會讓癌長大。",
+   "不是荷爾蒙藥，要看 HER2。"
+  ]
+ },
+ {
+  "id": "px-canc-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "大腸癌想用 cetuximab，要先確定哪一個沒有突變？",
+  "options": [
+   "BRCA1",
+   "HER2",
+   "BCR-ABL",
+   "KRAS"
+  ],
+  "answer": 3,
+  "explain": "KRAS 在 EGFR **下面**，自己一直開，擋上面沒用。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "那是 olaparib。",
+   "那是 trastuzumab。",
+   "那是 imatinib。",
+   ""
+  ]
+ },
+ {
+  "id": "px-canc-7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "打 nivolumab 三個月後一天拉十次，大腸切片都是淋巴球。第一步？",
+  "options": [
+   "當腸胃炎給止瀉藥就好",
+   "停藥，給類固醇",
+   "把劑量加倍",
+   "改打 pembrolizumab"
+  ],
+  "answer": 1,
+  "explain": "**免疫相關大腸炎**：煞車放開，T 細胞也打腸子。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "會延誤。",
+   "",
+   "更糟。",
+   "一樣擋 PD-1。"
+  ]
+ }
+]

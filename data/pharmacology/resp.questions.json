@@ -1,0 +1,117 @@
+[
+ {
+  "id": "px-resp-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "下列哪一個用法最危險？",
+  "options": [
+   "salmeterol 單獨每天吸，不用類固醇",
+   "albuterol 發作時吸",
+   "budesonide 每天吸",
+   "運動前先吸 albuterol"
+  ],
+  "answer": 0,
+  "explain": "**LABA 單獨用**會增加氣喘死亡，症狀被蓋住但發炎還在。",
+  "tags": [
+   "氣喘、COPD 與過敏的藥"
+  ],
+  "why": [
+   "",
+   "正確。",
+   "正確。",
+   "可以預防。"
+  ]
+ },
+ {
+  "id": "px-resp-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "吃 theophylline 控制穩定的病人，開始吃 ciprofloxacin 後，手抖、心悸、嘔吐。原因是？",
+  "options": [
+   "ciprofloxacin 本身會這樣",
+   "兩個都擋 β₂",
+   "theophylline 變沒效",
+   "ciprofloxacin 擋住 CYP1A2，theophylline 堆積"
+  ],
+  "answer": 3,
+  "explain": "**theophylline** 治療範圍很窄，濃度高一點就中毒。",
+  "tags": [
+   "氣喘、COPD 與過敏的藥"
+  ],
+  "why": [
+   "不是主要原因。",
+   "都不是。",
+   "沒效會喘，不會心悸。",
+   ""
+  ]
+ },
+ {
+  "id": "px-resp-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "重度氣喘，血中嗜酸性球很高，吸入藥都用到最大還是發作。哪個抗體最直接？",
+  "options": [
+   "omalizumab",
+   "mepolizumab",
+   "infliximab",
+   "rituximab"
+  ],
+  "answer": 1,
+  "explain": "**IL-5** 是養嗜酸性球的訊號。",
+  "tags": [
+   "氣喘、COPD 與過敏的藥"
+  ],
+  "why": [
+   "抓 IgE，看的是過敏和 IgE。",
+   "",
+   "抓 TNF，不用在氣喘。",
+   "抓 CD20。"
+  ]
+ },
+ {
+  "id": "px-resp-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "有鼻息肉的病人，吃了 aspirin 半小時後大喘。最合理的機轉是？",
+  "options": [
+   "IgE 認得 aspirin",
+   "aspirin 打開 M₃",
+   "COX 被擋，花生四烯酸都去做白三烯",
+   "aspirin 擋住 β₂"
+  ],
+  "answer": 2,
+  "explain": "平常可用 **montelukast**，止痛改用 acetaminophen。",
+  "tags": [
+   "氣喘、COPD 與過敏的藥"
+  ],
+  "why": [
+   "多半不是 IgE。",
+   "不會。",
+   "",
+   "不會。"
+  ]
+ },
+ {
+  "id": "px-resp-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "公車司機有過敏性鼻炎，要選不會想睡的。哪一個？",
+  "options": [
+   "fexofenadine",
+   "diphenhydramine",
+   "famotidine",
+   "doxylamine"
+  ],
+  "answer": 0,
+  "explain": "第二代**不太進腦**。",
+  "tags": [
+   "氣喘、COPD 與過敏的藥"
+  ],
+  "why": [
+   "",
+   "第一代，很想睡。",
+   "是 H₂，降胃酸。",
+   "第一代，拿來助眠。"
+  ]
+ }
+]

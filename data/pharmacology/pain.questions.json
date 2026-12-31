@@ -1,0 +1,140 @@
+[
+ {
+  "id": "px-pain-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "80 歲女性吃 enalapril 和 furosemide，膝蓋痛自己買 ibuprofen 吃了一週，肌酸酐變兩倍。NSAID 的角色是？",
+  "options": [
+   "讓入球小動脈打不開",
+   "讓出球小動脈打不開",
+   "直接塞住腎小管",
+   "讓尿酸結晶"
+  ],
+  "answer": 0,
+  "explain": "三個一起叫「三重打擊」：缺水、入口縮、出口開，濾過壓就垮。",
+  "tags": [
+   "消炎止痛、痛風、偏頭痛、前列腺素"
+  ],
+  "why": [
+   "",
+   "那是 ACE 抑制劑的作用。",
+   "不是主要。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "px-pain-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "為什麼 celecoxib 比較容易血栓？",
+  "options": [
+   "它讓血小板變多",
+   "它擋住 COX-1",
+   "它打開凝血因子",
+   "它擋掉內皮的 PGI₂，卻沒擋血小板的 TXA₂"
+  ],
+  "answer": 3,
+  "explain": "少了「不要黏」的訊號，留下「快來黏」的訊號。",
+  "tags": [
+   "消炎止痛、痛風、偏頭痛、前列腺素"
+  ],
+  "why": [
+   "不會。",
+   "它幾乎不擋。",
+   "不會。",
+   ""
+  ]
+ },
+ {
+  "id": "px-pain-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "剛出生的寶寶心臟血管接錯，要讓動脈導管先開著等手術。用什麼？",
+  "options": [
+   "indomethacin",
+   "alprostadil（PGE₁）",
+   "latanoprost",
+   "aspirin"
+  ],
+  "answer": 1,
+  "explain": "**PGE** 讓動脈導管開著，**NSAID** 讓它關。",
+  "tags": [
+   "消炎止痛、痛風、偏頭痛、前列腺素"
+  ],
+  "why": [
+   "會讓它關起來。",
+   "",
+   "青光眼用的。",
+   "會讓它關。"
+  ]
+ },
+ {
+  "id": "px-pain-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "吃 azathioprine 的腎移植病人，痛風醫師又開了 allopurinol。兩週後白血球只剩 800。原因是？",
+  "options": [
+   "allopurinol 直接殺骨髓",
+   "azathioprine 被拆得更快",
+   "xanthine oxidase 被擋住，6-MP 拆不掉",
+   "尿酸太低"
+  ],
+  "answer": 2,
+  "explain": "azathioprine 會變 **6-MP**，靠 **xanthine oxidase** 拆。一起用要大幅減量或別用。",
+  "tags": [
+   "消炎止痛、痛風、偏頭痛、前列腺素"
+  ],
+  "why": [
+   "不是。",
+   "那樣反而沒效。",
+   "",
+   "不會影響血球。"
+  ]
+ },
+ {
+  "id": "px-pain-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "colchicine 怎麼讓痛風的關節不痛？",
+  "options": [
+   "擋住微管，嗜中性球跑不過來",
+   "降低血中尿酸",
+   "擋住 COX-2",
+   "把尿酸拆成 allantoin"
+  ],
+  "answer": 0,
+  "explain": "**微管**沒了，嗜中性球不能移動和吞噬。",
+  "tags": [
+   "消炎止痛、痛風、偏頭痛、前列腺素"
+  ],
+  "why": [
+   "",
+   "它不降尿酸。",
+   "那是 NSAID。",
+   "那是 pegloticase。"
+  ]
+ },
+ {
+  "id": "px-pain-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "52 歲男性裝過心臟支架，偏頭痛發作。哪一個不能用？",
+  "options": [
+   "acetaminophen",
+   "metoclopramide",
+   "lasmiditan",
+   "sumatriptan"
+  ],
+  "answer": 3,
+  "explain": "**triptan** 會讓冠狀動脈縮。",
+  "tags": [
+   "消炎止痛、痛風、偏頭痛、前列腺素"
+  ],
+  "why": [
+   "可以。",
+   "可以止吐也有幫助。",
+   "不縮血管，比較適合。",
+   ""
+  ]
+ }
+]

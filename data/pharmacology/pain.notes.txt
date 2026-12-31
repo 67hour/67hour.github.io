@@ -1,0 +1,23 @@
+> **依據：** 大二下生理課文、微免課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】發燒的小孩病毒感染不能吃：==aspirin==（Reye 症候群）。
+
+【必背】止痛強但不能超過 5 天：==ketorolac==。
+
+【必背】對 COX-2 選擇性最低：==piroxicam==。
+
+【必背】擋 xanthine oxidase：==allopurinol、febuxostat==。
+
+【必背】把尿酸變 allantoin：==pegloticase==。
+
+【必背】sumatriptan：==5-HT₁B/₁D 致效==，==冠狀動脈疾病==不能用。
+
+【必背】催生：==dinoprostone==（PGE₂）；勃起障礙：==alprostadil==（PGE₁）；肺高壓：==iloprost==（PGI₂）。
+
+【必懂】退燒是因為腦裡 ==PGE₂== 變少。
+
+【必懂】COX-2 抑制劑會增加==心肌梗塞==。
+
+【易錯陷阱】misoprostol 像 ==PGE₁==，不是 PGF₂α。

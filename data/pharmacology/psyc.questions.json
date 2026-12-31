@@ -1,0 +1,140 @@
+[
+ {
+  "id": "px-psyc-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "憂鬱症病人最在意性功能，也想戒菸，沒有癲癇病史。最適合？",
+  "options": [
+   "paroxetine",
+   "venlafaxine",
+   "amitriptyline",
+   "bupropion"
+  ],
+  "answer": 3,
+  "explain": "**bupropion** 不碰 serotonin。有癲癇或暴食催吐的人不能用。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "SSRI 裡性功能副作用最明顯之一。",
+   "也會影響性功能。",
+   "口乾、心律不整。",
+   ""
+  ]
+ },
+ {
+  "id": "px-psyc-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "吃 phenelzine 的病人，聚餐吃了陳年起司和紅酒，半小時後劇烈頭痛、血壓 220/120。原因是？",
+  "options": [
+   "酒精擋住 serotonin 回收",
+   "tyramine 沒被拆掉，擠出大量 NE",
+   "起司裡有 serotonin",
+   "對牛奶過敏"
+  ],
+  "answer": 1,
+  "explain": "平常腸子的 **MAO-A** 會拆 tyramine。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "不是。",
+   "",
+   "不會這樣。",
+   "不會高血壓。"
+  ]
+ },
+ {
+  "id": "px-psyc-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "吃 haloperidol 兩週後，發燒 40 度、全身像鉛管一樣硬、意識不清、CK 很高。第一步？",
+  "options": [
+   "加重 haloperidol",
+   "給抗生素就好",
+   "馬上停掉 haloperidol",
+   "給 fluoxetine"
+  ],
+  "answer": 2,
+  "explain": "**抗精神病藥惡性症候群**，停藥、降溫、補水，可加 dantrolene 或 bromocriptine。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "會更嚴重。",
+   "不是感染。",
+   "",
+   "無關。"
+  ]
+ },
+ {
+  "id": "px-psyc-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "吃 clozapine 的病人，一定要定期抽血看什麼？",
+  "options": [
+   "嗜中性球",
+   "血小板",
+   "血鉀",
+   "甲狀腺"
+  ],
+  "answer": 0,
+  "explain": "**顆粒球缺乏**很少，但會致命。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "",
+   "不是主要。",
+   "不是。",
+   "那是 lithium。"
+  ]
+ },
+ {
+  "id": "px-psyc-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "海洛因過量，呼吸每分鐘 4 次、瞳孔很小。打了 naloxone 醒來，一小時後又昏過去。原因是？",
+  "options": [
+   "naloxone 沒有進腦",
+   "病人對 naloxone 過敏",
+   "naloxone 是部分致效劑",
+   "naloxone 的作用比海洛因短"
+  ],
+  "answer": 3,
+  "explain": "要**重複打或持續滴**，不能醒了就讓他走。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "有，所以才醒。",
+   "不像。",
+   "它是純拮抗劑。",
+   ""
+  ]
+ },
+ {
+  "id": "px-psyc-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "varenicline 怎麼幫人戒菸？",
+  "options": [
+   "擋住 dopamine 回收",
+   "部分打開菸鹼受體，抽菸時又占住位子",
+   "讓菸變臭",
+   "擋住蕈毒性受體"
+  ],
+  "answer": 1,
+  "explain": "沒抽時有一點感覺，不會太難受；抽了也不爽。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "那是 bupropion。",
+   "",
+   "不是。",
+   "不是它。"
+  ]
+ }
+]

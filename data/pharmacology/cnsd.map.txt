@@ -1,0 +1,20 @@
+鎮靜癲癇帕金森
+  鎮靜
+    BZD：頻繁
+    barb：更久
+    zaleplon：最短
+    suvorexant：orexin
+    buspirone：不成癮
+  癲癇
+    phenytoin：鈉、牙齦
+    ethosuximide：失神
+    valproate：畸胎
+    topiramate：瘦
+  帕金森
+    levodopa＋carbidopa
+    entacapone：COMT
+    selegiline：MAO-B
+    benztropine：抖
+  其他
+    memantine：NMDA
+    fingolimod：S1P

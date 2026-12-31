@@ -576,3 +576,6 @@ html[data-mode][data-theme]{
     & td{display:block;position:relative;border:0;padding:3px 2px 3px 6.1em;min-height:1.9em;white-space:normal}& td::before{content:attr(data-l);position:absolute;left:2px;top:3px;width:6em;color:var(--mut);font-size:14px}
     & td:not([data-l]){font-weight:700;font-size:16.5px;padding:0 2px 4px;min-height:0}& td:not([data-l])::before{content:none}}
 }}
+/* 第一次來：六個學期在手機排成一行，太窄就三個一行 */
+@media (max-width:480px){.setup .fld[aria-label^="學期"] .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.setup .fld[aria-label^="學期"] .tabs button{padding:8px 0!important;text-align:center;font-size:15px;white-space:nowrap}}
+@media (max-width:350px){.setup .fld[aria-label^="學期"] .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "px-anti-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "皮膚膿瘍培養出會做 β-lactamase、但對 oxacillin 敏感的金黃色葡萄球菌。最適合？",
+  "options": [
+   "penicillin G",
+   "dicloxacillin",
+   "ceftazidime",
+   "vancomycin"
+  ],
+  "answer": 1,
+  "explain": "**dicloxacillin** 有大的側鏈，酵素剪不到。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "會被拆掉。",
+   "",
+   "對陽性菌弱。",
+   "有效，但留給 MRSA。"
+  ]
+ },
+ {
+  "id": "px-anti-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "VRE 為什麼不怕 vancomycin？",
+  "options": [
+   "它會把 vancomycin 剪開",
+   "它沒有細胞壁",
+   "細胞壁末端從 D-Ala-D-Ala 變成 D-Ala-D-Lac",
+   "它把 vancomycin 踢出去"
+  ],
+  "answer": 2,
+  "explain": "少一個氫鍵，藥就**黏不住**。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "那是 β-lactamase 對 penicillin。",
+   "那是黴漿菌。",
+   "",
+   "不是主要方式。"
+  ]
+ },
+ {
+  "id": "px-anti-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "gentamicin 為什麼一天打一次就好，還比較不傷腎？",
+  "options": [
+   "高濃度殺得快、有後效應，中間讓腎休息",
+   "它的半衰期 24 小時",
+   "它不經過腎",
+   "它只在早上有效"
+  ],
+  "answer": 0,
+  "explain": "腎小管的吸收有上限，**一次高、之後低**，累積反而少。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "",
+   "只有兩三小時。",
+   "完全靠腎排。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "px-anti-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "開始吃結核藥兩個月，看紅綠燈分不清。最可能是哪一個藥？",
+  "options": [
+   "isoniazid",
+   "rifampin",
+   "pyrazinamide",
+   "ethambutol"
+  ],
+  "answer": 3,
+  "explain": "**ethambutol** 傷視神經。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "手腳麻。",
+   "尿變橘。",
+   "尿酸高。",
+   ""
+  ]
+ },
+ {
+  "id": "px-anti-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "HSV 對 acyclovir 抗藥，最常見是少了什麼？",
+  "options": [
+   "反轉錄酶",
+   "病毒的 thymidine kinase",
+   "neuraminidase",
+   "人的 CYP450"
+  ],
+  "answer": 1,
+  "explain": "沒有它，藥不會變活。這時改用 **foscarnet**。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "HSV 沒有用它。",
+   "",
+   "流感才有。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "px-anti-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "哪一種抗病毒藥「不需要」先加磷酸就有用？",
+  "options": [
+   "acyclovir",
+   "ganciclovir",
+   "foscarnet",
+   "zidovudine"
+  ],
+  "answer": 2,
+  "explain": "**foscarnet** 長得就像焦磷酸，直接卡住聚合酶。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "要三個磷酸。",
+   "要。",
+   "",
+   "要。"
+  ]
+ }
+]

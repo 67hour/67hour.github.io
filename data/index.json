@@ -1718,6 +1718,228 @@
    "know": true
   },
   {
+   "id": "pathology",
+   "title": "病理學",
+   "en": "Pathology",
+   "term": "3-1",
+   "chapters": [
+    {
+     "id": "cell",
+     "title": "細胞傷害、死亡與適應",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "infl",
+     "title": "發炎與修復",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "hemo",
+     "title": "血液動力學：水腫、血栓、梗塞、休克",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "gene",
+     "title": "遺傳與兒童疾病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "immu",
+     "title": "免疫疾病與類澱粉",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "neop",
+     "title": "腫瘤總論",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "envi",
+     "title": "環境、毒物與營養",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "cvs",
+     "title": "心血管病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "resp",
+     "title": "呼吸與頭頸病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "heme",
+     "title": "血液與淋巴病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "gut",
+     "title": "腸胃病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "hepa",
+     "title": "肝膽胰病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "rena",
+     "title": "腎與泌尿病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "repr",
+     "title": "生殖與乳房病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "endo",
+     "title": "內分泌病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "bone",
+     "title": "骨、關節、肌肉、皮膚與眼睛病理",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "cns",
+     "title": "神經病理",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
+  },
+  {
+   "id": "pharmacology",
+   "title": "藥理學",
+   "en": "Pharmacology",
+   "term": "3-1",
+   "chapters": [
+    {
+     "id": "basi",
+     "title": "藥理學入門：藥怎麼走、怎麼起作用",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "symp",
+     "title": "交感神經的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "para",
+     "title": "副交感神經與肌肉鬆弛的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "diur",
+     "title": "利尿劑與腎素系統的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "card",
+     "title": "高血壓、心絞痛、心衰竭、心律不整的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "bloo",
+     "title": "血液和血脂的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "cnsd",
+     "title": "鎮靜、癲癇、帕金森、失智的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "psyc",
+     "title": "憂鬱、思覺失調、躁鬱、成癮的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "anes",
+     "title": "麻醉與鴉片類止痛",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "resp",
+     "title": "氣喘、COPD 與過敏的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "gast",
+     "title": "腸胃的藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "horm",
+     "title": "內分泌的藥：糖尿病、甲狀腺、類固醇、性激素、骨頭",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "pain",
+     "title": "消炎止痛、痛風、偏頭痛、前列腺素",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "anti",
+     "title": "抗菌、抗黴菌、抗病毒、抗瘧",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "canc",
+     "title": "抗癌藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "immu",
+     "title": "免疫抑制劑與生物製劑",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "toxi",
+     "title": "中毒與解毒劑",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
+  },
+  {
    "id": "gi-disease",
    "title": "消化系統疾病",
    "en": "",

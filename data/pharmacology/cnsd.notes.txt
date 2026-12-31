@@ -1,0 +1,25 @@
+> **依據：** 大二下神經課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】benzodiazepine：GABA-A 開得==更頻繁==；barbiturate：開得==更久==。
+
+【必背】最短效、專治睡不著：==zaleplon==。
+
+【必背】suvorexant 擋==orexin==；tasimelteon 開==MT₁、MT₂==；buspirone 開==5-HT₁A==。
+
+【必背】失神性發作：==ethosuximide==，擋 ==T 型鈣==通道。
+
+【必背】會變瘦的抗癲癇藥：==topiramate==；會改善憂鬱：==lamotrigine==。
+
+【必背】entacapone 擋周邊==COMT==；selegiline 擋==MAO-B==。
+
+【必背】memantine 擋==NMDA==。
+
+【必背】fingolimod：==S1P== 受體，淋巴球出==不來==。
+
+【必懂】phenytoin ==誘導== CYP，零級動力學。
+
+【易錯陷阱】BZD 黏在==α 和 γ== 之間，不是 α 和 β。
+
+【易錯陷阱】亨丁頓==不能==用 dopamine 致效劑。

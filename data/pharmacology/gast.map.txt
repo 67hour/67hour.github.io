@@ -1,0 +1,18 @@
+腸胃的藥
+  胃酸
+    PPI：黏死幫浦
+    H₂：famotidine
+    misoprostol
+  吐
+    ondansetron：5-HT₃
+    aprepitant：NK₁
+    metoclopramide：D₂
+    scopolamine：暈車
+  便秘
+    PEG、bisacodyl
+    lubiprostone
+    linaclotide
+  腹瀉
+    loperamide
+    alosetron：女性
+    crofelemer：HIV

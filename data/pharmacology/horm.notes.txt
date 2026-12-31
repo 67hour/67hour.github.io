@@ -1,0 +1,27 @@
+> **依據：** 大二下內分泌課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】第一型糖尿病：==insulin==；metformin 加酒精：==乳酸中毒==。
+
+【必背】sulfonylurea 關掉 ==K-ATP== 通道；SGLT2 抑制劑：==canagliflozin== 等。
+
+【必背】thioamide ==不==抑制甲狀腺素釋放；PTU 還擋周邊==T₄ 變 T₃==。
+
+【必背】¹³¹I：==孕婦、哺乳==禁用。
+
+【必背】有留鹽作用的類固醇：==fludrocortisone==。
+
+【必背】aminoglutethimide 擋==膽固醇變 pregnenolone==。
+
+【必背】mifepristone 擋==黃體素==，配 ==misoprostol==。
+
+【必背】finasteride 擋==5α-還原酶==，不是受體。
+
+【必背】停經後骨鬆的 SERM：==raloxifene==；RANKL 抗體：==denosumab==。
+
+【必懂】類固醇造成==高==血糖、骨鬆、潰瘍。
+
+【易錯陷阱】維生素 D 讓血磷==上升==。
+
+【易錯陷阱】repaglinide 腎功能不好的人==可以==用。

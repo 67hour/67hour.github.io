@@ -1,0 +1,23 @@
+血液與淋巴病理
+  貧血
+    小：缺鐵、地中海
+    大：B₁₂、葉酸
+    空：再生不良
+  溶血
+    G6PD
+    PNH：PIGA
+    碎裂：TTP、HUS、DIC
+  流血
+    血小板：ITP
+    因子：血友病
+    TTP：ADAMTS13
+  白血病
+    ALL 小孩
+    AML 大人
+    CLL 老人 CD5
+    CML t(9;22)
+  淋巴瘤
+    Hodgkin：RS
+    濾泡：BCL2
+    Burkitt：MYC
+    MALT：幽門桿菌

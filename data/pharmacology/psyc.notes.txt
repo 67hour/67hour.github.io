@@ -1,0 +1,25 @@
+> **依據：** 普心課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】只擋 serotonin 回收：==fluoxetine、paroxetine、citalopram==（SSRI）。
+
+【必背】也用來戒菸的抗憂鬱藥：==bupropion==，擋 NE 和 ==dopamine== 回收。
+
+【必背】trazodone 擋==5-HT₂==，有助眠作用。
+
+【必背】錐體外症狀最明顯：==haloperidol==；最少：==clozapine==（==D₂== 擋得少）。
+
+【必背】metoclopramide 的主要副作用：==錐體外症狀==。
+
+【必背】躁期不適合單獨用：==fluoxetine==。
+
+【必背】disulfiram：擋==aldehyde dehydrogenase==。
+
+【必背】varenicline：==菸鹼==受體部分致效劑。
+
+【必懂】methadone 是 μ ==致效==劑，可口服，也會戒斷。
+
+【易錯陷阱】mirtazapine 是==擋== α₂，不是打開。
+
+【易錯陷阱】遲發性運動不能==不==給 benztropine。

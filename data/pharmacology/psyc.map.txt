@@ -1,0 +1,18 @@
+精神與成癮的藥
+  憂鬱
+    SSRI：fluoxetine
+    SNRI：duloxetine
+    TCA：抗膽鹼、心臟
+    bupropion：戒菸
+    MAOI：起司
+  精神病
+    haloperidol：EPS
+    clozapine：驗血
+    NMS：硬、燒
+  躁鬱
+    lithium：窄、尿崩
+  成癮
+    methadone
+    naloxone：急救
+    disulfiram：酒
+    varenicline：菸

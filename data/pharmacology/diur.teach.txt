@@ -1,0 +1,42 @@
+> 利尿劑就是**把鈉留在尿裡**，水跟著走。擋在哪一段，決定它多強，也決定鉀和鈣往哪邊跑。所以先把腎小管四段走一遍。
+::story 腎小管每段收什麼[[renal-endo-repro/renal-physio]]。||為什麼同樣利尿，有的高血鈣、有的低血鈣？||降壓和心衰竭怎麼選[[card]]。
+::because 鈉在前段沒被收回，就流到後段 > 集尿管拚命收鈉，順手把鉀丟出去 > 所以前段的利尿劑都會低血鉀 > 只有擋在集尿管本身的，才會把鉀留住
+依據：大二下腎臟課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 四段四類
+| 位置 | 藥 | 擋什麼 | 鉀和鈣 | 特別的副作用 |
+|---|---|---|---|---|
+| **近曲小管** | **acetazolamide** | 碳酸酐酶 | 鉀低 | **代謝性酸中毒**、手麻、結石 |
+| **亨利氏環上升支** | **furosemide、bumetanide、torsemide** | **Na⁺/K⁺/2Cl⁻** | 鉀低、血鈣**低** | **耳毒性**、低血鎂 |
+| **遠曲小管** | **thiazide**：chlorothiazide、indapamide、metolazone | **Na⁺/Cl⁻** | 鉀低、血鈣**高** | **高尿酸、高血糖、高血脂**、低血鈉 |
+| **集尿管** | **amiloride、triamterene** | ENaC（鈉的門） | 鉀**高** | |
+| **集尿管** | **spironolactone、eplerenone** | 醛固酮 | 鉀**高** | spironolactone：**男性乳房變大** |
+::draw neph|利尿劑擋在哪一段|從左到右是尿走的方向。每段下面是代表藥。示意圖。
+::q px-diur-1,px-diur-2
+## 2. 每一類什麼時候用
+**acetazolamide**：青光眼、高山症、鹼中毒。利尿力很弱。
+**環利尿劑**：最強。**肺水腫**、腎衰竭、高血鈣。
+**thiazide**：高血壓第一線之一；它讓**鈣留在身體**，所以用在**尿鈣太多的結石**、**骨質疏鬆**；還能治**腎因性尿崩症**（先讓身體有點缺水，前段就多收）。**痛風的人不適合**，尿酸會更高。chlorothiazide 也有一點擋碳酸酐酶。
+**留鉀的**：原發性醛固酮過多（**spironolactone**，手術前先用）、肝硬化腹水、心衰竭。**高血鉀的人不能用**。
+**eplerenone** 比較專一，乳房副作用少；心肌梗塞後的心衰竭可用。
+**mannitol**：滲透性，降腦壓；心衰竭不能用。
+::q px-diur-3
+## 3. 只排水不排鈉：vaptan
+| 藥 | 擋哪裡 | 怎麼給 |
+|---|---|---|
+| **tolvaptan** | **V₂** | **口服** |
+| conivaptan | V₁a＋V₂ | 靜脈 |
+用在 **SIADH、低血鈉**。升太快會傷橋腦的髓鞘。
+**desmopressin** 是相反的：打開 V₂，治中樞性尿崩、尿床；也讓內皮放出**第八因子和 vWF**。
+## 4. 腎素這條路，四個地方可以擋
+::flow renin 切 angiotensinogen|**aliskiren** 直接擋 renin > ACE 把 I 變 II|**-pril**（enalapril、captopril） > II 碰 AT₁|**-sartan**（losartan、valsartan） > 醛固酮|spironolactone
+| | ACE 抑制劑 | ARB |
+|---|---|---|
+| bradykinin | **變多** → **乾咳、血管性水腫** | 不變 |
+| 共同 | **高血鉀**、**懷孕不能用**、雙側腎動脈狹窄會腎衰竭 | |
+好處：**糖尿病腎病變**、**心衰竭**（減慢心室變大、延長壽命）、心肌梗塞後。
+**sacubitril** 擋 **neprilysin**，讓 **ANP、BNP** 留久一點，血管開、排鈉。它也會讓 **angiotensin II 變多**，所以**一定配 valsartan**；**bradykinin 也會變多**，所以**不能和 ACE 抑制劑一起用**，會血管性水腫。
+注意：sacubitril 是**不讓 BNP 被拆**，它自己**不會去開 BNP 的受體**。
+**bradykinin B₂** 受體的拮抗劑 **icatibant**，用來治**遺傳性血管性水腫**。
+::q px-diur-4,px-diur-5
+## 5. 臨床：吃降壓藥，一直咳
+::case 54 歲女性三週前開始吃 enalapril，血壓降了，但是整天乾咳，沒有發燒、沒有痰。肺的 X 光正常。 || 為什麼換成 losartan 就好？ || ACE 除了做 angiotensin II，也負責拆 bradykinin > 擋住 ACE，bradykinin 堆在氣管，刺激咳嗽 > ARB 是在最後一步擋 AT₁，不碰 ACE > bradykinin 照常被拆，就不咳 || 乾咳大約一成的人會有，亞洲人更多。如果是嘴唇或舌頭腫，就是血管性水腫，要馬上停而且以後都不能再吃 ACE 抑制劑。 || 來源|

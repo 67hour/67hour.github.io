@@ -1,0 +1,25 @@
+> **依據：** 112 學年藥理共筆（抗腫瘤藥物）、歷年藥理考古、110～115 年一階國考。
+
+## 一頁重點
+
+【必背】5-FU：==thymidylate synthase==；methotrexate：==DHFR==。
+
+【必背】irinotecan：==topo I==；etoposide、doxorubicin：==topo II==。
+
+【必背】vinca 不讓微管==組起來==；taxane 不讓微管==拆掉==。
+
+【必背】cyclophosphamide 要==CYP450== 活化，會==出血性膀胱炎==，用==mesna==。
+
+【必背】doxorubicin：==心臟==，用==dexrazoxane==；bleomycin：==肺==；vincristine：==神經==；cisplatin：==腎、耳==。
+
+【必背】trastuzumab、pertuzumab：==HER2==；cetuximab：==EGFR==，==KRAS== 突變無效。
+
+【必背】PD-1：==pembrolizumab、nivolumab==；PD-L1：==atezolizumab、avelumab==。
+
+【必背】抗 CD19 的 CAR-T：==tisagenlecleucel==。
+
+【必懂】CHOP 裡專打 M 期的是==vincristine==。
+
+【易錯陷阱】oxaliplatin 對 carboplatin 抗藥的癌==可能還有效==。
+
+【易錯陷阱】aromatase 抑制劑對==沒有 ER/PR== 的乳癌無效。

@@ -1,0 +1,21 @@
+交感神經的藥
+  受體
+    α₁：血管縮
+    α₂：煞車
+    β₁：心
+    β₂：氣管
+    β₃：膀胱
+    D₁：腎血管
+  致效
+    epi：過敏
+    NE：敗血
+    midodrine：站不住
+    mirabegron
+    clonidine
+  阻斷
+    -osin：攝護腺
+    -olol：心
+    labetalol：兩種
+  眼
+    latanoprost
+    timolol

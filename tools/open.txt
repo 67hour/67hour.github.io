@@ -15,6 +15,7 @@
 = Q|OpenStax College Physics 2e|OpenStax|CC BY-NC-SA 4.0
 = C|OpenStax Chemistry 2e|OpenStax|CC BY 4.0
 = G|OpenStax Organic Chemistry（McMurry 10e）|OpenStax|CC BY-NC-SA 4.0
+= R|OpenStax Pharmacology for Nurses|OpenStax|CC BY-NC-SA 4.0
 = u|Neuroscience Online|UTHealth McGovern Medical School|免費閱讀，版權屬該校
 = d|Digital Histology|Virginia Commonwealth University|CC BY-NC-SA 4.0
 = w|UNSW Embryology|UNSW（Hill）|免費閱讀，不可轉載
@@ -666,3 +667,121 @@ G|22 Carbonyl Alpha-Substitution Reactions|https://openstax.org/books/organic-ch
 G|23 Carbonyl Condensation Reactions|https://openstax.org/books/organic-chemistry/pages/23-why-this-chapter
 # orgo/poly
 G|31 Synthetic Polymers|https://openstax.org/books/organic-chemistry/pages/31-why-this-chapter
+# pathology/cell
+A|3.5 Cell Growth and Division|https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division
+# pathology/infl
+M|17.5 Inflammation and Fever|https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever
+# pathology/hemo
+A|20.3 Capillary Exchange|https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange
+A|18.5 Hemostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis
+# pathology/gene
+B|13.2 Chromosomal Basis of Inherited Disorders|https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+# pathology/immu
+M|19.1 Hypersensitivities|https://openstax.org/books/microbiology/pages/19-1-hypersensitivities
+# pathology/neop
+B|10.4 Cancer and the Cell Cycle|https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle
+# pathology/envi
+N|3.1 Vitamins|https://openstax.org/books/nutrition/pages/3-1-vitamins
+# pathology/cvs
+h|7 Ischemic Heart Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-7-ischemic-heart-disease/
+h|4 Valvular Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-4-valvular-disease/
+h|6 Congenital Heart Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-6-congenital-heart-disease/
+# pathology/resp
+l|5 Airflow and Airway Resistance|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/airflow-and-airway-resistance/
+l|13 Ventilation and Perfusion|https://pressbooks.lib.vt.edu/pulmonaryphysiology/chapter/ventilation-and-perfusion/
+# pathology/heme
+A|18.5 Hemostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis
+# pathology/gut
+A|23.4 The Stomach|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach
+# pathology/hepa
+A|23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+# pathology/rena
+A|25.4 Microscopic Anatomy of the Kidney|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney
+# pathology/repr
+A|27.2 Anatomy and Physiology of the Ovarian Reproductive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system
+# pathology/endo
+A|17.4 The Thyroid Gland|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland
+A|17.5 The Parathyroid Glands|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands
+# pathology/bone
+A|6.6 Exercise, Nutrition, Hormones, and Bone Tissue|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-exercise-nutrition-hormones-and-bone-tissue
+A|9.4 Synovial Joints|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints
+# pathology/cns
+A|13.3 Circulation and the Central Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system
+n|2 Neurotransmitters: ACh, glutamate, GABA, and glycine|https://pressbooks.lib.vt.edu/neuroscience/chapter/neurotransmitters-ach-glutamate-gaba-and-glycine/
+# pharmacology/basi
+R|2.2 Pharmacokinetics and Pharmacodynamics|https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics
+R|1.2 Drug Sources, Forms, and Names|https://openstax.org/books/pharmacology/pages/1-2-drug-sources-forms-and-names
+# pharmacology/symp
+R|25.1 Adrenergics and Anticholinergics|https://openstax.org/books/pharmacology/pages/25-1-adrenergics-and-anticholinergics
+R|18.4 Beta-Adrenergic Blockers|https://openstax.org/books/pharmacology/pages/18-4-beta-adrenergic-blockers
+A|15.2 Autonomic Reflexes and Homeostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis
+# pharmacology/para
+R|10.2 Cholinergic Drugs|https://openstax.org/books/pharmacology/pages/10-2-cholinergic-drugs
+R|35.2 Urinary Antispasmodics, Antimuscarinics, and Anticholinergics|https://openstax.org/books/pharmacology/pages/35-2-urinary-antispasmodics-antimuscarinics-and-anticholinergics
+A|15.3 Central Control|https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control
+# pharmacology/diur
+R|34.1 Introduction to Diuretics|https://openstax.org/books/pharmacology/pages/34-1-introduction-to-diuretics
+R|34.2 Loop Diuretics|https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics
+R|18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors|https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors
+A|25.8 Endocrine Regulation of Kidney Function|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function
+# pharmacology/card
+R|18.1 Hypertension and Angina|https://openstax.org/books/pharmacology/pages/18-1-hypertension-and-angina
+R|18.5 Calcium Channel Blockers|https://openstax.org/books/pharmacology/pages/18-5-calcium-channel-blockers
+R|19.1 Heart Failure|https://openstax.org/books/pharmacology/pages/19-1-heart-failure
+R|17.1 Introduction to Dysrhythmias|https://openstax.org/books/pharmacology/pages/17-1-introduction-to-dysrhythmias
+h|1 Arrhythmias|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-1-arrhythmias/
+# pharmacology/bloo
+R|20.2 Anticoagulants|https://openstax.org/books/pharmacology/pages/20-2-anticoagulants
+R|20.3 Antiplatelets|https://openstax.org/books/pharmacology/pages/20-3-antiplatelets
+R|21.2 Statins (HMG-CoA Reductase Inhibitors) and PCSK9 Inhibitors|https://openstax.org/books/pharmacology/pages/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors
+A|18.5 Hemostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis
+# pharmacology/cnsd
+R|12.1 Epilepsy and Anticonvulsant Drugs|https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs
+R|11.2 Anti-Parkinsonian Drugs|https://openstax.org/books/pharmacology/pages/11-2-anti-parkinsonian-drugs
+R|13.4 Anxiolytics and Sedative-Hypnotics|https://openstax.org/books/pharmacology/pages/13-4-anxiolytics-and-sedative-hypnotics
+R|10.4 Alzheimer’s Drugs|https://openstax.org/books/pharmacology/pages/10-4-alzheimers-drugs
+n|4 Amino acid metabolism and specialized products|https://pressbooks.lib.vt.edu/neuroscience/chapter/amino-acid-metabolism-and-specialized-products/
+# pharmacology/psyc
+R|13.1 Antidepressants|https://openstax.org/books/pharmacology/pages/13-1-antidepressants
+R|13.2 Antipsychotics|https://openstax.org/books/pharmacology/pages/13-2-antipsychotics
+R|13.3 Mood Stabilizers|https://openstax.org/books/pharmacology/pages/13-3-mood-stabilizers
+R|15.2 Opioid Use Disorder Drugs|https://openstax.org/books/pharmacology/pages/15-2-opioid-use-disorder-drugs
+# pharmacology/anes
+R|14.3 Opioid Agonists and Antagonists|https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists
+R|14.1 Introduction to Pain|https://openstax.org/books/pharmacology/pages/14-1-introduction-to-pain
+n|4 Amino acid metabolism and specialized products|https://pressbooks.lib.vt.edu/neuroscience/chapter/amino-acid-metabolism-and-specialized-products/
+# pharmacology/resp
+R|25.1 Adrenergics and Anticholinergics|https://openstax.org/books/pharmacology/pages/25-1-adrenergics-and-anticholinergics
+R|25.2 Corticosteroids|https://openstax.org/books/pharmacology/pages/25-2-corticosteroids
+R|24.1 Antihistamines and Decongestants|https://openstax.org/books/pharmacology/pages/24-1-antihistamines-and-decongestants
+M|19.1 Hypersensitivities|https://openstax.org/books/microbiology/pages/19-1-hypersensitivities
+# pharmacology/gast
+R|31.2 Histamine Blockers and Proton-Pump Inhibitors|https://openstax.org/books/pharmacology/pages/31-2-histamine-blockers-and-proton-pump-inhibitors
+R|30.1 Antiemetics|https://openstax.org/books/pharmacology/pages/30-1-antiemetics
+R|30.3 Laxatives and Stool Softeners|https://openstax.org/books/pharmacology/pages/30-3-laxatives-and-stool-softeners
+A|23.4 The Stomach|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach
+# pharmacology/horm
+R|28.3 Oral Antidiabetic Drugs|https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs
+R|27.2 Thyroid and Antithyroid Drugs|https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs
+R|26.4 Glucocorticoids and Mineralocorticoids|https://openstax.org/books/pharmacology/pages/26-4-glucocorticoids-and-mineralocorticoids
+R|36.4 Bisphosphonates, Calcium Preparations, Vitamin D, and Estrogen Receptor Modulators|https://openstax.org/books/pharmacology/pages/36-4-bisphosphonates-calcium-preparations-vitamin-d-and-estrogen-receptor-modulators
+A|17.4 The Thyroid Gland|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland
+# pharmacology/pain
+R|6.4 Introduction to the Inflammatory Response and Anti-inflammatory Drugs|https://openstax.org/books/pharmacology/pages/6-4-introduction-to-the-inflammatory-response-and-anti-inflammatory-drugs
+R|14.2 Nonopioid Analgesics|https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics
+R|12.2 Migraine Headaches and Migraine Headache Drugs|https://openstax.org/books/pharmacology/pages/12-2-migraine-headaches-and-migraine-headache-drugs
+# pharmacology/anti
+R|7.2 Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs|https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs
+R|7.5 Introduction to Tuberculosis and Antitubercular Drugs|https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs
+R|7.6 Antiparasitic and Anthelminthic Drugs|https://openstax.org/books/pharmacology/pages/7-6-antiparasitic-and-anthelminthic-drugs
+M|14.3 Mechanisms of Antibacterial Drugs|https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
+# pharmacology/canc
+R|8.1 Introduction to Cancer and Phases of Cancer Therapy|https://openstax.org/books/pharmacology/pages/8-1-introduction-to-cancer-and-phases-of-cancer-therapy
+R|8.2 Chemotherapeutic Drugs|https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs
+R|8.4 Biologic Response Modifiers|https://openstax.org/books/pharmacology/pages/8-4-biologic-response-modifiers
+# pharmacology/immu
+R|6.3 Immunosuppressants, Biologics, Monoclonal Antibodies, and Biosimilar Drugs|https://openstax.org/books/pharmacology/pages/6-3-immunosuppressants-biologics-monoclonal-antibodies-and-biosimilar-drugs
+M|19.4 Immunodeficiency|https://openstax.org/books/microbiology/pages/19-4-immunodeficiency
+# pharmacology/toxi
+R|2.2 Pharmacokinetics and Pharmacodynamics|https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics
+R|15.2 Opioid Use Disorder Drugs|https://openstax.org/books/pharmacology/pages/15-2-opioid-use-disorder-drugs

@@ -1,0 +1,22 @@
+抗微生物的藥
+  細胞壁
+    dicloxacillin：MSSA
+    頭孢一到五代
+    vancomycin：MRSA
+  核糖體
+    30S：amino、tetra
+    50S：macro、clinda
+  葉酸
+    TMP-SMX：肺囊蟲
+  結核
+    INH：B₆
+    rifampin：橘
+  黴菌
+    azole：CYP
+    terbinafine：甲癬
+    ampho：打洞
+  病毒
+    acyclovir：TK
+    foscarnet：不磷酸化
+  瘧疾
+    primaquine：G6PD

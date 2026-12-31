@@ -1,0 +1,52 @@
+> 腦的藥大多在調**興奮和安靜的平衡**：讓 **GABA** 多一點就安靜，擋住**鈉**或**鈣**通道就不亂放電。帕金森是少了 dopamine，補回去就好，但要想辦法讓它進得了腦。
+::story 基底核怎麼讓動作順[[neuroscience/motor]]，突觸[[neuroscience/neuro-intro]]。||levodopa 為什麼一定要配另一顆藥？||情緒和成癮的藥[[psyc]]。
+::because 神經細胞要放電，先開鈉通道 > 擋住一直放電的那些，正常的不太受影響，就能止癲癇 > GABA 打開氯通道，細胞更難放電，人就想睡 > 但全腦都安靜過頭，呼吸也會停
+依據：大二下神經課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 安眠和鎮靜
+**GABA-A** 是氯通道。
+::vs benzodiazepine（-zepam、-zolam）|開得**更頻繁**;黏在 **α 和 γ** 之間;**要有 GABA 才有用**，所以單獨吃比較不會停呼吸 || barbiturate（phenobarbital、thiopental）|開得**更久**;量大時**不用 GABA 也會開**;容易停呼吸;強力誘導 CYP
+| 藥 | 特點 |
+|---|---|
+| **zolpidem、zaleplon** | 也在 GABA-A；**zaleplon 最快、最短**，專治睡不著 |
+| midazolam | 很短，檢查和麻醉前 |
+| **flurazepam、diazepam** | **很長**，隔天昏沉 |
+| **ramelteon、tasimelteon** | **褪黑激素 MT₁、MT₂** 致效 |
+| **suvorexant** | **擋 orexin** |
+| **buspirone** | **5-HT₁A** 部分致效；抗焦慮、**不想睡、不成癮、不加重酒精**；**要幾週** |
+**BZD 過量**：**flumazenil**（長期吃的人會抽搐，要小心）。
+肝不好的老人挑 **lorazepam、oxazepam、temazepam**，直接接上葡萄糖醛酸就排掉。
+**酒精戒斷**用 benzodiazepine。
+::q px-cnsd-1,px-cnsd-2
+## 2. 癲癇
+| 藥 | 怎麼做 | 記住 |
+|---|---|---|
+| **phenytoin** | 鈉 | **牙齦增生**、毛多、走路不穩；**零級動力學**；**誘導 CYP**；愛黏白蛋白；fosphenytoin 比較好溶 |
+| **carbamazepine** | 鈉 | **三叉神經痛**；低血鈉、血球低、**SJS** |
+| **lamotrigine** | 鈉 | **也改善憂鬱**；慢慢加，怕 SJS |
+| **valproate** | 鈉、鈣、GABA 都有 | **畸胎（神經管）**、肝、胰臟；**抑制**代謝 |
+| **ethosuximide** | **T 型鈣**（視丘） | **失神性**發作首選；胃不舒服最多 |
+| **topiramate** | 鈉、GABA、擋麩胺酸 | **變瘦**、結石、腦筋鈍；和 phentermine 合成減肥藥 |
+| levetiracetam | SV2A | 交互作用少；脾氣差 |
+| gabapentin | 鈣通道 α₂δ | 神經痛 |
+**擋鈉的藥是黏在「失活」的通道上，讓它更慢恢復**，不是讓它快一點變好。放電愈兇，擋得愈多。
+**valproate 和 ethosuximide 一起**，後者拆得慢，濃度上升，不是變沒效。
+**Dravet 症候群**（鈉通道壞掉）：擋鈉的藥會**更嚴重**。
+**一直抽（癲癇重積）**：lorazepam 靜脈 → fosphenytoin 或 levetiracetam。
+::q px-cnsd-3,px-cnsd-4
+## 3. 帕金森
+::flow levodopa 吃下去|dopamine 自己進不了腦，levodopa 可以 > 路上被拆|周邊的 **DDC** 和 **COMT** > **carbidopa** 擋 DDC、**entacapone** 擋周邊 COMT|更多進到腦，噁心也少 > 腦裡變 dopamine|**selegiline、rasagiline** 擋 **MAO-B**，留久一點
+| 其他 | |
+|---|---|
+| **ropinirole、pramipexole** | 直接打開 D₂；衝動控制變差（賭博） |
+| amantadine | 放 dopamine、擋 NMDA；腳網狀青斑 |
+| **benztropine、trihexyphenidyl** | **抗膽鹼**，治**抖**；**老人、尿不出來的不適合** |
+**levodopa 用久了**：藥效一陣有一陣沒（on-off）、身體亂扭。
+**巴拉刈（paraquat）**長期接觸和帕金森有關。
+**亨丁頓舞蹈症相反**，要**減少** dopamine：**tetrabenazine**（擋 VMAT2）、haloperidol。**不能給 ropinirole**。
+::q px-cnsd-5
+## 4. 失智和多發性硬化
+**阿茲海默**：donepezil、rivastigmine、galantamine 擋**膽鹼酯酶**；**memantine** 不一樣，擋 **NMDA**。
+**多發性硬化**：**fingolimod** 作用在 **S1P 受體**，**把淋巴球關在淋巴結裡出不來**，腦裡就少；會**心跳變慢**、感染。natalizumab 擋 α₄ 整合素，怕 PML。
+::q px-cnsd-6
+## 5. 臨床：吃了藥，牙齦蓋住半顆牙
+::case 19 歲男性癲癇，吃 phenytoin 三年。牙齦腫到蓋住牙齒。最近劑量只加了一點點，就走路搖晃、眼睛抖。 || 只加一點，為什麼就中毒？ || phenytoin 在治療濃度時，肝的酵素已經快滿了 > 再多一點，酵素處理不完，每小時只能拆固定的量 > 血中濃度就不成比例地往上衝 > 小腦最先受影響，所以搖晃、眼震 || 這叫零級動力學。調劑量要一點一點加，並抽血驗濃度。白蛋白低的人，游離的部分更多，要看游離濃度。 || 來源|

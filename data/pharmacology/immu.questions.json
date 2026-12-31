@@ -1,0 +1,117 @@
+[
+ {
+  "id": "px-immu-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "腎移植病人腎功能一直變差，切片不是排斥，懷疑是藥。最可能是哪一個？",
+  "options": [
+   "sirolimus",
+   "mycophenolate",
+   "tacrolimus",
+   "basiliximab"
+  ],
+  "answer": 2,
+  "explain": "**calcineurin 抑制劑**讓入球小動脈縮，久了會纖維化。",
+  "tags": [
+   "免疫抑制劑與生物製劑"
+  ],
+  "why": [
+   "本身不太傷腎。",
+   "主要是血球和腸胃。",
+   "",
+   "副作用很少。"
+  ]
+ },
+ {
+  "id": "px-immu-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "sirolimus 和 tacrolimus 都綁 FKBP-12，最後擋的東西有什麼不同？",
+  "options": [
+   "sirolimus 擋 mTOR，tacrolimus 擋 calcineurin",
+   "都擋 calcineurin",
+   "sirolimus 擋 IL-2 受體",
+   "兩個都擋 mTOR"
+  ],
+  "answer": 0,
+  "explain": "tacrolimus 讓 IL-2 **做不出來**；sirolimus 讓 IL-2 **沒作用**。",
+  "tags": [
+   "免疫抑制劑與生物製劑"
+  ],
+  "why": [
+   "",
+   "只有 tacrolimus。",
+   "那是 basiliximab。",
+   "只有 sirolimus。"
+  ]
+ },
+ {
+  "id": "px-immu-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "為什麼 mycophenolate 特別傷淋巴球，其他細胞比較沒事？",
+  "options": [
+   "只有淋巴球有 DNA",
+   "它黏在 CD3 上",
+   "它只跑到淋巴結",
+   "淋巴球只能自己從頭做嘌呤，別的細胞可以回收"
+  ],
+  "answer": 3,
+  "explain": "其他細胞有**回收路徑**可以靠。",
+  "tags": [
+   "免疫抑制劑與生物製劑"
+  ],
+  "why": [
+   "都有。",
+   "那是抗體。",
+   "全身都有。",
+   ""
+  ]
+ },
+ {
+  "id": "px-immu-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "下列哪一個「不是」用擋 TNF 來治類風濕關節炎？",
+  "options": [
+   "infliximab",
+   "tocilizumab",
+   "etanercept",
+   "adalimumab"
+  ],
+  "answer": 1,
+  "explain": "**tocilizumab** 擋 **IL-6 受體**。",
+  "tags": [
+   "免疫抑制劑與生物製劑"
+  ],
+  "why": [
+   "抗 TNF 抗體。",
+   "",
+   "TNF 的誘餌受體。",
+   "抗 TNF 抗體。"
+  ]
+ },
+ {
+  "id": "px-immu-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "小孩一吹冷風就發燒、起疹子、關節痛，查出是 cryopyrin（NLRP3）突變。哪一類藥最對症？",
+  "options": [
+   "抗 IL-5",
+   "擋 CD20",
+   "擋 IL-1（如 rilonacept）",
+   "抗 IgE"
+  ],
+  "answer": 2,
+  "explain": "NLRP3 一直開，**IL-1β** 一直放。這叫 **CAPS**。",
+  "tags": [
+   "免疫抑制劑與生物製劑"
+  ],
+  "why": [
+   "那是嗜酸性球氣喘。",
+   "B 細胞的病。",
+   "",
+   "過敏型氣喘。"
+  ]
+ }
+]

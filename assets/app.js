@@ -194,7 +194,7 @@ const openRun=(items,o)=>{const id=newRun(items,o);history.replaceState(history.
 const rank=q=>!S.q[q.key]?0:S.q[q.key].l===0?1:2,byNeed=l=>shuffle(l).sort((a,b)=>rank(a)-rank(b)||isPast(b)-isPast(a));
 /* 每題都對到上課的某一節：r＝[科目/章/s節, 節名]。國考題是用文字比對的，不算進章節統計 */
 /* 逐題讀過、確定課文有教的國考科目 */
-const natSure=k=>/^nat-1\/(anat|embryo|histo|physio|biochem)\//.test(k);
+const natSure=k=>/^nat-1\/(anat|embryo|histo|physio|biochem|path|pharm)\//.test(k);
 const secKey=q=>q.r&&!q.key.startsWith("nat-1/")&&/\/s\d+$/.test(q.r[0])?q.r[0]:null;
 function secStats(qs){
   const m={};for(const q of qs){const k=secKey(q);if(!k)continue;const x=m[k]||=({k,t:q.r[1],qs:[],past:0,done:0,good:0});x.qs.push(q);x.past+=isPast(q);const h=S.q[q.key];if(h){x.done++;x.good+=h.l}}

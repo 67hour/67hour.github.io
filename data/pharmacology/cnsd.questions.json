@@ -1,0 +1,140 @@
+[
+ {
+  "id": "px-cnsd-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "為什麼單獨吃太多 benzodiazepine，比吃太多 barbiturate 不容易停止呼吸？",
+  "options": [
+   "它進不了腦",
+   "它擋的是鈉通道",
+   "它一定要有 GABA 才會打開通道",
+   "它半衰期比較短"
+  ],
+  "answer": 2,
+  "explain": "barbiturate 量大時**自己就能打開**氯通道。但 BZD 加酒精一樣會停呼吸。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "會進。",
+   "不是。",
+   "",
+   "有的很長。"
+  ]
+ },
+ {
+  "id": "px-cnsd-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "司機長期焦慮，希望不要想睡、不要成癮，也不急著馬上有效。最適合？",
+  "options": [
+   "buspirone",
+   "diazepam",
+   "zolpidem",
+   "phenobarbital"
+  ],
+  "answer": 0,
+  "explain": "**buspirone** 開 5-HT₁A，要兩到四週才見效。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "",
+   "想睡、會依賴。",
+   "安眠藥。",
+   "更危險。"
+  ]
+ },
+ {
+  "id": "px-cnsd-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "7 歲女孩上課常突然發呆幾秒，腦波是每秒 3 次的棘慢波。首選藥？",
+  "options": [
+   "phenytoin",
+   "gabapentin",
+   "carbamazepine",
+   "ethosuximide"
+  ],
+  "answer": 3,
+  "explain": "**失神性發作**是視丘的 **T 型鈣通道**在打拍子。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "對失神性沒用，可能更糟。",
+   "沒效。",
+   "可能更糟。",
+   ""
+  ]
+ },
+ {
+  "id": "px-cnsd-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "想懷孕的女性有癲癇，下列哪個最該避免？",
+  "options": [
+   "lamotrigine",
+   "valproate",
+   "levetiracetam",
+   "葉酸"
+  ],
+  "answer": 1,
+  "explain": "**valproate** 會造成**神經管缺損**，也影響孩子智力。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "比較安全。",
+   "",
+   "比較安全。",
+   "要補充，不是要避免。"
+  ]
+ },
+ {
+  "id": "px-cnsd-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "帕金森病人吃 levodopa，為什麼要加 carbidopa？",
+  "options": [
+   "它自己也能變成 dopamine",
+   "它擋住腦裡的 MAO-B",
+   "它擋住腦外面的轉換，讓更多 levodopa 進腦",
+   "它打開 D₂ 受體"
+  ],
+  "answer": 2,
+  "explain": "**carbidopa 進不了腦**，只擋周邊，所以噁心和低血壓也少。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "不行。",
+   "那是 selegiline。",
+   "",
+   "那是 ropinirole。"
+  ]
+ },
+ {
+  "id": "px-cnsd-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "下列哪一個治阿茲海默的藥，機轉和其他三個不同？",
+  "options": [
+   "memantine",
+   "rivastigmine",
+   "galantamine",
+   "donepezil"
+  ],
+  "answer": 0,
+  "explain": "**memantine** 擋 **NMDA** 受體，減少麩胺酸過度刺激。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "",
+   "擋膽鹼酯酶。",
+   "擋膽鹼酯酶。",
+   "擋膽鹼酯酶。"
+  ]
+ }
+]

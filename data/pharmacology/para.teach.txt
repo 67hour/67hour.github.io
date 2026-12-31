@@ -1,0 +1,67 @@
+> 副交感的傳話員是 **acetylcholine（ACh）**。要它多，就直接給，或擋住拆它的酵素；要它少，就蓋住受體。症狀記一句：**多了到處流水，少了到處乾**。
+::story ACh 的受體[[neuroscience/ans]]，神經肌肉接點[[musculoskeletal/muscle-physio]]。||農藥中毒和曼陀羅中毒，為什麼看起來完全相反？||肺的用法[[resp]]，失智[[cnsd]]。
+::because ACh 放出來，幾毫秒就被 acetylcholinesterase 拆掉 > 擋住這個酵素，ACh 到處堆積 > M 受體過頭：流口水、流淚、拉肚子、縮瞳、心跳慢 > N 受體過頭：肌肉先抽再癱，會不能呼吸
+依據：112 學年藥理共筆（膽鹼性藥物）、歷年藥理考古、110～115 年一階國考。
+## 1. 受體和 ACh 的一生
+| 受體 | 在哪 | 打開 |
+|---|---|---|
+| M₁（Gq） | 腦、胃 | 記憶、胃酸 |
+| **M₂（Gi）** | **心臟** | **心跳慢** |
+| **M₃（Gq）** | 平滑肌、腺體、眼 | **流水、縮瞳、支氣管縮、尿出來**；血管內皮放 NO |
+| **Nm** | 骨骼肌 | 收縮 |
+| **Nn** | 神經節、腎上腺髓質 | 兩邊都傳 |
+**擋 ACh 的三步**：
+::flow 做|**hemicholinium** 擋 choline 進來 > 裝袋|vesamicol > 放出|**肉毒桿菌毒素**剪掉 SNAP-25，**ACh 放不出來**（除皺、眼皮抽動、斜頸）
+::q px-para-1
+## 2. 直接打開 M
+| 藥 | 特點 | 用途 |
+|---|---|---|
+| **bethanechol** | 只開 M，**幾乎不碰 N**，不怕酵素 | 手術後尿不出來、腸不動 |
+| carbachol | M 和 N | 青光眼 |
+| methacholine | M | **診斷氣喘**（吸了就縮） |
+| **pilocarpine** | M；不帶電 | 青光眼、**口乾（Sjögren）**；會拉肚子 |
+它們都讓膀胱**收縮**，所以**膀胱過動不能用**。
+## 3. 擋酵素：ACh 變多
+| 藥 | 進腦嗎 | 用途 |
+|---|---|---|
+| edrophonium | 否 | 很短，以前拿來診斷肌無力 |
+| **neostigmine** | **否** | 肌無力、**腸麻痺**、尿滯留、**急性結腸假性阻塞**、解肌肉鬆弛 |
+| **pyridostigmine** | 否 | **肌無力**平常吃 |
+| **physostigmine** | **會** | **atropine 中毒**；不適合治肌無力 |
+| **donepezil、rivastigmine、galantamine** | 會 | 阿茲海默 |
+| **有機磷** | 會 | 農藥、沙林；**黏死** |
+neostigmine 會讓**心跳更慢**，心搏過緩的人不能用。
+**有機磷中毒**：流口水、流淚、尿失禁、腹瀉、縮瞳、支氣管一堆水、肌肉跳。
+::flow **atropine**|擋 M，讓肺乾、心跳回來 > **pralidoxime（2-PAM）**|把磷從酵素上拔下來，救肌肉 > 要快|放久了「老化」就拔不下來
+**carbamate** 類農藥自己會掉下來，不用 pralidoxime。**pralidoxime 帶電，進不了腦**；過量自己會讓肌肉沒力。
+::q px-para-2,px-para-3
+## 4. 擋 M：到處乾
+| 藥 | 用途 |
+|---|---|
+| **atropine** | 心跳太慢、有機磷中毒、散瞳 |
+| **scopolamine** | **暈車**、臨終的喉嚨痰音 |
+| tropicamide | 短效散瞳 |
+| **ipratropium（短）、tiotropium（長，24 小時）** | **COPD** |
+| **darifenacin、solifenacin**（M₃ 較專一）、oxybutynin | **膀胱過動** |
+| **benztropine** | 帕金森的抖、抗精神病藥的僵硬 |
+| glycopyrrolate | 不進腦；手術前 |
+**atropine 中毒**：熱得像火爐、紅得像甜菜、乾得像骨頭、瞎得像蝙蝠、瘋得像帽匠。也就是發燒、臉紅、沒汗、看不清、胡言亂語，加上心跳快、**尿不出來**。
+**口水不會變多**，會變乾。
+**不能用在**：**隅角閉鎖性青光眼、攝護腺肥大（排尿困難）**、腸阻塞。
+::q px-para-4,px-para-5
+## 5. 肌肉鬆弛劑
+::vs 去極化：**succinylcholine**|先抽動再癱;最快、最短;**neostigmine 解不了**，反而更久;**高血鉀**（燒傷、癱瘓的人）、**惡性高熱** || 非去極化：rocuronium、vecuronium、pancuronium|擋住 Nm;**neostigmine 或 sugammadex 可以解**
+**惡性高熱**：遺傳的 RYR1 突變，遇到 succinylcholine 或吸入麻醉，肌肉一直放鈣，體溫飆高。解藥 **dantrolene**，擋住 ryanodine 受體。
+**治肌肉僵硬**：
+| 藥 | 在哪作用 |
+|---|---|
+| **baclofen** | **GABA-B** 致效 |
+| diazepam | GABA-A |
+| **tizanidine** | **α₂ 致效**（不是拮抗） |
+| **dantrolene** | 肌肉裡的 **ryanodine 通道** |
+::q px-para-6,px-para-7
+## 6. 國考還會問
+- **重症肌無力不適合 physostigmine**，因為它會進腦。
+- 臨床上選「一天一次、專挑 M₃」的膀胱藥：**darifenacin**。
+## 7. 臨床：果園裡昏倒的老農
+::case 65 歲男性在果園噴藥後，流很多口水和眼淚、尿濕褲子、一直喘。瞳孔像針尖，心跳 45，大腿的肌肉一直跳。 || 先給什麼？要給到什麼時候才夠？ || 農藥是有機磷，把拆 ACh 的酵素黏死 > ACh 在 M 受體堆積，肺裡都是水，會先淹死 > atropine 蓋住 M，要一直加到肺變乾、喘聲不見 > 肌肉的 N 受體 atropine 管不到，要用 pralidoxime 把酵素救回來 || 先脫衣服、沖洗，照顧的人要戴手套。不能只看瞳孔大小決定劑量，要看肺乾了沒。 || 來源|

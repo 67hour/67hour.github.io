@@ -1,0 +1,20 @@
+免疫抑制劑
+  訊號一
+    cyclosporine
+    tacrolimus：腎
+  訊號二
+    abatacept
+  IL-2
+    basiliximab：CD25
+    sirolimus：mTOR
+  DNA
+    mycophenolate：嘌呤
+    azathioprine
+  生物製劑
+    TNF：先驗結核
+    IL-1：anakinra
+    IL-6：tocilizumab
+    IL-12/23
+  小分子
+    JAK
+    PDE4：apremilast

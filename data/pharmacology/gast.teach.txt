@@ -1,0 +1,50 @@
+> 腸胃的藥只有四件事：**少一點胃酸、不要吐、讓它動、讓它停**。先弄清楚胃酸是誰叫出來的，後面全都好記。
+::story 胃酸和腸子怎麼動[[digestive/gi-physio]]。||為什麼 PPI 要飯前吃，而且比 H₂ 拮抗劑強？||化療的噁心[[canc]]。
+::because 組織胺（H₂）、gastrin、ACh（M₃）都叫壁細胞放酸 > 三條路最後都到同一個質子幫浦 > 擋一條，另外兩條還在；擋幫浦，三條都斷 > 幫浦被黏死，要做新的才會再有酸，所以一天一次就夠
+依據：大二下消化課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 少一點胃酸、保護黏膜
+| 藥 | 怎麼做 | 記住 |
+|---|---|---|
+| **PPI**：omeprazole、**pantoprazole** | **黏死 H⁺/K⁺ 幫浦** | **最強**；**胃出血、壓力性潰瘍**首選；久了：C. difficile、低血鎂、骨折、B₁₂ 少 |
+| **H₂ 拮抗劑**：cimetidine、ranitidine、**famotidine（最強）**、**nizatidine（首渡代謝最少）** | 擋 H₂ | **cimetidine 擋 CYP**、男性乳房 |
+| **misoprostol** | **PGE₁** 類似物：少酸、多黏液 | 口服吸收快、**代謝物才有用**、半衰期短；**拉肚子、流產** |
+| sucralfate | 蓋住潰瘍 | 要有酸才有用 |
+| 鉍劑 | 蓋住、殺幽門桿菌 | 黑便 |
+**幽門桿菌**：PPI ＋ clarithromycin ＋ amoxicillin，或加鉍劑的四合一。
+**octreotide（像 somatostatin）**：什麼都少放。用在**食道靜脈曲張出血、類癌、胃泌素瘤、胰島素瘤、肢端肥大**；會**便秘**、膽結石，所以**便秘的人不適合**。
+::q px-gast-1,px-gast-2
+## 2. 不要吐
+| 藥 | 擋什麼 | 什麼時候最好 |
+|---|---|---|
+| **ondansetron**、granisetron、palonosetron | **5-HT₃** | **化療、手術後**；便秘、QT 長 |
+| **aprepitant** | **NK₁**（substance P） | 化療，和上面一起 |
+| **metoclopramide** | D₂；也讓胃動 | 胃輕癱；**錐體外症狀** |
+| **scopolamine**、抗組織胺 | M₁、H₁ | **暈車** |
+| dexamethasone、dronabinol | | 化療輔助 |
+**5-HT 受體**：
+::vs 5-HT₁B/₁D|Gi，cAMP 少;偏頭痛 || 5-HT₂|Gq || **5-HT₃**|**離子通道**;**嘔吐反射** || 5-HT₄|腸子動
+::q px-gast-3
+## 3. 讓它動：便秘
+| 藥 | 怎麼做 |
+|---|---|
+| 纖維、**氧化鎂、lactulose、PEG** | 把水拉進來 |
+| **bisacodyl**、senna | 刺激腸子；**大腸鏡前配 PEG** |
+| **lubiprostone** | **PGE₁ 衍生物**，開**氯通道**；便秘型腸躁症 |
+| **linaclotide** | 開 guanylate cyclase C；便秘型腸躁症，**腹瀉型不能用** |
+| **prucalopride、tegaserod、cisapride** | **5-HT₄** 致效；cisapride 因為心律不整下架 |
+| neostigmine | 急性結腸假性阻塞 |
+**lactulose** 還能治肝腦病變，把氨留在腸子裡。
+**ondansetron 類會讓人更便秘**，不能拿來治便秘。
+## 4. 讓它停：腹瀉
+| 藥 | 怎麼做 |
+|---|---|
+| **loperamide、diphenoxylate** | 腸子的 μ 受體 |
+| **alosetron** | 擋 5-HT₃；**女性、腹瀉型**腸躁症；怕**缺血性腸炎** |
+| **crofelemer** | 擋 **CFTR 氯通道**；**HIV 藥引起的腹瀉** |
+| octreotide、膽酸結合劑 | |
+**血便、發燒的腹瀉不要給 loperamide**，毒素會留在裡面。
+::q px-gast-4,px-gast-5
+## 5. 發炎性腸病
+**mesalamine（5-ASA）**：輕度潰瘍性大腸炎。**類固醇**：急性發作。azathioprine、**infliximab**（TNF）、vedolizumab：比較重的。
+## 6. 臨床：加護病房的病人突然吐黑血
+::case 45 歲男性車禍腦傷，昏迷住加護病房。第三天鼻胃管抽出咖啡色的東西，血紅素掉了 2。 || 腦受傷，為什麼胃會流血？ || 腦壓高，迷走神經太興奮，胃酸大量放出來 > 全身壓力大，胃黏膜的血流變少，黏液做不夠 > 酸就把沒保護的黏膜咬破，淺淺的好多個 > 這叫 Cushing 潰瘍；燒傷後的叫 Curling 潰瘍 || 給靜脈 pantoprazole。加護病房裡裝呼吸器超過兩天、凝血不好的人，本來就要先預防。 || 來源|

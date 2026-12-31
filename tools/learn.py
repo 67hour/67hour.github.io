@@ -47,8 +47,8 @@ def gloss(z):
             for old in out.get(a, []):
                 if set(old[0]) & set(sc) or not sc and not old[0]: bad.append(f"gloss.txt {i}：重複 {a}")
             out.setdefault(a, []).append([sc, p[1], p[2]])
-    # 中文名詞：詞[,別的寫法][@範圍]|英文|說明[|教它的章]。沒寫範圍就是大二下六科
-    blk = [s["id"] for s in IX["subjects"] if s.get("term") == "2-2" and s["id"] != "nat-1"]
+    # 中文名詞：詞[,別的寫法][@範圍]|英文|說明[|教它的章]。沒寫範圍就是大二下六科和病理、藥理
+    blk = [s["id"] for s in IX["subjects"] if s.get("term") == "2-2" and s["id"] != "nat-1"] + [x for x in ("pathology", "pharmacology") if x in SUB]
     for i, l in rows("gloss-zh.txt"):
         if l[0] == "#": continue
         if l[0] == "!":  # 整個字跳過，免得切到中間（蛋白質裡的白質）

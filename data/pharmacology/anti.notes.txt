@@ -1,0 +1,25 @@
+> **依據：** 微免課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】會做 β-lactamase 的 MSSA：==dicloxacillin==。
+
+【必背】amoxicillin 抗藥主要因為==β-lactamase==。
+
+【必背】肺囊蟲首選：==TMP-SMX==；細菌 DHFR：==trimethoprim==。
+
+【必背】8 歲以下不用：==tetracycline 類==（omadacycline）。
+
+【必背】aminoglycoside：==濃度==依賴、有==後抗生素效應==，一天一次。
+
+【必背】terbinafine 擋==squalene epoxidase==，治==甲癬==；azole 擋黴菌的==CYP450==。
+
+【必背】acyclovir 要靠==病毒的 thymidine kinase==。
+
+【必背】不用磷酸化的抗 CMV 藥：==foscarnet==。
+
+【必懂】rifampin 抗藥是==RNA 聚合酶==變了。
+
+【易錯陷阱】ceftazidime ==不能==單獨對付會做 carbapenemase 的菌。
+
+【易錯陷阱】mefloquine 和 quinine ==不能==一起用。

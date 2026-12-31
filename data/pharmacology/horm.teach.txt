@@ -1,0 +1,73 @@
+> 內分泌的藥很規則：**少了就補，多了就擋**。擋有三個地方：不讓它做、不讓它放、不讓它碰到受體。每一種激素都用這三句去套。
+::story 激素怎麼一層一層管[[renal-endo-repro/endo-physio]]，生病的樣子[[pathology/endo]]。||為什麼長期吃類固醇不能突然停？||雌激素和乳癌[[canc]]。
+::because 外面一直給激素，上面的指揮官以為夠了 > 不再叫腺體做事，腺體慢慢縮小 > 這時突然停藥，自己又做不出來 > 所以要慢慢減，讓腺體醒過來
+依據：大二下內分泌課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 糖尿病
+| 類 | 藥 | 怎麼做 | 記住 |
+|---|---|---|---|
+| **胰島素** | lispro、aspart（快）、glargine、degludec（長） | 補 | **第一型一定要用**；低血糖 |
+| **metformin** | | 開 **AMPK**，肝少做糖 | 不變胖、不低血糖；**乳酸中毒**：**酗酒**、腎衰竭、顯影劑 |
+| **sulfonylurea** | glipizide、glimepiride | **關掉 K-ATP 通道** → 放胰島素 | **低血糖**、變胖 |
+| **-glinide** | **repaglinide、nateglinide** | 同上，但短 | **飯後血糖**；**對磺胺過敏可用**；腎不好、老人也可用；配 metformin 可以 |
+| **GLP-1 致效** | **exenatide、liraglutide、semaglutide** | 看血糖放胰島素、胃慢、少吃 | **多半要打針**；瘦；噁心、胰臟炎 |
+| **DPP-4 抑制** | sitagliptin、saxagliptin | 不讓 GLP-1 被拆 | 口服、溫和 |
+| **SGLT2 抑制** | **canagliflozin、empagliflozin、dapagliflozin** | **擋**近曲小管收糖，尿糖 | **護心護腎**；泌尿生殖感染、酮酸中毒 |
+| **TZD** | pioglitazone | 開 **PPAR-γ** | 水腫、**心衰竭**、骨折 |
+| acarbose | | 擋 α-glucosidase | 放屁 |
+（semaglutide 已有口服劑型。考題的選項裡，liraglutide 是要打針的那一個。）
+**低血糖**：清醒喝糖水，昏迷打葡萄糖或 **glucagon**。
+::q px-horm-1,px-horm-2
+## 2. 甲狀腺
+| 藥 | 擋哪一步 |
+|---|---|
+| **methimazole、PTU** | **peroxidase**：碘接不上、接不起來。**不擋釋放**，所以要等幾週 |
+| **PTU** | 再加：**周邊 T₄ 變 T₃**；懷孕**前三個月**用；肝毒性 |
+| 大量碘（KI） | **擋釋放**，快；手術前 |
+| **¹³¹I** | β 射線燒掉；**孕婦、哺乳都不能用**；先吃 KI 會讓它吸不進去 |
+| **propranolol** | 壓心悸，也擋一點 T₄ 變 T₃ |
+**甲狀腺風暴**：propranolol ＋ PTU ＋ 碘（PTU 之後才給）＋ 類固醇。**不能給 levothyroxine**。
+**甲狀腺低下**：**levothyroxine**。甲狀腺拿掉的人要補它，**不能給 methimazole**。
+兩個 thioamide 都可能**顆粒球缺乏**：發燒喉嚨痛就驗血。
+::q px-horm-3
+## 3. 腎上腺皮質
+| | 消炎 | 留鹽 |
+|---|---|---|
+| hydrocortisone | 1 | 1 |
+| prednisolone | 4 | 0.8 |
+| dexamethasone | 25 | 0 |
+| **fludrocortisone** | 10 | **125** |
+**fludrocortisone** 用在**腎上腺不足、一直流失鹽**的人。
+**類固醇長期用**：**高血糖**（不是低血糖）、月亮臉、水牛肩、多毛、**骨鬆**、肌肉變少、**潰瘍**、感染、青光眼白內障、長不高。所以**消化性潰瘍的人不適合**。
+**擋住做 cortisol**（Cushing）：
+::vs ketoconazole|擋好幾個 CYP || **aminoglutethimide**|擋**膽固醇變 pregnenolone** 的第一步 || metyrapone|擋最後一步 || mifepristone|擋受體
+::q px-horm-4
+## 4. 性激素
+| 藥 | 怎麼做 | 用途 |
+|---|---|---|
+| **tamoxifen** | 乳房**擋**雌激素、子宮和骨頭**打開**（SERM） | 乳癌；**子宮內膜癌**、血栓 |
+| **raloxifene** | 骨頭打開、乳房和子宮擋 | **停經後骨鬆**；血栓 |
+| **letrozole、anastrozole** | 擋 **aromatase**，做不出雌激素 | 停經後乳癌；**骨鬆** |
+| clomiphene | 騙下視丘 | 促排卵 |
+| **mifepristone（RU-486）** | **擋黃體素** | 早期流產，**配 misoprostol** |
+| **finasteride** | 擋 **5α-還原酶**，DHT 少 | **攝護腺肥大、禿頭**；**不是擋受體** |
+| flutamide、enzalutamide | 擋雄性素受體 | 攝護腺癌 |
+| leuprolide | GnRH 一直給，反而關掉 | 攝護腺癌、內膜異位 |
+**testosterone** 補充：**HDL 降、LDL 升**、黃疸、男性乳房（一部分變雌激素）、紅血球變多。
+**生長激素**：矮小、Turner、Prader-Willi；**肢端肥大不能用**（它本來就太多）。它的受體是 **JAK/STAT，不是 GPCR**。
+**bromocriptine**：D₂ 致效，治泌乳素瘤。
+::q px-horm-5
+## 5. 骨頭和鈣
+| 藥 | 怎麼做 |
+|---|---|
+| **alendronate**（雙磷酸鹽） | 讓**蝕骨細胞**死掉；**空腹、大杯水、坐著 30 分鐘**，怕食道潰瘍；下巴壞死 |
+| **denosumab** | **RANKL** 抗體 |
+| **teriparatide** | 每天一點 PTH，反而做骨 |
+| romosozumab | 擋 sclerostin |
+| calcitonin | 擋蝕骨細胞 |
+| **維生素 D（calcitriol）** | 腸子收**鈣和磷**，**兩個都升**；高血鈣 |
+| **paricalcitol** | 腎衰竭的次發性副甲狀腺亢進 |
+| cinacalcet | 騙副甲狀腺「鈣夠了」 |
+**會讓骨頭變鬆的藥**：類固醇、**aromatase 抑制劑**、PPI、heparin、phenytoin。
+::q px-horm-6
+## 6. 臨床：停藥三天，倒在地上
+::case 50 歲女性因為類風濕關節炎吃 prednisolone 兩年，覺得臉變圓，自己停了三天。今天感冒發燒後嘔吐、血壓 78/40、血糖 55。 || 為什麼輸液和升壓藥都沒什麼用？ || 兩年來外面一直給類固醇，腦下垂體不放 ACTH > 腎上腺皮質已經萎縮 > 生病時身體需要很多 cortisol，她做不出來 > 沒有 cortisol，血管對交感的訊號沒反應，血壓撐不住 || 這是腎上腺危象，要馬上打 hydrocortisone 100 毫克，不必等驗血結果。平常減量要好幾週到好幾個月。 || 來源|

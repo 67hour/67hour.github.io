@@ -1,0 +1,140 @@
+[
+ {
+  "id": "px-bloo-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人要拔牙，已經停 aspirin 一天。為什麼還是容易流血？",
+  "options": [
+   "aspirin 的半衰期要一週",
+   "aspirin 讓血小板數量變少",
+   "aspirin 擋住維生素 K",
+   "血小板的 COX 被永久黏死，要等新的血小板"
+  ],
+  "answer": 3,
+  "explain": "血小板沒有核，做不出新的 **COX-1**。",
+  "tags": [
+   "血液和血脂的藥"
+  ],
+  "why": [
+   "半衰期很短。",
+   "數量不變，是功能壞。",
+   "那是 warfarin。",
+   ""
+  ]
+ },
+ {
+  "id": "px-bloo-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "吃 dabigatran 的病人腦出血。最專一的解藥是？",
+  "options": [
+   "維生素 K",
+   "idarucizumab",
+   "protamine",
+   "andexanet alfa"
+  ],
+  "answer": 1,
+  "explain": "**idarucizumab** 是抓 dabigatran 的抗體片段。",
+  "tags": [
+   "血液和血脂的藥"
+  ],
+  "why": [
+   "解 warfarin。",
+   "",
+   "解 heparin。",
+   "解 Xa 抑制劑。"
+  ]
+ },
+ {
+  "id": "px-bloo-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "剛開始吃 warfarin 第三天，皮膚出現紫黑色壞死。主要是因為哪個先變少？",
+  "options": [
+   "第二因子",
+   "第十因子",
+   "protein C",
+   "antithrombin"
+  ],
+  "answer": 2,
+  "explain": "**protein C** 半衰期短，先沒了，短時間內反而更容易凝。",
+  "tags": [
+   "血液和血脂的藥"
+  ],
+  "why": [
+   "半衰期最長，最慢掉。",
+   "也比較慢。",
+   "",
+   "warfarin 不影響它。"
+  ]
+ },
+ {
+  "id": "px-bloo-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "洗腎病人打 EPO 後，哪一項最要注意？",
+  "options": [
+   "血壓",
+   "血糖",
+   "白血球太多",
+   "骨質流失"
+  ],
+  "answer": 0,
+  "explain": "紅血球多、血變濃，**高血壓和血栓**都會增加。",
+  "tags": [
+   "血液和血脂的藥"
+  ],
+  "why": [
+   "",
+   "影響小。",
+   "它只管紅血球。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "px-bloo-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "三酸甘油脂 1,200，肚子痛剛好。最該先用哪一類藥？",
+  "options": [
+   "statin",
+   "ezetimibe",
+   "cholestyramine",
+   "fibrate"
+  ],
+  "answer": 3,
+  "explain": "**fibrate** 開 PPAR-α，**LPL** 變強，把三酸甘油脂拆掉，避免胰臟炎。",
+  "tags": [
+   "血液和血脂的藥"
+  ],
+  "why": [
+   "主要降 LDL。",
+   "主要降 LDL。",
+   "會讓三酸甘油脂更高。",
+   ""
+  ]
+ },
+ {
+  "id": "px-bloo-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "吃 atorvastatin 兩個月，大腿痛、尿變茶色。最該馬上驗什麼？",
+  "options": [
+   "血糖",
+   "CK（肌酸激酶）",
+   "尿酸",
+   "INR"
+  ],
+  "answer": 1,
+  "explain": "**橫紋肌溶解**：肌肉破掉，肌紅素塞住腎。",
+  "tags": [
+   "血液和血脂的藥"
+  ],
+  "why": [
+   "不急。",
+   "",
+   "無關。",
+   "沒有吃抗凝血。"
+  ]
+ }
+]

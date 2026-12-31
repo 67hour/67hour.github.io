@@ -1,0 +1,24 @@
+腫瘤總論
+  名字
+    -oma 良性（有例外）
+    carcinoma 上皮
+    sarcoma 間葉
+  惡性的證據
+    轉移最可靠
+    侵犯
+    不正常分裂
+  搬家
+    E-cadherin 掉
+    癌走淋巴、肉瘤走血
+  油門
+    RAS、HER2、MYC
+    轉位：血癌
+  煞車
+    RB、p53、APC
+    兩次打擊
+  兇手
+    HPV、EBV、HBV
+    黃麴、UV、石綿
+  副腫瘤
+    鱗狀：高血鈣
+    小細胞：ACTH、ADH

@@ -1,0 +1,57 @@
+> 中毒的病人先救**呼吸和循環**，再想是什麼毒。看**瞳孔、皮膚、心跳**三樣就能猜出大半。解毒劑不多，一個一個配好就是分數。
+::story 副交感中毒長什麼樣[[para]]，鴉片[[anes]]。||同樣是昏迷，怎麼從外表猜出吃了什麼？||重金屬傷哪裡[[pathology/envi]]。
+::because 毒常常不是原本那個東西，而是代謝後的產物 > 甲醇變甲酸傷眼睛，乙二醇變草酸傷腎，普拿疼變 NAPQI 傷肝 > 所以解毒有三種做法：擋住代謝、補上被用光的、把毒抓走 > 越早越有效
+依據：112 學年藥理共筆、110～115 年一階國考。
+## 1. 看外表猜
+| 症候群 | 瞳孔 | 皮膚 | 其他 | 例 |
+|---|---|---|---|---|
+| **膽鹼** | **小** | 濕 | 到處流水、心跳慢 | 有機磷 |
+| **抗膽鹼** | **大** | **乾、紅** | 發燒、尿不出、胡言亂語 | atropine、抗組織胺 |
+| **交感** | **大** | **濕** | 高血壓、心跳快 | cocaine、安非他命 |
+| **鴉片** | **針尖** | 正常 | **呼吸慢** | 嗎啡、海洛因 |
+| **鎮靜** | 正常 | 正常 | 昏睡 | BZD、酒 |
+| serotonin | 大 | 濕 | 反射很強、抽動 | SSRI＋MAOI |
+抗膽鹼和交感都是大瞳孔，**差在流不流汗**。
+::q px-toxi-1
+## 2. 解毒劑配對
+| 毒 | 解藥 |
+|---|---|
+| **acetaminophen** | **N-acetylcysteine**：補 **glutathione** |
+| **鴉片** | **naloxone** |
+| benzodiazepine | flumazenil |
+| **甲醇、乙二醇** | **fomepizole**：擋 **alcohol dehydrogenase** |
+| **有機磷** | atropine＋pralidoxime |
+| atropine | physostigmine |
+| **β 阻斷劑** | **glucagon** |
+| 鈣阻斷劑 | 鈣、高劑量胰島素 |
+| **digoxin** | digoxin 抗體 |
+| warfarin／heparin | 維生素 K／protamine |
+| dabigatran／Xa 抑制劑 | idarucizumab／andexanet alfa |
+| **氰化物** | hydroxocobalamin；nitrite＋thiosulfate |
+| 一氧化碳 | **100% 氧**、高壓氧 |
+| 變性血紅素 | **methylene blue** |
+| 三環抗憂鬱藥 | 碳酸氫鈉 |
+| 局部麻醉 | 脂肪乳劑 |
+| isoniazid 抽搐 | 維生素 B₆ |
+::q px-toxi-2,px-toxi-3
+## 3. 重金屬和螯合劑
+| 金屬 | 樣子 | 抓它的藥 |
+|---|---|---|
+| **鉛** | 小孩肚子痛、變笨、貧血（嗜鹼性斑點）；大人**垂腕** | **succimer（口服）**、EDTA、dimercaprol |
+| **汞（元素、蒸氣）** | **手抖、牙齦口炎、肢痛、害羞易怒、肺炎** | succimer、dimercaprol（**有機汞不用後者**，會帶進腦） |
+| **砷** | 大蒜味、水瀉、指甲白線、烏腳病 | dimercaprol、succimer |
+| **鐵** | 小孩吃媽媽的鐵劑：吐血 → 好像沒事 → 休克、肝壞 | **deferoxamine**（尿變酒紅色）；長期輸血用 deferasirox |
+| **銅** | Wilson | **penicillamine**、trientine、鋅 |
+| **鉈、放射性銫** | 掉頭髮、神經痛 | **Prussian blue**，**從大便排出** |
+**dimercaprol** 要打針、會痛、副作用多，只用在急性嚴重的，**不適合慢性中毒**。unithiol、succimer 是比較好用的親戚。
+::q px-toxi-4,px-toxi-5
+## 4. 把毒弄出去
+**活性碳**：一小時內最有用；**鐵、鋰、酒精、強酸鹼吸不住**。
+**洗腎洗得掉的**：分子小、不愛黏蛋白、**Vd 小**：**lithium、甲醇、水楊酸、theophylline**、乙二醇、barbiturate。**洗不掉的：digoxin**、三環抗憂鬱藥。
+**鹼化尿液**：aspirin、phenobarbital。
+**不要催吐**，尤其強酸鹼和石油類。
+**農藥**：有機磷見副交感章；**paraquat（巴拉刈）** 傷肺，**不要給高濃度氧**。
+::ask aspirin 中毒為什麼一開始呼吸很快？ || 它直接刺激呼吸中樞，先**呼吸性鹼中毒**；接著粒線體能量被放掉，變成**代謝性酸中毒**。兩個混在一起最典型。
+::q px-toxi-6
+## 5. 臨床：喝了假酒，眼前像下雪
+::case 52 歲男性昨晚喝了來路不明的酒，今天頭痛、看東西白茫茫像下雪。動脈血 pH 7.05，陰離子間隙很大。 || fomepizole 為什麼有用？為什麼以前給他喝真酒也行？ || 甲醇本身不太毒 > 肝的 alcohol dehydrogenase 把它變成甲醛，再變甲酸 > 甲酸卡住粒線體，視神經最怕，所以看不見，血也變酸 > 酒精更愛黏這個酵素，喝了就把甲醇擠掉；fomepizole 直接擋住酵素 || 給 fomepizole、葉酸（幫忙拆甲酸），嚴重的洗腎把甲醇和甲酸一起洗掉。乙二醇也是同樣的治法，但它傷的是腎。 || 來源|

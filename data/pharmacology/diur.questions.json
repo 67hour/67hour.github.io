@@ -1,0 +1,117 @@
+[
+ {
+  "id": "px-diur-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "一位病人用某種利尿劑後，血鈣上升、尿酸上升、血鉀下降。它擋在哪裡？",
+  "options": [
+   "近曲小管的碳酸酐酶",
+   "遠曲小管的 Na⁺/Cl⁻",
+   "上升支的 Na⁺/K⁺/2Cl⁻",
+   "集尿管的 ENaC"
+  ],
+  "answer": 1,
+  "explain": "**thiazide** 讓鈣留在身體裡。",
+  "tags": [
+   "利尿劑與腎素系統的藥"
+  ],
+  "why": [
+   "不會讓血鈣上升。",
+   "",
+   "血鈣會下降。",
+   "血鉀會上升。"
+  ]
+ },
+ {
+  "id": "px-diur-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "急性肺水腫的病人，尿量要在 20 分鐘內多起來。用哪一種？",
+  "options": [
+   "hydrochlorothiazide",
+   "spironolactone",
+   "靜脈 furosemide",
+   "acetazolamide"
+  ],
+  "answer": 2,
+  "explain": "**環利尿劑**最強，也會馬上打開靜脈，減少回心血量。",
+  "tags": [
+   "利尿劑與腎素系統的藥"
+  ],
+  "why": [
+   "太弱、太慢。",
+   "要好幾天才有效。",
+   "",
+   "很弱。"
+  ]
+ },
+ {
+  "id": "px-diur-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "反覆長鈣結石的人，尿裡的鈣很多。哪一種利尿劑可以減少尿鈣？",
+  "options": [
+   "thiazide",
+   "furosemide",
+   "mannitol",
+   "acetazolamide"
+  ],
+  "answer": 0,
+  "explain": "**thiazide** 讓遠曲小管多收鈣，尿鈣就少。",
+  "tags": [
+   "利尿劑與腎素系統的藥"
+  ],
+  "why": [
+   "",
+   "會讓尿鈣更多。",
+   "不是這個用途。",
+   "反而容易長結石。"
+  ]
+ },
+ {
+  "id": "px-diur-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "為什麼 sacubitril 不能和 enalapril 一起吃？",
+  "options": [
+   "兩個都讓血鉀太低",
+   "會讓心跳太慢",
+   "兩個會互相抵銷",
+   "兩個都讓 bradykinin 變多，會血管性水腫"
+  ],
+  "answer": 3,
+  "explain": "neprilysin 和 ACE **都拆 bradykinin**。換藥要隔 36 小時。",
+  "tags": [
+   "利尿劑與腎素系統的藥"
+  ],
+  "why": [
+   "兩個都不會低血鉀。",
+   "都不影響心跳。",
+   "不會。",
+   ""
+  ]
+ },
+ {
+  "id": "px-diur-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "哪一種情況「最不能」用 ACE 抑制劑？",
+  "options": [
+   "糖尿病腎病變",
+   "懷孕",
+   "慢性心衰竭",
+   "心肌梗塞後"
+  ],
+  "answer": 1,
+  "explain": "會傷胎兒的腎，羊水變少。**ARB 和 aliskiren 也一樣**。",
+  "tags": [
+   "利尿劑與腎素系統的藥"
+  ],
+  "why": [
+   "很適合。",
+   "",
+   "很適合。",
+   "適合。"
+  ]
+ }
+]

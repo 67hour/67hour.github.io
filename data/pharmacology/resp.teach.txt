@@ -1,0 +1,48 @@
+> 氣喘是兩件事：**氣管縮起來**（馬上喘）和**一直發炎**（隨時會再喘）。所以藥也分兩種：**開氣管的**救急，**消炎的**保平安。只用救急的，病會愈來愈重。
+::story 第一型過敏[[micro-immuno/hype]]，氣道阻力[[cardiopulmonary/resp-physio]]。||為什麼一直吸「藍色那支」反而危險？||膽鹼性的藥[[para]]，前列腺素[[pain]]。
+::because 過敏原碰到 IgE，肥大細胞放出組織胺和白三烯，幾分鐘內氣管縮 > 接著叫來嗜酸性球和 Th2，幾小時後又喘一次 > 長期下來氣管壁變厚 > 類固醇擋得住後半段，β₂ 只擋得住前半段
+依據：大二下呼吸課文、微免課文的過敏反應、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 打開氣管
+| 藥 | 怎麼開 | 什麼時候 |
+|---|---|---|
+| **albuterol（SABA）** | β₂，幾分鐘見效 | **急性發作最快最好**，小孩也是；主要在肺，全身吸收少 |
+| **salmeterol、formoterol（LABA）** | β₂，12 小時 | **平時預防，一定配吸入類固醇**；formoterol 起效也快 |
+| **ipratropium（短）、tiotropium（長）** | 擋 M₃ | **COPD** 首選；**有心臟病的老人**，不會讓心跳亂 |
+| **theophylline** | 擋 PDE、**擋 adenosine** | **很窄**，要抽血；吐、**心律不整**、抽搐 |
+| roflumilast | 擋 PDE4 | 重度 COPD |
+ipratropium 只讓平滑肌鬆、黏液少，**不會消炎**。
+支氣管擴張最有效的受體是 **β₂**。
+::q px-resp-1,px-resp-2
+## 2. 消炎和預防
+| 藥 | 怎麼做 |
+|---|---|
+| **吸入類固醇**（budesonide、fluticasone、**ciclesonide**） | 平時控制的主角；**口腔念珠菌**、聲音沙啞 → 吸完漱口。**ciclesonide 要到肺裡被 esterase 打開才有用**，嘴裡副作用少 |
+| **zafirlukast、montelukast** | 擋 **LTD₄ 受體** |
+| **zileuton** | 擋 **5-LOX**，做不出白三烯；肝 |
+| cromolyn | 讓肥大細胞穩定 |
+**阿斯匹靈會引起的氣喘**：COX 被擋，原料全跑去做白三烯。用 montelukast 類。
+::flow 花生四烯酸|兩條路 > COX|前列腺素、TXA₂ > 5-LOX|LTB₄ 叫嗜中性球；**LTC₄、D₄、E₄ 讓氣管縮**
+## 3. 抗體藥
+| 藥 | 抓什麼 | 誰用 |
+|---|---|---|
+| **omalizumab** | **IgE** | 過敏型氣喘、慢性蕁麻疹、食物過敏 |
+| **mepolizumab、reslizumab** | **IL-5** | **嗜酸性球**多的重度氣喘 |
+| benralizumab | IL-5 受體 | 同上 |
+| dupilumab | IL-4 受體 α（IL-4、IL-13） | 異位性皮膚炎、氣喘 |
+| tezepelumab | TSLP | 重度 |
+::vary 考試|112 年考「輕度到中度氣喘最適合的藥」，選項只有 zileuton 和三個 NSAID／前列腺素，答案是 zileuton。 || 現行|現在輕度到中度的第一線是低劑量吸入類固醇，或需要時吸 budesonide-formoterol。白三烯類是替代選擇。 || 差在哪|題目是「四個裡面選一個」，不是說 zileuton 是首選。 || 來源|gina-track1
+::q px-resp-3,px-resp-4
+## 4. 組織胺
+| 受體 | 在哪 | 藥 |
+|---|---|---|
+| **H₁** | 血管、支氣管、腦 | 抗過敏 |
+| **H₂** | 胃壁細胞 | 降胃酸 |
+| H₃ | 腦 | 嗜睡症 |
+::vs 第一代：**diphenhydramine**、chlorpheniramine、doxylamine|**會進腦**，想睡;抗膽鹼：口乾、尿不出來;暈車、**助眠**;**錐體外症狀**也用它 || 第二代：loratadine、cetirizine、fexofenadine|**不太進腦**;過敏性鼻炎、蕁麻疹
+- **過敏性休克**用 **epinephrine**，它是**生理性**拮抗，不是擋 H₁。
+- H₁ 拮抗劑**對氣喘沒什麼用**；過敏性鼻炎用 H₁，不是 H₂。
+- **cyproheptadine**：擋 H₁＋5-HT₂；冷引起的蕁麻疹、類癌、serotonin 症候群。
+- **懷孕想吐**：**doxylamine ＋ 維生素 B₆（Diclegis）**。
+::q px-resp-5
+## 5. 臨床：那支藍色吸藥，一個月用掉三罐
+::case 16 歲男生氣喘，每天吸 albuterol 七八次，家裡沒有其他藥。昨晚吸了二十下還是喘，送急診。 || 他明明很認真用藥，錯在哪裡？ || albuterol 只讓平滑肌鬆開，沒碰到發炎 > 發炎一直在，氣管愈來愈腫、黏液愈來愈多 > β₂ 受體一直被刺激，也會變鈍 > 等到真的塞住，開平滑肌也沒用了 || 他需要每天吸的類固醇。一個月用超過一罐 albuterol，就是控制不好的警訊，也和氣喘死亡有關。 || 來源|

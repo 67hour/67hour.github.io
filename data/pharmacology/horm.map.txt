@@ -1,0 +1,22 @@
+內分泌的藥
+  糖尿病
+    metformin：AMPK
+    -glinide、SU：K-ATP
+    GLP-1：針、瘦
+    SGLT2：尿糖
+    TZD：水腫
+  甲狀腺
+    PTU：T₄→T₃
+    碘：擋釋放
+    ¹³¹I
+  皮質
+    fludro：鹽
+    停藥要慢
+  性
+    tamoxifen
+    letrozole：骨鬆
+    RU-486
+    finasteride
+  骨
+    alendronate
+    denosumab：RANKL

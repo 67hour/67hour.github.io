@@ -1020,3 +1020,153 @@ HDPE@orgo|高密度聚乙烯|鏈很直，排得緊，比較硬。
 LDPE@orgo|低密度聚乙烯|分岔很多，軟，做塑膠袋。
 CFC@orgo|氟氯碳化物|以前的冷媒，飄到高空會毀掉臭氧。
 MCPD@orgo|單氯丙二醇|用鹽酸煮醬油時的副產物，可能致癌。
+# ── 病理學
+ABC@pathology|動脈瘤樣骨囊腫|骨頭裡一格一格裝血的良性病變。
+AGE@pathology|糖化終產物|糖黏在蛋白上變硬的東西，會傷血管。
+AIH@pathology|自體免疫性肝炎|免疫打肝細胞，漿細胞很多。
+PBC@pathology|原發性膽汁性膽管炎|免疫打肝裡的小膽管，多在中年女性。
+PSC@pathology|原發性硬化性膽管炎|膽管一段一段結疤，像串珠，和潰瘍性大腸炎有關。
+HCC@pathology|肝細胞癌|肝細胞變成的癌，多半先有肝硬化。
+FNH@pathology|局部結節性增生|肝的良性結節，中間有星狀的疤。
+HNF@pathology|肝細胞核因子|肝裡管基因開關的蛋白。
+ALH@pathology|不典型小葉增生|乳房小葉裡的細胞長得怪，以後乳癌風險高四五倍。
+ADH@pathology/repr|不典型乳管增生|乳管裡的細胞長得怪，以後乳癌風險高四五倍。
+ALK@pathology|ALK 激酶|有些肺腺癌的這個基因接錯，有標靶藥。
+EGFR@pathology|表皮生長因子受體|叫細胞分裂的受體。不抽菸的肺腺癌常有突變，有標靶藥。
+KRAS@pathology|KRAS|傳「快分裂」訊號的蛋白，突變後一直開著。胰臟癌、大腸癌常見。
+BRAF@pathology|BRAF|KRAS 下面那一棒。黑色素瘤、甲狀腺乳突癌常突變。
+PTEN@pathology|PTEN|抑癌基因，壞了細胞就一直活。第一型子宮內膜癌常見。
+APC@pathology|APC 基因|管大腸上皮分裂的煞車，壞了會長滿息肉。
+VHL@pathology|VHL 基因|負責拆掉 HIF。壞了就一直長血管，會得腎細胞癌。
+RET@pathology|RET 基因|致癌基因，MEN2 和甲狀腺髓質癌會突變。
+WT1@pathology|WT1 基因|腎臟發育要用，壞了會長 Wilms 瘤。
+BRCA@pathology|BRCA 基因|修 DNA 斷裂的工人，壞了容易得乳癌、卵巢癌。
+MYC@pathology|MYC|叫細胞快分裂的蛋白，Burkitt 淋巴瘤裡一直開著。
+MDM2@pathology|MDM2|把 p53 拆掉的蛋白，太多就等於 p53 壞了。
+IDH1,IDH@pathology/cns|異檸檬酸去氫酶|腦膠質瘤有這個突變的，活得比較久。
+MSI@pathology|微衛星不穩定|DNA 重複小段的長度亂掉，代表配錯修復壞了。
+FAP@pathology|家族性腺瘤性息肉症|APC 壞掉，大腸長上千顆息肉。
+HNPCC@pathology|遺傳性非息肉大腸癌|就是 Lynch 症候群，配錯修復基因壞掉。
+GIST@pathology|腸胃道基質瘤|從 Cajal 細胞長出的腫瘤，KIT 陽性。
+MALT@pathology|黏膜淋巴組織|黏膜裡的淋巴組織，胃裡的多半是幽門桿菌叫來的。
+DLBCL@pathology|瀰漫性大 B 細胞淋巴瘤|最常見的淋巴瘤，長得快。
+ALL@pathology/heme|急性淋巴性白血病|小孩最常見的癌。
+AML@pathology/heme|急性髓性白血病|大人的急性白血病，可見 Auer 小棒。
+AML@pathology/rena|血管平滑肌脂肪瘤|腎的良性腫瘤，血管、肌肉、脂肪混在一起，會自己出血。
+APL@pathology|急性前骨髓性白血病|AML 的一型，t(15;17)，會 DIC，用維生素 A 酸治。
+CLL@pathology|慢性淋巴性白血病|老人最常見的白血病，長得慢。
+CML@pathology|慢性髓性白血病|t(9;22)，用 imatinib 治。
+MDS@pathology|骨髓化生不良症候群|骨髓做出的血球又少又怪，可能變成 AML。
+PNH@pathology|陣發性夜間血紅素尿症|紅血球少了保護，被補體打破。
+ITP@pathology|免疫性血小板低下|抗體打自己的血小板。
+TTP@pathology|血栓性血小板低下紫斑症|切 vWF 的酵素被擋，血小板到處黏成塊。
+HUS@pathology|溶血性尿毒症候群|志賀毒素傷內皮，小孩腎衰竭。
+vWD@pathology|類血友病|vWF 不夠，血小板黏不住，最常見的遺傳性出血病。
+HIT@pathology|肝素引起的血小板低下|對肝素產生抗體，血小板變少卻長血栓。
+TMA@pathology|血栓性微血管病變|小血管塞滿血小板小血栓，紅血球被切碎。
+GPA@pathology|肉芽腫併多血管炎|鼻竇、肺、腎的血管炎，c-ANCA。
+MPA@pathology|顯微多血管炎|小血管炎，沒有肉芽腫，p-ANCA。
+EGPA@pathology|嗜酸性肉芽腫併多血管炎|有氣喘和嗜酸性球的血管炎。
+PAN@pathology|結節性多動脈炎|中型動脈的血管炎，不傷肺，和 B 肝有關。
+NBTE@pathology|非細菌性血栓性心內膜炎|瓣膜上沒有菌的小血栓，癌症末期會有。
+IPF@pathology|特發性肺纖維化|找不到原因的肺結疤，老年男性多。
+SFT@pathology|孤立性纖維瘤|常在胸膜的腫瘤，STAT6 陽性。
+BPH@pathology|良性攝護腺增生|攝護腺中間那區變大，壓住尿道。
+PSA@pathology|攝護腺特異抗原|攝護腺做的蛋白，癌、發炎、增生都會高。
+LSIL@pathology|低度鱗狀上皮內病灶|子宮頸淺層的病毒變化，多半自己會好。
+HSIL@pathology|高度鱗狀上皮內病灶|整層都是壞細胞，要處理。
+PCOS@pathology|多囊性卵巢症候群|不太排卵、雄性素多，內膜一直被雌激素催。
+PSTT@pathology|胎盤部位滋養層瘤|中間型滋養層長的瘤，做 hPL。
+MCD@pathology|微小病變|小孩最常見的腎病症候群，光學顯微鏡看不出來。
+FSGS@pathology|局部節段性腎絲球硬化|一部分腎絲球、每顆的一部分結疤。
+PSGN@pathology|鏈球菌感染後腎炎|喉嚨或皮膚感染一兩週後血尿。
+RPGN@pathology|快速進行性腎炎|幾週內腎就壞掉，看得到新月。
+DDD@pathology|緻密沉積病|補體失控，沉在基底膜裡面。
+ATN@pathology|急性腎小管壞死|缺血或中毒，腎小管死掉，之後可以長回來。
+CIS@pathology|原位癌|壞細胞還關在基底膜裡。
+MEN@pathology|多發性內分泌腫瘤|遺傳病，好幾個內分泌腺一起長瘤。
+IBM@pathology|包涵體肌炎|50 歲以上的肌炎，手指和大腿無力，類固醇沒效。
+GBM@pathology/cns|膠質母細胞瘤|大人最常見的惡性原發腦瘤。
+GBM@pathology/rena|腎絲球基底膜|濾網中間那一層。
+ALS@pathology|肌萎縮側索硬化|上、下運動神經元一起死，就是漸凍人。
+MSA@pathology|多重系統退化|像巴金森，但自主神經和小腦也壞。
+CJD@pathology|庫賈氏病|普利昂造成，幾個月內快速失智。
+PML@pathology|進行性多灶性白質腦病|JC 病毒打寡突細胞，免疫差的人會得。
+Duret@pathology|Duret 出血|腦疝拉扯血管，腦幹出血。
+SAA@pathology|血清類澱粉 A|發炎時肝做的蛋白，長期太多會變類澱粉。
+CEA@pathology|癌胚抗原|大腸癌追蹤用的標記，不能拿來篩檢。
+AFP@pathology|甲型胎兒蛋白|肝癌和卵黃囊瘤會高。
+SIADH@pathology|抗利尿激素分泌不當|ADH 太多，水留住，血鈉變低。小細胞肺癌會有。
+PTHrP@pathology|副甲狀腺素相關蛋白|腫瘤做的假 PTH，讓血鈣變高。鱗狀細胞癌常見。
+TTF-1@pathology|甲狀腺轉錄因子 1|染到代表細胞從肺或甲狀腺來。
+HER2@pathology|HER2 受體|有些乳癌、胃癌太多，有標靶藥。
+CGD@pathology|慢性肉芽腫病|吞噬細胞做不出活性氧，反覆感染。
+MCV@pathology|平均紅血球體積|一顆紅血球多大，分小球、正常、大球。
+TIBC@pathology|總鐵結合能力|血裡還有多少空位可以載鐵，缺鐵時變高。
+PT@pathology|凝血酶原時間|測外在路徑，像第七因子、warfarin。
+aPTT@pathology|活化部分凝血活酶時間|測內在路徑，像第八、第九因子、肝素。
+D-dimer@pathology|D 雙體|血塊被拆掉後的碎片，高代表身體裡正在凝血又溶血。
+# ── 藥理學
+ARB@pharmacology|血管張力素受體阻斷劑|擋 AT₁ 的降壓藥，字尾 -sartan，不會乾咳。
+AT₁@pharmacology|血管張力素第一型受體|angiotensin II 按下它，血管就縮、醛固酮變多。
+ABVD@pharmacology|ABVD 處方|治何杰金淋巴瘤的四種化療藥。
+CHOP@pharmacology|CHOP 處方|治非何杰金淋巴瘤的四種藥。
+FOLFOX@pharmacology|FOLFOX 處方|治大腸癌：leucovorin、5-FU、oxaliplatin。
+CMF@pharmacology|CMF 處方|治乳癌：cyclophosphamide、methotrexate、5-FU。
+CAR-T@pharmacology|嵌合抗原受體 T 細胞|把病人的 T 細胞改裝，讓它認得癌細胞再打回去。
+CAPS@pharmacology|cryopyrin 相關週期症候群|IL-1β 一直放，遇冷就發燒起疹子。
+CGRP@pharmacology|降鈣素基因相關胜肽|偏頭痛時讓腦膜血管打開、會痛的小胜肽。
+BZD@pharmacology|benzodiazepine|讓 GABA-A 更常打開的鎮靜藥，字尾 -zepam、-zolam。
+BLyS@pharmacology|B 細胞刺激因子|讓 B 細胞活著的訊號，狼瘡會擋它。
+CYP2D6@pharmacology|CYP2D6|肝的代謝酵素，把 codeine 變成 morphine，每個人強弱差很多。
+CYP2C9@pharmacology|CYP2C9|肝的代謝酵素，拆 warfarin。
+CYP2C19@pharmacology|CYP2C19|肝的代謝酵素，打開 clopidogrel。
+VKORC1@pharmacology|維生素 K 還原酶|讓維生素 K 能重複用，warfarin 擋的就是它。
+DAD@pharmacology|延遲後去極化|細胞裡鈣太多，剛恢復完又自己跳一下。digoxin 中毒會有。
+DDC@pharmacology|多巴脫羧酶|把 levodopa 變成 dopamine 的酵素，carbidopa 擋腦外面的。
+MAO-B@pharmacology|單胺氧化酶 B|腦裡拆 dopamine 的酵素，selegiline 擋它。
+MAOI@pharmacology|單胺氧化酶抑制劑|不讓單胺被拆的抗憂鬱藥，不能配起司。
+SNRI@pharmacology|血清素與正腎上腺素回收抑制劑|像 venlafaxine、duloxetine，治憂鬱和神經痛。
+TCA@pharmacology|三環抗憂鬱藥|老一代的抗憂鬱藥，口乾、便秘，過量會心律不整。
+NMS@pharmacology|抗精神病藥惡性症候群|發燒、全身像鉛管一樣硬、意識不清，要馬上停藥。
+VMAT2@pharmacology|囊泡單胺轉運體 2|把 dopamine 裝進小泡，tetrabenazine 擋它。
+SJS@pharmacology|史蒂芬強生症候群|藥物引起的皮膚和黏膜大片剝落。
+SERM@pharmacology|選擇性雌激素受體調節劑|在有些器官像雌激素，在有些器官擋住它。
+TZD@pharmacology|thiazolidinedione|開 PPAR-γ 的降血糖藥，會水腫。
+K-ATP@pharmacology|ATP 敏感的鉀通道|β 細胞上的通道，關掉就放胰島素。
+SABA@pharmacology|短效 β₂ 致效劑|像 albuterol，氣喘發作時吸。
+LABA@pharmacology|長效 β₂ 致效劑|像 salmeterol，要和吸入類固醇一起用。
+PDE3@pharmacology|第三型磷酸二酯酶|心臟和血管裡拆 cAMP 的酵素，milrinone 擋它。
+PDE4@pharmacology|第四型磷酸二酯酶|發炎細胞裡拆 cAMP 的酵素。
+PDE5@pharmacology|第五型磷酸二酯酶|拆 cGMP 的酵素，sildenafil 擋它。
+PEG@pharmacology|聚乙二醇|把水留在腸子裡，用來清腸。
+NK₁@pharmacology|神經激肽 1 受體|substance P 的受體，化療後幾天的噁心靠它。
+P2Y₁₂@pharmacology|血小板 ADP 受體|ADP 按下它，血小板就黏得更緊。clopidogrel 擋它。
+INR@pharmacology|國際標準化比值|看 warfarin 夠不夠的數字，一般目標 2～3。
+PCC@pharmacology|凝血酶原複合濃縮物|一瓶濃縮的 II、VII、IX、X，急救 warfarin 出血。
+t-PA@pharmacology|組織型纖維蛋白溶酶原活化劑|把 plasminogen 變成 plasmin，溶血塊。
+G-CSF@pharmacology|顆粒球群落刺激因子|叫骨髓做嗜中性球。
+MTP@pharmacology|微粒體三酸甘油脂轉移蛋白|肝組裝 VLDL 要用的蛋白。
+TMP@pharmacology|trimethoprim|擋細菌的 DHFR。
+SMZ@pharmacology|sulfamethoxazole|磺胺藥，擋細菌做葉酸的前一步。
+MSSA@pharmacology|對 methicillin 敏感的金黃色葡萄球菌|用 dicloxacillin 這類就殺得掉。
+NRTI@pharmacology|核苷類反轉錄酶抑制劑|假的核苷，接上去病毒 DNA 就斷。
+FKBP-12@pharmacology|FK506 結合蛋白|tacrolimus 和 sirolimus 進細胞後先抱住的蛋白。
+CD25@pharmacology|IL-2 受體 α|活化的 T 細胞才有，basiliximab 抓它。
+S1P@pharmacology|鞘胺醇-1-磷酸|淋巴球靠它離開淋巴結，fingolimod 讓它們出不來。
+RYR1@pharmacology|ryanodine 受體|肌肉裡放鈣的門。壞掉會惡性高熱。
+ISA@pharmacology|內在擬交感活性|自己也有一點打開受體的能力。
+ED₅₀@pharmacology|半數有效劑量|一半的人有效的量。
+LD₅₀@pharmacology|半數致死劑量|一半的動物會死的量。
+RU-486@pharmacology|mifepristone|擋黃體素的藥，用在早期流產。
+VEGF@pharmacology|血管內皮生長因子|叫血管長過來的訊號，腫瘤最愛放。
+KRAS@pharmacology|KRAS|EGFR 下面那一棒，突變後自己一直開。
+BRCA@pharmacology|BRCA 基因|修 DNA 斷裂的工人。壞了，PARP 抑制劑就特別有效。
+CML@pharmacology|慢性髓性白血病|BCR-ABL 造成，用 imatinib 治。
+GIST@pharmacology|腸胃道基質瘤|KIT 突變的腫瘤，imatinib 有效。
+ITP@pharmacology|免疫性血小板低下|抗體打自己的血小板。
+HIT@pharmacology|肝素引起的血小板低下|血小板變少卻長血栓，要停肝素。
+vWD@pharmacology|類血友病|vWF 不夠，血小板黏不住。
+PNH@pharmacology|陣發性夜間血紅素尿症|紅血球少了保護，被補體打破。
+SIADH@pharmacology|抗利尿激素分泌不當|ADH 太多，水留住，血鈉變低。
+CYP@pharmacology|細胞色素 P450|肝裡一大群拆藥的酵素。

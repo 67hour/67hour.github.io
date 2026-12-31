@@ -1,0 +1,58 @@
+> 心臟的藥都在調四個旋鈕：**心跳多快、收縮多強、回來的血多少（前負荷）、要推的阻力多大（後負荷）**。看懂藥轉哪一個，就知道給誰、會有什麼副作用。
+::story 心臟週期和前後負荷[[cardiopulmonary/cardiac-cycle]]。||為什麼心衰竭急性期要強心，慢性期卻要讓心臟休息？||利尿和腎素的藥[[diur]]，β 阻斷劑[[symp]]。
+::because 血管一打開，血壓掉 > 身體以為出事，交感讓心跳加快、腎放 renin 留水 > 所以直接開血管的藥，常要配 β 阻斷劑和利尿劑 > 能同時壓住這條反射的藥，才讓病人活比較久
+依據：大二下心臟課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 直接打開血管
+| 藥 | 怎麼開 | 記住 |
+|---|---|---|
+| **-dipine**：nifedipine、amlodipine | 擋血管的鈣 | **反射性心跳快**、腳腫、牙齦增生 |
+| **verapamil、diltiazem** | 也擋**心臟**的鈣 | 心跳**慢**、便秘；**別和 β 阻斷劑一起** |
+| **clevidipine** | 擋鈣 | **靜脈、最短效** |
+| **hydralazine** | 開動脈 | 類狼瘡；孕婦可用 |
+| **minoxidil** | 開鉀通道 | **長毛** |
+| **diazoxide** | 開鉀通道 | **胰島素放不出來 → 高血糖** |
+| **nitroprusside** | 直接給 **NO** | 動脈靜脈都開；久了**氰化物中毒** |
+| **fenoldopam** | **D₁** | 腎的血變多 |
+**孕婦能用**：methyldopa、labetalol、nifedipine、hydralazine。**不能用**：ACE 抑制劑、ARB。
+::q px-card-1
+## 2. cGMP 這條路
+::flow NO|硝酸鹽、nitroprusside、molsidomine > 做 cGMP|**riociguat** 直接打開做它的酵素 > cGMP 讓平滑肌鬆 > PDE5 拆掉 cGMP|**sildenafil、tadalafil** 擋它
+**bosentan** 不走這條，它擋 **endothelin** 受體，治**肺高壓**。肺高壓還可以用前列環素類（**iloprost**、epoprostenol、treprostinil）。
+**硝酸鹽加 sildenafil 絕對不能一起**，血壓會掉到底。
+## 3. 心絞痛
+| 藥 | 主要做什麼 |
+|---|---|
+| **nitroglycerin** | **開靜脈**，回心的血少，**前負荷降**，心臟省力 |
+| β 阻斷劑 | 心跳慢、收縮弱，省氧 |
+| 鈣阻斷劑 | 開冠狀動脈；**血管痙攣型**首選（這時別用 β 阻斷劑） |
+| **ranolazine** | 擋**晚期鈉電流**，細胞裡的鈣就少；QT 會變長 |
+| **nicorandil** | 開**鉀**通道＋放 NO（不是開鈉通道） |
+| ivabradine | 只讓竇房結變慢 |
+**硝酸鹽會耐受**：每天要空出至少 8 小時不用。以前炸藥工廠的工人週一頭痛，平日就不痛，因為耐受了。**nitroprusside 不容易耐受**。
+::q px-card-2
+## 4. 心衰竭
+::vs 讓人活更久|ACE 抑制劑／ARB／**sacubitril-valsartan**;**β 阻斷劑**（carvedilol、bisoprolol、metoprolol）;**spironolactone、eplerenone**;**SGLT2 抑制劑** || 只讓人舒服|利尿劑;**digoxin** || 急性撐一下|dobutamine;**milrinone**（擋 **PDE3**，cAMP 變多，強心又開血管）
+**β 阻斷劑要等穩定了，從很小量開始**。
+**digoxin**：
+::flow 擋住 Na⁺/K⁺ 幫浦 > 細胞裡鈉變多 > Na⁺/Ca²⁺ 交換變慢 > 鈣留在裡面，收縮變強
+也會讓迷走神經變強，房室結變慢，所以能控制心房顫動的心跳。
+**治療指數很窄**。中毒：噁心、**黃綠色視覺**、各種心律不整。異常是**延遲後去極化（DAD）**，不是早期的。**低血鉀更容易中毒**，所以和環利尿劑一起要驗鉀。解藥是 digoxin 抗體；**洗腎沒用**。
+::q px-card-3,px-card-4
+## 5. 心律不整：四類
+| 類 | 擋什麼 | 藥 | 用在 |
+|---|---|---|---|
+| **IA** | 鈉＋鉀 | quinidine、procainamide（狼瘡）、disopyramide | |
+| **IB** | 鈉（弱） | **lidocaine**、mexiletine | **心室**的、梗塞後 |
+| **IC** | 鈉（強） | flecainide、propafenone | 心臟有結構問題**不能用** |
+| **II** | **β** | esmolol、metoprolol | |
+| **III** | **鉀** | **amiodarone、sotalol、dofetilide** | |
+| **IV** | **鈣** | verapamil、diltiazem | 上室性 |
+| 其他 | | **adenosine**、鎂、digoxin | |
+**adenosine**：**不擋鈉，也不擋鉀**，是打開腺苷受體，讓房室結停一下。**陣發性上室心搏過速**首選，半衰期只有十秒。咖啡因、theophylline 會擋它。
+**amiodarone**：四類都做一點。副作用多：**肺纖維化、肝、甲狀腺（含很多碘，也擋 T₄ 變 T₃）**、角膜沉澱、皮膚藍灰。它抑制 CYP，會讓 **warfarin** 過量。**dronedarone** 沒有碘。
+**sotalol** 主要是擋**鉀**，也擋 β。
+**有擋交感的**：amiodarone、sotalol、esmolol。**lidocaine 沒有**。
+**擋鉀的會讓 QT 變長**，可能 torsades de pointes，給**鎂**。
+::q px-card-5,px-card-6
+## 6. 臨床：吃了心臟的藥，看東西黃黃的
+::case 80 歲女性有心房顫動和心衰竭，長期吃 digoxin，最近加了 furosemide。這週吃不下、噁心、看東西有黃色光圈，心跳 42。 || digoxin 沒加量，怎麼會中毒？ || furosemide 讓鉀一直流失 > 鉀平常和 digoxin 搶同一個 Na⁺/K⁺ 幫浦的位子 > 鉀少了，digoxin 就黏得更多 > 老人腎功能又差，排得慢，血中濃度爬高 || 停藥、補鉀和鎂；嚴重的給 digoxin 抗體片段。血鉀已經很高時代表中毒很重。 || 來源|

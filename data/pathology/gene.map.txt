@@ -1,0 +1,22 @@
+遺傳與兒童疾病
+  傳法
+    AD：結構、受體
+    AR：酵素
+    X 隱性：男生
+  單基因
+    Marfan：FBN1
+    高膽固醇：LDLR
+    Tay-Sachs、Gaucher
+    鐵：HFE
+    銅：ATP7B
+  染色體
+    21：Down
+    XXY：Klinefelter
+    45,X：Turner
+  重複變長
+    CGG：Fragile X
+    CAG：亨丁頓
+  兒童
+    早產：肺、腸
+    CF：CFTR
+    母細胞瘤

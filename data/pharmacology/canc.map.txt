@@ -1,0 +1,26 @@
+抗癌藥
+  S 期
+    MTX：DHFR
+    5-FU：TS
+    6-MP：allopurinol
+  M 期
+    vincristine：神經
+    paclitaxel
+  topo
+    I：irinotecan
+    II：etoposide、doxo
+  不挑期
+    cyclophosphamide：膀胱
+    cisplatin：腎耳
+    doxo：心
+  荷爾蒙
+    tamoxifen
+    letrozole
+  標靶
+    imatinib
+    erlotinib
+    bortezomib
+  抗體
+    HER2、EGFR、VEGF
+    PD-1、PD-L1
+    CAR-T：CD19

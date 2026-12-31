@@ -1,0 +1,40 @@
+> 免疫太強要壓：移植怕排斥、自體免疫怕打自己。壓的地方就是 **T 細胞被叫醒的三步**：訊號一、訊號二、IL-2。會背這三步，藥就排好了。
+::story T 細胞怎麼醒來[[micro-immuno/tact]]，移植排斥[[micro-immuno/tran]]。||同樣壓 T 細胞，為什麼有的傷腎、有的不傷？||檢查點是反過來放開煞車[[canc]]。
+::because TCR 看到抗原，細胞裡的鈣升高 > 鈣叫醒 calcineurin，把 NFAT 送進核，做出 IL-2 > IL-2 碰到自己的受體（CD25），走 mTOR 叫細胞分裂 > 分裂要做 DNA，擋嘌呤也行
+依據：微免課文（移植、自體免疫）、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. 移植用的藥
+| 步驟 | 藥 | 怎麼做 | 毒性 |
+|---|---|---|---|
+| 做 IL-2 | **cyclosporine**（綁 cyclophilin）、**tacrolimus**（綁 **FKBP-12**） | 擋 **calcineurin** → NFAT 進不了核 → **IL-2 少** | **腎**、高血壓；cyclosporine：牙齦、毛；tacrolimus：糖尿病 |
+| IL-2 受體 | **basiliximab、daclizumab** | 抓 **CD25** | 很少 |
+| IL-2 之後 | **sirolimus、everolimus**（也綁 FKBP-12） | **擋** **mTOR** | **不傷腎**；血脂高、血球低、傷口慢 |
+| 做 DNA | **mycophenolate** | 擋 **IMP dehydrogenase**，**嘌呤**（鳥糞嘌呤）做不出來 | **嗜中性球低**、拉肚子、畸胎 |
+| | **azathioprine** | 變 **6-MP** | 骨髓；**allopurinol** |
+| 全部 | **類固醇** | 擋 NF-κB | 見內分泌那章 |
+| 訊號二 | **belatacept、abatacept** | CTLA-4-Ig，占住 B7 | |
+cyclosporine 少的是 **IL-2**，不是 IL-1。
+**mycophenolate**：mycophenolic acid 才是**有活性**的；不靠 CYP3A，擋的是**嘌呤**不是嘧啶。
+**sirolimus 和 tacrolimus 綁同一個 FKBP-12，擋的東西卻不同**。
+::q px-immu-1,px-immu-2,px-immu-3
+## 2. 看字尾認抗體
+**-mab** 抗體；**-cept** 是受體做成的誘餌；**-ximab** 有一段老鼠的（比較會過敏）；**-zumab** 大多是人的；**-umab** 全是人的。
+| 擋 | 藥 | 用在 |
+|---|---|---|
+| **TNF** | **infliximab、adalimumab**（抗體）、**etanercept**（誘餌受體） | 類風濕、Crohn、乾癬；**先驗結核和 B 肝** |
+| **IL-1** | **anakinra**（受體拮抗）、**canakinumab**、**rilonacept** | **CAPS**（冷引起的自體發炎）、痛風 |
+| **IL-6** | **tocilizumab** | 類風濕、細胞激素風暴 |
+| **IL-12/23** | **ustekinumab** | 乾癬、Crohn |
+| IL-17 | secukinumab | 乾癬、僵直性脊椎炎 |
+| 訊號二 | **abatacept** | 類風濕；**不是**直接擋 TNF |
+| CD20 | rituximab | 類風濕、淋巴瘤 |
+| BLyS | belimumab | 狼瘡 |
+| α₄ 整合素 | natalizumab | 多發性硬化；PML |
+| C5 | eculizumab | PNH；先打腦膜炎雙球菌疫苗 |
+**小分子**：**tofacitinib** 擋 JAK；**apremilast** 擋 **PDE4**（不是 IL-1）。
+::q px-immu-4,px-immu-5
+## 3. 類風濕關節炎怎麼用
+::flow 先用 **methotrexate**|一週**一次**，補葉酸；傷肝、肺、骨髓；孕婦不能用 > 痛的時候|NSAID、短期類固醇 > 不夠|加 TNF 抑制劑或其他生物製劑、JAK 抑制劑
+hydroxychloroquine：狼瘡、輕的類風濕；要查視網膜。leflunomide 擋**嘧啶**。
+::ask methotrexate 為什麼是「一週一次」而不是每天？ || 治關節炎靠的是讓 **adenosine** 變多來消炎，低劑量一週一次就夠。**每天吃會變成化療劑量，骨髓會垮**，這是有名的用藥錯誤。
+## 4. 臨床：打了生物製劑，開始咳血
+::case 38 歲女性類風濕，打 infliximab 四個月。最近下午發燒、晚上盜汗、瘦了，X 光右上肺有洞。她以前沒得過結核。 || 她沒得過結核，怎麼會跑出來？ || 她可能小時候吸過結核菌，巨噬細胞用肉芽腫把它圍住，從來沒發病 > TNF 是維持肉芽腫這道牆的訊號 > infliximab 把 TNF 拿走，牆就散了 > 睡著的菌跑出來，變成活動性結核 || 開始前要驗 IGRA 或結核菌素、照 X 光，也要驗 B 型肝炎。潛伏結核要先治療至少一個月再打。 || 來源|

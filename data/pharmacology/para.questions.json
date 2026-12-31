@@ -1,0 +1,163 @@
+[
+ {
+  "id": "px-para-1",
+  "source": "期中考古",
+  "num": 1,
+  "stem": "下列哪一種可以阻止 ACh 從神經末梢放出來？",
+  "options": [
+   "hemicholinium",
+   "vesamicol",
+   "肉毒桿菌毒素",
+   "neostigmine"
+  ],
+  "answer": 2,
+  "explain": "肉毒桿菌毒素剪掉 **SNARE**（SNAP-25），小泡不能和膜融合。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "擋的是 choline 進來，做不出 ACh。",
+   "擋的是裝進小泡。",
+   "",
+   "讓 ACh 變多。"
+  ]
+ },
+ {
+  "id": "px-para-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "小孩吃了曼陀羅，發燒、臉紅、皮膚乾、胡言亂語、瞳孔很大。哪個藥能進腦把症狀拉回來？",
+  "options": [
+   "physostigmine",
+   "neostigmine",
+   "atropine",
+   "pralidoxime"
+  ],
+  "answer": 0,
+  "explain": "曼陀羅含 atropine 類。**physostigmine** 不帶電、會進腦，讓 ACh 變多。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "",
+   "帶電，進不了腦。",
+   "會更嚴重。",
+   "是解有機磷的。"
+  ]
+ },
+ {
+  "id": "px-para-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "有機磷中毒的病人給了足夠的 atropine，肺乾了，但肌肉還是沒力、不能呼吸。原因是？",
+  "options": [
+   "病人對 atropine 過敏",
+   "atropine 劑量還不夠",
+   "atropine 進不了腦",
+   "atropine 不管菸鹼性受體"
+  ],
+  "answer": 3,
+  "explain": "骨骼肌是 **Nm** 受體，要靠 **pralidoxime** 救回酵素。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "不像。",
+   "肺乾了就夠了。",
+   "會進腦。",
+   ""
+  ]
+ },
+ {
+  "id": "px-para-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "70 歲男性攝護腺肥大，為了暈車貼了 scopolamine 貼片，隔天最可能出現什麼？",
+  "options": [
+   "一直拉肚子",
+   "尿不出來",
+   "流口水",
+   "瞳孔像針尖"
+  ],
+  "answer": 1,
+  "explain": "擋住 **M₃**，逼尿肌沒力，加上攝護腺塞住，就**尿滯留**。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "會便秘。",
+   "",
+   "會口乾。",
+   "會放大。"
+  ]
+ },
+ {
+  "id": "px-para-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "哪一種藥一天吸一次，用來長期控制 COPD？",
+  "options": [
+   "ipratropium",
+   "pilocarpine",
+   "tiotropium",
+   "albuterol"
+  ],
+  "answer": 2,
+  "explain": "**tiotropium** 黏住 M₃ 很久才放開。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "短效，一天要好幾次。",
+   "會讓支氣管縮。",
+   "",
+   "β₂ 短效，發作時用。"
+  ]
+ },
+ {
+  "id": "px-para-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "手術中用了 succinylcholine 和吸入麻醉，體溫一下升到 40 度，全身僵硬。最重要的藥是？",
+  "options": [
+   "dantrolene",
+   "neostigmine",
+   "阿斯匹靈",
+   "baclofen"
+  ],
+  "answer": 0,
+  "explain": "**惡性高熱**：肌肉的 ryanodine 通道一直漏鈣。**dantrolene** 把它關掉。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "",
+   "不相關，還會更糟。",
+   "降不了這種熱。",
+   "在脊髓作用，來不及。"
+  ]
+ },
+ {
+  "id": "px-para-7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "四肢癱瘓半年的病人插管時，不能用 succinylcholine，主要怕什麼？",
+  "options": [
+   "瞳孔放大",
+   "血糖太低",
+   "藥效太短",
+   "高血鉀造成心跳停止"
+  ],
+  "answer": 3,
+  "explain": "肌肉久沒神經管，長出滿滿的受體，一打開**鉀大量跑出來**。",
+  "tags": [
+   "副交感神經與肌肉鬆弛的藥"
+  ],
+  "why": [
+   "無關。",
+   "無關。",
+   "本來就短。",
+   ""
+  ]
+ }
+]

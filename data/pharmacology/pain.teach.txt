@@ -1,0 +1,51 @@
+> 發炎的傳話員大多從同一個原料來：**花生四烯酸**。NSAID 擋其中一條路，所以好處（不痛、退燒）和壞處（胃潰瘍、傷腎）是同一件事的兩面。
+::story 發炎的五個表現[[pathology/infl]]。||為什麼同樣是 NSAID，有的保護心臟，有的反而害心臟？||類風濕的抗體藥[[immu]]。
+::because 細胞膜受傷，放出花生四烯酸 > COX-1 平常就在做，護胃、護腎、讓血小板黏 > COX-2 發炎時才大量做，讓人痛和發燒 > 兩個都擋，就不痛了，但胃也沒人保護
+依據：大二下生理課文、微免課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+## 1. NSAID
+| 藥 | 特點 |
+|---|---|
+| **aspirin** | **不可逆**；低劑量護心；**小孩病毒感染不能用（Reye 症候群）** |
+| ibuprofen、naproxen | 一般 |
+| **ketorolac** | 很強的止痛，**最多 5 天**（胃出血、腎） |
+| **piroxicam** | 很長；**對 COX-2 選擇性最低** |
+| meloxicam、etodolac | 比較偏 COX-2 |
+| **celecoxib** | 專擋 **COX-2**；胃好一點，但**血栓、心肌梗塞、水腫、高血壓**變多 |
+| **acetaminophen** | 在腦；**退燒止痛，不消炎**；肝 |
+**退燒**：腦裡 **PGE₂** 變少，下視丘把設定溫度調回來。
+**怎麼傷腎**：前列腺素平常打開**入球小動脈**，沒了就縮。腎不好、缺水、又吃 ACE 抑制劑和利尿劑的人最危險。
+NSAID **讓發炎的血管擴張變少**，不是變多；也會跑進關節液裡。
+::q px-pain-1,px-pain-2
+## 2. 前列腺素的藥
+| 藥 | 像誰 | 用途 |
+|---|---|---|
+| **misoprostol** | **PGE₁** | 護胃、**流產（配 mifepristone）** |
+| **alprostadil** | **PGE₁** | **勃起障礙**（打針）、**讓新生兒動脈導管開著** |
+| **dinoprostone** | **PGE₂** | **催生**，軟化子宮頸 |
+| carboprost | PGF₂α | 產後出血 |
+| **latanoprost** | **PGF₂α** | 青光眼 |
+| **iloprost、epoprostenol、treprostinil** | **PGI₂** | **肺高壓** |
+**催生**也用 oxytocin；**ergonovine** 只用在產後止血。
+::q px-pain-3
+## 3. 痛風
+尿酸太多，結晶掉進關節，嗜中性球去吃它就發炎。
+::vs 正在痛：先滅火|**NSAID**（indomethacin）;**colchicine**：擋**微管**，嗜中性球跑不動；拉肚子;類固醇;anakinra、canakinumab（IL-1） || 平常：把尿酸降下來|**allopurinol、febuxostat**：擋 **xanthine oxidase**;probenecid：叫腎排出去;**pegloticase、rasburicase**：把尿酸變成好溶的 **allantoin**
+**剛開始降尿酸反而會發作**，所以前幾個月要配 colchicine。
+**allopurinol**：先驗 **HLA-B\*5801**；會讓 **6-MP、azathioprine** 堆積。
+**pegloticase** 給難治的慢性痛風；**G6PD 缺乏不能用**。
+**低劑量 aspirin 會讓尿酸升高**。
+::q px-pain-4,px-pain-5
+## 4. 偏頭痛
+| 什麼時候 | 藥 |
+|---|---|
+| **正在痛** | NSAID；**sumatriptan**（**5-HT₁B/₁D 致效**：血管縮、痛覺神經少放訊號） |
+| | **lasmiditan**（5-HT₁F，**不縮血管**）；ubrogepant（口服 CGRP 受體拮抗） |
+| **預防** | propranolol、topiramate、valproate、amitriptyline；**CGRP 抗體**（erenumab 等） |
+**sumatriptan 不能給冠狀動脈疾病的人**；和 SSRI 一起可能 serotonin 症候群。
+::q px-pain-6
+## 5. 國考還會問
+- **sumatriptan 是致效劑**，不是拮抗劑。
+- 術後和鴉片類合用、不超過 5 天的是 **ketorolac**。
+::vary 考試|114 年考題的答案是 lasmiditan。「抓 CGRP 的抗體可用於治療偏頭痛」「口服的 ubrogepant 可預防偏頭痛」兩句算錯。 || 現行|CGRP 抗體（像 erenumab）核准的是「預防」；ubrogepant 核准的是「急性發作」，不是預防。 || 差在哪|兩句都是把「正在痛」和「預防」對調。抗體想到預防，口服的 ubrogepant 想到發作時吃。 || 來源|fda-ubrogepant
+## 6. 臨床：吃了降尿酸的藥，腳反而腫起來
+::case 48 歲男性痛風兩年，三天前開始吃 allopurinol。今天凌晨大腳趾又紅又腫，痛到不能蓋被子。他想：是不是藥有問題，要不要停？ || 尿酸在降，為什麼反而發作？ || 關節裡本來就積了很多結晶，外面包著一層東西 > 血裡的尿酸突然下降，結晶表面開始溶、碎掉 > 新的碎片露出來，嗜中性球一看就衝過來 > 所以前幾個月最容易發作 || allopurinol 不用停，加上 colchicine 或 NSAID 滅火。一開始就該從低劑量加，並先配 colchicine 三到六個月。 || 來源|

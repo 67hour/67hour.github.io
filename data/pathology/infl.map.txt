@@ -1,0 +1,23 @@
+發炎與修復
+  急性
+    紅腫熱痛＋失能
+    嗜中性球
+    滲出液蛋白高
+  白血球出門
+    滾：selectin
+    黏：integrin
+    鑽：CD31
+    走：C5a、LTB₄
+  介質
+    histamine 開和漏
+    PGE₂ 痛和燒
+    TNF、IL-1 全身
+  肉芽腫
+    Th1＋IFN-γ
+    結核有乾酪壞死
+    sarcoid、Crohn 沒有
+  修復
+    肉芽組織
+    膠原三 → 一
+    TGF-β
+    keloid 超界

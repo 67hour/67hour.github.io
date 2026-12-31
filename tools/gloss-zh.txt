@@ -1,5 +1,5 @@
-# 課文裡點一下就看得到的中文名詞。格式：詞[,別的寫法][@只用在哪科或哪章]|英文|白話說明[|哪一章在教]。沒寫範圍就是大二下六科。每章只標第一次；教它的那章不標。跑 tools/learn.py 驚嘆號開頭的整個字跳過
-!生殖股神經,腸繫膜上靜脈,蛋白質,消化生理,海綿體神經,脊髓核,胸鎖乳突,橫切面積,上腸繫膜,下腸繫膜
+# 課文裡點一下就看得到的中文名詞。格式：詞[,別的寫法][@只用在哪科或哪章]|英文|白話說明[|哪一章在教]。沒寫範圍就是大二下六科和病理、藥理。每章只標第一次；教它的那章不標。跑 tools/learn.py 驚嘆號開頭的整個字跳過
+!手術後腸子,骨肉瘤,未分化,纖維腺瘤,肝細胞腺瘤,多形性腺瘤,類肉瘤病,肥大細胞,再生不良性,胸腺瘤,副甲狀腺癌,甲狀腺癌,攝護腺癌,神經母細胞瘤,膠質母細胞瘤,視網膜母細胞瘤,母細胞瘤,骨母細胞,黏液表皮樣癌,大血管轉位,骨髓化生不良,動脈瘤樣骨囊腫,上下運動神經元,骨巨細胞瘤,生殖股神經,腸繫膜上靜脈,蛋白質,消化生理,海綿體神經,脊髓核,胸鎖乳突,橫切面積,上腸繫膜,下腸繫膜
 # ── 方位和身體的大格局
 中線|midline|把身體切成左右兩半的那條線。
 近端@musculoskeletal,neuroscience|proximal|靠近身體中心或起點的那一頭。手肘在手腕的近端。|intro-human/body-overview
@@ -418,3 +418,90 @@ T 小管|T tubule|肌肉細胞膜往裡凹的小管，把電帶到深處。|musc
 融合滋養層|syncytiotrophoblast|胎盤最外面、細胞界線融掉的一大片，直接泡在媽媽的血裡，也做 hCG。|intro-human/gamete-week12
 連接柄|connecting stalk|把胚胎吊在胎盤那側的一條，之後變成臍帶。|intro-human/gamete-week12
 次級顎|secondary palate|把鼻子和嘴巴隔開的硬顎後面大半，沒合起來就是顎裂。|intro-human/pharyngeal-arch
+# ── 病理學
+壞死@pathology|necrosis|細胞因為受傷而死，膜會破，旁邊會發炎。|pathology/cell
+凋亡@pathology|apoptosis|細胞照計畫自殺，縮小、不漏東西、不發炎。|pathology/cell
+萎縮@pathology|atrophy|細胞變小或變少，整個器官跟著縮。|pathology/cell
+肥大@pathology|hypertrophy|細胞變大，數目沒變多。|pathology/cell
+增生@pathology|hyperplasia|細胞變多。原因拿掉就會停，和腫瘤不同。|pathology/cell
+鈣化@pathology|calcification|鈣鹽堆在不該有的地方，X 光會白白的。|pathology/cell
+液化@pathology|liquefaction|壞死的組織化成水，像腦中風後或膿。|pathology/cell
+乾酪@pathology|caseous|壞死的地方像起司，最典型是結核。|pathology/cell
+脂褐素@pathology|lipofuscin|細胞用久了留下的棕色垃圾，沒有害處。|pathology/cell
+肉芽腫@pathology|granuloma|一群變大的巨噬細胞，把吃不掉的東西圍起來。|pathology/infl
+肉芽組織@pathology|granulation tissue|修補時長出的新血管和纖維母細胞，紅紅軟軟。和肉芽腫不同。|pathology/infl
+滲出液@pathology|exudate|發炎時血管漏出來的，蛋白多、細胞多。|pathology/infl
+漏出液@pathology|transudate|壓力太大擠出來的，蛋白少，沒有發炎。|pathology/infl
+膿瘍@pathology|abscess|一包膿，裡面是死掉的嗜中性球，外面有壁。|pathology/infl
+化膿@pathology|suppuration|很多嗜中性球死掉，化成黃黃的水。|pathology/infl
+上皮樣細胞@pathology|epithelioid cell|被 IFN-γ 叫大的巨噬細胞，長得像上皮。|pathology/infl
+瘻管@pathology|fistula|兩個不該相通的地方，被發炎打穿出一條路。|pathology/gut
+敗血症@pathology|sepsis|感染讓全身的免疫失控，器官開始壞。|pathology/hemo
+鬱血@pathology|congestion|血回不去，積在器官裡，暗紅色。|pathology/hemo
+瀰漫性血管內凝血@pathology|DIC|全身小血管到處凝血，把血小板和凝血因子用光，反而流血不停。|pathology/hemo
+類澱粉@pathology|amyloid|摺錯、不能溶的蛋白，堆在細胞外面，Congo red 染色後偏光是蘋果綠。|pathology/immu
+自體免疫@pathology|autoimmunity|免疫系統認錯人，打自己。|pathology/immu
+免疫複合體@pathology|immune complex|抗原和抗體黏成的一團，卡在小血管會引起發炎。|pathology/immu
+類纖維蛋白性壞死@pathology|fibrinoid necrosis|血管壁被打壞，漏進去的蛋白染成一圈亮粉紅。|pathology/cell
+良性@pathology|benign|只在原地長，不會跑到別處。|pathology/neop
+惡性@pathology|malignant|會鑽進旁邊、會跑到別處，就是癌。|pathology/neop
+轉移@pathology|metastasis|癌細胞跑到不相連的地方重新長。|pathology/neop
+侵襲@pathology|invasion|鑽破基底膜，進到下面的組織。|pathology/neop
+分化@pathology|differentiation|細胞長得多像它原本該有的樣子。愈不像愈兇。|pathology/neop
+異生@pathology|dysplasia|細胞長得亂了，但還沒鑽過基底膜。|pathology/neop
+原位癌@pathology|carcinoma in situ|整層都是壞細胞，但還關在基底膜裡。|pathology/neop
+致癌基因@pathology|oncogene|像卡住的油門，壞一份就一直叫細胞分裂。|pathology/neop
+抑癌基因@pathology|tumor suppressor gene|像煞車，通常兩份都壞才失靈。|pathology/neop
+副腫瘤@pathology|paraneoplastic|腫瘤亂放激素或引起抗體，在遠處造成症狀。|pathology/neop
+配錯修復@pathology|mismatch repair|DNA 抄錯字時負責改的工人，壞了突變就堆很多。|pathology/neop
+轉位@pathology|translocation|兩條染色體斷掉後接錯，基因換了地方或黏成新的。|pathology/neop
+腺瘤@pathology|adenoma|腺體長出的良性腫瘤，有些以後會變癌。|pathology/neop
+腺癌@pathology|adenocarcinoma|從會做腺體的上皮長出的癌。|pathology/neop
+鱗狀細胞癌@pathology|squamous cell carcinoma|從扁平上皮長出的癌，會做角蛋白。|pathology/neop
+肉瘤@pathology|sarcoma|從骨頭、肌肉、脂肪這類組織長出的惡性腫瘤。|pathology/neop
+淋巴瘤@pathology|lymphoma|淋巴球的惡性腫瘤，長在淋巴結或器官裡。|pathology/heme
+白血病@pathology|leukemia|骨髓裡的白血球變壞，跑滿血裡。|pathology/heme
+母細胞@pathology|blast|最年輕、還沒長大的血球。|pathology/heme
+神經內分泌@pathology|neuroendocrine|會像神經一樣接訊號、又會放激素的細胞。|pathology/neop
+免疫染色@pathology|immunohistochemistry|用抗體去找細胞裡的某個蛋白，找到會變色。|pathology/resp
+砂粒體@pathology|psammoma body|一圈一圈的小鈣球。甲狀腺乳突癌、腦膜瘤、卵巢漿液性癌會有。|pathology/cell
+錯構瘤@pathology|hamartoma|長在該長的地方，但排列亂掉的一團正常組織。|pathology/neop
+印戒細胞,戒指細胞@pathology|signet ring cell|黏液把核擠到旁邊，像戒指。|pathology/gut
+粥狀硬化@pathology|atherosclerosis|血管壁裡堆了脂肪、發炎細胞和纖維。|pathology/cvs
+玻璃樣變@pathology|hyalinization|小血管壁變成一片粉紅、變厚。高血壓和糖尿病會有。|pathology/cvs
+贅生物@pathology|vegetation|長在瓣膜上的一小團血栓，有時裡面有菌。|pathology/cvs
+血管炎@pathology|vasculitis|免疫打血管壁，血管會塞住或破掉。|pathology/cvs
+肺氣腫@pathology|emphysema|肺泡的牆被拆掉，氣吐不出來。|pathology/resp
+結核@pathology|tuberculosis|結核菌感染，會做出乾酪性壞死的肉芽腫。|pathology/resp
+腎病症候群@pathology|nephrotic syndrome|漏很多蛋白、水腫、白蛋白低、血脂高。|pathology/rena
+腎炎症候群@pathology|nephritic syndrome|血尿、高血壓、尿變少。|pathology/rena
+環間膜@pathology|mesangium|腎絲球微血管中間的支架。|pathology/rena
+管柱@pathology|cast|在腎小管裡凝成的小圓柱。|pathology/rena
+肌上皮@pathology|myoepithelium|包在乳腺外面、會收縮的一圈細胞，像圍牆。|pathology/repr
+葡萄胎@pathology|hydatidiform mole|受精出錯，絨毛脹成一串水泡。|pathology/repr
+包涵體@pathology|inclusion body|堆在細胞裡的一團蛋白或病毒。|pathology/cns
+滑膜@pathology|synovium|關節裡會做潤滑液的那層膜。|pathology/bone
+幹骺端@pathology|metaphysis|長骨裡靠近生長板的那一段。|pathology/bone
+骨骺@pathology|epiphysis|長骨最兩端的那一段。|pathology/bone
+骨刺@pathology|osteophyte|關節邊緣多長出來的骨頭。|pathology/bone
+# ── 藥理學
+致效劑@pharmacology|agonist|黏上受體，把它打開的藥。|pharmacology/basi
+拮抗劑@pharmacology|antagonist|黏住受體但不打開，擋著別人的藥。|pharmacology/basi
+部分致效劑@pharmacology|partial agonist|只能打開一部分的藥。遇到更強的，反而像在擋它。|pharmacology/basi
+前驅藥@pharmacology|prodrug|吃下去還沒用，要在身體裡變一次才有效。|pharmacology/basi
+半衰期@pharmacology|half-life|血中濃度少一半要的時間。四到五個半衰期大約排光。|pharmacology/basi
+首渡代謝@pharmacology|first-pass metabolism|口服的藥先過肝，被拆掉一截才到全身。|pharmacology/basi
+生體可用率@pharmacology|bioavailability|吃進去的藥有多少比例真的到全身血液。|pharmacology/basi
+分布體積@pharmacology|volume of distribution|藥躲進組織的程度。愈大，血裡愈少，洗腎愈洗不掉。|pharmacology/basi
+治療指數@pharmacology|therapeutic index|有毒的量和有效的量差幾倍。愈大愈安全。|pharmacology/basi
+耐受@pharmacology|tolerance|同樣的量愈用愈沒感覺。|pharmacology/anes
+誘導@pharmacology|induction|讓肝多做拆藥的酵素，別的藥就變沒效。|pharmacology/basi
+橫紋肌溶解@pharmacology|rhabdomyolysis|肌肉大量破掉，肌紅素塞住腎，尿像茶色。|pharmacology/bloo
+骨髓抑制@pharmacology|myelosuppression|血球做不出來，會感染、流血、貧血。|pharmacology/canc
+顆粒球缺乏@pharmacology|agranulocytosis|嗜中性球幾乎沒了，一點感染就會要命。|pharmacology/psyc
+血管性水腫@pharmacology|angioedema|嘴唇、舌頭、喉嚨突然腫，可能塞住呼吸。|pharmacology/diur
+錐體外症狀@pharmacology|extrapyramidal symptoms|dopamine 被擋，肌肉僵硬、坐不住、脖子歪。|pharmacology/psyc
+惡性高熱@pharmacology|malignant hyperthermia|遇到某些麻醉藥，肌肉一直收縮，體溫飆高。用 dantrolene。|pharmacology/para
+單株抗體@pharmacology|monoclonal antibody|只認一個目標、每一個都一樣的抗體，字尾 -mab。|pharmacology/immu
+烷化劑@pharmacology|alkylating agent|在 DNA 上黏東西，讓兩股分不開的抗癌藥。|pharmacology/canc
+姿勢性低血壓@pharmacology|orthostatic hypotension|一站起來血壓就掉，眼前發黑。|pharmacology/symp

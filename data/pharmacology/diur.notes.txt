@@ -1,0 +1,25 @@
+> **依據：** 大二下腎臟課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】furosemide 擋亨利氏環上升支的==Na⁺/K⁺/2Cl⁻==。
+
+【必背】thiazide 擋==遠曲小管==的 Na⁺/Cl⁻，血鈣==高==、尿酸==高==、血糖==高==。
+
+【必背】留鉀利尿劑：==amiloride、triamterene、spironolactone、eplerenone==，==高血鉀==不能用。
+
+【必背】原發性醛固酮過多：==spironolactone==。
+
+【必背】直接擋 renin：==aliskiren==。
+
+【必背】口服的 V₂ 拮抗劑：==tolvaptan==，治低血鈉。
+
+【必背】sacubitril 擋==neprilysin==，要配==valsartan==。
+
+【必背】遺傳性血管性水腫：==icatibant==，擋 bradykinin ==B₂==。
+
+【必懂】ACE 抑制劑的乾咳來自==bradykinin==。
+
+【易錯陷阱】acetazolamide 作用在==近曲小管==，會低血鉀、==酸==中毒。
+
+【易錯陷阱】sacubitril ==不會==直接打開 BNP 受體。

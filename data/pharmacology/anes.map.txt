@@ -1,0 +1,18 @@
+麻醉與鴉片
+  局部
+    鈉通道
+    lidocaine
+    bupivacaine：心臟
+    benzocaine：血紅素
+  吸入
+    係數小：快
+    MAC 小：強
+  靜脈
+    propofol：不止痛
+    ketamine：NMDA
+    重新分布
+  鴉片
+    μ：Gi
+    縮瞳、便秘不耐受
+    naloxone
+    loperamide：止瀉

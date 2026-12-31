@@ -1,0 +1,17 @@
+氣喘與過敏的藥
+  救急
+    albuterol
+    ipratropium
+  平時
+    吸入類固醇
+    LABA：要配
+    montelukast
+  很窄
+    theophylline
+  抗體
+    omalizumab：IgE
+    reslizumab：IL-5
+  組織胺
+    一代：想睡
+    二代：不睡
+    epi：休克

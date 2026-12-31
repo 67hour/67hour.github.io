@@ -1,0 +1,21 @@
+血液和血脂的藥
+  血小板
+    aspirin：COX
+    clopidogrel：ADP
+    abciximab：IIb/IIIa
+  凝血
+    heparin：aPTT、protamine
+    warfarin：INR、K
+    -xaban：andexanet
+    dabigatran：IIa
+  溶栓
+    -teplase
+  造血
+    EPO：高血壓
+    romiplostim：TPO
+    oprelvekin：IL-11
+  血脂
+    statin
+    fibrate：TG
+    PCSK9
+    MTP

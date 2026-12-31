@@ -1,0 +1,23 @@
+> **依據：** 微免課文（移植、自體免疫）、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】cyclosporine、tacrolimus 擋==calcineurin==，==IL-2== 變少，傷==腎==。
+
+【必背】sirolimus 綁 FKBP-12，==抑制== ==mTOR==，不傷腎。
+
+【必背】mycophenolate 擋==IMP dehydrogenase==（嘌呤），會==嗜中性球低==。
+
+【必背】basiliximab、daclizumab：==CD25==（IL-2 受體）。
+
+【必背】etanercept、infliximab、adalimumab：擋==TNF==。
+
+【必背】anakinra、canakinumab、rilonacept：擋==IL-1==。
+
+【必背】abatacept：擋==訊號二==，不是 TNF。
+
+【必背】apremilast：擋==PDE4==。
+
+【必懂】打 TNF 抑制劑前先驗==結核==和 B 肝。
+
+【易錯陷阱】mycophenolic acid 是==有==活性的。

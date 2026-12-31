@@ -1,0 +1,25 @@
+> **依據：** 大二下血液課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+
+## 一頁重點
+
+【必背】ADP 受體（P2Y₁₂）：==clopidogrel、ticlopidine、ticagrelor==。
+
+【必背】abciximab、tirofiban：==GP IIb/IIIa==。
+
+【必背】口服的直接 thrombin 抑制劑：==dabigatran==，解藥 ==idarucizumab==。
+
+【必背】Xa 抑制劑（rivaroxaban、apixaban）的解藥：==andexanet alfa==。
+
+【必背】heparin 解藥：==protamine==；warfarin：==維生素 K==。
+
+【必背】tenecteplase：把 ==plasminogen== 變成 plasmin。
+
+【必背】TPO 受體致效：==romiplostim、eltrombopag==；IL-11：==oprelvekin==。
+
+【必背】statin 擋==HMG-CoA reductase==；fibrate 開==PPAR-α==；lomitapide 擋==MTP==；evolocumab 擋==PCSK9==。
+
+【必懂】EPO 會==高血壓、血栓==。
+
+【易錯陷阱】romiplostim ==不是== G-CSF 受體的藥。
+
+【易錯陷阱】hydroxyurea 是讓胎兒血紅素==變多==。
