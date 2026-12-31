@@ -36,8 +36,8 @@
 正常平均壓約 15，超過 20 就算高（以前用 25）。
 原因：左心病（最多）、COPD 和間質病（缺氧）、反覆的肺栓塞、左到右分流、BMPR2 突變。**三尖瓣狹窄不會**，因為那裡在肺的前面，血根本進不去。
 血管：從主肺動脈到小動脈，中膜變厚、內膜纖維化。**叢狀病灶（plexiform lesion）**是**晚期**、嚴重時才有。
-::real https://upload.wikimedia.org/wikipedia/commons/7/77/SaddlePE.PNG|1152x907@James Heilman, MD@CC BY-SA 3.0|騎在分岔上的肺栓塞（CT）|打了顯影劑的血管是白的。肺動脈分成左右兩條的地方，橫著一條**灰色的缺口**，就是血塊（saddle embolus）。
-::real https://upload.wikimedia.org/wikipedia/commons/8/83/Hamptonshump.PNG|826x784@James Heilman, MD@CC BY-SA 3.0|Hampton hump|右下肺一塊白，貼著胸膜、像個駝峰，是肺栓塞後那塊肺**梗塞**了。多數肺栓塞的 X 光其實看不出來，看到正常不能排除。
+::real https://upload.wikimedia.org/wikipedia/commons/7/77/SaddlePE.PNG|1152x907@James Heilman, MD@CC BY-SA 3.0|騎在分岔上的肺栓塞（CT）|打了顯影劑的血管是白的。**紅箭頭**指的灰色就是血塊，卡在肺動脈分成左右兩條的地方，兩邊都有（saddle embolus）。
+::real https://upload.wikimedia.org/wikipedia/commons/8/83/Hamptonshump.PNG|826x784@James Heilman, MD@CC BY-SA 3.0|Hampton hump|**箭頭**指的地方有一塊白，貼著胸膜、像個駝峰，是肺栓塞後那塊肺**梗塞**了。多數肺栓塞的 X 光其實看不出來，看到正常不能排除。
 ## 5. 肺炎
 **第一次看胸部 X 光**：愈擋得住 X 光的愈白。空氣是黑的，水、肌肉是灰白，骨頭和金屬最白。所以正常的肺是黑的，肺裡多了一塊白，就是那裡有水、膿、血或細胞。病人面對你，**畫面左邊是病人的右邊**。
 | | 大葉性 lobar | 支氣管性 broncho |
@@ -52,7 +52,7 @@
 **結核**：
 ::vs 原發性|第一次感染;**下葉上部或上葉下部**的 Ghon 病灶＋肺門淋巴結;多半自己鈣化 || 次發性|舊的醒來;**肺尖**;乾酪壞死、**空洞**、咳血
 結核和黴菌是**慢性**肺炎最常見的病原。
-::real https://upload.wikimedia.org/wikipedia/commons/0/06/PulmonaryTB.png|925x693@James Heilman, MD@CC BY-SA 4.0|肺結核的 X 光|先看**肺尖**：一團白、裡面有黑黑的洞，就要想到次發性結核。洞是乾酪壞死咳掉後剩下的。
+::real https://upload.wikimedia.org/wikipedia/commons/0/06/PulmonaryTB.png|925x693@James Heilman, MD@CC BY-SA 4.0|肺結核的 CT|胸部橫切一刀，黑的是肺。兩邊散著很多**白色小點和小分枝**，像剛發芽的樹枝（tree-in-bud），有些擠成一團白：菌正沿著小支氣管散開。別的感染也會長這樣，要靠痰檢查確定。次發性結核還常在肺尖看到空洞，這張沒有切到。
 ::q pl-resp-4,pl-resp-5
 ## 6. 肺癌
 | | 位置 | 誰 | 特徵 |
@@ -71,7 +71,7 @@
 **氣胸**的後續：縱膈被推、感染積膿、留疤；**不會變成肺癌**。
 **孤立性纖維瘤（SFT）**：最常在胸膜，**CD34、STAT6 陽性**，keratin 陰性，和石綿**無關**。
 **間皮瘤**在腫瘤總論那章。
-::real https://upload.wikimedia.org/wikipedia/commons/2/2f/Pneumothorax_CXR.jpg|877x838@Clinical Cases@CC BY-SA 2.5|左邊氣胸|病人的左邊在畫面**右邊**。那裡一大片全黑、**沒有肺紋理**，氣管和心臟被推向另一邊：張力性氣胸，要先插針放氣，不等 X 光。
+::real https://upload.wikimedia.org/wikipedia/commons/2/2f/Pneumothorax_CXR.jpg|877x807@Clinical Cases@CC BY-SA 2.5|左邊氣胸|病人的左邊在畫面**右邊**。那裡一大片全黑、**沒有肺紋理**，氣管和心臟被推向另一邊：張力性氣胸，要先插針放氣，不等 X 光。
 ::real https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Malignant_epithelioid_mesothelioma_2-2_-_high_mag.jpg/960px-Malignant_epithelioid_mesothelioma_2-2_-_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|惡性間皮瘤（epithelioid 型）|H&E。上皮樣的細胞長得像腺癌，所以光看這張分不出來，要靠免疫染色：calretinin、WT-1 陽性是間皮瘤，TTF-1 陽性是肺腺癌。
 ## 8. 鼻咽、口腔、唾液腺
 **鼻咽癌**：**EBV**，臺灣和華南多。脖子腫塊、耳朵悶、血痰。**非角化型**對放射線反應好；**角化型反應差**、預後差。用 **EBER 原位雜交**看腫瘤細胞裡的 EBV，偵測的是 **RNA**，不是 DNA。

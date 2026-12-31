@@ -21,7 +21,7 @@
 非外傷的蜘蛛膜下出血，最常見就是**囊狀（漿果樣）動脈瘤**破掉。
 **梗塞**：
 ::flow 12～24 小時|神經元變紅（red neuron） > 1～3 天|嗜中性球 > 一兩週|**巨噬細胞（微膠）**來清，變軟 > 幾個月|**液化壞死**，剩一個**囊**，旁邊膠質疤
-::real https://upload.wikimedia.org/wikipedia/commons/d/d8/Intracranial_bleed_with_significant_midline_shift.png|745x850@James Heilman, MD@CC BY-SA 3.0|腦出血把中線推歪（CT）|新鮮的血在 CT 上是**白的**。看中間那條線：被推到另一邊（midline shift），表示腦壓很高，隨時會腦疝。
+::real https://upload.wikimedia.org/wikipedia/commons/d/d8/Intracranial_bleed_with_significant_midline_shift.png|745x850@James Heilman, MD@CC BY-SA 3.0|顱內出血把中線推歪（CT）|新鮮的血在 CT 上是**白的**：左邊沿著頭骨一大片，箭頭指的也是。看中間那條線，被推向右邊（midline shift），左邊的腦室也被壓扁，表示腦壓很高，隨時會腦疝。
 ::q pl-cns-1,pl-cns-2
 ## 3. 退化性疾病：蛋白和位置
 | 病 | 蛋白 | 看到什麼 | 位置 |
@@ -36,7 +36,7 @@
 **nemaline rod** 是肌肉的病，和阿茲海默無關。
 阿茲海默的基因：APP（21 號，所以 Down 早發）、PSEN1、PSEN2；**ApoE4** 增加風險。
 **普利昂（prion）**：正常的 PrPᶜ 被壞的 PrPˢᶜ 帶壞。**CJD**：**幾個月內**很快失智、肌躍；切片**海綿狀**、**沒有發炎**。**Kuru 斑**是 **PrP** 堆的（不是 Aβ），Congo red 陽性，多在小腦；變異型 CJD 也有。
-::real https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG/960px-Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG|960x640@Patho@CC BY-SA 3.0|海馬裡的神經纖維糾結|染的是 **tau**，棕色的就是。它在神經元**裡面**；Aβ 的斑塊在外面，這張沒有染。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG/960px-Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG|960x640@Patho@CC BY-SA 3.0|海馬裡的神經纖維糾結|染的是 **tau**，**紫紅色**的就是，在神經元**裡面**，有的像一把火焰。Aβ 的斑塊在細胞外面，這張沒有染。
 ::q pl-cns-3,pl-cns-4
 ## 4. 感染
 | | 細菌性腦膜炎 | 病毒性 | 結核、黴菌 |

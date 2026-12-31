@@ -30,7 +30,7 @@ AIH 用類固醇有效，HLA-DR3、DR4 有關。第二型多在**兒童和青少
 **星狀細胞（stellate cell）**變成做膠原的細胞。原因：B、C 肝、酒、脂肪肝、膽道、鐵、銅。
 後果：腹水、食道靜脈曲張、脾大、男性女乳（雌激素拆不掉）、凝血差、**肝腦病變**（氨）。
 ::ask 肝硬化的腹水，蛋白質是高還是低？ || **低**，是漏出液：門脈壓高加白蛋白低。如果突然變混濁、嗜中性球很多，就是**細菌性腹膜炎**，蛋白質會高起來。
-::real https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cirrhosis_high_mag.jpg/960px-Cirrhosis_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|肝硬化（trichrome 染色）|膠原染成**藍色**。藍色的纖維把肝細胞圍成一顆一顆的**結節**。這位的原因是酒精。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cirrhosis_high_mag.jpg/960px-Cirrhosis_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|肝硬化（trichrome 染色）|膠原染成**藍綠色**，肝細胞是紅色。藍綠色的纖維把肝細胞圍成一顆一顆的**結節**。這位的原因是酒精。
 ## 5. 肝的腫瘤
 | 腫瘤 | 線索 |
 |---|---|

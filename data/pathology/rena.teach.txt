@@ -37,7 +37,7 @@
 **腎盂腎炎**：大腸桿菌從下面上來；**白血球管柱**。
 **黃色肉芽腫性腎盂腎炎**：**變形桿菌（Proteus）**、鹿角結石；一堆泡沫巨噬細胞，黃黃的，**很像癌**。
 **移植的腎**：多瘤病毒（BK）感染**腎小管上皮**，核裡有包涵體。
-::real https://upload.wikimedia.org/wikipedia/commons/5/5b/StoneCT.PNG|1178x923@James Heilman, MD@CC BY-SA 3.0|腎結石（CT）|不打顯影劑。石頭有鈣，所以是**亮白的一點**，和骨頭一樣白。
+::real https://upload.wikimedia.org/wikipedia/commons/5/5b/StoneCT.PNG|1178x923@James Heilman, MD@CC BY-SA 3.0|尿路結石（CT）|這位是**趴著照**，所以脊椎在上面。黃字「4.1 mm」旁邊那個亮白的小點就是石頭，在輸尿管走的位置。石頭多半有鈣，不用打顯影劑就和骨頭一樣白。
 ::q pl-rena-5
 ## 4. 血管
 慢性高血壓：小動脈**玻璃樣**變厚，腎變小、表面粗。惡性高血壓：洋蔥皮、類纖維蛋白性壞死。
@@ -53,7 +53,7 @@
 | Wilms | 小孩 |
 **最重要的危險因子是抽菸**。愛走**腎靜脈** → 下腔靜脈 → 右心房（不走腎動脈）。最常轉移到**肺**，再來是骨。
 症狀：血尿、腰痛、腫塊；副腫瘤：紅血球增多（EPO）、高血鈣。
-::real https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Clear_cell_renal_cell_carcinoma_high_mag.jpg/960px-Clear_cell_renal_cell_carcinoma_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|透明細胞腎細胞癌|細胞質**空空透明**，因為脂肪和肝醣在做切片時被洗掉。一窩一窩排，中間是細細的血管。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Clear_cell_renal_cell_carcinoma_high_mag.jpg/960px-Clear_cell_renal_cell_carcinoma_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|透明細胞腎細胞癌|**右半邊**是癌，左半邊是腎組織，中間隔著一條纖維。癌細胞的細胞質**空空透明**，因為脂肪和肝醣在做切片時被洗掉。中間是細細的血管。
 ::q pl-rena-6
 ## 6. 膀胱
 **尿路上皮癌**：**抽菸**、苯胺染料、cyclophosphamide；不痛的血尿。兩條路：
