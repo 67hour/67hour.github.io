@@ -1,0 +1,22 @@
+peri/si-peri-1	A patient with poorly controlled diabetes and exertional dyspnea is ASA class	III	II	I	V
+peri/si-peri-2	Before major surgery, which should be continued?	Stop all three	Empagliflozin	Warfarin	Metoprolol
+peri/si-peri-3	A lobectomy without spillage is classified as	clean	clean-contaminated	contaminated	dirty
+peri/si-peri-4	On day 6 after laparotomy, a pop is felt with sudden pink serous drainage. Think of	normal drainage	wound infection	fascial dehiscence	urine leak
+peri/si-peri-5	A starved alcoholic becomes weak on day 3 of tube feeding. The likely abnormality is	hypophosphatemia	hyperkalemia	hypernatremia	hypercalcemia
+flui/si-flui-1	By the 4-2-1 rule, hourly maintenance fluid for a 35-kg child is	55 mL	140 mL	95 mL	75 mL
+flui/si-flui-2	An infant with pyloric stenosis keeps vomiting. Expect	hyperchloremic metabolic acidosis	hypochloremic hypokalemic metabolic alkalosis	respiratory alkalosis	hyperkalemic acidosis
+flui/si-flui-3	Sodium was raised from 108 to 128 in one day; three days later the patient is quadriplegic and mute. This is	cerebral edema	new stroke	osmotic demyelination	postictal paralysis
+flui/si-flui-4	A shocked patient has cold limbs, distended neck veins, muffled heart sounds and equal breath sounds. Type?	Obstructive	Distributive	Hypovolemic	Neurogenic
+flui/si-flui-5	In which condition is an intra-aortic balloon pump contraindicated?	Cardiogenic shock after MI	Acute mitral regurgitation	Left main disease awaiting surgery	Aortic regurgitation
+flui/si-flui-6	Ten minutes into a transfusion: chills, flank pain, red urine. First step?	Antipyretic and continue	Stop the transfusion	Slow the rate	Furosemide and continue
+trau/si-trau-1	A patient opens eyes to pain, makes incomprehensible sounds and withdraws from pain. GCS?	6	10	8	12
+trau/si-trau-2	A crash victim has blood in the mouth with gurgling, a deformed thigh and BP 90/60. First?	Clear the airway with cervical protection	Whole-body CT	Splint the thigh	Pelvic X-ray
+trau/si-trau-3	A 3-cm chest wound sucks air on inspiration. Immediately apply	an occlusive dressing sealed on four sides	nothing until X-ray	sutures	a dressing taped on three sides
+trau/si-trau-4	Which is NOT a positive criterion for diagnostic peritoneal lavage?	RBC of 100,000/mm3 or more	WBC of 100/mm3	Bacteria on Gram stain	Bile or food particles
+trau/si-trau-5	Hit on the temple, a teen wakes, then becomes comatose with a dilated right pupil. CT most likely shows	a crescent crossing sutures	blood in sulci	a biconvex lesion not crossing sutures	normal
+tran/si-tran-1	Which cell is the key coordinator of wound healing?	Macrophage	Neutrophil	Mast cell	Erythrocyte
+tran/si-tran-2	A firm scar much larger than the original ear piercing persists for two years. Best?	Excision alone without other treatment	Topical antibiotics	Wait for regression	Intralesional steroid, with excision plus radiotherapy if needed
+tran/si-tran-3	A transplanted kidney turns blue and flaccid five minutes after reperfusion. The cause is	T-cell attack	preformed antibodies	intimal thickening	cyclosporine toxicity
+tran/si-tran-4	Which is wrong about Meckel diverticulum?	Present in about 2%	May contain gastric mucosa	Lies on the mesenteric border	Often causes painless bleeding in children
+tran/si-tran-5	A 3-day-old suddenly vomits green fluid. Do immediately	upper GI series and prepare for surgery	Change to hydrolyzed formula and observe	observe until tomorrow	enema
+tran/si-tran-6	The Blalock-Taussig shunt connects the subclavian artery to the	aorta	superior vena cava	pulmonary vein	pulmonary artery

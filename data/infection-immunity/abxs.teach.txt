@@ -1,0 +1,66 @@
+> 選抗生素先猜**菌在哪、多半是誰**，再看**這個人能不能用**。免疫抑制劑看**擋在 T 細胞的哪一步**。
+::story 每一種藥怎麼殺菌[[pharmacology/anti]]、免疫藥的機制[[pharmacology/immu]]。||臨床上到底先開哪一個？||下一科：胸腔和心臟[[cardiopulm-disease/hear]]。
+::because 感染還不知道菌時，先用「猜的」藥（經驗性） > 培養和敏感試驗出來，換成最窄的（降階） > 太廣太久，好菌死光、抗藥菌長出來 > 所以剛好就好，不是愈強愈好
+依據：系上歷年共筆和考古，用自己的話重寫；考古的回憶題有錯的地方直接改對。診斷標準和用藥會更新，臨床以最新指引為準。這一章還沒有老師或醫師審過。
+## 1. 先猜菌
+| 感染 | 多半是 | 先用 |
+|---|---|---|
+| 社區肺炎（門診，沒慢性病） | 肺鏈、黴漿菌 | amoxicillin 或 doxycycline |
+| 社區肺炎（住院） | 肺鏈、非典型 | β-lactam＋macrolide，或 levofloxacin |
+| 膀胱炎 | ***E. coli*** | nitrofurantoin、fosfomycin、TMP-SMX |
+| 腎盂腎炎 | *E. coli* | 第三代頭孢素、fluoroquinolone |
+| 蜂窩性組織炎 | A 鏈、金葡 | cefazolin、oxacillin |
+| 細菌性腦膜炎（成人） | 肺鏈、腦膜炎雙球菌 | **ceftriaxone＋vancomycin＋dexamethasone**；**>50 歲加 ampicillin**（李斯特菌） |
+| 腹腔內 | 腸菌＋厭氧 | 第三代頭孢素＋metronidazole |
+| 中性球低下發燒 | 綠膿桿菌 | **cefepime、piperacillin-tazobactam** |
+| 手術預防 | 金葡 | **cefazolin**，**切開前 60 分鐘內** |
+::q ii-abxs-1
+## 2. 遇到這隻菌，用這個
+| 菌 | 藥 |
+|---|---|
+| **MRSA** | **vancomycin**、linezolid、daptomycin（**不能治肺炎**，被表面張力素弄壞） |
+| VRE | linezolid、daptomycin |
+| **ESBL** | **carbapenem** |
+| CRE | 看酵素：KPC 用 ceftazidime-avibactam；**NDM 型它沒效**，用 aztreonam-avibactam 或 cefiderocol。colistin 傷腎，是沒別的藥才用 |
+| 綠膿桿菌 | ceftazidime、cefepime、pip-tazo、meropenem、amikacin |
+| 厭氧菌 | metronidazole、clindamycin |
+| 非典型 | macrolide、doxycycline、quinolone |
+| ***C. difficile*** | **口服** vancomycin（不吸收，留在腸子） |
+| 孕婦披衣菌 | azithromycin |
+## 3. 這個人能不能用
+| 狀況 | 避開 |
+|---|---|
+| **懷孕** | **四環素（牙齒骨頭）、quinolone（軟骨）、aminoglycoside（耳）**、TMP-SMX（前期和快生時） |
+| 小孩 <8 歲 | 四環素（短期 doxycycline 可接受） |
+| **G6PD 缺乏** | **primaquine、dapsone、rasburicase** 避開；nitrofurantoin 要小心。考試常把 sulfa 也列進去，但一般劑量的 TMP-SMX 風險很低 |
+| QT 長、心律不整 | **macrolide、quinolone**、fluconazole |
+| 吃抗憂鬱藥 SSRI | **linezolid**（血清素症候群） |
+| 腎不好 | aminoglycoside、vancomycin 要調量測濃度 |
+| 主動脈瘤、肌腱 | quinolone |
+**青黴素過敏**：和頭孢素真正交叉的不到 2%，看**側鏈像不像**；嚴重過敏的人要用 aztreonam（只和 ceftazidime 側鏈像）。
+::vs 時間依賴|β-lactam：看**濃度超過 MIC 多久**，分多次或慢慢滴 || 濃度依賴|aminoglycoside、daptomycin：看**衝多高**，一天一次大劑量
+::q ii-abxs-2,ii-abxs-3
+## 4. 抗黴菌、抗病毒
+- 念珠菌菌血症：**echinocandin**（caspofungin，擋 β-(1,3)-glucan），拔中心導管、看眼底。
+- **侵襲性麴菌**：**voriconazole**（看到光會怪怪的）；halo sign。
+- 白黴（毛黴，糖尿病酮酸的鼻腦）：**amphotericin B＋清創**，voriconazole 沒用。
+- 流感 oseltamivir；HSV、VZV acyclovir；CMV ganciclovir（骨髓抑制）。
+::q ii-abxs-4
+## 5. 免疫抑制劑：擋哪一步
+::flow 共刺激（訊號 2；訊號 1 是 T 細胞認出抗原）|**abatacept、belatacept**（蓋住 CD80／86，CD28 接不到） > calcineurin|**cyclosporine、tacrolimus** → 不能做 IL-2 > IL-2 接受器|**basiliximab**（擋 CD25） > mTOR|**sirolimus、everolimus** → 收到 IL-2 也不分裂 > DNA|**azathioprine、mycophenolate（擋 IMPDH）**
+| 藥 | 副作用 |
+|---|---|
+| Cyclosporine | **腎毒**、高血壓、**多毛、牙齦長** |
+| Tacrolimus | 腎毒、**糖尿病**、手抖；**不多毛** |
+| Sirolimus | 血脂高、血球低、傷口慢；**不像 cyclosporine 會縮腎血管**，但會蛋白尿，要追蹤 |
+| Mycophenolate | 腹瀉、血球低；致畸 |
+| Azathioprine | 骨髓；**和 allopurinol 一起會太強**；先驗 **TPMT、NUDT15** |
+| 類固醇 | 骨鬆、糖尿病、感染、股骨頭壞死 |
+::q ii-abxs-5
+## 6. 類風濕用的生物製劑
+- 抗 TNF：**etanercept**（假的 TNF 受體，當誘餌）、infliximab、adalimumab。先驗結核、B 肝。
+- **tocilizumab** 擋 IL-6；**rituximab** 殺 CD20 B 細胞；JAK 抑制劑（tofacitinib）吃的，留意血栓、帶狀疱疹。
+- **leflunomide** 擋 dihydroorotate dehydrogenase（嘧啶），走腸肝循環所以很久；想快排掉用 cholestyramine。
+::q ii-abxs-6
+## 7. 臨床：老先生發燒又脖子硬
+::case 70 歲男性發燒、頭痛、脖子硬一天，意識變差。腦脊髓液：白血球 3200（中性球 90%）、糖 20、蛋白 280。 || 為什麼要三種藥再加類固醇？順序呢？ || 中性球多、糖低，是細菌 > 大人最常是肺炎鏈球菌，有些對 ceftriaxone 抗藥，所以加 vancomycin > 超過 50 歲要防李斯特菌，頭孢素殺不到，所以加 ampicillin > 菌一死會放出碎片，腦更腫，先給 dexamethasone 壓住 || ceftriaxone＋vancomycin＋ampicillin，dexamethasone 在第一劑抗生素**前或同時**給。懷疑時不要為了等 CT 或腰椎穿刺拖延抗生素。 || 來源|

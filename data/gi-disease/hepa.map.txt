@@ -1,0 +1,23 @@
+肝炎
+  病毒
+    B：DNA、疫苗
+    C：慢性多、DAA
+    D：靠 B
+    E：孕婦
+  B 肝抽血
+    sAg：有病毒
+    抗 s：有保護
+    IgM 抗 c：急性
+  酒
+    AST 大於 ALT 兩倍
+    DF 32
+  藥
+    acetaminophen
+    R 值、Hy
+  免疫
+    AIH：ASMA
+    PBC：AMA
+    PSC：念珠
+  代謝
+    銅：ATP7B
+    鐵：HFE

@@ -1,0 +1,20 @@
+mood/pc-mood-1	Which is true of the course of mood disorders?	More episodes mean higher recurrence risk	One episode of depression never recurs	Bipolar disorder resolves with age	Depression always has a trigger
+mood/pc-mood-2	Which is true of antidepressants?	Over 90% remit on the first drug	They work the same day	Stop as soon as symptoms improve	Side effects are often early and then lessen
+mood/pc-mood-3	Two weeks after escitalopram, a 70-year-old is dizzy, nauseated, confused. Check	lipids	sodium	potassium	liver enzymes
+mood/pc-mood-4	A bipolar patient stable on lithium takes ibuprofen and now has coarse tremor, ataxia and vomiting. Cause?	Mania	Depression	Lithium toxicity	A cold
+mood/pc-mood-5	"Living is exhausting; disappearing would be fine." Best next line?	"Have you thought about ending your life?"	"Don't think that way."	Talk about the weather	"Think how sad your family would be."
+schi/pc-schi-1	Which is NOT typical of schizophrenia?	Auditory hallucinations	Delusions	Flat affect and low drive	Consciousness clear by day and clouded at night
+schi/pc-schi-2	Two weeks on risperidone, a patient paces and says his legs can't stop. Best?	Raise risperidone	Reduce dose and add propranolol	Treat as mania	Restrain
+schi/pc-schi-3	A 24-year-old with schizophrenia keeps refusing daily pills and relapsing. Best?	Two oral drugs	Stop medication	A long-acting injectable	Involuntary admission every time
+schi/pc-schi-4	Which substance most readily causes psychotic symptoms?	Amphetamine	Heroin	Nicotine	Caffeine
+schi/pc-schi-5	After August 2026 in Taiwan, who decides on involuntary admission of a severe patient at risk who refuses?	The attending alone	A family signature	A ministry review board	The court
+anxi/pc-anxi-1	Breathing training is most useful as an adjunct in	schizophrenia	panic disorder	dementia	acute mania
+anxi/pc-anxi-2	Who most often repeatedly asks for blood tests for fear of germs?	Panic disorder	Mania	Obsessive-compulsive disorder	Schizophrenia
+anxi/pc-anxi-3	Patients with body dysmorphic disorder most often first visit	plastic surgery or dermatology	psychiatry	gastroenterology or cardiology	neurology
+anxi/pc-anxi-4	Which is most important in insomnia advice?	Go to bed earlier after a bad night	A little alcohol at bedtime	Use the phone in bed until sleepy	Get up at a fixed time every day
+anxi/pc-anxi-5	A 68-year-old punches in sleep, recalling being chased. Follow for	sleepwalking	Parkinson disease and Lewy body dementia	nocturnal frontal epilepsy and brain tumor	panic disorder
+chil/pc-chil-1	Which is true of autism spectrum disorder?	Caused by cold parenting	MMR causes it	Core features are social communication deficits and repetitive behavior	Drugs treat core symptoms
+chil/pc-chil-2	A 9-year-old is restless only at school but attentive elsewhere. First consider	a school-based problem such as learning disability, bullying, hearing or vision	ADHD; try methylphenidate for a month	autism	mania
+chil/pc-chil-3	Intellectual disability is confirmed by	a group class test	school grades	asking parents	a standardized individual test plus adaptive assessment
+chil/pc-chil-4	Which is true of delirium?	Progresses over years with little daily change	Develops over hours to days and fluctuates	Consciousness stays clear	Never improves
+chil/pc-chil-5	The main purpose of physical exam and tests in dementia is to	prove it is hopeless	decide on restraint	find treatable causes and comorbidities	complete forms

@@ -1,0 +1,30 @@
+anem/ho-anem-1	Koilonychia is a sign of	iron deficiency anemia	lead poisoning	anemia of chronic disease	thalassemia
+anem/ho-anem-2	Rheumatoid arthritis with Hb 9.5, MCV 78, low iron, low TIBC, ferritin 380 is	iron deficiency	B12 deficiency	thalassemia	anemia of chronic disease
+anem/ho-anem-3	Five years after gastrectomy: MCV 118, numb feet, unsteady gait. Folate alone will	cure everything	improve anemia while neurologic damage progresses	leave anemia unchanged while nerves recover	be toxic
+anem/ho-anem-4	A boy is jaundiced after fava beans with bite cells, but G6PD level is normal now. Why?	He does not have deficiency	The test must be wrong; repeat it elsewhere now	Older deficient cells have lysed and young ones have enough enzyme	It is autoimmune
+anem/ho-anem-5	Day 10 after chemotherapy: 38.6°C, ANC 120, stable. Do	give cefepime within an hour after cultures	find the source first	wait for cultures	oral amoxicillin at home
+clot/ho-clot-1	Prolonged APTT not corrected by mixing, two miscarriages and a leg thrombosis suggest	hemophilia A	von Willebrand disease	factor XII deficiency	antiphospholipid syndrome
+clot/ho-clot-2	Fever, confusion, platelets 9,000, Hb 7.8, many schistocytes, normal PT/APTT. Do immediately	platelet transfusion	plasma exchange	steroids and observe	splenectomy
+clot/ho-clot-3	Which bleeding disorder is NOT due to low platelets?	After massive transfusion	DIC	Hemophilia A	ITP
+clot/ho-clot-4	Intracranial bleeding on warfarin with INR 3.8. Fastest reversal?	Four-factor PCC plus IV vitamin K	Oral vitamin K only	Protamine	Platelets
+clot/ho-clot-5	Transfusion-associated graft-versus-host disease is prevented by	leukoreduced products	fresh frozen plasma	washed products	irradiated products
+leuk/ho-leuk-1	Suspected acute promyelocytic leukemia before genetics return. Give first	imatinib	ATRA	red cells only	heparin
+leuk/ho-leuk-2	Which targets relapsed FLT3-mutated AML?	Ruxolitinib	Rituximab	Gilteritinib	Lenalidomide
+leuk/ho-leuk-3	After chemotherapy for Burkitt lymphoma: K 6.8, phosphate 9, uric acid 14, creatinine 3. Calcium will be	low	high	normal	unrelated to phosphate
+leuk/ho-leuk-4	Hb 19.8, platelets 620,000, itching after hot showers and low EPO. First treatment?	None; stop smoking and recheck in six months	Imatinib	Platelet transfusion	Phlebotomy to Hct below 45% plus low-dose aspirin
+leuk/ho-leuk-5	A checkup finds platelets 730,000 with normal Hb and WBC. Best next?	Marrow biopsy and hydroxyurea at once	Exclude iron deficiency and inflammation, then test JAK2 and CALR	Splenectomy	Transfusion
+leuk/ho-leuk-6	The most important factor in selecting an allogeneic donor is	same sex	same ABO type	HLA match	older age
+lymp/ho-lymp-1	The most common subtype of Hodgkin lymphoma is	nodular sclerosis	lymphocyte-rich	mixed cellularity	lymphocyte-depleted
+lymp/ho-lymp-2	A 66-year-old has asymptomatic nodes for three years: grade 1 follicular lymphoma with t(14;18). Best?	Immediate R-CHOP	Remove all nodes	Allogeneic transplant	Watchful waiting
+lymp/ho-lymp-3	A child's abdominal mass doubles in two weeks with a starry-sky pattern and t(8;14). Which gene?	BCL2	MYC	Cyclin D1	ABL1
+lymp/ho-lymp-4	Which is true of multiple myeloma?	Normal serum globulin excludes it	Bone scan is the best imaging	Smear shows rouleaux	Hypercalcemia is not a feature
+lymp/ho-lymp-5	Asymptomatic, M-protein 1.2 g/dL, 4% marrow plasma cells, no organ damage. Diagnosis?	MGUS	Multiple myeloma	Smoldering myeloma	Waldenström macroglobulinemia
+onco/ho-onco-1	The red-colored drug with cumulative cardiotoxicity is	bleomycin	vincristine	cisplatin	doxorubicin
+onco/ho-onco-2	Radiation is least effective against	a well-oxygenated tumor	a large tumor with a hypoxic core	dividing cells	lymphoma
+onco/ho-onco-3	Which is wrong about nasopharyngeal carcinoma?	Associated with EBV	Higher EBV DNA means worse prognosis	First-line treatment is surgery	May present with unilateral middle ear effusion
+onco/ho-onco-4	How should a suspected thigh sarcoma be biopsied?	Longitudinally along the planned resection	A large transverse incision	Shell it out first	Over the neurovascular bundle
+onco/ho-onco-5	A cancer patient has burning, electric leg pain. Besides opioids, add	a laxative	antibiotics	more acetaminophen	gabapentin
+chil/ho-chil-1	Which indicates poor prognosis in neuroblastoma?	Age 6 months	MYCN amplification	High urinary VMA	Stage 1
+chil/ho-chil-2	A child with polyuria and punched-out skull lesions has CD1a-positive cells with tennis-racket granules. This is	multiple myeloma	osteosarcoma	Langerhans cell histiocytosis	hyperparathyroidism
+chil/ho-chil-3	A well child has bruises after a cold; platelets 18,000, other counts normal, no bleeding. Best?	Observe and avoid trauma and NSAIDs	Splenectomy	Transfuse platelets above 100,000	Chemotherapy
+chil/ho-chil-4	A 26-year-old woman had chest radiation for Hodgkin lymphoma at 14. She needs early screening for	colon cancer	liver cancer	ovarian cancer	breast cancer

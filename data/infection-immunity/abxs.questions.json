@@ -1,0 +1,140 @@
+[
+ {
+  "id": "ii-abxs-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "70 歲細菌性腦膜炎病人，為什麼要多加 ampicillin？",
+  "options": [
+   "為了打腦膜炎雙球菌",
+   "為了打結核",
+   "為了打李斯特菌",
+   "為了預防過敏"
+  ],
+  "answer": 2,
+  "explain": "頭孢素天生打不到***Listeria***；老人、免疫差、新生兒要加。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "ceftriaxone 就夠。",
+   "ampicillin 沒用。",
+   "",
+   "不會。"
+  ]
+ },
+ {
+  "id": "ii-abxs-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "有心律不整、QT 偏長的病人，哪個抗生素最要避開？",
+  "options": [
+   "Erythromycin",
+   "Vancomycin",
+   "Cefazolin",
+   "Ampicillin"
+  ],
+  "answer": 0,
+  "explain": "**Macrolide、quinolone** 會讓 QT 更長，可能變成 torsades de pointes。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "不影響 QT。",
+   "不影響 QT。",
+   "不影響 QT。"
+  ]
+ },
+ {
+  "id": "ii-abxs-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "懷孕 20 週膀胱炎，最適合的藥？",
+  "options": [
+   "Ciprofloxacin",
+   "Doxycycline",
+   "Gentamicin",
+   "Fosfomycin"
+  ],
+  "answer": 3,
+  "explain": "孕婦膀胱炎可用 **fosfomycin、cephalexin、nitrofurantoin**（快生時避開）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "傷軟骨疑慮。",
+   "牙齒骨頭。",
+   "耳毒性。",
+   ""
+  ]
+ },
+ {
+  "id": "ii-abxs-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "糖尿病酮酸中毒病人眼窩腫痛、鼻腔有黑色壞死，切片看到很寬、沒隔、直角分枝的菌絲。治療？",
+  "options": [
+   "Voriconazole",
+   "Amphotericin B 加清創",
+   "Fluconazole",
+   "只給抗生素"
+  ],
+  "answer": 1,
+  "explain": "**毛黴菌（mucormycosis）**，藥和刀都要，還要矯正酮酸。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "對毛黴沒效。",
+   "",
+   "沒效。",
+   "這是黴菌。"
+  ]
+ },
+ {
+  "id": "ii-abxs-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "哪一個藥專門擋住 IL-2 引起的 mTOR 活化？",
+  "options": [
+   "Tacrolimus",
+   "Basiliximab",
+   "Sirolimus",
+   "Prednisone"
+  ],
+  "answer": 2,
+  "explain": "**Sirolimus** 讓 T 細胞收到 IL-2 也不分裂。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "擋 calcineurin，更上游。",
+   "擋 IL-2 接受器。",
+   "",
+   "影響很多基因。"
+  ]
+ },
+ {
+  "id": "ii-abxs-6",
+  "source": "期末考古改寫",
+  "num": 6,
+  "stem": "Etanercept 治療類風濕性關節炎的方式是？",
+  "options": [
+   "當成假的受體把 TNF 接走",
+   "擋 COX-2",
+   "殺掉 B 細胞",
+   "擋 IL-6 受體"
+  ],
+  "answer": 0,
+  "explain": "它是 **TNF 受體接在抗體 Fc 上**，像誘餌。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "那是 celecoxib。",
+   "那是 rituximab。",
+   "那是 tocilizumab。"
+  ]
+ }
+]

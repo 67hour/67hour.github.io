@@ -785,3 +785,282 @@ M|19.4 Immunodeficiency|https://openstax.org/books/microbiology/pages/19-4-immun
 # pharmacology/toxi
 R|2.2 Pharmacokinetics and Pharmacodynamics|https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics
 R|15.2 Opioid Use Disorder Drugs|https://openstax.org/books/pharmacology/pages/15-2-opioid-use-disorder-drugs
+# gi-disease/esop
+A|23.3 The Mouth, Pharynx, and Esophagus|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus
+# gi-disease/stom
+A|23.4 The Stomach|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach
+# gi-disease/hepa
+M|24.4 Viral Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-4-viral-infections-of-the-gastrointestinal-tract
+A|23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+# gi-disease/cirr
+A|23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+# gi-disease/bili
+A|23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+# gi-disease/colo
+A|23.5 The Small and Large Intestines|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines
+M|24.3 Bacterial Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-3-bacterial-infections-of-the-gastrointestinal-tract
+# gi-disease/imag
+A|23.1 Overview of the Digestive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system
+# infection-immunity/auto
+M|19.2 Autoimmune Disorders|https://openstax.org/books/microbiology/pages/19-2-autoimmune-disorders
+# infection-immunity/hivo
+M|19.4 Immunodeficiency|https://openstax.org/books/microbiology/pages/19-4-immunodeficiency
+M|25.3 Viral Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+# infection-immunity/rash
+M|21.3 Viral Infections of the Skin and Eyes|https://openstax.org/books/microbiology/pages/21-3-viral-infections-of-the-skin-and-eyes
+M|23.3 Bacterial Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-3-bacterial-infections-of-the-reproductive-system
+# infection-immunity/bact
+M|21.2 Bacterial Infections of the Skin and Eyes|https://openstax.org/books/microbiology/pages/21-2-bacterial-infections-of-the-skin-and-eyes
+M|22.2 Bacterial Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-2-bacterial-infections-of-the-respiratory-tract
+M|25.2 Bacterial Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems
+# infection-immunity/abxs
+R|7.2 Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs|https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs
+R|6.3 Immunosuppressants, Biologics, Monoclonal Antibodies, and Biosimilar Drugs|https://openstax.org/books/pharmacology/pages/6-3-immunosuppressants-biologics-monoclonal-antibodies-and-biosimilar-drugs
+# env-health/food
+P|14.2 Environmental Exposure and Health Outcomes|https://openstax.org/books/population-health/pages/14-2-environmental-exposure-and-health-outcomes
+P|14.4 Climate Change and Population Health|https://openstax.org/books/population-health/pages/14-4-climate-change-and-population-health
+# env-health/work
+P|2.5 Levels of Prevention|https://openstax.org/books/population-health/pages/2-5-levels-of-prevention
+P|10.2 Theories and Models of Health Behavior|https://openstax.org/books/population-health/pages/10-2-theories-and-models-of-health-behavior
+# general-intro/over
+R|2.2 Pharmacokinetics and Pharmacodynamics|https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics
+# anatomy-lab/limb
+A|13.4 The Peripheral Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system
+# anatomy-lab/trun
+A|22.2 The Lungs|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs
+A|23.1 Overview of the Digestive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system
+# anatomy-lab/head
+A|13.3 Circulation and the Central Nervous System|https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system
+A|14.3 Motor Responses|https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses
+# cardiopulm-disease/obst
+A|22.3 The Process of Breathing|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+R|25.1 Adrenergics and Anticholinergics|https://openstax.org/books/pharmacology/pages/25-1-adrenergics-and-anticholinergics
+# cardiopulm-disease/infe
+M|22.2 Bacterial Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-2-bacterial-infections-of-the-respiratory-tract
+# cardiopulm-disease/canc
+A|22.2 The Lungs|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs
+# cardiopulm-disease/inte
+A|22.4 Gas Exchange|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange
+# cardiopulm-disease/hear
+A|19.1 Heart Anatomy|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+h|7 Ischemic Heart Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-7-ischemic-heart-disease/
+# cardiopulm-disease/fail
+R|19.1 Heart Failure|https://openstax.org/books/pharmacology/pages/19-1-heart-failure
+A|19.4 Cardiac Physiology|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+# cardiopulm-disease/valv
+h|4 Valvular Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-4-valvular-disease/
+h|5 Heart Sounds and Murmurs|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-5-heart-sounds-and-murmurs/
+h|6 Congenital Heart Disease|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-6-congenital-heart-disease/
+# cardiopulm-disease/arrh
+R|17.1 Introduction to Dysrhythmias|https://openstax.org/books/pharmacology/pages/17-1-introduction-to-dysrhythmias
+h|1 Arrhythmias|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-1-arrhythmias/
+# cardiopulm-disease/vasc
+R|18.1 Hypertension and Angina|https://openstax.org/books/pharmacology/pages/18-1-hypertension-and-angina
+h|3 Hypertension|https://pressbooks.lib.vt.edu/cardiovascularpathophysiology/chapter/chapter-3-hypertension/
+# msk-disease/frac
+A|6.5 Fractures: Bone Repair|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair
+# msk-disease/limb
+A|9.5 Types of Body Movements|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
+# msk-disease/spin
+A|7.3 The Vertebral Column|https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column
+# msk-disease/tumo
+A|6.6 Exercise, Nutrition, Hormones, and Bone Tissue|https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-exercise-nutrition-hormones-and-bone-tissue
+# msk-disease/rheu
+A|9.4 Synovial Joints|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints
+M|19.2 Autoimmune Disorders|https://openstax.org/books/microbiology/pages/19-2-autoimmune-disorders
+# msk-disease/reha
+A|9.6 Anatomy of Selected Synovial Joints|https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints
+# neuroanatomy/stem
+A|14.2 Central Processing|https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing
+u|2.3 Anatomy of the Spinal Cord|https://nba.uth.tmc.edu/neuroscience/s2/chapter03.html
+# neuroanatomy/lesi
+A|16.2 The Mental Status Exam|https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam
+u|2.4 Somatosensory Pathways|https://nba.uth.tmc.edu/neuroscience/s2/chapter04.html
+# general-medicine/hist
+A|1.1 Overview of Anatomy and Physiology|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology
+# general-medicine/phys
+A|22.3 The Process of Breathing|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+A|26.5 Disorders of Acid-Base Balance|https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance
+# general-medicine/spec
+A|5.4 Diseases, Disorders, and Injuries of the Integumentary System|https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system
+A|16.2 The Mental Status Exam|https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam
+# general-medicine/labs
+A|1.7 Medical Imaging|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging
+# surgery-intro/peri
+N|3.2 Minerals|https://openstax.org/books/nutrition/pages/3-2-minerals
+# surgery-intro/flui
+A|26.3 Electrolyte Balance|https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance
+R|22.3 Shock Drugs|https://openstax.org/books/pharmacology/pages/22-3-shock-drugs
+# surgery-intro/trau
+R|12.3 Intracranial Emergencies and Intracranial Emergency Drugs|https://openstax.org/books/pharmacology/pages/12-3-intracranial-emergencies-and-intracranial-emergency-drugs
+# surgery-intro/tran
+M|19.3 Organ Transplantation and Rejection|https://openstax.org/books/microbiology/pages/19-3-organ-transplantation-and-rejection
+# endocrine-disease/thyr
+A|17.4 The Thyroid Gland|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland
+R|27.1 Introduction to the Thyroid and Parathyroid|https://openstax.org/books/pharmacology/pages/27-1-introduction-to-the-thyroid-and-parathyroid
+# endocrine-disease/calc
+A|17.5 The Parathyroid Glands|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands
+R|27.3 Calcium Preparations, Vitamin D, Bisphosphonates, Calcimimetics, and Peptide Hormones|https://openstax.org/books/pharmacology/pages/27-3-calcium-preparations-vitamin-d-bisphosphonates-calcimimetics-and-peptide-hormones
+# endocrine-disease/adre
+A|17.6 The Adrenal Glands|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands
+A|17.3 The Pituitary Gland and Hypothalamus|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus
+# endocrine-disease/diab
+A|17.9 The Endocrine Pancreas|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
+R|28.1 Introduction to Diabetes|https://openstax.org/books/pharmacology/pages/28-1-introduction-to-diabetes
+# endocrine-disease/lipi
+R|21.1 Introduction to Lipoprotein and Apolipoproteins|https://openstax.org/books/pharmacology/pages/21-1-introduction-to-lipoprotein-and-apolipoproteins
+N|2.2 Fats|https://openstax.org/books/nutrition/pages/2-2-fats
+# neuro-disease/stro
+R|12.3 Intracranial Emergencies and Intracranial Emergency Drugs|https://openstax.org/books/pharmacology/pages/12-3-intracranial-emergencies-and-intracranial-emergency-drugs
+R|20.4 Thrombolytics|https://openstax.org/books/pharmacology/pages/20-4-thrombolytics
+# neuro-disease/epil
+R|12.1 Epilepsy and Anticonvulsant Drugs|https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs
+R|12.2 Migraine Headaches and Migraine Headache Drugs|https://openstax.org/books/pharmacology/pages/12-2-migraine-headaches-and-migraine-headache-drugs
+# neuro-disease/dmyl
+M|26.2 Bacterial Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-2-bacterial-diseases-of-the-nervous-system
+R|11.3 Introduction to Multiple Sclerosis|https://openstax.org/books/pharmacology/pages/11-3-introduction-to-multiple-sclerosis
+# neuro-disease/move
+R|11.1 Introduction to Parkinson’s Disease|https://openstax.org/books/pharmacology/pages/11-1-introduction-to-parkinsons-disease
+R|10.3 Introduction to Alzheimer’s Disease|https://openstax.org/books/pharmacology/pages/10-3-introduction-to-alzheimers-disease
+# neuro-disease/peri
+R|10.1 Introduction to Myasthenia Gravis|https://openstax.org/books/pharmacology/pages/10-1-introduction-to-myasthenia-gravis
+# neuro-disease/nsur
+R|12.3 Intracranial Emergencies and Intracranial Emergency Drugs|https://openstax.org/books/pharmacology/pages/12-3-intracranial-emergencies-and-intracranial-emergency-drugs
+# hem-onc/anem
+A|18.3 Erythrocytes|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
+N|10.2 Nutrition and Chronic Hematologic Illness|https://openstax.org/books/nutrition/pages/10-2-nutrition-and-chronic-hematologic-illness
+# hem-onc/clot
+A|18.5 Hemostasis|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis
+R|20.1 Introduction to Clotting and Coagulation|https://openstax.org/books/pharmacology/pages/20-1-introduction-to-clotting-and-coagulation
+# hem-onc/leuk
+A|18.4 Leukocytes and Platelets|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets
+R|8.4 Biologic Response Modifiers|https://openstax.org/books/pharmacology/pages/8-4-biologic-response-modifiers
+# hem-onc/lymp
+M|19.5 Cancer Immunobiology and Immunotherapy|https://openstax.org/books/microbiology/pages/19-5-cancer-immunobiology-and-immunotherapy
+A|18.4 Leukocytes and Platelets|https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets
+# hem-onc/onco
+R|8.1 Introduction to Cancer and Phases of Cancer Therapy|https://openstax.org/books/pharmacology/pages/8-1-introduction-to-cancer-and-phases-of-cancer-therapy
+R|8.2 Chemotherapeutic Drugs|https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs
+R|14.3 Opioid Agonists and Antagonists|https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists
+# hem-onc/chil
+R|8.2 Chemotherapeutic Drugs|https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs
+# male-uro-disease/glom
+A|25.4 Microscopic Anatomy of the Kidney|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney
+R|33.2 Renal-Associated Fluid Volume Excess|https://openstax.org/books/pharmacology/pages/33-2-renal-associated-fluid-volume-excess
+# male-uro-disease/fail
+R|33.1 Introduction to the Renal System|https://openstax.org/books/pharmacology/pages/33-1-introduction-to-the-renal-system
+N|16.2 Nutrition and Chronic Renal Illness|https://openstax.org/books/nutrition/pages/16-2-nutrition-and-chronic-renal-illness
+# male-uro-disease/acid
+A|26.3 Electrolyte Balance|https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance
+A|26.5 Disorders of Acid-Base Balance|https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance
+# male-uro-disease/ston
+M|23.2 Bacterial Infections of the Urinary System|https://openstax.org/books/microbiology/pages/23-2-bacterial-infections-of-the-urinary-system
+R|35.1 Urinary Anti-infectives|https://openstax.org/books/pharmacology/pages/35-1-urinary-anti-infectives
+# male-uro-disease/tumo
+A|25.1 Physical Characteristics of Urine|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-characteristics-of-urine
+R|8.4 Biologic Response Modifiers|https://openstax.org/books/pharmacology/pages/8-4-biologic-response-modifiers
+# male-uro-disease/andr
+A|27.1 Anatomy and Physiology of the Testicular Reproductive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+R|36.8 Alpha Blockers and 5-Alpha-Reductase Inhibitors|https://openstax.org/books/pharmacology/pages/36-8-alpha-blockers-and-5-alpha-reductase-inhibitors
+# female-repro-disease/preg
+A|28.4 Changes During Pregnancy, Labor, and Birth|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth
+P|26.1 Maternal Health|https://openstax.org/books/population-health/pages/26-1-maternal-health
+# female-repro-disease/comp
+A|28.4 Changes During Pregnancy, Labor, and Birth|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth
+R|36.3 Uterine Motility Drugs and Lactation Considerations|https://openstax.org/books/pharmacology/pages/36-3-uterine-motility-drugs-and-lactation-considerations
+# female-repro-disease/labo
+A|28.4 Changes During Pregnancy, Labor, and Birth|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-4-changes-during-pregnancy-labor-and-birth
+R|36.3 Uterine Motility Drugs and Lactation Considerations|https://openstax.org/books/pharmacology/pages/36-3-uterine-motility-drugs-and-lactation-considerations
+# female-repro-disease/gyne
+A|27.2 Anatomy and Physiology of the Ovarian Reproductive System|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system
+R|36.2 Hormonal, Contraception, and Infertility Drugs|https://openstax.org/books/pharmacology/pages/36-2-hormonal-contraception-and-infertility-drugs
+# female-repro-disease/infe
+M|23.3 Bacterial Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-3-bacterial-infections-of-the-reproductive-system
+M|23.5 Fungal Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-5-fungal-infections-of-the-reproductive-system
+R|35.2 Urinary Antispasmodics, Antimuscarinics, and Anticholinergics|https://openstax.org/books/pharmacology/pages/35-2-urinary-antispasmodics-antimuscarinics-and-anticholinergics
+# female-repro-disease/canc
+M|23.4 Viral Infections of the Reproductive System|https://openstax.org/books/microbiology/pages/23-4-viral-infections-of-the-reproductive-system
+R|8.3 Hormonal Therapy|https://openstax.org/books/pharmacology/pages/8-3-hormonal-therapy
+# med-psych/rela
+P|21.3 The Role of Culture in Shaping Health Beliefs and Practices|https://openstax.org/books/population-health/pages/21-3-the-role-of-culture-in-shaping-health-beliefs-and-practices
+Y|14 Stress, Lifestyle, and Health|https://openstax.org/books/psychology-2e/pages/14-introduction
+# med-psych/beha
+R|15.1 Introduction to Substance Use Disorders|https://openstax.org/books/pharmacology/pages/15-1-introduction-to-substance-use-disorders
+P|10.2 Theories and Models of Health Behavior|https://openstax.org/books/population-health/pages/10-2-theories-and-models-of-health-behavior
+# adv-internal/infc
+M|16.3 Modes of Disease Transmission|https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission
+R|7.5 Introduction to Tuberculosis and Antitubercular Drugs|https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs
+M|19.4 Immunodeficiency|https://openstax.org/books/microbiology/pages/19-4-immunodeficiency
+# adv-internal/rheu
+M|19.2 Autoimmune Disorders|https://openstax.org/books/microbiology/pages/19-2-autoimmune-disorders
+R|6.3 Immunosuppressants, Biologics, Monoclonal Antibodies, and Biosimilar Drugs|https://openstax.org/books/pharmacology/pages/6-3-immunosuppressants-biologics-monoclonal-antibodies-and-biosimilar-drugs
+# adv-internal/derm
+R|40.2 Acne Drugs|https://openstax.org/books/pharmacology/pages/40-2-acne-drugs
+R|40.3 Psoriatic Drugs|https://openstax.org/books/pharmacology/pages/40-3-psoriatic-drugs
+M|21.4 Mycoses of the Skin|https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin
+# adv-internal/drug
+A|5.4 Diseases, Disorders, and Injuries of the Integumentary System|https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system
+R|40.4 Other Dermatologic Condition Drugs and Topical Anti-infectives for Burns|https://openstax.org/books/pharmacology/pages/40-4-other-dermatologic-condition-drugs-and-topical-anti-infectives-for-burns
+# adv-surgery/anes
+R|14.1 Introduction to Pain|https://openstax.org/books/pharmacology/pages/14-1-introduction-to-pain
+# adv-surgery/eyes
+R|38.1 Introduction to the Eyes|https://openstax.org/books/pharmacology/pages/38-1-introduction-to-the-eyes
+R|38.4 Antiglaucoma Drugs|https://openstax.org/books/pharmacology/pages/38-4-antiglaucoma-drugs
+# adv-surgery/entt
+R|39.1 Introduction to the Ears|https://openstax.org/books/pharmacology/pages/39-1-introduction-to-the-ears
+R|23.1 Introduction to the Upper Respiratory System|https://openstax.org/books/pharmacology/pages/23-1-introduction-to-the-upper-respiratory-system
+R|24.1 Antihistamines and Decongestants|https://openstax.org/books/pharmacology/pages/24-1-antihistamines-and-decongestants
+# adv-surgery/brea
+R|8.3 Hormonal Therapy|https://openstax.org/books/pharmacology/pages/8-3-hormonal-therapy
+# adv-surgery/imag
+A|1.7 Medical Imaging|https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging
+# pediatrics/grow
+A|28.5 Adjustments of the Infant at Birth and Postnatal Stages|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages
+R|6.2 Vaccine-Preventable Diseases, Vaccines, and Immunizations|https://openstax.org/books/pharmacology/pages/6-2-vaccine-preventable-diseases-vaccines-and-immunizations
+# pediatrics/newb
+A|28.5 Adjustments of the Infant at Birth and Postnatal Stages|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages
+P|26.2 Newborn, Infant, and Toddler Health|https://openstax.org/books/population-health/pages/26-2-newborn-infant-and-toddler-health
+# pediatrics/gast
+M|24.3 Bacterial Infections of the Gastrointestinal Tract|https://openstax.org/books/microbiology/pages/24-3-bacterial-infections-of-the-gastrointestinal-tract
+R|30.2 Antidiarrheals|https://openstax.org/books/pharmacology/pages/30-2-antidiarrheals
+# pediatrics/hear
+A|28.5 Adjustments of the Infant at Birth and Postnatal Stages|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages
+R|25.2 Corticosteroids|https://openstax.org/books/pharmacology/pages/25-2-corticosteroids
+# pediatrics/infe
+M|26.2 Bacterial Diseases of the Nervous System|https://openstax.org/books/microbiology/pages/26-2-bacterial-diseases-of-the-nervous-system
+M|22.3 Viral Infections of the Respiratory Tract|https://openstax.org/books/microbiology/pages/22-3-viral-infections-of-the-respiratory-tract
+# pediatrics/neur
+R|12.1 Epilepsy and Anticonvulsant Drugs|https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs
+A|28.7 Patterns of Inheritance|https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance
+# emergency/resu
+R|22.1 Introduction to Cardiac Emergencies and Shock|https://openstax.org/books/pharmacology/pages/22-1-introduction-to-cardiac-emergencies-and-shock
+R|22.2 Cardiac Emergency Drugs|https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs
+# emergency/toxi
+P|14.2 Environmental Exposure and Health Outcomes|https://openstax.org/books/population-health/pages/14-2-environmental-exposure-and-health-outcomes
+R|15.2 Opioid Use Disorder Drugs|https://openstax.org/books/pharmacology/pages/15-2-opioid-use-disorder-drugs
+# emergency/crit
+A|22.4 Gas Exchange|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange
+R|22.3 Shock Drugs|https://openstax.org/books/pharmacology/pages/22-3-shock-drugs
+# psychiatry/mood
+R|13.1 Antidepressants|https://openstax.org/books/pharmacology/pages/13-1-antidepressants
+R|13.3 Mood Stabilizers|https://openstax.org/books/pharmacology/pages/13-3-mood-stabilizers
+Y|15 Psychological Disorders|https://openstax.org/books/psychology-2e/pages/15-introduction
+# psychiatry/schi
+R|13.2 Antipsychotics|https://openstax.org/books/pharmacology/pages/13-2-antipsychotics
+Y|15 Psychological Disorders|https://openstax.org/books/psychology-2e/pages/15-introduction
+# psychiatry/anxi
+R|13.4 Anxiolytics and Sedative-Hypnotics|https://openstax.org/books/pharmacology/pages/13-4-anxiolytics-and-sedative-hypnotics
+Y|15 Psychological Disorders|https://openstax.org/books/psychology-2e/pages/15-introduction
+# psychiatry/chil
+R|13.5 CNS Stimulants and Nonstimulants|https://openstax.org/books/pharmacology/pages/13-5-cns-stimulants-and-nonstimulants
+R|10.3 Introduction to Alzheimer’s Disease|https://openstax.org/books/pharmacology/pages/10-3-introduction-to-alzheimers-disease
+Y|15 Psychological Disorders|https://openstax.org/books/psychology-2e/pages/15-introduction
+# community-geriatrics/comm
+P|2.5 Levels of Prevention|https://openstax.org/books/population-health/pages/2-5-levels-of-prevention
+P|15.1 Defining Health Promotion and Disease Prevention|https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention
+# community-geriatrics/geri
+P|26.5 Older Adult Health|https://openstax.org/books/population-health/pages/26-5-older-adult-health
+N|20.2 Nutrition and Chronic Musculoskeletal and Integumentary Illness|https://openstax.org/books/nutrition/pages/20-2-nutrition-and-chronic-musculoskeletal-and-integumentary-illness
+# community-geriatrics/trav
+M|25.4 Parasitic Infections of the Circulatory and Lymphatic Systems|https://openstax.org/books/microbiology/pages/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
+R|7.6 Antiparasitic and Anthelminthic Drugs|https://openstax.org/books/pharmacology/pages/7-6-antiparasitic-and-anthelminthic-drugs

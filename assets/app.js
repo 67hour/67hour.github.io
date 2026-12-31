@@ -892,14 +892,14 @@ function setup(){
   const draw=()=>{const l=IX.subjects.filter(s=>s.term===term&&chapters(s).some(c=>c.ready));if(!l.some(s=>s.id===me.sid))me.sid="";const ex=S.exam[me.sid],d=ex>Date.now()?new Date(ex):0,pad=n=>String(n).padStart(2,"0");
     const day=el("input",{type:"date",id:"sd",onchange(){typed[me.sid]=this.value},value:me.sid in typed?typed[me.sid]:d?`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`:""});
     const pick=(name,o,v,f)=>el("div",{class:"fld",role:"group","aria-label":name},el("span",{},name),el("div",{class:"tabs"},o.map(([k,t])=>el("button",{type:"button","aria-pressed":String(k===v),onclick(){f(k);draw()}},t))));
-    box.replaceChildren(el("p",{class:"kick"},EDIT?"調整計畫":"第一次來"),EDIT?"":el("p",{class:"deck intro"},"北醫大一上到大二下的課文、考古題和錯題複習，不用註冊就能用。",el("a",{href:"#/start"},"先看怎麼用")),el("h2",{class:"head"},"你正在準備什麼？"),
+    box.replaceChildren(el("p",{class:"kick"},EDIT?"調整計畫":"第一次來"),EDIT?"":el("p",{class:"deck intro"},"北醫大一上到大四下的課文、考古題和錯題複習，不用註冊就能用。",el("a",{href:"#/start"},"先看怎麼用")),el("h2",{class:"head"},"你正在準備什麼？"),
       pick("學期或考試",IX.terms.filter(x=>IX.subjects.some(s=>s.term===x.id&&chapters(s).some(c=>c.ready))).map(x=>[x.id,x.title]),term,v=>term=v),
       l.length>1?pick("先讀哪一科",[["","都可以"],...l.map(s=>[s.id,s.title])],me.sid,v=>me.sid=v):"",
-      el("details",{class:"opt2",open:more||EDIT||null,ontoggle(){more=this.open}},el("summary",{},"考試日期和每天時間（可不填）"),
+      ...(x=>EDIT?x:x.reverse())([el("details",{class:"opt2",open:more||EDIT||null,ontoggle(){more=this.open}},el("summary",{},"考試日期和每天時間（可不填）"),
         me.sid?el("div",{class:"fld"},el("label",{for:"sd"},"考試日期"),day):el("p",{class:"mut"},"先選一科，就能填考試日期。"),
         pick("讀書順序",[["","讀一章，做一章"],["read","先讀完，再做題"]],me.order||"",v=>me.order=v),
         pick("每天大概讀多久",[[15,"15 分"],[30,"30 分"],[60,"1 小時"],[120,"2 小時"]],me.min,v=>me.min=v)),
-      el("div",{class:"cta"},el("button",{class:"pri go",type:"button",onclick(){if(!S.me)S.tour||=1;S.term=term;S.me=me;if(me.sid&&day.isConnected){const v=+new Date(day.value+"T09:00");if(day.value&&v>Date.now()){S.exam[me.sid]=v;last1("exam",me.sid,1)}else if(!day.value&&S.exam[me.sid]){delete S.exam[me.sid];last1("exam",me.sid,0)}}EDIT=false;save();route()}},EDIT?"存好了":"開始讀"),el("button",{type:"button",class:"lnk",onclick(){if(!S.me)S.tour||=1;S.me||={min:30,sid:""};const go=!EDIT;EDIT=false;save();if(go)location.hash="#/learn";else route()}},EDIT?"取消":"先自己逛")))};
+      el("div",{class:"cta"},el("button",{class:"pri go",type:"button",onclick(){if(!S.me)S.tour||=1;S.term=term;S.me=me;if(me.sid&&day.isConnected){const v=+new Date(day.value+"T09:00");if(day.value&&v>Date.now()){S.exam[me.sid]=v;last1("exam",me.sid,1)}else if(!day.value&&S.exam[me.sid]){delete S.exam[me.sid];last1("exam",me.sid,0)}}EDIT=false;save();route()}},EDIT?"存好了":"開始讀"),el("button",{type:"button",class:"lnk",onclick(){if(!S.me)S.tour||=1;S.me||={min:30,sid:""};const go=!EDIT;EDIT=false;save();if(go)location.hash="#/learn";else route()}},EDIT?"取消":"先自己逛"))]))};
   draw();return box;
 }
 /* 封面：現在最該做的那一件事。順序是做到一半的練習、下一章、國考、讀完了 */

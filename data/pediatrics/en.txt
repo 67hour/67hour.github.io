@@ -1,0 +1,29 @@
+grow/pd-grow-1	Which is LEAST common in obese boys?	Marked short stature	Pseudogynecomastia	Acanthosis nigricans	Buried penis
+grow/pd-grow-2	A 9-month-old sits, transfers cubes, has stranger anxiety, does not stand. This is	delay needing referral	likely cerebral palsy	an indication for MRI	normal
+grow/pd-grow-3	A 12-month-old due for MMR and varicella has a runny nose, 37.8°C, looks well. Do	postpone until no symptoms	give both today	MMR today, varicella in two weeks	blood tests first
+grow/pd-grow-4	Why is rotavirus vaccine not given after 8 months?	It no longer works	The dose is toxic for older infants	Later doses may raise intussusception risk	It stains teeth
+newb/pd-newb-1	A newborn has blue hands and feet, pink lips, HR 150 and strong cry. This is from	immature peripheral circulation	congenital heart disease	hypoxia	a nerve problem
+newb/pd-newb-2	A 38-week cesarean baby breathes 75/min with fluid in fissures, better on day 2. Diagnosis?	RDS	Diaphragmatic hernia	Meconium aspiration	Transient tachypnea of the newborn
+newb/pd-newb-3	Which is wrong about neonatal jaundice?	Onset within 24 h is pathologic	Breastfeeding jaundice never needs follow-up	Jaundice beyond 2 weeks needs direct bilirubin	Phototherapy may cause bronze baby syndrome when direct bilirubin is high
+newb/pd-newb-4	Type O mother, type A baby jaundiced at 16 hours, bilirubin 13, weakly positive Coombs. Cause?	Physiologic	Biliary atresia	ABO incompatibility	Breast milk jaundice
+newb/pd-newb-5	An 18-day-old has 38.3°C and slightly poor feeding. Best?	Blood, urine and CSF cultures, admit, IV antibiotics	Antipyretics at home, return in two days	Urinalysis only	Return tomorrow
+gast/pd-gast-1	A 5-day-old suddenly vomits green material. First exclude	reflux	overfeeding	pyloric stenosis	midgut volvulus
+gast/pd-gast-2	Which pairing is correct for intussusception?	CT mass; immediate resection in every case	Ultrasound target sign; air or saline enema if no peritonitis	Plain film diagnostic; laxatives	Endoscopy; antidiarrheals
+gast/pd-gast-3	A well 1-year-old has fever and green mucous stool with blood for two days; culture grows Salmonella. Best?	Admit for IV ceftriaxone	Antidiarrheal	Hydration without antibiotics	Fast for three days
+gast/pd-gast-4	Which is wrong about renal tubular acidosis in children?	Distal type often has Fanconi syndrome	Distal type causes nephrocalcinosis	Growth failure occurs	Anion gap is normal
+gast/pd-gast-5	A 6-year-old has palpable purpura on buttocks and legs, knee swelling, colic, platelets 320,000. Follow	brain	hearing	eyes	urine
+hear/pd-hear-1	Which cardiovascular anomaly is most typical of Turner syndrome?	Right-sided outflow: tetralogy of Fallot	Bicuspid aortic valve and coarctation	Atrioventricular septal defect	Pulmonary stenosis
+hear/pd-hear-2	A 10-month-old with tetralogy turns deeply blue after crying and the murmur softens. First?	Draw blood	Nitroglycerin	Knee-chest position and oxygen	Wait
+hear/pd-hear-3	The most common congenital heart defect is	VSD	ASD	PDA	AVSD
+hear/pd-hear-4	Fever 6 days, nonexudative conjunctivitis, strawberry tongue, rash, swollen hands, red BCG scar. Treat with	ceftriaxone plus vancomycin	antivirals	antipyretics only	IVIG plus aspirin
+hear/pd-hear-5	A 4-month-old with RSV has wheeze, SpO2 95%, feeds slightly less. Best?	Routine inhaled steroids	Nasal suction, hydration, observation	Antibiotics	Systemic steroids
+infe/pd-infe-1	A 14-month-old girl has 39.6°C for two days without source and looks well. First test?	Chest X-ray	Lumbar puncture	Catheter urinalysis and culture	Head CT
+infe/pd-infe-2	After three days of high fever and one seizure, a 10-month-old defervesces and gets a pink rash. Diagnosis?	Roseola	Measles	Scarlet fever	Kawasaki disease
+infe/pd-infe-3	The most common viral cause of oral ulcers in children is	streptococcus	influenza	HIV	enterovirus
+infe/pd-infe-4	Which is wrong about pediatric meningitis?	CSF glucose is low in bacterial	Viral meningitis never has neutrophils	Cover Listeria under one month	Hearing loss is an important sequela
+infe/pd-infe-5	A boy has recurrent pneumococcal infections after 8 months, tiny tonsils, very low IgG, no B cells. Diagnosis?	SCID	Chronic granulomatous disease	X-linked agammaglobulinemia	Normal
+neur/pd-neur-1	Which is wrong about febrile seizures?	Every child needs long-term antiseizure drugs	Simple type lasts under 15 minutes, once a day	Mostly 6 months to 5 years	About one third recur
+neur/pd-neur-2	Which is wrong about absence seizures?	Brief staring for seconds	Hyperventilation provokes them	3-Hz spike-and-wave	Postictal sleep for an hour
+neur/pd-neur-3	A floppy 4-month-old with tongue fasciculations, no knee jerks and alert eyes has	Duchenne dystrophy	SMA type 1	Down syndrome	cerebral palsy
+neur/pd-neur-4	Which is wrong about genomic imprinting?	It is epigenetic	It involves DNA methylation	It changes the DNA sequence	Prader-Willi is an example
+neur/pd-neur-5	A 10-day-old girl vomits; clitoromegaly, Na 118, K 7.2, glucose 40. Give first	saline, dextrose and hydrocortisone	antibiotics and 5% dextrose in water only	insulin	fluid restriction

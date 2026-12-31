@@ -1,0 +1,20 @@
+白血病
+  急
+    AML：Auer
+    APL：ATRA
+    ALL：小孩、腦
+  溶解
+    鉀磷尿酸高
+    鈣低
+  慢
+    CML：TKI
+    CLL：看
+  增生
+    PV：放血
+    ET
+    MF：淚滴
+  MDS
+    5q：len
+  移植
+    HLA
+    GVHD 皮肝腸

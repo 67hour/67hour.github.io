@@ -1,0 +1,21 @@
+hist/gm-hist-1	"Worse lying down, better leaning forward" describes which items?	Exacerbating and relieving factors	Location and quality	Onset and frequency	Associated symptoms
+hist/gm-hist-2	Which belongs in the S of SOAP?	BP 150/90	Crackles in the lungs	Suspected pneumonia	"I have been coughing for three days"
+hist/gm-hist-3	A regular cuff on a very large arm reads 160/95. The true pressure is probably	higher	lower	unaffected	affected only in diastole
+hist/gm-hist-4	Asking "What would you do if you smelled gas at home?" tests	abstract thinking	orientation	judgment	calculation
+hist/gm-hist-5	A newborn at 1 minute: HR 120, weak irregular breathing, grimace, some flexion, all pink. Apgar?	7	5	8	10
+phys/gm-phys-1	Dullness, increased fremitus and bronchial breath sounds at the right base suggest	pleural effusion	emphysema	pneumothorax	pneumonic consolidation
+phys/gm-phys-2	The right upper lobe collapses from an obstructing tumor. The trachea shifts to the	left	right	no change	front
+phys/gm-phys-3	A holosystolic murmur at the left lower sternal border louder on inspiration is	mitral regurgitation	aortic stenosis	tricuspid regurgitation	aortic regurgitation
+phys/gm-phys-4	The correct order for abdominal examination is	inspect, auscultate, percuss, palpate	inspect, palpate, percuss, auscultate	palpate, percuss, auscultate, inspect	auscultate, inspect, palpate, percuss
+phys/gm-phys-5	pH 7.20, PaCO2 25, HCO3 10, Na 138, Cl 100 is	respiratory acidosis	metabolic alkalosis	normal anion gap metabolic acidosis	high anion gap metabolic acidosis
+spec/gm-spec-1	Target lesions two weeks after a cold sore suggest	psoriasis	erythema multiforme	tinea corporis	urticaria
+spec/gm-spec-2	Which order from best to worst vision is correct?	CF, 0.2, LP, HM	0.2, HM, CF, LP	0.2, CF, HM, LP	LP, HM, CF, 0.2
+spec/gm-spec-3	Sudden eye pain, vomiting, halos, a hazy cornea and a fixed mid-dilated pupil suggest	acute angle-closure glaucoma	Allergic conjunctivitis	iritis	Acute optic neuritis
+spec/gm-spec-4	Right hearing loss: Weber lateralizes right, right Rinne bone > air. This is	right sensorineural	left sensorineural	left conductive	right conductive
+spec/gm-spec-5	A patient stands with eyes open but falls when they close. The lesion involves the	cerebellum	dorsal column proprioception	motor cortex	basal ganglia
+spec/gm-spec-6	Which is true about breast evaluation?	MRI can replace mammography for general screening	Luminal A is HER2-positive	MRI suits high-risk BRCA carriers	The upper outer quadrant is the least common site
+labs/gm-labs-1	Which imaging is based on reflection?	Ultrasound	CT	X-ray	Nuclear scan
+labs/gm-labs-2	Forty minutes of sudden arm weakness. First imaging before thrombolysis?	PET	EEG	Carotid ultrasound	Noncontrast head CT
+labs/gm-labs-3	The annual public dose limit (excluding background and medical) is	5 mSv	1 mSv	20 mSv	50 mSv
+labs/gm-labs-4	A patient with eGFR 22 needs MRI. The main concern is	radiation-induced cancer	iodine allergy	nephrogenic systemic fibrosis from gadolinium	thyroid storm
+labs/gm-labs-5	Which cannot diagnose diabetes by itself?	One fasting glucose of 130 without symptoms	Random glucose 280 with classic symptoms	Fasting 132 plus HbA1c 6.9% in the same sample	Two fasting values of 128

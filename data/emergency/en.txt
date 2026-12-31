@@ -1,0 +1,15 @@
+resu/er-resu-1	In cardiac arrest the monitor shows coarse chaotic waves. First priority?	Defibrillate, then resume compressions	Atropine	Intubate	Wait for consent
+resu/er-resu-2	The monitor shows a flat line in confirmed leads. Do	shock 200 J, then epinephrine if no response	amiodarone	shock 360 J	compressions, early epinephrine, find causes
+resu/er-resu-3	Which is NOT distributive shock?	Septic	From tension pneumothorax	Neurogenic	Anaphylactic
+resu/er-resu-4	Ten minutes after shrimp: hives, wheeze, BP 80/50. First drug?	IV antihistamine	Steroid	IM epinephrine	Oral antihistamine and discharge
+resu/er-resu-5	The most common ECG finding in acute pulmonary embolism is	sinus tachycardia	S1Q3T3	right bundle branch block	diffuse ST elevation
+toxi/er-toxi-1	Which is wrong about Datura poisoning?	Dilated pupils	Delirium	Tachycardia	Profuse sweating
+toxi/er-toxi-2	Gastric decontamination is unsuitable for	recent acetaminophen	hydrochloric acid	colchicine	sedatives
+toxi/er-toxi-3	Which is wrong about paraquat poisoning?	Causes oral and esophageal ulcers	Causes pulmonary fibrosis	Give high-flow oxygen early to protect the lungs	Mortality is high
+toxi/er-toxi-4	Handlebar injury to the epigastrium with worsening pain and high amylase next day suggests injury to the	pancreas or duodenum	spleen or left kidney	bladder	kidney
+toxi/er-toxi-5	Someone threatens and pushes a nurse, disrupting care in the ER. Under Taiwan law	only prosecuted if the victim sues	only if injury occurs	the hospital must handle it alone	it is prosecuted without a complaint and police must help
+crit/er-crit-1	Pneumonia with BP 76/40 and lactate 5.2 after 2 L of fluid. Next?	Wait an hour	Norepinephrine	Dopamine first line	Diuretic
+crit/er-crit-2	Ventilated: pH 7.22, PaCO2 68, PaO2 95. Adjust	FiO2 up	PEEP up	rate or tidal volume up	rate down
+crit/er-crit-3	Which does NOT directly improve oxygenation in respiratory failure?	Routine dialysis	Adding PEEP	Prone position	Raising FiO2
+crit/er-crit-4	Which alone is LEAST likely to cause coma?	Large pontine hemorrhage	Glucose 20	Severe hyponatremia	Small splenic laceration without shock
+crit/er-crit-5	For which cause of acute abdominal pain is ultrasound least suitable?	Acute cholecystitis	Free air from perforation	Hydronephrosis	Ectopic pregnancy

@@ -1,0 +1,19 @@
+infc/ai-infc-1	Which does NOT need airborne isolation?	MRSA wound infection	Measles	Open pulmonary TB	Varicella
+infc/ai-infc-2	A month into TB treatment the patient confuses red and green. Stop	isoniazid	rifampin	pyrazinamide	ethambutol
+infc/ai-infc-3	Asplenic patients are NOT particularly prone to	S. pneumoniae	P. aeruginosa	H. influenzae type b	N. meningitidis
+infc/ai-infc-4	Which is NOT a spirochetal infection?	Syphilis	Lyme disease	Scrub typhus	Leptospirosis
+infc/ai-infc-5	Which is wrong about Zika virus?	Most people develop severe disease	Fetal microcephaly may occur	Sexual transmission is possible	Spread by Aedes mosquitoes
+rheu/ai-rheu-1	Which antibody is most associated with rapidly progressive interstitial lung disease?	Anti-CCP	Anti-centromere	Anti-dsDNA	Anti-MDA5
+rheu/ai-rheu-2	Lupus nephritis is mainly which hypersensitivity?	Type I	Type III	Type II	Type IV
+rheu/ai-rheu-3	A scleroderma patient on prednisolone 40 mg has BP 210/120, creatinine 3.5, schistocytes. Give	more steroids	cyclophosphamide	captopril	plasma exchange
+rheu/ai-rheu-4	Which is wrong about gout?	Serum urate is always high during attacks	Needle-shaped negatively birefringent crystals are diagnostic	Colchicine helps acute attacks	HLA-B*58:01 testing is advised before allopurinol in Taiwan
+rheu/ai-rheu-5	A patient planned for anti-TNF has a positive IGRA and normal X-ray. Do	start at once	use NSAIDs only	never use it	treat latent TB about a month before starting
+derm/ai-derm-1	Pinpoint bleeding after removing scale is	Nikolsky sign, pemphigus	Auspitz sign, psoriasis	Gottron sign, dermatomyositis	Darier sign, mastocytosis
+derm/ai-derm-2	Which is NOT part of acne pathogenesis?	Follicular hyperkeratinization	Excess sebum	Scabies mites	C. acnes proliferation
+derm/ai-derm-3	A child has recurrent lip and hand swelling and abdominal pain without hives; C4 is low. Which is wrong?	Epinephrine works quickly	Bradykinin is increased	C1 inhibitor is deficient	Laryngeal edema can be fatal
+derm/ai-derm-4	Hypopigmented scaly patches on the trunk with short hyphae and round spores are due to	Trichophyton rubrum	Sarcoptes scabiei	Candida albicans	Malassezia
+drug/ai-drug-1	Which is wrong about severe drug eruptions?	Allopurinol, carbamazepine and phenytoin are common causes	SJS involves more than 30% of body surface	DRESS often has eosinophilia	Stop the suspected drug first
+drug/ai-drug-2	Before allopurinol in Taiwan, test for	HLA-B27	HLA-B*15:02	HLA-B*58:01	HLA-DR4
+drug/ai-drug-3	An 82-year-old has two months of itch then tense bullae, normal mucosa, negative Nikolsky. Immunofluorescence shows	linear IgG and C3 at the basement membrane	fishnet intercellular IgG	granular IgA in papillae	nothing
+drug/ai-drug-4	A 60-year-old has an enlarging irregular multicolored patch on the sole. Best?	Liquid nitrogen every three weeks	Laser	Topical steroid	Excisional biopsy with depth measurement
+drug/ai-drug-5	The typical skin change in Graves disease is	generalized myxedema	pretibial myxedema	pyoderma gangrenosum	acanthosis nigricans

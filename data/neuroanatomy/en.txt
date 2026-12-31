@@ -1,0 +1,12 @@
+stem/na-stem-1	Pain and temperature fibers cross at the	spinal cord within one or two segments	internal arcuate fibers	medullary pyramids	thalamus
+stem/na-stem-2	A syrinx expanding from the central canal first damages	vibration	facial touch	leg position sense	bilateral arm pain and temperature
+stem/na-stem-3	A section shows two crumpled bag-like nuclei behind the pyramids. The level is	midbrain	upper medulla	pons	cervical cord
+stem/na-stem-4	The only cranial nerve that exits the dorsal brainstem is	III	VI	IV	XII
+stem/na-stem-5	Facial touch relays in which thalamic nucleus?	VPM	VPL	LGN	MGN
+stem/na-stem-6	A right cerebellar hemisphere stroke causes deficits on the	face only	left	both sides equally	right
+lesi/na-lesi-1	The right lower face droops but both sides of the forehead wrinkle. The lesion is in the	right facial nerve	left cerebral motor pathway	right parotid	right facial nucleus
+lesi/na-lesi-2	Dysphagia and hoarseness in lateral medullary infarction come from the	hypoglossal nucleus	spinothalamic tract	nucleus ambiguus	pyramid
+lesi/na-lesi-3	Left ptosis with a down-and-out eye, dilated pupil and right hemiparesis localize to the	left midbrain	right midbrain	left pons	left internal capsule
+lesi/na-lesi-4	Fluent nonsense speech with poor comprehension and repetition is	Broca aphasia	dysarthria	conduction aphasia	Wernicke aphasia
+lesi/na-lesi-5	Looking right, a 28-year-old's left eye fails to adduct and the right eye has nystagmus; convergence is intact. Likely disease?	Myasthenia gravis	Multiple sclerosis	Diabetic third-nerve palsy	Sixth-nerve palsy
+lesi/na-lesi-6	After aortic surgery both legs are paralyzed and insensitive to pain, but vibration is intact. This is	posterior column syndrome	Brown-Séquard syndrome	anterior spinal artery syndrome	central cord syndrome

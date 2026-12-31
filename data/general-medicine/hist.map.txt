@@ -1,0 +1,17 @@
+問診
+  順序
+    開放→封閉
+    總結
+  症狀
+    LQQOPERA
+  病歷
+    SOAP
+    主訴＋時間
+  量測
+    臂圍 80%
+    Kussmaul
+  認知
+    JOMAC
+    四時二活
+  小孩
+    Apgar

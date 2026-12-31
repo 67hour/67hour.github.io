@@ -1,0 +1,17 @@
+血鈣
+  高
+    PTH 高：腺瘤
+    PTH 低：癌
+    FHH 尿鈣低
+    急：鹽水
+  低
+    手術後
+    假性：PTH 高
+    腎：磷高
+    鎂
+  MEN
+    1：3P
+    2：RET
+  APS
+    1：AIRE
+    2：Addison＋甲＋糖

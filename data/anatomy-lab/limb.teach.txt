@@ -1,0 +1,63 @@
+> 跑台一題只有幾十秒。**先認大地標，再順著它找旁邊的東西**：看到一條線，先問「是動脈、靜脈、神經還是肌腱」。
+::story 上肢、下肢的肌肉都念過[[musculoskeletal/upper-limb]][[musculoskeletal/lower-limb]]。||標本上全是咖啡色，怎麼分？||胸腹[[trun]]。
+::because 防腐後顏色都差不多 > 只能靠摸起來的感覺、粗細、從哪裡來到哪裡去 > 動脈有彈性又空心、靜脈扁扁的、神經實心像白繩子 > 所以跑台考的是「路線」不是「顏色」
+依據：系上大體實驗考古的考點、網站現有的解剖章節。圖是公有領域或開放授權的圖，不是系上的標本照片。這一章還沒有老師審過。
+## 1. 先分四種線
+| | 摸起來 | 切開 |
+|---|---|---|
+| 動脈 | 厚、有彈性 | 圓圓的，中間空 |
+| 靜脈 | 薄、扁 | 塌掉，常有黑血塊 |
+| 神經 | **實心**、像白繩子 | 一束一束 |
+| 肌腱 | 硬、亮、白 | 沒有洞，接到肌肉 |
+## 2. 腋窩和臂叢
+::real https://upload.wikimedia.org/wikipedia/commons/5/5d/PLEXUS_BRACHIALIS.jpg|960x720@Anatomist90@CC BY-SA 3.0|*臂叢|右邊 C5–T1 五條根 → 三條 trunk → 三條 cord → 左邊的終末枝。musculocutaneous、median、ulnar 在前面排成 M 字。
+找到 **M 字形**：肌皮神經、正中神經、尺神經組成，圍著**腋動脈**的第三段。
+| 地標 | 旁邊是誰 |
+|---|---|
+| 穿過 **coracobrachialis** 的 | **肌皮神經** |
+| M 字中間那條 | 正中神經 |
+| 跑到肱骨**內上髁後面** | **尺神經** |
+| 腋動脈**後面**最粗的 | **橈神經** |
+| 和**後旋肱動脈**一起穿過**四邊孔** | **腋神經** |
+| 貼在前鋸肌表面往下 | **長胸神經**（傷了翼狀肩） |
+| 走到闊背肌 | 胸背神經 |
+**胸小肌**把腋動脈切成三段。
+::q al-limb-1,al-limb-2
+## 3. 上臂、手肘和手
+::real https://upload.wikimedia.org/wikipedia/commons/e/e4/Triceps_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*上臂橫切|圖的下方是前面，左邊是內側。肱骨前面是 biceps 和 brachialis（musculocutaneous nerve 夾在中間），後面全是 triceps（radial nerve）。內側一串是 brachial artery、median、ulnar nerve。
+::real https://upload.wikimedia.org/wikipedia/commons/d/de/Muscles_of_forearm.jpg|960x720@Anatomist90@CC BY-SA 3.0|*前臂前面淺層|從 medial epicondyle 出發，由外往內：pronator teres、flexor carpi radialis、palmaris longus、flexor carpi ulnaris。
+**肘窩由外到內**：肱二頭肌**腱**、肱**動脈**、正中**神經**（TAN）。
+| 地標 | 是誰 |
+|---|---|
+| 貼著肱骨後面**橈神經溝** | 橈神經＋**深肱動脈** |
+| 穿過 **pronator teres** 兩個頭 | 正中神經 |
+| 穿過 **supinator** | 橈神經深枝 |
+| 腕隧道裡 | **正中神經＋9 條肌腱**（FDS 4、FDP 4、FPL 1） |
+| 腕隧道**外面**、豌豆骨旁 | 尺神經和尺動脈（Guyon 管） |
+| **解剖鼻煙壺**底 | **橈動脈**、舟狀骨 |
+::q al-limb-3
+## 4. 臀部和大腿
+::real https://upload.wikimedia.org/wikipedia/commons/d/de/Piriformis_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*臀部深層|piriformis 是路標：sciatic nerve 從它下面出來。再往下是 superior gemellus、obturator internus、inferior gemellus、quadratus femoris。圖上的 lesser sciatic nerve 現在多叫 posterior femoral cutaneous nerve。
+**梨狀肌（piriformis）是鑰匙**：
+::flow 梨狀肌**上面**出來|上臀神經、血管 > 梨狀肌**下面**出來|**坐骨神經**、下臀神經、陰部神經、後大腿皮神經 > **陰部神經**|繞過坐骨棘，再從**小坐骨孔**鑽回去
+**股三角由外到內**：**神經、動脈、靜脈、淋巴（NAVeL）**。股神經**不在**股鞘裡。
+**內收肌管**裡：股動脈、股靜脈、**隱神經**。穿過**內收肌裂孔**後變成膕動脈。
+::q al-limb-4,al-limb-5
+## 5. 膝窩、小腿和腳
+::real https://upload.wikimedia.org/wikipedia/commons/b/b6/Popliteal_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*膕窩|由淺到深：tibial nerve、popliteal vein（圖上沒標）、popliteal artery。動脈最深，貼著膝關節。上面兩側是 hamstrings，下面是 gastrocnemius 兩個頭。
+**膝窩由淺到深**：**脛神經、膕靜脈、膕動脈**（動脈最深）。**總腓神經**繞過**腓骨頸**，很容易撞傷 → 垂足。
+**內踝後面由前到後**：**T**ibialis posterior、flexor **D**igitorum、**A**rtery、**N**erve、flexor **H**allucis（Tom, Dick, And Nervous Harry）。
+::real https://upload.wikimedia.org/wikipedia/commons/f/fc/Muscles_in_the_human_foot_(seen_from_below).jpg|960x720@Anatomist90@CC BY-SA 3.0|*腳底第一層|三塊：拇趾側 abductor hallucis、中間 flexor digitorum brevis、小趾側 abductor digiti minimi。
+足背動脈在**伸拇長肌腱外側**摸得到。
+::q al-limb-6
+## 6. 背
+::real https://upload.wikimedia.org/wikipedia/commons/7/7f/Rhomboideus_major_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*菱形肌|把 trapezius 翻開才看到。minor 在上、major 在下，都把肩胛骨往中間拉（dorsal scapular nerve）。
+::real https://upload.wikimedia.org/wikipedia/commons/3/3c/Deltoid_muscle.JPG|960x720@Anatomist90@CC BY-SA 3.0|*肩膀後面|把 deltoid 翻起來，看到 infraspinatus、teres minor、teres major 由上往下排。鑷子旁邊是 radial nerve。
+| 三角 | 邊 | 有什麼 |
+|---|---|---|
+| 聽診三角 | 斜方肌、闊背肌、肩胛骨內緣 | 聽肺最清楚 |
+| **枕下三角** | 三條枕下肌 | **椎動脈**、枕下神經（C1） |
+| 四邊孔 | 上小圓肌、下大圓肌、內三頭肌長頭、外肱骨 | 腋神經、後旋肱動脈 |
+脊髓在大人約到 **L1～L2**，下面是**馬尾**；硬膜囊到 **S2**。
+## 7. 臨床：打完針腳抬不起來
+::case 病人屁股打針後，腳背抬不起來，走路拖地，小腿外側麻。 || 針打在哪裡？該打哪裡才安全？ || 坐骨神經從梨狀肌下面出來，走在臀部的內下方 > 打在內下，刺到它的總腓神經部分 > 小腿前側和外側的肌肉沒力，腳垂下來 > 上外四分之一只有臀中肌，沒有大神經 || 應該打臀部**上外四分之一**，或改打股外側肌、三角肌。 || 來源|

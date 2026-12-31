@@ -1,0 +1,9 @@
+rela/mp-rela-1	Which describes "illness"?	"I feel something is wrong and I'm scared"	Biopsy shows a gastric ulcer	The company requires a certificate	Hemoglobin is 9 g/dL
+rela/mp-rela-2	Best way to ask about menstruation?	"Is your friend regular?"	"How is your MC?"	"You're not pregnant, right?"	"When did your last period start?"
+rela/mp-rela-3	In psycho-oncology, the distress thermometer is used to	measure fever	quickly screen who needs support	diagnose depression	set chemotherapy dose
+rela/mp-rela-4	A nurse has repeated hypoglycemia with low C-peptide and hidden insulin, without external gain. This is	malingering	conversion disorder	factitious disorder	insulinoma
+beha/mp-beha-1	The correct order of stages of change is	precontemplation, contemplation, preparation, action, maintenance	action, preparation, contemplation, precontemplation, maintenance	contemplation, precontemplation, action, preparation, maintenance	preparation, contemplation, precontemplation, maintenance, action
+beha/mp-beha-2	A patient says, "I don't have a drinking problem; my wife worries too much." Best reply?	"You'll die if you keep drinking."	"Fine, let's not discuss it."	"Then let's quit next week."	"What worries her, and how do you see it?"
+beha/mp-beha-3	On hospital day 3 a daily drinker has tremor, sees insects, fever, HR 140. Give first	haloperidol alone	lorazepam plus thiamine	glucose only	naloxone
+beha/mp-beha-4	Which is NOT one of the 3 Cs of hardiness?	Commitment	Control	Communication	Challenge
+beha/mp-beha-5	"If I can live until my daughter's wedding, I'll do good every day." This is	bargaining	anger	denial	acceptance

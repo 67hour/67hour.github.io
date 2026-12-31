@@ -1,0 +1,66 @@
+> 頭頸構造多又小，**先找三個家**：胸鎖乳突肌、腮腺、海綿竇。大部分的神經血管都是從這三個家進出。
+::story 十二對腦神經[[neuroscience/cn-578]][[neuroscience/cn-9to12]]。||這條細細的神經是第幾對？||腦子橫切[[neuroanatomy/stem]]。
+::because 腦神經都要從頭骨的洞出來 > 每個洞固定有誰 > 出來後順著肌肉走 > 所以「從哪個洞出來＋碰到哪塊肌肉」就能猜出是誰
+依據：系上大體實驗考古的考點、網站現有的解剖章節。圖是公有領域或開放授權的圖，不是系上的標本照片。這一章還沒有老師審過。
+## 1. 頸部
+::real https://upload.wikimedia.org/wikipedia/commons/a/a1/Sternocleidomastoideus_muscle.jpg|960x720@Anatomist90@CC BY-SA 3.0|*頸部前外側|SCM 斜斜跨過去，external jugular vein 走在它的表面。上面的 submandibular gland 在 digastric 圍的三角裡。
+| 地標 | 旁邊是誰 |
+|---|---|
+| 胸鎖乳突肌深面、**頸動脈鞘** | **總頸動脈（內）、內頸靜脈（外）、迷走神經（後）** |
+| **前斜角肌**表面 | **膈神經** |
+| 前斜角肌**前面** | **鎖骨下靜脈** |
+| 前、中斜角肌**中間** | **鎖骨下動脈、臂叢** |
+| Erb 點（胸鎖乳突肌後緣中間） | 頸叢皮神經、副神經 |
+| 舌骨大角旁跨過外頸動脈 | **舌下神經** |
+| 甲狀腺後面氣管食道溝 | **喉返神經** |
+**外頸動脈在頸部有分枝**，內頸動脈**沒有**。
+頸襻（ansa cervicalis）管舌骨下肌群，**例外：thyrohyoid 是 C1 搭舌下神經去的**。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e2/Vagus_and_glossopharyngeal_nerves.jpg|960x720@Adrian Halga@CC BY-SA 3.0|*IX、X、XII 在頸部|三條都走在 carotid artery 旁邊。IX 往前進咽，Hering's nerve 去 carotid sinus。X 分出 superior laryngeal nerve。
+::q al-head-1,al-head-2
+## 2. 臉和腮腺
+::real https://upload.wikimedia.org/wikipedia/commons/a/a4/Facial_nerve_dissected.jpg|960x720@Adrian Halga@CC BY-SA 3.0|*顏面神經的分枝|穿過 parotid gland 時分成上、下兩大枝，再散到整張臉。它只是穿過腮腺，腮腺的副交感來自 IX。
+腮腺裡由淺到深：**顏面神經、下頷後靜脈、外頸動脈**。
+顏面神經五枝：顳、顴、頰、下頷緣、頸。**腮腺管**橫過咬肌、穿過頰肌，開在**上顎第二大臼齒**對面。
+臉的感覺是**三叉神經**，表情是**顏面神經**。
+## 3. 顳下窩
+**下頷神經（V3）**從**卵圓孔**出來。
+| 看到 | 是 |
+|---|---|
+| 進到下頷孔、下顎骨裡 | **下齒槽神經** |
+| 前面一點、往舌頭 | **舌神經**，後面接到**鼓索（VII）** |
+| 圍著**中腦膜動脈**繞一圈 | **耳顳神經** |
+**中腦膜動脈**從**棘孔**進頭骨；**翼點**骨折會傷到 → 硬膜外出血。
+**翼外肌**是唯一**張嘴**的咀嚼肌。
+::q al-head-3
+## 4. 眼眶和海綿竇
+::real https://upload.wikimedia.org/wikipedia/commons/0/05/Extraocular_muscles.jpg|960x720@Anatomist90@CC BY-SA 3.0|*從上面打開眼眶|最上面是 levator palpebrae superioris，下面才是 superior rectus。trochlear nerve 在內側，去 superior oblique。
+::real https://upload.wikimedia.org/wikipedia/commons/2/2c/Cavernous_sinus.jpg|960x720@Anatomist90@CC BY-SA 3.0|*海綿竇的位置|在 sella turcica 兩邊。oculomotor nerve 從這裡進去；III、IV、V1、V2 在外側壁，VI 走在裡面，最先受傷。
+海綿竇：
+::vs 側壁上（由上到下）|**III、IV、V1、V2** || 裡面正中間|**內頸動脈、VI**
+所以海綿竇出事，**外旋神經（VI）**最先壞。
+眼球肌肉：上斜肌由 **IV**、外直肌由 **VI**，其他都是 **III**（LR6 SO4）。
+眶上裂：III、IV、V1、VI、眼上靜脈。視神經管：II、**眼動脈**。
+::q al-head-4
+## 5. 喉和咽
+::real https://upload.wikimedia.org/wikipedia/commons/8/84/Vocal_folds.jpg|960x720@Anatomist90@CC BY-SA 3.0|*從後面打開喉|上面一對是 vestibular fold（假聲帶），下面一對是 vocal fold（真的）。
+**環甲肌**由**上喉神經外枝**管，其他喉內肌都由**喉返神經**管。**後環杓肌**是唯一**把聲帶打開**的。
+聲帶以上的感覺：上喉神經**內枝**；以下：喉返神經。
+魚刺常卡在扁桃腺、舌根、會厭谷，還有**梨狀窩**（考試愛考：底下是內枝）。
+::q al-head-5
+## 6. 頭骨的洞
+| 洞 | 誰 |
+|---|---|
+| 篩板 | I |
+| 圓孔 | V2 |
+| **卵圓孔** | **V3** |
+| **棘孔** | **中腦膜動脈** |
+| 內耳道 | VII、VIII |
+| **頸靜脈孔** | **IX、X、XI**、內頸靜脈 |
+| 舌下神經管 | XII |
+| 枕骨大孔 | 延腦、椎動脈、XI 脊髓根 |
+| 莖乳孔 | VII 出來 |
+::real https://upload.wikimedia.org/wikipedia/commons/8/80/Circle_of_Willis_1.jpg|960x720@Anatomist90@CC BY-SA 3.0|*真的 Willis 環|中間兩個斷口是 internal carotid artery。前面用 anterior communicating 連起來，後面用 posterior communicating 接到 posterior cerebral。
+**Willis 環**：前交通、前大腦、內頸、後交通、後大腦。**第三對腦神經從後大腦和上小腦動脈中間出來**，後交通動脈瘤會壓到 → 瞳孔放大。
+::q al-head-6
+## 7. 臨床：甲狀腺開完沙啞
+::case 甲狀腺全切除後，病人聲音沙啞；另一位病人兩側都傷到，拔管後吸不到氣。 || 傷到誰？為什麼兩邊都傷反而會喘？ || 喉返神經緊貼甲狀腺後面、下甲狀腺動脈旁 > 它管打開聲帶的後環杓肌 > 一邊壞，聲帶關不緊，只是沙啞 > 兩邊都壞，兩片聲帶停在中間打不開，空氣過不去 || 喉返神經受傷。兩側受傷要馬上插管或氣切。只傷上喉神經外枝，是高音上不去。 || 來源|

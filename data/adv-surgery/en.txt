@@ -1,0 +1,25 @@
+anes/as-anes-1	Anesthesia at 8 a.m.; water at 6 a.m., steak at 10 p.m. Can it proceed?	Yes	No, water needs 6 h	No, steak needs 12 h	Needs a nasogastric tube
+anes/as-anes-2	Stopping smoking two days before surgery mainly improves	full ciliary function	wound infection to zero	airway hyperreactivity	carboxyhemoglobin and oxygen delivery
+anes/as-anes-3	Which gas is least suitable for bowel obstruction?	Sevoflurane	Nitrous oxide	Desflurane	Oxygen
+anes/as-anes-4	Which local anesthetic is an ester?	Levobupivacaine	Lidocaine	Tetracaine	Ropivacaine
+anes/as-anes-5	In the PACU a patient snores with chest retraction and SpO2 88%. First?	Jaw thrust and chin lift with oxygen	Naloxone	Chest X-ray	Intubation
+eyes/as-eyes-1	When the ciliary muscle contracts	zonules tighten and the lens flattens	the eye lengthens	the pupil dilates	zonules relax and the lens rounds for near vision
+eyes/as-eyes-2	A diabetic in Taiwan has a red painful eye with hand-motion vision, fever and RUQ pain. Organism?	S. aureus	Klebsiella pneumoniae	Pseudomonas aeruginosa	Candida albicans
+eyes/as-eyes-3	After sleeping in contact lenses: severe pain and a white corneal ulcer. Avoid	stopping lenses	scraping for culture	starting steroid drops first	frequent antibiotic drops
+eyes/as-eyes-4	A 72-year-old sees door frames bent with a central dark spot and macular hemorrhage. Best?	Intravitreal anti-VEGF	Prostaglandin drops	Oral vitamins only	Lens replacement
+eyes/as-eyes-5	The most reliable treatment for eyelid basal cell carcinoma is	observation with measurement every six months	steroid injection	topical antibiotics	surgical excision with clear margins
+entt/as-entt-1	Right hearing loss: Weber to the right, right Rinne bone > air. This is	right sensorineural	right conductive	left conductive	normal
+entt/as-entt-2	BPPV is mainly caused by	endolymphatic hydrops	vestibular nerve inflammation	otoconia in a semicircular canal	cerebellar stroke
+entt/as-entt-3	After three months of decongestant spray, congestion is worse. Best?	Stop it and use a nasal steroid	Stronger decongestant	Immediate surgery	Antibiotics
+entt/as-entt-4	A smoker who drinks and chews betel has a painless 3-cm hard neck mass for two months. First?	Open excision	Three weeks of antibiotics	Observe six months	Head and neck endoscopy plus fine-needle aspiration
+entt/as-entt-5	Goals in unilateral vocal cord palsy do NOT include	better voice	immediate tracheostomy to breathe	less aspiration	medializing the cord
+brea/as-brea-1	A 20-year-old feels a mobile, tender right breast lump. First imaging?	Mammography	MRI	Ultrasound	PET
+brea/as-brea-2	A nonpalpable lesion is BI-RADS 4C. Next?	Image-guided core biopsy	Repeat in six months	Immediate mastectomy	Nothing
+brea/as-brea-3	Why radiotherapy after breast-conserving surgery?	Faster healing	Prevents lymphedema	Avoids hormone therapy	Lower local recurrence with survival equal to mastectomy
+brea/as-brea-4	A postmenopausal woman has a 2-cm ER 90%, PR 60%, HER2-negative, node-negative cancer. Core adjuvant drug?	Trastuzumab	Letrozole	Tamoxifen as the preferred choice	None
+brea/as-brea-5	Three weeks postpartum: red painful breast, 39°C, no fluctuance. Breastfeeding?	Stop at once	Incise and drain today and stop feeding	Continue with antistaphylococcal antibiotics	Suppress lactation
+imag/as-imag-1	Compared with CT and MRI, which is NOT a feature of ultrasound?	Best for inside bone and aerated lung	Real-time and portable	No ionizing radiation	Operator-dependent
+imag/as-imag-2	One hour after left weakness, a noncontrast CT is normal. This means	not a stroke	the brain is fine; discharge	wait until tomorrow	no hemorrhage; ischemic stroke still possible
+imag/as-imag-3	In HBV cirrhosis a 3-cm lesion shows arterial enhancement and portal venous washout. Diagnosis?	Hemangioma	Hepatocellular carcinoma	Simple cyst	Focal nodular hyperplasia
+imag/as-imag-4	For whom is iodinated contrast most concerning?	Shrimp allergy	Controlled hypertension	eGFR 22 and dehydrated	On metformin with eGFR 80
+imag/as-imag-5	TAE stands for	Transcatheter arterial embolization	Temporary aortic exclusion	Thermal ablation of esophagus	Total abdominal excision

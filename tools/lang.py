@@ -36,7 +36,7 @@ def build():
     for f in R.glob("data/*/en.txt"):
         for i,l in enumerate(f.read_text(encoding="utf-8").splitlines()):
             if l.strip() and not l.startswith("#"):p=l.split("\t");hand[(f.parent.name,p[0])]=p[1:]
-    COMMON=set('cell cells muscle muscles bone bones nerve nerves blood heart brain drug drugs patient patients disease diseases infection infections acid normal increase decrease none all left right male female age time bacteria virus viruses protein proteins gene genes treatment diagnosis function structure water skin liver lung kidney stomach joint tissue child children'.split())
+    COMMON=set('cell cells muscle muscles bone bones nerve nerves blood heart brain drug drugs patient patients disease diseases infection infections acid normal increase decrease none all left right male female age time bacteria virus viruses protein proteins gene genes treatment diagnosis function structure water skin liver lung kidney stomach joint tissue child children'.split());NOT={('控制','control'),('持續','continuous'),('重複感染','superinfection'),('第五病','parvovirus'),('玫瑰疹','hhv-6')}  # 括號裡是補充，不是同一個詞
     mh={}
     for f in R.glob('data/*/mx.txt'):
         for l in f.read_text(encoding='utf-8').splitlines():
@@ -46,7 +46,7 @@ def build():
         for z in zs:
             if z not in zh or re.search('[上下前後內外左右大小中]'+z,zh) or re.search(z+'[性炎症學腺管骨肌]',zh):continue
             for e in G[z]:
-                if e in COMMON:continue
+                if e in COMMON or any(e==b and a.endswith(z) for a,b in NOT):continue
                 m=re.search(r"(?<![A-Za-z])"+re.escape(e)+r"(s|es)?(?![A-Za-z])",low)
                 if m:
                     w=src[m.start():m.end()];w=w if w.isupper() or not m.start()==0 else w[0].lower()+w[1:] if len(w.split()[0])>3 and w.split()[0].lower() in ("the","which") else w

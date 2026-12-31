@@ -1953,156 +1953,794 @@
   {
    "id": "gi-disease",
    "title": "消化系統疾病",
-   "en": "",
+   "en": "Digestive Diseases",
    "term": "3-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "esop",
+     "title": "食道疾病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "stom",
+     "title": "胃和十二指腸疾病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "hepa",
+     "title": "肝炎：病毒、藥物、代謝",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "cirr",
+     "title": "肝硬化、肝癌和肝膿瘍",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "bili",
+     "title": "膽道和胰臟疾病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "colo",
+     "title": "腸子：腹瀉、發炎性腸病、大腸癌",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "imag",
+     "title": "腹部影像、微創手術、全身性表現",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "infection-immunity",
    "title": "感染與免疫",
-   "en": "",
+   "en": "Infectious and Immune Diseases",
    "term": "3-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "auto",
+     "title": "自體免疫：紅斑性狼瘡、乾燥症、硬皮症",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "hivo",
+     "title": "HIV、伺機性感染和免疫缺陷",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "rash",
+     "title": "病毒發疹、性病和愛考的病理樣子",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "bact",
+     "title": "細菌感染：敗血症、皮膚、毒素、結核",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "abxs",
+     "title": "抗生素和免疫抑制劑怎麼選",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "general-intro",
    "title": "綜合概論",
-   "en": "",
+   "en": "Introduction to Pathology and Pharmacology",
    "term": "3-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "over",
+     "title": "綜合概論：病理總論加藥理總論怎麼念",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "anatomy-lab",
    "title": "大體解剖實驗",
-   "en": "",
+   "en": "Gross Anatomy Laboratory",
    "term": "3-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "limb",
+     "title": "大體跑台：上肢、下肢和背",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "trun",
+     "title": "大體跑台：胸腔、腹腔和骨盆",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "head",
+     "title": "大體跑台：頭、頸和腦",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "env-health",
    "title": "環境衛生",
-   "en": "",
+   "en": "Environmental and Occupational Health",
    "term": "3-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "food",
+     "title": "空氣、水、食物和風險計算",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "work",
+     "title": "職業病、健康促進和照護品質",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "cardiopulm-disease",
    "title": "呼吸循環系統疾病",
-   "en": "",
+   "en": "Cardiopulmonary Diseases",
    "term": "3-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "obst",
+     "title": "氣喘、COPD 和肺功能",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "infe",
+     "title": "肺炎、肺膿瘍、膿胸和胸部 X 光",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "canc",
+     "title": "肺癌、肺結節和縱隔腫瘤",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "inte",
+     "title": "肺栓塞、ARDS、間質性肺病、氣胸",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "hear",
+     "title": "冠狀動脈疾病和心肌梗塞",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "fail",
+     "title": "心衰竭、心肌病和心包膜",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "valv",
+     "title": "瓣膜病、心內膜炎和先天性心臟病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "arrh",
+     "title": "心電圖和心律不整",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "vasc",
+     "title": "高血壓、主動脈和周邊血管",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "msk-disease",
    "title": "骨骼肌肉系統疾病",
-   "en": "",
+   "en": "Musculoskeletal Diseases",
    "term": "3-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "frac",
+     "title": "骨折總論和要馬上處理的急症",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "limb",
+     "title": "上肢、下肢的傷和運動傷害",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "spin",
+     "title": "脊椎：椎間盤、狹窄、側彎、外傷",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "tumo",
+     "title": "骨腫瘤和骨頭感染",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "rheu",
+     "title": "關節炎、痛風和骨質疏鬆",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "reha",
+     "title": "兒童骨科、傷口重建和復健",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "neuroanatomy",
    "title": "神經解剖學",
-   "en": "",
+   "en": "Neuroanatomy",
    "term": "3-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "stem",
+     "title": "腦幹和脊髓橫切：先認地標",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "lesi",
+     "title": "病灶定位：看症狀猜哪裡壞",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "general-medicine",
    "title": "一般醫學概論",
-   "en": "",
+   "en": "Introduction to Clinical Medicine",
    "term": "3-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "hist",
+     "title": "問診、溝通和寫病歷",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "phys",
+     "title": "理學檢查：胸、心、腹、血管",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "spec",
+     "title": "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "labs",
+     "title": "影像原理、輻射和常用檢驗",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "surgery-intro",
    "title": "外科概論",
-   "en": "",
+   "en": "Introduction to Surgery",
    "term": "3-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "peri",
+     "title": "手術前後：評估、傷口、發燒、營養",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "flui",
+     "title": "輸液、電解質、休克和輸血",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "trau",
+     "title": "外傷：先救命，再找傷",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "tran",
+     "title": "傷口癒合、移植、小兒外科和新技術",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "endocrine-disease",
    "title": "內分泌系統疾病",
-   "en": "",
+   "en": "Endocrine and Metabolic Diseases",
    "term": "4-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "thyr",
+     "title": "甲狀腺疾病",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "calc",
+     "title": "血鈣、副甲狀腺和多發性內分泌腫瘤",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "adre",
+     "title": "腎上腺和腦下垂體",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "diab",
+     "title": "糖尿病：診斷、急症、併發症、用藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "lipi",
+     "title": "血脂、代謝症候群、肥胖和藥",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "neuro-disease",
    "title": "神經系統疾病",
-   "en": "",
+   "en": "Neurological Diseases",
    "term": "4-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "stro",
+     "title": "中風和腦出血",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "epil",
+     "title": "癲癇、頭痛、頭暈和昏迷",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "dmyl",
+     "title": "脫髓鞘、腦膜炎和腦炎",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "move",
+     "title": "帕金森、失智和動作障礙",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "peri",
+     "title": "周邊神經、神經肌肉接合處和肌肉",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "nsur",
+     "title": "腦壓、腦瘤、水腦和神經復健",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "hem-onc",
    "title": "血液腫瘤系統疾病",
-   "en": "",
+   "en": "Hematology and Oncology",
    "term": "4-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "anem",
+     "title": "貧血和骨髓衰竭",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "clot",
+     "title": "出血、血栓和輸血",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "leuk",
+     "title": "白血病、骨髓增生和移植",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "lymp",
+     "title": "淋巴瘤和多發性骨髓瘤",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "onco",
+     "title": "腫瘤內科：化療、放療、免疫治療和安寧",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "chil",
+     "title": "兒童癌症和罕見的血液問題",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "male-uro-disease",
    "title": "男性泌尿生殖系統疾病",
-   "en": "",
+   "en": "Renal, Urinary and Male Reproductive Diseases",
    "term": "4-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "glom",
+     "title": "腎絲球病、血尿和蛋白尿",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "fail",
+     "title": "急性、慢性腎衰竭和洗腎",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "acid",
+     "title": "鈉、鉀、酸鹼：一步一步拆",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "ston",
+     "title": "尿路結石、感染、阻塞和逆流",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "tumo",
+     "title": "腎、膀胱、攝護腺、睪丸癌",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "andr",
+     "title": "攝護腺肥大、陰囊急症、不孕和性功能",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "female-repro-disease",
    "title": "女性生殖系統疾病",
-   "en": "",
+   "en": "Obstetrics and Gynecology",
    "term": "4-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "preg",
+     "title": "懷孕的身體和產檢",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "comp",
+     "title": "懷孕出問題：出血、高血壓、糖尿病、早產",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "labo",
+     "title": "生產、胎兒心跳和產後出血",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "gyne",
+     "title": "月經、不孕、內膜異位和更年期",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "infe",
+     "title": "婦科感染、骨盆鬆弛和尿失禁",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "canc",
+     "title": "婦癌：子宮頸、內膜、卵巢、葡萄胎",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "med-psych",
    "title": "醫學心理學",
-   "en": "",
+   "en": "Medical Psychology",
    "term": "4-1",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "rela",
+     "title": "病、病人和醫病關係",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "beha",
+     "title": "改變行為、成癮、壓力和死亡",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "adv-internal",
    "title": "進階內科學",
-   "en": "",
+   "en": "Advanced Internal Medicine",
    "term": "4-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "infc",
+     "title": "感染控制、結核、愛滋和人畜共通",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "rheu",
+     "title": "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "derm",
+     "title": "皮膚科一：濕疹、乾癬、痘痘、蕁麻疹、感染",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "drug",
+     "title": "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "adv-surgery",
    "title": "進階外科學",
-   "en": "",
+   "en": "Advanced Surgery",
    "term": "4-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "anes",
+     "title": "麻醉：評估、插管、藥、術後",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "eyes",
+     "title": "眼科：紅眼、突然看不見、慢慢看不見",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "entt",
+     "title": "耳鼻喉：聽力、暈、鼻子、聲音、頭頸",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "brea",
+     "title": "乳房：腫塊、篩檢、乳癌",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "imag",
+     "title": "影像怎麼選、怎麼看和介入治療",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "pediatrics",
    "title": "小兒及遺傳疾病",
-   "en": "",
+   "en": "Pediatrics",
    "term": "4-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "grow",
+     "title": "長大、發展、疫苗和健檢",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "newb",
+     "title": "新生兒：第一分鐘、呼吸、黃疸、感染",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "gast",
+     "title": "小兒腸胃和腎：吐、肚子痛、血便、水腫",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "hear",
+     "title": "先天性心臟病、川崎病和小兒氣喘",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "infe",
+     "title": "小兒感染：發燒、疹子、腸病毒、腦膜炎",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "neur",
+     "title": "小兒神經、肌肉、遺傳和代謝",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "emergency",
    "title": "急重症醫學",
-   "en": "",
+   "en": "Emergency and Critical Care",
    "term": "4-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "resu",
+     "title": "急救：心跳停止、休克、過敏",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "toxi",
+     "title": "中毒、環境急症、外傷和暴力",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "crit",
+     "title": "重症：敗血症、呼吸器、昏迷、腹痛",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "psychiatry",
    "title": "精神科學",
-   "en": "",
+   "en": "Psychiatry",
    "term": "4-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "mood",
+     "title": "情緒：憂鬱、躁鬱和自殺防治",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "schi",
+     "title": "思覺失調、譫妄失智的精神症狀和法律",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "anxi",
+     "title": "焦慮、強迫、創傷、睡眠和身心症",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "chil",
+     "title": "兒童青少年和老人的精神",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "community-geriatrics",
    "title": "社區及老人醫學",
-   "en": "",
+   "en": "Community and Geriatric Medicine",
    "term": "4-2",
-   "chapters": []
+   "chapters": [
+    {
+     "id": "comm",
+     "title": "社區和家庭醫學：預防、篩檢、慢性病照護",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "geri",
+     "title": "老人醫學：衰弱、肌少症、跌倒、用藥",
+     "ready": true,
+     "teach": true
+    },
+    {
+     "id": "trav",
+     "title": "旅遊醫學：出國前、高山、瘧疾、回來發燒",
+     "ready": true,
+     "teach": true
+    }
+   ],
+   "sets": []
   },
   {
    "id": "nat-1",

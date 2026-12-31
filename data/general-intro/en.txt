@@ -1,0 +1,5 @@
+over/gt-over-1	Swollen cells with ruptured membranes surrounded by neutrophils indicate	necrosis	apoptosis	atrophy	metaplasia
+over/gt-over-2	Adding drug B shifts drug A's curve right without lowering the maximum. Drug B is a	inverse agonist	noncompetitive antagonist	partial agonist	competitive antagonist
+over/gt-over-3	Which best predicts survival in most cancers?	Histologic grade	TNM stage	Tumor color	Presence of fever
+over/gt-over-4	Pleural fluid with protein 4.5 g/dL, high LDH and many leukocytes most suggests	heart failure	cirrhosis	parapneumonic effusion	nephrotic syndrome
+over/gt-over-5	In a smoker, ciliated columnar epithelium becomes orderly squamous epithelium. This is	metaplasia	dysplasia	carcinoma in situ	hyperplasia
