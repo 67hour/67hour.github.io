@@ -2203,3 +2203,42 @@ A 型肝炎|hepatitis A
 無髓鞘|unmyelinated
 核苷酸切除修復|nucleotide excision repair
 鹼基切除修復|base excision repair
+蜘蛛網膜下腔出血|subarachnoid hemorrhage
+蜘蛛網膜下腔|subarachnoid space
+蜘蛛網膜|arachnoid mater
+幹骺端|metaphysis
+水痘帶狀疱疹|varicella-zoster
+骨髓化生不良症候群|myelodysplastic syndrome
+骨髓化生不良|myelodysplasia
+化生不良|dysplasia
+溶血栓|thrombolysis
+尿酸酶|uricase
+脊髓癆|tabes dorsalis
+胎盤催乳素|human placental lactogen
+單酸甘油酯|monoglyceride
+尾骨肌|coccygeus
+肋胸膜|costal pleura
+縱隔胸膜|mediastinal pleura
+壁層胸膜|parietal pleura
+迴旋股動脈|circumflex femoral artery
+前列腺尿道|prostatic urethra
+海綿體尿道|spongy urethra
+尿道球|bulb of penis
+Wallerian 變性|Wallerian degeneration
+黏液樣變性|myxomatous degeneration
+蝶骨棘|spine of sphenoid bone
+肋橫突關節|costotransverse joint
+髖臼唇|acetabular labrum
+錐鞭毛體|trypomastigote
+肺孢子蟲|Pneumocystis jirovecii
+東方毛線蟲|Trichostrongylus orientalis
+肝毛線蟲|Capillaria hepatica
+額葉眼區|frontal eye field
+三叉神經脊髓核|spinal trigeminal nucleus
+外旋神經核|abducens nucleus
+顏面神經核|facial motor nucleus
+下直腸動脈|inferior rectal artery
+亨利氏環上升支|ascending limb of the loop of Henle
+閉孔外肌|obturator externus
+蜘蛛網膜下出血|subarachnoid hemorrhage
+微孢子蟲|microsporidia
