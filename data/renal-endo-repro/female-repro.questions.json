@@ -103,21 +103,22 @@
   "options": [
    "Some of the fibrous bands in the stroma, called suspensory ligaments connect glands with the epidermis",
    "The terminal end of TDLUs becomes in the active state during secretory phase of menstrual cycle",
-   "Myoid cells lie deep within the epithelium between the epithelial cells and the basal lamina",
+   "Myoid cells lie outside the basal lamina in the stroma",
    "Intralobular tissue is denser than extralobular tissue",
    "Epithelial cells of the lactiferous duct in the tip of nipple are stratified squamous"
   ],
   "answer": 4,
-  "explain": "考古答案是 E：**乳頭端的輸乳管是複層鱗狀上皮**，和乳頭的皮膚接在一起。C 說的位置依課本也對，這題有爭議，考前請問老師。",
+  "explain": "**乳頭端的輸乳管是複層鱗狀上皮**，和乳頭的皮膚接在一起。肌上皮細胞夾在上皮細胞和基底板之間，收縮把乳汁擠出來。",
   "tags": [],
   "zh": "關於乳腺，哪個正確？",
   "why": [
    "懸韌帶接到的是**真皮**，不是表皮。",
    "真正活躍要到懷孕和哺乳，黃體期只有輕微變化。",
-   "肌上皮細胞的確在上皮和基底板之間，依課本也說得通，考古仍取 E。",
+   "肌上皮細胞在**上皮和基底板之間**，不在外面。",
    "相反，小葉**內**的間質比較鬆。",
    ""
-  ]
+  ],
+  "note": "考古是回憶版，原本 C 的位置寫對了，會有兩個答案。已改寫。"
  },
  {
   "id": "re-15-12",

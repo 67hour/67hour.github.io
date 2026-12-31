@@ -1123,7 +1123,7 @@ micro-immuno d-mic-tran-1 micro-immuno/tran/s4
 micro-immuno d-mic-tran-2 micro-immuno/tran/s5
 micro-immuno w15-6 micro-immuno/tumo/s5
 micro-immuno w15-10 micro-immuno/tumo/s6
-micro-immuno w15-14 micro-immuno/tumo/s6
+micro-immuno w15-14 micro-immuno/tumo/s3
 micro-immuno w15-16 micro-immuno/tumo/s3
 micro-immuno w15-17 micro-immuno/tumo/s3
 micro-immuno w15-20 micro-immuno/tumo/s3
@@ -5369,3 +5369,10 @@ pharmacology px-f103-32 pharmacology/canc/s6
 pharmacology px-f102-24 pharmacology/canc/s6
 pharmacology px-f103-36 pharmacology/canc/s7
 pharmacology px-f103-38 pharmacology/canc/s7
+biochem1 o-14a-13 biochem1/tcac/s7
+biochem1 o-14a-35 biochem1/glyc/s5
+biochem1 o-14a-42 biochem1/glyc/s6
+biochem1 o-15a-9 biochem1/glyc/s5
+biochem1 o-19a-38 biochem1/tcac/s8
+biochem1 o-u3-12 biochem1/prot/s1
+biochem1 o-u3-23 biochem1/prot/s1

@@ -3,30 +3,25 @@
   "id": "m1-17",
   "source": "考古 W1",
   "num": 17,
-  "stem": "Which of the following belongs to non-spore forming gram-positive bacilli?",
+  "stem": "Which of the following does NOT belong to non-spore forming gram-positive bacilli?",
   "options": [
    "Clostridium",
    "Propionibacterium",
    "Listeria",
    "Corynebacterium"
   ],
-  "answer": [
-   1,
-   2,
-   3
-  ],
-  "explain": "不產孢的 G(+) 桿菌：Listeria、Corynebacterium、Propionibacterium。會產孢的只有 Bacillus 與 Clostridium。",
-  "any": 1,
-  "note": "原答案 B、C、D 都對，選任一個都算對。",
-  "zh": "何者是不產孢子的 G(+) 桿菌？",
+  "answer": 0,
+  "explain": "會產孢的 G(+) 桿菌只有兩屬要背：**Bacillus**（需氧）和 **Clostridium**（厭氧）。Listeria、Corynebacterium、Propionibacterium 都不產孢。",
+  "note": "考古是回憶版，原題問「哪個是」，三個選項都對。已改成問「哪個不是」。",
+  "zh": "下列何者不屬於「不產孢子的 G(+) 桿菌」？",
   "tags": [
    "芽孢桿菌、白喉桿菌、李斯特菌"
   ],
   "why": [
-   "會產孢，厭氧。",
    "",
-   "",
-   ""
+   "不產孢的 G(+) 桿菌。",
+   "不產孢的 G(+) 桿菌。",
+   "不產孢的 G(+) 桿菌。"
   ]
  },
  {
@@ -399,20 +394,16 @@
   "id": "m6b-17",
   "source": "考古 W6 芽孢桿菌",
   "num": 17,
-  "stem": "下列關於 Bacillus anthracis 感染的敘述何者錯誤？ Which of the following regarding the infection mechanism of Bacillus anthracis, which is incorrect?",
+  "stem": "下列關於 Bacillus anthracis 感染的敘述何者錯誤？ Which of the following statements regarding Bacillus anthracis infection is incorrect?",
   "options": [
    "經由皮膚感染是人類最罕見的傳染方式",
    "在草食性動物最常見的感染途徑是食入孢子",
-   "吸入性傳染是畜牧業從業人員常見的感染途徑",
+   "吸入性炭疽又叫羊毛工人病（woolsorter's disease）",
    "生化武器攻擊最常用的是吸入性的感染途徑"
   ],
-  "answer": [
-   0,
-   2
-  ],
+  "answer": 0,
   "explain": "人類**最常見**是皮膚型（約 90–95%）；吸入型少見但最致命，常被當生化武器。畜牧業者也以皮膚型為主。",
-  "any": 1,
-  "note": "原答案為 A。C 同樣說錯（W1 第 12 題就考 C），兩個都算對。",
+  "note": "考古是回憶版，原本 C 說吸入是畜牧業者常見的途徑，也是錯的。已改寫。",
   "rep": [
    "考古 W1 第 12 題"
   ],
@@ -422,7 +413,7 @@
   "why": [
    "",
    "對，土裡的孢子跟草一起吃下去。",
-   "",
+   "對，處理帶孢子的羊毛、皮革時吸進去。",
    "對。"
   ]
  },

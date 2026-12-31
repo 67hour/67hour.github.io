@@ -183,7 +183,7 @@ def read(files, sid, cid):
             if low: o += ["", "一般英文字，多半不用補：" + "、".join(low)]
             if any(r[2] for r in rows): o += ["", "## 這一章沒有、同科別章有", ""] + [f"- 第 {i} 頁：" + "、".join(n) for i, _, n in rows if n]
             q = [i for i, t in enumerate(P, 1) if len(set(re.findall(r"(?m)^\s*[(（]?([A-E])\s*[)）.、]", t))) >= 4 and len(re.findall(r"[?？]|何者|下列|which of|except", t, re.I)) >= 2]
-            if q: o += ["", f"## 像考題的頁：{'、'.join(map(str, q))}", "", "題幹、選項、原答案照抄進題庫，來源照實寫。"]
+            if q: o += ["", f"## 像考題的頁：{'、'.join(map(str, q))}", "", "來源照實寫。學校考古是回憶版，有錯直接改對並寫 note；國考照抄。"]
             hot = [(i, l.strip()[:80]) for i, t in enumerate(P, 1) for l in t.splitlines() if re.search(r"會考|必考|考過|考古|愛考|常考|要記|要背|不考|不會考|老師(說|強調|提醒|特別)|★|※|[!！]{2}", l)]
             if hot: o += ["", "## 老師或共筆標的重點", ""] + [f"- 第 {i} 頁：{l}" for i, l in hot[:60]]
         (d/"report.md").write_text("\n".join(o) + "\n", encoding="utf-8"); print(f"{f.name}\n  → {main or '跨章：' + '、'.join(dict.fromkeys(each))}，{len(P)} 頁，報告 {(d/'report.md').relative_to(R)}")

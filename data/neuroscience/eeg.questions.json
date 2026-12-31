@@ -5,23 +5,24 @@
   "num": 21,
   "stem": "Which of the following description is true about sleep?",
   "options": [
-   "Muscle relaxation is observed during REM sleep",
+   "Muscle tone is increased during REM sleep",
    "The alpha waves result from spontaneous feedback oscillation in this diffuse thalamocortical system.",
    "Transaction of the fiber tracts from the thalamus to the cerebral cortex will block delta waves in the cortex.",
    "Sleep spindle and K-complex can be detected during REM sleep.",
    "The delta wave can be recorded in infant and depression"
   ],
-  "answer": 2,
-  "explain": "考古答案是 C。**這題有爭議**：依 Guyton，切斷視丘到皮質的纖維，消失的是 **α 波**，δ 波反而還在；REM 時肌肉放鬆（A）和 α 波來自視丘皮質迴路（B）依課本也是對的。考前請問老師。",
+  "answer": 1,
+  "explain": "α 波來自**視丘和皮質**之間來回放電。切斷視丘到皮質的纖維，**α 波消失，δ 波還在**，這是最愛交換的選項。",
   "tags": [],
   "zh": "關於睡眠，何者正確？",
   "why": [
-   "依課本是對的，REM 時除了眼肌和橫膈，全身癱軟。",
-   "依課本是對的。",
+   "相反，REM 時除了眼肌和橫膈，全身肌肉放鬆。",
    "",
+   "消失的是 **α 波**，δ 波還在，因為皮質自己就能做出 δ 波。",
    "紡錘波和 K 複合波在 **N2**。",
    "δ 波出現在深睡、嬰兒和嚴重腦病變，不是憂鬱症。"
-  ]
+  ],
+  "note": "考古是回憶版，原本的答案是 C，但依 Guyton，被擋住的是 α 波；A、B 又都對。已改寫，答案改成 B。"
  },
  {
   "id": "h-eg1",

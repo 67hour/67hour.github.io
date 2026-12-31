@@ -874,23 +874,24 @@
   "id": "re-2-24",
   "source": "考古（腎功能三）",
   "num": 24,
-  "stem": "Which of the following can be accelerated by circulatory aldosterone?",
+  "stem": "In the principal cells of the collecting duct, which of the following is accelerated by circulatory aldosterone?",
   "options": [
    "Na+-Cl-cotransport",
    "Na+-H+ antiport",
    "Na+-K+-2Cl-cotransport",
    "Na+channel"
   ],
-  "answer": 1,
-  "explain": "**Na⁺/H⁺ 交換**（以及 Na⁺ 進、K⁺ 出）。所以醛固酮太多會低血鉀加代謝性鹼中毒。",
+  "answer": 3,
+  "explain": "醛固酮讓主細胞的 **ENaC**（鈉通道）和 Na⁺/K⁺-ATPase 變多：Na⁺ 收回來，管腔變負，K⁺ 和 H⁺ 被吸出去。所以醛固酮太多會**低血鉀加代謝性鹼中毒**。",
   "tags": [],
-  "zh": "醛固酮會加速哪一個？",
+  "zh": "集尿管的主細胞裡，醛固酮會加速哪一個？",
   "why": [
-   "是遠曲小管的 NCC，考題不選。",
-   "",
+   "在遠曲小管。",
+   "主要在近曲小管。",
    "在粗上升支。",
-   "依課本它也會增加 ENaC，但考古答案取 B，考前可問老師。"
-  ]
+   ""
+  ],
+  "note": "考古是回憶版，原本的答案寫 Na⁺/H⁺ 交換。醛固酮在主細胞最主要的作用是 ENaC，題幹寫清楚位置，答案改成 D。"
  },
  {
   "id": "re-2-25",

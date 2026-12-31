@@ -1441,21 +1441,22 @@
   "num": 2,
   "stem": "Which of the followings is not similar to the action of incretins?",
   "options": [
-   "GLP2",
+   "GLP-1",
    "GIP",
    "increased intestinal glucose",
    "secretin"
   ],
   "answer": 3,
-  "explain": "**Secretin** 管的是 HCO₃⁻。GIP 和 GLP-1 才會放大胰島素。",
+  "explain": "**Secretin** 管的是胰管的 HCO₃⁻。GIP 和 GLP-1 才會放大胰島素。GLP-2 不算腸泌素，它主要讓腸黏膜長大。",
   "tags": [],
   "zh": "哪個和腸泌素（incretin）的作用不像？",
   "why": [
-   "考題把它算進 GLP 家族。**嚴格說是 GLP-1**，GLP-2 主要讓腸黏膜長大。",
+   "是腸泌素。GLP-1 和 GIP 都會放大胰島素。",
    "是。",
-   "是引發腸泌素的刺激。",
+   "腸腔的葡萄糖變多，會讓腸泌素放出來，胰島素一樣變多。",
    ""
-  ]
+  ],
+  "note": "考古是回憶版，原本 A 寫 GLP2，已改成 GLP-1。"
  },
  {
   "id": "dg-8-34",

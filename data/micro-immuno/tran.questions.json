@@ -220,7 +220,7 @@
    "Occurs about 2-4 weeks after transplantation",
    "Due to alloreactive T cells",
    "Due to the preformed anti-donor antibody",
-   "Due to slow cellular response",
+   "Occurs within minutes because of complement activation",
    "All of the choices are correct"
   ],
   "answer": 1,
@@ -237,16 +237,17 @@
    "移植後約 2–4 週發生",
    "由異體反應性 T 細胞造成",
    "由預存的抗捐贈者抗體造成",
-   "由緩慢的細胞反應造成",
+   "因為補體活化，在幾分鐘內發生",
    "以上皆是"
   ],
   "why": [
-   "錯。那是急性排斥的時間；慢性是數月到數年。",
-   "對。持續的 T 細胞反應，多走間接辨識。",
-   "錯。既存抗體造成超急性。",
-   "題意曖昧；這題標準答案選 T 細胞。",
+   "那是急性排斥的時間；慢性是數月到數年。",
+   "",
+   "既存抗體造成**超急性**排斥。",
+   "幾分鐘到幾小時是**超急性**排斥。",
    "前面有錯的敘述，所以不選。"
-  ]
+  ],
+  "note": "考古是回憶版，原本 D「緩慢的細胞反應」題意不清。已改寫。"
  },
  {
   "id": "w14-13",

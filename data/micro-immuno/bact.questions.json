@@ -623,15 +623,11 @@
    "Microbial species conserve at different sites in the same individual.",
    "The compositions of microbes at the same site among individuals are similar.",
    "Some chronic metabolic disorders may cause by dysbiosis of gut microbiome.",
-   "In microbiomes associated with human, the taxonomic diversity is great but their functional properties are conserved.",
+   "In microbiomes associated with human, the taxonomic diversity is low but their functional properties vary greatly.",
    "Microbiota only plays the role to occupy the surface space for prevention of pathogen invasion but not interacts with its host."
   ],
-  "answer": [
-   2,
-   3
-  ],
-  "explain": "菌相失衡與肥胖、糖尿病有關；菌種多樣但功能相近。C、D 都正確。",
-  "any": 1,
+  "answer": 2,
+  "explain": "菌相失衡與肥胖、糖尿病有關。每個人身上的菌種差很多，但這些菌合起來能做的事差不多。",
   "zh": "關於人體微生物相，何者正確？",
   "tags": [
    "細菌構造、代謝、遺傳與滅菌"
@@ -640,9 +636,10 @@
    "不同部位**不同**。",
    "人和人**不同**。",
    "",
-   "",
+   "相反：**菌種很多樣，功能卻相近**。",
    "也會和宿主互動。"
-  ]
+  ],
+  "note": "考古是回憶版，原本 D 也是對的敘述。已改寫。"
  },
  {
   "id": "m1-35",
@@ -956,15 +953,15 @@
   "num": 47,
   "stem": "關於DNA複製下列選項何者不正確？",
   "options": [
-   "DNA polymerase只參與一個方向的複製",
+   "複製叉從起點只往一個方向前進",
    "Leading strand複製具連續性",
    "Lagging strand的複製首先從RNA primer開始",
    "Helicase and gyrase將DNA螺旋結構拆開",
-   "一股DNA複製方向只會向單一方向進行"
+   "每一條新股都只能由 5' 往 3' 合成"
   ],
   "answer": 0,
-  "explain": "題意是 DNA 複製叉往**兩個方向**進行，polymerase 兩邊都參與。每一條新股本身都只能由 5' 往 3' 合成。",
-  "note": "選項 A、E 的寫法接近，原答案為 A。",
+  "explain": "從一個起點出發，兩個複製叉往**兩個方向**前進（bidirectional）。但是每一條新股本身都只能由 **5' 往 3'** 合成。",
+  "note": "考古是回憶版，原本 A、E 的寫法幾乎一樣，分不出來。已照題意寫清楚。",
   "tags": [
    "細菌構造、代謝、遺傳與滅菌"
   ],
@@ -973,7 +970,7 @@
    "對。",
    "對。",
    "對。",
-   "對，5' 到 3'。"
+   "對，DNA polymerase 只會接在 3' 端。"
   ]
  },
  {
@@ -1200,23 +1197,19 @@
   "stem": "關於細菌跟氧氣的關係何者最適當？",
   "options": [
    "絕對嗜氧菌可以在無氧環境下行發酵作用",
-   "絕對厭氧菌沒有SOD和Catalase 所以氧氣對他有絕對毒性",
+   "絕對厭氧菌有很多SOD和Catalase 所以不怕氧氣",
    "兼性厭氧菌在有氧環境的生長較無氧快速",
    "耐氧厭氧菌在有氧環境下會改行有氧呼吸"
   ],
-  "answer": [
-   1,
-   2
-  ],
-  "explain": "絕對厭氧菌缺 SOD 與 catalase，氧自由基會殺死它。兼性厭氧菌有氧時 ATP 多，長得較快。",
-  "any": 1,
-  "note": "記題的 B、C 依原理都成立，原卷用字可能不同，兩個都算對。",
+  "answer": 2,
+  "explain": "兼性厭氧菌有氧時走有氧呼吸，ATP 多，長得較快。絕對厭氧菌多半缺 SOD 與 catalase，氧自由基會殺死它。",
+  "note": "考古是回憶版，原本 B、C 都是對的。已改寫 B。",
   "tags": [
    "細菌構造、代謝、遺傳與滅菌"
   ],
   "why": [
    "沒氧就活不了。",
-   "",
+   "相反，多半**缺** SOD 和 catalase，氧自由基會害死它。",
    "",
    "它不用氧，只是不怕。"
   ]

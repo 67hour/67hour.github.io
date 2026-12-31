@@ -311,21 +311,22 @@
   "options": [
    "Cardiac muscle is the branched cell that attaches with the other one by intercalated disc, that consists of fasciae adherens, desmosome, and tight junction.",
    "Triad of cardiac muscle is in the AI junction, and diad of the skeletal muscle is the Z disc.",
-   "The smooth muscle contains many dense bodies that anchor myosin.",
-   "Type I skeletal muscle contains most mitochondria than other type and is SDH(+).",
+   "The smooth muscle contains many dense bodies that anchor actin.",
+   "Type I skeletal muscle contains fewer mitochondria than other types and is SDH(-).",
    "When skeletal muscle cells contract, I band, H band, and M line disappeared."
   ],
   "answer": 2,
-  "explain": "考古答案是 C：平滑肌有**緻密體**，作用像 Z 盤。**這題有爭議**：緻密體抓的主要是細肌絲（actin），C 寫成 myosin 不精確；D 說第 I 型粒線體最多、SDH 陽性，依課本也是對的。考試遇到類似選項，先看有沒有比 D 更完整的敘述。",
+  "explain": "平滑肌有**緻密體**，作用像 Z 盤，抓的是**細肌絲（actin）**。",
   "tags": [],
   "zh": "下列何者正確？",
   "why": [
    "間盤有 fascia adherens、desmosome 和 **gap junction**，不是 tight junction。",
    "寫反了：骨骼肌是 triad、心肌是 dyad。",
    "",
-   "依課本是正確的敘述，和考古答案衝突，考前可以問老師。",
+   "相反，第 I 型粒線體**最多**，SDH **陽性**。",
    "M 線不會消失。"
-  ]
+  ],
+  "note": "考古是回憶版，原本 C 寫成 myosin，D 又是正確的敘述。已照考點改寫。"
  },
  {
   "id": "ms-15-21",

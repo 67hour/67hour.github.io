@@ -369,15 +369,11 @@
    "Initiation after the results of antimicrobial sensitivity testing is available.",
    "Most effective in patients with chronic or arrested tubercles.",
    "Treatment duration is 2 to 3 weeks.",
-   "Shall directly apply treatment whenever possible"
+   "Directly observed treatment (DOT) shall be applied whenever possible"
   ],
-  "answer": [
-   1,
-   4
-  ],
-  "any": 1,
-  "explain": "結核不可單一用藥，療程至少 6 個月。",
-  "note": "共筆的簡答是 (B)，詳解內文卻寫 (E)。現行做法是**採檢後立即開始四藥治療**，等藥敏結果回來再調整，不會等報告才開始。兩個都算對。",
+  "answer": 4,
+  "explain": "結核不可單一用藥，療程至少 6 個月，病人容易中途停藥，所以由關懷員**看著吃藥（DOT，都治）**。不用等藥敏報告才開始。",
+  "note": "考古是回憶版，簡答寫 B、詳解寫 E。現行做法不等藥敏結果就開始治療，答案是 E。",
   "tags": [
    "分枝桿菌與放線菌",
    "分枝桿菌"
@@ -388,11 +384,11 @@
    "要等藥敏結果出來才開始",
    "對慢性或已停止的結節最有效",
    "療程 2–3 週",
-   "儘可能由旁人直接觀察服藥"
+   "儘可能由旁人直接觀察服藥（都治）"
   ],
   "why": [
    "會馬上養出抗藥性。",
-   "",
+   "採檢後就**先開始**四種藥，等藥敏結果回來再調整。",
    "已經纖維化的藥進不去。",
    "至少 **6 個月**。",
    ""

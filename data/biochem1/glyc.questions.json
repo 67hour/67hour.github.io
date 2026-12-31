@@ -1905,11 +1905,11 @@
   "options": [
    "Citrate synthase/acetyl-CoA",
    "Glyceraldehyde-3-phophaphate dehydrogenase/Iodoacetate",
-   "Citrate dehydratase/compound 1080",
+   "Isocitrate dehydrogenase/compound 1080",
    "Succinate dehydrogenase/malate"
   ],
   "answer": 1,
-  "explain": "**Iodoacetate** 會和活性中心的 **Cys（−SH）** 形成共價鍵，永久關掉 G3P dehydrogenase。注意：citrate dehydratase 是 aconitase 的別名，所以 C 也說得通，考古答案是 B。",
+  "explain": "**Iodoacetate** 會和活性中心的 **Cys（−SH）** 形成共價鍵，永久關掉 G3P dehydrogenase。",
   "tags": [
    "糖解、糖質新生、PPP 與肝醣"
   ],
@@ -1917,15 +1917,16 @@
   "ozh": [
    "Citrate synthase／acetyl-CoA",
    "G3P 去氫酶／iodoacetate",
-   "Citrate dehydratase／compound 1080",
+   "Isocitrate 去氫酶／compound 1080",
    "Succinate dehydrogenase／malate"
   ],
   "why": [
    "acetyl-CoA 是原料。",
    "",
-   "compound 1080 是 fluoroacetate，變成 fluorocitrate 後擋 **aconitase**；考古算這組不對。",
+   "compound 1080 是 fluoroacetate，變成 fluorocitrate 後擋的是 **aconitase**。",
    "擋它的是 **malonate**，差一個字母。"
-  ]
+  ],
+  "note": "考古是回憶版，原本 C 寫 citrate dehydratase，那是 aconitase 的別名，也配得起來。已換掉。"
  },
  {
   "id": "o-16a-19",
@@ -2351,6 +2352,99 @@
    "",
    "算多了。",
    "算多了。"
+  ]
+ },
+ {
+  "id": "o-14a-35",
+  "source": "歷屆考古（百十四整理）",
+  "num": 35,
+  "stem": "Which enzyme in liver cell can be activated through phosphorylation?",
+  "options": [
+   "Glycogen synthase",
+   "Pyruvate kinase",
+   "Fructose-2,6-bisphosphatase (FBPase-2)",
+   "Phosphofructokinase-2"
+  ],
+  "answer": 2,
+  "explain": "升糖素 → PKA 加磷酸 → 雙功能酵素的 **PFK-2 停、FBPase-2 動** → F2,6BP 變少 → 糖解慢、糖質新生快。",
+  "note": "考古是回憶版，原本的答案寫 PFK-2，方向反了。已把 FBPase-2 放進選項。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "肝細胞裡，哪個酵素磷酸化後會活化？",
+  "ozh": [
+   "肝醣合成酶（glycogen synthase）",
+   "Pyruvate kinase",
+   "FBPase-2（拆 F2,6BP）",
+   "PFK-2（做 F2,6BP）"
+  ],
+  "why": [
+   "加了磷酸就停。",
+   "肝臟的加了磷酸就停。",
+   "",
+   "同一個蛋白質的另一頭，加了磷酸就停。"
+  ]
+ },
+ {
+  "id": "o-14a-42",
+  "source": "歷屆考古（百十四整理）",
+  "num": 42,
+  "stem": "How many ATP equivalents are consumed in the conversion of 2 pyruvates to a residue of glycogen?",
+  "options": [
+   "7",
+   "8",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "2 pyruvate → G6P：pyruvate carboxylase 2、PEPCK 2（GTP）、PGK 2，共 **6**。G6P → G1P 不花錢，接上 **UTP** 再花 **1**。合計 7。",
+  "note": "考古是回憶版，原本的答案寫 6，漏掉做 UDP-glucose 的 UTP。答案改成 7。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "兩個 pyruvate 變成肝醣上的一個葡萄糖，要花幾個 ATP 當量？",
+  "ozh": [
+   "7",
+   "8",
+   "5",
+   "6"
+  ],
+  "why": [
+   "",
+   "多算了一個。走到 G6P 就能去做肝醣，不必變成葡萄糖再磷酸化。",
+   "太少。",
+   "這是走到 G6P 的花費，還沒算接上 UTP。"
+  ]
+ },
+ {
+  "id": "o-15a-9",
+  "source": "歷屆考古（百十四整理）",
+  "num": 9,
+  "stem": "Protein kinase A (PKA) is activated by cAMP. Which covalent modification does the active PKA make on its target enzymes?",
+  "options": [
+   "ribosylation",
+   "adenylylation",
+   "acetylation",
+   "phosphorylation"
+  ],
+  "answer": 3,
+  "explain": "cAMP 貼在 PKA 的調節次單元（R），催化次單元（C）就鬆開。這一步是**異位調控**，不是共價修飾。放出來的 C 再把 ATP 的磷酸接到別人的 **Ser／Thr** 上。",
+  "note": "考古是回憶版，原本的答案寫 adenylylation，把 cAMP 結合當成共價修飾。已改寫。",
+  "tags": [
+   "糖解、糖質新生、PPP 與肝醣"
+  ],
+  "zh": "cAMP 活化 PKA 以後，PKA 對目標酵素做哪一種共價修飾？",
+  "ozh": [
+   "核糖基化（ribosylation）",
+   "腺苷酸化（adenylylation）",
+   "乙醯化（acetylation）",
+   "磷酸化（phosphorylation）"
+  ],
+  "why": [
+   "霍亂毒素對 Gs 做的是 ADP-ribosylation。",
+   "是接上整個 AMP。cAMP 只是**黏上去**，不是共價鍵。",
+   "是接上乙醯基，例如組蛋白。",
+   ""
   ]
  }
 ]

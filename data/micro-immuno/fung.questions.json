@@ -357,23 +357,19 @@
   "num": 23,
   "stem": "Dimorphism 之真菌常為：",
   "options": [
-   "全身或皮下感染之真菌之特性",
-   "由於培養基成份改變而形成不同之形態者",
+   "只有大量抽血培養才看得到的特性",
+   "隨溫度或養分改變，在菌絲和酵母之間換型者",
    "為皮膚感染之真菌",
    "因為有大、小胞子同時出現而稱之"
   ],
-  "answer": [
-   0,
-   1
-  ],
-  "explain": "雙型性：環境中是菌絲，體內是酵母，隨溫度或養分改變。多數全身性與皮下感染真菌都是雙型性。",
-  "any": 1,
-  "note": "原答案為 B。A 和今年講義「大部分 true pathogen 都是雙型性」相符，也算對。",
+  "answer": 1,
+  "explain": "雙型性：環境中是**菌絲**，體內是**酵母**，隨溫度或養分改變。多數全身性與皮下感染真菌都是雙型性。",
+  "note": "考古是回憶版，原本 A「全身或皮下感染真菌的特性」也對，已改寫；B 只提培養基，補上溫度。",
   "tags": [
    "真菌與抗真菌藥"
   ],
   "why": [
-   "",
+   "和抽血量沒有關係。一般培養放在 25°C 和 37°C 比較，就看得到換型。",
    "",
    "皮癬菌只有黴菌型。",
    "兩個「型」是指菌絲和酵母，不是大小孢子。"
@@ -554,7 +550,7 @@
   "id": "m8-33",
   "source": "考古 W8",
   "num": 33,
-  "stem": "以下菌屬哪些具有 Dimorphism 之性質？ a. Candida albicans b. Cryptococcus neoformans c. Sporothrix schenckii d. Exophiala werneckii",
+  "stem": "以下菌屬哪些具有 Dimorphism 之性質（會有酵母和菌絲兩種樣子，不限定要隨溫度改變）？ a. Candida albicans b. Cryptococcus neoformans c. Sporothrix schenckii d. Exophiala werneckii",
   "options": [
    "a, b, c, d",
    "a, b, d",
@@ -562,8 +558,8 @@
    "b, c"
   ],
   "answer": 2,
-  "explain": "*Cryptococcus* 只有酵母型，所以有 b 的都刪掉。",
-  "note": "這題把 *Candida* 算成雙型性，和上一題的說法不同，學界本來就有爭議。",
+  "explain": "*Cryptococcus* 在組織裡只有酵母型，所以有 b 的都刪掉。*Candida albicans* 有酵母也有菌絲，但**不是隨溫度換型**；題目如果限定「隨溫度」，它就不算。",
+  "note": "考古是回憶版，題幹補上定義，才不會和另一題（Candida 不算典型雙型性）打架。",
   "tags": [
    "真菌與抗真菌藥"
   ],
@@ -885,23 +881,19 @@
   "options": [
    "有莢膜",
    "能形成厚膜孢子",
-   "引起皮膚黏膜感染",
+   "引起腦膜炎",
    "通過呼吸道侵入"
   ],
-  "answer": [
-   1,
-   2
-  ],
-  "explain": "厚膜孢子是 *C. albicans* 的特徵。隱球菌有莢膜、由呼吸道侵入。",
-  "any": 1,
-  "note": "原檔答案為 C。但隱球菌確實會造成皮膚病灶，而「厚膜孢子」不是它的典型特徵，B 較合理。兩個都算對。",
+  "answer": 1,
+  "explain": "**厚膜孢子**是 *C. albicans* 的特徵。隱球菌有莢膜，從呼吸道進來，再跑到腦膜；也可能造成皮膚病灶。",
+  "note": "考古是回憶版，原檔答案是「皮膚黏膜感染」，但隱球菌確實會有皮膚病灶。已改寫，答案是厚膜孢子。",
   "tags": [
    "真菌與抗真菌藥"
   ],
   "why": [
    "有。",
    "",
-   "",
+   "是，愛滋病人最典型的感染。",
    "對。"
   ]
  },
@@ -976,25 +968,21 @@
   "id": "m8-53",
   "source": "考古 W8",
   "num": 53,
-  "stem": "單細胞真菌的繁殖方式是：",
+  "stem": "單細胞真菌（酵母）最常見的無性繁殖方式是：",
   "options": [
    "二分裂",
    "出芽",
    "由孢子囊釋放孢子",
    "接合"
   ],
-  "answer": [
-   0,
-   1
-  ],
-  "explain": "酵母多數出芽，少數二分裂（如 *Talaromyces marneffei*）。",
-  "any": 1,
-  "note": "原答案 A、B 都給分。",
+  "answer": 1,
+  "explain": "酵母多數靠**出芽**，少數二分裂（如 *Talaromyces marneffei*）。",
+  "note": "考古是回憶版，原題 A、B 都給分。已把題幹改成問最常見的。",
   "tags": [
    "真菌與抗真菌藥"
   ],
   "why": [
-   "",
+   "只有少數，例如 *Talaromyces marneffei*。",
    "",
    "是黴菌（接合菌）。",
    "是有性生殖。"
@@ -1280,20 +1268,16 @@
   "id": "mid-113-36",
   "source": "113 級期中記題",
   "num": 36,
-  "stem": "下面那個不是擔子菌門",
+  "stem": "下面哪個不是擔子菌門",
   "options": [
    "Malassezia",
    "Trichophyton",
    "Cryptococcus",
-   "Aspergillus"
+   "Trichosporon"
   ],
-  "answer": [
-   1,
-   3
-  ],
-  "explain": "擔子菌：*Malassezia*、*Cryptococcus*、*Trichosporon*。*Trichophyton* 與 *Aspergillus* 都是子囊菌。",
-  "any": 1,
-  "note": "113 級整理的答案只寫 B，並把 Aspergillus 當成擔子菌。今年講義把 Aspergillus 列在子囊菌，所以 B、D 都算對。",
+  "answer": 1,
+  "explain": "擔子菌：*Malassezia*、*Cryptococcus*、*Trichosporon*。*Trichophyton* 與 *Aspergillus* 都是**子囊菌**。",
+  "note": "考古是回憶版，原本 D 是 Aspergillus，它也不是擔子菌。已換掉。",
   "tags": [
    "真菌與抗真菌藥"
   ],
@@ -1301,7 +1285,7 @@
    "是擔子菌。",
    "",
    "是擔子菌。",
-   ""
+   "是擔子菌。"
   ]
  },
  {

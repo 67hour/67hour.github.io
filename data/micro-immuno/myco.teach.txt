@@ -39,6 +39,7 @@ IGRA 用 **ESAT-6、CFP-10**，卡介苗株沒有這兩個。卡介苗是減毒�
 1944 年的第一個藥是 **streptomycin**。
 **非結核分枝桿菌（NTM）**來自環境，不人傳人：MAC（AIDS）、*M. kansasii*（像結核的肺病）、*M. marinum*（魚缸，手上肉芽腫）、*M. fortuitum*（長得快，針劑或手術後）。用藥和結核不同。
 **抗藥結核分級**：**MDR** 是 isoniazid 和 rifampin 都無效。**XDR（廣泛抗藥）**是 MDR 再加 **fluoroquinolone** 無效，再加一類二線藥。考古用的是舊定義：二線藥指**針劑 aminoglycoside 類**（kanamycin、amikacin、capreomycin）。WHO 2021 年改成 bedaquiline 或 linezolid，考題看出題年份。
+**什麼時候開始吃藥？** 採檢完就先開始四種藥，**不等藥敏結果**，報告回來再調整。療程至少 6 個月，很多人咳嗽好了就停藥，所以由關懷員看著病人把藥吞下去，叫**都治（DOT，directly observed treatment）**。
 ::q f108-11,t38,w122-15
 ## 6. 麻風：同一支菌，兩種長相
 M. leprae 不能人工培養，喜歡涼的地方，所以侵犯皮膚和周邊神經（Schwann cell）。病人長什麼樣，由**細胞免疫強弱**決定。

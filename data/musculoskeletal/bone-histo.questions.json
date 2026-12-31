@@ -415,13 +415,13 @@
   "stem": "The typical long-bone",
   "options": [
    "contains osteoblast in the compact bone, but is not found in the spongy bone.",
-   "contains periosteum and endosteum that consist of dense irregular connective tissue.",
+   "is covered by periosteum, whose outer layer is dense irregular connective tissue.",
    "contains 2 epiphyses that is the primary ossification center.",
    "consists of a number of osteblasts that are activated by blood calcium level.",
-   "develops by appositional and interstitial growth."
+   "grows in length by appositional growth of the periosteum."
   ],
   "answer": 1,
-  "explain": "骨膜外層是緻密不規則結締組織，內層有骨原細胞。考古答案把骨內膜也算進去，嚴格說骨內膜只是一層薄薄的細胞。",
+  "explain": "骨膜外層是**緻密不規則結締組織**，內層有骨原細胞。骨內膜很薄，只有一層細胞。",
   "tags": [],
   "zh": "關於長骨？",
   "why": [
@@ -429,8 +429,9 @@
    "",
    "**骨骺**是次級骨化中心，初級在骨幹。",
    "直接受血鈣調控的是副甲狀腺，不是成骨細胞的主要描述。",
-   "骨頭本身只能**添加生長**，變長靠的是生長板的軟骨。"
-  ]
+   "變長靠**生長板軟骨**的間質生長；骨膜的添加生長是讓骨頭變**粗**。"
+  ],
+  "note": "考古是回憶版，原本 B 把骨內膜也算成緻密結締組織，E 又說得通。已改寫。"
  },
  {
   "id": "ms-10-6",

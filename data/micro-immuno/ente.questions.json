@@ -29,16 +29,12 @@
   "options": [
    "Oxidase negative.",
    "For Salmonella infection, fewer than 100 bacterial cells can be enough to cause an infection.",
-   "Uropathogenic E. coli can cause hemolytic uremic syndrome (HUS).",
+   "Enterohemorrhagic E. coli (EHEC) can cause hemolytic uremic syndrome (HUS).",
    "Proteus mirabilis can swarm."
   ],
-  "answer": [
-   1,
-   2
-  ],
+  "answer": 1,
   "explain": "*Salmonella* 要約 10⁵ 以上才發病，少於 100 就會病的是 *Shigella*。HUS 是 **EHEC**，不是 UPEC。",
-  "any": 1,
-  "note": "B、C 都是錯誤敘述，選任一個都算對。",
+  "note": "考古是回憶版，原本 C 寫 UPEC 造成 HUS，也是錯的。已改寫。",
   "zh": "關於腸內菌科，何者錯誤？",
   "rep": [
    "考古 W7 第 3 題"
@@ -49,7 +45,7 @@
   "why": [
    "對，和假單胞菌分開。",
    "",
-   "",
+   "對，靠志賀毒素。造成尿道感染的 UPEC **不會**。",
    "對，像波浪一樣爬。"
   ]
  },
@@ -736,29 +732,24 @@
   "id": "mid-113-26",
   "source": "113 級期中記題",
   "num": 26,
-  "stem": "下列有關傷寒型沙門氏菌S. Typhi，何者正確？",
+  "stem": "下列有關傷寒型沙門氏菌S. Typhi，何者錯誤？",
   "options": [
    "主要傳染途徑為糞口傳染（fecal-oral）",
    "感染一週的患者進行血液篩檢，結果可能呈陽性",
    "少部分帶原者無症狀，細菌最後停留在膽囊",
    "近年來皆無本土病例，皆為境外移入"
   ],
-  "answer": [
-   0,
-   1,
-   2
-  ],
-  "explain": "傷寒靠糞口傳染；第一週血液培養陽性率最高；帶原者的菌藏在膽囊。A、B、C 都正確，台灣仍有本土病例，所以 D 錯。",
-  "any": 1,
-  "note": "113 級整理的答案是 A。依內容 B、C 也正確，都算對。",
+  "answer": 3,
+  "explain": "傷寒靠糞口傳染；第一週血液培養陽性率最高；帶原者的菌藏在膽囊。台灣大多是境外移入，但**仍有本土病例**，所以 D 錯。",
+  "note": "考古是回憶版，原題問「何者正確」，A、B、C 都對。已改成問錯誤的。",
   "tags": [
    "腸內菌科與弧菌"
   ],
   "why": [
-   "",
-   "",
-   "",
-   "仍有本土病例。"
+   "對，吃到被糞便污染的食物和水。",
+   "對，第一週血液培養陽性率最高。",
+   "對，所以有人會一直排菌。",
+   ""
   ]
  },
  {

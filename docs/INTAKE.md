@@ -10,7 +10,7 @@
 4. **讀**：`python3 tools/intake.py read .intake/in/檔案 -s 科目 [-c 章]`。會產生 `text.txt`（逐頁全文，姓名已遮）和 `report.md`（課文沒有的名詞、老師標的重點、像考題的頁）。
 5. **整份讀過 `text.txt`**。報告只是索引，用字比對，會漏掉「名詞有、但說明不一樣」的地方。有圖的頁要看原圖；標「文字辨識」的頁要對原圖。
 6. **寫**：用自己的話寫補充檔，跑 `python3 tools/teach.py 補充檔 科目`。舊的必背卡一行都不改，只加新的。和舊課文說法不同時，照 CONTENT_STANDARDS 用 `::vary` 並列。
-7. **考題**：題幹、選項、原答案照抄，來源照實寫；已經有的題不重複收。
+7. **考題**：來源照實寫；已經有的題不重複收。學校考古是回憶版，抓考點和問法，題目有錯直接改對並在 `note` 說明；國考照抄不改。
 8. **沒學過也看得懂**：新名詞補進 `tools/gloss.txt`，新章補 `tools/zero.txt` 和 `tools/open.txt`。
 9. **檢查**：`learn.py → terms.py → lang.py → ref.py → bundle.py → font.py → check.py`，再打開改過的每一章，手機和電腦寬度各看一次。
 10. **記帳**：`python3 tools/intake.py done 科目/章 檔案`。Drive 上的檔案另外記一筆 `檔案ID@修改日期`，之後有更新版才會再出現。

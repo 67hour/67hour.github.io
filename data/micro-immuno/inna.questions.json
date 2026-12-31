@@ -692,47 +692,44 @@
   "stem": "吞噬細胞在進行吞噬作用時會用到調理接受體（opsonic receptors），請選出屬於調理接受體的?",
   "options": [
    "CD94",
+   "Fcγ receptor",
    "mannose receptor",
-   "Selectin",
    "以上皆是"
   ],
   "answer": 1,
-  "explain": "Mannose receptor 直接抓病原表面的甘露糖。CD94 在 NK 上；selectin 是黏附分子。\n\n**校對**：嚴格說 mannose receptor 直接抓病原，不靠調理素；真正的調理受體是 FcγR、CR1、CR3。四個選項裡它最接近，考試選 B。",
+  "explain": "調理受體抓的是**貼在病原上的標籤**：FcγR 抓 IgG，CR1、CR3 抓補體片段（C3b、iC3b）。Mannose receptor 自己認糖，屬於非調理受體。",
   "tags": [
    "先天免疫與補體"
   ],
   "why": [
    "在 NK 細胞。",
    "",
-   "黏附用，讓白血球滾動。",
+   "直接抓病原表面的甘露糖，**不靠調理素**。",
    "只有一個是。"
-  ]
+  ],
+  "note": "考古是回憶版，原本的答案是 mannose receptor，但它不需要調理素。已把正確的 Fcγ receptor 放進選項。"
  },
  {
   "id": "m2-32",
   "source": "考古 W2",
   "num": 32,
-  "stem": "在活化補體系統的三個路徑中，哪個路徑是不一定需要有抗體或抗體抗原複合體（Ag-Ab complex Dependent）存在才能進行的？",
+  "stem": "在活化補體系統的三個路徑中，哪個路徑通常需要有抗體或抗體抗原複合體（Ag-Ab complex Dependent）存在才能進行？",
   "options": [
    "lectin pathway",
    "alternative pathway",
    "classical pathway",
    "以上皆需要"
   ],
-  "answer": [
-   0,
-   1
-  ],
-  "explain": "替代路徑不需要抗體，凝集素路徑靠 MBL 認糖，也不需要抗體。",
-  "any": 1,
-  "note": "原答案只給 B。依機制 A 也成立，兩個都算對。考試若單選，選 B。",
+  "answer": 2,
+  "explain": "**古典路徑**由 IgM、IgG 抓住抗原後接上 C1q。凝集素路徑靠 MBL 認糖，替代路徑靠 C3 自己水解，兩個都不用抗體，所以感染一開始就能動。",
+  "note": "考古是回憶版，原題問「不需要抗體的」，A、B 都對。已改成問需要的。",
   "tags": [
    "先天免疫與補體"
   ],
   "why": [
+   "靠 **MBL** 認糖，不用抗體。",
+   "C3 自己水解就能開始，不用抗體。",
    "",
-   "",
-   "要抗體。",
    "只有古典路徑要。"
   ]
  },

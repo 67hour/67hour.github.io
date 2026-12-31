@@ -1103,7 +1103,7 @@
   "id": "cp-4-54",
   "source": "考古（呼吸生理彙整）",
   "num": 54,
-  "stem": "下列對於 Transairway pressure 的敘述，何者最正確？",
+  "stem": "下列何者是 Transairway pressure（跨呼吸道壓）的定義？",
   "options": [
    "可用來克服呼吸道阻力",
    "可用來克服肺泡彈性",
@@ -1111,14 +1111,15 @@
    "Palv－Pip"
   ],
   "answer": 2,
-  "explain": "跨呼吸道壓＝**口腔壓 − 肺泡壓**。它的功能就是克服阻力，A 也說得通，但題目問定義，選最精確的公式。",
+  "explain": "跨呼吸道壓＝**口腔壓 − 肺泡壓**，是讓空氣流過呼吸道的壓力差，用來克服呼吸道阻力。Palv − Pip 是跨肺壓，用來撐開肺泡。",
   "tags": [],
   "why": [
-   "描述的是用途，不是定義，但概念沒錯。",
+   "這是它的**用途**，不是定義。",
    "撐開肺泡的是跨肺壓。",
    "",
    "這是跨肺壓。"
-  ]
+  ],
+  "note": "考古是回憶版，原題問「何者最正確」，A 說的用途也對。已改成問定義。"
  },
  {
   "id": "cp-4-56",
@@ -1654,23 +1655,24 @@
   "id": "cp-8-47",
   "source": "考古（111 年期中）",
   "num": 47,
-  "stem": "In lung fibrosis, which of the following “value of parameter(s)” would bed below normal (less positive or more negative than normal)?",
+  "stem": "In lung fibrosis, which of the following “value of parameter(s)” would be below normal (less positive or more negative than normal)?",
   "options": [
    "Lung compliance",
    "Airway diameter",
    "Intrapleural pressure",
    "Two of the above"
   ],
-  "answer": 0,
-  "explain": "考古答案是 **肺順應性**：纖維化讓肺變硬。**這題有爭議**：題幹特別寫「less positive or more negative」，而纖維化時回縮力大，**胸膜腔壓會更負**，也符合「低於正常」，所以 D 也說得通。考前可以問老師。",
+  "answer": 3,
+  "explain": "纖維化讓肺變硬：**順應性下降**；回縮力變大，把胸膜腔往內拉，**胸膜腔壓更負**。題幹的「more negative」就是在提示胸膜腔壓，所以兩個都選。氣道被疤往外拉，管徑反而變大。",
   "tags": [],
   "zh": "肺纖維化時，哪個數值低於正常？",
   "why": [
-   "",
+   "會下降，但不只它。",
    "纖維化把氣道往外拉，管徑反而**變大**。",
-   "會更負，依題幹的寫法其實也算低於正常。",
-   "如果把 A 和 C 都算進去，這個選項成立。"
-  ]
+   "會更負，但不只它。",
+   ""
+  ],
+  "note": "考古是回憶版，原本的答案只寫 A。照題幹「更負也算低於正常」，A 和 C 都符合，答案改成 D。"
  },
  {
   "id": "cp-8-48",

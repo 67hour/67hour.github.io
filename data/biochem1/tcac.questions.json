@@ -406,11 +406,11 @@
   "options": [
    "In cytochrome b-c1 complex",
    "Chelated by four cysteine",
-   "A path of Q cycle",
+   "Contains a heme group",
    "Accept two electrons from ubiquinone"
   ],
   "answer": 0,
-  "explain": "Rieske 蛋白在 **Complex III（cytochrome bc1 複合體）**，QH₂ 的其中一個電子先給它，再傳到 cytochrome c1。",
+  "explain": "Rieske 蛋白在 **Complex III（cytochrome bc1 複合體）**。Q cycle 裡，QH₂ 的其中一個電子先給它，再傳到 cytochrome c1；另一個走 cytochrome b。",
   "tags": [
    "PDC、TCA 與電子傳遞鏈"
   ],
@@ -418,15 +418,16 @@
   "ozh": [
    "在 cytochrome bc1 複合體裡",
    "由四個 Cys 抓住",
-   "是 Q cycle 的一條路",
+   "帶有 heme",
    "從 ubiquinone 接兩個電子"
   ],
   "why": [
    "",
    "一般的鐵硫中心才是。Rieske 有一個鐵是由兩個 **His** 抓住。",
-   "考古算它錯；不過很多課本說 QH₂ 的第一個電子就是先交給它。",
+   "鐵硫中心沒有 heme。有 heme 的是 cytochrome b 和 c₁。",
    "鐵硫中心一次只能接一個電子。"
-  ]
+  ],
+  "note": "考古是回憶版，原本 C 寫「Q cycle 的一條路」，其實也對。已改寫。"
  },
  {
   "id": "o-14a-16",
@@ -1924,6 +1925,68 @@
    "同上。",
    "同上。",
    ""
+  ]
+ },
+ {
+  "id": "o-14a-13",
+  "source": "歷屆考古（百十四整理）",
+  "num": 13,
+  "stem": "1-14C glucose was briefly incubated in bacterial culture, which intermediate in glycolysis and citric acid cycle has 14C incorporated at position #2?",
+  "options": [
+   "Fructose-6-phosphate",
+   "phosphoenolpyruvate",
+   "acetyl-CoA",
+   "3-phosphoglycerate"
+  ],
+  "answer": 2,
+  "explain": "葡萄糖的 C1 → 三碳糖的 **C3** → pyruvate 的 C3（甲基）→ PDC 丟掉 C1 的羧基，剩兩顆碳，甲基就變成 acetyl 的 **2 號碳**。",
+  "note": "考古是回憶版，原本的答案寫 PEP 的 2 號碳，但標記一直在 3 號碳。答案改成 acetyl-CoA，citrate 有兩邊難判斷，也換掉了。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "1 號碳標記的葡萄糖，哪個中間物的 2 號碳會帶標記？",
+  "ozh": [
+   "Fructose-6-phosphate（F6P）",
+   "Phosphoenolpyruvate（PEP）",
+   "Acetyl-CoA",
+   "3-phosphoglycerate（3PG）"
+  ],
+  "why": [
+   "標記還在 1 號碳。",
+   "標記在 **3 號碳**。",
+   "",
+   "標記在 3 號碳，就是接磷酸的那一顆。"
+  ]
+ },
+ {
+  "id": "o-19a-38",
+  "source": "歷屆考古（百十四整理）",
+  "num": 38,
+  "stem": "Which of the following concerning the structure of iron sulfur center is incorrect?",
+  "options": [
+   "Fe2S2",
+   "single Fe surrounded by Cys residues",
+   "Fe3S3",
+   "Fe4S4"
+  ],
+  "answer": 2,
+  "explain": "常見的有四種：單一個 Fe、Fe₂S₂、**Fe₃S₄**、Fe₄S₄。沒有 Fe₃S₃ 這一種標準型。",
+  "note": "考古是回憶版，原本的答案寫 B，但單一個 Fe 被四個 Cys 圍住是存在的。答案改成 C。",
+  "tags": [
+   "PDC、TCA 與電子傳遞鏈"
+  ],
+  "zh": "鐵硫中心的結構，哪個不正確？",
+  "ozh": [
+   "Fe₂S₂",
+   "一個 Fe 被 Cys 圍住",
+   "Fe₃S₃",
+   "Fe₄S₄"
+  ],
+  "why": [
+   "有，像 Rieske 和 ferredoxin。",
+   "有，像細菌的 rubredoxin。",
+   "",
+   "有，複合體 I 裡很多。"
   ]
  }
 ]

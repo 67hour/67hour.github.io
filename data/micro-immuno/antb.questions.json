@@ -1019,23 +1019,19 @@
   "stem": "有關於AID得敘述何者正確",
   "options": [
    "活化的B細胞在生發中心（germinal center）進行體細胞超突變（somatic hypermutation）",
-   "和B-cell分泌IgE有關",
+   "和B-cell分泌IgE無關",
    "體細胞超突變（somatic hypermutation）需要 AID（activation-induced cytidine deaminase）一種脫胺酵素的參與，主要是作用在胞嘧啶（cytosine, C）上使之轉變為尿嘧啶（uridine, U），使DNA斷裂成單股之後連接另一個斷裂處的單股",
    "用RSS主導，能轉變IgM的基因"
   ],
-  "answer": [
-   0,
-   1
-  ],
+  "answer": 0,
   "explain": "AID 同時負責超突變與類別轉換，所以 IgE 的產生也要它。C 把超突變和類別轉換的步驟混在一起；RSS 是 V(D)J 用的。",
-  "any": 1,
-  "note": "113 級整理的答案是 A。B 也正確，都算對。",
+  "note": "考古是回憶版，原本 B 寫「和分泌 IgE 有關」，也對。已改寫。",
   "tags": [
    "抗體與 B 細胞發育"
   ],
   "why": [
    "",
-   "",
+   "有關。IgE 要靠類別轉換，AID 就是做這件事的酵素。",
    "敘述把超突變和類別轉換的步驟混在一起。",
    "RSS 是 **V(D)J 重組**用的，由 RAG 認。"
   ]

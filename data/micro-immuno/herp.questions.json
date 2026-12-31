@@ -405,29 +405,25 @@
   "id": "w9-14",
   "source": "考古 W9",
   "num": 14,
-  "stem": "已知下列何種病毒會在複製早期產生病毒蛋白來抓住宿主細胞 MHC class I molecule,因而干擾宿主的細胞性免疫反應?",
+  "stem": "下列何種病毒會在複製早期產生病毒蛋白，直接抓住宿主細胞的 MHC class I molecule、把它留在 ER，因而干擾宿主的細胞性免疫反應?",
   "options": [
    "HSV-1",
    "Adenovirus",
    "Vaccinia Virus",
    "Retrovirus"
   ],
-  "answer": [
-   0,
-   1
-  ],
-  "any": 1,
-  "explain": "腺病毒的 **E3-gp19K** 直接抓住 MHC class I，把它留在 ER。HSV 的 **ICP47** 是堵住 TAP，讓胜肽進不了 ER。兩者都降低 MHC I 表現。",
-  "note": "共筆答案是 (A)。題幹寫「抓住 MHC class I molecule」，照機轉 (B) 更貼切，所以兩個都算對。",
+  "answer": 1,
+  "explain": "腺病毒的 **E3-gp19K** 直接抓住 MHC class I，把它留在 ER。HSV 的 **ICP47** 是堵住 TAP。結果一樣（MHC I 變少），卡的位置不同。",
+  "note": "考古是回憶版，原檔答案是 HSV-1，但「抓住 MHC I」是腺病毒的做法。已把題幹寫清楚，答案改成 B。",
   "tags": [
    "疱疹、痘、腺與其他 DNA 病毒",
    "DNA 病毒"
   ],
   "why": [
+   "HSV 的 **ICP47** 堵的是 **TAP**，讓胜肽進不了 ER，不是抓住 MHC I。",
    "",
-   "",
-   "痘病毒靠別的蛋白，不是這題要的。",
-   "考題不列入。"
+   "不是靠這招。",
+   "不是靠這招。HIV 的 Nef 是把表面的 MHC I 收回去。"
   ]
  },
  {
@@ -542,15 +538,11 @@
    "CMV belongs to paramyxovirus family",
    "In CMV pneumonia, inclusion bodies can present in endothelial cells, alveolar epithelial cells and macrophage",
    "In lung, CMV infection can cause pulmonary lesions such as caseous necrosis",
-   "Atypical lymphocytes can appear in the peripheral blood in the patients with CMV infection"
+   "Infectious mononucleosis caused by CMV is heterophile antibody (Monospot) positive"
   ],
-  "answer": [
-   1,
-   3
-  ],
-  "any": 1,
-  "explain": "CMV 肺炎的內皮細胞、肺泡上皮與巨噬細胞都可見 owl's eye 包涵體。乾酪性壞死是結核的特徵。",
-  "note": "共筆答案是 (B)。CMV 也會引起單核球增多症樣症狀並出現非典型淋巴球，(D) 同樣成立，兩個都算對。",
+  "answer": 1,
+  "explain": "CMV 肺炎的內皮細胞、肺泡上皮與巨噬細胞都可見 **owl's eye** 包涵體。CMV 也會造成單核球增多症、出現非典型淋巴球，但 **Monospot 陰性**。乾酪性壞死是結核的特徵。",
+  "note": "考古是回憶版，原本 D 說會有非典型淋巴球，也對。已改寫。",
   "tags": [
    "疱疹、痘、腺與其他 DNA 病毒",
    "DNA 病毒"
@@ -560,13 +552,13 @@
    "CMV 屬於副黏液病毒科",
    "CMV 肺炎時，內皮細胞、肺泡上皮和巨噬細胞內可見包涵體",
    "CMV 造成肺部乾酪樣壞死",
-   "CMV 感染時周邊血可見非典型淋巴球"
+   "CMV 造成的單核球增多症，嗜異性抗體（Monospot）是陽性"
   ],
   "why": [
    "是**疱疹**病毒科。",
    "",
    "是結核。",
-   ""
+   "CMV 的是**陰性**，EBV 的才是陽性。"
   ]
  },
  {

@@ -84,8 +84,9 @@ PFK-1 的開關：**F2,6BP（最強）、AMP** 打開；**ATP、citrate** 關掉
 **同一個腎上腺素，肝和肌肉反應相反**：
 ::vs 肝臟：把糖送出去|糖解**變慢**;糖質新生、肝醣分解變快 || 肌肉：自己要用|糖解、肝醣分解都**變快**
 沒有胰島素時，脂肪大量拆開，肝臟燒不完就做成**酮體**。
+**cAMP 貼到 PKA 上不是共價修飾**，只是黏上去，讓調節次單元放開催化次單元。放出來的 PKA 才去做共價修飾：把磷酸接到別的酵素的 Ser 或 Thr 上。
 ::q n-bio-13
-::q o-14a-4,o-14a-28,o-14a-34,o-14a-44,o-14a-48,o-14a-56,o-14a-66,o-14a-68,o-14n-5,o-14n-8,o-19a-8
+::q o-14a-4,o-14a-28,o-14a-34,o-14a-44,o-14a-48,o-14a-56,o-14a-66,o-14a-68,o-14n-5,o-14n-8,o-19a-8,o-14a-35,o-15a-9
 ## 6. 肝醣：分支多，才拆得快
 ::flow 拆|glycogen phosphorylase 從**非還原端**拆，得 **G1P** > 碰到分支|debranching enzyme 移走，最後一顆放出游離葡萄糖 > G1P → G6P > 肝：變葡萄糖送血液；肌肉：自己燒
 Phosphorylase 用的是 Pi 不是水，所以拆下來就帶著磷酸，**省一個 ATP**。
@@ -111,8 +112,9 @@ GSK3 要動 GS 之前，還得先由 **casein kinase II** 加上第一個磷酸�
 肝臟的 phosphorylase a 還是**血糖感應器**：葡萄糖接上去，磷酸就露出來讓 PP1 拿掉，分解就停。
 G1P ⇄ G6P 靠 **phosphoglucomutase**，活性中心用 **Ser** 搬磷酸。別和糖解的 phospho**glycerate** mutase（用 His）搞混。
 做分支的 **branching enzyme** 全名是 amylo-(1,4→1,6)-transglycosylase。
+**從兩個 pyruvate 做到肝醣，要花多少？** 到 G6P 花 **6**（pyruvate carboxylase 2、PEPCK 2、PGK 2），再接上 UTP 花 **1**，共 **7** 個 ATP 當量。G6P 直接去做肝醣，不必先變成葡萄糖。
 ::q bn-24,bn-25,bn-26
-::q o-14a-62,o-14a-63,o-15a-4,o-15a-11,o-15a-13,o-15a-18,o-15a-20,o-15n-2,o-15n-4,o-19a-5,o-19a-11,o-19b-12,o-19b-13,o-19b-23
+::q o-14a-62,o-14a-63,o-15a-4,o-15a-11,o-15a-13,o-15a-18,o-15a-20,o-15n-2,o-15n-4,o-19a-5,o-19a-11,o-19b-12,o-19b-13,o-19b-23,o-14a-42
 ## 7. 五碳糖路徑：不做 ATP
 ::vs 氧化期|G6PD 是總開關;得 **2 NADPH**、CO₂、五碳糖;不可逆 || 非氧化期|老師說像洗牌;transketolase（B1）搬 2 個碳、transaldolase 搬 3 個;缺什麼做什麼
 NADPH 用來做脂肪，也用來把 glutathione 還原，保護紅血球。**G6PD 缺乏**的人平常沒事，吃蠶豆、磺胺類或 primaquine 時氧化壓力太大，就溶血。

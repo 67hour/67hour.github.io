@@ -95,19 +95,20 @@
   "options": [
    "Umbilical vein and ligamentum venosum(liver)",
    "Ductus venosus and round ligament of liver",
-   "Ductus venosus and ligamentum venosum(liver)",
-   "Round ligament and umbilical vein"
+   "Ductus arteriosus and ligamentum venosum(liver)",
+   "Umbilical vein and round ligament of liver"
   ],
   "answer": 3,
-  "explain": "臍靜脈出生後變成**肝圓韌帶**。**這題有爭議**：C「靜脈導管 → 靜脈韌帶」依課本也是對的，而且順序符合題目的「出生前 → 出生後」。考古給的答案是 D，兩組都要會。",
+  "explain": "臍靜脈出生後變成**肝圓韌帶**，靜脈導管變成**靜脈韌帶**，動脈導管變成**動脈韌帶**。三組一起背，選項常常交換著出。",
   "tags": [],
   "zh": "出生前後的配對，何者正確？",
   "why": [
    "臍靜脈變的是**肝圓韌帶**，不是靜脈韌帶。",
    "靜脈導管變的是**靜脈韌帶**。",
-   "依課本也是正確配對，和考古答案衝突。",
+   "動脈導管變的是**動脈韌帶**；變成靜脈韌帶的是**靜脈導管**。",
    ""
-  ]
+  ],
+  "note": "考古是回憶版，原本 C 寫「靜脈導管 → 靜脈韌帶」，也是對的。已改寫，讓答案只有一個。"
  },
  {
   "id": "cp-12-4",

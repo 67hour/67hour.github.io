@@ -30,7 +30,7 @@ symp/px-m105-29	Norepinephrine and epinephrine differ most in affinity for	β2	�
 symp/px-m105-28	Which is NOT a catecholamine?	Isoproterenol	Epinephrine	Dobutamine	Clonidine
 symp/px-m105-34	Which drug could stop paroxysmal supraventricular tachycardia by raising BP and reflexly slowing the heart?	Dobutamine	Oxymetazoline	Methyldopa	Ritodrine
 symp/px-m106-31	Which drug injected locally relieves priapism?	Albuterol	Mirabegron	Phenylephrine	Clonidine
-symp/px-m106-30	In an ICU patient with low splanchnic flow and low urine output, which infusion does this exam item expect?	Dopamine	Epinephrine	Amphetamine	Isoproterenol
+symp/px-m106-30	An ICU patient has low splanchnic flow and low urine output. Which drug at low dose opens D₁ receptors and dilates renal and splanchnic vessels?	Dopamine	Epinephrine	Amphetamine	Isoproterenol
 symp/px-m105-23	Which step of sympathetic transmission does reserpine affect?	Action potential propagation	Transmitter reuptake	Transmitter release	Transmitter storage
 symp/px-m106-42	Which drug replaces norepinephrine in vesicles and blocks its release?	Imipramine	Guanethidine	Reserpine	Amphetamine
 symp/px-m105-19	Which inhibits catecholamine reuptake into nerve endings?	Reserpine	Dopamine	Cocaine	Metyrosine
@@ -39,14 +39,14 @@ symp/px-m106-24	Atomoxetine is used mainly for	shock	hypertension	asthma	ADHD
 symp/px-m105-47	Which is an irreversible, nonselective α-blocker?	Doxazosin	Phenoxybenzamine	Prazosin	Phentolamine
 symp/px-m105-37	Which treats benign prostatic hyperplasia with little effect on blood pressure?	Prazosin	Terazosin	Alfuzosin	Brinzolamide
 symp/px-m105-42	Which is most prone to cause tachycardia?	Phentolamine	Doxazosin	Prazosin	Tamsulosin
-symp/px-m105-41	Which is prone to cause orthostatic hypotension? (keyed answer: labetalol)	Nadolol	Butoxamine	Phenylephrine	Labetalol
+symp/px-m105-41	Which is prone to cause orthostatic hypotension?	Nadolol	Butoxamine	Phenylephrine	Labetalol
 symp/px-m106-32	Which ergot has the strongest α1-blocking effect?	Ergonovine	Dihydroergotamine	Methysergide	Bromocriptine
 symp/px-m105-43	Which β-blocker has partial agonist activity?	Atenolol	Metoprolol	Acebutolol	Nadolol
 symp/px-m106-37	Which β-blocker also increases endothelial NO?	Nebivolol	Atenolol	Metoprolol	Timolol
 symp/px-m105-38	Which has no clinical use?	Brimonidine	Betaxolol	Brinzolamide	Butoxamine
 symp/px-m106-36	Which is NOT a use of β-blockers?	Hypertension	Altitude sickness	Arrhythmia	Glaucoma
 symp/px-m107-31	Which is least likely to raise airway resistance in COPD?	Timolol	Nadolol	Celiprolol	Butoxamine
-symp/px-m105-36	Which β-blocker is relatively more suitable in asthma? (keyed answer: carteolol)	Carteolol	Terazosin	Doxazosin	Propranolol
+symp/px-m105-36	If an asthmatic patient must take a β-blocker, which is relatively more suitable?	Metoprolol	Timolol	Carteolol	Propranolol
 symp/px-m105-45	Which glaucoma drug works by increasing aqueous outflow?	Timolol	Dorzolamide	Acetazolamide	Latanoprost
 para/px-para-1	Which prevents release of ACh from the nerve terminal?	Hemicholinium	Vesamicol	Botulinum toxin	Neostigmine
 para/px-para-2	A child ate jimsonweed: fever, flushing, dry skin, delirium, dilated pupils. Which drug enters the brain and reverses this?	Physostigmine	Neostigmine	Atropine	Pralidoxime
@@ -64,7 +64,7 @@ para/px-f107-14	Which statement about cholinergic receptors is correct?	Muscarin
 para/px-f107-15	Which statement about acetylcholine is incorrect?	It is the transmitter at the neuromuscular junction	It is involved in attention and cognition	Sympathetic ganglia use it to activate muscarinic receptors	Its blockade can affect both sympathetic and parasympathetic systems
 para/px-f107-20	When a nicotinic receptor opens	K+ leaves and Na+ enters	Ca2+ leaves and Na+ enters	Na+ leaves and K+ enters	only Cl- enters
 para/px-f107-27	Which is NOT an effect of ganglionic blockers?	Tachycardia	Hypotension	Mydriasis	Diarrhea
-para/px-f107-13	According to the course, which atropine effect comes from blocking sympathetic tone?	Urinary retention	Vasodilation	Tachycardia	Xerostomia
+para/px-f107-13	At rest, which of the following is dominated by sympathetic tone?	Bladder	Blood vessels	Sinoatrial node	Salivary glands
 para/px-f107-21	Which nicotinic blocker was used for hypertension during aortic surgery?	Atropine	Cyclopentolate	Trimethaphan	Ipratropium
 para/px-f107-10	Which can be used for long-term treatment of myasthenia gravis?	Ambenonium	Pilocarpine	Edrophonium	Scopolamine
 para/px-f107-12	Which is unsuitable for a patient with Alzheimer disease?	Donepezil	Rivastigmine	Galantamine	Benztropine

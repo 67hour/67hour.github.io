@@ -574,37 +574,33 @@
   "num": 1,
   "stem": "Which of the following statements for Pasteurellaceae Family is False？",
   "options": [
-   "Small gram-negative cocci or cocco-bacilli",
+   "Small gram-negative rods or cocco-bacilli",
    "Pasteurella multocida infects human by bites from ticks of cats or dogs",
    "Aggregatibacter species is the mouth flora and occasionally cause subacute endocarditis",
-   "Pathogens need to culture on simple complex media for isolation",
-   "Haemophilus species including H. ducreyi and H. aegyptius are mouth flora and cause human diseases in occasion"
+   "Pathogens need to culture on enriched media (such as chocolate agar) for isolation",
+   "Haemophilus species are mostly upper respiratory flora and cause human diseases in occasion"
   ],
-  "answer": [
-   1,
-   3
-  ],
-  "any": 1,
-  "explain": "Pasteurella multocida 靠貓狗**咬傷、抓傷**傳染，不是蜱。",
-  "note": "(D) 說用 simple media 也錯，Pasteurellaceae 挑剔，要營養豐富的培養基。兩個都是錯誤敘述。",
+  "answer": 1,
+  "explain": "*Pasteurella multocida* 靠貓狗**咬傷、抓傷**傳染，不是蜱。",
+  "note": "考古是回憶版，原本 D 說用簡單培養基、E 把 H. ducreyi 當口腔常在菌，也都是錯的。已改寫。",
   "tags": [
    "嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
    "其他革蘭氏陰性菌"
   ],
   "zh": "關於巴斯德桿菌科，何者錯誤？",
   "ozh": [
-   "是小型 G(−) 球菌或球桿菌",
+   "是小型 G(−) 桿菌或球桿菌",
    "多殺巴斯德桿菌靠貓狗身上的蜱叮咬傳染人",
    "凝聚桿菌是口腔常在菌，偶爾造成亞急性心內膜炎",
-   "分離時要用簡單的培養基",
-   "杜克雷嗜血桿菌和埃及嗜血桿菌是口腔常在菌，偶爾致病"
+   "分離時要用營養豐富的培養基（例如巧克力培養基）",
+   "嗜血桿菌多半是上呼吸道常在菌，偶爾致病"
   ],
   "why": [
-   "選項寫 cocci 不精準，題目仍當作對的描述。",
-   "",
    "對。",
    "",
-   "對，偶爾致病。"
+   "對。",
+   "對，它們挑食，要 X、V 因子或血液。",
+   "對。例外是 *H. ducreyi*，它靠性接觸，造成**軟性下疳**，不是口腔常在菌。"
   ]
  },
  {
@@ -616,16 +612,12 @@
    "The causative agent of whooping cough is Brucella pertussis",
    "The paroxysmal phase is highly contagious",
    "It is one of major pediatric diseases because of the lack of prevention",
-   "The causative pathogen contains endotoxins to stimulate cytokines releases",
+   "The causative pathogen has no endotoxin, so it cannot stimulate cytokine release",
    "Prophylaxis for family members of a symptomatic patient is necessary because the illness is usually unrecognized during contagious period"
   ],
-  "answer": [
-   3,
-   4
-  ],
-  "any": 1,
-  "explain": "(D) 百日咳菌的 LPS 可刺激細胞激素；(E) 傳染期症狀不明顯，家人需要預防性投藥。(A) 菌名錯；(B) 傳染力最強是黏膜期；(C) 有疫苗。",
-  "note": "共筆答案是 D、E 都對。",
+  "answer": 4,
+  "explain": "傳染力最強的**黏膜期**看起來像感冒，常沒被認出來，所以家人需要**預防性投藥**。(A) 菌名錯；(B) 最會傳染的是黏膜期；(C) 有疫苗。",
+  "note": "考古是回憶版，原本 D 說內毒素會刺激細胞激素，也對。已改寫。",
   "tags": [
    "嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
    "其他革蘭氏陰性菌"
@@ -635,14 +627,14 @@
    "病原是 Brucella pertussis",
    "陣發期傳染力很高",
    "因為沒有預防方法，所以是主要兒科疾病",
-   "病原含內毒素，會刺激細胞激素釋放",
+   "病原沒有內毒素，不會刺激細胞激素釋放",
    "有症狀病人的家屬需要預防性投藥，因為具傳染力的時期常沒被認出來"
   ],
   "why": [
    "是 **Bordetella** pertussis。",
    "是**黏膜期**。",
    "有疫苗。",
-   "",
+   "它是 G(−) 菌，有內毒素，會刺激細胞激素。",
    ""
   ]
  },

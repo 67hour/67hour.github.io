@@ -111,7 +111,7 @@ resp-physio/cp-3-35	How does contraction of airway smooth muscle change the forc
 resp-physio/cp-3-37	How does lung compliance at high volume compare with that at low volume?	Increases	Decreases	Unchanged	Increases, then decreases
 resp-physio/cp-4-51	A thrombus lodges in a branch of a small pulmonary artery, leaving capillaries beside the alveoli without blood supply. What is the resulting problem called?
 resp-physio/cp-4-53	During the spontaneous breathing cycle, when is intrapleural pressure most negative?	End of expiration, before inspiration	Mid-inspiration	End of inspiration, before expiration	Mid-expiration
-resp-physio/cp-4-54	Which statement about transairway pressure is most accurate?	It overcomes airway resistance	It overcomes alveolar elasticity	=	=
+resp-physio/cp-4-54	Which of the following is the definition of transairway pressure?	It overcomes airway resistance	It overcomes alveolar elasticity	=	=
 resp-physio/cp-4-56	Which statement about surfactant is correct?	It is secreted by type I alveolar cells	It is the source of surface tension	It accelerates alveolar collapse	Insufficient secretion in premature infants leads to respiratory distress syndrome
 resp-physio/cp-4-57	With respect to the effect of lung volume on airway resistance, at which volume or capacity is airway resistance lowest?	=	=	=	All the same
 resp-physio/cp-4-58	According to Fick's law, which factor reduces gas diffusion in pulmonary edema?	Thickening of the alveolar wall	Reduced alveolar surface area	Reduced gas pressure difference between alveoli and capillaries	Change in the diffusion constant

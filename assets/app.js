@@ -1046,10 +1046,10 @@ const V={
   /* 考古答案和課本對不上的題目：整理好可以直接拿去問老師 */
   async doubt(id){
     const L=await get("data/doubt.json",1),D=[];for(const d of L){const [a]=d.k.split("/");if(id&&a!==id)continue;const q=await find(d.k);q&&D.push({...d,s:subject(a),x:q})}
-    const txt=d=>`【${d.s.title}】${d.x.stem}\n${d.x.options.map((o,i)=>"ABCDEFGH"[i]+". "+o).join("\n")}\n考古答案：${letters(d.x)}\n疑問：${d.w}\n想請問：${d.q}`,
+    const txt=d=>`【${d.s.title}】${d.x.stem}\n${d.x.options.map((o,i)=>"ABCDEFGH"[i]+". "+o).join("\n")}\n標準答案：${letters(d.x)}\n疑問：${d.w}\n想請問：${d.q}`,
       cp=(b,s)=>navigator.clipboard.writeText(s).then(()=>{const o=b.textContent;b.textContent="已複製";setTimeout(()=>b.textContent=o,1600)}).catch(()=>{b.textContent="這個瀏覽器不能複製"});
     const by=[...new Set(D.map(d=>d.s))];
-    return [el("h1",{},"想問老師的題目"),el("p",{class:"mut"},`${D.length} 題考古答案和課本對不上。網站照考古計分，沒有改答案。這裡把疑問寫好，可以複製給老師或學長姐。`),
+    return [el("h1",{},"想問老師的題目"),el("p",{class:"mut"},`${D.length} 題的官方答案和課本對不上，網站照官方答案計分。學校的考古是同學回憶的，有錯的已經直接修正，不在這裡。`),
       D.length?el("p",{},el("button",{type:"button",class:"pri",onclick(){cp(this,D.map(txt).join("\n\n----\n\n"))}},"全部複製")):null,
       ...by.flatMap(s=>[el("h2",{},s.title),...D.filter(d=>d.s===s).map(d=>el("section",{class:"dbt"},el("p",{class:"stem"},...[].concat(stem(d.x))),el("ol",{type:"A"},d.x.options.map((o,i)=>el("li",{class:d.x.ans.includes(i)?"ok":null},...[].concat(opt(d.x,i))))),
         el("p",{},el("b",{},"考古答案 "+letters(d.x)),"　",d.w),el("p",{},el("b",{},"想請問　"),d.q),el("div",{class:"tabs"},el("button",{type:"button",onclick(){cp(this,txt(d))}},"複製這題"),d.x.r?el("a",{class:"btn",href:"#/"+d.x.r[0]},"看課文"):null)))])]},

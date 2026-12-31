@@ -107,7 +107,8 @@ NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈
 **C–C 變 C＝C 用 FAD，C–OH 變 C＝O 用 NAD⁺**。這條規則 β 氧化也適用。
 **透析後缺什麼？** NAD⁺ 是跑來跑去的小分子，會被洗掉；FAD、TPP、lipoate 接在酵素上，還在。
 **Glyoxylate cycle 細一點**：isocitrate lyase 把 isocitrate 切成 **succinate** 和 glyoxylate，malate synthase 再接一個 acetyl-CoA 做成 malate。每圈進來 2 個 acetyl-CoA，丟 0 個 CO₂。發芽的種子靠它把油變成糖。
-::q o-14a-16,o-16a-10,o-16a-14,o-16a-15,o-16a-16,o-16a-21,o-16a-31,o-16a-35,o-16a-38,o-16a-39,o-16a-44,o-16n-9,o-19b-36
+**葡萄糖的 1 號碳跑到哪裡？** 葡萄糖 C1（和 C6）→ 三碳糖的 **C3** → pyruvate 的 C3（甲基）→ 過 PDC 時 C1 的羧基變成 CO₂，剩兩顆碳，甲基成為 **acetyl-CoA 的 2 號碳**。葡萄糖的 C3、C4 則是 pyruvate 的羧基，在 PDC 就變成 CO₂ 了。
+::q o-14a-16,o-16a-10,o-16a-14,o-16a-15,o-16a-16,o-16a-21,o-16a-31,o-16a-35,o-16a-38,o-16a-39,o-16a-44,o-16n-9,o-19b-36,o-14a-13
 
 ## 8. 搬電子的人，和漏出來的電子
 **誰一次帶幾個？**
@@ -124,7 +125,8 @@ NADH 一共推 10 個，FADH₂ 從 II 進來，少推 4 個。所以 **NADH ≈
 **電子漏出來會怎樣？** 在 Complex I 和 III 提早碰到氧，變成**超氧陰離子（superoxide）**，這是活性氧（ROS）的開頭。細胞用接力清掉它：
 ::flow O₂⁻ > **SOD**|變成 H₂O₂ > **Glutathione peroxidase**|用 GSH 變成水 > **Glutathione reductase**|用 **NADPH** 把 GSSG 變回 GSH
 H₂O₂ 碰到 Fe²⁺ 會變成最兇的**氫氧自由基（·OH）**。超氧碰到 NO 會變成 peroxynitrite。所以說 SOD 做出 ·OH 是錯的。
-::q o-13a-8,o-13a-14,o-13a-17,o-14a-70,o-16n-5,o-19a-39,o-19b-8
+鐵硫中心的樣子有四種：**一個 Fe**（被四個 Cys 圍住）、**Fe₂S₂、Fe₃S₄、Fe₄S₄**。沒有 Fe₃S₃。
+::q o-13a-8,o-13a-14,o-13a-17,o-14a-70,o-16n-5,o-19a-39,o-19b-8,o-19a-38
 
 ## 9. 粒線體自己的 DNA
 粒線體有自己的小環狀 DNA，只有 **37 個基因**，做 **13 個蛋白質**，都是呼吸鏈的零件。**其他大多數**零件由細胞核的基因做，再送進來。Complex II 全部由細胞核做。

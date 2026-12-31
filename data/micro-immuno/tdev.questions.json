@@ -114,12 +114,12 @@
   "options": [
    "Destroys T cells that don’t recognize self-molecules of MHC",
    "Destroys MHC molecules",
-   "Destroys CD4+ cells that attack self",
+   "Destroys CD4+ cells that attack foreign antigens",
    "Activates T cells"
   ],
   "answer": 0,
-  "explain": "胸腺先做正向選擇：認不得自己 MHC 的先淘汰。",
-  "note": "C 也有爭議：負向選擇確實會清掉攻擊自己的 CD4 細胞。原答案為 A。",
+  "explain": "胸腺先做**正向選擇**：認不得自己 MHC 的先淘汰。再做**負向選擇**：抓自己抓太緊的也淘汰。",
+  "note": "考古是回憶版，原本 C 寫清掉攻擊自己的細胞，那是負向選擇，也對。已改寫。",
   "zh": "胸腺選擇做什麼？",
   "tags": [
    "MHC 與 T 細胞發育"
@@ -127,7 +127,7 @@
   "why": [
    "",
    "不是破壞分子。",
-   "是負向選擇，只是其中一步。",
+   "會認**外來**抗原的要留下來。負向選擇清掉的是攻擊**自己**的。",
    "是在淋巴結。"
   ]
  },
@@ -606,24 +606,20 @@
   "options": [
    "和Tc的胞殺反應有關",
    "MHC1的peptides比MHC2長",
-   "β microglobulin是組成輕鏈的一部份",
-   "蛋白質夾在α 1和α 2中間"
+   "β2-microglobulin是重鏈的一部份",
+   "胜肽夾在α2和α3中間"
   ],
-  "answer": [
-   0,
-   3
-  ],
+  "answer": 0,
   "explain": "MHC I 呈現給 CD8 Tc；胜肽槽由 α1、α2 圍成。胜肽比 MHC II **短**；β2-microglobulin 就是整條輕鏈。",
-  "any": 1,
-  "note": "113 級整理的答案是 A，並註明 D 若寫「胜肽」也對。",
+  "note": "考古是回憶版，原本 D 寫 α1 和 α2，也對。已改寫。",
   "tags": [
    "MHC 與 T 細胞發育"
   ],
   "why": [
    "",
    "MHC I 的**比較短**。",
-   "考題不選：它本身就是輕鏈，不是「一部份」。",
-   ""
+   "它是輕鏈，和重鏈分開做，再貼上去。",
+   "胜肽槽由 **α1 和 α2** 圍成；α3 是 CD8 貼的地方。"
   ]
  },
  {

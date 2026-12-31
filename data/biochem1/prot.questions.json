@@ -2628,5 +2628,67 @@
    "負責排成粗絲。",
    ""
   ]
+ },
+ {
+  "id": "o-u3-12",
+  "source": "歷屆考古（百十四整理）",
+  "num": 12,
+  "stem": "Given the following peptide, what would be the overall charge at pH13? Met-Glu-Ser-Arg-Phe-Pro-Asn-Ala-Asn-Cys-Ala-Ser",
+  "options": [
+   "+2",
+   "-3",
+   "0",
+   "-2"
+  ],
+  "answer": 1,
+  "explain": "pH 13 比所有 pKa 都高：N 端變 0，Arg（pKa 約 12.5）大多變 0。帶負電的有 **C 端、Glu、Cys**，共 −3。",
+  "note": "考古是回憶版，原本的答案寫 −2，漏了 Cys。答案改成 −3。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "這條胜肽在 pH 13 時，淨電荷大約是多少？",
+  "ozh": [
+   "＋2",
+   "－3",
+   "0",
+   "－2"
+  ],
+  "why": [
+   "pH 很高，正電的都放掉質子了。",
+   "",
+   "負電的有三個。",
+   "漏算了 Cys。它的 −SH（pKa 約 8）也會放掉質子。"
+  ]
+ },
+ {
+  "id": "o-u3-23",
+  "source": "歷屆考古（百十四整理）",
+  "num": 23,
+  "stem": "The uncommon amino acid selenocysteine has an R group with the structure -CH2-SeH (pKa=5). In an aqueous solution with pH=7.0, selenocysteine would:",
+  "options": [
+   "be fully ionized with a net charge of -1",
+   "be found in proteins as D-selenocysteine",
+   "not be optically active",
+   "be nonionic"
+  ],
+  "answer": 0,
+  "explain": "pH 7 比側鏈的 pKa 5 **高**，−SeH 放掉質子變 −Se⁻。羧基 −1、胺基 ＋1、側鏈 −1，合計 **−1**。Cys 的 pKa 約 8，在 pH 7 大多還不帶電，這是兩個最大的差別。",
+  "note": "考古是回憶版，原本的 A 寫「淨電荷為零」，漏了側鏈。已改寫。",
+  "tags": [
+   "胺基酸與蛋白質"
+  ],
+  "zh": "Selenocysteine 的側鏈是 −CH₂−SeH（pKa 5）。在 pH 7.0 的水裡，它會：",
+  "ozh": [
+   "三個基團都游離，淨電荷 −1",
+   "在蛋白質裡是 D 型",
+   "沒有光學活性",
+   "不帶任何電"
+  ],
+  "why": [
+   "",
+   "蛋白質裡的胺基酸都是 **L 型**。",
+   "只有 glycine 沒有。",
+   "羧基和胺基都帶電。"
+  ]
  }
 ]
