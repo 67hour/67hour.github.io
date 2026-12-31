@@ -1387,6 +1387,7 @@ A 型肝炎|hepatitis A
 顆粒層細胞|granulosa cell
 黃體|corpus luteum
 黃體素|progesterone
+黃體酮|progesterone
 雌激素|estrogen
 雌二醇|estradiol
 雄激素|androgen
