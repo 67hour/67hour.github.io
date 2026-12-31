@@ -505,3 +505,155 @@ T 小管|T tubule|肌肉細胞膜往裡凹的小管，把電帶到深處。|musc
 單株抗體@pharmacology|monoclonal antibody|只認一個目標、每一個都一樣的抗體，字尾 -mab。|pharmacology/immu
 烷化劑@pharmacology|alkylating agent|在 DNA 上黏東西，讓兩股分不開的抗癌藥。|pharmacology/canc
 姿勢性低血壓@pharmacology|orthostatic hypotension|一站起來血壓就掉，眼前發黑。|pharmacology/symp
+# ── 微生物與免疫學
+!產氣莢膜,隱孢子蟲,球孢子菌,腦膜炎雙球菌,脂質體,原生質體,性病性淋巴肉芽腫,花柳性淋巴肉芽腫,偽膜性腸炎,孢子菌
+調理@micro-immuno|opsonization|在病原外面貼標籤（抗體或補體），吞噬細胞才抓得牢。|micro-immuno/inna
+細胞激素@micro-immuno|cytokine|細胞放出來叫別的細胞做事的小蛋白質，像簡訊。|micro-immuno/inna
+共刺激@micro-immuno|costimulation|T 細胞開機要的第二個訊號，主要是 CD28 接上 B7。只有第一個訊號，它會關機。|micro-immuno/tact
+失能@micro-immuno|anergy|T 或 B 細胞還活著，但是再也叫不動。|micro-immuno/tdev
+半抗原@micro-immuno|hapten|太小的分子，自己引不起免疫，要黏在蛋白質上才認得到。|micro-immuno/hype
+類上皮細胞@micro-immuno|epithelioid cell|巨噬細胞打不死敵人時變胖、變扁，一顆挨一顆圍成牆。
+交叉連結@micro-immuno|cross-linking|一個抗原同時抓住兩個抗體，把它們拉在一起，細胞才被啟動。
+去顆粒@micro-immuno|degranulation|細胞把存好的小顆粒一次倒到外面。
+免疫複合物@micro-immuno|immune complex|抗原和抗體黏成的一團，清不掉就會卡在血管和腎。|micro-immuno/hype
+外膜@micro-immuno|outer membrane|只有 G(−) 菌才有的第二層膜，外面有內毒素。|micro-immuno/bact
+質體@micro-immuno|plasmid|細菌染色體以外的小圈 DNA，常帶抗藥或毒素基因，可以傳給別的菌。|micro-immuno/bact
+噬菌體@micro-immuno|bacteriophage|專門感染細菌的病毒，有時會把毒素基因帶給細菌。|micro-immuno/viro
+轉導@micro-immuno|transduction|噬菌體把一隻細菌的 DNA 帶到另一隻。|micro-immuno/bact
+偽膜@micro-immuno|pseudomembrane|死細胞、白血球和纖維蛋白黏成的一片，看起來像膜。白喉在喉嚨，困難梭菌在大腸。
+敗血症@micro-immuno|sepsis|感染引起全身失控的反應，器官開始壞掉，會血壓低、休克。
+蜂窩性組織炎@micro-immuno|cellulitis|皮膚深層和皮下脂肪的細菌感染，紅腫熱痛一大片，邊界不清楚。
+壞死性筋膜炎@micro-immuno|necrotizing fasciitis|細菌沿著肌肉外的筋膜快速擴散，組織幾小時就壞死，要馬上開刀。
+心內膜炎@micro-immuno|endocarditis|細菌長在心臟瓣膜上，會掉下來塞住別的器官。
+骨髓炎@micro-immuno|osteomyelitis|骨頭裡面的感染，小孩多半從血液來。
+猩紅熱@micro-immuno|scarlet fever|A 群鏈球菌的毒素造成的紅疹，摸起來像砂紙，舌頭像草莓。
+焦痂@micro-immuno|eschar|皮膚壞死後結成的黑色硬痂。炭疽和恙蟲病都有，而且不太痛。
+縱膈腔@micro-immuno|mediastinum|兩片肺中間的空間，裡面有心臟、大血管和淋巴結。
+終端宿主@micro-immuno|dead-end host|會被感染，但血裡病毒太少，傳不出去的對象。人對日本腦炎就是。
+增幅宿主@micro-immuno|amplifying host|病毒在牠身上大量變多，蚊子一叮就帶走。日本腦炎是豬。
+保毒宿主@micro-immuno|reservoir|平常養著病原、自己不太生病的動物。
+血清型@micro-immuno|serotype|同一種病原，用抗體分出的不同樣子。得過一型，不一定擋得住別型。
+伺機感染,伺機性感染@micro-immuno|opportunistic infection|免疫力正常時不會得，變差了才得的感染。
+再活化@micro-immuno|reactivation|躲著不動的病原又醒過來。
+水腦@micro-immuno|hydrocephalus|腦脊髓液太多，把腦室撐大。
+腸套疊@micro-immuno|intussusception|一段腸子縮進隔壁那段，像收望遠鏡，會塞住。
+低血容量休克@micro-immuno|hypovolemic shock|血管裡的水不夠，血壓撐不住，器官拿不到血。
+脫髓鞘@micro-immuno|demyelination|神經外面的絕緣皮掉了，訊號傳不動。
+弛緩性@micro-immuno|flaccid|肌肉軟軟的、沒有力氣，反射也不見。
+鞭毛@micro-immuno|flagellum|細菌的螺旋槳，會轉，讓它游動。|micro-immuno/bact
+線毛@micro-immuno|pili, fimbriae|細菌表面短短的毛，用來黏東西；性線毛可以傳 DNA。|micro-immuno/bact
+莢膜@micro-immuno|capsule|細菌最外面一層滑滑的膠，讓吞噬細胞抓不住。|micro-immuno/bact
+孢子@micro-immuno|spore|細菌的孢子是耐熱耐乾的休眠狀態；真菌的孢子是用來繁殖的種子。|micro-immuno/bact
+微需氧@micro-immuno|microaerophilic|要一點點氧，太多反而長不好。
+絕對厭氧@micro-immuno|obligate anaerobe|碰到氧就活不了。
+力價@micro-immuno|titer|血清稀釋幾倍還測得到抗體。倍數愈高，抗體愈多。
+偽陽性@micro-immuno|false positive|沒有病，檢查卻說有。
+佐劑@micro-immuno|adjuvant|加在疫苗裡，把免疫系統吵醒的東西。|micro-immuno/vacc
+多株@micro-immuno|polyclonal|很多顆不同的細胞一起被叫醒，做出各種抗體。
+專一性@micro-immuno|specificity|只認得某一個目標，換一個就不認。
+鳥糞石@micro-immuno|struvite|尿變鹼時長出的結石，和會分解尿素的細菌有關。
+冷凝集素@micro-immuno|cold agglutinin|在低溫會把紅血球黏在一起的 IgM。
+砂眼@micro-immuno|trachoma|披衣菌反覆感染結膜，結疤讓睫毛倒插，最後失明。
+囊性纖維化@micro-immuno|cystic fibrosis|氯離子通道壞掉，痰又黏又乾，細菌容易長住在肺裡。
+會厭炎@micro-immuno|epiglottitis|蓋住氣管的那片會厭腫起來，會突然塞住呼吸道。
+細支氣管炎@micro-immuno|bronchiolitis|最小的氣道發炎塞住，多見於嬰兒。
+喘鳴@micro-immuno|stridor|吸氣時從喉部發出的尖聲，表示上呼吸道變窄。
+哮鳴@micro-immuno|wheeze|吐氣時咻咻的聲音，表示小氣道變窄。
+角弓反張@micro-immuno|opisthotonus|背部肌肉一直縮，身體往後彎成弓。
+牙關緊閉@micro-immuno|trismus|咬肌一直縮，嘴巴張不開。
+痙笑@micro-immuno|risus sardonicus|臉部肌肉一直縮，看起來像在笑。
+清創@micro-immuno|debridement|把壞死、髒掉的組織切掉。
+捻髮音@micro-immuno|crepitus|按皮膚時沙沙的感覺，表示裡面有氣泡。
+草莓舌@micro-immuno|strawberry tongue|舌頭紅、一點一點凸起來，像草莓。
+扁平濕疣@micro-immuno|condyloma lata|二期梅毒在潮濕處長的扁平突起，裡面菌很多，會傳染。
+濕疹@micro-immuno|eczema|皮膚又紅又癢，會流湯、脫屑。
+胎兒水腫@micro-immuno|hydrops fetalis|胎兒嚴重貧血、心臟衰竭，全身積水。
+再生不良性危象@micro-immuno|aplastic crisis|骨髓突然停止做紅血球，血色素很快掉下來。
+假菌絲@micro-immuno|pseudohypha|酵母出芽後沒有分開，拉長連成一串，看起來像菌絲。
+菌絲@micro-immuno|hypha|黴菌長長的絲。|micro-immuno/fung
+出芽@micro-immuno|budding|病毒從細胞膜冒出來帶走一層膜；酵母則是從旁邊長出小顆。
+麥角固醇@micro-immuno|ergosterol|真菌細胞膜上的固醇，人用的是膽固醇，所以藥可以只打它。|micro-immuno/fung
+套膜@micro-immuno|envelope|病毒從細胞偷來的一層脂質外套。有它就怕酒精和肥皂。|micro-immuno/viro
+反轉錄@micro-immuno|reverse transcription|用 RNA 當底稿做出 DNA，方向和平常相反。
+轉譯@micro-immuno|translation|核糖體照著 mRNA 做蛋白質。
+轉錄@micro-immuno|transcription|照著 DNA 抄出 RNA。
+卵磷脂@micro-immuno|lecithin|細胞膜最多的磷脂，被酵素切斷，膜就破。
+溶體@micro-immuno|lysosome|細胞裡裝滿分解酵素的小袋子。
+吞噬體@micro-immuno|phagosome|把病原吞進來時包住它的小泡，要和溶體合在一起才殺得死。
+胞內寄生@micro-immuno|intracellular parasitism|住在細胞裡面。抗體碰不到，要靠 T 細胞。
+正股@micro-immuno|positive-sense|RNA 本身就能當 mRNA 用。|micro-immuno/viro
+負股@micro-immuno|negative-sense|RNA 要先抄成相反的一條才能做蛋白質，所以病毒要自己帶聚合酶。|micro-immuno/viro
+聚合酶@micro-immuno|polymerase|把核苷酸一顆一顆接成 DNA 或 RNA 的酵素。
+受體@micro-immuno|receptor|細胞上專門接某個分子的插座。
+抗酸@micro-immuno|acid-fast|染紅後用酸也洗不掉顏色，因為外面有一層蠟。|micro-immuno/myco
+硬塊@micro-immuno|induration|摸起來硬硬鼓起的地方，不是只有紅。
+血小板@micro-immuno|platelet|血裡負責止血的小碎片。
+酮酸中毒@micro-immuno|ketoacidosis|缺胰島素時燒脂肪，做出太多酮酸，血變酸。
+糞口@micro-immuno|fecal-oral|從大便到嘴巴，靠沒洗手、髒的水和食物。
+飛沫@micro-immuno|droplet|咳嗽、說話噴出的小水滴，大約一兩公尺內就掉下來。
+垂直傳染@micro-immuno|vertical transmission|媽媽傳給寶寶，經過胎盤、產道或母乳。
+病毒血症@micro-immuno|viremia|病毒跑進血液裡，到處散。
+前驅期@micro-immuno|prodrome|主要症狀出來以前，像感冒的那幾天。
+核糖體@micro-immuno|ribosome|做蛋白質的機器。細菌的和人不同，所以藥可以只打細菌。
+記憶細胞@micro-immuno|memory cell|打過仗留下來的 T 或 B 細胞，下次反應更快更強。
+嗜酸性球@micro-immuno|eosinophil|對付寄生蟲的白血球，過敏時也會來，會傷到氣道。
+肥大細胞@micro-immuno|mast cell|站在皮膚和黏膜，表面裝滿 IgE，一碰到過敏原就倒出組織胺。
+組織胺@micro-immuno|histamine|讓血管變漏、皮膚發癢、氣管縮起來的分子。
+白三烯@micro-immuno|leukotriene|讓氣管縮很久的脂質，過敏時才現做。
+內毒素@micro-immuno|endotoxin|G(−) 外膜的 lipid A，菌死掉才放出來，會發燒、休克。|micro-immuno/path
+外毒素@micro-immuno|exotoxin|細菌做好放出來的蛋白質毒素，目標很專一。|micro-immuno/path
+類毒素@micro-immuno|toxoid|把毒性弄壞、形狀還在的毒素，拿來當疫苗。|micro-immuno/vacc
+減毒@micro-immuno|attenuated|還活著，但養到變弱，不太會讓人生病。|micro-immuno/vacc
+群體免疫@micro-immuno|herd immunity|夠多人有抵抗力，病傳不下去，沒打疫苗的人也受保護。|micro-immuno/vacc
+被動免疫@micro-immuno|passive immunity|直接拿別人做好的抗體，馬上有效，但沒有記憶。|micro-immuno/vacc
+移植物攻擊宿主@micro-immuno|graft-versus-host disease|捐贈者的 T 細胞反過來打病人。|micro-immuno/tran
+猛爆性肝炎@micro-immuno|fulminant hepatitis|肝在很短的時間大量壞死，凝血不好、意識變差。
+帶原@micro-immuno|carrier state|身上有病原但沒有症狀，還是可能傳給別人。
+硬蜱@micro-immuno|hard tick|背上有硬殼的蜱，會黏在皮膚上吸血好幾天。
+恙蟎@micro-immuno|chigger mite|草叢裡很小的蟎，幼蟲叮人，傳恙蟲病。
+白蛉@micro-immuno|sand fly|比蚊子還小、會吸血的飛蟲。
+體蝨@micro-immuno|body louse|住在衣服縫裡、吸人血的蝨子。
+節肢動物@micro-immuno|arthropod|蚊、蜱、蚤、蟎這類腳一節一節的小動物。
+偶蹄@micro-immuno|cloven-hoofed|蹄分成兩半的動物，例如牛、豬、羊。
+腦膜炎@micro-immuno|meningitis|包住腦的膜發炎，頭痛、發燒、脖子僵硬。
+血瓊脂@micro-immuno|blood agar|加了血的培養基，可以看細菌會不會溶血。
+巧克力瓊脂@micro-immuno|chocolate agar|把血加熱讓紅血球破掉的培養基，顏色像巧克力，給挑食的菌用。
+培養基@micro-immuno|culture medium|養細菌或真菌的食物。
+厚膜孢子@micro-immuno|chlamydospore|菌絲上長出的厚壁圓球，白色念珠菌的線索。
+基質蛋白@micro-immuno|matrix protein|病毒套膜底下的一層支架。
+高基氏體@micro-immuno|Golgi apparatus|細胞裡幫蛋白質加工、打包的地方。
+內質網@micro-immuno|endoplasmic reticulum|細胞裡做蛋白質和脂質的管子網，MHC I 也在這裡裝胜肽。
+神經節苷脂@micro-immuno|ganglioside|神經細胞膜上帶糖的脂質。
+關節炎@micro-immuno|arthritis|關節發炎，又腫又痛、僵硬。
+吞噬細胞@micro-immuno|phagocyte|會把病原吃掉的細胞，主要是嗜中性球和巨噬細胞。
+纖毛@micro-immuno|cilia|氣管表面會擺動的細毛，把痰往上掃。
+潰瘍@micro-immuno|ulcer|表面整層爛掉，形成一個洞。
+腫瘤微環境@micro-immuno|tumor microenvironment|腫瘤周圍的血管、免疫細胞和激素，常被腫瘤改造成對它有利。|micro-immuno/tumo
+新抗原@micro-immuno|neoantigen|癌細胞突變做出、正常細胞沒有的蛋白質片段。|micro-immuno/tumo
+裸鼠@micro-immuno|nude mouse|沒有胸腺、沒有 T 細胞的老鼠，不會排斥移植。
+免疫重建症候群@micro-immuno|immune reconstitution inflammatory syndrome|HIV 開始治療後免疫恢復，反而對體內的感染打得太兇，症狀突然變重。
+細胞骨架@micro-immuno|cytoskeleton|細胞裡撐形狀、會動的蛋白質絲，主要是肌動蛋白。
+焦亡@micro-immuno|pyroptosis|細胞在膜上打洞炸開，順便放出警報，引起發炎。|micro-immuno/infe
+耐受@micro-immuno|tolerance|免疫系統學會不打某個目標。|micro-immuno/tdev
+抗原呈現@micro-immuno|antigen presentation|把抗原切碎，放在 MHC 上拿給 T 細胞看。|micro-immuno/tact
+扁桃腺@micro-immuno|tonsil|喉嚨兩側的淋巴組織，裡面很多 B 細胞。
+脾臟@micro-immuno|spleen|左上腹的器官，過濾血液，專門清有莢膜的菌。
+亞急性@micro-immuno|subacute|比急性慢，拖幾週到幾個月。
+膿瘍@micro-immuno|abscess|組織裡一包被圍起來的膿，要切開引流。
+肉芽腫@micro-immuno|granuloma|清不掉的東西被巨噬細胞圍成一顆小球關起來。
+乾酪@micro-immuno|caseous|壞死的組織像軟起司，常見於結核。
+瘻管@micro-immuno|fistula, sinus tract|不該有的通道，膿從裡面流到外面。
+自體免疫@micro-immuno|autoimmunity|免疫系統打自己的組織。|micro-immuno/auto
+淋巴瘤@micro-immuno|lymphoma|淋巴球變成的癌，多半在淋巴結長大。
+包涵體@micro-immuno|inclusion body|病毒或菌在細胞裡堆成的一團，顯微鏡看得到。|micro-immuno/herp
+瀰漫性血管內凝血@micro-immuno|disseminated intravascular coagulation|全身小血管到處凝血，凝血因子用光，反而到處出血。
+補體@micro-immuno|complement|血裡一串蛋白質，一個啟動下一個，會貼標籤、叫人來、在菌上打洞。|micro-immuno/inna
+內皮@micro-immuno|endothelium|鋪在血管內側的一層細胞。
+基底膜@micro-immuno|basement membrane|上皮下面薄薄一層的支撐墊。
+髓鞘@micro-immuno|myelin|包在神經外面的絕緣層，讓訊號跑得快。
+溶血@micro-immuno|hemolysis|紅血球破掉。
+肝硬化@micro-immuno|cirrhosis|肝反覆受傷，長滿疤和結節，變硬。
+腹膜炎@micro-immuno|peritonitis|包住腹腔的膜發炎，肚子硬、一碰就痛。
+纖維化@micro-immuno|fibrosis|受傷後長出太多膠原，組織變硬。
+血比容@micro-immuno|hematocrit|紅血球占血液的比例。漿液漏掉時會上升。
+酪胺酸激酶@micro-immuno|tyrosine kinase|幫別的蛋白質加上磷酸、打開訊號的酵素。

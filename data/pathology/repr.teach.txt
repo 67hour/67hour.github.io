@@ -88,6 +88,8 @@
 ::vs 良性增生 BPH|**過渡區**;早早尿不順;**不會**變癌;DHT || 癌|**周邊區**;肛診摸到硬塊;骨頭轉移是**造骨型**
 **Gleason 分級**只看腺體長得多亂，不看單顆細胞。
 **PSA**：攝護腺上皮做的，BPH、發炎也會高。**癌的「游離／總 PSA」比值較低**；上升速度較快。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Seminoma_high_mag.jpg/960px-Seminoma_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|精原細胞瘤|像**荷包蛋**：核在中間、有核仁，細胞質透明，邊界清楚。旁邊夾著很多淋巴球。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Prostate_adenocarcinoma_2_high_mag_hps.jpg/960px-Prostate_adenocarcinoma_2_high_mag_hps.jpg|960x640@Nephron@CC BY-SA 3.0|攝護腺癌和旁邊的正常腺體|右上大塊是癌：腺體小、擠、只有一層細胞。左上角是良性腺體。良性的外面還有一層**基底細胞**，癌沒有。HPS 染色。
 ::q pl-repr-8,pl-repr-9
 ## 8. 國考還會問
 - **完全性葡萄胎**最常見核型是 **46,XX**，一顆沒有核的卵加一隻精子複製一倍。

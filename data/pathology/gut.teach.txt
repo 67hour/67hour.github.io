@@ -24,6 +24,7 @@
 **胃 MALT 淋巴瘤**：邊緣區 **B 細胞**；幽門桿菌（CagA）引起，**除菌就可能消失**；**t(11;18)**；可能變成 DLBCL。
 **GIST**：Cajal 細胞來的，**KIT（CD117）**突變，imatinib 有效。
 **神經內分泌腫瘤（類癌）**：迴腸、闌尾；黃色、黏膜下；**chromogranin、synaptophysin** 陽性。跑到肝才會臉紅、拉肚子（serotonin）。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Signet_ring_cell_carcinoma_-_high_mag.jpg/960px-Signet_ring_cell_carcinoma_-_high_mag.jpg|960x1440@Nephron@CC BY-SA 3.0|胃的戒指細胞癌|一顆一顆散開、不成腺體。細胞裡一大包**黏液**把核擠到旁邊，像戒指。
 ::q pl-gut-2,pl-gut-3
 ## 4. 發炎性腸病：兩個比一比
 | | **Crohn 病** | **潰瘍性大腸炎 UC** |
@@ -35,6 +36,7 @@
 | 肉眼 | 鵝卵石 | **假性息肉** |
 | 併發症 | 吸收不良、結石 | **毒性巨結腸**、**大腸癌**較多、PSC |
 UC 若很嚴重，迴腸末端會有一點點倒流的輕微發炎，但不算「兩邊都嚴重」。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Crohn%27s_disease_-_colon_-_high_mag.jpg/960px-Crohn%27s_disease_-_colon_-_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|克隆氏症的肉芽腫|左邊中間淡粉紅色、圓圓的一團是**非乾酪性肉芽腫**，右上角是正常的腸腺。看到肉芽腫就偏向克隆氏症，潰瘍性結腸炎沒有。
 ::q pl-gut-4
 ## 5. 其他腸病
 **偽膜性大腸炎**：抗生素殺光好菌，**C. difficile** 出來放毒素。黏膜上一片片黃膜，像**火山爆發**，由嗜中性球、黏液、壞死細胞組成。診斷靠**糞便驗毒素或基因**，不必靠培養。
@@ -42,6 +44,8 @@ UC 若很嚴重，迴腸末端會有一點點倒流的輕微發炎，但不算�
 **Whipple 病**：巨噬細胞塞滿 PAS 陽性的菌。
 **缺血性腸炎**：脾曲最容易。**腸套疊**：小孩果醬樣血便。
 **Hirschsprung**：直腸**沒有神經節細胞**。
+::real https://upload.wikimedia.org/wikipedia/commons/5/5b/Appendicitis.png|961x756@James Heilman, MD@CC BY-SA 4.0|闌尾炎（CT）|CT 是從腳往頭看，**畫面左邊是病人的右邊**。在右下腹找一條變粗的管子，旁邊的脂肪從黑變灰霧霧的，就是發炎。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Upright_abdominal_X-ray_demonstrating_a_bowel_obstruction.jpg/960px-Upright_abdominal_X-ray_demonstrating_a_bowel_obstruction.jpg|960x1195@James Heilman, MD@CC BY-SA 3.0|腸阻塞，站著照的 X 光|腸子脹大。氣在上、水在下，中間切出一條一條**平的線**（air-fluid level）。要站著照才看得到。
 ## 6. 息肉和大腸癌
 ::vs 不太會變癌|**增生性息肉**（小、左側） || 會變癌|**腺瘤**：愈大、**絨毛狀**愈危險;鋸齒狀息肉
 青少年息肉症候群（juvenile polyposis）也會增加大腸癌風險。
@@ -55,6 +59,7 @@ UC 若很嚴重，迴腸末端會有一點點倒流的輕微發炎，但不算�
 | 其他癌 | | **子宮內膜**、卵巢 |
 Lynch **和 APC 無關**，這是常考的。
 **右側**大腸癌：貧血、疲倦；**左側**：大便變細、血便、阻塞。最常轉移到**肝**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Tubular_adenoma_high_mag.jpg/960px-Tubular_adenoma_high_mag.jpg|960x720@Nephron@CC BY-SA 3.0|管狀腺瘤|左邊是異常的上皮：核拉長、變深、擠在一起。它還沒穿過基底膜，所以是**腺瘤**，不是癌。
 ::q pl-gut-5,pl-gut-6
 ## 7. 國考還會問
 - **壞死性腸炎**多在早產兒，和鏈球菌感染沒有關係。

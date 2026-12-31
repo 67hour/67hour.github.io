@@ -62,6 +62,7 @@ ALL 和 AML 症狀差不多：貧血、感染、出血。
 **濾泡性的典型細胞不表現 CD5 和 cyclin D1**。
 **多發性骨髓瘤**：老人；**骨頭痛、血鈣高、腎壞、貧血**（CRAB）；M 蛋白、尿有輕鏈（Bence Jones）；紅血球疊成一串；AL 類澱粉。
 **傳染性單核球增多症**：EBV 感染 B 細胞，血裡的「非典型淋巴球」是**來打它的 CD8 T 細胞**。CMV 也會有類似表現。脾大容易破，別打球。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Reed-Sternberg_lymphocyte_nci-vol-7172-300.jpg/960px-Reed-Sternberg_lymphocyte_nci-vol-7172-300.jpg|960x614@National Cancer Institute@公有領域|Reed–Sternberg 細胞|最大的那顆就是，核不只一個，像**貓頭鷹的眼睛**。旁邊小的是正常淋巴球，大小可以直接比。
 ::q pl-heme-7,pl-heme-8
 ## 6. 脾臟和胸腺
 脾腫大：肝硬化（鬱血）、血癌、瘧疾、Gaucher。

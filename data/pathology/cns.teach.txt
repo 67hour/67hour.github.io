@@ -10,6 +10,7 @@
 | 小腦扁桃 | 枕骨大孔 | 延腦，停止呼吸 |
 **Duret 出血在中腦和橋腦**，由**天幕疝**造成。
 ## 2. 出血
+**第一次看腦部 CT**：骨頭最白，新鮮的血也是**白的**，腦是灰的，腦脊髓液是黑的。中風先做不打顯影劑的 CT，就是要看有沒有白的（出血），才能決定可不可以打血栓溶解劑。梗塞頭幾小時常常**看起來正常**，之後才變黑。
 | 種類 | 破哪裡 | 線索 |
 |---|---|---|
 | 硬膜外 | **中腦膜動脈** | 清醒一下再昏；凸透鏡 |
@@ -20,6 +21,7 @@
 非外傷的蜘蛛膜下出血，最常見就是**囊狀（漿果樣）動脈瘤**破掉。
 **梗塞**：
 ::flow 12～24 小時|神經元變紅（red neuron） > 1～3 天|嗜中性球 > 一兩週|**巨噬細胞（微膠）**來清，變軟 > 幾個月|**液化壞死**，剩一個**囊**，旁邊膠質疤
+::real https://upload.wikimedia.org/wikipedia/commons/d/d8/Intracranial_bleed_with_significant_midline_shift.png|745x850@James Heilman, MD@CC BY-SA 3.0|腦出血把中線推歪（CT）|新鮮的血在 CT 上是**白的**。看中間那條線：被推到另一邊（midline shift），表示腦壓很高，隨時會腦疝。
 ::q pl-cns-1,pl-cns-2
 ## 3. 退化性疾病：蛋白和位置
 | 病 | 蛋白 | 看到什麼 | 位置 |
@@ -34,6 +36,7 @@
 **nemaline rod** 是肌肉的病，和阿茲海默無關。
 阿茲海默的基因：APP（21 號，所以 Down 早發）、PSEN1、PSEN2；**ApoE4** 增加風險。
 **普利昂（prion）**：正常的 PrPᶜ 被壞的 PrPˢᶜ 帶壞。**CJD**：**幾個月內**很快失智、肌躍；切片**海綿狀**、**沒有發炎**。**Kuru 斑**是 **PrP** 堆的（不是 Aβ），Congo red 陽性，多在小腦；變異型 CJD 也有。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG/960px-Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG|960x640@Patho@CC BY-SA 3.0|海馬裡的神經纖維糾結|染的是 **tau**，棕色的就是。它在神經元**裡面**；Aβ 的斑塊在外面，這張沒有染。
 ::q pl-cns-3,pl-cns-4
 ## 4. 感染
 | | 細菌性腦膜炎 | 病毒性 | 結核、黴菌 |

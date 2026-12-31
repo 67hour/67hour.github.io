@@ -56,6 +56,7 @@ RANKL 叫醒蝕骨細胞；**osteoprotegerin（OPG）**是**造骨細胞和間�
 **基底細胞癌**：最常見、不轉移、邊緣像珍珠。**鱗狀細胞癌**：日曬、砷、燙傷疤。
 **看起來像感染、但皮膚裡養不到菌**：多形性紅斑（HSV、黴漿菌引起的免疫反應）、結節性紅斑、硬紅斑。**養得到的是遊走性紅斑（erythema migrans）**，那是**萊姆病**的螺旋菌。
 乾癬：銀白鱗屑，角質長太快，角質層裡還有核。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Basal_cell_carcinoma_-_intermed_mag.jpg/960px-Basal_cell_carcinoma_-_intermed_mag.jpg|960x640@Nephron@CC BY-SA 3.0|基底細胞癌|一窩一窩深藍色的細胞。找兩點：最外圈的核排成**柵欄**，還有腫瘤和旁邊組織之間的**裂縫**。
 ::q pl-bone-5
 ## 6. 眼睛
 - **眼球癆（phthisis bulbi）**：眼球受重傷後**縮小、鈣化**，是**末期**的結局，不是天生小眼。

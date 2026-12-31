@@ -2186,3 +2186,19 @@ A 型肝炎|hepatitis A
 血管平滑肌脂肪瘤|angiomyolipoma
 黑色素瘤|melanoma
 視網膜母細胞瘤|retinoblastoma
+支鏈澱粉|amylopectin
+同半胱胺酸|homocysteine
+地中海貧血|thalassemia
+胸腺嘧啶|thymine
+尿嘧啶|uracil
+胞嘧啶|cytosine
+鳥嘌呤|guanine
+腺嘌呤|adenine
+靜纖毛|stereocilia
+磷脂膽鹼|phosphatidylcholine
+反義寡核酸|antisense oligonucleotide
+脫氫膽固醇|dehydrocholesterol
+無乳鏈球菌|Streptococcus agalactiae
+無髓鞘|unmyelinated
+核苷酸切除修復|nucleotide excision repair
+鹼基切除修復|base excision repair

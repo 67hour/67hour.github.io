@@ -23,7 +23,7 @@ window.Guide=(()=>{
   /* 上課：data/<科目>/<章>.teach.txt。::flow 流程、::vs 對照、::fig 課.圖、::main 這章的圖解、::pic 真實圖編號、::ask 想一想 */
   const photos=l=>el("div",{class:"photos"+(l.some(q=>q.by)?" slides":"")},l.map(q=>el("figure",{},PIC(q,q.name),el("figcaption",{},el("b",{},q.name),bold(q.how),q.by?credit(q.by,q.lic,q.page):null))));
   /* ::real 網址|寬x高@作者@授權|標題|說明：Wikimedia Commons 的真實照片。標題前有 * 的是大體標本，先收起來 */
-  const LIC={"CC BY-SA 4.0":"by-sa/4.0","CC BY-SA 3.0":"by-sa/3.0","CC BY-SA 2.0":"by-sa/2.0","CC BY 3.0":"by/3.0","CC BY 2.0":"by/2.0"},out=(h,t)=>el("a",{href:h,target:"_blank",rel:"noopener"},t);
+  const LIC={"CC BY-SA 4.0":"by-sa/4.0","CC BY-SA 3.0":"by-sa/3.0","CC BY-SA 2.5":"by-sa/2.5","CC BY-SA 2.0":"by-sa/2.0","CC BY 3.0":"by/3.0","CC BY 2.0":"by/2.0"},out=(h,t)=>el("a",{href:h,target:"_blank",rel:"noopener"},t);
   const credit=(by,lic,page)=>el("small",{},"圖：",by,"，",LIC[lic]?out("https://creativecommons.org/licenses/"+LIC[lic]+"/",lic):lic,"，",out(page,"Wikimedia Commons"));
   const cadOpen=()=>{try{return localStorage.getItem("67cad")==="1"}catch(e){return false}};
   function real(x){

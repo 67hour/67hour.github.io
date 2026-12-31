@@ -25,6 +25,7 @@
 **破裂多在 3～7 天**。國考有一題選「第三天、凝固性壞死加嗜中性球」，就是這段的開頭。
 **心因性猝死**最常見的發現是**冠狀動脈疾病**，直接原因是心室顫動。
 ::draw mi|心肌梗塞的時間表|橫軸是天數。誰在現場、什麼時候最容易破，對著看。示意圖。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/MI_with_contraction_bands_high_mag.jpg/960px-MI_with_contraction_bands_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|心肌梗塞的收縮帶壞死|心肌細胞裡一條一條**橫的粉紅色帶子**，核不見了，中間水腫、有單核球和淋巴球。血流回來時鈣一次衝進去，肌肉縮死了。
 ::q pl-cvs-2,pl-cvs-3
 ## 3. 瓣膜
 | 病 | 關鍵 |
@@ -42,6 +43,7 @@
 | **Libman-Sacks** | 瓣膜**兩面**都有；SLE | 無 |
 | 風濕熱 | 一排小疣，沿著關閉線 | 無 |
 **急性**感染性心內膜炎多是金黃色葡萄球菌（好的瓣膜也打）；**亞急性**多是草綠色鏈球菌（壞的瓣膜）。打針吸毒的人在**三尖瓣**。
+::real https://upload.wikimedia.org/wikipedia/commons/f/f9/CHF2016.png|991x758@James Heilman, MD@CC BY-SA 4.0|心衰竭的胸部 X 光|照順序找四個：**心臟變大**、上面的血管變粗、邊緣短短的橫線（Kerley B）、兩邊**肋膈角變鈍**（有水）。
 ::q pl-cvs-4,pl-cvs-5
 ## 4. 心肌病變：三種
 ::vs 擴張型 dilated（九成）|四個腔都大、壁薄，**打不出去**;**酒精、doxorubicin、病毒心肌炎、TTN 突變**、懷孕後 || 肥厚型 hypertrophic|中膈很厚;**肌節基因（β-myosin）**;心肌**排列亂掉（disarray）**;年輕運動員猝死
