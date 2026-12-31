@@ -1,0 +1,53 @@
+# 三個 AI 的合作：PR 一開，先跑程式檢查，再請 Gemini 看資料。GPT 由 Codex 自己的 GitHub 功能審。
+# 只有這個 repo 自己的分支會執行；別人 fork 的 PR 拿不到金鑰。AI 沒有寫入檔案的權限。
+name: AI team
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ai-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: python3 tools/check.py
+  gemini:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, persist-credentials: false }
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "還沒有設定 GEMINI_API_KEY，跳過"; exit 0; fi
+          python3 tools/ai/gemini_check.py "$(git merge-base "$BASE" HEAD)" report.md
+      - if: hashFiles('report.md') != ''
+        uses: actions/upload-artifact@v4
+        with: { name: report, path: report.md }
+  comment:
+    needs: gemini
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pull-requests: write
+    steps:
+      - id: get
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with: { name: report }
+      - if: steps.get.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body-file report.md
