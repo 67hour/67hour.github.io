@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false }
+        with: { fetch-depth: 0, persist-credentials: false }  # 課文的更新日期要看完整的修改紀錄
       - run: python3 tools/check.py
   gemini:
     if: github.event.pull_request.head.repo.full_name == github.repository
