@@ -17,7 +17,7 @@
 止點決定方向：棘上、棘下、小圓止於**大結節**，肩胛下止於**小結節**。大圓肌也起自肩胛骨外側緣，但繞到肱骨前面，所以內轉。
 **自己抬不起前 15 度、別人扶過去就能繼續**，是棘上肌斷了。
 ::q ms-2-9,ms-4-11,ms-4-26
-外展接力：棘上肌（0–15 度）→ **三角肌**（到 90 度）→ 斜方肌＋前鋸肌轉肩胛（過頭）。
+外展接力：棘上肌（帶頭 0–15 度，之後也一直幫忙）→ **三角肌**（到 90 度）→ 斜方肌＋前鋸肌轉肩胛（過頭）。
 ::real https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Dislocated_shoulder_X-ray_10.png/960px-Dislocated_shoulder_X-ray_10.png|960x739@Hellerhoff@CC BY-SA 3.0|肩關節前脫臼（X 光）|同一個肩膀的兩個角度。肱骨頭跑到關節窩的**前下方**，不在原來的位置。這是最常見的方向。要檢查三角肌外側的感覺，因為腋神經（axillary nerve）就從下面繞過去。
 ::real https://upload.wikimedia.org/wikipedia/commons/3/3c/Deltoid_muscle.JPG|960x720@Anatomist90@CC BY-SA 3.0|*肩膀後面|把 deltoid 翻起來，看到 infraspinatus、teres minor、teres major 由上往下排。鑷子旁邊是 radial nerve。
 ::q h-ul1

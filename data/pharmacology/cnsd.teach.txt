@@ -12,7 +12,7 @@
 | **flurazepam、diazepam** | **很長**，隔天昏沉 |
 | **ramelteon、tasimelteon** | **褪黑激素 MT₁、MT₂** 致效 |
 | **suvorexant** | **擋 orexin** |
-| **buspirone** | **5-HT₁A** 部分致效；抗焦慮、**不想睡、不成癮、不加重酒精**；**要幾週** |
+| **buspirone** | **5-HT₁A** 部分致效；抗焦慮、**比較不想睡、不成癮、不加重酒精**；**要幾週** |
 **BZD 過量**：**flumazenil**（長期吃的人會抽搐，要小心）。
 肝不好的老人挑 **lorazepam、oxazepam、temazepam**，直接接上葡萄糖醛酸就排掉。
 **酒精戒斷**用 benzodiazepine。
