@@ -198,5 +198,30 @@
   "k": "orgo/enol/og-c15-14",
   "w": "考古答案表是 (D) 4 種；詳解註明有誤，應為 (B) 2 種，因為 ethyl methanoate 沒有 α-H，不能當親核基。",
   "q": "ethyl propanoate 和 ethyl formate 的交叉 Claisen，答案是 2 種還是 4 種？"
+ },
+ {
+  "k": "pharmacology/symp/px-m105-41",
+  "w": "考古答案是 labetalol，詳解說 prazosin「很少」造成。但是 prazosin 的第一劑低血壓是教科書的典型例子，原題兩個都是合理答案。網站把 prazosin 換成別的選項。",
+  "q": "labetalol 和 prazosin 同時出現時，考試要選哪一個？"
+ },
+ {
+  "k": "pharmacology/symp/px-m105-36",
+  "w": "考古答案是 carteolol，理由寫它不擋 β₂。藥品說明書寫它是非選擇性的，氣喘是禁忌。",
+  "q": "carteolol 在考試裡算不算「比較適合氣喘」？"
+ },
+ {
+  "k": "pharmacology/symp/px-m106-30",
+  "w": "考古答案是 dopamine。現在的指引反對用低劑量 dopamine 保護腎臟。",
+  "q": "考試還會不會把低劑量 dopamine 當成增加尿量的答案？"
+ },
+ {
+  "k": "pharmacology/para/px-f107-13",
+  "w": "考古答案是血管擴張，理由是 atropine 會擋神經節的菸鹼性受體。一般教科書把 atropine 當成蕈毒性受體的藥，平常劑量不擋神經節；血管擴張多半是高劑量時皮膚發紅。",
+  "q": "atropine 的血管擴張，課堂是用「擋交感」解釋嗎？"
+ },
+ {
+  "k": "pharmacology/para/px-f109-54",
+  "w": "109 年答案是鉀通道阻斷劑；107 年幾乎一樣的題目，答案表寫膽鹼酯酶抑制劑，但詳解又說它會加強 succinylcholine。這裡用 109 年的答案。",
+  "q": "膽鹼酯酶抑制劑對 succinylcholine 是加強還是拮抗？"
  }
 ]

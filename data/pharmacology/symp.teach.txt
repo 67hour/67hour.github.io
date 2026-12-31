@@ -1,7 +1,7 @@
 > 先把五種受體在哪、做什麼背熟，藥就只是「**開**」或「**關**」。考題問的多半是：這個藥開了哪一個，所以會看到什麼。
 ::story 交感和副交感[[neuroscience/ans]]。||為什麼同樣是「腎上腺素類」，有的升血壓、有的降血壓？||另一半是副交感[[para]]。
 ::because 交感末梢放出 norepinephrine > 碰到血管的 α₁，血管縮；碰到心臟的 β₁，心跳快 > 腎上腺髓質放 epinephrine 進血裡，多了 β₂，氣管打開 > 用完大部分被吸回去，剩下的由 MAO 和 COMT 拆掉
-依據：112 學年藥理共筆（腎上腺素致效劑與拮抗劑）、歷年藥理期中考古、110～115 年一階國考。
+依據：112 學年藥理共筆（腎上腺素致效劑與拮抗劑）、99～107 年藥理期中考古、110～115 年一階國考。
 ## 1. 受體在哪、做什麼
 | 受體 | 訊號 | 打開會怎樣 |
 |---|---|---|
@@ -13,7 +13,13 @@
 | **D₁** | Gs | **腎血管開**、排鈉 |
 **逼尿肌是 β₃ 放鬆、M₃ 收縮**，和 α₁ 沒有關係。
 做的順序：**tyrosine → dopa → dopamine → NE → epinephrine**。第一步 tyrosine hydroxylase 最慢。
-::q px-symp-1
+dopa 變 dopamine 靠 **decarboxylase**。
+**誰比較強**：
+::vs 對 α|epinephrine ≥ norepinephrine，**遠大於** isoproterenol || 對 β|**isoproterenol** 最強，再來 epinephrine、norepinephrine
+**epinephrine 和 norepinephrine 最大的差別是 β₂**：norepinephrine 幾乎沒有，所以開不了氣管。
+**cAMP 變多會怎樣**：平滑肌**放鬆**、心跳快、脂肪和肝醣**分解**、血小板**不黏**。
+**緊張為什麼會手抖？** 血裡的 epinephrine 碰到**運動神經末梢上的 β₂**，讓它多放 ACh。它管的是別人的傳話員，所以叫 heteroreceptor；管自己的叫 autoreceptor（像 NE 末梢的 α₂）。
+::q px-symp-1,px-m99-5,px-m106-19,px-m102-6,px-m106-28,px-m102-11
 ## 2. 直接打開受體的藥
 | 藥 | 開哪裡 | 用途 |
 |---|---|---|
@@ -31,11 +37,24 @@
 | **mirabegron** | **β₃** | **膀胱過動**；血壓可能**升高** |
 | **fenoldopam** | **D₁** | 嚴重高血壓，靜脈用 |
 dopamine 開 **D₂ 會讓腸子變慢**，不是變快。
-::q px-symp-2,px-symp-3
+**其他常考的**：
+- **catecholamine** 有 epinephrine、norepinephrine、dopamine、isoproterenol、dobutamine。**clonidine 不是**。
+- **α₁ 致效劑**（phenylephrine、methoxamine、oxymetazoline）升血壓，壓力感受器就叫心跳變慢，以前拿來停**陣發性上室心搏過速**。現在首選是 adenosine。
+- **陰莖一直硬（priapism）**：局部打 **phenylephrine**，讓血流出去。
+::vary 考試|加護病房病人尿少、內臟血流少，問點滴加什麼，考古答案是 dopamine（低劑量開 D₁，腎血管打開）。 || 現行|歐洲重症醫學會 2017 年的建議，明確反對為了保護腎臟而給低劑量 dopamine：尿量可能變多，但腎功能和存活沒有變好。 || 差在哪|考題考的是「哪個受體」，臨床看的是「病人有沒有比較好」。 || 來源|esicm-aki
+::q px-symp-2,px-symp-3,px-m99-2,px-m105-29,px-m105-28,px-m105-34,px-m106-31,px-m106-30
 ## 3. 繞路讓 NE 變多
 ::vs 放出更多|amphetamine;tyramine（起司、紅酒）;ephedrine 兩邊都做 || 不讓它回收|**cocaine**;atomoxetine;SNRI、三環抗憂鬱藥 || 不讓它拆掉|MAO 抑制劑;COMT 抑制劑
+**反過來，讓 NE 變少**的三個：
+| 藥 | 擋哪一步 |
+|---|---|
+| **metyrosine** | **做**：tyrosine hydroxylase |
+| **reserpine** | **裝進小泡**（VMAT）；會憂鬱 |
+| **guanethidine** | **放**：先占掉小泡裡 NE 的位子，也不讓它放 |
+**atomoxetine、methylphenidate** 用在**過動症（ADHD）**。methylphenidate 是**間接**的，可以口服、會進腦。
 吃 **MAO 抑制劑**又吃起司，tyramine 沒人拆，血壓飆高。
 **pseudoephedrine** 會讓血壓上升，不會造成低血壓。
+::q px-m105-23,px-m106-42,px-m105-19,px-m107-29,px-m106-24
 ## 4. α 阻斷劑
 | 藥 | 特點 |
 |---|---|
@@ -43,9 +62,12 @@ dopamine 開 **D₂ 會讓腸子變慢**，不是變快。
 | phentolamine | 可逆、α₁＝α₂ |
 | **prazosin、doxazosin、terazosin** | α₁；高血壓、攝護腺肥大；**第一次吃容易姿勢性低血壓** |
 | **tamsulosin** | α₁A，專攻攝護腺；白內障手術時**虹膜鬆脫（floppy iris）** |
+- **α₂ 也被擋**的（phentolamine、phenoxybenzamine），末梢少了煞車，**心跳快**比較明顯；只擋 α₁ 的 -osin 比較不會。
+- **alfuzosin、tamsulosin、silodosin**：攝護腺用，比較不影響血壓。
+- **麥角類**：**dihydroergotamine** 擋 α 最強；**ergonovine** 讓子宮收縮最強。
 **嗜鉻細胞瘤一定先擋 α，再擋 β**。先擋 β，血管少了 β₂ 幫忙打開，α 沒人管，血壓爆高。
 ::ask 為什麼先給 phentolamine，再打 epinephrine，血壓反而下降？ || α₁ 被擋住，只剩 **β₂** 打開血管，叫 epinephrine reversal。
-::q px-symp-4
+::q px-symp-4,px-m105-47,px-m105-37,px-m105-42,px-m105-41,px-m106-32
 ## 5. β 阻斷劑
 | 種類 | 藥 | 記法 |
 |---|---|---|
@@ -54,10 +76,12 @@ dopamine 開 **D₂ 會讓腸子變慢**，不是變快。
 | **連 α₁ 也擋** | **labetalol、carvedilol** | 字尾不是 -olol |
 | 有一點致效（ISA） | pindolol、acebutolol | 休息時心跳不會太慢 |
 **esmolol 半衰期九分鐘**，手術中的急性心律不整最好用。
+**有特色的**：**nebivolol** 還會讓內皮放 **NO**；**celiprolol** 擋 β₁ 又稍微打開 β₂，氣管阻力比較不會增加；**butoxamine** 只擋 β₂，**沒有臨床用途**。
+::vary 考試|105 年問「哪一個 β 阻斷劑比較適合氣喘病人」，考古答案是 carteolol，理由寫它不擋 β₂。 || 現行|carteolol 是非選擇性的，會擋 β₂，只是自己有一點致效作用。藥品說明書把氣喘列為禁忌。 || 差在哪|選項裡只有 propranolol 和 carteolol 是 β 阻斷劑，只能二選一。真的要用，會選 β₁ 選擇性的，而且要小心。 || 來源|carteolol-label
 用途：高血壓、心絞痛、**心肌梗塞後、慢性心衰竭**、心律不整、甲狀腺亢進、偏頭痛預防、手抖、青光眼。
 **不要用在**：氣喘（尤其非選擇性）、嚴重心搏過慢；**糖尿病**要小心，低血糖的心悸會被蓋住（流汗不會）。
 **吃太多**：心跳慢、血壓低，用 **glucagon** 解。它走自己的受體做 cAMP，不經過 β。
-::q px-symp-5,px-symp-6
+::q px-symp-5,px-symp-6,px-m105-43,px-m106-37,px-m105-38,px-m106-36,px-m107-31,px-m105-36
 ## 6. 眼睛：青光眼
 房水**做太多**或**流不掉**，眼壓就高。
 | 藥 | 怎麼降 |
@@ -68,7 +92,7 @@ dopamine 開 **D₂ 會讓腸子變慢**，不是變快。
 | acetazolamide、dorzolamide | 少做 |
 | pilocarpine | 縮瞳，拉開出口 |
 **atropine 會讓眼壓升高**，不能用。
-::q px-symp-7
+::q px-symp-7,px-m105-45
 ## 7. 國考還會問
 - 降壓藥裡，**midodrine 是升壓的**。
 - **攝護腺肥大**的另一種藥是 finasteride，它擋 5α-還原酶，**不是**擋雄性素受體。

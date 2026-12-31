@@ -1,7 +1,7 @@
 > 傳統化療打**正在分裂的細胞**，所以頭髮、骨髓、腸黏膜也一起遭殃。標靶和抗體打**癌細胞特有的開關**，副作用不一樣。先把化療照「打在細胞週期哪裡」排好。
 ::story 細胞週期和致癌基因[[pathology/neop]]。||為什麼要好幾種藥一起、還要停兩三週再打？||免疫的煞車[[immu]]。
 ::because 每次化療殺掉固定的比例，不是固定的數量 > 剩下的還會長，所以要打好幾輪 > 停幾週讓骨髓恢復 > 不同機轉一起打，癌細胞比較難全部抗藥，毒性也不會疊在同一個器官
-依據：112 學年藥理共筆（抗腫瘤藥物）、歷年藥理考古、110～115 年一階國考。
+依據：112 學年藥理共筆（抗腫瘤藥物）、102、103 年藥理期末考古、110～115 年一階國考。
 ## 1. 打在細胞週期哪裡
 | 時期 | 藥 | 怎麼做 |
 |---|---|---|
@@ -18,7 +18,8 @@
 **methotrexate 要更強**：後面給 **leucovorin** 救正常細胞。NSAID 會讓它排不掉（不是影響吸收）。**5-FU 加 leucovorin 反而更強**。
 **6-MP** 靠 **xanthine oxidase** 拆，遇到 allopurinol 會過量。
 **pemetrexed** 也擋 TS，要補 B₁₂ 和葉酸。
-::q px-canc-1,px-canc-2
+**癌細胞怎麼抗藥？** 把藥踢出去（**P-glycoprotein／MDR1**）、多做或改掉目標（DHFR、topoisomerase）、把 DNA 修得更快、不再活化前驅藥。
+::q px-canc-1,px-canc-2,px-f102-17,px-f102-21,px-f103-31
 ## 2. 烷化劑和鉑
 | 藥 | 特點 |
 |---|---|
@@ -29,6 +30,9 @@
 | **carboplatin** | 骨髓；腎毒性比 cisplatin 小 |
 | **oxaliplatin** | **手腳冷麻**；大腸癌；對前兩個抗藥的**可能還有效** |
 glutathione S-transferase 變多，烷化劑就被中和而抗藥。
+**烷化劑用久了，幾年後可能長出白血病**，因為它自己就在傷 DNA。
+**temozolomide 可以吃**，治腦瘤；鉑類都要打針。
+::q px-f103-26,px-f103-29
 ## 3. 從天然物來的
 | 藥 | 特別的毒 | 怎麼防 |
 |---|---|---|
@@ -39,7 +43,9 @@ glutathione S-transferase 變多，烷化劑就被中和而抗藥。
 | paclitaxel | 神經、過敏 | |
 | etoposide | 骨髓、之後白血病 | |
 **所有化療都會**：噁心、掉髮、骨髓抑制。
-::q px-canc-3,px-canc-4
+**methotrexate** 高劑量會塞在腎小管，**傷腎**：多喝水、把尿變鹼。
+**dactinomycin** 主要是骨髓和口腔潰瘍；**肺纖維化是 bleomycin**，考題愛對調。interferon-α 像流感。
+::q px-canc-3,px-canc-4,px-f102-19,px-f103-27
 ## 4. 常見的組合
 **CHOP**（非何杰金淋巴瘤）：**C**yclophosphamide、doxorubicin（**H**）、vincristine（**O**ncovin，**M 期**）、**P**rednisone。加 rituximab 叫 R-CHOP。
 **CMF**（乳癌）：Cyclophosphamide、Methotrexate、5-FU。
@@ -48,8 +54,10 @@ glutathione S-transferase 變多，烷化劑就被中和而抗藥。
 乳癌要**有 ER 或 PR** 才有用。
 ::vs 停經前|**tamoxifen**：擋受體 || 停經後|**letrozole、anastrozole**：擋 **aromatase**;或先 tamoxifen 再換 || 其他|fulvestrant：把受體毀掉
 **沒有 ER、PR 的，letrozole 沒用**。
+**停經前**雌激素主要由卵巢做，只擋 aromatase 效果不好，所以不能單獨用。要先用 **leuprolide** 把卵巢關掉（一直給 GnRH，先升後降）。
+**三陰性**（ER、PR、HER2 都沒有）：荷爾蒙和 trastuzumab 都沒目標，靠**化療**。
 攝護腺癌：leuprolide、enzalutamide、abiraterone。
-::q px-canc-5
+::q px-canc-5,px-f103-33,px-f103-35,px-f102-23
 ## 6. 標靶：-tinib 和其他
 | 藥 | 目標 | 癌 |
 |---|---|---|
@@ -60,7 +68,10 @@ glutathione S-transferase 變多，烷化劑就被中和而抗藥。
 | vemurafenib | BRAF | 黑色素瘤 |
 | **bortezomib、carfilzomib** | **蛋白酶體** | 骨髓瘤 |
 | olaparib | PARP | BRCA |
+::q px-f103-32,px-f102-24
 ## 7. 標靶：抗體
+**字尾分得出來**：**-mab 是抗體，打針、抓細胞外面**；**-nib 是小分子，可以吃、進細胞裡關掉激酶**。gefitinib、sunitinib 都不是抗體。
+**抗血管新生**（bevacizumab）讓腫瘤沒飯吃、比較難轉移，通常要配化療。
 | 抗體 | 抓什麼 |
 |---|---|
 | **trastuzumab、pertuzumab** | **HER2**（心臟） |
@@ -74,6 +85,6 @@ glutathione S-transferase 變多，烷化劑就被中和而抗藥。
 ::vs 抓 T 細胞上的|**pembrolizumab、nivolumab**：**PD-1**;**ipilimumab**：CTLA-4 || 抓腫瘤上的|**atezolizumab、avelumab、durvalumab**：**PD-L1**
 它們把 T 細胞的煞車放開，副作用是**免疫打自己**：腸炎、甲狀腺、肺炎、肝炎，用類固醇。
 **CAR-T**：**tisagenlecleucel** 抓 **CD19**，治 B 細胞淋巴瘤和白血病；細胞激素風暴用 tocilizumab。
-::q px-canc-6,px-canc-7
+::q px-canc-6,px-canc-7,px-f103-36,px-f103-38
 ## 8. 臨床：乳癌治好了，兩年後卻喘
 ::case 50 歲女性乳癌，用過 doxorubicin 和 trastuzumab，追蹤都沒有復發。最近爬一層樓就喘，腳腫。心臟超音波射出分率 30%。 || 是哪個藥？為什麼心臟特別怕它？ || doxorubicin 會和鐵一起做出很多自由基 > 心肌細胞的 catalase 很少，清不掉 > 心肌細胞不會分裂，死了就少一個 > trastuzumab 又擋住 HER2，那是心肌修自己的訊號，兩個疊在一起更傷 || doxorubicin 的傷和累積總量有關，多半回不來；trastuzumab 的停藥後常會恢復。用藥前後都要照心臟超音波，必要時加 dexrazoxane。 || 來源|

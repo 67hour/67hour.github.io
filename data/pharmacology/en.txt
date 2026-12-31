@@ -6,6 +6,13 @@ basi/px-basi-5	Before starting allopurinol in a Han Chinese patient, which test 
 basi/px-basi-6	Which drug acts most slowly because it must change gene transcription?	Epinephrine	Succinylcholine	Insulin	Prednisolone
 basi/px-basi-7	Drug A lowers BP by 20 at 1 mg, drug B needs 10 mg; the maximum is 25 for A and 40 for B. Which is true?	A has higher efficacy	A is more potent, B has higher efficacy	B is more potent	They are equal
 basi/px-basi-8	With an antagonist present, no amount of agonist restores the original maximum. The antagonist is	competitive	a partial agonist	noncompetitive	chemical
+basi/px-m106-9	Which statement is incorrect?	Weak bases ionize more in the intestine	Weak acids are more water-soluble in the intestine	Weak bases are more lipid-soluble in the intestine	Water-soluble drugs cross the blood-brain barrier poorly
+basi/px-mx-9	A small, lipid-soluble drug distributes in a volume close to	plasma volume	extracellular fluid	intracellular fluid only	total body water
+basi/px-m105-6	The main result of drug metabolism is	easier entry into the brain	making the drug more hydrophilic for excretion	binding to albumin	movement from gut to blood
+basi/px-m106-8	Which is NOT a property of membrane receptors?	They can bind more than one drug	Effect depends on the number occupied	Drugs can only enhance or weaken but never block signaling	Most are glycoproteins in the membrane
+basi/px-m106-10	When repeated dosing over a short time produces a diminishing effect, it is called	tachyphylaxis	supersensitivity	hypersensitivity	tolerance
+basi/px-m106-5	The therapeutic index is	ED50 / LD50	EC50 / ED50	LD50 × ED50	LD50 / ED50
+basi/px-mx-1	The study of how drugs interact with receptors and produce effects is	pharmacokinetics	pharmacodynamics	pharmacogenetics	toxicology
 symp/px-symp-1	Which is NOT a result of increased intracellular cAMP?	Detrusor contraction	Bronchial relaxation	Uterine relaxation	Reduced platelet aggregation
 symp/px-symp-2	After a bee sting, a patient has wheeze, hives and BP 70/40. Which drug first?	Diphenhydramine	Norepinephrine	Albuterol	Epinephrine
 symp/px-symp-3	A patient with Parkinson disease has orthostatic dizziness and needs an oral α1-agonist prodrug. Which one?	Clonidine	Midodrine	Dobutamine	Doxazosin
@@ -13,6 +20,34 @@ symp/px-symp-4	Why not start with propranolol alone before pheochromocytoma surg
 symp/px-symp-5	Who should least receive propranolol?	A patient with asthma	A migraine sufferer	A patient with hyperthyroid palpitations	A person with stage tremor
 symp/px-symp-6	After a metoprolol overdose (HR 35, BP 70) unresponsive to atropine, why does glucagon work?	It displaces the drug	It lowers glucose	It speeds renal excretion	It raises cAMP through its own receptor
 symp/px-symp-7	After 6 months of eye drops for glaucoma, the iris darkens and lashes lengthen. Which drug?	Timolol	Latanoprost	Pilocarpine	Acetazolamide
+symp/px-m99-5	Dopa is converted to dopamine by	hydroxylase	decarboxylase	methyltransferase	monoamine oxidase
+symp/px-m106-19	Which order of potency at α receptors is correct?	Norepinephrine > isoproterenol > epinephrine	Isoproterenol > epinephrine > norepinephrine	Epinephrine ≥ norepinephrine >> isoproterenol	All equal
+symp/px-m102-6	Tremor when nervous occurs because epinephrine acts on the	heteroreceptor of somatic motor nerve endings	heteroreceptor of adrenergic nerve endings	autoreceptor of somatic motor nerve endings	autoreceptor of adrenergic nerve endings
+symp/px-m106-28	Which drug markedly increases renal renin release?	Phenylephrine	Clonidine	Albuterol	Dobutamine
+symp/px-m102-11	Which drug inhibits insulin release?	Albuterol	Clonidine	Dopamine	Phenylephrine
+symp/px-m99-2	Which drug works mainly through Gi to lower cAMP?	Dobutamine	Methoxamine	Methyldopa	Ritodrine
+symp/px-m105-29	Norepinephrine and epinephrine differ most in affinity for	β2	α2	β1	α1
+symp/px-m105-28	Which is NOT a catecholamine?	Isoproterenol	Epinephrine	Dobutamine	Clonidine
+symp/px-m105-34	Which drug could stop paroxysmal supraventricular tachycardia by raising BP and reflexly slowing the heart?	Dobutamine	Oxymetazoline	Methyldopa	Ritodrine
+symp/px-m106-31	Which drug injected locally relieves priapism?	Albuterol	Mirabegron	Phenylephrine	Clonidine
+symp/px-m106-30	In an ICU patient with low splanchnic flow and low urine output, which infusion does this exam item expect?	Dopamine	Epinephrine	Amphetamine	Isoproterenol
+symp/px-m105-23	Which step of sympathetic transmission does reserpine affect?	Action potential propagation	Transmitter reuptake	Transmitter release	Transmitter storage
+symp/px-m106-42	Which drug replaces norepinephrine in vesicles and blocks its release?	Imipramine	Guanethidine	Reserpine	Amphetamine
+symp/px-m105-19	Which inhibits catecholamine reuptake into nerve endings?	Reserpine	Dopamine	Cocaine	Metyrosine
+symp/px-m107-29	Which is an indirect-acting adrenergic agonist?	Methylphenidate	Ephedrine	Phenylephrine	Clonidine
+symp/px-m106-24	Atomoxetine is used mainly for	shock	hypertension	asthma	ADHD
+symp/px-m105-47	Which is an irreversible, nonselective α-blocker?	Doxazosin	Phenoxybenzamine	Prazosin	Phentolamine
+symp/px-m105-37	Which treats benign prostatic hyperplasia with little effect on blood pressure?	Prazosin	Terazosin	Alfuzosin	Brinzolamide
+symp/px-m105-42	Which is most prone to cause tachycardia?	Phentolamine	Doxazosin	Prazosin	Tamsulosin
+symp/px-m105-41	Which is prone to cause orthostatic hypotension? (keyed answer: labetalol)	Nadolol	Butoxamine	Phenylephrine	Labetalol
+symp/px-m106-32	Which ergot has the strongest α1-blocking effect?	Ergonovine	Dihydroergotamine	Methysergide	Bromocriptine
+symp/px-m105-43	Which β-blocker has partial agonist activity?	Atenolol	Metoprolol	Acebutolol	Nadolol
+symp/px-m106-37	Which β-blocker also increases endothelial NO?	Nebivolol	Atenolol	Metoprolol	Timolol
+symp/px-m105-38	Which has no clinical use?	Brimonidine	Betaxolol	Brinzolamide	Butoxamine
+symp/px-m106-36	Which is NOT a use of β-blockers?	Hypertension	Altitude sickness	Arrhythmia	Glaucoma
+symp/px-m107-31	Which is least likely to raise airway resistance in COPD?	Timolol	Nadolol	Celiprolol	Butoxamine
+symp/px-m105-36	Which β-blocker is relatively more suitable in asthma? (keyed answer: carteolol)	Carteolol	Terazosin	Doxazosin	Propranolol
+symp/px-m105-45	Which glaucoma drug works by increasing aqueous outflow?	Timolol	Dorzolamide	Acetazolamide	Latanoprost
 para/px-para-1	Which prevents release of ACh from the nerve terminal?	Hemicholinium	Vesamicol	Botulinum toxin	Neostigmine
 para/px-para-2	A child ate jimsonweed: fever, flushing, dry skin, delirium, dilated pupils. Which drug enters the brain and reverses this?	Physostigmine	Neostigmine	Atropine	Pralidoxime
 para/px-para-3	An organophosphate patient has dry lungs after atropine but remains weak and apneic. Why?	Atropine allergy	The atropine dose is too low	Atropine cannot enter the brain	Atropine does not act on nicotinic receptors
@@ -20,6 +55,31 @@ para/px-para-4	A 70-year-old man with BPH uses a scopolamine patch for motion si
 para/px-para-5	Which drug is inhaled once daily for long-term COPD control?	Ipratropium	Pilocarpine	Tiotropium	Albuterol
 para/px-para-6	After succinylcholine and a volatile anesthetic, temperature rises to 40°C with rigidity. The key drug is	dantrolene	neostigmine	aspirin	baclofen
 para/px-para-7	Why avoid succinylcholine for intubation in a patient paralyzed for 6 months?	Mydriasis	Hypoglycemia	Too short a duration	Hyperkalemic cardiac arrest
+para/px-m106-14	Contraction of the ciliary muscle is mediated by	M1	α2	α1	M3
+para/px-m105-17	Vascular endothelium releases NO through which receptor?	α1	M3	β2	α2
+para/px-m106-15	Which toxin blocks sodium channels and stops action potentials?	Botulinum toxin	ω-Conotoxin	Saxitoxin	Vesamicol
+para/px-m105-21	α-Latrotoxin affects which step of transmission?	Transmitter release	Transmitter storage	Action potential propagation	Transmitter reuptake
+para/px-f107-9	Which tissue lacks nicotinic receptors?	Skeletal muscle	Parasympathetic ganglia	Sympathetic ganglia	Bronchial smooth muscle
+para/px-f107-14	Which statement about cholinergic receptors is correct?	Muscarinic receptors are ion channels	M2 couples to Gi and lowers adenylyl cyclase activity	Nicotinic receptors are GPCRs	Mecamylamine activates ganglionic Nn receptors
+para/px-f107-15	Which statement about acetylcholine is incorrect?	It is the transmitter at the neuromuscular junction	It is involved in attention and cognition	Sympathetic ganglia use it to activate muscarinic receptors	Its blockade can affect both sympathetic and parasympathetic systems
+para/px-f107-20	When a nicotinic receptor opens	K+ leaves and Na+ enters	Ca2+ leaves and Na+ enters	Na+ leaves and K+ enters	only Cl- enters
+para/px-f107-27	Which is NOT an effect of ganglionic blockers?	Tachycardia	Hypotension	Mydriasis	Diarrhea
+para/px-f107-13	According to the course, which atropine effect comes from blocking sympathetic tone?	Urinary retention	Vasodilation	Tachycardia	Xerostomia
+para/px-f107-21	Which nicotinic blocker was used for hypertension during aortic surgery?	Atropine	Cyclopentolate	Trimethaphan	Ipratropium
+para/px-f107-10	Which can be used for long-term treatment of myasthenia gravis?	Ambenonium	Pilocarpine	Edrophonium	Scopolamine
+para/px-f107-12	Which is unsuitable for a patient with Alzheimer disease?	Donepezil	Rivastigmine	Galantamine	Benztropine
+para/px-f107-11	Which topical drug gives the longest mydriasis and cycloplegia?	Tropicamide	Atropine	Cyclopentolate	Pirenzepine
+para/px-f107-6	Which cannot be used in glaucoma?	Carbachol	Physostigmine	Tropicamide	Pilocarpine
+para/px-f107-17	After prostatectomy a 67-year-old has urgency and frequency. Which drug helps?	Propantheline	Methacholine	Bethanechol	Pirenzepine
+para/px-f107-4	Which neuromuscular blocker tends to release histamine and lower BP?	Vecuronium	Rocuronium	Pancuronium	Mivacurium
+para/px-f107-7	How does pancuronium relax muscle?	Blocks ACh release	Blocks nicotinic receptors at the motor end plate	Inhibits cholinesterase	Blocks muscarinic receptors at the motor end plate
+para/px-f107-19	Which relaxes muscle without binding the nicotinic receptor?	Pancuronium	d-Tubocurarine	Botulinum toxin	Succinylcholine
+para/px-f107-22	Which statement is correct?	Succinylcholine may cause hyperkalemia in burn patients	Malignant hyperthermia results from sodium release by the sarcoplasmic reticulum	Trimethaphan is a ganglionic agonist	Trimethaphan affects only parasympathetic ganglia
+para/px-f107-24	How does dantrolene treat malignant hyperthermia?	Increases sodium release from the SR	Blocks calcium in smooth muscle	Blocks sodium in skeletal muscle	Blocks calcium release from skeletal muscle SR
+para/px-f107-26	Which antagonizes d-tubocurarine?	Calcium channel blockers	Cholinesterase inhibitors	Aminoglycosides	Isoflurane
+para/px-f107-28	Which is short-acting because plasma cholinesterase degrades it?	Pancuronium	Botulinum toxin	Succinylcholine	d-Tubocurarine
+para/px-f107-29	Which statement about rocuronium is incorrect?	It is usually given orally	It is nondepolarizing	Neostigmine reverses it	It is handled by the liver
+para/px-f109-54	Which does NOT enhance succinylcholine's relaxation?	Calcium channel blockers	Isoflurane	Cholinesterase inhibitors	Potassium channel blockers
 diur/px-diur-1	A diuretic causes hypercalcemia, hyperuricemia and hypokalemia. Where does it act?	Carbonic anhydrase in the proximal tubule	Na+/Cl- in the distal tubule	Na+/K+/2Cl- in the ascending limb	ENaC in the collecting duct
 diur/px-diur-2	Acute pulmonary edema needs diuresis within 20 minutes. Which drug?	Hydrochlorothiazide	Spironolactone	IV furosemide	Acetazolamide
 diur/px-diur-3	A patient with recurrent calcium stones has hypercalciuria. Which diuretic lowers urinary calcium?	A thiazide	Furosemide	Mannitol	Acetazolamide
@@ -89,6 +149,20 @@ canc/px-canc-4	Which drug-toxicity-prevention set is correct?	Cyclophosphamide-h
 canc/px-canc-5	A 65-year-old postmenopausal woman with ER-positive breast cancer has had a DVT. Which hormonal drug suits best?	Anastrozole	Tamoxifen	Estrogen	Trastuzumab
 canc/px-canc-6	Before cetuximab for colorectal cancer, which gene must be confirmed wild-type?	BRCA1	HER2	BCR-ABL	KRAS
 canc/px-canc-7	Three months after nivolumab, a patient has 10 stools daily and lymphocytic colitis. First step?	Loperamide only	Stop the drug and give corticosteroids	Double the dose	Switch to pembrolizumab
+canc/px-f102-17	Paclitaxel and antimetabolites act mainly in which phases, respectively?	G0 and M	S and M	M and S	S and G0
+canc/px-f102-21	Which does NOT affect topoisomerases?	Paclitaxel	Doxorubicin	Irinotecan	Etoposide
+canc/px-f103-31	Which drug-target pair is correct?	Irinotecan - topoisomerase II	Temozolomide - DHFR	Etoposide - topoisomerase I	5-FU - thymidylate synthase
+canc/px-f103-26	Which statement is correct?	Allopurinol shortens the half-life of 6-MP	Alkylating agents may cause secondary leukemia	Cisplatin commonly causes hemorrhagic cystitis	Irinotecan inhibits topoisomerase II
+canc/px-f103-29	Which requires hepatic activation and also yields toxic acrolein?	Dactinomycin	Cisplatin	Cyclophosphamide	Cytarabine
+canc/px-f102-19	Which drug-toxicity pair is incorrect?	Dactinomycin - pulmonary fibrosis	Cisplatin - ototoxicity	Interferon-α - flu-like symptoms	Tamoxifen - endometrial cancer
+canc/px-f103-27	Which drug-toxicity pair is correct?	Cyclophosphamide - mainly cardiac toxicity	Dactinomycin - pulmonary fibrosis	Bevacizumab - ototoxicity	Methotrexate - nephrotoxicity
+canc/px-f103-33	Which drug-mechanism pair is correct?	Paclitaxel - microtubule depolymerization	Fulvestrant - destruction of the estrogen receptor	Leuprolide - aromatase inhibition	Cytarabine - aromatase inhibition
+canc/px-f103-35	Which works poorly alone in premenopausal ER-positive breast cancer?	Tamoxifen	Leuprolide	Anastrozole	Fulvestrant
+canc/px-f102-23	Which can be used in triple-negative breast cancer?	5-FU	Tamoxifen	Trastuzumab	Leuprolide
+canc/px-f103-32	Which is NOT an antibody drug?	Cetuximab	Bevacizumab	Rituximab	Sunitinib
+canc/px-f102-24	Which statement is incorrect?	Blocking angiogenesis can reduce metastasis	Gefitinib is an antibody for non-small cell lung cancer	Leucovorin reduces methotrexate toxicity	Allopurinol prolongs the half-life of 6-MP
+canc/px-f103-36	Trastuzumab blocks which receptor?	HER1	ER	HER2 (EGFR2)	VEGFR2
+canc/px-f103-38	Which is NOT a cancer treatment strategy?	Promoting angiogenesis	Inhibiting proliferation	Inducing apoptosis	Inducing differentiation
 immu/px-immu-1	A kidney transplant patient has declining function without rejection. Which drug is the likely cause?	Sirolimus	Mycophenolate	Tacrolimus	Basiliximab
 immu/px-immu-2	Sirolimus and tacrolimus both bind FKBP-12. How do their final targets differ?	Sirolimus blocks mTOR, tacrolimus blocks calcineurin	Both block calcineurin	Sirolimus blocks the IL-2 receptor	Both block mTOR
 immu/px-immu-3	Why does mycophenolate preferentially affect lymphocytes?	Only lymphocytes have DNA	It binds CD3	It stays in lymph nodes	Lymphocytes depend on de novo purine synthesis, while other cells can salvage

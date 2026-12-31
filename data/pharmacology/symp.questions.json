@@ -159,5 +159,649 @@
    "瞳孔變小、看遠模糊。",
    "是口服，會手腳麻、酸中毒。"
   ]
+ },
+ {
+  "id": "px-m99-5",
+  "source": "99 期中考古（牙醫）",
+  "num": 5,
+  "stem": "體內 dopa 變成 dopamine，靠的是哪一種酵素？",
+  "options": [
+   "hydroxylase",
+   "decarboxylase",
+   "methyltransferase",
+   "monoamine oxidase"
+  ],
+  "answer": 1,
+  "explain": "拿掉一個 **CO₂**，就是 decarboxylase。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "是 tyrosine 變 dopa。",
+   "",
+   "是 norepinephrine 變 epinephrine。",
+   "是把它們拆掉。"
+  ]
+ },
+ {
+  "id": "px-m106-19",
+  "source": "106 期中考古",
+  "num": 19,
+  "stem": "三種藥對 α 受體的強度排序，哪一個對？",
+  "options": [
+   "norepinephrine 最強，再來 isoproterenol、epinephrine",
+   "isoproterenol 最強，再來 epinephrine、norepinephrine",
+   "epinephrine ≥ norepinephrine，遠大於 isoproterenol",
+   "三個一樣強"
+  ],
+  "answer": 2,
+  "explain": "**isoproterenol** 是專門開 **β** 的。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "isoproterenol 幾乎不碰 α。",
+   "那是對 β。",
+   "",
+   "差很多。"
+  ]
+ },
+ {
+  "id": "px-m102-6",
+  "source": "102 期中考古",
+  "num": 6,
+  "stem": "緊張時會發抖，是因為 epinephrine 作用在哪裡？",
+  "options": [
+   "運動神經末梢的 heteroreceptor",
+   "交感神經末梢的 heteroreceptor",
+   "運動神經末梢的 autoreceptor",
+   "交感神經末梢的 autoreceptor"
+  ],
+  "answer": 0,
+  "explain": "運動神經上的 **β₂** 被別人的傳話員打開，多放 ACh，肌肉就抖。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "不是控制骨骼肌的神經。",
+   "autoreceptor 管的是自己放的 ACh。",
+   "那是 α₂，會讓 NE 少放。"
+  ]
+ },
+ {
+  "id": "px-m106-28",
+  "source": "106 期中考古",
+  "num": 28,
+  "stem": "下列哪一種藥會讓腎臟放出比較多的 renin？",
+  "options": [
+   "phenylephrine",
+   "clonidine",
+   "albuterol",
+   "dobutamine"
+  ],
+  "answer": 3,
+  "explain": "近腎絲球的細胞上是 **β₁**。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "α₁。",
+   "α₂，會變少。",
+   "β₂。",
+   ""
+  ]
+ },
+ {
+  "id": "px-m102-11",
+  "source": "102 期中考古",
+  "num": 11,
+  "stem": "下列哪一種藥會「抑制」胰島素放出來？",
+  "options": [
+   "albuterol",
+   "clonidine",
+   "dopamine",
+   "phenylephrine"
+  ],
+  "answer": 1,
+  "explain": "β 細胞上的 **α₂** 是煞車。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "β₂ 會讓胰島素多放。",
+   "",
+   "不是主要作用。",
+   "α₁，影響小。"
+  ]
+ },
+ {
+  "id": "px-m99-2",
+  "source": "99 期中考古（牙醫）",
+  "num": 2,
+  "stem": "下列哪一種藥主要靠 Gi 蛋白，讓 cAMP 變少？",
+  "options": [
+   "dobutamine",
+   "methoxamine",
+   "methyldopa",
+   "ritodrine"
+  ],
+  "answer": 2,
+  "explain": "methyldopa 在腦裡變成假的傳話員，打開 **α₂（Gi）**。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "β₁，Gs。",
+   "α₁，Gq。",
+   "",
+   "β₂，Gs。"
+  ]
+ },
+ {
+  "id": "px-m105-29",
+  "source": "105 期中考古",
+  "num": 29,
+  "stem": "norepinephrine 和 epinephrine 對受體的親和力，差最多的是哪一種？",
+  "options": [
+   "β₂",
+   "α₂",
+   "β₁",
+   "α₁"
+  ],
+  "answer": 0,
+  "explain": "norepinephrine **幾乎不開 β₂**，所以不能拿來開氣管。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "兩個都強。",
+   "兩個差不多。",
+   "兩個都強。"
+  ]
+ },
+ {
+  "id": "px-m105-28",
+  "source": "105 期中考古",
+  "num": 28,
+  "stem": "下列哪一個「不是」catecholamine？",
+  "options": [
+   "isoproterenol",
+   "epinephrine",
+   "dobutamine",
+   "clonidine"
+  ],
+  "answer": 3,
+  "explain": "結構裡沒有 catechol 環，所以**不會被 COMT 拆**，可以口服。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "是。",
+   "是。",
+   "是。",
+   ""
+  ]
+ },
+ {
+  "id": "px-m105-34",
+  "source": "105 期中考古",
+  "num": 34,
+  "stem": "陣發性上室心搏過速，可以靠「升血壓、反射讓心跳變慢」來停。符合這個做法的是？",
+  "options": [
+   "dobutamine",
+   "oxymetazoline",
+   "methyldopa",
+   "ritodrine"
+  ],
+  "answer": 1,
+  "explain": "選 **α₁ 致效劑**。這是考古的原理題，現在臨床首選是 adenosine。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "β₁，心跳會更快。",
+   "",
+   "會降血壓。",
+   "β₂，心跳會快。"
+  ]
+ },
+ {
+  "id": "px-m106-31",
+  "source": "106 期中考古",
+  "num": 31,
+  "stem": "陰莖異常勃起（priapism）好幾個小時不退，局部注射哪一種藥可以改善？",
+  "options": [
+   "albuterol",
+   "mirabegron",
+   "phenylephrine",
+   "clonidine"
+  ],
+  "answer": 2,
+  "explain": "**α₁** 讓血管和海綿體平滑肌收縮，血就流出去。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "會讓平滑肌更鬆。",
+   "β₃，放鬆膀胱。",
+   "",
+   "不是局部收縮血管用的。"
+  ]
+ },
+ {
+  "id": "px-m106-30",
+  "source": "106 期中考古",
+  "num": 30,
+  "stem": "加護病房病人內臟血流少、尿也少。依受體作用，考題要你在點滴加哪一種藥？",
+  "options": [
+   "dopamine",
+   "epinephrine",
+   "amphetamine",
+   "isoproterenol"
+  ],
+  "answer": 0,
+  "explain": "低劑量開 **D₁**，腎血管打開。**現在不建議**用它來保護腎臟，課文裡有說明。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "α₁ 會讓內臟血管更縮。",
+   "間接作用，不適合。",
+   "主要開骨骼肌的血管。"
+  ]
+ },
+ {
+  "id": "px-m105-23",
+  "source": "105 期中考古",
+  "num": 23,
+  "stem": "reserpine 影響交感神經傳導的哪一步？",
+  "options": [
+   "動作電位傳遞",
+   "傳話員回收",
+   "傳話員放出去",
+   "把傳話員存進小泡"
+  ],
+  "answer": 3,
+  "explain": "擋住 **VMAT**，NE 裝不進小泡，就被 MAO 拆掉。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "那是河豚毒素。",
+   "那是 cocaine。",
+   "那是 guanethidine。",
+   ""
+  ]
+ },
+ {
+  "id": "px-m106-42",
+  "source": "106 期中考古",
+  "num": 42,
+  "stem": "下列哪一種藥會占掉小泡裡 norepinephrine 的位子，又不讓它放出來？",
+  "options": [
+   "imipramine",
+   "guanethidine",
+   "reserpine",
+   "amphetamine"
+  ],
+  "answer": 1,
+  "explain": "**guanethidine** 靠回收幫浦進到末梢，再把 NE 擠掉。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "擋回收。",
+   "",
+   "擋裝進小泡。",
+   "讓它放更多。"
+  ]
+ },
+ {
+  "id": "px-m105-19",
+  "source": "105 期中考古",
+  "num": 19,
+  "stem": "下列哪一種會擋住 catecholamine 回收進神經末梢？",
+  "options": [
+   "reserpine",
+   "dopamine",
+   "cocaine",
+   "metyrosine"
+  ],
+  "answer": 2,
+  "explain": "突觸裡的 NE 留比較久，心跳快、血壓高。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "擋儲存。",
+   "是原料。",
+   "",
+   "擋合成。"
+  ]
+ },
+ {
+  "id": "px-m107-29",
+  "source": "107 期中考古",
+  "num": 29,
+  "stem": "下列哪一個是「間接」作用的交感致效劑？",
+  "options": [
+   "methylphenidate",
+   "ephedrine",
+   "phenylephrine",
+   "clonidine"
+  ],
+  "answer": 0,
+  "explain": "它像 **amphetamine**，讓 dopamine 和 NE 變多。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "直接和間接都有。",
+   "直接開 α₁。",
+   "直接開 α₂。"
+  ]
+ },
+ {
+  "id": "px-m106-24",
+  "source": "106 期中考古",
+  "num": 24,
+  "stem": "atomoxetine 主要用在哪一種病？",
+  "options": [
+   "休克",
+   "高血壓",
+   "氣喘",
+   "過動症（ADHD）"
+  ],
+  "answer": 3,
+  "explain": "只擋 **NE 回收**，不是興奮劑，比較不會被濫用。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "要直接作用的升壓藥。",
+   "它反而會升血壓。",
+   "不開 β₂。",
+   ""
+  ]
+ },
+ {
+  "id": "px-m105-47",
+  "source": "105 期中考古",
+  "num": 47,
+  "stem": "下列哪一個是不可逆、非選擇性的 α 阻斷劑？",
+  "options": [
+   "doxazosin",
+   "phenoxybenzamine",
+   "prazosin",
+   "phentolamine"
+  ],
+  "answer": 1,
+  "explain": "它用**共價鍵**黏死受體，效果要等新的受體做出來。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "只擋 α₁，可逆。",
+   "",
+   "只擋 α₁，可逆。",
+   "非選擇性，但可逆。"
+  ]
+ },
+ {
+  "id": "px-m105-37",
+  "source": "105 期中考古",
+  "num": 37,
+  "stem": "哪一個用來治攝護腺肥大，又比較不影響血壓？",
+  "options": [
+   "prazosin",
+   "terazosin",
+   "alfuzosin",
+   "brinzolamide"
+  ],
+  "answer": 2,
+  "explain": "它在**攝護腺**的作用比較強，和 tamsulosin 同一群。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "會降血壓。",
+   "會降血壓。",
+   "",
+   "是青光眼的藥。"
+  ]
+ },
+ {
+  "id": "px-m105-42",
+  "source": "105 期中考古",
+  "num": 42,
+  "stem": "下列哪一個最容易心跳過快？",
+  "options": [
+   "phentolamine",
+   "doxazosin",
+   "prazosin",
+   "tamsulosin"
+  ],
+  "answer": 0,
+  "explain": "連 **α₂** 也擋住，末梢少了煞車，NE 一直放。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "只擋 α₁。",
+   "只擋 α₁。",
+   "只擋 α₁A。"
+  ]
+ },
+ {
+  "id": "px-m105-41",
+  "source": "105 期中考古",
+  "num": 41,
+  "stem": "下列哪一個容易造成姿勢性低血壓？（考古答案選 labetalol）",
+  "options": [
+   "nadolol",
+   "butoxamine",
+   "phenylephrine",
+   "labetalol"
+  ],
+  "answer": 3,
+  "explain": "它**同時擋 α₁ 和 β**，血管縮不了，心跳也補不上。原題有一個選項是 prazosin，也會，見爭議說明。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "只擋 β。",
+   "只擋 β₂。",
+   "會升血壓。",
+   ""
+  ]
+ },
+ {
+  "id": "px-m106-32",
+  "source": "106 期中考古",
+  "num": 32,
+  "stem": "麥角類裡，哪一個擋 α₁ 受體最強？",
+  "options": [
+   "ergonovine",
+   "dihydroergotamine",
+   "methysergide",
+   "bromocriptine"
+  ],
+  "answer": 1,
+  "explain": "**加了氫**的半合成麥角，擋 α 比較強。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "最會讓子宮收縮。",
+   "",
+   "主要擋 serotonin。",
+   "主要開 D₂。"
+  ]
+ },
+ {
+  "id": "px-m105-43",
+  "source": "105 期中考古",
+  "num": 43,
+  "stem": "下列 β 阻斷劑，哪一個有部分致效作用？",
+  "options": [
+   "atenolol",
+   "metoprolol",
+   "acebutolol",
+   "nadolol"
+  ],
+  "answer": 2,
+  "explain": "有 **ISA** 的還有 pindolol、carteolol。休息時心跳不會太慢。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "沒有。",
+   "沒有。",
+   "",
+   "沒有。"
+  ]
+ },
+ {
+  "id": "px-m106-37",
+  "source": "106 期中考古",
+  "num": 37,
+  "stem": "哪一個 β 阻斷劑還會讓內皮多放 NO？",
+  "options": [
+   "nebivolol",
+   "atenolol",
+   "metoprolol",
+   "timolol"
+  ],
+  "answer": 0,
+  "explain": "所以血管也會打開。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "只擋 β₁。",
+   "只擋 β₁。",
+   "擋 β₁、β₂。"
+  ]
+ },
+ {
+  "id": "px-m105-38",
+  "source": "105 期中考古",
+  "num": 38,
+  "stem": "下列哪一個「沒有」臨床用途？",
+  "options": [
+   "brimonidine",
+   "betaxolol",
+   "brinzolamide",
+   "butoxamine"
+  ],
+  "answer": 3,
+  "explain": "它只擋 **β₂**，只會讓氣管縮，只拿來做研究。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "青光眼。",
+   "青光眼、高血壓。",
+   "青光眼。",
+   ""
+  ]
+ },
+ {
+  "id": "px-m106-36",
+  "source": "106 期中考古",
+  "num": 36,
+  "stem": "下列哪一個「不是」β 阻斷劑的用途？",
+  "options": [
+   "高血壓",
+   "高山症",
+   "心律不整",
+   "青光眼"
+  ],
+  "answer": 1,
+  "explain": "高山症用 **acetazolamide**。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "是。",
+   "",
+   "是。",
+   "是。"
+  ]
+ },
+ {
+  "id": "px-m107-31",
+  "source": "107 期中考古",
+  "num": 31,
+  "stem": "哪一個比較「不會」增加 COPD 病人的氣管阻力？",
+  "options": [
+   "timolol",
+   "nadolol",
+   "celiprolol",
+   "butoxamine"
+  ],
+  "answer": 2,
+  "explain": "它擋 **β₁**，又稍微**打開 β₂**。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "擋 β₂。",
+   "擋 β₂。",
+   "",
+   "專擋 β₂。"
+  ]
+ },
+ {
+  "id": "px-m105-36",
+  "source": "105 期中考古",
+  "num": 36,
+  "stem": "下列 β 阻斷劑，哪一個「相對」比較適合氣喘病人？（考古答案選 carteolol）",
+  "options": [
+   "carteolol",
+   "terazosin",
+   "doxazosin",
+   "propranolol"
+  ],
+  "answer": 0,
+  "explain": "這題靠刪去法。**實際上 carteolol 也擋 β₂，說明書把氣喘列為禁忌**，課文有說明。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "",
+   "它擋 α₁，不是 β 阻斷劑。",
+   "它擋 α₁，不是 β 阻斷劑。",
+   "非選擇性，沒有致效作用。"
+  ]
+ },
+ {
+  "id": "px-m105-45",
+  "source": "105 期中考古",
+  "num": 45,
+  "stem": "哪一種青光眼藥是讓房水「流出去變多」？",
+  "options": [
+   "timolol",
+   "dorzolamide",
+   "acetazolamide",
+   "latanoprost"
+  ],
+  "answer": 3,
+  "explain": "**前列腺素類似物**讓房水從葡萄膜鞏膜那條路流走。原題選項寫 prostaglandins。",
+  "tags": [
+   "交感神經的藥"
+  ],
+  "why": [
+   "少做。",
+   "少做。",
+   "少做。",
+   ""
+  ]
  }
 ]

@@ -159,5 +159,327 @@
    "更糟。",
    "一樣擋 PD-1。"
   ]
+ },
+ {
+  "id": "px-f102-17",
+  "source": "102 期末考古",
+  "num": 17,
+  "stem": "paclitaxel 和抗代謝藥，主要打在細胞週期的哪裡？（依序）",
+  "options": [
+   "G₀ 和 M",
+   "S 和 M",
+   "M 和 S",
+   "S 和 G₀"
+  ],
+  "answer": 2,
+  "explain": "**paclitaxel 在 M**（微管），**抗代謝藥在 S**（做 DNA）。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "抗代謝藥不打 G₀，順序也不對。",
+   "順序相反。",
+   "",
+   "都不對。"
+  ]
+ },
+ {
+  "id": "px-f102-21",
+  "source": "102 期末考古",
+  "num": 21,
+  "stem": "哪一個「不」影響 topoisomerase？",
+  "options": [
+   "paclitaxel",
+   "doxorubicin",
+   "irinotecan",
+   "etoposide"
+  ],
+  "answer": 0,
+  "explain": "paclitaxel 管的是**微管**。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "",
+   "擋 II。",
+   "擋 I。",
+   "擋 II。"
+  ]
+ },
+ {
+  "id": "px-f103-31",
+  "source": "103 期末考古",
+  "num": 31,
+  "stem": "抗癌藥和目標酵素，哪一組配對正確？",
+  "options": [
+   "irinotecan－topoisomerase II",
+   "temozolomide－DHFR",
+   "etoposide－topoisomerase I",
+   "5-FU－thymidylate synthase"
+  ],
+  "answer": 3,
+  "explain": "記法：**-tecan 是 I，-poside 是 II**。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "是 I。",
+   "它是烷化劑。",
+   "是 II。",
+   ""
+  ]
+ },
+ {
+  "id": "px-f103-26",
+  "source": "103 期末考古",
+  "num": 26,
+  "stem": "下列敘述，哪一個正確？",
+  "options": [
+   "allopurinol 會縮短 6-MP 的半衰期",
+   "烷化劑可能在幾年後引發白血病",
+   "cisplatin 常造成出血性膀胱炎",
+   "irinotecan 擋 topoisomerase II"
+  ],
+  "answer": 1,
+  "explain": "烷化劑也傷到**骨髓幹細胞的 DNA**。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "會延長。",
+   "",
+   "那是 cyclophosphamide。",
+   "擋 I。"
+  ]
+ },
+ {
+  "id": "px-f103-29",
+  "source": "103 期末考古",
+  "num": 29,
+  "stem": "哪一個要先經過肝臟代謝才有效，同時會產生有毒的 acrolein？",
+  "options": [
+   "dactinomycin",
+   "cisplatin",
+   "cyclophosphamide",
+   "cytarabine"
+  ],
+  "answer": 2,
+  "explain": "**acrolein** 傷膀胱，用 **mesna** 抓住它。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "直接嵌進 DNA。",
+   "進細胞後就能作用，不靠肝。",
+   "",
+   "在癌細胞裡加磷酸，沒有 acrolein。"
+  ]
+ },
+ {
+  "id": "px-f102-19",
+  "source": "102 期末考古",
+  "num": 19,
+  "stem": "藥和副作用，哪一組「錯」？",
+  "options": [
+   "dactinomycin－肺纖維化",
+   "cisplatin－耳毒性",
+   "interferon-α－像流感",
+   "tamoxifen－子宮內膜癌"
+  ],
+  "answer": 0,
+  "explain": "肺纖維化是 **bleomycin**。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "",
+   "對。",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "px-f103-27",
+  "source": "103 期末考古",
+  "num": 27,
+  "stem": "藥和副作用，哪一組「對」？",
+  "options": [
+   "cyclophosphamide－心臟是主要毒性",
+   "dactinomycin－肺纖維化",
+   "bevacizumab－耳毒性",
+   "methotrexate－腎毒性"
+  ],
+  "answer": 3,
+  "explain": "高劑量時結晶塞住腎小管，要**鹼化尿液**。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "最典型的是膀胱。",
+   "那是 bleomycin。",
+   "那是鉑類。",
+   ""
+  ]
+ },
+ {
+  "id": "px-f103-33",
+  "source": "103 期末考古",
+  "num": 33,
+  "stem": "藥和機轉，哪一組「對」？",
+  "options": [
+   "paclitaxel－讓微管拆掉",
+   "fulvestrant－毀掉雌激素受體",
+   "leuprolide－擋 aromatase",
+   "cytarabine－擋 aromatase"
+  ],
+  "answer": 1,
+  "explain": "**fulvestrant** 黏上去後，受體就被送去分解。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "它讓微管拆不掉。",
+   "",
+   "它是 GnRH 致效劑。",
+   "它是假的嘧啶。"
+  ]
+ },
+ {
+  "id": "px-f103-35",
+  "source": "103 期末考古",
+  "num": 35,
+  "stem": "停經「前」、ER 陽性的乳癌，哪一個單獨用效果不好？",
+  "options": [
+   "tamoxifen",
+   "leuprolide",
+   "anastrozole",
+   "fulvestrant"
+  ],
+  "answer": 2,
+  "explain": "停經前雌激素來自**卵巢**，只擋 aromatase 壓不住。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "直接擋受體，停經前後都行。",
+   "會讓卵巢休息。",
+   "",
+   "也是針對受體。"
+  ]
+ },
+ {
+  "id": "px-f102-23",
+  "source": "102 期末考古",
+  "num": 23,
+  "stem": "三陰性乳癌（ER、PR、HER2 都沒有）可以用哪一個？",
+  "options": [
+   "5-FU",
+   "tamoxifen",
+   "trastuzumab",
+   "leuprolide"
+  ],
+  "answer": 0,
+  "explain": "沒有目標可以標靶，就用**化療**。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "",
+   "要有 ER。",
+   "要有 HER2。",
+   "要有荷爾蒙受體。"
+  ]
+ },
+ {
+  "id": "px-f103-32",
+  "source": "103 期末考古",
+  "num": 32,
+  "stem": "哪一個「不是」抗體藥？",
+  "options": [
+   "cetuximab",
+   "bevacizumab",
+   "rituximab",
+   "sunitinib"
+  ],
+  "answer": 3,
+  "explain": "字尾 **-nib** 是小分子。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "抗 EGFR。",
+   "抗 VEGF。",
+   "抗 CD20。",
+   ""
+  ]
+ },
+ {
+  "id": "px-f102-24",
+  "source": "102 期末考古",
+  "num": 24,
+  "stem": "下列敘述，哪一個「錯」？",
+  "options": [
+   "擋血管新生可以減少轉移",
+   "gefitinib 是抗體，治非小細胞肺癌",
+   "leucovorin 可以減輕 methotrexate 的副作用",
+   "allopurinol 會讓 6-MP 的半衰期變長"
+  ],
+  "answer": 1,
+  "explain": "**gefitinib** 是小分子，擋 EGFR 的激酶。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對，但要晚一點給。",
+   "對。"
+  ]
+ },
+ {
+  "id": "px-f103-36",
+  "source": "103 期末考古",
+  "num": 36,
+  "stem": "trastuzumab 擋住哪一種受體？",
+  "options": [
+   "HER1",
+   "ER",
+   "HER2（EGFR2）",
+   "VEGFR2"
+  ],
+  "answer": 2,
+  "explain": "HER2 就是 **EGFR 家族的第二個**，考題會換名字。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "那是 EGFR，cetuximab 擋的。",
+   "那是 tamoxifen。",
+   "",
+   "那是 ramucirumab。"
+  ]
+ },
+ {
+  "id": "px-f103-38",
+  "source": "103 期末考古",
+  "num": 38,
+  "stem": "哪一個「不是」治療癌症的策略？",
+  "options": [
+   "促進血管新生",
+   "讓癌細胞停止分裂",
+   "讓癌細胞凋亡",
+   "讓癌細胞分化成熟"
+  ],
+  "answer": 0,
+  "explain": "要**擋**血管，腫瘤才沒有養分，像 bevacizumab。",
+  "tags": [
+   "抗癌藥"
+  ],
+  "why": [
+   "",
+   "是。",
+   "是。",
+   "是，像 APL 用維生素 A 酸。"
+  ]
  }
 ]

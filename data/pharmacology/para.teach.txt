@@ -1,7 +1,7 @@
 > 副交感的傳話員是 **acetylcholine（ACh）**。要它多，就直接給，或擋住拆它的酵素；要它少，就蓋住受體。症狀記一句：**多了到處流水，少了到處乾**。
 ::story ACh 的受體[[neuroscience/ans]]，神經肌肉接點[[musculoskeletal/muscle-physio]]。||農藥中毒和曼陀羅中毒，為什麼看起來完全相反？||肺的用法[[resp]]，失智[[cnsd]]。
 ::because ACh 放出來，幾毫秒就被 acetylcholinesterase 拆掉 > 擋住這個酵素，ACh 到處堆積 > M 受體過頭：流口水、流淚、拉肚子、縮瞳、心跳慢 > N 受體過頭：肌肉先抽再癱，會不能呼吸
-依據：112 學年藥理共筆（膽鹼性藥物）、歷年藥理考古、110～115 年一階國考。
+依據：112 學年藥理共筆（膽鹼性藥物）、102～109 年藥理期中、期末考古、110～115 年一階國考。
 ## 1. 受體和 ACh 的一生
 | 受體 | 在哪 | 打開 |
 |---|---|---|
@@ -10,9 +10,21 @@
 | **M₃（Gq）** | 平滑肌、腺體、眼 | **流水、縮瞳、支氣管縮、尿出來**；血管內皮放 NO |
 | **Nm** | 骨骼肌 | 收縮 |
 | **Nn** | 神經節、腎上腺髓質 | 兩邊都傳 |
+**菸鹼性受體**是五個零件圍成的洞，要**兩個 ACh** 一起黏上才開：**鈉進來、鉀出去**。蕈毒性是 GPCR，慢得多。
+**沒有菸鹼性受體的地方**：平滑肌（支氣管、腸子）和心肌，它們只有 M。
+眼睛的**睫狀肌收縮靠 M₃**。
 **擋 ACh 的三步**：
 ::flow 做|**hemicholinium** 擋 choline 進來 > 裝袋|vesamicol > 放出|**肉毒桿菌毒素**剪掉 SNAP-25，**ACh 放不出來**（除皺、眼皮抽動、斜頸）
-::q px-para-1
+**會影響神經傳導的毒素**：
+| 毒素 | 擋哪一步 |
+|---|---|
+| **tetrodotoxin（河豚）、saxitoxin（貝類）** | **鈉通道**，電傳不過去 |
+| **ω-conotoxin（芋螺）** | 鈣通道，放不出來 |
+| **α-latrotoxin（黑寡婦蜘蛛）** | 相反，**一口氣全放**，肌肉痙攣 |
+**擋神經節會怎樣？** 交感和副交感的神經節**都用 ACh 開 Nn**。擋住 Nn（**trimethaphan、mecamylamine**），兩邊都斷，這時看**這個器官平常聽誰的**：
+::vs 平常聽交感的 → 變成|血管**打開**、血壓**低**;不流汗 || 平常聽副交感的 → 變成|心跳**快**;瞳孔**大**;**便秘**;口乾;尿不出來
+所以**不會拉肚子**。trimethaphan 以前用在主動脈手術的高血壓。
+::q px-para-1,px-m106-14,px-m105-17,px-m106-15,px-m105-21,px-f107-9,px-f107-14,px-f107-15,px-f107-20,px-f107-27,px-f107-13,px-f107-21
 ## 2. 直接打開 M
 | 藥 | 特點 | 用途 |
 |---|---|---|
@@ -30,27 +42,37 @@
 | **physostigmine** | **會** | **atropine 中毒**；不適合治肌無力 |
 | **donepezil、rivastigmine、galantamine** | 會 | 阿茲海默 |
 | **有機磷** | 會 | 農藥、沙林；**黏死** |
+重症肌無力平常吃的還有 ambenonium。edrophonium 太短，只能診斷。
 neostigmine 會讓**心跳更慢**，心搏過緩的人不能用。
 **有機磷中毒**：流口水、流淚、尿失禁、腹瀉、縮瞳、支氣管一堆水、肌肉跳。
 ::flow **atropine**|擋 M，讓肺乾、心跳回來 > **pralidoxime（2-PAM）**|把磷從酵素上拔下來，救肌肉 > 要快|放久了「老化」就拔不下來
 **carbamate** 類農藥自己會掉下來，不用 pralidoxime。**pralidoxime 帶電，進不了腦**；過量自己會讓肌肉沒力。
-::q px-para-2,px-para-3
+::q px-para-2,px-para-3,px-f107-10
 ## 4. 擋 M：到處乾
 | 藥 | 用途 |
 |---|---|
 | **atropine** | 心跳太慢、有機磷中毒、散瞳 |
 | **scopolamine** | **暈車**、臨終的喉嚨痰音 |
-| tropicamide | 短效散瞳 |
+| tropicamide（約 6 小時）、cyclopentolate（約一天） | 散瞳；**atropine 最久**，可以超過一週 |
 | **ipratropium（短）、tiotropium（長，24 小時）** | **COPD** |
 | **darifenacin、solifenacin**（M₃ 較專一）、oxybutynin | **膀胱過動** |
+| propantheline | 膀胱過動、腸子痙攣 |
+| pirenzepine（M₁） | 少胃酸 |
 | **benztropine** | 帕金森的抖、抗精神病藥的僵硬 |
 | glycopyrrolate | 不進腦；手術前 |
 **atropine 中毒**：熱得像火爐、紅得像甜菜、乾得像骨頭、瞎得像蝙蝠、瘋得像帽匠。也就是發燒、臉紅、沒汗、看不清、胡言亂語，加上心跳快、**尿不出來**。
 **口水不會變多**，會變乾。
 **不能用在**：**隅角閉鎖性青光眼、攝護腺肥大（排尿困難）**、腸阻塞。
-::q px-para-4,px-para-5
+**阿茲海默病人別用抗膽鹼藥**（像 benztropine），腦裡的 ACh 本來就不夠。
+::q px-para-4,px-para-5,px-f107-12,px-f107-11,px-f107-6,px-f107-17
 ## 5. 肌肉鬆弛劑
 ::vs 去極化：**succinylcholine**|先抽動再癱;最快、最短;**neostigmine 解不了**，反而更久;**高血鉀**（燒傷、癱瘓的人）、**惡性高熱** || 非去極化：rocuronium、vecuronium、pancuronium|擋住 Nm;**neostigmine 或 sugammadex 可以解**
+**細節**：
+- **succinylcholine** 像兩個 ACh 接在一起，由血漿的 **butyrylcholinesterase** 拆，所以很短；天生缺這個酵素的人會癱很久。也可能心跳變慢。
+- **會放組織胺**（血壓掉、氣管縮）：**d-tubocurarine、mivacurium、atracurium**。
+- **pancuronium** 順便擋 M₂，**心跳快**。
+- 這類藥都帶電，**不能口服**。
+- **讓它們更強的**：吸入麻醉、aminoglycoside、鈣阻斷劑。**讓非去極化失效的**：neostigmine。
 **惡性高熱**：遺傳的 RYR1 突變，遇到 succinylcholine 或吸入麻醉，肌肉一直放鈣，體溫飆高。解藥 **dantrolene**，擋住 ryanodine 受體。
 **治肌肉僵硬**：
 | 藥 | 在哪作用 |
@@ -59,7 +81,7 @@ neostigmine 會讓**心跳更慢**，心搏過緩的人不能用。
 | diazepam | GABA-A |
 | **tizanidine** | **α₂ 致效**（不是拮抗） |
 | **dantrolene** | 肌肉裡的 **ryanodine 通道** |
-::q px-para-6,px-para-7
+::q px-para-6,px-para-7,px-f107-4,px-f107-7,px-f107-19,px-f107-22,px-f107-24,px-f107-26,px-f107-28,px-f107-29,px-f109-54
 ## 6. 國考還會問
 - **重症肌無力不適合 physostigmine**，因為它會進腦。
 - 臨床上選「一天一次、專挑 M₃」的膀胱藥：**darifenacin**。

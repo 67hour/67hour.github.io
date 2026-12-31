@@ -1060,7 +1060,7 @@ A 型肝炎|hepatitis A
 心肌炎|myocarditis
 動脈粥狀硬化|atherosclerosis
 心電圖|electrocardiogram
-氣管|trachea
+氣管|trachea|pharmacology=;pathology=
 支氣管|bronchus
 主支氣管|main bronchus
 細支氣管|bronchiole
