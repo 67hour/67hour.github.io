@@ -1,0 +1,420 @@
+# 課文裡點一下就看得到的中文名詞。格式：詞[,別的寫法][@只用在哪科或哪章]|英文|白話說明[|哪一章在教]。沒寫範圍就是大二下六科。每章只標第一次；教它的那章不標。跑 tools/learn.py 驚嘆號開頭的整個字跳過
+!生殖股神經,腸繫膜上靜脈,蛋白質,消化生理,海綿體神經,脊髓核,胸鎖乳突,橫切面積,上腸繫膜,下腸繫膜
+# ── 方位和身體的大格局
+中線|midline|把身體切成左右兩半的那條線。
+近端@musculoskeletal,neuroscience|proximal|靠近身體中心或起點的那一頭。手肘在手腕的近端。|intro-human/body-overview
+遠端@musculoskeletal,neuroscience|distal|離身體中心或起點比較遠的那一頭。|intro-human/body-overview
+橫切面|transverse plane|把身體切成上下兩段看到的面，像切香腸。|intro-human/body-overview
+冠狀面|coronal plane|把身體切成前後兩片的面。|intro-human/body-overview
+矢狀面|sagittal plane|把身體切成左右兩邊的面。|intro-human/body-overview
+縱膈|mediastinum|兩片肺中間的空間，心臟、大血管、氣管、食道都在這裡。|intro-human/body-overview
+腸繫膜|mesentery|把腸子吊在後腹壁上的一層膜，血管和神經從裡面走過去。|intro-human/body-overview
+腹膜後|retroperitoneal|在腹膜的後面，貼著後腹壁，例如腎臟。|intro-human/body-overview
+臟層|visceral layer|漿膜貼著器官的那一層。|intro-human/body-overview
+壁層|parietal layer|漿膜貼著體壁的那一層，由體神經管，痛起來位置很清楚。|intro-human/body-overview
+自主神經|autonomic nerve|不用你下命令就會管心跳、腸子、流汗的神經。|neuroscience/ans
+體神經|somatic nerve|管皮膚感覺和骨骼肌的神經，分得很細，位置說得清楚。
+轉移痛|referred pain|內臟在痛，大腦卻以為是皮膚某一塊在痛，因為兩邊走同一節脊髓。
+筋膜|fascia|包住肌肉、分開各層的結締組織膜，像保鮮膜。
+腱膜|aponeurosis|攤平成一片的肌腱。
+絞扼|strangulation|跑出去的腸子被卡住，血也斷了，會壞死，是急診。
+# ── 胚胎
+上胚層|epiblast|雙層胚盤靠背側的那層，三個胚層都從它來。|intro-human/week3-folding
+下胚層|hypoblast|雙層胚盤靠肚子的那層，之後被擠走。|intro-human/week3-folding
+原條|primitive streak|第三週在胚盤尾端出現的一條溝，細胞從這裡往下鑽。|intro-human/week3-folding
+脊索|notochord|胚胎正中央的一根細棒，放訊號指揮上面變神經、兩旁變骨頭。最後只剩椎間盤裡的髓核。|intro-human/week3-folding
+羊膜腔|amniotic cavity|裝羊水的空間，在胚盤的背側。|intro-human/gamete-week12
+卵黃囊|yolk sac|胚盤肚子側的小袋子，最早的血和生殖細胞從這裡來，之後大半被收進去變腸管。|intro-human/gamete-week12
+滋養層|trophoblast|胚胎最外圈的細胞，不變成寶寶，負責鑽進子宮、做胎盤。|intro-human/gamete-week12
+囊胚|blastocyst|受精後約第 5 天的胚胎，像一顆中間有水的球。|intro-human/gamete-week12
+黃體|corpus luteum|排卵後剩下的殼，會放黃體素，讓子宮內膜留住。|renal-endo-repro/female-repro
+尿囊|allantois|從後腸長出來的一根小管子，伸進臍帶。人的很小，臍帶的血管沿著它長。|intro-human/week3-folding
+泄殖腔|cloaca|胚胎的腸子和尿路還沒分開時，共用的那個出口。
+體節|somite|脊索兩旁一塊一塊的中胚層，像排好的磚，之後變成脊椎、肌肉和背部真皮。|intro-human/week3-folding
+軸旁中胚層|paraxial mesoderm|緊貼脊索兩旁的中胚層，會切成一塊一塊的體節。|intro-human/week3-folding
+側板中胚層|lateral plate mesoderm|最外側的中胚層，做四肢的骨頭、體壁和心臟。|intro-human/week3-folding
+臟壁層|splanchnic layer|側板裂開後貼著內胚層的那片，做腸子的平滑肌和心臟。|intro-human/week3-folding
+體壁層|somatic layer|側板裂開後貼著外胚層的那片，做四肢的骨頭和體壁。|intro-human/week3-folding
+神經外胚層|neuroectoderm|外胚層裡變成神經管的那部分。
+間葉組織,間質細胞@intro-human,musculoskeletal|mesenchyme|胚胎裡鬆鬆的、還沒決定要變什麼的細胞，可以變成骨頭、軟骨、肌肉、血管。
+頰咽膜|buccopharyngeal membrane|胚胎頭端外胚層直接貼內胚層的地方，破開就是嘴巴。|intro-human/week3-folding
+肢芽|limb bud|第四週從身體側面冒出來的小突起，之後長成手腳。|musculoskeletal/msk-embryo
+咽弓|pharyngeal arch|第四週脖子兩旁的一圈圈隆起，做出臉、下巴、喉嚨的骨頭和肌肉。|intro-human/pharyngeal-arch
+咽囊|pharyngeal pouch|咽弓之間往裡面凹的口袋，內胚層，做出中耳、胸腺、副甲狀腺。|intro-human/pharyngeal-arch
+頸竇@intro-human|cervical sinus|第 2 到 4 條咽溝被蓋住後形成的小空腔，正常會消失。和頸動脈竇（量血壓的地方）沒有關係。
+神經孔|neuropore|神經管還沒關起來時，頭尾兩端的開口。|intro-human/week3-folding
+視杯|optic cup|從腦長出來的杯子狀構造，之後變成視網膜。|neuroscience/eye
+耳窩|otic pit|頭側面凹下去的小坑，之後變成內耳。|neuroscience/ear
+細胞凋亡|apoptosis|細胞按計畫自己死掉，安安靜靜，不會發炎。
+髓核|nucleus pulposus|椎間盤中央軟軟的膠，是脊索留下來的。|musculoskeletal/axial
+表面張力素|surfactant|肺泡裡像肥皂的物質，讓肺泡不會塌掉。早產兒不夠。|cardiopulmonary/resp-physio
+第二型肺泡細胞|type II pneumocyte|肺泡裡圓圓的細胞，負責做表面張力素。|cardiopulmonary/resp-histo
+波耳效應|Bohr effect|血變酸，血紅素就比較肯放開氧；變鹼就抓得更緊。|cardiopulmonary/resp-physio
+畸胎瘤|teratoma|由能變成各種組織的細胞長成的腫瘤，裡面可能有頭髮、牙齒。
+無腦症|anencephaly|頭端的神經管沒關好，大腦和頭蓋骨長不出來。|intro-human/week3-folding
+脊柱裂|spina bifida|尾端的神經管或椎弓沒合好。|intro-human/week3-folding
+椎弓|vertebral arch|椎骨後面圍成一圈的部分，保護脊髓。|musculoskeletal/axial
+中軸骨|axial skeleton|身體中間那條：頭骨、脊椎、肋骨、胸骨。|musculoskeletal/bone-skull
+真皮|dermis|皮膚的第二層，在表皮下面，有血管、神經和很韌的纖維。|digestive/skin
+表皮|epidermis|皮膚最外面那層，沒有血管。|digestive/skin
+豎毛肌|arrector pili|拉著毛根的小平滑肌，一縮就起雞皮疙瘩。|digestive/skin
+# ── 神經的基本零件
+背根神經節|dorsal root ganglion|脊髓旁邊的小鼓包，裝著感覺神經元的細胞本體。|neuroscience/pns
+許旺細胞|Schwann cell|在周邊神經外面包髓鞘的細胞。|neuroscience/neuro-intro
+髓鞘|myelin sheath|包在軸突外面的油脂層，像電線的塑膠皮，讓電跑得快。|musculoskeletal/membrane
+軸突|axon|神經細胞伸出去的長電線，把訊號送到下一個細胞。
+交感神經節|sympathetic ganglion|交感神經換手的中繼站，一整排在脊椎兩旁。|neuroscience/ans
+中間神經元|interneuron|只在腦或脊髓裡面接線的神經元。
+運動神經元|motor neuron|從脊髓或腦幹出去、直接叫肌肉動的神經元。
+前枝|ventral ramus|脊神經出來後往前走的那一枝，管四肢和軀幹前面、側面。|neuroscience/pns
+後枝|dorsal ramus|脊神經出來後往後走的那一枝，管背部深層肌肉和背上的皮膚。|neuroscience/pns
+神經叢|plexus|好幾節脊神經混在一起再分出去的網子，例如臂神經叢。|neuroscience/pns
+馬尾|cauda equina|脊髓在 L1–L2 結束後，剩下一把往下走的神經根，像馬尾巴。|neuroscience/pns
+膈神經|phrenic nerve|來自 C3、C4、C5，往下走到橫膈，叫它收縮。|musculoskeletal/trunk
+喉返神經|recurrent laryngeal nerve|迷走神經的分枝，往下繞一圈再回頭到喉嚨，管聲帶。傷到會沙啞。|neuroscience/cn-9to12
+鼓索|chorda tympani|顏面神經的小分枝，穿過中耳，帶舌頭前 2/3 的味覺。|neuroscience/cn-578
+枕部體節|occipital somite|最靠頭的幾塊體節，舌頭的肌肉從這裡搬過來。
+皮節|dermatome|一條脊神經管的那一塊皮膚。|neuroscience/pns
+交互抑制|reciprocal inhibition|一條肌肉收縮時，脊髓自動叫反方向的那條放鬆。|neuroscience/motor
+# ── 頭頸的構造
+聽小骨|auditory ossicles|中耳裡三塊最小的骨頭：錘、砧、鐙，把鼓膜的震動傳進內耳。|neuroscience/ear
+錘骨|malleus|第一塊聽小骨，黏在鼓膜上。|neuroscience/ear
+砧骨|incus|中間那塊聽小骨。|neuroscience/ear
+鐙骨|stapes|最裡面的聽小骨，蓋在內耳的卵圓窗上，是全身最小的骨頭。|neuroscience/ear
+耳咽管|auditory (Eustachian) tube|從中耳通到鼻子後面的小管子，吞口水時打開，平衡壓力。|neuroscience/ear
+鼓膜|tympanic membrane|外耳道底的一片薄膜，聲音打到它會震動。|neuroscience/ear
+舌骨|hyoid bone|脖子前面一塊 U 形的骨頭，不和別的骨頭相接，只靠肌肉吊著。|musculoskeletal/bone-skull
+莖突|styloid process|骨頭上細細尖尖的突起。頭骨下面、橈骨和尺骨的手腕端都有。|musculoskeletal/bone-skull
+乳突@musculoskeletal,intro-human|mastoid process|耳朵後面摸得到的那塊骨頭。|musculoskeletal/bone-skull
+會厭|epiglottis|喉嚨口的一片軟骨蓋子，吞東西時蓋住氣管。|cardiopulmonary/resp-anat
+胸鎖乳突肌|sternocleidomastoid|轉頭時脖子側面浮出來的那條肌肉。|musculoskeletal/head-back
+環甲肌|cricothyroid|把聲帶拉緊、讓聲音變高的肌肉，由上喉神經管。|cardiopulmonary/resp-anat
+硬腦膜|dura mater|包住腦和脊髓最外面、最厚的一層膜。|neuroscience/neuro-intro
+蛛網膜|arachnoid mater|硬腦膜裡面那層薄膜，它底下的空間裝腦脊髓液。|neuroscience/neuro-intro
+硬膜竇|dural venous sinus|硬腦膜兩層中間的靜脈通道，腦的血從這裡流回去。
+導靜脈|emissary vein|穿過頭骨、連接頭皮和顱內靜脈的小血管，感染可能沿著它進去。
+大腦鐮|falx cerebri|兩邊大腦中間垂下來的一片硬腦膜。
+小腦鐮|falx cerebelli|兩邊小腦中間的一片硬腦膜。
+腦脊髓液|cerebrospinal fluid|泡著腦和脊髓的透明液體，像避震墊。|neuroscience/neuro-intro
+顱內壓|intracranial pressure|頭骨裡面的壓力。頭骨不會變大，裡面多了東西壓力就升高。
+腮腺管|parotid duct|把腮腺的口水送進嘴裡的管子。|digestive/gi-anat-1
+頸襻|ansa cervicalis|C1 到 C3 的神經繞成的一個圈，管舌骨下面的肌肉。|neuroscience/pns
+腱環@musculoskeletal|common tendinous ring|眼窩最裡面的一圈腱，四條直肌從這裡出發。|musculoskeletal/head-back
+囟門|fontanelle|嬰兒頭骨之間還沒長硬的軟軟空隙。|musculoskeletal/bone-skull
+# ── 骨頭、關節、肌肉
+關節囊|joint capsule|把關節整個包起來的袋子。|musculoskeletal/appendicular
+滑液膜|synovial membrane|關節囊裡面那層，做潤滑液。|musculoskeletal/appendicular
+半月板|meniscus|膝蓋裡兩片 C 形的軟墊，讓圓圓的股骨坐得穩。|musculoskeletal/appendicular
+髖臼|acetabulum|骨盆外側的深碗，裝股骨頭。|musculoskeletal/axial
+旋轉肌袖|rotator cuff|包住肩關節的四條短肌肉，把肱骨頭壓在淺淺的窩裡。|musculoskeletal/upper-limb
+支持帶|retinaculum|手腕、腳踝像手環的韌帶，把肌腱壓住，不會彈起來。|musculoskeletal/upper-limb
+解剖鼻煙壺,鼻煙壺|anatomical snuffbox|大拇指翹起來時，手腕側邊凹下去的小坑。底下就是舟狀骨。|musculoskeletal/upper-limb
+對掌|opposition|大拇指轉過來碰其他指尖的動作。
+蹠屈|plantarflexion|腳尖往下踩，像踮腳。
+背屈|dorsiflexion|腳尖往上翹。
+旋前|pronation|手心轉向下。
+旋後|supination|手心轉向上，像端碗湯。
+外展|abduction|往外張開，離開中線。|musculoskeletal/muscle-general
+內收|adduction|往內夾，靠近中線。|musculoskeletal/muscle-general
+內翻@musculoskeletal|inversion|腳底轉向內側。扭到腳多半是這個方向。
+外翻@musculoskeletal|eversion|腳底轉向外側。
+離心收縮|eccentric contraction|肌肉一邊用力、一邊被拉長，例如慢慢放下啞鈴。|musculoskeletal/muscle-general
+缺血性壞死,缺血壞死|avascular necrosis|血過不來，骨頭裡的細胞死掉。舟狀骨、股骨頭、距骨最容易。
+臂神經叢|brachial plexus|C5 到 T1 混成的神經網，管整隻手。|neuroscience/pns
+腹直肌鞘|rectus sheath|腹肌的腱膜包住腹直肌做成的套子。|musculoskeletal/trunk
+弓狀線@musculoskeletal/trunk|arcuate line|肚臍下方的一條分界，從這裡往下，腹直肌後面就沒有腱膜了。和骨盆上的弓狀線是不同的地方。
+鼠蹊韌帶|inguinal ligament|從骨盆前上角拉到恥骨的一條韌帶，肚子和大腿的分界。|musculoskeletal/trunk
+精索|spermatic cord|吊著睪丸的一束：輸精管、血管、神經。|renal-endo-repro/male-repro
+會陰|perineum|骨盆底下面、兩腿之間的菱形區域。|renal-endo-repro/male-repro
+陰部神經|pudendal nerve|S2 到 S4 來的，管會陰的感覺和憋尿、憋便的肌肉。|musculoskeletal/trunk
+垂足|foot drop|腳板抬不起來，走路腳尖拖地。|musculoskeletal/lower-limb
+垂腕|wrist drop|手腕抬不起來、往下垂，橈神經壞掉的樣子。|musculoskeletal/upper-limb
+皮神經|cutaneous nerve|只管皮膚感覺、不管肌肉的神經。
+腔室症候群|compartment syndrome|筋膜包得很緊，裡面腫起來把血管壓扁，肌肉會壞死。急診。|musculoskeletal/lower-limb
+# ── 細胞和組織
+基底膜|basement membrane|上皮下面薄薄的一層墊子，上皮踩在它上面。|intro-human/histo-general
+上皮|epithelium|蓋住表面或圍成管子的一層細胞，擠得很緊。|intro-human/histo-general
+結締組織|connective tissue|細胞少、中間充滿纖維和膠的組織，負責撐住和連接。|intro-human/histo-general
+纖維母細胞|fibroblast|做膠原和基質的細胞，傷口靠它補。|intro-human/histo-general
+中間絲|intermediate filament|細胞骨架裡最耐拉的那種，不會動。|intro-human/histo-general
+橋粒|desmosome|細胞和細胞之間的鉚釘。|intro-human/histo-general
+間隙連接|gap junction|細胞之間的小洞，離子和小分子直接通過，電可以傳過去。|intro-human/histo-general
+緊密連接|tight junction|細胞之間的封條，不讓東西從縫裡漏過去。|intro-human/histo-general
+平滑內質網|smooth ER|沒有核糖體的內質網，做脂質，也存鈣。|intro-human/histo-general
+粒線體|mitochondrion|細胞的發電廠，用氧做 ATP。
+角質@intro-human,digestive|keratin|一種很韌的蛋白，指甲、頭髮、皮膚最外層都是它。
+終池|terminal cisterna|肌漿網兩頭膨大的部分，鈣存在這裡。|musculoskeletal/muscle-histo
+骨小樑|trabecula|海綿骨裡一根一根的小骨架。|musculoskeletal/bone-histo
+骨元|osteon|緻密骨的單位，一圈一圈繞著中央血管。|musculoskeletal/bone-histo
+類骨質|osteoid|剛鋪好、還沒加鈣的骨頭。|musculoskeletal/bone-histo
+骨膜|periosteum|包在骨頭外面的膜，有血管和能變成造骨細胞的細胞。|musculoskeletal/bone-histo
+生長板|growth plate|小孩長骨兩端還是軟骨的那一片，骨頭靠它變長。|musculoskeletal/bone-histo
+軟骨膜|perichondrium|包在軟骨外面的膜，軟骨靠它一層層加厚。|musculoskeletal/bone-histo
+造骨細胞,成骨細胞|osteoblast|蓋骨頭的細胞。|musculoskeletal/bone-histo
+蝕骨細胞,破骨細胞|osteoclast|拆骨頭的大細胞，有很多核。|musculoskeletal/bone-histo
+衛星細胞@musculoskeletal|satellite cell|貼在肌肉纖維旁邊的備用細胞，受傷時出來補。|musculoskeletal/muscle-histo
+肌紅素|myoglobin|肌肉裡存氧的蛋白，紅肌很多，所以紅。
+肌漿網,肌質網|sarcoplasmic reticulum|肌肉細胞裡存鈣的袋子。放鈣就收縮，收鈣就放鬆。|musculoskeletal/muscle-physio
+肌梭|muscle spindle|藏在肌肉裡的長度計，肌肉被拉長就回報。|neuroscience/motor
+# ── 電和濃度
+去極化|depolarization|細胞裡面變得比較不負，離放電比較近。|musculoskeletal/membrane
+再極化|repolarization|放電之後，電位掉回原來的負值。|musculoskeletal/membrane
+過極化|hyperpolarization|細胞裡面變得更負，離放電更遠。|musculoskeletal/membrane
+靜止電位|resting potential|細胞休息時裡外的電壓差，裡面是負的。|musculoskeletal/membrane
+動作電位|action potential|電壓過了門檻，就整個放完的一次電脈衝。|musculoskeletal/membrane
+閾值|threshold|放電的門檻。沒到就不放，到了就全放。|musculoskeletal/membrane
+不反應期|refractory period|剛放完電、暫時叫不動的那段時間。|musculoskeletal/membrane
+平衡電位|equilibrium potential|某個離子不再往任何一邊跑時的電壓。|musculoskeletal/membrane
+次級主動運輸|secondary active transport|不直接用 ATP，借鈉往裡衝的力把別的東西一起帶過去。|musculoskeletal/membrane
+等滲|isotonic|和細胞一樣濃，細胞不會脹也不會縮。
+# ── 常見的病理字
+水腫|edema|水跑到細胞或血管外面積著，按下去會凹。|cardiopulmonary/cardiac-cycle
+缺血|ischemia|血送不夠，組織拿不到氧和養分。
+梗塞|infarction|血斷太久，那塊組織已經死掉。
+栓塞|embolism|東西（多半是血塊）從別處漂過來，卡住血管。
+血栓|thrombus|在血管裡面長出來的血塊。
+動脈瘤|aneurysm|血管壁變弱、像氣球鼓出來的地方，怕它破。
+休克|shock|血壓撐不住，全身器官都缺血。
+纖維化|fibrosis|正常組織被疤取代，變硬、不能工作。
+心衰竭,心臟衰竭|heart failure|心臟打出去的血不夠用，血也會塞在後面。
+狹窄@cardiopulmonary|stenosis|門或管子開不大，血擠不過去。|cardiopulmonary/cardiac-cycle
+逆流@cardiopulmonary|regurgitation|門關不緊，血倒流回去。|cardiopulmonary/cardiac-cycle
+# ── 心臟
+房室瓣|atrioventricular valve|心房和心室中間的門：左邊二尖瓣、右邊三尖瓣。|cardiopulmonary/heart-anat
+二尖瓣|mitral valve|左心房和左心室中間的門。|cardiopulmonary/heart-anat
+三尖瓣|tricuspid valve|右心房和右心室中間的門。|cardiopulmonary/heart-anat
+腱索|chordae tendineae|拉住瓣膜的細繩，像降落傘的線，門才不會翻過去。|cardiopulmonary/heart-anat
+乳頭肌|papillary muscle|心室裡凸出來的小肌肉，拉著腱索。|cardiopulmonary/heart-anat
+竇房結|SA node|右心房上面的節律點，平常心跳聽它的。|cardiopulmonary/cardiac-cycle
+房室結|AV node|正常時電從心房到心室的唯一關卡，在這裡停 0.1 秒。|cardiopulmonary/cardiac-cycle
+冠狀竇|coronary sinus|心臟背面的大靜脈，收心肌用過的血，倒回右心房。|cardiopulmonary/heart-anat
+心內膜墊|endocardial cushion|胚胎心臟正中間的一塊組織，負責把上下左右隔開。|cardiopulmonary/cv-embryo
+心搏量|stroke volume|心室跳一下打出去的血，約 70 mL。|cardiopulmonary/cardiac-cycle
+心輸出量|cardiac output|心臟一分鐘打出去的血，約 5 公升。|cardiopulmonary/cardiac-cycle
+等容收縮|isovolumetric contraction|門都關著，心室在用力但血還沒出去的那一小段。|cardiopulmonary/cardiac-cycle
+周邊阻力|peripheral resistance|全身小動脈一起擋血的力量。|cardiopulmonary/cardiac-cycle
+靜脈回流|venous return|從靜脈流回右心的血量。|cardiopulmonary/cardiac-cycle
+靜水壓|hydrostatic pressure|水自己往外推的壓力，像水管裡的水壓。|cardiopulmonary/cardiac-cycle
+膠體滲透壓|oncotic pressure|血裡的蛋白質把水往血管裡拉的力量。|cardiopulmonary/cardiac-cycle
+白蛋白|albumin|血裡最多的蛋白，肝臟做的，負責把水留在血管裡。
+壓力受器|baroreceptor|頸動脈和主動脈壁上的血壓計，血管被撐大就放電。|cardiopulmonary/cardiac-cycle
+頸動脈竇|carotid sinus|頸動脈分叉處膨大的地方，量血壓用的。|cardiopulmonary/cardiac-cycle
+頸動脈體|carotid body|頸動脈分叉旁的小球，量血裡的氧。|cardiopulmonary/resp-control
+孤束核|nucleus of the solitary tract|延腦裡收內臟消息的地方：血壓、血氧、味覺。|neuroscience/cn-9to12
+迷走神經|vagus nerve (CN X)|第 10 對腦神經，管喉嚨、心臟、大部分腸胃。|neuroscience/cn-9to12
+交感神經,交感|sympathetic nerve|應付緊急狀況的那一套：心跳快、血管縮、腸子停。|neuroscience/ans
+副交感神經,副交感|parasympathetic nerve|休息和消化的那一套：心跳慢、腸子動、流口水。|neuroscience/ans
+門靜脈|portal vein|收腸胃和脾臟的血，先送進肝臟的大靜脈。|cardiopulmonary/arteries
+肝硬化|cirrhosis|肝臟長滿疤，血過不去、工作也做不好。
+海綿竇|cavernous sinus|眼睛後方、垂體兩旁的靜脈空間，頸內動脈和好幾條眼睛的神經穿過去。|cardiopulmonary/arteries
+內皮|endothelium|血管最裡面那層扁扁的細胞，直接碰到血。|cardiopulmonary/cv-histo
+竇狀隙|sinusoid|縫很大的微血管，血球和大蛋白都過得去，在肝、脾、骨髓。|cardiopulmonary/cv-histo
+血腦障壁|blood–brain barrier|腦的微血管封得特別緊，大部分東西進不去。|cardiopulmonary/cv-histo
+# ── 血液和淋巴
+血比容|hematocrit|血裡紅血球占的體積比例，男生約 40–50%。|cardiopulmonary/blood
+網狀紅血球|reticulocyte|剛離開骨髓的年輕紅血球。變多代表骨髓正在趕工。|cardiopulmonary/blood
+溶血|hemolysis|紅血球提早破掉。
+巨核細胞|megakaryocyte|骨髓裡的超大細胞，掉下來的碎片就是血小板。|cardiopulmonary/blood
+顆粒球|granulocyte|細胞質裡有顆粒的白血球：嗜中性、嗜酸性、嗜鹼性。|cardiopulmonary/blood
+漿細胞|plasma cell|B 細胞變成的抗體工廠。|cardiopulmonary/blood
+巨噬細胞|macrophage|大胃王，吃細菌、死細胞和碎片。從血裡的單核球來。|cardiopulmonary/blood
+補體|complement|血裡一組蛋白，幫忙貼標籤、叫人來、在細菌上打洞。
+抗原|antigen|免疫細胞認得出來的那個東西，例如細菌表面的一小塊。
+濾泡@cardiopulmonary|lymphoid follicle|B 細胞聚成的圓球。|cardiopulmonary/lymphatic
+生發中心|germinal center|濾泡中間比較淡的地方，B 細胞在裡面分裂、改良抗體。|cardiopulmonary/lymphatic
+左靜脈角|left venous angle|左內頸靜脈和左鎖骨下靜脈相接的地方，胸管的淋巴倒進這裡。|cardiopulmonary/lymphatic
+# ── 呼吸
+胸膜腔,肋膜腔|pleural cavity|包著肺的兩層膜中間的縫，平靜呼吸時裡面是負壓。|cardiopulmonary/resp-anat
+氣胸|pneumothorax|空氣跑進胸膜腔，負壓沒了，肺就縮起來。
+杓狀軟骨|arytenoid cartilage|喉嚨後面兩塊小軟骨，聲帶接在上面，它轉動聲帶就開或關。|cardiopulmonary/resp-anat
+聲門|glottis|兩片聲帶中間的縫。|cardiopulmonary/resp-anat
+杯狀細胞|goblet cell|分泌黏液的細胞，形狀像高腳杯。|cardiopulmonary/resp-histo
+順應性|compliance|花一點壓力能撐大多少。愈軟順應性愈高。|cardiopulmonary/resp-physio
+死腔|dead space|有空氣但換不到氣的地方，例如氣管。|cardiopulmonary/resp-physio
+分壓|partial pressure|混合氣體裡，單一種氣體自己的壓力。氣體從分壓高的跑到低的。|cardiopulmonary/resp-physio
+肺塌陷|atelectasis|肺泡縮起來沒有空氣。
+肺水腫|pulmonary edema|水漏進肺泡，換不到氣，很喘。
+肺栓塞|pulmonary embolism|血塊卡在肺動脈，有氣沒血。|cardiopulmonary/resp-physio
+過度換氣|hyperventilation|喘得比需要的多，把 CO₂ 吐太多。|cardiopulmonary/resp-physio
+代謝性酸中毒|metabolic acidosis|血裡的酸變多，或 HCO₃⁻ 變少，不是呼吸造成的。|renal-endo-repro/renal-physio
+中樞受器|central chemoreceptor|延腦旁邊量 CO₂（其實是量 H⁺）的地方。|cardiopulmonary/resp-control
+周邊受器|peripheral chemoreceptor|頸動脈體和主動脈體，量血裡的氧。|cardiopulmonary/resp-control
+肺餘容積|residual volume|用力吐到底，肺裡還是剩下的那些氣，約 1.2 公升。|cardiopulmonary/resp-control
+# ── 腦和脊髓的地圖
+端腦|telencephalon|胚胎腦最前面的一段，變成大腦半球。|neuroscience/neuro-intro
+間腦|diencephalon|大腦和中腦中間那段，變成視丘和下視丘，視網膜也從這裡長出去。|neuroscience/neuro-intro
+視丘|thalamus|腦中央的轉接站，除了嗅覺，感覺都要在這裡換一次手才到皮質。|neuroscience/sensory
+下視丘|hypothalamus|視丘下面一小塊，管體溫、餓、渴、時鐘和激素。|neuroscience/limbic
+基底核|basal ganglia|大腦深處的幾團灰質，決定動作要不要放行。|neuroscience/motor
+內囊|internal capsule|大腦深處的窄通道，上下的神經線都擠在這裡，中風壞一點就半身無力。|neuroscience/neuro-intro
+胼胝體|corpus callosum|連接左右大腦的粗線束。|neuroscience/neuro-intro
+橋腦|pons|腦幹中段，在中腦和延腦中間。|neuroscience/neuro-intro
+延腦|medulla oblongata|腦幹最下段，管呼吸、心跳、吞嚥，接著就是脊髓。|neuroscience/neuro-intro
+中腦|midbrain|腦幹最上段，管眼睛的動作和瞳孔。|neuroscience/neuro-intro
+海馬|hippocampus|顳葉裡面的一塊，把新的事情存成長期記憶。|neuroscience/memory
+杏仁核|amygdala|顳葉裡的一小團，專門認「可怕」和記情緒。|neuroscience/limbic
+乳頭體|mammillary body|下視丘後面兩顆小圓球，在記憶的迴路上。|neuroscience/limbic
+中縫核|raphe nuclei|腦幹正中間的細胞，做 serotonin。|neuroscience/memory
+黑質|substantia nigra|中腦裡黑黑的一條，做 dopamine。壞掉是巴金森氏症。|neuroscience/motor
+紅核|red nucleus|中腦裡的一團，幫忙叫手彎起來。|neuroscience/motor
+上丘|superior colliculus|中腦背面上面兩個小丘，管轉頭轉眼去看。|neuroscience/neuro-intro
+下丘|inferior colliculus|中腦背面下面兩個小丘，聽覺路線的一站。|neuroscience/ear
+疑核|nucleus ambiguus|延腦裡管吞嚥和說話肌肉的核（IX、X）。|neuroscience/cn-9to12
+上矢狀竇|superior sagittal sinus|頭頂正中央的大靜脈通道，腦的血和腦脊髓液都倒進去。|neuroscience/neuro-intro
+蛛網膜顆粒|arachnoid granulation|腦脊髓液流回靜脈的小出口。|neuroscience/neuro-intro
+脈絡叢|choroid plexus|腦室裡做腦脊髓液的東西。|neuroscience/neuro-intro
+導水管|cerebral aqueduct|第三和第四腦室中間的細管子，最容易塞住。|neuroscience/neuro-intro
+小腦天幕|tentorium cerebelli|大腦和小腦中間那片硬腦膜。|neuroscience/neuro-intro
+灰質|gray matter|神經細胞本體聚在一起的地方。
+白質|white matter|包著髓鞘的軸突聚在一起，看起來白白的。
+後柱,後索|dorsal column|脊髓後面的白質，把精細觸覺、震動、位置覺往上送。|neuroscience/sensory
+前角@neuroscience|anterior horn|脊髓灰質的前面，運動神經元住這裡。
+後角,背角@neuroscience|posterior horn|脊髓灰質的後面，感覺從這裡進來。
+錐體徑,皮質脊髓徑|corticospinal tract|大腦直接叫手腳動的那條線，在延腦交叉到對側。|neuroscience/motor
+內側蹄系|medial lemniscus|精細觸覺和位置覺在腦幹裡走的線，已經換到對側。|neuroscience/sensory
+內側縱束|medial longitudinal fasciculus|腦幹裡讓兩隻眼睛一起轉的電話線。|neuroscience/cn-eye
+本體覺|proprioception|不用看就知道手腳在哪裡的感覺。|neuroscience/sensory
+上運動神經元|upper motor neuron|從大腦下到脊髓的那一棒。壞了會僵、反射變強。|neuroscience/motor
+下運動神經元|lower motor neuron|從脊髓到肌肉的那一棒。壞了會軟、萎縮。|neuroscience/motor
+寡突細胞|oligodendrocyte|在腦和脊髓裡做髓鞘的細胞。|neuroscience/neuro-intro
+星狀膠細胞|astrocyte|照顧神經元的膠細胞，幫忙做血腦障壁。|neuroscience/neuro-intro
+多發性硬化症|multiple sclerosis|免疫系統攻擊腦和脊髓的髓鞘，症狀一陣一陣、這裡那裡。|neuroscience/neuro-intro
+中風|stroke|腦的血管塞住或破掉，那一塊腦突然壞掉。
+腦疝|brain herniation|顱內壓太高，腦被擠過縫隙，壓到腦幹。
+癲癇|epilepsy|一群腦細胞不該同步時一起放電。|neuroscience/eeg
+複視|diplopia|看一個東西變成兩個，因為兩眼沒有對準同一點。
+眼震|nystagmus|眼睛自己慢慢飄開、再快快跳回來，一直重複。|neuroscience/ear
+偏盲|hemianopia|每隻眼睛都有半邊看不到。|neuroscience/cn-eye
+視交叉|optic chiasm|兩條視神經交會的地方，靠鼻側的線在這裡換邊。|neuroscience/cn-eye
+視徑|optic tract|視交叉之後的那段線，送往視丘。|neuroscience/cn-eye
+頸上神經節|superior cervical ganglion|脖子上最高的交感中繼站，管頭臉的交感。|neuroscience/ans
+膝狀神經節|geniculate ganglion|顏面神經在顳骨裡的感覺神經節，味覺細胞本體在這裡。|neuroscience/cn-578
+節前神經元|preganglionic neuron|自主神經的第一棒，從腦幹或脊髓出來，還沒換手。|neuroscience/ans
+節後神經元|postganglionic neuron|自主神經的第二棒，換手後直接到器官。|neuroscience/ans
+囊泡|vesicle|細胞裡裝東西的小泡泡，傳導物質就裝在裡面。|intro-human/synapse
+傳導物質|neurotransmitter|神經末梢放出來、告訴下一個細胞的化學物質。|intro-human/synapse
+牽張反射|stretch reflex|肌肉突然被拉長，就自動縮回去，例如敲膝蓋。|neuroscience/motor
+內淋巴|endolymph|內耳膜管子裡的液體，鉀特別多。|neuroscience/ear
+外淋巴|perilymph|內耳骨頭和膜中間的液體，鈉多。|neuroscience/ear
+半規管|semicircular canals|內耳三個圓圈管子，感覺頭在轉。|neuroscience/ear
+耳蝸|cochlea|內耳像蝸牛的部分，負責聽。|neuroscience/ear
+睫狀肌|ciliary muscle|眼睛裡圍著水晶體的一圈肌肉，縮起來就看近。|neuroscience/eye
+睫狀體|ciliary body|虹膜後面的一圈，做房水，也有睫狀肌。|neuroscience/eye
+虹膜|iris|眼睛有顏色的那一圈，控制瞳孔大小。|neuroscience/eye
+房水|aqueous humor|眼球前半部的水，一直做也一直排，排不掉眼壓就高。|neuroscience/eye
+中央小窩|fovea|視網膜看得最清楚的一點，只有錐細胞。|neuroscience/eye
+鬆弛素|relaxin|懷孕時讓骨盆韌帶和子宮頸變軟的激素。
+# ── 消化
+繫膜|mesentery|把器官吊在體壁上的雙層膜，血管神經從中間走。|digestive/gi-anat-1
+壁層腹膜|parietal peritoneum|貼在肚皮內側的那層腹膜，由體神經管，發炎時痛得很準。|digestive/gi-anat-1
+小網膜|lesser omentum|從胃小彎連到肝的一片膜。|digestive/gi-anat-1
+大網膜|greater omentum|從胃大彎垂下來蓋住腸子的一片油油的膜。|digestive/gi-anat-1
+前腸|foregut|胚胎腸管的前段，做出食道到十二指腸上半、肝、膽、胰。|digestive/gi-anat-2
+中腸|midgut|胚胎腸管的中段，做出十二指腸下半到橫結腸前 2/3。|digestive/gi-anat-2
+後腸|hindgut|胚胎腸管的後段，做出橫結腸後 1/3 到肛管上段。|digestive/gi-anat-2
+腹腔動脈幹,腹腔幹|celiac trunk|主動脈往前給前腸的那一條大血管。|cardiopulmonary/arteries
+上腸繫膜動脈|superior mesenteric artery (SMA)|主動脈往前給中腸的血管。|cardiopulmonary/arteries
+下腸繫膜動脈|inferior mesenteric artery (IMA)|主動脈往前給後腸的血管。|cardiopulmonary/arteries
+絨毛@digestive|villus|小腸內面一根一根的突起，增加吸收面積。|digestive/gi-histo
+微絨毛|microvillus|細胞頂端更小的突起，一整片看起來就是刷狀緣。|digestive/gi-histo
+刷狀緣|brush border|細胞頂端密密的微絨毛，看起來像刷子，用來吸收。|digestive/gi-histo
+固有層|lamina propria|上皮下面鬆鬆的結締組織，有血管和免疫細胞。|digestive/gi-histo
+黏膜下層|submucosa|黏膜和肌肉中間的結締組織層。|digestive/gi-histo
+壁細胞|parietal cell|胃裡做鹽酸和內在因子的細胞。|digestive/gi-histo
+主細胞@digestive|chief cell|胃裡做胃蛋白酶原的細胞。|digestive/gi-histo
+內在因子|intrinsic factor|胃做的蛋白，要抓著它，B₁₂ 才吸收得到。|digestive/gi-physio
+腺泡@digestive|acinus|一小團分泌細胞圍成的圓球，像葡萄。|digestive/gi-histo
+乳糜管|lacteal|絨毛中間的淋巴管，專門收脂肪。|cardiopulmonary/lymphatic
+乳糜微粒|chylomicron|腸細胞把脂肪包成的小球，走淋巴送出去。|digestive/gi-physio
+蠕動|peristalsis|後面縮、前面鬆，把食物往前推。|digestive/gi-physio
+糖質新生|gluconeogenesis|肝用乳酸、胺基酸、甘油重新做出葡萄糖。
+肝醣|glycogen|身體存起來的葡萄糖串，在肝和肌肉。
+酮體|ketone bodies|沒糖可用時，肝把脂肪做成的替代燃料，太多會讓血變酸。
+化生|metaplasia|一種成熟的上皮，因為長期受刺激，換成另一種。|digestive/gi-histo
+腹水|ascites|肚子裡積的水，多半是肝硬化。
+黃疸|jaundice|膽紅素太多，皮膚和眼白變黃。
+腹膜炎|peritonitis|腹膜發炎，肚子硬、一碰就痛，病人不敢動。
+# ── 腎臟
+腎絲球|glomerulus|一團微血管，血從這裡被過濾。|renal-endo-repro/renal-histo
+鮑氏囊|Bowman's capsule|包住腎絲球的杯子，接住濾出來的水。|renal-endo-repro/renal-histo
+足細胞|podocyte|包在腎絲球外面、像章魚腳的細胞，最後一道濾網。|renal-endo-repro/renal-histo
+近曲小管,近端小管|proximal tubule|濾液第一站，收回三分之二。|renal-endo-repro/renal-physio
+遠曲小管|distal convoluted tubule|亨利氏環之後的一段，再收一點鹽。|renal-endo-repro/renal-physio
+粗上升支|thick ascending limb|亨利氏環往上走的粗段，只收鹽、不讓水過。|renal-endo-repro/renal-physio
+集尿管|collecting duct|尿的最後一站，水和鈉最後在這裡決定收多少。|renal-endo-repro/renal-physio
+入球小動脈,入球|afferent arteriole|把血送進腎絲球的小動脈。|renal-endo-repro/renal-physio
+出球小動脈,出球|efferent arteriole|把血帶離腎絲球的小動脈。|renal-endo-repro/renal-physio
+緻密斑|macula densa|腎小管上嘗鹽的細胞，貼著入球小動脈。|renal-endo-repro/renal-histo
+清除率|clearance|腎臟每分鐘把多少毫升的血漿洗乾淨。|renal-endo-repro/renal-physio
+滲透壓|osmolarity|水裡溶了多少顆粒。水往濃的那邊跑。|musculoskeletal/membrane
+腎素|renin|腎臟在血壓低時放的酵素，啟動 RAAS。|renal-endo-repro/renal-physio
+醛固酮|aldosterone|腎上腺皮質做的激素，叫腎臟留鈉、丟鉀。|renal-endo-repro/renal-physio
+碳酸酐酶|carbonic anhydrase|讓 CO₂ 和水很快變成 H⁺ 和 HCO₃⁻ 的酵素，反過來也行。|renal-endo-repro/renal-physio
+代償@renal-endo-repro,cardiopulmonary|compensation|身體用另一個方法把偏掉的數字拉回來一點。|renal-endo-repro/renal-physio
+利尿劑|diuretic|讓腎臟多排鹽和水的藥。|renal-endo-repro/renal-physio
+尿崩症|diabetes insipidus|沒有 ADH 或腎臟不聽它，一直排很淡的尿。|renal-endo-repro/renal-physio
+輸尿管芽|ureteric bud|從中腎管長出來的小芽，變成輸尿管到集尿管。|renal-endo-repro/renal-histo
+中腎管|mesonephric (Wolffian) duct|胚胎的管子，男生變成副睪、輸精管、儲精囊；女生退化。|renal-endo-repro/male-repro
+副中腎管|paramesonephric (Müllerian) duct|胚胎的管子，女生變成輸卵管、子宮；男生退化。|renal-endo-repro/female-repro
+# ── 生殖和內分泌
+細精管|seminiferous tubule|睪丸裡做精子的小管。|renal-endo-repro/male-repro
+副睪|epididymis|貼在睪丸後面的捲管子，精子在這裡成熟、儲存。|renal-endo-repro/male-repro
+蔓狀靜脈叢|pampiniform plexus|包住睪丸動脈的一團靜脈，幫睪丸降溫。|renal-endo-repro/male-repro
+逼尿肌|detrusor muscle|膀胱壁的平滑肌，一縮就排尿。|renal-endo-repro/renal-anat
+濾泡@renal-endo-repro/female-repro,intro-human|ovarian follicle|卵和外面照顧它的細胞圍成的球。|renal-endo-repro/female-repro
+顆粒細胞@renal-endo-repro,intro-human|granulosa cell|圍著卵的細胞，聽 FSH，把雄性素變成雌激素。|renal-endo-repro/female-repro
+鞘細胞|theca cell|濾泡外層的細胞，聽 LH，做雄性素。|renal-endo-repro/female-repro
+透明帶|zona pellucida|包在卵外面的一層醣蛋白殼。|renal-endo-repro/female-repro
+黃體素|progesterone|黃體和胎盤做的激素，讓子宮內膜和子宮保持安定。|renal-endo-repro/female-repro
+雌激素|estrogen|卵巢的主要激素，讓內膜長厚、保護骨頭。|renal-endo-repro/female-repro
+睪固酮|testosterone|睪丸的主要激素，做精子、長肌肉。|renal-endo-repro/male-repro
+內膜@renal-endo-repro/female-repro,intro-human|endometrium|子宮最裡面那層，每個月長厚再剝落。|renal-endo-repro/female-repro
+皮質醇|cortisol|腎上腺皮質做的壓力激素：升血糖、壓發炎。|renal-endo-repro/endo-physio
+泌乳素|prolactin|垂體前葉做的激素，叫乳房做奶。|renal-endo-repro/endo-physio
+降鈣素|calcitonin|甲狀腺旁邊的 C 細胞做的激素，讓血鈣降一點。|renal-endo-repro/endo-physio
+糖皮質素|glucocorticoid|皮質醇這一類：管糖、壓發炎。
+類固醇|steroid|由膽固醇做成的激素。平常說「打類固醇」多半指壓發炎的皮質醇類藥。
+兒茶酚胺|catecholamine|dopamine、norepinephrine、epinephrine 三兄弟。|neuroscience/ans
+垂體前葉|anterior pituitary|自己會做激素的那半邊，聽下視丘從血裡送來的命令。|renal-endo-repro/endo-anat
+垂體後葉|posterior pituitary|只存放下視丘做好的 ADH 和 oxytocin。|renal-endo-repro/endo-anat
+負回饋|negative feedback|做夠了，產品回頭叫上面停。|renal-endo-repro/endo-physio
+正回饋|positive feedback|愈做愈多，直到事情完成，例如生產、排卵。|renal-endo-repro/endo-physio
+第二訊號,第二信使|second messenger|受體在門口收到激素後，在細胞裡傳話的小分子，例如 cAMP、Ca²⁺。|renal-endo-repro/endo-physio
+神經嵴,神經脊|neural crest|神經管關起來時從旁邊跑出去的細胞，做出黑色素細胞、周邊神經、腎上腺髓質和臉的骨頭。|intro-human/week3-folding
+減數分裂|meiosis|做精子、卵子的分裂：分兩次，染色體變一半。|intro-human/gamete-week12
+有絲分裂|mitosis|一般的分裂：一變二，染色體數不變。
+桑葚胚|morula|受精後約第 4 天的實心細胞團，像桑葚。|intro-human/gamete-week12
+中腦膜動脈|middle meningeal artery|走在頭骨和硬腦膜中間的動脈，太陽穴骨折時會破，造成硬膜外出血。|cardiopulmonary/arteries
+肌皮神經|musculocutaneous nerve|管彎手肘的肌肉，末端管前臂外側的皮膚。|neuroscience/pns
+正中神經|median nerve|管前臂多數彎手指的肌肉和大拇指根部，穿過腕隧道。|neuroscience/pns
+尺神經|ulnar nerve|管手掌多數小肌肉和小指的感覺，走在手肘內側後面。|neuroscience/pns
+橈神經|radial nerve|管把手肘、手腕、手指伸直的肌肉。|neuroscience/pns
+腋神經|axillary nerve|管三角肌和肩膀外側的皮膚。|neuroscience/pns
+股神經|femoral nerve|管伸直膝蓋的股四頭肌和大腿前面的皮膚。|neuroscience/pns
+閉孔神經|obturator nerve|管大腿往內夾的肌肉。|neuroscience/pns
+坐骨神經|sciatic nerve|全身最粗的神經，走大腿後面，到膝蓋上方分成兩條。|neuroscience/pns
+腓總神經,總腓神經|common fibular nerve|繞過膝蓋外側的骨頭，管腳板往上翹和外翻。|neuroscience/pns
+脛神經|tibial nerve|管小腿後面和腳底，踮腳靠它。|neuroscience/pns
+三叉神經|trigeminal nerve (CN V)|第 5 對腦神經，管臉的感覺和咀嚼。|neuroscience/cn-578
+顏面神經|facial nerve (CN VII)|第 7 對腦神經，管臉部表情。|neuroscience/cn-578
+舌咽神經|glossopharyngeal nerve (CN IX)|第 9 對腦神經，管喉嚨和舌頭後面的感覺。|neuroscience/cn-9to12
+動眼神經|oculomotor nerve (CN III)|第 3 對腦神經，管大部分眼睛的動作、抬眼皮、縮瞳孔。|neuroscience/cn-eye
+副神經|accessory nerve (CN XI)|第 11 對腦神經，管轉頭和聳肩。|neuroscience/cn-9to12
+舌下神經|hypoglossal nerve (CN XII)|第 12 對腦神經，管舌頭的動作。|neuroscience/cn-9to12
+肋間神經|intercostal nerve|走在肋骨下緣的神經，一節一條，管胸壁和腹壁。|neuroscience/pns
+奇靜脈|azygos vein|脊椎右邊的一條靜脈，收胸壁的血，倒進上腔靜脈。|cardiopulmonary/arteries
+胸管|thoracic duct|全身最大的淋巴管，收四分之三身體的淋巴，倒進左邊的靜脈。|cardiopulmonary/lymphatic
+頸靜脈孔|jugular foramen|頭骨底的洞，IX、X、XI 和頸內靜脈從這裡出去。|musculoskeletal/bone-skull
+副鼻竇,鼻竇|paranasal sinus|臉骨裡空空的房間，通到鼻子。|cardiopulmonary/resp-anat
+蝶鞍|sella turcica|頭骨底像馬鞍的凹洞，腦下垂體坐在裡面。|musculoskeletal/bone-skull
+腦下垂體,腦垂腺,垂體@intro-human,musculoskeletal,cardiopulmonary,neuroscience,digestive,renal-endo-repro/renal-anat,renal-endo-repro/renal-histo,renal-endo-repro/renal-physio,renal-endo-repro/male-repro,renal-endo-repro/female-repro|pituitary gland|腦底下豌豆大的腺體，指揮甲狀腺、腎上腺、卵巢和睪丸。|renal-endo-repro/endo-anat
+肌節@musculoskeletal/muscle-general,musculoskeletal/muscle-physio,musculoskeletal/membrane,cardiopulmonary|sarcomere|肌肉收縮的最小單位，兩條 Z 線中間那一段。|musculoskeletal/muscle-histo
+運動終板|motor end plate|肌肉上接神經的那一小塊膜，滿滿都是 ACh 的受體。|musculoskeletal/muscle-physio
+橫橋|cross-bridge|肌球蛋白的頭抓住肌動蛋白的那個連結，一抓一拉就縮短。|musculoskeletal/muscle-physio
+終絲|filum terminale|脊髓尾端延伸下去、把脊髓拴在尾骨的細線，是膜不是神經。|neuroscience/neuro-intro
+T 小管|T tubule|肌肉細胞膜往裡凹的小管，把電帶到深處。|musculoskeletal/muscle-histo
+骨痂|callus|骨折處先長出來的軟骨和新骨，把斷端黏住。|musculoskeletal/bone-histo
+蛻膜|decidua|懷孕後變胖、準備接住胎盤的子宮內膜。|intro-human/gamete-week12
+融合滋養層|syncytiotrophoblast|胎盤最外面、細胞界線融掉的一大片，直接泡在媽媽的血裡，也做 hCG。|intro-human/gamete-week12
+連接柄|connecting stalk|把胚胎吊在胎盤那側的一條，之後變成臍帶。|intro-human/gamete-week12
+次級顎|secondary palate|把鼻子和嘴巴隔開的硬顎後面大半，沒合起來就是顎裂。|intro-human/pharyngeal-arch

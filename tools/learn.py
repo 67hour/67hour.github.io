@@ -1,4 +1,4 @@
-"""把 zero.txt（從零開始）、gloss.txt（名詞解釋）、open.txt（開放教材）合成 data/learn.json：python3 tools/learn.py"""
+"""把 zero.txt（從零開始）、gloss.txt（英文名詞）、gloss-zh.txt（中文名詞）、open.txt（開放教材）合成 data/learn.json：python3 tools/learn.py"""
 import json, pathlib, re, sys
 T = pathlib.Path(__file__).resolve().parent; R = T.parent
 IX = json.loads((R/"data/index.json").read_text(encoding="utf-8"))
@@ -47,6 +47,21 @@ def gloss(z):
             for old in out.get(a, []):
                 if set(old[0]) & set(sc) or not sc and not old[0]: bad.append(f"gloss.txt {i}：重複 {a}")
             out.setdefault(a, []).append([sc, p[1], p[2]])
+    # 中文名詞：詞[,別的寫法][@範圍]|英文|說明[|教它的章]。沒寫範圍就是大二下六科
+    blk = [s["id"] for s in IX["subjects"] if s.get("term") == "2-2" and s["id"] != "nat-1"]
+    for i, l in rows("gloss-zh.txt"):
+        if l[0] == "#": continue
+        if l[0] == "!":  # 整個字跳過，免得切到中間（蛋白質裡的白質）
+            for a in l[1:].split(","): out.setdefault(a, [])
+            continue
+        p = l.split("|")
+        if len(p) not in (3, 4) or not all(p[:3]): bad.append(f"gloss-zh.txt {i}：要三或四欄"); continue
+        k, _, sc = p[0].partition("@"); sc = sc.split(",") if sc else blk
+        for x in sc + p[3:]:
+            if x not in SUB and x not in CH: bad.append(f"gloss-zh.txt {i}：範圍不對 {x}")
+        for a in k.split(","):
+            if any(set(old[0]) & set(sc) for old in out.get(a, [])): bad.append(f"gloss-zh.txt {i}：重複 {a}")
+            out.setdefault(a, []).append([sc, p[1], p[2], *p[3:]])
     for c, v in z.items():
         s = c.split("/")[0]
         for a, b in v["t"]:

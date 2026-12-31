@@ -62,6 +62,10 @@ B₁₂ 和葉酸都會大球，但只有缺 **B₁₂** 會傷神經（手腳�
 **血塊怎麼溶掉？** 內皮放出 **tPA**，它要貼在 **fibrin** 上才有力氣，把 plasminogen 切成 **plasmin**，plasmin 再把 fibrin 切成可溶的小片。貼著才有力，是為了只溶血塊、不溶全身。「可溶性片段聚成 fibrin」是**凝血**的步驟，方向相反。
 抗凝血的時候，**aspirin、heparin、prostacyclin** 都能用不同方法擋，**維生素 K 反而幫忙凝血**，所以最不該給。
 ::q cp-8-21,cp-19-16
+**凝血因子怎麼接力？** 有兩個入口，走到第 X 因子會合：
+::vs 外在路徑（血管外的東西來點火）|組織受傷，露出 **tissue factor**;抓住第 **VII** 因子;再叫醒 X;身體裡多半從這裡開始 || 內在路徑（血裡自己接力）|**XII → XI → IX**，第 VIII 因子幫忙;再叫醒 X;負責把火燒大
+::draw clot|兩個入口，一條出口|先看 PT、aPTT 哪個變長，就知道是左邊、右邊，還是下面壞了。
+會合以後叫共同路徑：X（第 V 因子幫忙）→ **thrombin（II）** → fibrinogen 變成 fibrin。所以共同路徑的因子不夠，PT 和 aPTT **都會**變長。
 **維生素 K 做的是 II、VII、IX、X**，warfarin 擋它。PT 看外在（VII），aPTT 看內在（VIII、IX、XI、XII）。
 正常內皮放 **NO、prostacyclin**，叫血小板不要黏。
 ::q cp-19-23

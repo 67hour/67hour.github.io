@@ -145,9 +145,12 @@ const html=(h,svg)=>svg?DOMPurify.sanitize(h,{USE_PROFILES:{svg:true}}):sup(DOMP
 function md(t){
   const d=el("div",{class:"md"});
   d.innerHTML=html(marked.parse(t.replace(/==(.+?)==/g,"<mark>$1</mark>")).replace(/【([^】\n]{2,6})】/g,(m,w)=>`<span class="k ${/必背|高頻/.test(w)?"r":/必懂|臨床/.test(w)?"b":""}">${w}</span>`));
-  d.querySelectorAll("table").forEach(t=>{const w=el("div",{class:"tw",tabindex:"0",role:"region","aria-label":"表格，可左右捲動"});t.replaceWith(w);w.append(t)});
+  d.querySelectorAll("table").forEach(t=>{const w=el("div",{class:"tw",tabindex:"0",role:"region","aria-label":"表格，可左右捲動"});t.replaceWith(w);w.append(t);rows(t,w)});
   return d;
 }
+/* 手機上如果英文字會從中間斷開，表格改成一列一塊（欄名寫在前面） */
+const RO=window.ResizeObserver&&new ResizeObserver(L=>L.forEach(({target:w})=>{const t=w.firstElementChild;if(!w.clientWidth||!t)return;t.classList.remove("rowt","probe");if(innerWidth>760)return;t.classList.add("probe");const o=t.offsetWidth>w.clientWidth+1;if(o){t.classList.remove("probe");t.classList.add("rowt")}}));
+function rows(t,w){const h=[...t.querySelectorAll("thead th")].map(x=>x.textContent.trim());if(!RO||h.length<2)return;t.querySelectorAll("tbody tr").forEach(r=>[...r.cells].forEach((c,i)=>{if(i&&h[i])c.dataset.l=h[i]}));RO.observe(w)}
 
 /* 記憶卡：重點裡標了【】又有 ==遮住的字== 的那一行，自動變成一張卡 */
 const hash=t=>{let h=5381;for(const c of t)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};

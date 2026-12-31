@@ -559,7 +559,7 @@ html[data-mode][data-theme]{
   & .zero>summary b{font:var(--w-head) 20px/1.4 var(--f-head)}& .zero>summary span{color:var(--mut);font-size:15px}& .zero>summary::after{content:"＋";margin-left:auto;color:var(--mut)}& .zero[open]>summary::after{content:"－"}
   & .zero dl{margin:4px 0 8px;display:grid;gap:12px}& .zero dl>div{display:grid;grid-template-columns:minmax(8em,11em) minmax(0,1fr);gap:4px 18px}
   & .zero dt{color:var(--ink);font-weight:700;font-size:16.5px;line-height:1.7}& .zero dd{margin:0;color:var(--ink);font-size:16.5px;line-height:1.75}& .zero>p{margin:10px 0 4px;font-size:15px}
-  & main button.gl{all:unset;cursor:pointer;display:inline;padding:.55em .12em;margin-inline:-.12em;text-decoration:underline dotted color-mix(in srgb,var(--mut) 75%,transparent) 1.5px;text-underline-offset:.24em;-webkit-tap-highlight-color:transparent}
+  & main button.gl{all:unset;cursor:pointer;display:inline;padding:.55em .12em;margin:-.55em -.12em;text-decoration:underline dotted color-mix(in srgb,var(--mut) 75%,transparent) 1.5px;text-underline-offset:.24em;-webkit-tap-highlight-color:transparent}
   & main button.gl:hover,& main button.gl[aria-expanded=true]{color:var(--subc);text-decoration-color:currentColor}& main button.gl:focus-visible{outline:2px solid var(--subc);outline-offset:2px;border-radius:3px}
   & .glcard{position:absolute;z-index:60;box-sizing:border-box;width:max-content;max-width:min(340px,calc(100vw - 24px));padding:12px 16px 13px;border-radius:12px;background:var(--card);color:var(--ink);box-shadow:var(--sh2);font-size:15.5px;line-height:1.7}
   & .glcard>b{font-size:16.5px;margin-right:10px}& .glcard p{margin:4px 0 0}
@@ -568,3 +568,11 @@ html[data-mode][data-theme]{
 @media(max-width:760px){html[data-mode][data-theme]{& .zero{padding-left:14px}& .zero dl>div{grid-template-columns:1fr;gap:0}& .zero dl{gap:14px}& .zero>summary::after{margin-left:0}& .zero>summary span{flex:1}}}
 @media print{html .glcard{display:none}}
 @media(max-width:760px){html[data-mode][data-theme]{& .teach .md :is(th,td):first-child{min-width:3.1em}}}
+/* v71：表格裡的英文字不從中間斷開；手機放不下就一列一塊 */
+@media(min-width:761px){html[data-mode][data-theme]{& .md :is(th,td){overflow-wrap:break-word;word-break:normal}}}
+@media(max-width:760px){html[data-mode][data-theme]{
+  & .md table.probe :is(th,td){overflow-wrap:normal;word-break:normal}
+  & .md table.rowt{display:block;& thead{display:none}& tbody{display:block}& tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}& tr:last-child{border-bottom:0}
+    & td{display:block;position:relative;border:0;padding:3px 2px 3px 6.1em;min-height:1.9em;white-space:normal}& td::before{content:attr(data-l);position:absolute;left:2px;top:3px;width:6em;color:var(--mut);font-size:14px}
+    & td:not([data-l]){font-weight:700;font-size:16.5px;padding:0 2px 4px;min-height:0}& td:not([data-l])::before{content:none}}
+}}
