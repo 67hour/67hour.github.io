@@ -439,7 +439,7 @@
    "灌洗液流出液之紅血球≥100,000/mm3 為陽性反應",
    "流出液之白血球≥1000/mm3 為陽性反應",
    "流出液之格蘭氏染色若發現細菌存在則需要手術",
-   "流出液內發現腸道内容物或膽汁則需要手術 Organ"
+   "流出液內發現腸道内容物或膽汁則需要手術"
   ],
   "answer": 2,
   "explain": "DPL 陽性：**紅血球 ≥100,000、白血球 ≥500**、有膽汁、食物、細菌。",
@@ -845,5 +845,36 @@
    "無痛黃疸",
    "Charcot 三徵"
   ]
+ },
+ {
+  "id": "si-trau-p1",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "一位車禍病患在急診拍的胸部 X 光，左邊的橫膈膜位置看起來很高、邊緣不清楚（X 到箭頭那一段）。關於橫膈膜破裂，下列何者為非？",
+  "options": [
+   "若是穿刺傷，傷口位置多數在乳頭以下",
+   "若是鈍挫傷造成，須注意腹腔內的傷害",
+   "鈍挫傷常會導致右側橫膈膜破裂",
+   "有一部分病人一開始可能沒有明顯症狀",
+   "常常要手術才能確認診斷並治療"
+  ],
+  "answer": 2,
+  "explain": "鈍傷破的**多半是左邊（約 3/4）**，因為**右邊有肝臟擋著**。胃和腸子被負壓吸進胸腔，X 光看到**左下肺有氣泡、鼻胃管跑到胸腔裡**就是它。",
+  "tags": [
+   "外傷：先救命，再找傷"
+  ],
+  "why": [
+   "對：吐氣時橫膈膜可以高到第四肋間",
+   "對：力道大到橫膈膜破，肝脾常一起傷",
+   "",
+   "對：常常被漏掉，幾個月後才因腸子卡住被發現",
+   "對：CT 也可能看不到"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Diaphragmatic_rupture_spleen_herniation.jpg/960px-Diaphragmatic_rupture_spleen_herniation.jpg",
+  "by": "Hariharan D, et al.",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Diaphragmatic_rupture_spleen_herniation.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原圖沒有留下，這張是另一位左側橫膈膜破裂、脾臟跑進胸腔的病人。"
  }
 ]

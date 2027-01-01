@@ -280,5 +280,98 @@
    "強心、擴血管",
    "強心"
   ]
+ },
+ {
+  "id": "cd-fail-p1",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "39 歲男性，兩週前開始咳嗽、畏寒、輕度呼吸困難，現在端坐呼吸、體重增加。頸靜脈怒張，聽到 S3 gallop，雙腳浮腫。心臟超音波如圖：LA 50 mm、LVIDd 72 mm（35～53）、LVEF 16.9%。關於此疾病的描述，下列何者最不合理？",
+  "options": [
+   "可能與遺傳基因有關",
+   "特徵為左心室或雙心室擴大、收縮功能減退、房室瓣逆流，可能出現充血性心衰竭",
+   "做冠狀動脈攝影時，常見廣泛性的血管狹窄病變",
+   "可能是多種因素長期作用的結果，包括心肌炎、酒精、代謝異常",
+   "病理可見心腔擴大、常有附壁血栓、心肌細胞肥大和纖維化"
+  ],
+  "answer": 2,
+  "explain": "左心室**又大又沒力**（LVIDd 72 mm、EF 17%），是**擴張型心肌病（DCM）**。它的**冠狀動脈通常是好的**；如果血管廣泛狹窄，那叫缺血性心肌病。",
+  "tags": [
+   "心衰竭、心肌病和心包膜"
+  ],
+  "why": [
+   "對：約兩到三成有家族史",
+   "對：這就是擴張型心肌病",
+   "",
+   "對：很多原因最後都長這樣",
+   "對：血流慢，容易長血栓"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Dilated_cardiomyopathy_B-Mode.jpg",
+  "by": "Kalumet",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dilated_cardiomyopathy_B-Mode.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-fail-p2",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "20 歲男同學在籃球校隊訓練中頭暈後昏倒，失去意識約 1 分鐘，沒有抽搐。左胸骨緣到心尖有收縮期雜音。他的心臟如示意圖：心室中膈特別厚。關於此疾病，下列何者為非？",
+  "options": [
+   "可能與基因突變有關",
+   "常見不對稱性的心肌肥厚，中膈厚度大於左心室後壁的 1.3 倍",
+   "左心室收縮功能多為正常，但舒張功能異常",
+   "雜音蹲下或用力握拳會變小，站起來或做 Valsalva 會變大",
+   "雜音蹲下或用力握拳會變大，站起來或做 Valsalva 會變小"
+  ],
+  "answer": 4,
+  "explain": "**肥厚型心肌病（HCM）**：心室裡**血愈少，出口愈窄，雜音愈大**。站起來、Valsalva → 回心血變少 → **變大**；蹲下、握拳 → **變小**。E 說反了，那是**二尖瓣逆流**的表現。",
+  "tags": [
+   "心衰竭、心肌病和心包膜"
+  ],
+  "why": [
+   "對：肌小節蛋白的基因，體染色體顯性",
+   "對：這是常用的標準",
+   "對：壁厚而硬，裝不進血",
+   "對：血愈少，出口愈窄，雜音愈大",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Blausen_0166_Cardiomyopathy_Hypertrophic.png",
+  "by": "BruceBlaus",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blausen_0166_Cardiomyopathy_Hypertrophic.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題附的是心電圖，找不到可以公開使用的，改配心臟示意圖；圖上已經寫了病名。"
+ },
+ {
+  "id": "cd-fail-p3",
+  "source": "歷屆考古",
+  "num": 35,
+  "stem": "33 歲女性左胸肋膜性疼痛約一週，每次數小時，躺下更痛，坐著上半身往前傾會緩解。最近三天輕微發燒。血壓 128/68 mmHg，沒有頸靜脈鼓張，左胸骨緣聽到兩個成分的摩擦音。心電圖如圖。最可能的診斷為",
+  "options": [
+   "左側氣胸（pneumothorax）",
+   "急性心臟衰竭（acute heart failure）",
+   "急性心包膜炎（acute pericarditis）",
+   "感染性心內膜炎（infective endocarditis）",
+   "急性前側壁心肌梗塞（acute anterolateral myocardial infarction）"
+  ],
+  "answer": 2,
+  "explain": "**往前傾會好、有摩擦音、幾乎每個導程都有 ST 上升**，是**急性心包膜炎**。心肌梗塞只有一區的導程上升，而且對側會下降。",
+  "tags": [
+   "心衰竭、心肌病和心包膜"
+  ],
+  "why": [
+   "氣胸是突然喘，呼吸音變小",
+   "沒有頸靜脈鼓張和水腫",
+   "",
+   "會有新的雜音和持續發燒",
+   "只有相鄰幾個導程 ST 上升，坐起來不會好"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Acute_pericarditis.jpg/960px-Acute_pericarditis.jpg",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Acute_pericarditis.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

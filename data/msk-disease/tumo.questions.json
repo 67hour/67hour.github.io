@@ -548,5 +548,123 @@
    "MRI",
    "電腦斷層"
   ]
+ },
+ {
+  "id": "mk-tumo-p1",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "16 歲女孩膝蓋痛和腫六個月，活動時更明顯。X 光和 MRI 如圖，MRI 看到一格一格的腔，裡面有兩層顏色的水（fluid-fluid level）。最可能的診斷為何？",
+  "options": [
+   "Osteosarcoma",
+   "Simple bone cyst",
+   "Chondroblastoma",
+   "Aneurysmal bone cyst"
+  ],
+  "answer": 3,
+  "explain": "**10～20 歲、長骨乾骺端、往外脹大、裡面一格一格、有 fluid-fluid level**，是**動脈瘤樣骨囊腫（ABC）**。兩層顏色是血球沉在下面、血清浮在上面。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "骨肉瘤會破壞皮質、長出放射狀的骨頭",
+   "單純骨囊腫只有一個腔，多在肱骨近端",
+   "軟骨母細胞瘤在骨骺（骨頭最末端）",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cisti_aneurismatica.jpg",
+  "by": "Boubbou M, et al.",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cisti_aneurismatica.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "mk-tumo-p2",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "承上題，此病人最佳治療方式為何？",
+  "options": [
+   "先化學治療，再行手術",
+   "廣泛性切除（wide excision）",
+   "手術刮除（intralesional excision），再植入自體骨、異體骨或人工代替骨填充骨缺損",
+   "打洞減壓即可"
+  ],
+  "answer": 2,
+  "explain": "**良性但會一直長**，所以把裡面**刮乾淨、補骨頭**。缺點是容易復發，要追蹤。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "那是骨肉瘤、Ewing 肉瘤的做法",
+   "它是良性的，不用切這麼大",
+   "",
+   "會再長回來"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cisti_aneurismatica.jpg",
+  "by": "Boubbou M, et al.",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cisti_aneurismatica.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "mk-tumo-p3",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "18 歲女孩膝蓋痛 1 個月，從活動時痛變成半夜也痛。X 光如圖，骨頭外面長出一大團雲霧狀的骨質，切片證實是骨肉瘤。關於治療及預後，何者正確？",
+  "options": [
+   "如無肺部或其他遠處轉移，積極治療的五年存活率約 50% 左右",
+   "一定要檢查肺部是否有轉移；就算已有肺轉移，積極治療的五年存活率還有 20～30%",
+   "存活率大幅提升的重要原因是手術技術的進步",
+   "目前以放射治療加上手術治療為主",
+   "確定診斷後應先手術切除腫瘤，再進行化學治療"
+  ],
+  "answer": 1,
+  "explain": "**骨肉瘤**最愛跑到**肺**，所以一定要做**胸部 CT**。標準做法：**化療 → 手術 → 化療**。有化療之後，沒轉移的人存活率從兩成升到六、七成。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "沒轉移時大約有 60～70%",
+   "",
+   "主要是化學治療的功勞",
+   "骨肉瘤對放療不敏感",
+   "順序是先化療、再手術、再化療"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Osteosarkom_der_Tibia,_extracted_from_Handbuch_der_R%C3%B6ntgen-Lehre_zum_Gebrauche_f%C3%BCr_Mediziner_(1914).jpg/960px-Osteosarkom_der_Tibia,_extracted_from_Handbuch_der_R%C3%B6ntgen-Lehre_zum_Gebrauche_f%C3%BCr_Mediziner_(1914).jpg",
+  "by": "Gocht HM, 1914",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Osteosarkom_der_Tibia,_extracted_from_Handbuch_der_R%C3%B6ntgen-Lehre_zum_Gebrauche_f%C3%BCr_Mediziner_(1914).jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題的圖已經沒有了，配的是 1914 年教科書的脛骨 X 光。"
+ },
+ {
+  "id": "mk-tumo-p4",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "承上題，切片如圖：奇形怪狀的細胞旁邊有粉紅色的類骨質（osteoid）。此病患的手術方式，何者正確？",
+  "options": [
+   "需要盡快截肢",
+   "可用腫瘤型人工關節重建，因為大多數可使用 20 年以上",
+   "可用異體骨（allograft）重建，在台灣來源相當足夠，而且無感染風險",
+   "Wide excision 再加上 recycled autograft 重建是選項之一，不會有排斥或尺寸不合的風險"
+  ],
+  "answer": 3,
+  "explain": "先**廣泛切除**，再重建。**Recycled autograft** 是把切下來的骨頭用液態氮或放射線**殺死腫瘤後裝回去**，是自己的骨頭，所以**不排斥、尺寸剛好**。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "現在九成可以保留肢體",
+   "年輕人活動量大，十幾年就可能要換",
+   "來源不多，也有感染和骨折的風險",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Osteosarcoma_-_high_mag.jpg/960px-Osteosarcoma_-_high_mag.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Osteosarcoma_-_high_mag.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

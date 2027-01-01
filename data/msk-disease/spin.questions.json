@@ -149,7 +149,7 @@
    "Capillary network from the adjacent segmental arteries"
   ],
   "answer": 1,
-  "explain": "大人的椎間盤**沒有血管**，營養從**終板**滲進去。",
+  "explain": "大人的椎間盤**沒有血管**，營養從上下椎體的**軟骨終板（cartilaginous endplate）**滲進去。",
   "tags": [
    "脊椎：椎間盤、狹窄、側彎、外傷"
   ],
@@ -162,7 +162,7 @@
   "zh": "成人椎間盤主要靠什麼得到營養？",
   "ozh": [
    "經背根神經節擴散",
-   "經終板的孔擴散",
+   "經軟骨終板的孔擴散",
    "椎體小動脈的微血管網",
    "鄰近節段動脈的微血管網"
   ]
@@ -451,5 +451,92 @@
    "有神經症狀就要開"
   ],
   "note": "這是舊的考試標準。現在的指引說，神經正常又穩定的爆裂性骨折，就算椎管被擠到，也可能不用開刀。"
+ },
+ {
+  "id": "mk-spin-p1",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "62 歲男性頸部受傷兩週，頸部疼痛就診，CT 如圖：齒突（odontoid process）底部和 C2 椎體之間有一條裂縫。關於此傷，何者正確？",
+  "options": [
+   "這是 Jefferson fracture",
+   "這是 Anderson 分類第二型（type II），最容易不癒合（nonunion）",
+   "第三型的不癒合率最高，大部分須手術",
+   "這是 C2 椎體的 burst fracture"
+  ],
+  "answer": 1,
+  "explain": "齒突骨折分三型：**一型尖端、二型底部、三型到椎體裡**。**二型血流差、接觸面小，最不容易長好**，老人更是，常常要開刀。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "Jefferson 是 C1（atlas）的環被壓爆",
+   "",
+   "第三型裂到 C2 椎體，接觸面大，反而比較會好",
+   "裂的是齒突，不是椎體粉碎"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/OndontoidT2No.png",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:OndontoidT2No.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題送分（沒有正確選項），圖也沒有留下，所以照這張圖重寫了題目。"
+ },
+ {
+  "id": "mk-spin-p2",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "50 歲女性腰部受傷兩週，腰痛就診，CT 橫切如圖：椎體碎成好幾塊，有碎片往後跑進椎管。最正確的診斷是？",
+  "options": [
+   "Chance fracture",
+   "Burst fracture",
+   "Compression fracture",
+   "Seat-belt fracture"
+  ],
+  "answer": 1,
+  "explain": "從上面壓下來，**前柱和中柱一起碎**，碎片**往後擠進椎管**，叫 **burst fracture（爆裂性骨折）**。要看壓到多少神經、後面韌帶有沒有斷，決定要不要開刀。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "Chance 是水平裂開",
+   "",
+   "壓迫性骨折只有前面那一柱扁掉，後緣是好的",
+   "就是 Chance fracture 的別名"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/BurstTranL4LCT.png",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BurstTranL4LCT.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "mk-spin-p3",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "40 歲男性車禍被送到急診室，CT 矢狀切如圖，裂縫橫著穿過椎體和後面的骨頭。以下何者診斷正確？",
+  "options": [
+   "Burst fracture",
+   "Jefferson fracture",
+   "Compression fracture",
+   "Seat-belt fracture"
+  ],
+  "answer": 3,
+  "explain": "只繫腰部安全帶、身體往前折，脊椎**從後面被水平扯開**，叫 **Chance fracture，又叫 seat-belt fracture**。看到它要想到**肚子裡的腸子和胰臟也可能受傷**。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "爆裂性是往下壓碎",
+   "那在 C1",
+   "壓迫性只有前面扁掉",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Chance_fracture_of_T10_and_T9_from_MVC.jpg",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chance_fracture_of_T10_and_T9_from_MVC.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

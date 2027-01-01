@@ -1315,12 +1315,12 @@
   "stem": "A 3-year-old girl has abdominal pain and vomits once. She has lost 1 kg in a week. Her oral mucosa is dry, heart rate 120/min. Her plasma glucose level is 300 (reference 80-120 mg/dl), urine glucose 4+ and ketones 3+. She most likely has ____.",
   "options": [
    "Graves disease",
-   "Type 1 diabete",
+   "Type 1 diabetes",
    "Type 2 diabetes",
    "Acute gastritis"
   ],
   "answer": 1,
-  "explain": "肚子痛、吐、瘦、口乾＋**高血糖＋酮**：第一型糖尿病的 DKA，不是腸胃炎。",
+  "explain": "小孩肚子痛、吐、瘦、口乾＋**高血糖＋酮**：先想第一型糖尿病。要馬上**驗血氣和電解質**，pH <7.3 或 HCO₃⁻ <18 才算 DKA。",
   "tags": [
    "小兒神經、肌肉、遺傳和代謝"
   ],

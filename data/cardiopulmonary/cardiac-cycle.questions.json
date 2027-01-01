@@ -382,6 +382,12 @@
    "單位不同，不能相減。",
    "相乘會得到沒有意義的數字。",
    ""
+  ],
+  "ozh": [
+   "耗氧量 ＋ 動靜脈氧差",
+   "耗氧量 − 動靜脈氧差",
+   "(oxygen consumption) × (arterial-venule oxygen difference)",
+   "(oxygen consumption) / (arterial-venule oxygen difference)"
   ]
  },
  {
@@ -580,6 +586,12 @@
    "後負荷看小動脈。",
    "收縮後順應性**下降**。",
    "皮膚血管才影響散熱。"
+  ],
+  "ozh": [
+   "前負荷增加",
+   "後負荷增加",
+   "順應性增加",
+   "體溫上升"
   ]
  },
  {
@@ -608,7 +620,8 @@
   "id": "cp-17-7",
   "source": "考古（心臟動力學一）",
   "num": 7,
-  "stem": "Which of the following is the main receptor that mediated vasoconstriction in the arteriole?", "note": "整理考古的同學註記：課外。",
+  "stem": "Which of the following is the main receptor that mediated vasoconstriction in the arteriole?",
+  "note": "整理考古的同學註記：課外。",
   "options": [
    "Alpha 1",
    "Alpha 2",
@@ -646,6 +659,12 @@
    "",
    "收縮力增加會打得更多。",
    "在合理範圍內心率增加會讓輸出增加。"
+  ],
+  "ozh": [
+   "前負荷增加",
+   "後負荷增加",
+   "收縮力增加",
+   "心跳加快"
   ]
  },
  {
@@ -822,6 +841,12 @@
    "",
    "血管一直開著，血流平順，沒有聲音。",
    "舒張壓不可能高於收縮壓。"
+  ],
+  "ozh": [
+   "壓脈帶壓 > 收縮壓 > 舒張壓",
+   "收縮壓 > 壓脈帶壓 > 舒張壓",
+   "收縮壓 > 舒張壓 > 壓脈帶壓",
+   "舒張壓 > 收縮壓 > 壓脈帶壓"
   ]
  },
  {
@@ -866,6 +891,12 @@
    "房室瓣打開時主動脈壓還在中段。",
    "收縮末期壓力仍高。",
    ""
+  ],
+  "ozh": [
+   "主動脈半月瓣剛關上之後",
+   "Immediately before opening of the AV valve",
+   "At the end of heart systole",
+   "主動脈半月瓣快要打開之前"
   ]
  },
  {
@@ -910,6 +941,12 @@
    "對，完全阻滯時各跳各的。",
    "對，房室結病變是原因之一。",
    ""
+  ],
+  "ozh": [
+   "是一種心律不整",
+   "A dissociation of atrial and ventricular rhythm",
+   "房室結的心肌病變是一個例子",
+   "心室跳得比心房快"
   ]
  },
  {
@@ -932,6 +969,12 @@
    "NO 會讓血管**放鬆**。",
    "",
    "總阻力上升，平均動脈壓是**上升**。"
+  ],
+  "ozh": [
+   "From elevating release of atrial natriuretic peptide",
+   "內皮細胞製造一氧化氮",
+   "In lowering perfusion pressure of capillary network",
+   "In reduction of mean arterial pressure"
   ]
  },
  {
@@ -954,6 +997,12 @@
    "對，這是自動調節。",
    "",
    "對，壓力低時就放鬆。"
+  ],
+  "ozh": [
+   "血管平滑肌被拉長時，血管阻力會跟著改變",
+   "肌源性反應能讓血流灌注保持穩定",
+   "這個反應由交感張力引起",
+   "小動脈先前灌注壓變低時，會引起血管擴張"
   ]
  },
  {
@@ -976,6 +1025,12 @@
    "對。",
    "對。",
    "對，血壓低會啟動 RAAS。"
+  ],
+  "ozh": [
+   "Reduction of blood volume",
+   "Induction of aldosterone in adrenal cortex",
+   "Activation of vasopressin release",
+   "低血壓會活化 Ang II"
   ]
  },
  {
@@ -998,6 +1053,12 @@
    "是它的功能。",
    "是它的功能。",
    "是它的功能。"
+  ],
+  "ozh": [
+   "Vasoconstriction",
+   "Sodium excretion in renal tubule",
+   "抑制 RAA 系統",
+   "Suppression of thirst"
   ]
  },
  {
@@ -1020,6 +1081,12 @@
    "",
    "對。",
    "對，經迷走神經傳入，並降低迷走張力。"
+  ],
+  "ozh": [
+   "這個反射是經由活化低壓壓力受器",
+   "敏感的受器在心房和動脈",
+   "反射的結果是心搏過速",
+   "Reflex responses through parasympathetic nerve"
   ]
  },
  {
@@ -1086,6 +1153,12 @@
    "",
    "對，血壓愈高放電愈快。",
    "對，血壓高就讓心跳慢、血管鬆。"
+  ],
+  "ozh": [
+   "是一種機械性受器",
+   "在頸動脈竇和腦竇",
+   "隨動脈壓不同，產生不同頻率的動作電位",
+   "是負回饋系統的一部分"
   ]
  },
  {
@@ -1108,6 +1181,12 @@
    "",
    "脈搏是收縮射血造成的。",
    "S1 是**收縮期**的開始。"
+  ],
+  "ozh": [
+   "Opening of aortic valve",
+   "冠狀動脈血流增加",
+   "可以摸到周邊脈搏",
+   "第一心音是舒張期開始造成的"
   ]
  },
  {
@@ -1132,6 +1211,13 @@
    "",
    "方向倒過來。",
    "靜脈後面是心臟，不是主動脈。"
+  ],
+  "ozh": [
+   "小動脈 → 主動脈 → 靜脈 → 小靜脈 → 微血管",
+   "微血管 → 小靜脈 → 靜脈 → 動脈 → 主動脈",
+   "主動脈 → 小動脈 → 微血管 → 小靜脈 → 靜脈",
+   "小靜脈 → 靜脈 → 微血管 → 小動脈 → 主動脈",
+   "小動脈 → 微血管 → 小靜脈 → 靜脈 → 主動脈"
   ]
  },
  {
@@ -1204,6 +1290,13 @@
    "這是 **ESV**，約 50 mL。",
    "和 B 意思幾乎一樣，但用字不對（diastolic 是形容詞）。",
    "和靜脈血量無關。"
+  ],
+  "ozh": [
+   "每次心跳，每個心室打出去的血量",
+   "舒張期結束時，每個心室裡的血量",
+   "收縮期結束時，每個心室裡的血量",
+   "舒張末期每個心室裡的血量",
+   "amount of blood in veins"
   ]
  },
  {

@@ -505,5 +505,303 @@
    "不是",
    "不是"
   ]
+ },
+ {
+  "id": "cd-arrh-p1",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "四十歲女性主訴心悸，心電圖如圖。下列敘述何者為非？",
+  "options": [
+   "這不是單純的竇性心律（sinus rhythm）",
+   "呈現 bigeminy VPC：一下正常、一下 VPC",
+   "VPC 的 QRS 比正常的那一下寬",
+   "VPC 後面會停頓一下（compensatory pause）",
+   "VPC 源自心尖部（apex）"
+  ],
+  "answer": 4,
+  "explain": "看 **II、III、aVF**：VPC **朝上**，表示電是**從上往下**走，來自**心室上方（base）**。如果朝下，才是從心尖來。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對：每隔一下就被打斷",
+   "對：兩下一組",
+   "對：從心室自己傳，走得慢",
+   "對：下一個竇性訊號被擋住",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Bigeminy.jpg/960px-Bigeminy.jpg",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bigeminy.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題的兩個選項（P 波間隔 1.2 秒、心軸沒有偏移）要看原圖，已換成這張圖看得出來的敘述。"
+ },
+ {
+  "id": "cd-arrh-p2",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "三十歲男性因氣促、下肢水腫就診，心電圖如圖。下列分析何者較不適當？",
+  "options": [
+   "診斷為心房撲動（Atrial flutter）",
+   "心室速率約為每分鐘 75 次",
+   "這是心室心搏過速（ventricular tachycardia）",
+   "病人可能會有心悸",
+   "心房心室的傳導比率為 4:1"
+  ],
+  "answer": 2,
+  "explain": "**鋸齒狀的 F 波**（約每分鐘 300 次）就是**心房撲動**；4:1 傳導時心室剛好 **300 ÷ 4 = 75**。QRS 是窄的，不是心室來的。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對：II、III、aVF 有鋸齒波",
+   "對：心房約 300，四個下來一個",
+   "",
+   "對：可以有，也可能沒感覺",
+   "對：每四個鋸齒一個 QRS"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Atrial_flutter_with_4-1_AV_block.png",
+  "by": "Ksheka",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Atrial_flutter_with_4-1_AV_block.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題要選的是「左心室肥厚」，但這張配圖的 V5 波很高，判斷會有爭議，所以把那個選項換掉。"
+ },
+ {
+  "id": "cd-arrh-p3",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "李女士因昏厥被緊急送醫，急診心電圖如圖。下列敘述何者為非？",
+  "options": [
+   "病人的心室心率偏慢",
+   "病人為第一度房室傳導阻滯（1st degree AV block）",
+   "病人為第三度房室傳導阻滯（3rd degree AV block）",
+   "毛地黃（digoxin）和乙型阻斷劑（beta-blocker）可能是原因",
+   "病人可能呈現左心室衰竭"
+  ],
+  "answer": 1,
+  "explain": "**P 波和 QRS 各跳各的**、沒有關係，叫**房室分離**，是**第三度（完全）房室傳導阻滯**。第一度只是 PR 變長，每個 P 後面都還有 QRS。會昏倒的要裝**心律調節器**。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對：大約每分鐘 30 幾下",
+   "",
+   "對：P 和 QRS 各跳各的",
+   "對：都會壓住房室結",
+   "對：心跳太慢，輸出不夠"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/CompleteHeartBlock.jpg/960px-CompleteHeartBlock.jpg",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CompleteHeartBlock.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-arrh-p4",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "75 歲男性農夫，最近 3 個月常常暈厥，血壓 140/80 mmHg，脈搏 42/分。根據心電圖，脈搏過慢最可能的原因為何？",
+  "options": [
+   "Severe sinus bradycardia",
+   "Junctional escape rhythm",
+   "2:1 AV block",
+   "Complete AV block"
+  ],
+  "answer": 2,
+  "explain": "數 P 波：**每兩個 P 只有一個後面有 QRS**，而且傳得下去的那個 **PR 都一樣長**，就是 **2:1 AV block**。心房 84、心室剛好一半 42。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "竇房結跳得夠快（P 波每分鐘約 84 下），只是傳不下去",
+   "交界性逸搏前面看不到 P 波",
+   "",
+   "完全阻滯時，P 和 QRS 的距離每次都不一樣"
+  ],
+  "image": "assets/pic/b21.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這條心電圖是本站照題目的數字畫的。"
+ },
+ {
+  "id": "cd-arrh-p5",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "請問這張心電圖的敘述，何者有誤？",
+  "options": [
+   "為第一度房室傳導阻滯",
+   "為第二度房室傳導阻滯",
+   "每個 P 波後面都跟著一個 QRS",
+   "通常不需要心律調節器",
+   "此現象可能為藥物引起"
+  ],
+  "answer": 1,
+  "explain": "**PR 固定大於 0.2 秒、每個 P 都傳得下去**，是**第一度**。**有 P 沒 QRS（漏拍）**才是第二度。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對：PR 超過 0.2 秒（一大格）",
+   "",
+   "對：只是比較慢才到，沒有漏掉",
+   "對：沒症狀就觀察",
+   "對：乙型阻斷劑、digoxin、鈣離子阻斷劑都會"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/First_Degree_AV_Block_ECG_Unlabeled.jpg/960px-First_Degree_AV_Block_ECG_Unlabeled.jpg",
+  "by": "Andrewmeyerson",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:First_Degree_AV_Block_ECG_Unlabeled.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題另有「需要心律調節器」和「心軸正常」兩個選項，和答案、和這張配圖不合，已改寫。"
+ },
+ {
+  "id": "cd-arrh-p6",
+  "source": "歷屆考古",
+  "num": 37,
+  "stem": "圖中心電圖各段代表的意義，下列何者有誤？（上下兩排是連續的）",
+  "options": [
+   "A 為心房纖維顫動（atrial fibrillation）",
+   "B 為 sinus pause",
+   "C 為 junctional escape rhythm",
+   "D 為 ventricular rhythm",
+   "此病人可被診斷為病竇症候群（sick sinus syndrome）"
+  ],
+  "answer": 3,
+  "explain": "D 的每個窄 QRS 前面都有 P 波，是**竇性心律**；心室節律的 QRS 會很**寬**。**快（AF）→ 停（pause）→ 慢慢醒來**，叫 **tachy-brady syndrome**，是病竇症候群的一種。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對：沒有 P 波，間隔不規則",
+   "對：AF 停了，竇房結還沒醒，一條直線",
+   "對：QRS 是窄的，前面沒有 P",
+   "",
+   "對：一下太快、一下停住"
+  ],
+  "image": "assets/pic/sss.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖畫質太差，這條心電圖是本站照題目的答案重新畫的。"
+ },
+ {
+  "id": "cd-arrh-p7",
+  "source": "歷屆考古",
+  "num": 29,
+  "stem": "六十歲男性主訴心悸及暈厥，心電圖如圖中「上面那一條」（下面那條是正常的，給你對照）。下列敘述何者有誤？",
+  "options": [
+   "Atrial fibrillation 是可能的診斷",
+   "一定是發自心室的心律不整",
+   "QRS 的寬度小於 120 ms",
+   "病人容易產生血栓",
+   "R 波和 R 波的間隔不規則"
+  ],
+  "answer": 1,
+  "explain": "**沒有 P 波、基線細細亂抖、RR 完全不規則、QRS 是窄的**，是**心房顫動（AF）**，來自心房。最怕**血栓 → 中風**，用 CHA₂DS₂-VASc 決定要不要抗凝血。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對：沒有 P 波、基線亂抖",
+   "",
+   "對：窄的，表示從房室結下來",
+   "對：左心耳的血不動會結塊",
+   "對：不規則得沒有規律"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Afib_ecg.jpg",
+  "by": "J. Heuser",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Afib_ecg.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-arrh-p8",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "25 歲男性心悸 2 小時，在急診量到的脈搏很快，心電圖如圖。最可能的診斷為",
+  "options": [
+   "竇性緩脈（sinus bradycardia）",
+   "心房顫動（atrial fibrillation）",
+   "陣發性上心室心搏過速（paroxysmal supraventricular tachycardia）",
+   "心室心搏過速（ventricular tachycardia）"
+  ],
+  "answer": 2,
+  "explain": "**又快、又規則、QRS 又窄、看不到 P 波**，年輕人突然發作，就是 **PSVT**。多半是電在房室結裡繞圈（AVNRT）。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "明明很快",
+   "AF 不規則",
+   "",
+   "VT 的 QRS 是寬的"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/SVT_Lead_II-2.JPG",
+  "by": "James Heilman, MD",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:SVT_Lead_II-2.JPG",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-arrh-p9",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "承上題，病患血壓 130/76 mmHg，除心悸外沒有其他不適，何種治療方式最為恰當？",
+  "options": [
+   "靜脈注射 digoxin",
+   "靜脈注射 lidocaine",
+   "Direct-current cardioversion",
+   "靜脈注射 adenosine"
+  ],
+  "answer": 3,
+  "explain": "血壓穩：先做**迷走神經手法（Valsalva）**，不行就快速推 **adenosine**，讓房室結停一下、圈就斷了。**不穩定**才電擊。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "太慢，不是第一線",
+   "那是給心室心律不整的",
+   "血壓掉、昏倒才電",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/SVT_Lead_II-2.JPG",
+  "by": "James Heilman, MD",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:SVT_Lead_II-2.JPG",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-arrh-p10",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "45 歲女性有心律不整病史，突發胸悶、心悸、頭暈，血壓 104/72 mmHg，心電圖如圖。下列何者敘述正確？",
+  "options": [
+   "可考慮立即靜脈注射毛地黃（digoxin）",
+   "應立即插管，開始心肺復甦術",
+   "可考慮靜脈注射 amiodarone",
+   "應使用甲型阻斷劑（alpha-blocker）來控制心律"
+  ],
+  "answer": 2,
+  "explain": "**又快、又規則、QRS 很寬**，先當作**心室心搏過速（VT）**。有脈搏、血壓還穩 → **amiodarone**；血壓掉或昏迷 → **同步電擊**；沒脈搏 → CPR 加去顫。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對心室心律不整沒用，還可能更糟",
+   "有脈搏、有血壓，不用 CPR",
+   "",
+   "甲型阻斷劑是降血壓的，不控制心律"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Electrocardiogram_of_Ventricular_Tachycardia.png/960px-Electrocardiogram_of_Ventricular_Tachycardia.png",
+  "by": "Ksheka",
+  "lic": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Electrocardiogram_of_Ventricular_Tachycardia.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

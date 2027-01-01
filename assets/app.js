@@ -292,12 +292,14 @@ function pastq(x){
    每題最多三種版本：both 中英對照、en 全英文、mix 中文為主而專有名詞用英文。三種都放進畫面，用 html[data-ql] 決定顯示哪一種，
    所以做到一半換語言，題目、選項順序和作答都不會變。沒有的版本顯示原題並註明 */
 const QL={both:"中英對照",en:"全英文",mix:"中文為主，名詞用英文"},QS={both:"中英對照",en:"英文",mix:"中文"};
-const hasQL=(q,l)=>l==="en"?q.lk==="en"||!!q.en:l==="mix"?q.lk==="mx"||!!q.mx||!!q.zh:q.lk==="en"?!!q.zh:!!q.en;
+/* 國考照原卷出，只有原題和詳解，不分語言版本 */
+const natQ=q=>/^nat-/.test(q.key||""),hasQL=(q,l)=>natQ(q)?true:l==="en"?q.lk==="en"||!!q.en:l==="mix"?q.lk==="mx"||!!q.mx||!!q.zh:q.lk==="en"?!!q.zh:!!q.en;
 const ql=()=>QL[S.ql]?S.ql:S.ql=S.nozh?"en":"both";
 /* 原文已經寫了同樣的英文（例如「流感病毒（influenza virus）」）就不再重複一行 */
 const plainEq=t=>t.toLowerCase().replace(/[^a-z0-9α-ω\u4e00-\u9fff]/g,""),said=(o,e)=>{const x=plainEq(e);return x.length>3&&plainEq(o).includes(x)};
 /* i：0 是題幹，1 開始是選項 */
 const ver=(q,i)=>{
+  if(natQ(q))return [i?""+q.options[i-1]:q.stem];
   const o=i?""+q.options[i-1]:q.stem,z=i?q.ozh?.[i-1]:q.zh,e=q.lk==="en"?o:q.en?.[i],m=q.lk==="mx"?o:q.mx?.[i],sub0=q.lk==="en"||!e?z:e,sub=sub0&&said(o,sub0)?"":sub0,no=(l,t)=>!i&&!hasQL(q,l)?el("small",{class:"vno"},t):"";
   if((!e||e===o)&&(!m||m===o)&&(!sub||sub===o)&&(i||hasQL(q,"en")&&hasQL(q,"mix")))return [o];
   const mark=!i&&isMulti(q);
@@ -305,7 +307,7 @@ const ver=(q,i)=>{
 };
 const stem=q=>{const v=ver(q,0);return v.length===1?[v[0]+(isMulti(q)?"（複選）":"")]:v},opt=(q,i)=>ver(q,i+1);
 const setQL=l=>{S.ql=l;save();document.documentElement.dataset.ql=l;document.querySelectorAll(".qlseg button").forEach(b=>b.setAttribute("aria-pressed",String(b.value===l)))};
-const zhbtn=x=>["en","mix","both"].filter(l=>hasQL(x,l)).length<2&&!x.zh?null:el("span",{class:"qlseg",role:"group","aria-label":"題目語言"},Object.entries(QS).map(([k,t])=>el("button",{type:"button",value:k,title:QL[k],"aria-label":QL[k],"aria-pressed":String(ql()===k),onclick:()=>setQL(k)},t)));
+const zhbtn=x=>natQ(x)||["en","mix","both"].filter(l=>hasQL(x,l)).length<2&&!x.zh?null:el("span",{class:"qlseg",role:"group","aria-label":"題目語言"},Object.entries(QS).map(([k,t])=>el("button",{type:"button",value:k,title:QL[k],"aria-label":QL[k],"aria-pressed":String(ql()===k),onclick:()=>setQL(k)},t)));
 document.documentElement.dataset.ql=ql();
 /* 出題時選語言：選全英文或中文為主時，預設只出有這個版本的題目，並寫出少了幾題 */
 const langPool=l=>ql()==="both"||S.qlall?l:l.filter(q=>hasQL(q,ql()));
@@ -526,7 +528,7 @@ function mode(m){
 /* 平時模式：每章五步 */
 const STEP=[["teach","上課",""],["read","讀重點",""],["flow","看圖解","/flow"],["cards","必背卡","/cards"],["fig","認圖","/fig"],["pics","真實圖","/pics"],["quiz","做題","/quiz"]];
 /* 真實顯微圖：直接連到 CDC DPDx，沒有網路時看不到 */
-const pics=d=>d.qs.filter(q=>q.photo),PIC=(q,a)=>q.occ?Occ(q):q.by&&!a?el("span",{class:"phw"},PIC(q,"切片照片"),el("small",{},`圖：${q.by}，${q.lic}，Wikimedia Commons`)):el("img",{src:q.image,alt:a||"題目附圖",loading:"lazy",referrerpolicy:q.by?"no-referrer":null,class:q.photo?"ph":null,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}});
+const pics=d=>d.qs.filter(q=>q.photo),PIC=(q,a)=>q.occ?Occ(q):q.by&&!a?el("span",{class:"phw"},PIC(q,q.sub?"題目的配圖":"切片照片"),el("small",{},(q.sub?"配圖，不是原卷的圖。":"")+`圖：${q.by}，${q.lic}，Wikimedia Commons`)):q.own&&!a?el("span",{class:"phw"},PIC(q,"題目的示意圖"),el("small",{},"本站畫的示意圖，不是原卷的圖，也不是真實影像。")):el("img",{src:q.image,alt:a||"題目附圖",loading:"lazy",referrerpolicy:q.by?"no-referrer":null,class:q.photo?"ph":null,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}});
 /* 遮標籤的圖：b 是要考的位置，其他標籤也蓋住；作答後掀開。f.c 只露出圖的一部分 */
 const occFrame=(f,kids,key)=>{const c=f.c||[0,0,100,100],box=el("div",{class:"occ","data-k":key||"",style:`--r:${(f.w*c[2]/(f.h*c[3])).toFixed(3)}`},el("div",{class:"occi",style:`width:${1e4/c[2]}%;left:${-1e2*c[0]/c[2]}%;top:${-1e2*c[1]/c[3]}%`},el("img",{src:`assets/ax/${f.n}.webp`,alt:f.t+"（標籤已遮住）",width:f.w,height:f.h,onerror(){this.replaceWith(el("p",{class:"mut"},"圖片載入失敗，需要網路。"))}}),kids)),
   sc=el("div",{class:"occs"},box),z=el("button",{type:"button",class:"lnk occz",onclick(){const on=sc.classList.toggle("big");z.textContent=on?"縮小":"放大看";const t=box.querySelector(".t");if(on&&t){const a=t.getBoundingClientRect(),b=sc.getBoundingClientRect();sc.scrollTo({left:sc.scrollLeft+a.left-b.left-b.width/2,top:sc.scrollTop+a.top-b.top-b.height/2})}}},"放大看");
@@ -846,7 +848,7 @@ async function examRun(){
   let armed=false;const sub=el("button",{class:"pri",onclick(){const left=qs.length-done();if(left&&!armed){armed=true;this.textContent=`還有 ${left} 題沒寫，再按一次交卷`;return}finish()}},"交卷");
   function show(){const i=e.at,q=qs[i];save();paint();const go=n=>{e.at=Math.max(0,Math.min(qs.length-1,n));show()};
     view.replaceChildren(el("div",{class:"qcard"},el("div",{class:"meta"},el("span",{},`第 ${i+1} / ${qs.length} 題`),el("button",{class:"fav","aria-pressed":String(!!e.flag[i]),onclick(){e.flag[i]?delete e.flag[i]:e.flag[i]=1;show()}},e.flag[i]?"取消待檢查":"標記待檢查"),zhbtn(q)),el("p",{class:"stem"},stem(q)),
-      q.fig?el("p",{class:"mut"},"這題原卷有附圖，本站沒有收錄。可到 ",el("a",{href:"https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx",target:"_blank",rel:"noopener"},"考選部試題查詢")," 看原圖。"):null,
+      q.fig?el("p",{class:"mut"},"這題原卷有附圖，本站沒有收錄。可到 ",el("a",{href:"https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx",target:"_blank",rel:"noopener"},"考選部試題查詢")," 看原圖。"):null,q.image?PIC(q):null,
       q.options.map((o,k)=>el("button",{class:"ans","aria-pressed":String(e.ans[i]===k),onclick(){e.ans[i]===k?delete e.ans[i]:e.ans[i]=k;show()}},el("span",{class:"ltr"},"ABCDEF"[k]),el("span",{},opt(q,k))))),
       el("div",{class:"tabs"},el("button",{onclick:()=>go(i-1)},"上一題"),el("button",{onclick:()=>go(i+1)},"下一題")))}
   const key=ev=>{if(!view.isConnected){removeEventListener("keydown",key);return}if(ev.ctrlKey||ev.metaKey||/INPUT/.test(ev.target.tagName))return;const k=Math.max("1234".indexOf(ev.key),"abcd".indexOf(ev.key.toLowerCase()));if(k>=0){e.ans[e.at]=k;show()}else if(ev.key==="ArrowRight"||ev.key==="Enter"&&!onCtl(ev)){ev.preventDefault();e.at=Math.min(qs.length-1,e.at+1);show()}else if(ev.key==="ArrowLeft"){e.at=Math.max(0,e.at-1);show()}else if(ev.key.toLowerCase()==="f"){e.flag[e.at]?delete e.flag[e.at]:e.flag[e.at]=1;show()}};addEventListener("keydown",key);

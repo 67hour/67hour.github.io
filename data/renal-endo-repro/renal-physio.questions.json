@@ -23,6 +23,12 @@
    "回心血少，壓力小。",
    "",
    "濾膜變差，過濾少。"
+  ],
+  "ozh": [
+   "血壓下降",
+   "前負荷下降",
+   "血漿膠體滲透壓下降",
+   "過濾常數下降"
   ]
  },
  {
@@ -758,6 +764,12 @@
    "相反，是利尿。",
    "是**抑制**。",
    "HCO₃⁻ 是**下降**。"
+  ],
+  "ozh": [
+   "Acid-base imbalance",
+   "Urine retention",
+   "Over activation of carbonic",
+   "血漿的碳酸酐酶增加"
   ]
  },
  {
@@ -1092,6 +1104,12 @@
    "HCO₃⁻ 少了，濾出來的也少。",
    "",
    "會全部收回來，不排。"
+  ],
+  "ozh": [
+   "腎小管細胞的 PCO2 降低",
+   "Increased filtration of bicarbonate ions",
+   "NH4⁺ 的製造增加",
+   "Increased excretion of bicarbonate ions"
   ]
  },
  {

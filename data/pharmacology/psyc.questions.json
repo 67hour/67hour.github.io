@@ -285,7 +285,7 @@
   "options": [
    "CB1 cannabinoid 接受體的 partial agonist",
    "CB1 cannabinoid 接受體的 antagonist",
-   "CB1 cannabinoid 接受體的 inverse agonist",
+   "CB1 cannabinoid 接受體的 full agonist",
    "CB1 cannabinoid 接受體的 partial antagonist"
   ],
   "answer": 1,
@@ -296,10 +296,10 @@
   "why": [
    "它不會活化 CB1",
    "",
-   "藥理上也說得通，但這題的答案是 antagonist",
+   "它是擋住，不是活化",
    "它是完全擋住"
   ],
-  "note": "嚴格說它是 CB1 的 inverse agonist，考試答 antagonist。它只在研究裡用在大麻成癮，沒有正式核准。"
+  "note": "原題的 C 是 inverse agonist。Rimonabant 擋住大麻，同時也是 inverse agonist，兩個都對，所以換掉。它只在研究裡用在大麻成癮，沒有正式核准。"
  },
  {
   "id": "px-psyc-o81",

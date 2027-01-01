@@ -622,7 +622,7 @@
   "id": "ai-derm-o114",
   "source": "歷屆考古",
   "num": 54,
-  "stem": "28 歲男性病患，主訴全身皮疹約 2 週，皮膚皮疹為瀰漫性淡紅色圓形斑疹且手掌腳掌可見銅紅色圓形皮疹，下列何種檢查對病人的診斷最有幫助？（翁）",
+  "stem": "28 歲男性病患，主訴全身皮疹約 2 週，皮膚皮疹為瀰漫性淡紅色圓形斑疹且手掌腳掌可見銅紅色圓形皮疹，下列何種檢查對病人的診斷最有幫助？",
   "options": [
    "RPR",
    "Chest Xray",
@@ -645,7 +645,7 @@
   "id": "ai-derm-o116",
   "source": "歷屆考古",
   "num": 56,
-  "stem": "20 歲男學生住宿舍，近日發現手指縫、腋下、腹部、大腿內側及陰囊發生劇癢丘疹、夜間蓋被時加劇，室友也有相同情形。以下哪種疾病最可能？（翁）",
+  "stem": "20 歲男學生住宿舍，近日發現手指縫、腋下、腹部、大腿內側及陰囊發生劇癢丘疹、夜間蓋被時加劇，室友也有相同情形。以下哪種疾病最可能？",
   "options": [
    "Urticarial",
    "Scabies",
@@ -668,7 +668,7 @@
   "id": "ai-derm-o117",
   "source": "歷屆考古",
   "num": 57,
-  "stem": "70 歲糖尿病患，自訴兩側乳房下有紅色斑塊且四周環繞較小衛星病灶（satellite lesions），KOH 鏡檢下看到酵母菌狀微生物（yeast like organism）。其最可能的診斷為？（翁）",
+  "stem": "70 歲糖尿病患，自訴兩側乳房下有紅色斑塊且四周環繞較小衛星病灶（satellite lesions），KOH 鏡檢下看到酵母菌狀微生物（yeast like organism）。其最可能的診斷為？",
   "options": [
    "Candidiasis",
    "Intertrigo",
@@ -779,5 +779,34 @@
    "這一項符合，不是答案。",
    "這句是對的。"
   ]
+ },
+ {
+  "id": "ai-derm-p1",
+  "source": "歷屆考古",
+  "num": 39,
+  "stem": "一位五歲男童發燒、倦怠、喉嚨痛、肚子痛，手腳出現如圖的皮疹約三天。有關敘述何者錯誤？",
+  "options": [
+   "大多是良性、會自己好，但好了之後 3～6 週可能出現指甲脫落（onychomadesis）",
+   "有 eczema 病史的病人可出現 eczema coxsackium，可能是 Coxsackievirus A6 造成",
+   "病人的口腔黏膜及屁股也常有病灶",
+   "Coxsackievirus 的病程往往比 Enterovirus 71 嚴重，重症比率也較高"
+  ],
+  "answer": 3,
+  "explain": "**手、腳、口**都有小水泡，是**手足口病（HFMD）**。多半是 **Coxsackievirus A16、A6**，輕；**EV71** 才會引起**腦幹腦炎、肺水腫**，重症看**嗜睡、肌躍型抽搐、持續嘔吐、呼吸急促**。",
+  "tags": [
+   "皮膚科一：濕疹、乾癬、痘痘、蕁麻疹、感染"
+  ],
+  "why": [
+   "對：指甲生長停了一下",
+   "對：病灶會長在濕疹的地方",
+   "對：手、腳、口、屁股",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Hand_Foot_Mouth_Disease_Adult_36Years.jpg/960px-Hand_Foot_Mouth_Disease_Adult_36Years.jpg",
+  "by": "KlatschmohnAcker",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。配圖是成年病人的手腳，皮疹的樣子一樣。"
  }
 ]

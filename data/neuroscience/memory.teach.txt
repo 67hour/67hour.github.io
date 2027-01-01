@@ -21,6 +21,7 @@ Brodmann 用細胞排列分成 **52** 區。
 ::q nv-4-31
 ## 3. 前額葉
 壞了還會講話、會動，但**不會計畫、不能同時做幾件事、社交變怪**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Prefrontal_cortex_(left)_-_lateral_view.png/960px-Prefrontal_cortex_(left)_-_lateral_view.png|960x960@Database Center for Life Science@CC BY-SA 2.1|前額葉（紅色）|在額葉最前面，運動區的前方。想計畫、忍住衝動、暫時記住電話號碼都靠它。
 ::q nv-2-44,nv-12-16
 **臉盲症**：枕顳葉**內側下方**（梭狀回）。
 ::q nv-13-10,nv-12-5,nv-12-15
@@ -38,6 +39,7 @@ Brodmann 用細胞排列分成 **52** 區。
 ## 5. 記憶怎麼寫進突觸：LTP
 ::flow Glutamate 放出 > AMPA 開|鈉進來、去極化 > **NMDA 的 Mg²⁺ 彈開** > **Ca²⁺ 進來** > CaMKII、CREB|更多 AMPA、新蛋白質 > NO 回頭|叫前面多放一點
 和 LTP 相反的叫 **LTD**：刺激弱而慢，Ca²⁺ 只進來一點，活化磷酸酶，把 AMPA 受體**收回去**。所以決定變強或變弱的是**鈣有多少、來得多快**。
+::svg ltp|560x350|突觸怎麼變強|平常鎂塞住 NMDA。連續很強地刺激，鎂被彈開、鈣進來，就多裝幾個 AMPA，下次更容易通。
 ::q nv-26-40,nv-24-34,nv-12-11,nv-26-42,nv-2-37,nv-25-19
 NMDA 是「同時敲兩個門才開」：要有 glutamate，也要已經去極化。
 ## 6. 短期變長期

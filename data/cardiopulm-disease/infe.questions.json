@@ -592,5 +592,88 @@
    "都可能"
   ],
   "note": "回憶版答案寫 B，但 AIDS 病人兩種都會有，改成 C。"
+ },
+ {
+  "id": "cd-infe-p1",
+  "source": "歷屆考古",
+  "num": 79,
+  "stem": "試問圖中黃線所表示的曲面，是哪個腔室或血管？",
+  "options": [
+   "Main pulmonary artery",
+   "Left ventricle",
+   "Left atrium",
+   "Left atrial appendage"
+  ],
+  "answer": 0,
+  "explain": "左心緣由上往下四段：**主動脈弓 → 主肺動脈 → 左心耳 → 左心室**。黃線緊接在主動脈弓下面，是**主肺動脈**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "",
+   "左心室是最下面往外凸、到心尖的那一段",
+   "正常的左心房在後面，不構成左心緣",
+   "左心耳在主肺動脈下面、左心室上面"
+  ],
+  "image": "assets/pic/heart.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "cd-infe-p2",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "圖中數字代表不同的解剖位置，以下敘述何者為錯？",
+  "options": [
+   "1：trachea",
+   "2：right interlobar artery",
+   "3：left main bronchus",
+   "4：left pulmonary artery"
+  ],
+  "answer": 1,
+  "explain": "2 是黑色的管子，裡面是空氣，是**右主支氣管（right main bronchus）**，比左邊**短、粗、直**，所以東西容易掉進右邊。**血管在 X 光上是白的**，right interlobar artery 在它下方。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "對：正中央黑黑的一條",
+   "",
+   "對：往左走，比較長、比較平",
+   "對：跨在左主支氣管上面"
+  ],
+  "image": "assets/pic/hila.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "cd-infe-p3",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "一位 25 歲男性 AIDS 患者，因不明原因發燒和喘就診，CD4+ lymphocyte < 200 cells/µL，LDH 870 mg/dL，胸部 X 光如圖。最可能且最常見的伺機性感染為？",
+  "options": [
+   "Cryptococcal pneumonia",
+   "Cytomegalovirus pneumonia",
+   "Pneumocystis pneumonia",
+   "Mycobacterium tuberculosis"
+  ],
+  "answer": 2,
+  "explain": "**CD4 < 200、LDH 高、兩側瀰漫性浸潤**，最常見的是**肺囊蟲肺炎（PJP）**，病原是 *Pneumocystis jirovecii*。這張還看得到箭頭指的**囊泡**，破了會氣胸。用 TMP-SMX 治療。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "隱球菌比較常是腦膜炎",
+   "CMV 多在 CD4 < 50，以眼睛和腸胃為主",
+   "",
+   "也要想到，但比較少；CD4 這麼低時，結核不一定在上肺，也常沒有空洞，要驗痰"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/X-ray_of_cyst_in_pneumocystis_pneumonia_1.jpg",
+  "by": "Allen CM, et al.",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:X-ray_of_cyst_in_pneumocystis_pneumonia_1.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題寫 mg/dL；LDH 的單位應該是 U/L，照原題留著。"
  }
 ]

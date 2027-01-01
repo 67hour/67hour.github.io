@@ -546,5 +546,94 @@
    "對，但不只這個",
    ""
   ]
+ },
+ {
+  "id": "nd-peri-p1",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "一位 50 歲女性常做家事，主訴雙手麻木，範圍如圖標示 1 處。最可能是何處神經壓迫？",
+  "options": [
+   "C6 & C7 nerve root",
+   "C8 & T1 nerve root",
+   "Distal radial nerve",
+   "Distal ulnar nerve",
+   "Distal median nerve"
+  ],
+  "answer": 4,
+  "explain": "**拇指、食指、中指、無名指的一半**，是**正中神經（median nerve）**。做家事、兩手、半夜麻醒要甩手，是**腕隧道症候群**。**無名指剖成一半**是最好認的地方。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "神經根的麻會往上到前臂，脖子轉動會痛",
+   "那是小指側",
+   "橈神經管手背靠虎口",
+   "尺神經管小指和無名指的一半",
+   ""
+  ],
+  "image": "assets/pic/hand.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "nd-peri-p2",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "一位 72 歲女性有糖尿病史約 10 年，空腹血糖常超過 200 mg/dL。最近半年手腳末梢電麻感，分布如圖。最有可能為下列何種疾病？",
+  "options": [
+   "Myelopathy or radiculopathy",
+   "Plexopathy",
+   "Polyneuropathy",
+   "Neuromuscular junction disorder",
+   "Myopathy（muscle disease）"
+  ],
+  "answer": 2,
+  "explain": "**兩邊對稱、從最末端開始**，像戴手套穿襪子（glove and stocking），是**多發性神經病變（polyneuropathy）**。**最長的神經先壞**，所以從腳趾開始。最常見的原因就是**糖尿病**。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "脊髓或神經根會有一條明顯的界線或一條帶狀",
+   "神經叢只壞一隻手或一隻腳",
+   "",
+   "只有沒力，不會麻",
+   "也不會麻，而且是靠身體的肌肉沒力"
+  ],
+  "image": "assets/pic/glove.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原題沒有附圖，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "nd-peri-p3",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "一位 56 歲男性今早睡醒刷牙時臉歪（如圖）、一邊眼睛閉不緊，漱口時水流出來，耳後乳突處有點麻。試問何處神經系統有問題？",
+  "options": [
+   "Right cerebral motor cortex facial muscle control area，可能中風",
+   "Left cerebral motor cortex facial muscle control area，可能中風",
+   "Left corticobulbar tract，可能中風",
+   "Left facial nerve compression，可能和上呼吸道病毒感染相關",
+   "Right facial nerve compression，可能和上呼吸道病毒感染相關"
+  ],
+  "answer": 3,
+  "explain": "先找**壞的那一邊**：病人的左邊（畫面右邊）**抬頭紋不見、嘴角掉下來**。**連額頭都不能動＝周邊的顏面神經**，同一側，是 **Bell's palsy**。中風時額頭有兩邊大腦管，所以額頭沒事。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "中風時額頭還能皺",
+   "會影響對側的下半臉",
+   "也是只有對側下半臉",
+   "",
+   "右邊的臉是好的"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bells_Palsy_CDC.jpg",
+  "by": "CDC",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Bells_Palsy_CDC.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

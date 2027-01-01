@@ -23,6 +23,13 @@
    "是**正向**選擇。",
    "B 細胞在骨髓也有。",
    "是讓細胞死，不是把受體藏起來。"
+  ],
+  "ozh": [
+   "負向選擇的機制，是抗原受體沒有被自體抗原刺激的細胞死亡",
+   "負向選擇的機制，是抗原受體認到自體抗原後主動引發的細胞凋亡",
+   "負向選擇確保 T 淋巴球只認自體 MHC",
+   "負向選擇只發生在 T 細胞成熟，不發生在 B 細胞成熟",
+   "負向選擇主要是抑制抗原受體的表現"
   ]
  },
  {
@@ -49,6 +56,13 @@
    "一樣有 CD3ε。",
    "多半兩個都沒有。",
    "一樣會殺。"
+  ],
+  "ozh": [
+   "γδ T cells recognize only nonprotein antigens.",
+   "γδ T 細胞不受 MHC 限制，不辨認和 MHC 結合的抗原",
+   "γδ TCR 複合體有 CD3γ 或 CD6δ，但沒有 CD3ε",
+   "多數成熟的 γδ T 細胞表現 CD4 或 CD8 其中一個",
+   "γδ T 細胞缺少重要的生物活性，包括溶解目標細胞的能力"
   ]
  },
  {
@@ -75,6 +89,13 @@
    "對。",
    "",
    "對，兩邊都表現。"
+  ],
+  "ozh": [
+   "MHC class I 的主要功能，是把來自細胞質蛋白的胜肽呈現在細胞表面",
+   "MHC class I 和 T 細胞上的 CD8 結合",
+   "人類的 MHC class I 有 HLA-A、HLA-B、HLA-C",
+   "MHC class I 正常只表現在樹突細胞和其他專業抗原呈現細胞",
+   "細胞表現的 MHC class I，來自父母雙方遺傳的基因"
   ]
  },
  {
@@ -104,6 +125,13 @@
    "是外來抗原的路。",
    "沒有這種孔。",
    "它只負責**切**，不負責送。"
+  ],
+  "ozh": [
+   "經由 TAP（抗原處理相關運輸蛋白）幫浦，靠 ATP 運輸",
+   "被動擴散",
+   "受體媒介的胞吞作用",
+   "Through membrane pores",
+   "Via the proteasome"
   ]
  },
  {
@@ -129,6 +157,12 @@
    "不是破壞分子。",
    "會認**外來**抗原的要留下來。負向選擇清掉的是攻擊**自己**的。",
    "是在淋巴結。"
+  ],
+  "ozh": [
+   "消滅認不得自體 MHC 的 T 細胞",
+   "Destroys MHC molecules",
+   "消滅攻擊外來抗原的 CD4+ 細胞",
+   "Activates T cells"
   ]
  },
  {
@@ -153,6 +187,12 @@
    "對，父母的都表現。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "Highly polymorphic than MHC class II genes",
+   "MHC class I 基因是共顯性表現",
+   "MHC class I 把 8–10 個胺基酸的胜肽呈現給 CD8+ 細胞",
+   "缺乏 MHC class I 的病人，很難對抗細菌"
   ]
  },
  {
@@ -177,13 +217,19 @@
    "對。",
    "",
    "對。"
+  ],
+  "ozh": [
+   "通常和 CD3 分子結合來傳訊息",
+   "TCR 基因重組發生在胸腺",
+   "因為沒有體細胞高度突變，TCR 的多樣性遠少於 BCR",
+   "TCR 的 CDR3 區比 CDR1 和 CDR2 變化更大"
   ]
  },
  {
   "id": "m4a-8",
   "source": "考古 W4 上",
   "num": 8,
-  "stem": "The co-receptor for helper T and cytotoxic T cells are and.",
+  "stem": "The co-receptor for helper T and cytotoxic T cells are ____ and ____.",
   "options": [
    "CD3, CD8",
    "CD8, CD3",
@@ -343,6 +389,13 @@
    "HLA-A、B、C 是 class I。",
    "",
    "只有 D。"
+  ],
+  "ozh": [
+   "certain secreted complement components",
+   "自然殺手細胞辨認的自體受體",
+   "all HLA antigen",
+   "主要在巨噬細胞、樹突細胞和 B 細胞上的受體",
+   "以上皆是"
   ]
  },
  {

@@ -256,7 +256,7 @@ herp/w9-20	What is the target of acyclovir, which inhibits herpes simplex virus?
 herp/w9-21	Which virus may cause the fever, cough, sore throat, pharyngitis and cervical adenitis that often occur in the military?	Parainfluenza virus	HPV	Herpes simplex virus	Adenovirus
 herp/w9-22	Which statement about herpesviruses is INCORRECT?	They are double-stranded DNA viruses	Cold sores are caused mainly by HSV-1	After recovery, the patient is immune for life and the disease does not recur	HHV-8 infection causes Kaposi's sarcoma
 herp/w9-23	What do members of the Herpesviridae have in common?	Their genome is double-stranded circular DNA	They establish latent infection	They replicate only in B cells	The virus particles have no envelope
-herp/w9-27	Which DNA virus particle has a circular, double-stranded DNA genome?	Epstein-Barr virus	Human Papillomavirus	Adenovirus	B19(Parvovirus B19)
+herp/w9-27	Which DNA virus particle has a circular, double-stranded DNA genome?	Epstein-Barr virus	Human Papillomavirus	Adenovirus	Parvovirus B19
 herp/ev320	Which statement about the Herpesviridae is INCORRECT?	They are enveloped viruses with linear dsDNA	They replicate and assemble in the nucleus	They become latent after primary infection and can reactivate	They replicate in the cytoplasm and carry their own DNA-dependent RNA polymerase	Gene expression has three stages: IE, E and L
 herp/ev321	Pustular lesions (orf) appear on the hands after contact with sheep. To which family does the pathogen belong?	Herpesviridae	Adenoviridae	Papillomaviridae	Poxviridae（Parapoxvirus）	Parvoviridae
 herp/ev322	Which of the following is NOT a human oncogenic virus?	EBV	HPV-16	HBV	HTLV-1	CMV
@@ -492,7 +492,7 @@ tofl/w13b-15	Which is most likely to cause congenital cataract, heart defects an
 tofl/n33	Which virus is most associated with microcephaly after infection in pregnancy and is spread by Aedes mosquitoes and by sexual contact?	Dengue virus	Zika virus	Japanese encephalitis virus	West Nile virus
 tofl/f114-13	Which diagnostic method is most commonly used to detect Japanese encephalitis virus infection?	IgM test (MAC-ELISA)	RT-PCR	Virus culture	Rapid antigen test
 tofl/f114-14	What do the Togaviridae and Flaviviridae have in common?	They are non-enveloped	They are single-stranded, negative-sense RNA viruses	They are transmitted by arthropods	They have a non-geometric capsid
-tofl/ev324	What is the most common laboratory test when Japanese encephalitis (JEV) is suspected?	IgM capture ELISA	Tzanck smear	Heterophile antibody test	Weil-Felix test	Rapid stool antigen test
+tofl/ev324	What is the most common laboratory test when Japanese encephalitis (JEV) is suspected?	IgM capture ELISA on serum or cerebrospinal fluid	Tzanck smear	Heterophile antibody test	Weil-Felix test	Rapid stool antigen test
 tofl/ev325	What do the Togaviridae and Flaviviridae have in common?	They are non-enveloped	They have a (−)ssRNA genome	Most members are transmitted by arthropods (mosquitoes), i.e., they are arboviruses	They replicate in the nucleus	They have a segmented genome
 tofl/d-mic-tofl-1	A patient in Taiwan with suspected dengue has headache and fever. Which drug should be avoided?	Antiemetics	Oral electrolytes	acetaminophen	Aspirin or ibuprofen
 tofl/d-mic-tofl-2	What is the greatest concern for the fetus when a pregnant woman is infected with Zika virus?	Polydactyly	Cataract plus patent ductus arteriosus	Cleft palate	Microcephaly

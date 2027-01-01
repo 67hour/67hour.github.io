@@ -223,6 +223,12 @@
    "這叫紋狀體。",
    "這只是蒼白球。",
    "沒有這個組合名稱。"
+  ],
+  "ozh": [
+   "Putamen and globus pallidus",
+   "Putamen and caudate nucleus",
+   "蒼白球的外節和內節",
+   "Caudate nucleus and globus pallidus"
   ]
  },
  {
@@ -627,9 +633,9 @@
   "stem": "Lambert-Eaton myasthenic syndrome results from:",
   "options": [
    "Reduced production of postsynaptic nicotinic cholinergic receptors",
-   "Binding of antibodies to the presynaptic voltage gated Na+ ion channels leading to the reduction of aaaathe amount of acetylcholine released",
-   "Binding of antibodies to the presynaptic voltage gated Ca2+ ion channels leading to the reduction aaaaof the amount of acetylcholine released",
-   "Binding of antibodies to the presynaptic voltage gated Ca2+ ion channels leading to the reduction aaaaof postsynaptic membrane potential and the reduced response"
+   "Binding of antibodies to the presynaptic voltage gated Na+ ion channels leading to the reduction of the amount of acetylcholine released",
+   "Binding of antibodies to the presynaptic voltage gated Ca2+ ion channels leading to the reduction of the amount of acetylcholine released",
+   "Binding of antibodies to the presynaptic voltage gated Ca2+ ion channels leading to the reduction of postsynaptic membrane potential and the reduced response"
   ],
   "answer": 2,
   "explain": "抗體打**突觸前的電壓門控鈣通道**，愈用反而愈有力。重症肌無力相反。",
@@ -640,6 +646,12 @@
    "不是鈉通道。",
    "",
    "通道對了，但問題在 ACh 放得少，不是突觸後。"
+  ],
+  "ozh": [
+   "Reduced production of postsynaptic nicotinic cholinergic receptors",
+   "抗體接上突觸前電位控制的 Na⁺ 通道，讓乙醯膽鹼的釋放量減少",
+   "抗體接上突觸前電位控制的 Ca²⁺ 通道，讓乙醯膽鹼的釋放量減少",
+   "抗體接上突觸前電位控制的 Ca²⁺ 通道，讓突觸後膜電位降低、反應變小"
   ]
  },
  {
@@ -780,6 +792,13 @@
    "對。",
    "",
    "對，用 GABA。"
+  ],
+  "ozh": [
+   "網狀脊髓徑和前庭脊髓徑屬於錐體外系統",
+   "紅核脊髓徑在下腦幹交叉到對側",
+   "基底核包括尾狀核、殼核、蒼白球、黑質",
+   "巴金森氏症是黑質過度活化造成的",
+   "新紋狀體和黑質之間是抑制性路徑"
   ]
  },
  {
@@ -824,6 +843,12 @@
    "",
    "是網狀脊髓徑的起點。",
    "B 對。"
+  ],
+  "ozh": [
+   "Raphe nucleus",
+   "somatosensory cortex",
+   "medullary reticular formation",
+   "以上皆非"
   ]
  },
  {
@@ -956,6 +981,13 @@
    "",
    "對。",
    "對。"
+  ],
+  "ozh": [
+   "梭內肌纖維有兩種",
+   "動態反應由核袋纖維引起",
+   "核袋纖維的數目比核鏈纖維多很多",
+   "γ 動態由 γ 運動纖維活化核袋纖維引起",
+   "靜態牽張反射，由初級和次級末梢持續傳來的靜態訊號引起"
   ]
  },
  {
@@ -1007,6 +1039,13 @@
    "對，前角細胞是下運動神經元。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "控制有目的的隨意動作",
+   "Known as the descending pathways.",
+   "投射到骨骼肌的體運動神經元，叫下運動神經元",
+   "離開皮質後，穿過內囊後肢，往下經過腦幹，形成延腦錐體",
+   "終止在脊髓灰質中間區的運動神經元"
   ]
  },
  {

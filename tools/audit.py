@@ -73,7 +73,7 @@ for s,c,L in ch:
             if len(P)!=5 or not all(P) or P[2].count(" > ")<2 or not P[-1].startswith("來源|"):A["案例格式不完整"].append(at)
             for x in ks:
                 if x not in SRC:A["引用不存在的來源"].append(f"{at}：{x}")
-        sent+=len([x for x in re.split("[。；;]",re.sub(r"^(::\w+|## .*|依據.*)","",l)) if len(x.strip())>5]) if not l.startswith(("::case","::q","::img","::real","::draw","::pic")) else 0
+        sent+=len([x for x in re.split("[。；;]",re.sub(r"^(::\w+|## .*|依據.*)","",l)) if len(x.strip())>5]) if not l.startswith(("::case","::q","::img","::real","::draw","::pic","::svg")) else 0
     for m in re.findall(r"\[\[([^\]]+)\]\]",t):
         p=m.split("/")
         if (len(p)>1 and tuple(p[-2:]) not in chaps) or (len(p)==1 and p[0] not in allc):A["連結的章節不存在"].append(f"{at}：{m}")

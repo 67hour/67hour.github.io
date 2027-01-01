@@ -3,3 +3,140 @@ over/gt-over-2	Adding drug B shifts drug A's curve right without lowering the ma
 over/gt-over-3	Which best predicts survival in most cancers?	Histologic grade	TNM stage	Tumor color	Presence of fever
 over/gt-over-4	Pleural fluid with protein 4.5 g/dL, high LDH and many leukocytes most suggests	heart failure	cirrhosis	parapneumonic effusion	nephrotic syndrome
 over/gt-over-5	In a smoker, ciliated columnar epithelium becomes orderly squamous epithelium. This is	metaplasia	dysplasia	carcinoma in situ	hyperplasia
+over/gt-over-p1	=
+over/gt-over-p2	This gross photograph is from a 65-year-old woman. Which morphologic change is most likely?
+over/gt-over-p3	=
+over/gt-over-p4	=	=	=	=	=	=
+over/gt-over-p5	=
+over/gt-over-p6	=
+over/gt-over-p7	=
+over/gt-over-p8	=
+over/gt-over-p9	=
+over/gt-over-p10	=
+over/gt-over-p11	=
+over/gt-over-p12	A 61-year-old man has had rising AST and ALT for a week, with leg oedema up to the knees and raised jugular venous pressure. The cut surface of his liver is shown, mottled red and yellow like a nutmeg. Which underlying condition is most likely?
+over/gt-over-p13	A 70-year-old man bedridden for three weeks after a stroke suddenly becomes dyspnoeic and sweaty when he first gets up, and cannot be resuscitated. The image shows a grey clot at the bifurcation of the pulmonary artery (arrows). Which risk factor contributed most?
+over/gt-over-p14	A 70-year-old man with diabetes died of an acute myocardial infarction. His opened aorta is shown, with ulcerated, calcified plaques and thrombus. Which complication was he most likely to have had during life?
+over/gt-over-p15	A 49-year-old man with congestive heart failure develops pleuritic chest pain two weeks after pneumonia. The lesions are shown: dark red areas at the edge of the lung. What has most likely happened?
+over/gt-over-p16	A 58-year-old man with severe atherosclerosis is pain-free two weeks after an angina attack, but a small epicardial artery now looks as shown: filled with tissue and containing several small channels. What is this called?
+over/gt-over-o0	Which cell is NOT a main target of HIV infection?	CD4 T cell	Neutrophil	Macrophage	Dendritic cells
+over/gt-over-o1	Which pairing of herpesvirus and disease is WRONG?	Herpes simplex virus type 1 (HSV-1): herpes encephalitis	Epstein-Barr virus (EBV): mononucleosis	Varicella-zoster virus (VZV): shingles	Human herpesvirus 6 (HHV-6): herpangina
+over/gt-over-o2	What is most often found in patients with allergic diseases such as asthma or atopic dermatitis?	Many IL-5-secreting T cells and high serum IgA	Many IL-5-secreting T cells and high serum IgE	Many IFN-γ-secreting T cells and high serum IgA	Many IFN-γ-secreting T cells and high serum IgE
+over/gt-over-o3	Which drug's main receptor is inside the cell rather than on the cell membrane?
+over/gt-over-o4	Besides redness, swelling, heat and pain, what is the fifth clinical sign of acute inflammation?	Leukocytic exudation	Ulcer	Loss of function	Massive bleeding
+over/gt-over-o5	Which is an internal (cellular) source of free radicals?	X-ray exposure	Carbon tetrachloride	Arsenic	Metabolism
+over/gt-over-o6	What can cause metastatic calcification?	Atherosclerosis	Tuberculosis	Thyroid cancer	Hyperparathyroidism
+over/gt-over-o8	What are Mallory bodies made of?	Fibrin	Fat	Virus	Intermediate filaments
+over/gt-over-o11	What do Russell bodies (seen in plasma cells) contain?	Fat	Viral inclusions	Immunoglobulin	Amyloid
+over/gt-over-o10	Which of the following shows that cell injury is irreversible?	Cellular swelling	Fatty change	Leakage of lysosomal enzymes	Endoplasmic reticulum swelling
+over/gt-over-o94	Which is an irreversible cell change?	Fatty change	Nuclear fragmentation	Mitochondrial swelling	Cell swelling
+over/gt-over-o26	Which is a reversible change of cell injury?
+over/gt-over-o12	Karyorrhexis means that the nucleus:	Becomes smaller	Condenses	Dissolves	Breaks into small pieces
+over/gt-over-o98	In necrosis, pyknosis is:	A smaller nucleus with loose chromatin	A smaller nucleus with condensed chromatin	A larger nucleus with loose chromatin	A larger nucleus with condensed chromatin
+over/gt-over-o102	Which statement about necrosis is WRONG?	With H&E stain, the cytoplasm of necrotic cells is more basophilic than normal	Cytoplasmic vacuoles appear because organelles are digested	Pyknosis can be seen in apoptotic cell death	Myelin figures can be seen in necrotic cells
+over/gt-over-o14	Which is NOT a feature of apoptosis?	The cell swells and dies with inflammation	Crescent-shaped condensed chromatin at the edge of the nucleus	Endonuclease activation	The cell and nucleus break into fragments
+over/gt-over-o24	Which is NOT a change of apoptosis?	Eosinophilic cytoplasm	Cytoplasm breaking into bodies	Cloudy swelling	Cell shrinkage
+over/gt-over-o18	What is the typical sign of apoptosis?	Holes in the cell membrane	Loss of the nucleus	Activation of lytic enzymes	DNA fragmentation
+over/gt-over-o19	What is the order of changes in apoptosis?	Cell shrinkage → DNA fragmentation → chromatin condensation → apoptotic bodies	DNA fragmentation → cell shrinkage → chromatin condensation → apoptotic bodies	Cell shrinkage → chromatin condensation → apoptotic bodies → DNA fragmentation	Cell shrinkage → chromatin condensation → DNA fragmentation → apoptotic bodies
+over/gt-over-o22	In which situation is apoptosis NOT common?	Late secretory phase of normal endometrium	Infarction	Basal cell carcinoma of the face	Intestinal epithelium
+over/gt-over-o23	Which is a main gene that regulates apoptosis?
+over/gt-over-o95	Cell death during natural cell growth and tissue development is which process?	Autolysis	Apoptosis	Necrosis	Phagocytosis
+over/gt-over-o15	Except in the brain, which histological pattern does infarction usually show?	Caseous necrosis	Liquefactive necrosis	Coagulative necrosis	Gangrenous necrosis
+over/gt-over-o80	Which type of necrosis follows blockage of a cerebral artery?	Coagulative necrosis	Caseous necrosis	Liquefactive necrosis	Enzymatic fat necrosis
+over/gt-over-o16	In acute haemorrhagic pancreatitis, opaque white patches appear on the omentum. Which pathological change is this?	Caseous necrosis	Liquefactive necrosis	Fat necrosis	Coagulative necrosis
+over/gt-over-o97	In which tissue state do calcium salts deposit most easily?	Fat necrosis	Coagulative necrosis	Liquefactive necrosis	Granulation tissue
+over/gt-over-o21	In which condition is caseous necrosis most common?	Stroke	Myocardial infarction	Fungal infection	Tuberculosis
+over/gt-over-o92	A 55-year-old man dies 12 hours after severe chest pain. A left ventricular section has a redder area where myocardial cells have lost their nuclei and striations, without obvious bleeding or inflammatory cells. What is the most likely cause?	Viral infection	Coronary artery occlusion	Gunshot wound	Sepsis
+over/gt-over-o17	Which is metastatic calcification?	Calcific aortic stenosis	Psammoma bodies in papillary thyroid carcinoma	Calcified old tuberculosis	Gastric mucosal calcification in hypercalcaemia
+over/gt-over-o79	Where is metastatic calcification from hypercalcaemia LESS common?	Stomach	Liver	Lung	Kidney
+over/gt-over-o89	At autopsy of a 72-year-old man, calcium salts are found in the gastric mucosa, renal interstitium, alveolar walls and arteries. Which condition best explains this?	Normal ageing	End-stage renal disease	Disseminated tuberculosis	Arteriosclerosis
+over/gt-over-o20	Which pigment often builds up in cells after free radical injury?
+over/gt-over-o91	Where does lipofuscin come from?	Melanin	Iron	Bilirubin	Lipid peroxidation
+over/gt-over-o28	In which state do cells accumulate lipofuscin?	Atrophy	Hypertrophy	Hyperplasia	Metaplasia
+over/gt-over-o85	The heart of an 85-year-old is yellow-brown and weighs about 180 g. What is the most likely histological finding?	Myocardial hypertrophy	Lipofuscin deposition	Iron deposition	Fatty change
+over/gt-over-o104	Which statement about pigments is WRONG?	Tattoo pigment lies in the epidermis	Tattoo pigment usually does not cause inflammation	Lipofuscin does not injure the cell or affect its function	Lipofuscin is a sign of free radical injury and lipid peroxidation
+over/gt-over-o87	A 60-year-old miner has dry cough and chest pain. Sections show black pigment in the lung, pleura and lymph nodes. What is the most likely pathological diagnosis?	Anthracosis	Silicosis	Lung cancer	Melanoma
+over/gt-over-o109	Which statement about steatosis is WRONG?	It is abnormal accumulation of cholesterol in parenchymal cells	Hepatic steatosis is common in diabetes	A rise in NADH is one way alcohol causes steatosis	Hepatic steatosis is also common in protein malnutrition
+over/gt-over-o25	Why may reperfusion of ischaemic tissue speed up cell death?	It lowers protein synthesis in the cell	It raises intracellular catalase activity	It increases intracellular oxygen free radicals	It lowers oxidative phosphorylation
+over/gt-over-o27	Which of the following helps against oxidative damage (anti-ageing)?
+over/gt-over-o83	Which of the following increases free radical production?	Catalase	Oxidase	Superoxide dismutase	Glutathione peroxidase
+over/gt-over-o103	Which change is LEAST likely in hypoxic cells?	Sodium and water enter the cell	Intracellular pH falls	Calcium flows out of the cell	Intracellular ATP falls
+over/gt-over-o105	In cell injury, calcium influx does NOT cause which change?	Reduced phospholipase activity	Protein phosphorylation	Detachment of the cytoskeleton	Cell membrane damage
+over/gt-over-o82	Which is NOT a feature of ischaemic cell injury?	Lower pH	Less carbohydrate	Less protein	Less lipid
+over/gt-over-o90	After removal of both testes, which change is most likely in the prostatic epithelium?	Necrosis	Hyperplasia	Atrophy	Metaplasia
+over/gt-over-o96	A 25-year-old man has a left femoral fracture treated in a cast. After several weeks without moving the leg, it has become thinner. What best explains the muscle change?	Apoptosis	Atrophy	Hypoplasia	Dystrophy
+over/gt-over-o108	Which statement about atrophy is WRONG?	Some tissues already undergo atrophy in the embryo	In atrophy the cells become smaller but never fewer	Senile atrophy of the brain is mainly due to reduced blood supply	Lipofuscin can be seen in some atrophic organs
+over/gt-over-o100	During pregnancy, hormones make uterine smooth muscle cells undergo:	Hyperplasia without hypertrophy	Hypertrophy without hyperplasia	Both hyperplasia and hypertrophy	Neither hyperplasia nor hypertrophy
+over/gt-over-o106	Which change is most likely in the breast during pregnancy?	Stromal fibrosis	Ductal epithelium squamous metaplasia	Acinic cell dysplasia	Lobular hyperplasia
+over/gt-over-o88	A middle-aged man who has smoked for 10 years has chronic cough, and his bronchial epithelium is squamous. What is this change most likely to be?	Atrophy	Metaplasia	Dysplasia	Cancer
+over/gt-over-o110	In a patient with gastroesophageal reflux, biopsy of the lower esophagus shows benign columnar epithelium. What is the most likely change?	Dysplasia	Hyperplasia	Metastasis	Metaplasia
+over/gt-over-o111	Which is NOT an example of metaplasia?	Smoking: bronchial epithelium replaced by squamous epithelium	Gastroesophageal reflux: esophageal epithelium replaced by columnar epithelium	Bladder infection: bladder epithelium replaced by transitional epithelium	Acidic environment: endocervical epithelium replaced by squamous epithelium
+over/gt-over-o107	The bone in a lesion of myositis ossificans is most likely due to which change?	Dysplasia	Hyperplasia	Atrophy	Metaplasia
+over/gt-over-o101	Which cell does NOT belong to the permanent tissues?	Neurons	Skeletal muscle cells	Smooth muscle cells	Cardiac muscle cells
+over/gt-over-o99	Which cell regenerates best?	Hepatocyte	Muscle cell	Neuron	Cardiac muscle cell
+over/gt-over-o33	What is the purpose of the neutrophil respiratory burst?	To adhere to endothelium	To kill bacteria	To increase bone marrow production	To opsonise bacteria	To engulf bacteria
+over/gt-over-o34	An 8-year-old girl has fever and pharyngitis caused by Streptococcus pyogenes. Pyrogens most likely increase which of the following?	Hageman factor	Immunoglobulin E	IL-12	Nitric oxide	Prostaglandin
+over/gt-over-o43	A patient with bacterial meningitis has a fever of 39.2 ℃ and many neutrophils in the cerebrospinal fluid. Which substance most likely causes the fever?	Bradykinin	Leukotriene B₄	Histamine	Lipoxin A₄	TNF
+over/gt-over-o45	Which statements about inflammatory mediators are correct? 1 All are made by cells and stored in granules. 2 All cause inflammation. 3 They can cause systemic effects of inflammation. 4 Prostaglandins dilate blood vessels.	1 and 2	3 and 4	1, 3 and 4	1, 2 and 3
+over/gt-over-o35	Stitches are removed one week after a caesarean section. What is the state of the wound?	Collagen breakdown exceeds synthesis	Granulation tissue is still present	Its strength will not increase any more	Type IV collagen predominates	Its strength is already 80% of normal
+over/gt-over-o36	A patient on long-term steroids has a wound that is still healing poorly after one month. What is most likely lacking?	Collagen deposition	VEGF production	Neutrophil infiltration	Re-epithelialisation	Serine protease
+over/gt-over-o39	Two months after a cut on the hand was sutured, a raised, nodular, disfiguring scar has formed. What is this process called?	Granulation tissue	Wound contraction	Hyperplasia	Keloid formation	Healing by second intention
+over/gt-over-o64	Which is most often accompanied by severe generalised oedema?	Systemic bacterial infection	Severe right heart failure	Deep vein thrombosis of the leg	Cirrhosis
+over/gt-over-o62	A 7-year-old boy has heavy proteinuria and oedema of the eyelids and ankles that improves with diuretics. Which change most likely worsens the oedema?	Less aldosterone	Less antidiuretic hormone	Less renin	More albumin	More cortisol	More total body sodium
+over/gt-over-o49	Three days after an anterior myocardial infarction, a patient becomes severely breathless, the ejection fraction falls sharply and he dies. What is the lung most likely to show?	Congested alveolar capillaries with fibrin and neutrophils in the alveoli	Congested alveolar capillaries with transudate in the alveoli	Fibrosis of the alveolar walls with haemosiderin-laden macrophages	Multiple subpleural haemorrhagic necrotic areas	Pus in the pleural cavity	Pus in the main bronchi
+over/gt-over-o133	Five days after acute myocardial infarction, a 65-year-old man becomes breathless. X-ray shows hazy lungs and a left pleural effusion. What is the most likely cause?
+over/gt-over-o46	A shaving cut stops bleeding within seconds. What first reduces the bleeding?	Protein C activation	Vasoconstriction	Platelet aggregation	Neutrophil chemotaxis	Fibrin polymerisation
+over/gt-over-o50	A young woman has frequent nosebleeds and heavy periods. PT, aPTT and platelet count are normal but vWF activity is low. Which step is impaired?	Vasoconstriction	Platelet adhesion	Platelet aggregation	Prothrombin production	Prothrombin inhibition	Fibrin polymerisation
+over/gt-over-o59	Which step of haemostasis is mainly affected by low-dose aspirin?	Platelet adhesion to collagen	Platelet aggregation	Tissue factor production	vWF synthesis	Antithrombin III synthesis
+over/gt-over-o58	Which substance inhibits platelet activation and limits the thrombus to the injured site?	Phospholipid	Platelet-activating factor	Prostacyclin (PGI₂)	t-PA	Thrombomodulin	Thromboxane
+over/gt-over-o54	Which substance binds thrombin so that it activates protein C instead, stopping the thrombus from spreading?	Calcium	Fibrin	Platelet factor 4	Prothrombin	Thrombomodulin	TNF
+over/gt-over-o47	A 55-year-old woman has had a swollen left leg for a week, and venography shows deep vein thrombosis. What is the most likely mechanism?	Turbulence	Nitric oxide release	Taking aspirin	Hypercalcaemia	Prolonged immobility
+over/gt-over-o51	A 25-year-old woman has had repeated deep vein thrombosis and pulmonary embolism for ten years. PT, aPTT and platelets are normal. What is the most likely cause?	Factor V mutation	Antithrombin III deficiency	Protein C mutation	Hyperhomocysteinaemia	Smoking
+over/gt-over-o52	A 76-year-old woman has been in hospital for two weeks with a femoral fracture, and her left calf is swollen and painful. Which complication is most likely next?	Gangrene of the foot	Thigh haematoma	Disseminated intravascular coagulation	Pulmonary thromboembolism	Fat embolism
+over/gt-over-o66	Two hours after giving birth, a 32-year-old woman suddenly has generalised petechiae, dyspnoea and shock. What is the most characteristic lung finding?	Severe oedema	Lanugo hair and squamous cells in small vessels	Widespread haemorrhage	Marked inflammatory cell infiltration
+over/gt-over-o63	In which organ is ischaemic infarction LEAST common?	Brain	Heart	Spleen	Liver
+over/gt-over-o67	Which statement about infarction is correct?	In the kidney it is usually red	In the small intestine it is usually white	In the heart it is usually anaemic (white)	In the brain it is usually haemorrhagic
+over/gt-over-o53	One hour after an abdominal gunshot wound, a 19-year-old man has tachycardia, cold clammy skin and a blood pressure of 80/30. What is most likely within two days?	Acute hepatic infarction	Basal ganglia haemorrhage	Passive congestion of the kidney	Diffuse alveolar damage in the lungs	Gangrene of the lower leg
+over/gt-over-o55	A 78-year-old woman falls and hits the back of her head. After 24 hours she is increasingly drowsy, and CT shows a subdural collection pressing on the left brain. What is this collection of blood called?	Hematoma	Purpura	Congestion	Petechia	Ecchymosis
+over/gt-over-o65	What is the most important haemodynamic mechanism of septic shock?	Systemic vasodilation	Increased vascular resistance	Heart failure	Arterial spasm
+over/gt-over-o57	A 61-year-old woman has a fever of 38.4 ℃, blood pressure 85/40, marked peripheral vasodilation and high lactate. Which finding is most related to the cause?	Raised CK	Low PO₂	Blood culture growing Escherichia coli	Raised BUN	Low haematocrit
+over/gt-over-o78	Most foam cells in an atheroma come from which cells?	Blood monocytes	Endothelial cells	Lymphocytes	Polymorphonuclear leukocytes
+over/gt-over-o154	What do parasympathomimetic drugs activate through M₂ receptors?	Gq protein	Gi protein	Gs protein	Sodium channel
+over/gt-over-o162	Which pairing of receptor and G protein is WRONG?
+over/gt-over-o164	Which receptor does NOT act through cAMP?
+over/gt-over-o160	Which receptor controls contraction of the ciliary muscle of the eye?
+over/gt-over-o155	Which enzyme converts L-dopa into dopamine in the body?
+over/gt-over-o156	Which effect is produced by methoxamine (an α₁ agonist)?
+over/gt-over-o157	Which is NOT a typical cholinergic effect?	Miosis	Slower heart rate	Longer A-V conduction time	Less glandular secretion
+over/gt-over-o158	Which of the following inhibits acetylcholine synthesis?
+over/gt-over-o159	Which of the following cleaves SNAP (synaptosome-associated protein) in cholinergic nerves?
+over/gt-over-o161	Which step of autonomic transmission is affected by α-latrotoxin?
+over/gt-over-o165	Which of the following blocks action potential propagation?
+over/gt-over-o163	Which glaucoma drug reduces secretion of aqueous humor?
+over/gt-over-o192	Which drug causes the longest mydriasis and cycloplegia when applied to the eye?
+over/gt-over-o175	Which drug is NOT suitable for Alzheimer's disease?
+over/gt-over-o176	Which tissue does NOT contain nicotinic acetylcholine receptors?	Sympathetic ganglia	Parasympathetic ganglia	Skeletal muscle cells	Cardiac muscle cells
+over/gt-over-o177	The nicotinic receptor is itself an ion channel. Which ion flow is correct?	Sodium out, potassium in	Calcium out, sodium in	Potassium out, sodium in	Potassium out, calcium in
+over/gt-over-o171	Which drug is likely to cause malignant hyperthermia when used with halothane?
+over/gt-over-o178	Which drug treats malignant hyperthermia caused by succinylcholine plus halothane?
+over/gt-over-o179	Which drug reduces the effect of d-tubocurarine when used with it?	Aminoglycoside antibiotics	The inhaled anaesthetic isoflurane	Calcium channel blockers	Cholinesterase Inhibitors
+over/gt-over-o190	How does the neuromuscular blocker pancuronium work?	It blocks acetylcholine release	It inhibits cholinesterase	It blocks nicotinic acetylcholine receptors at the motor end-plate	It blocks muscarinic acetylcholine receptors at the motor end-plate
+over/gt-over-o196	Which drug relaxes muscle WITHOUT binding to the nicotinic receptor?
+over/gt-over-o201	Which drug acts only briefly because plasma cholinesterase breaks it down?
+over/gt-over-o198	Which statement is correct?	Malignant hyperthermia is due to massive sodium release from the sarcoplasmic reticulum of skeletal muscle	Succinylcholine may cause hyperkalaemia in burn patients	Trimethaphan is a competitive ganglionic agonist	Trimethaphan selectively affects transmission in parasympathetic ganglia
+over/gt-over-o197	Which drug blocks nicotinic receptors and was once used for hypertensive emergencies during surgery?
+over/gt-over-o200	Which is NOT an effect of ganglion blockers?
+over/gt-over-o202	Which statement about the muscle relaxant rocuronium is WRONG?	It is usually given by mouth	It is a nondepolarizing neuromuscular blocking drug	Neostigmine can antagonise its effect	It can be metabolised by the liver
+over/gt-over-o166	Which drug contracts uterine smooth muscle most strongly?
+over/gt-over-o206	Chemotherapy such as cisplatin often causes nausea and vomiting. Which drug can relieve this?
+over/gt-over-o207	Ondansetron prevents vomiting mainly by blocking which receptor?
+over/gt-over-o208	In which phases of the cell cycle do 6-MP and vincristine mainly act, respectively?	G0 and M phases	S and M phases	M and S phases	S and G0 phases	Both act in S phase
+over/gt-over-o209	Which anticancer drug inhibits microtubule polymerisation and arrests cells in M phase?
+over/gt-over-o185	=	Doxorubicin	Paclitaxel	Irinotecan	Daunorubicin	Etoposide (VP-16)
+over/gt-over-o210	Which anticancer drug must first be metabolised by liver enzymes into active metabolites and the toxic product acrolein?
+over/gt-over-o211	Which drug can be given together with anthracyclines to reduce their cardiotoxicity?
+over/gt-over-o212	Which anticancer drug is NOT an antibody?
+over/gt-over-o213	Which drug is suitable for HER2+ breast cancer?
+over/gt-over-o214	Trastuzumab can treat breast cancer because it blocks which receptor?
+over/gt-over-o217	Which drug works LESS well when used alone in premenopausal ER+ breast cancer?
+over/gt-over-o216	Which is NOT a strategy of cancer treatment?	Differentiation	Inhibiting excessive proliferation of tumour cells	Inducing tumour cells to die by apoptosis	Promoting angiogenesis

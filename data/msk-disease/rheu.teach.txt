@@ -12,6 +12,8 @@
 | 治療 | **減重、運動**、藥膏 NSAID、換關節 | **越早越好：methotrexate** |
 OA 是**先掉軟骨基質**，再傷下面的骨頭。膝 OA **不鼓勵一直爬樓梯**，練**股四頭肌**。
 **RA 手的變形**：尺側偏移、天鵝頸、鈕扣指。**C1–C2 不穩**：插管前要照頸椎。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Osteoarthritis_left_knee.jpg/960px-Osteoarthritis_left_knee.jpg|960x1194@James Heilman, MD@CC BY-SA 3.0|退化性關節炎|關節縫變窄（**一邊比較窄**）、骨刺、軟骨下變白。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Rheumatoide_Arthritis_der_Hand_65W_-_CR_ap_-_001.jpg/960px-Rheumatoide_Arthritis_der_Hand_65W_-_CR_ap_-_001.jpg|960x1323@Hellerhoff@CC BY-SA 4.0|類風濕性關節炎|MCP、PIP 和手腕關節縫**平均**變窄、骨頭被咬掉一角、手指歪向尺側。DIP 多半沒事。
 ::pts |退化性關節炎最早是**軟骨基質流失**。 || OA 的 **ESR 要 <40**，太高要想發炎性。 || Kellgren–Lawrence：**1 可疑骨刺**、2 確定骨刺、3 間隙變窄、4 幾乎沒間隙。 || 膝蓋退化的人，爬樓梯**膝蓋壓力是體重 3 倍**；改游泳、騎車、直腿抬高。 || 類風濕 X 光最早：**關節旁骨質變淡**、軟組織腫；侵蝕是後來。
 ::q mk-rheu-1,mk-rheu-2
 ## 2. RA 用藥
@@ -27,6 +29,7 @@ RA 外：肺纖維化、結節、**Felty**（脾大＋中性球低）、心血�
 ## 3. 僵直性脊椎炎一族（HLA-B27）
 年輕男、背痛超過 3 個月、**動了好、躺著更痛**；**葡萄膜炎**；**竹節狀**脊椎；薦髂關節 MRI 早期就看得到。**第一線 NSAID**，再來抗 TNF、抗 IL-17。
 **乾癬性關節炎**：**DIP、香腸指、指甲凹點、筆套杯**變形。
+::real https://upload.wikimedia.org/wikipedia/commons/b/b0/Bamboo_spine_ankylosing_spondylitis.jpg|452x712@Stevenfruitsmaak@CC BY-SA 3.0|竹竿脊椎|椎體之間長出骨橋，整條連在一起像竹子，所以彎不下去，輕輕一摔就斷。
 ::pts |**Secukinumab** 抗 **IL-17A**：乾癬、僵直性脊椎炎。
 ::q mk-rheu-3
 ## 4. 痛風
@@ -34,6 +37,7 @@ RA 外：肺纖維化、結節、**Felty**（脾大＋中性球低）、心血�
 ::vs 急性發作|**NSAID、colchicine、類固醇**三選一；腎不好用類固醇。**已經在吃的降尿酸藥不要停** || 長期降尿酸|一年兩次以上、有痛風石、有腎結石就吃；目標 **<6 mg/dL**
 降尿酸：**febuxostat、allopurinol**（台灣先驗 **HLA-B\*5801**，陽性會致命皮膚反應）、benzbromarone（促進排出）。開始吃的前 3～6 個月加低劑量 colchicine 預防發作。
 **假痛風**：老人膝蓋，**菱形、弱正**雙折射；軟骨鈣化；要找副甲狀腺亢進、血色素沉著、低血鎂。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Gout_-_monosodium_urate_crystals_in_joint_fluid_(1).jpg/960px-Gout_-_monosodium_urate_crystals_in_joint_fluid_(1).jpg|960x741@Ed Uthman@CC BY 2.0|痛風的尿酸結晶|偏光下是細針狀；長軸和補償片的慢軸**平行時是黃色**，叫負雙折射。假性痛風是短短的菱形、平行時藍色。
 ::pts |痛風最愛**大腳趾根（第一蹠趾關節）**。 || **Febuxostat、allopurinol** 擋 **xanthine oxidase**，少做尿酸。 || **Sulfinpyrazone、probenecid** 幫忙排尿酸；低劑量 aspirin 反而留住。 || **Allopurinol**：HLA-B*5801 的人會 **SJS**，臺灣人用前先驗。
 ::q mk-rheu-4,mk-rheu-5
 ## 5. 骨質疏鬆
@@ -50,6 +54,8 @@ RA 外：肺纖維化、結節、**Felty**（脾大＋中性球低）、心血�
 | Teriparatide、romosozumab | 造骨；romosozumab 避開近期心梗、中風 |
 | Raloxifene | 脊椎；血栓 |
 鈣、維生素 D、負重運動、防跌。
+::svg osteop|540x316|骨小樑變細又斷掉|數量變少、接不起來，一點力就垮。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Compression_Fracture_Healing,_X-ray_&_Life_Expectancy_-_Natomy.jpg/960px-Compression_Fracture_Healing,_X-ray_&_Life_Expectancy_-_Natomy.jpg|960x1280@Natomy@CC BY-SA 4.0|椎體壓迫性骨折|左邊正常，右邊前緣被壓扁，側面看像楔形。身高變矮、駝背就要想到它。
 ::pts |T 值是**和年輕人平均差幾個標準差**，不是密度本身。 || 骨鬆是**全身**的病。 || 髖骨骨折一年後，**不到一半**能像以前那樣走，約兩成會死。 || 骨鬆治療後大約**兩年**照一次 DXA。 || FRAX **主要骨折 ≥20% 或髖部 ≥3%**：治療。 || **Teriparatide 每天打一點點** PTH：刺激造骨多過破骨。 || **Denosumab 也會**下顎骨壞死、非典型股骨骨折。 || DXA 是「面積」密度：**g／cm²**。 || FRAX 高就**可以治療**，不一定要 T ≤ −2.5。 || 口服雙磷酸鹽要空腹、喝水、坐 30 分鐘，**很多人吃不久**。 || **太瘦**才是骨鬆的危險。 || Strontium **兩邊都有**：幫造骨、擋破骨。（因心血管風險多已停用）
 ::q mk-rheu-6
 ## 6. 纖維肌痛症

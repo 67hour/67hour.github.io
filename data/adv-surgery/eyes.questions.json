@@ -192,7 +192,14 @@
    "這一項符合，不是答案。",
    "這句是對的。"
   ],
-  "zh": "哪一個不是甲狀腺眼症的表現？a 亢進 b 低下 c 凸眼 d 眼皮下垂 e 複視 f 眼皮後縮"
+  "zh": "哪一個不是甲狀腺眼症的表現？a 亢進 b 低下 c 凸眼 d 眼皮下垂 e 複視 f 眼皮後縮",
+  "ozh": [
+   "b",
+   "d",
+   "bd",
+   "bde",
+   "以上都可能是表現"
+  ]
  },
  {
   "id": "as-eyes-o181",
@@ -805,7 +812,7 @@
   "id": "as-eyes-o176",
   "source": "歷屆考古",
   "num": 3,
-  "stem": "診斷原田病（Vogt-Koyanagi-Harada‟s disease, VKH）的初期症狀，不包括下列何者？",
+  "stem": "診斷原田病（Vogt-Koyanagi-Harada’s disease, VKH）的初期症狀，不包括下列何者？",
   "options": [
    "皮膚症狀 erythemanodosum 皮疹",
    "Bilatera 前後房虹彩炎（panuveitis）",

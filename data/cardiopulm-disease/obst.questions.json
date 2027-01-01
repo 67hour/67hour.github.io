@@ -1315,5 +1315,88 @@
    "都是急性",
    ""
   ]
+ },
+ {
+  "id": "cd-obst-p1",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "一位 54 歲男性有抽菸史，長期咳嗽且多黃痰已有多年，肺部電腦斷層如圖。最可能的診斷為何？",
+  "options": [
+   "慢性支氣管炎",
+   "肺膿瘍",
+   "支氣管擴張症",
+   "肺氣腫"
+  ],
+  "answer": 2,
+  "explain": "一串串像葡萄的洞，**每個洞都有壁，旁邊跟著一顆白點（動脈）**，像戒指，叫 **signet ring sign**，是**支氣管擴張症（bronchiectasis）**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "CT 上支氣管不會擴成這樣",
+   "膿瘍是一個厚壁的洞，裡面有氣液平面",
+   "",
+   "肺氣腫是黑色的破洞，沒有明顯的壁"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Massive_Bronchiektasen_-_CT_LF_axial_001.jpg/960px-Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+  "by": "Hellerhoff",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-obst-p2",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "下圖中 A 為正常的 flow-volume curve，下列敘述何者正確？",
+  "options": [
+   "B 是 obstructive ventilatory defect，C 是 restrictive ventilatory defect",
+   "B 是 restrictive ventilatory defect，C 是 obstructive ventilatory defect，D 是 intrathoracic upper airway obstruction，E 是 extrathoracic upper airway obstruction",
+   "D 是 extrathoracic upper airway obstruction，E 是 intrathoracic upper airway obstruction",
+   "B 和 C 都是 upper airway obstruction"
+  ],
+  "answer": 1,
+  "explain": "**B 變窄、往右移**＝限制型；**C 呼氣下降後凹進去**＝阻塞型；**D 呼氣被切平**＝胸腔**內**的大氣道阻塞；**E 吸氣被切平**＝胸腔**外**。記法：吸氣時脖子的氣道會被吸扁，所以**外面堵，吸氣有事**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "反了：又瘦又靠右的是限制型",
+   "",
+   "反了：呼氣被切平的是胸腔內",
+   "上呼吸道阻塞的樣子是「被切平」"
+  ],
+  "image": "assets/pic/fv.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖已經找不到，這張是本站照原題的答案重新畫的。選項拆短了。"
+ },
+ {
+  "id": "cd-obst-p3",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何種疾病，細支氣管會發生右圖（病人）形式的病變？",
+  "options": [
+   "asthma",
+   "chronic bronchitis",
+   "emphysema",
+   "lung fibrosis"
+  ],
+  "answer": 2,
+  "explain": "細支氣管沒有軟骨，靠**旁邊的肺泡壁拉著**才撐得開。**肺氣腫**把肺泡壁吃掉，沒人拉，**吐氣時就塌下去**，所以氣吐不乾淨。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "氣喘是管壁的肌肉變厚、黏液塞住",
+   "慢性支氣管炎是黏液腺變大、痰多",
+   "",
+   "纖維化會把氣道往外拉開，不會塌"
+  ],
+  "image": "assets/pic/airw.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站照解析畫的示意圖。"
  }
 ]

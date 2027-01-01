@@ -10,3 +10,75 @@ lesi/na-lesi-3	Left ptosis with a down-and-out eye, dilated pupil and right hemi
 lesi/na-lesi-4	Fluent nonsense speech with poor comprehension and repetition is	Broca aphasia	dysarthria	conduction aphasia	Wernicke aphasia
 lesi/na-lesi-5	Looking right, a 28-year-old's left eye fails to adduct and the right eye has nystagmus; convergence is intact. Likely disease?	Myasthenia gravis	Multiple sclerosis	Diabetic third-nerve palsy	Sixth-nerve palsy
 lesi/na-lesi-6	After aortic surgery both legs are paralyzed and insensitive to pain, but vibration is intact. This is	posterior column syndrome	Brown-Séquard syndrome	anterior spinal artery syndrome	central cord syndrome
+stem/na-stem-p1	In this coronal section, what is the narrow slit between the two thalami indicated by arrow 4?
+stem/na-stem-p2	In the same picture, what is the white structure numbered 2?
+stem/na-stem-p3	In the same picture, what is the structure numbered 1?
+stem/na-stem-p4	In the same picture, what is the structure numbered 3?
+stem/na-stem-p5	In cerebellar feed-forward inhibition, A excites B, C and D, and B and C then act on D (E). What are A, D and E, in order?	Parallel fibre, Purkinje cell, inhibition	Climbing fibre, Purkinje cell, excitation	Mossy fibre, granule cell, inhibition	Parallel fibre, Golgi cell, excitation
+stem/na-stem-p6	Of the four spinal cord cross-sections, which level is B?
+stem/na-stem-p7	In the same picture, which level of the spinal cord is D?
+stem/na-stem-o6	Through which part of the internal capsule do the corticobulbar fibers for facial movement mainly pass?	Anterior limb	Posterior limb	Genu	Sublenticular part
+stem/na-stem-o7	In the ventricular system, which structure drains cerebrospinal fluid (CSF) directly into the venous system?	Interventricular foramen	Arachnoid villi	Median aperture	Lateral aperture
+stem/na-stem-o8	Which structure is formed by the main efferent fibres of the hippocampus?	Fornix	Corpus callosum	Stria terminalis	Stria medullaris thalami
+stem/na-stem-o9	Where do the main afferent fibres of the hippocampus come from?	Entorhinal cortex	Cingulate gyrus	Amygdala	Habenular nucleus
+stem/na-stem-o10	Which does NOT belong to the functional limbic system?	Amygdala	Dentate nucleus of cerebellum	Hippocampus	Hypothalamus
+stem/na-stem-o11	Which special sense has fibres that connect directly to the limbic system?	Smell	Vision	Hearing	Taste
+stem/na-stem-o12	Which does NOT take part in the Papez circuit, which is related to short-term memory?	Amygdala body	Hippocampus	Mammillary body	Parahippocampal gyrus
+stem/na-stem-o13	Which brain system is most related to the reward circuit?	Pyramidal system	Somatosensory system	Extrapyramidal system	Limbic system
+stem/na-stem-o14	Which statement about the dorsal spinocerebellar tract is WRONG?	It enters the cerebellum mainly through the inferior cerebellar peduncle	It can send signals to the spinocerebellum	Dorsal funiculus	It mainly carries information to the ipsilateral cerebellum
+stem/na-stem-o88	Which tract enters the cerebellum through the superior cerebellar peduncle?
+stem/na-stem-o17	Which statement about the auditory pathway is WRONG?	The primary auditory cortex is in the temporal lobe	The superior olivary nucleus takes part in auditory transmission	Auditory information from the right inner ear reaches the medial geniculate bodies on both sides	Auditory information from the left medial geniculate body reaches the primary auditory cortex on both sides
+stem/na-stem-o24	Which is NOT part of the mechanism of the axonal reflex?	Dorsal root ganglion	Synapse	Neurotransmitter release	Collateral branch
+stem/na-stem-o25	Which structure does NOT belong to the postsynaptic dorsal column system?	Septomarginal fasciculus	Dorsolateral funiculus	Lateral cervical nu.	Gracile nucleus
+stem/na-stem-o28	Which pathway needs three neurons from receptor to cerebral cortex?	The dorsal column–medial lemniscus for fine touch of the leg	The pathway for conscious proprioception of the leg (through the dorsal nucleus and nucleus Z)	Postsynaptic dorsal column system	Spinocervicothalamic pathway
+stem/na-stem-o29	Where does the gate control mechanism of pain relief take place?	Spinal cord	Brainstem	Thalamus	Limbic system
+stem/na-stem-o30	Which is LESS related to descending pain control?	Periaqueductal gray	Locus ceruleus	Nucleus raphe magnus	Nucleus solitarius
+stem/na-stem-o31	A finger was pinched and still aches dully two days later. Which nerve fibre is this most related to?
+stem/na-stem-o37	The hypothalamus controls the endocrine and autonomic systems. What mainly controls the hypothalamus?	Pituitary gland	Thalamus	Basal nucleus	Limbic system
+stem/na-stem-o38	Which hypothalamic nucleus is the main source of oxytocin?	PVN	SON	SCN	Arcuate nucleus
+stem/na-stem-o40	Which does NOT take part in the Papez circuit (formation of short-term memory)?	Mammillary body	Hippocampal formation	Septal area	Anterior thalamic nucleus
+stem/na-stem-o41	Which motor pathway mainly controls the gamma motor neurons of the spinal cord?	Vestibulo-spinal tract	Reticulo-spinal tract	Rubrospinal tract	Cortico-spinal tract
+stem/na-stem-o45	Which is responsible for proprioception of the head (muscles of mastication)?	Main sensory nucleus of the trigeminal nerve	Pars interpolaris of the spinal trigeminal nucleus	Pars caudalis of the spinal trigeminal nucleus	Mesencephalic nucleus
+stem/na-stem-o47	Which statement about the motor system is WRONG?	Both the frontal and parietal lobes send fibres to the corticospinal tract	The vestibulospinal tract mainly excites flexor muscles	The reticular formation takes part in motor control	Upper motor neurons for the right muscles of mastication come from both hemispheres
+stem/na-stem-o63	Which statement about descending pathways of the central nervous system is WRONG?	The reticular formation receives many inputs and sends the reticulospinal tract to control movement	The vestibulospinal tract mainly supplies extensor muscles of the trunk and limbs	The ventral corticospinal tract mainly supplies trunk muscles	In humans, the rubrospinal tract mainly supplies flexor muscles of both upper and lower limbs
+stem/na-stem-o59	Through which pathway does the hippocampal formation mainly connect to the hypothalamus?	Stria terminalis	Medial forebrain bundle	Stria medullaris thalami	Fornix
+stem/na-stem-o64	Which sensation is NOT general somatic afferent (GSA)?	Proprioceptive	Pain caused by chemical stimuli	Discriminative touch	Interoceptive
+stem/na-stem-o65	Through which pathway do pain and temperature signals reach the somatosensory cortex?
+stem/na-stem-o68	In which part of the spinal cord is Clarke's dorsal nucleus mainly found?
+stem/na-stem-o70	At which level does the spinal cord have the LEAST white matter?
+stem/na-stem-o71	Below which spinal segment does the dorsal column contain only the gracile fasciculus?
+stem/na-stem-o73	Which is NOT supplied by visceromotor neurons?
+stem/na-stem-o79	Which Rexed lamina is the most posterior?
+stem/na-stem-o81	Which function is the lateral geniculate body (LGB) related to?	Vision	Pain	Hearing	Movement
+stem/na-stem-o82	Which function are the VA and VL nuclei of the thalamus related to?	Movement	Pain	Hearing	Vision
+stem/na-stem-o83	Which function is the VPM nucleus of the thalamus related to?	Hearing	Sensation of the body	Sensation of the face	Movement
+stem/na-stem-o85	Which nucleus lies on the lateral side of the thalamus, next to the external medullary lamina?
+stem/na-stem-o21	In the motor system, which fibres mainly excite flexor alpha motor neurons?	Vestibulospinal fiber	Rubrospinal fiber	Medial reticulospinal fiber	Lateral reticulospinal fiber
+stem/na-stem-o39	Which limbic structure is called the centre of emotion or fear?	Amygdala	Hippocampal formation	Cingulate gyrus	Septal area
+stem/na-stem-o42	Which two structures regulate the motor cortex through the thalamus?	Amygdala and cerebellum	Amygdala and basal nuclei	Basal nuclei and cerebellum	Amygdala and hippocampal gyrus
+stem/na-stem-o66	Anencephaly occurs because which structure fails to close during development?	Anterior neuropore	Posterior neuropore	Ventricle	Neural crest
+stem/na-stem-o67	Where is the dorsal column (posterior funiculus)?	Between the posterior median sulcus and the posterolateral sulcus	Between the posterolateral sulcus and the anterolateral sulcus	Between the anterior median fissure and the anterolateral sulcus	Around the central canal
+stem/na-stem-o74	In which segments are preganglionic sympathetic neurons found?
+stem/na-stem-o76	The anterior gray column of the spinal cord has three groups of cells. Which one supplies the axial (trunk) muscles?
+stem/na-stem-o77	Which segments of the central group of the anterior horn form the phrenic nerve?
+stem/na-stem-o26	The pathway dorsal column → dorsal nucleus → dorsolateral fasciculus → nucleus Z → medial lemniscus carries conscious proprioception of the leg. Which does it NOT pass through?	Gracile fasciculus	Gracile nucleus	Dorsolateral fasciculus	Nucleus dorsalis, Clarke’s column
+stem/na-stem-o46	On a cross-section of the midbrain, where in the spinothalamic tract are pain fibres from the anal (sacral) region?	Most ventral	Most dorsal	Most medial	Most lateral
+stem/na-stem-o49	Which is the LEAST related to the brain's reward circuitry?	Septal area	Nucleus accumbens	Amygdala	Ventral tegmental area
+lesi/na-lesi-o5	Which fibre bundle mainly connects Broca's area and Wernicke's area?	Arcuate fasciculus	Uncinate fasciculus	Cingulum	Inferior longitudinal fasciculus
+lesi/na-lesi-o16	Which does NOT take part in the corneal reflex?	Spinal trigeminal nucleus	Facial motor nucleus	Superior colliculus	Ophthalmic division of the trigeminal nerve
+lesi/na-lesi-o32	Which vessel rarely supplies the brain in normal conditions?	Internal carotid artery	External carotid artery	Vertebral artery
+lesi/na-lesi-o33	In normal conditions, which vessel does NOT belong to the anterior circulation of the brain?	Anterior cerebral artery	Middle cerebral artery	Posterior cerebral artery	Internal carotid artery
+lesi/na-lesi-o34	Which vessel is NOT part of the circle of Willis?	Posterior communicating artery	Anterior communicating artery	Posterior cerebral artery	Middle cerebral artery
+lesi/na-lesi-o75	A patient has an injury to the right half of the thoracic spinal cord (hemisection). Which description is correct?	Fine touch is lost on both sides	Pain is lost on the same side	Fine touch is lost on the opposite side	Pain is lost on the opposite side
+lesi/na-lesi-o2	Which method of finding the central sulcus uses the shape of the inferior frontal gyrus (including Broca's area)?
+lesi/na-lesi-o3	Damage to the cortical area for facial movement most likely involves which artery?	Anterior cerebral artery	Middle cerebral artery	Posterior cerebral artery	Basilar artery
+lesi/na-lesi-o4	What mainly supplies blood to the corpus callosum?	Anterior cerebral artery	Middle cerebral artery	Basilar artery	Anterior choroidal artery
+lesi/na-lesi-o15	Light in the right eye makes the left pupil constrict. Which does NOT take part in this pathway?	Optic tract	Ciliary ganglion	Medial longitudinal fasciculus	Oculomotor nerve
+lesi/na-lesi-o18	Damage to which of the cerebellum, inner ear and brainstem can cause vertigo?	Cerebellum and inner ear only	Inner ear and brainstem only	Inner ear only	All three
+lesi/na-lesi-o19	The labyrinthine artery supplies the cochlea and semicircular canals. Which artery does it usually branch from? (not taught this semester)	Vertebral artery	Basilar artery	AICA	PICA
+lesi/na-lesi-o20	Which muscle response mainly involves the tendon organ?	Stretch reflex	Flexor reflex	Reciprocal inhibition	Autogenic inhibition
+lesi/na-lesi-o22	Which statement about the motor cortex is WRONG?	The primary motor cortex sends the corticospinal tract to lower motor neurons	The premotor and supplementary motor areas help plan complex movements	All lower motor neurons are controlled only by the opposite hemisphere	The motor cortex receives information from the thalamus
+lesi/na-lesi-o23	Which statement about the facial nerve is WRONG?	The facial nucleus is in the pons	Damage to the right facial nucleus can paralyse all right muscles of facial expression	Neurons of the facial nucleus are lower motor neurons	The facial nerve carries proprioception from the muscles of mastication
+lesi/na-lesi-o43	A 41-year-old man has sudden low back pain after bending to lift something heavy. It spreads to the back of the right thigh, the leg and the big toe, with numbness but no obvious weakness. What is most likely?
+lesi/na-lesi-o44	Which statement is correct?	Claw hand is common in median neuropathy	Numb dorsum of the hand, wrist drop and triceps weakness are common in posterior interosseous syndrome	Tarsal tunnel syndrome is compression of the peroneal nerve	Weak adduction that leaves the little finger abducted (Wartenberg's sign) is common in ulnar neuropathy
+lesi/na-lesi-o69	Blockage of which vessel of the cervical spinal cord causes weakness of the arms and legs?	Central branch of Anterior spinal artery	Arterial vasocorona	Posterior spinal artery	Posterior radicular artery

@@ -23,6 +23,7 @@
 **環狀顯影**：膿瘍（**DWI 亮**）、轉移、GBM、弓漿蟲。
 **硬膜外**：雙凸、動脈、不過縫線；**硬膜下**：新月、橋靜脈。
 ::real https://upload.wikimedia.org/wikipedia/commons/d/d8/Intracranial_bleed_with_significant_midline_shift.png|745x850@James Heilman, MD@CC BY-SA 3.0|顱內出血把中線推歪（CT）|新鮮的血在 CT 上是**白的**：左邊沿著頭骨一大片，箭頭指的也是。看中間那條線，被推向右邊（midline shift），左邊的腦室也被壓扁，表示腦壓很高，隨時會腦疝。
+::pts 看圖考過的|PCom 動脈瘤壓到的是**第三對腦神經**：眼皮掉、瞳孔放大
 ::q as-imag-2
 ## 3. 胸和肚子
 **氣胸**：看不到肺紋、有一條線；**肋膜積水**：肋膜角鈍、半月形。**心衰**：蝴蝶、Kerley B。

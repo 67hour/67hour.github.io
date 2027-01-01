@@ -4796,5 +4796,574 @@
    "這一項符合，不是答案。",
    ""
   ]
+ },
+ {
+  "id": "gt-over-p1",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The microscopic picture of a liver biopsy specimen is shown. Which of the following morphologic changes is most likely?",
+  "options": [
+   "Coagulative necrosis",
+   "Fat necrosis",
+   "Liquefactive necrosis",
+   "Macrovesicular steatosis",
+   "Metastatic calcification"
+  ],
+  "answer": 3,
+  "explain": "肝細胞裡一顆顆**圓圓的白洞**，是溶掉的**油滴**，大到把核擠到旁邊，叫 **macrovesicular steatosis（大泡性脂肪變性）**，原因最常是**酒和肥胖**。停掉原因**可以恢復**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "會看到細胞輪廓還在、核不見",
+   "那是脂肪組織壞掉，不是肝細胞",
+   "會化成一灘液體",
+   "",
+   "鈣是藍紫色的"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Liver_steatosis_fatty_change.jpg",
+  "by": "National Toxicology Program, NIEHS",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Liver_steatosis_fatty_change.jpg",
+  "sub": 1,
+  "zh": "這張肝臟切片，最可能是哪一種變化？",
+  "ozh": [
+   "凝固性壞死",
+   "脂肪壞死",
+   "液化性壞死",
+   "大泡性脂肪變性",
+   "轉移性鈣化"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p2",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "The gross picture is from a 65-year-old woman. Which of the following morphologic changes is most likely?",
+  "options": [
+   "Calcification",
+   "Caseous necrosis",
+   "Gangrenous change",
+   "Hemorrhage",
+   "Liquefactive necrosis"
+  ],
+  "answer": 2,
+  "explain": "腳趾**變黑、乾掉、和好的地方界線分明**，是**壞疽（gangrene）**：血管塞住，整段肢體缺血，本質是**凝固性壞死**。再加上細菌感染就會變濕的。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "鈣化是硬的白點",
+   "乾酪樣壞死是結核，像起司",
+   "",
+   "出血是紅紫色一片",
+   "液化是膿或腦中風"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/GangreneFoot.JPG/960px-GangreneFoot.JPG",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GangreneFoot.JPG",
+  "sub": 1,
+  "zh": "這張大體照片來自一位 65 歲女性，最可能是哪一種變化？",
+  "ozh": [
+   "鈣化",
+   "乾酪樣壞死",
+   "壞疽",
+   "出血",
+   "液化性壞死"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p3",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "The photograph is an H&E section of a lesion removed from a woman aged 50. Which of the following is the most likely diagnosis?",
+  "options": [
+   "Brain infarct",
+   "Fat necrosis",
+   "Myocardial infarct",
+   "Kidney infarct",
+   "Tuberculosis"
+  ],
+  "answer": 2,
+  "explain": "一條一條長長的**心肌纖維**，顏色特別紅、**核不見了**，旁邊有發炎細胞跑進來，是**心肌梗塞**的**凝固性壞死**：細胞死了，輪廓還在。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "腦是液化性壞死，會空掉",
+   "會看到脂肪細胞",
+   "",
+   "腎臟會看到圓圓的腎絲球",
+   "結核會有肉芽腫"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Histopathology_of_coagulative_necrosis_of_cardiomyocytes.jpg",
+  "by": "Michaud K, et al.",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Histopathology_of_coagulative_necrosis_of_cardiomyocytes.jpg",
+  "sub": 1,
+  "zh": "這張 H&E 切片取自一位 50 歲女性，最可能的診斷是？",
+  "ozh": [
+   "腦梗塞",
+   "脂肪壞死",
+   "心肌梗塞",
+   "腎梗塞",
+   "結核"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p4",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "What is the most correct statement of the pathologic changes shown in the figure? (1) This is a distinctive pattern of chronic inflammatory reaction (2) This is a portion of granulation tissue (3) We could find activated macrophages and lymphocytes (4) We could find angiogenesis and proliferation of fibroblasts (5) The area labeled by the star shows deposition of extracellular matrix",
+  "options": [
+   "1, 3",
+   "2, 4",
+   "1, 2, 3",
+   "2, 4, 5",
+   "1, 3, 5"
+  ],
+  "answer": 0,
+  "explain": "小小圓圓、深紫色的是**淋巴球**，大顆粉紅、核比較淡的是**活化的巨噬細胞**，合起來就是**慢性發炎**。**肉芽組織（granulation tissue）**要看到**很多新生小血管和纖維母細胞**，這裡沒有。星號那塊沒有細胞核，是**壞死**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "",
+   "沒有新血管，不是肉芽組織",
+   "2 錯",
+   "2、4、5 都錯",
+   "5 錯：星號是壞死，不是基質"
+  ],
+  "image": "assets/pic/chron.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於圖中的病理變化，何者最正確？（1）這是慢性發炎的典型樣子（2）這是一部分肉芽組織（3）可以找到活化的巨噬細胞和淋巴球（4）可以找到血管新生和纖維母細胞增生（5）星號處是細胞外基質沉積",
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站照解析畫的示意圖。"
+ },
+ {
+  "id": "gt-over-p5",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Figure 5 and Figure 6 were taken from one patient at different stages. What kind of leukocyte is dominant in Figure 5 (shown here)?",
+  "options": [
+   "Neutrophils",
+   "Macrophages",
+   "Eosinophils",
+   "Lymphocytes",
+   "Plasma cells"
+  ],
+  "answer": 0,
+  "explain": "核**分成 3～5 瓣**，是**嗜中性球（neutrophil）**，代表**急性發炎**，頭 **6～24 小時**最多。擠在一起又有碎片就是膿。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "",
+   "巨噬細胞一個核、很大顆",
+   "嗜酸性球是兩瓣、滿滿粗紅顆粒",
+   "淋巴球只有一顆圓核",
+   "漿細胞的核偏一邊，像時鐘"
+  ],
+  "image": "assets/pic/neut.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "圖 5 和圖 6 取自同一位病人的不同時期。圖 5（這張）最多的是哪一種白血球？",
+  "ozh": [
+   "嗜中性球",
+   "巨噬細胞",
+   "嗜酸性球",
+   "淋巴球",
+   "漿細胞"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖；原題把圖 5、圖 6 一起問，這裡拆成兩題。"
+ },
+ {
+  "id": "gt-over-p6",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Figure 6 (shown here) was taken from the same patient later. What is the most correct statement?",
+  "options": [
+   "It represents an earlier stage of the disease than Figure 5",
+   "Angiogenesis is obvious",
+   "Proliferation of fibroblasts and collagen deposition are obvious",
+   "Edema and infiltration of plasma cells are found",
+   "The cause of the disease must be tubercle bacilli"
+  ],
+  "answer": 3,
+  "explain": "核**偏一邊、染色質像時鐘的刻度**，是**漿細胞（plasma cell）**，代表**慢性發炎**；細胞之間空空的是**水腫**。順序：**先嗜中性球，後來換成淋巴球、漿細胞、巨噬細胞**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "漿細胞是慢性的，比較晚",
+   "沒有看到新血管",
+   "沒有看到纖維母細胞和膠原",
+   "",
+   "要看到肉芽腫和乾酪樣壞死才會想結核"
+  ],
+  "image": "assets/pic/plasm.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "圖 6（這張）是同一位病人後來的切片。何者最正確？",
+  "ozh": [
+   "比圖 5 更早期",
+   "血管新生很明顯",
+   "纖維母細胞增生和膠原沉積很明顯",
+   "有水腫和漿細胞浸潤",
+   "病因一定是結核桿菌"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "gt-over-p7",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The figure is an H&E section of a lesion removed from a woman aged 50. Which of the following is the most likely diagnosis?",
+  "options": [
+   "Brain infarct",
+   "Fat necrosis",
+   "Myocardial infarct",
+   "Kidney infarct",
+   "Tuberculosis"
+  ],
+  "answer": 3,
+  "explain": "看得到**圓圓的腎絲球和一圈圈腎小管**，是**腎臟**；一邊的細胞**核不見、只剩粉紅色的輪廓**，是**凝固性壞死**，中間一條紅色是充血的交界。腎梗塞多半是**左心房或左心室的血栓飛過去**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "腦壞死會化掉",
+   "沒有脂肪細胞",
+   "沒有長條的心肌",
+   "",
+   "沒有肉芽腫"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Renal_cortical_infarction_showing_coagulative_necrosis_4X.jpg/960px-Renal_cortical_infarction_showing_coagulative_necrosis_4X.jpg",
+  "by": "Department of Pathology, Calicut Medical College",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Renal_cortical_infarction_showing_coagulative_necrosis_4X.jpg",
+  "sub": 1,
+  "zh": "這張 H&E 切片取自一位 50 歲女性，最可能的診斷是？",
+  "ozh": [
+   "腦梗塞",
+   "脂肪壞死",
+   "心肌梗塞",
+   "腎梗塞",
+   "結核"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p8",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The microscopic picture is from a 55-year-old man. Which of the following morphologic changes is most likely?",
+  "options": [
+   "Coagulative necrosis",
+   "Fat necrosis",
+   "Liquefactive necrosis",
+   "Macrovesicular steatosis",
+   "Metastatic calcification"
+  ],
+  "answer": 1,
+  "explain": "整片都是空空的**脂肪細胞**，**核不見了、膜變得粉紅模糊**，是**脂肪壞死**。兩個地方最常考：**急性胰臟炎**（脂肪酶漏出來，和鈣結合變白點）和**乳房外傷**（會被誤認成癌）。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "沒有實質器官的細胞",
+   "",
+   "沒有化成液體",
+   "那是肝細胞裡的油滴，這裡整片都是脂肪細胞",
+   "沒有藍紫色的鈣"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Fat_necrosis_-_high_mag.jpg/960px-Fat_necrosis_-_high_mag.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fat_necrosis_-_high_mag.jpg",
+  "sub": 1,
+  "zh": "這張顯微照片取自一位 55 歲男性，最可能是哪一種變化？",
+  "ozh": [
+   "凝固性壞死",
+   "脂肪壞死",
+   "液化性壞死",
+   "大泡性脂肪變性",
+   "轉移性鈣化"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p9",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "The microscopic picture is from a 35-year-old woman. Which of the following morphologic changes is most likely?",
+  "options": [
+   "Calcification",
+   "Caseous necrosis",
+   "Gangrenous change",
+   "Hemorrhage",
+   "Liquefactive necrosis"
+  ],
+  "answer": 1,
+  "explain": "中間一片**粉紅色、看不出細胞輪廓的碎屑**，外面圍著類上皮細胞和淋巴球，是**乾酪樣壞死的肉芽腫**，先想**結核**。和凝固性壞死的差別：**凝固性還看得出輪廓，乾酪樣看不出來**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "沒有藍紫色的鈣",
+   "",
+   "那是肢體或腸子整段黑掉",
+   "沒有滿滿的紅血球",
+   "中間是固體的碎屑，不是水"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Pulmonary_tuberculosis_-_Necrotizing_granuloma_(6545187509).jpg/960px-Pulmonary_tuberculosis_-_Necrotizing_granuloma_(6545187509).jpg",
+  "by": "Yale Rosen",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pulmonary_tuberculosis_-_Necrotizing_granuloma_(6545187509).jpg",
+  "sub": 1,
+  "zh": "這張顯微照片取自一位 35 歲女性，最可能是哪一種變化？",
+  "ozh": [
+   "鈣化",
+   "乾酪樣壞死",
+   "壞疽",
+   "出血",
+   "液化性壞死"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p10",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "The picture compares a normal brain (left) with the brain of a woman aged 80 (right). Which of the following changes is present in the patient?",
+  "options": [
+   "Atrophy",
+   "Hyperplasia",
+   "Hemorrhage",
+   "Metaplasia",
+   "Necrosis"
+  ],
+  "answer": 0,
+  "explain": "**腦回變窄、腦溝變寬、腦室變大**，是**萎縮（atrophy）**。機轉是**蛋白質做得少、拆得多（ubiquitin–proteasome）加上自噬（autophagy）**。老化、缺血、沒神經、沒荷爾蒙都會。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "",
+   "增生會變大",
+   "沒有血",
+   "化生是換成另一種細胞",
+   "壞死會有一塊化掉的洞"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Alzheimer's_disease_brain_comparison.jpg/960px-Alzheimer's_disease_brain_comparison.jpg",
+  "by": "Garrondo, ADEAR (NIH)",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Alzheimer's_disease_brain_comparison.jpg",
+  "sub": 1,
+  "zh": "圖左是正常的腦，圖右是一位 80 歲女性的腦。病人有哪一種變化？",
+  "ozh": [
+   "萎縮",
+   "增生",
+   "出血",
+   "化生",
+   "壞死"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gt-over-p11",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "The figure shows healing tissue after injury. What is the most CORRECT statement of the pathologic changes?",
+  "options": [
+   "There are vascular congestion and stasis, representing the earliest stage of acute inflammation",
+   "There are accumulations of epithelioid macrophages forming granulomas",
+   "There are new small vessels and proliferating fibroblasts, representing granulation tissue",
+   "There is only dense collagen with few cells, representing a mature scar",
+   "The tissue strength has returned to that of normal tissue"
+  ],
+  "answer": 2,
+  "explain": "**很多新生小血管＋纖維母細胞＋發炎細胞**，是**肉芽組織（granulation tissue）**，受傷後 **3～5 天**開始出現，之後變成疤。它和**肉芽腫（granuloma）**只差一個字，考題最愛混。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "最早期只有血管脹、水腫",
+   "那是肉芽腫（granuloma），名字很像但不同",
+   "",
+   "成熟的疤細胞很少、幾乎都是膠原",
+   "疤最多恢復到約七、八成"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Histopathology_of_granulation_tissue_with_formation_of_microvessels_in_myocardial_infarction.jpg",
+  "by": "Michaud K, et al.",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Histopathology_of_granulation_tissue_with_formation_of_microvessels_in_myocardial_infarction.jpg",
+  "sub": 1,
+  "zh": "這張是受傷後正在癒合的組織。何者最正確？",
+  "ozh": [
+   "血管充血、血流變慢，是急性發炎的最早期",
+   "類上皮巨噬細胞聚成肉芽腫",
+   "有新生小血管和增生的纖維母細胞，是肉芽組織",
+   "只剩緻密的膠原、細胞很少，是成熟的疤",
+   "強度已經恢復到和正常組織一樣"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。原題是皮膚傷口，配圖是心肌梗塞後的肉芽組織，選項照這張圖改寫。"
+ },
+ {
+  "id": "gt-over-p12",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "61 歲男性一週來 AST、ALT 上升，兩腿水腫到膝蓋，頸靜脈怒張。肝臟切面如圖，紅一點黃一點像肉豆蔻。最可能有哪一種疾病？",
+  "options": [
+   "Thrombocytopenia",
+   "Portal vein thrombosis",
+   "Chronic renal failure",
+   "Common bile duct obstruction",
+   "Congestive heart failure"
+  ],
+  "answer": 4,
+  "explain": "**肉豆蔻肝（nutmeg liver）**：右心打不出去，血**塞在肝臟中央靜脈旁**，那裡變紅，周圍還是黃褐色。**頸靜脈怒張＋腳腫＋這種肝＝右心衰竭**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "會有出血點，肝不會這樣",
+   "門靜脈在肝的前面塞住，肝不會充血",
+   "水腫有可能，但頸靜脈和肝不會這樣",
+   "會黃疸，肝變綠",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nutmegliver.jpg",
+  "by": "KarnaKJ",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nutmegliver.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是英文長題，這裡改寫成中文短題。"
+ },
+ {
+  "id": "gt-over-p13",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "70 歲男性腦中風臥床三週，第一次下床走動後突然很喘、冒冷汗，急救無效。影像如圖：肺動脈分岔處有一條灰色的血塊（箭頭）。最主要的危險因子是？",
+  "options": [
+   "Venous stasis",
+   "Pulmonary arterial atherosclerosis",
+   "Lupus anticoagulant",
+   "Bronchopneumonia",
+   "Factor V mutation"
+  ],
+  "answer": 0,
+  "explain": "躺著不動 → **腿的深層靜脈血流變慢（stasis）** → 長血塊 → 一下床就飛到肺，騎在分岔上叫 **saddle embolus**。Virchow 三要素：**血流慢、內皮傷、血太濃**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "",
+   "肺動脈壓力低，很少粥狀硬化",
+   "有可能，但臥床更直接",
+   "肺炎不會讓血塊騎在分岔上",
+   "年輕人、有家族史才先想"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/SaddlePE.PNG/960px-SaddlePE.PNG",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SaddlePE.PNG",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是解剖照片，這裡配的是 CT。題幹改寫成中文短題。"
+ },
+ {
+  "id": "gt-over-p14",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "70 歲男性，有糖尿病史，死於急性心肌梗塞。剖開的主動脈如圖，內壁滿是潰瘍、鈣化和血塊。生前最可能有哪一種併發症？",
+  "options": [
+   "Pulmonary thromboembolism",
+   "Edema of the left leg from venous thrombosis",
+   "Thrombocytopenia",
+   "Deep vein thrombosis",
+   "Popliteal arterial occlusion"
+  ],
+  "answer": 4,
+  "explain": "嚴重**動脈粥狀硬化**的斑塊上會長**附壁血栓**，碎掉就**順著動脈往下游**，塞住**膕動脈（popliteal artery）**，腳突然又痛又白又冷。**動脈的血塊去手腳和器官，靜脈的血塊去肺**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "動脈的血塊往下游跑，到不了肺",
+   "那是靜脈的問題",
+   "局部的血塊用不掉多少血小板",
+   "靜脈血栓和主動脈無關",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Atherosclerosis,_aorta,_gross_pathology_PHIL_846_lores.jpg",
+  "by": "CDC",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Atherosclerosis,_aorta,_gross_pathology_PHIL_846_lores.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題有「腎梗塞」這個選項，要看原圖的位置才能排除，已換掉。題幹改寫成中文短題。"
+ },
+ {
+  "id": "gt-over-p15",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "49 歲男性有鬱血性心衰竭，肺炎休養兩週後出現吸氣時的胸痛。病灶如圖：肺的邊緣有幾塊暗紅色的區域。最可能發生了什麼？",
+  "options": [
+   "Pulmonary infarction",
+   "Chronic pulmonary congestion",
+   "Pulmonary edema",
+   "Acute pulmonary congestion",
+   "Pulmonary venous thrombosis"
+  ],
+  "answer": 0,
+  "explain": "肺有**兩套血**（肺動脈和支氣管動脈），所以塞住時另一套還會滲血進來，變成**紅色（出血性）梗塞**，多在**邊緣、楔形**，碰到肋膜就**一吸氣就痛**。本來**心臟不好**的人才容易真的壞死。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "",
+   "慢性充血是整片變褐色",
+   "水腫是整個肺又濕又重",
+   "急性充血是整片紅，不是一塊一塊",
+   "很少見"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/AC08-7_pulmonary_infarcts.JPG/960px-AC08-7_pulmonary_infarcts.JPG",
+  "by": "Dr. Rocke Robertson",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:AC08-7_pulmonary_infarcts.JPG",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。題幹改寫成中文短題。"
+ },
+ {
+  "id": "gt-over-p16",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "58 歲男性有嚴重動脈粥狀硬化。心絞痛發作兩週後已經不痛了，但心外膜一條小動脈變成如圖的樣子：裡面塞滿組織，中間有好幾個小通道。這叫什麼？",
+  "options": [
+   "Air embolus",
+   "Cholesterol embolus",
+   "Chronic passive congestion",
+   "Organization with recanalization",
+   "Phlebothrombosis"
+  ],
+  "answer": 3,
+  "explain": "血塊沒有溶掉時，**纖維母細胞和小血管長進去**，叫**機化（organization）**；小血管彼此連通，**血又能過一點點**，叫**再通（recanalization）**。血栓有四種結局：**變大、飛走、溶掉、機化再通**。",
+  "tags": [
+   "綜合概論：病理總論加藥理總論怎麼念"
+  ],
+  "why": [
+   "是氣泡，不會有組織",
+   "會看到針狀的裂縫",
+   "那是器官塞血，不是血管",
+   "",
+   "那是靜脈的血栓"
+  ],
+  "image": "assets/pic/recan.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實切片，這張是本站畫的示意圖。題幹改寫成中文短題。"
  }
 ]

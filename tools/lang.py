@@ -72,9 +72,9 @@ def build():
                     if term(x) or HZ.search(x) or not EN.search(x):op.append(x)
                     elif i<len(z) and z[i]:op.append(fix(z[i],x)[0])
                     else:ok=False;break
-                if ok and len(re.findall('[A-Za-z]{3,}',st+' '.join(op)))<1:ok=False
                 if ok:r["mx"]=[st]+op;C["中文為主版：由中譯產生"]+=1
                 else:C["缺中文為主版"]+=1
+            elif HZ.search(q["stem"]):r["mx"]=[q["stem"]]+o;C["中文為主版：原題"]+=1  # 題幹很短、大多是英文名詞，本來就是中文題
             else:C["缺中文為主版"]+=1
             if r:out[s][k]=r
     for s in {x[0] for x in load()}:(R/f'data/{s}/lang.json').unlink(missing_ok=True)

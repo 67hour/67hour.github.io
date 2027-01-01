@@ -31,3 +31,18 @@ abxs/ii-abxs-3	Best drug for cystitis at 20 weeks of pregnancy?	Ciprofloxacin	Do
 abxs/ii-abxs-4	A patient in DKA has black nasal necrosis with broad nonseptate right-angle hyphae. Treat with	voriconazole	amphotericin B plus debridement	fluconazole	antibiotics alone
 abxs/ii-abxs-5	Which drug specifically inhibits IL-2-induced mTOR activation?	Tacrolimus	Basiliximab	Sirolimus	Prednisone
 abxs/ii-abxs-6	Etanercept treats rheumatoid arthritis by	acting as a decoy receptor for TNF	inhibiting COX-2	killing B cells	blocking the IL-6 receptor
+auto/ii-auto-o19	In type I hypersensitivity, which cells mainly secrete the cytokines that make B cells produce IgE, promote mast cell growth and recruit eosinophils?
+hivo/ii-hivo-o1	Autoimmune diseases are associated with failure of immunologic tolerance. A young patient has cutaneous candidiasis, hypoparathyroidism and adrenal cortex insufficiency. The doctor suspects failure of central tolerance. Which gene is most likely mutated?
+hivo/ii-hivo-o20	A patient with HIV on several antiviral drugs first had an undetectable viral load, which has now risen to 5120. Which molecule most likely has a gene mutation?
+rash/ii-rash-o24	A 30-year-old woman has had a painful ulcerated vesicle on the vulva for 3 days. Biopsy shows abnormal squamous epithelial cells with large glassy nuclei. What is the most likely diagnosis?
+rash/ii-rash-o23	Which statement about syphilis is WRONG?	The gumma of tertiary syphilis is a granulomatous inflammatory reaction	Syphilitic aortitis mainly affects the abdominal aorta	Secondary syphilis causes a generalised rash	In tertiary syphilis, obliterative endarteritis destroys the aortic wall
+rash/ii-rash-o21	Which statement about infectious mononucleosis is WRONG?	Cytomegalovirus can cause a similar picture	The virus infects upper airway epithelial cells and B lymphocytes	Many atypical lymphocytes are found in the blood, mainly infected B lymphocytes	It is mainly caused by Epstein-Barr virus
+rash/ii-rash-o38	An adult has fever, runny nose, sneezing and cough that go away in a few days. Which pathogen most likely entered cells by binding ICAM-1?
+rash/ii-rash-o39	A 15-year-old boy is bitten by a tick. Days later he has a haemorrhagic rash on the trunk, limbs, palms and soles, with small areas of necrosis on the fingers and toes. What is the most likely pathogen?
+bact/ii-bact-o40	A 40-year-old woman has high fever and a red, swollen, hot and painful right arm for 3 days, cured by antibiotics. What is the most likely pathogen?
+bact/ii-bact-o42	Over 6 years a 40-year-old man's left leg has slowly swollen into elephantiasis, with inguinal lymphadenopathy and hydrocele. What is the most likely pathogen?
+bact/ii-bact-o41	Four days after a cut, a farmer has continuous spasms of the face and limb muscles. How does the toxin act?
+bact/ii-bact-o43	A 32-year-old man has been breathless for 24 hours with large bilateral pleural effusions. The fluid is slightly cloudy and yellow with many neutrophils. What mainly causes the fluid to collect?
+bact/ii-bact-o22	A 60-year-old man has a 3 cm nodule in the right middle lobe found on a health-check chest X-ray, and it is resected. It is well defined with a soft white centre, and culture grows Mycobacterium tuberculosis. Which pathological change is most likely in the nodule?	Caseous necrosis	Coagulative necrosis	Fat necrosis	Liquefactive necrosis
+abxs/ii-abxs-o97	Which antibiotic is the drug of choice for prophylaxis and treatment of anthrax?
+abxs/ii-abxs-o98	Which of the following is the drug of choice for legionellosis?

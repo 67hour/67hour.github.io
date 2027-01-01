@@ -83,6 +83,11 @@
    "這是下視丘和垂體。",
    "",
    "這是小腦。"
+  ],
+  "ozh": [
+   "Releases hormones and regulates endocrine glands",
+   "Involved in emotional reactions with motivated behaviors",
+   "參與協調感和平衡感"
   ]
  },
  {
@@ -195,6 +200,13 @@
    "管有意識地分辨氣味。",
    "只有內側。",
    "有正確答案。"
+  ],
+  "ozh": [
+   "The lateral olfactory area",
+   "The medial olfactory area",
+   "嗅球、嗅結節、視丘、眼窩額葉皮質",
+   "上面有兩個負責對氣味的原始反應",
+   "以上皆非"
   ]
  },
  {
@@ -264,6 +276,12 @@
    "會，血壓低啟動 RAAS。",
    "會，血量少也會放。",
    "會，交感神經。"
+  ],
+  "ozh": [
+   "活化前下視丘的滲透壓受器，增加喝水",
+   "增加 angiotensin II 的生成",
+   "Increased secretion of vasopressin",
+   "Vasoconstriction"
   ]
  },
  {
@@ -510,6 +528,12 @@
    "是**腹內側**核。",
    "",
    "是前下視丘。"
+  ],
+  "ozh": [
+   "Fear and punishment reactions.",
+   "Satiety and tranquility.",
+   "吃得更多、暴怒和打鬥",
+   "Sleeping."
   ]
  },
  {

@@ -563,7 +563,6 @@ A 型肝炎|hepatitis A
 細肌絲|thin filament
 肌漿網|sarcoplasmic reticulum
 肌紅素|myoglobin
-終板|motor end plate
 終板電位|end-plate potential
 神經肌肉接合處|neuromuscular junction
 神經肌肉接合|neuromuscular junction

@@ -661,5 +661,68 @@
   "rep": [
    "歷屆考古 103"
   ]
+ },
+ {
+  "id": "nd-stro-p1",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "The MR image is most suggestive of:",
+  "options": [
+   "A normal study",
+   "An acute stroke in the middle and anterior cerebral artery territory",
+   "A contusional brain",
+   "A hypertensive hemorrhage"
+  ],
+  "answer": 1,
+  "explain": "**DWI 上白＝水擴散受限**，急性中風幾分鐘到幾小時就看得到；要對照 **ADC 是黑的**才算數。**外側一大片是中大腦動脈（MCA）**，**靠中線那一條是前大腦動脈（ACA）**，兩條都堵，要想到**內頸動脈**出問題。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "左邊有一大片白",
+   "",
+   "挫傷多在額葉底部和顳葉尖端",
+   "高血壓出血在基底核，是一團血"
+  ],
+  "image": "assets/pic/dwi.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "這張 MRI 最像？",
+  "ozh": [
+   "正常",
+   "中大腦動脈和前大腦動脈區的急性中風",
+   "腦挫傷",
+   "高血壓性腦出血"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "nd-stro-p2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "這張腦部 CT（沒打顯影劑），左側（畫面右邊）有一條血管特別白。最可能是哪一條血管塞住？",
+  "options": [
+   "前大腦動脈（ant. cerebral artery）",
+   "中大腦動脈（middle cerebral artery）",
+   "後大腦動脈（post. cerebral artery）",
+   "基底動脈（basilar artery）"
+  ],
+  "answer": 1,
+  "explain": "血塊比流動的血更白，所以塞住的**中大腦動脈**會亮成一條線，叫 **dense MCA sign**，是中風**最早**的 CT 變化之一。對側**臉和手**無力，左邊再加上**失語**。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "在兩個額葉中間",
+   "",
+   "往後繞到枕葉",
+   "在腦幹前面正中間"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg/960px-Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg",
+  "by": "Hellerhoff",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題問控制臉部的皮質損傷是哪一條血管，答案一樣，改成看圖。"
  }
 ]

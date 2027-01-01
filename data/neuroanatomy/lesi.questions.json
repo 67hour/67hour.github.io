@@ -146,7 +146,7 @@
    "弓狀束（arcuate fasciculus）",
    "鉤狀束（uncinate fasciculus）",
    "扣帶束（cingulum）",
-   "下縱束（inf. longitudinal fasciculus） &"
+   "下縱束（inf. longitudinal fasciculus）"
   ],
   "answer": 0,
   "explain": "**弓狀束**接 Broca 和 Wernicke；壞了聽得懂、會講，但**不會複述**。",
@@ -169,7 +169,7 @@
    "三叉神經感覺核（spinal trigeminal nucleus）",
    "面神經運動核（facial motor nucleus）",
    "上丘（superior colliculus）",
-   "三叉神經視枝（ophthalmic division of trigeminal nerve） &"
+   "三叉神經視枝（ophthalmic division of trigeminal nerve）"
   ],
   "answer": 2,
   "explain": "角膜反射：**三叉（V1）進、顏面神經出**。上丘是看東西轉頭。",
@@ -572,7 +572,7 @@
    "前大腦動脈（ant. cerebral artery）",
    "中大腦動脈（middle cerebral artery）",
    "後大腦動脈（post. cerebral artery）",
-   "基底動脈（basilar artery） &"
+   "基底動脈（basilar artery）"
   ],
   "answer": 1,
   "explain": "臉和手是**中大腦動脈**；腳是前大腦動脈。",
@@ -728,7 +728,7 @@
   "id": "na-lesi-o23",
   "source": "歷屆考古 106",
   "num": 40,
-  "stem": "關於面神經（facial nerve）敘述，下列何者錯誤？ D",
+  "stem": "關於面神經（facial nerve）敘述，下列何者錯誤？",
   "options": [
    "面神經核（facial nucleus）位於橋腦",
    "右側面神經核損傷，可導致右側顏面表情肌全部麻痺",
@@ -779,7 +779,7 @@
    "Claw hand 常見於 median neuropathy",
    "手背麻木、垂腕及三頭肌無力常見於 posterior interosseous syndrome",
    "Tarsal tunnel syndrome 為 peroneal nerve 受壓迫",
-   "手掌小指內收無力導致小指外展（Wartenberg’s sign）常見於 ulnar neuropathy 109"
+   "手掌小指內收無力導致小指外展（Wartenberg’s sign）常見於 ulnar neuropathy"
   ],
   "answer": 3,
   "explain": "Wartenberg 徵：**小指自己張開**，尺神經。",

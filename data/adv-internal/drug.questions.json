@@ -279,7 +279,7 @@
   "id": "ai-drug-o94",
   "source": "歷屆考古",
   "num": 9,
-  "stem": "有關 bullous pemphigoid 與 Pemphigus vulgaris 何者錯誤？（張）",
+  "stem": "有關 bullous pemphigoid 與 Pemphigus vulgaris 何者錯誤？",
   "options": [
    "兩者均有自體免疫抗體造成水泡",
    "前者黏膜被侵犯（如眼睛、唇部、陰部）比率比後者高",
@@ -485,5 +485,65 @@
    "這句是對的。",
    "這一項符合，不是答案。"
   ]
+ },
+ {
+  "id": "ai-drug-p1",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "80 歲男性（如圖）身上出現大顆緊繃的水泡和搔癢抓痕，沒有口腔黏膜病灶，免疫螢光見 IgG 和 C3 沉積於 dermo-epidermal junction。何者正確？（1）診斷為 pemphigus vulgaris（2）抗體攻擊 hemidesmosome 的 BPAG1 和 COLXVII（3）常見 Nikolsky sign 陽性（4）治療以皮質類固醇和免疫抑制劑為主",
+  "options": [
+   "1、3",
+   "1、2、4",
+   "3、4",
+   "2、4",
+   "1、2、3、4"
+  ],
+  "answer": 3,
+  "explain": "**老人、癢、水泡又大又緊、嘴巴沒事**，是**大疱性類天疱瘡（bullous pemphigoid）**：抗體打在**半橋粒**，整片表皮掀起來，所以皮厚不易破。**天疱瘡**打在細胞之間（desmoglein），水泡鬆、一推就破（Nikolsky 陽性）。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "兩個都是天疱瘡的特徵",
+   "1 錯",
+   "3 錯",
+   "",
+   "1、3 錯"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Bullous_pemphigoid_new_image.jpg",
+  "by": "Mohammad2018",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bullous_pemphigoid_new_image.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "ai-drug-p2",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "65 歲男性，病灶最近一年逐漸變大，臨床照如圖；皮膚鏡見 pigmented globules、telangiectasia，病理見 peripheral palisading。關於此種病變，何者錯誤？",
+  "options": [
+   "比較像鱗狀皮膚癌",
+   "具有局部侵犯性，但很少遠端轉移",
+   "神經周圍侵犯（perineural invasion）與復發、腫瘤大小、眼窩侵犯有關",
+   "與日光曝曬有關"
+  ],
+  "answer": 0,
+  "explain": "**發亮的珍珠樣邊緣＋表面小血管＋周邊細胞排成柵欄（palisading）**，是**基底細胞癌（BCC）**，不是鱗狀細胞癌。SCC 比較粗糙、會結痂，而且**會轉移**。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "",
+   "對：往旁邊和下面吃，不太會跑走",
+   "對：長在眼睛鼻子旁要小心",
+   "對：臉上、老人、白皮膚最多"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/BCC_Nodular_type.jpg/960px-BCC_Nodular_type.jpg",
+  "by": "Sand M, et al.",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BCC_Nodular_type.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

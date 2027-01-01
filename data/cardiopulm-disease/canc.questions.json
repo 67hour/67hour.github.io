@@ -966,5 +966,63 @@
    "歷屆考古 103",
    "歷屆考古 98"
   ]
+ },
+ {
+  "id": "cd-canc-p1",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "女性 35 歲主訴胸痛，前縱隔有一顆單側的腫瘤，切下來的剖面如圖。診斷為何？",
+  "options": [
+   "胸腺瘤（thymoma）",
+   "淋巴瘤（lymphoma）",
+   "畸胎瘤（teratoma）",
+   "胸內甲狀腺腫（intrathoracic goiter）"
+  ],
+  "answer": 2,
+  "explain": "前縱隔腫瘤記 **3T1L**：**T**hymoma、**T**eratoma、**T**hyroid、**L**ymphoma。**年輕、單側、裡面油脂和囊腔混雜**，就是**畸胎瘤**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "胸腺瘤多在 40 歲以後，剖面均勻",
+   "淋巴瘤是均勻的魚肉樣，常兩側",
+   "",
+   "甲狀腺腫會從脖子連下來、把氣管推歪"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mature_teratoma,_mediastinum.jpg",
+  "by": "Armed Forces Institute of Pathology",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Mature_teratoma,_mediastinum.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是 CT，找不到可以公開使用的，改配手術標本。"
+ },
+ {
+  "id": "cd-canc-p2",
+  "source": "歷屆考古",
+  "num": 48,
+  "stem": "85 歲重度吸菸男性，右中葉肺門旁有一顆 5.6 公分的腫瘤，切除後的切片如圖。下列何者比較不會在這位病人身上看到？",
+  "options": [
+   "Superior vena cava syndrome",
+   "Hypercalcemia",
+   "EGFR mutation in cancer cells",
+   "p53 mutation in cancer cells"
+  ],
+  "answer": 2,
+  "explain": "切片有**角化、粉紅色的細胞質和一圈一圈的角質珠**，是**鱗狀細胞癌（SCC）**：吸菸、靠中央、**高血鈣**。**EGFR 突變是腺癌**、不吸菸的人比較多。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "靠中央的腫瘤可能壓到上腔靜脈",
+   "鱗狀細胞癌會分泌 PTHrP，血鈣變高",
+   "",
+   "鱗狀細胞癌很常有 p53 突變"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Lung_squamous_carcinoma_--_high_mag.jpg/960px-Lung_squamous_carcinoma_--_high_mag.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lung_squamous_carcinoma_--_high_mag.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

@@ -21,6 +21,12 @@
    "是 Pasteur。",
    "",
    "是 Gram 等人。"
+  ],
+  "ozh": [
+   "Discover a new type of living organisms.",
+   "Establish the method of food preservation.",
+   "Prove microorganisms causing diseases.",
+   "用簡單染色把微生物分類"
   ]
  },
  {
@@ -47,6 +53,13 @@
    "對，例如肥胖、發炎性腸病。",
    "",
    "對，例如維生素 K、短鏈脂肪酸。"
+  ],
+  "ozh": [
+   "同一個人不同部位的微生物種類不同",
+   "不同人同一部位的微生物組成會不同",
+   "有些慢性病可能是腸道菌相失衡造成的",
+   "人體微生物相的分類多樣性很高，功能也很多樣",
+   "微生物相不只占位子擋病原，也和宿主一起產生一些代謝物"
   ]
  },
  {
@@ -99,6 +112,13 @@
    "對。",
    "",
    "對，還抵抗滲透壓。"
+  ],
+  "ozh": [
+   "Cell membrane－Nutrient or waste transport",
+   "Flagella－Movement",
+   "線毛－附著到宿主細胞",
+   "Inclusion body－Protein synthesis",
+   "Cell wall－Maintain bacterial shape"
   ]
  },
  {
@@ -219,6 +239,12 @@
    "不只影響一個地方。",
    "相反，前 25 個**不變**。",
    ""
+  ],
+  "ozh": [
+   "No effect on the polypeptide",
+   "Only active site affected",
+   "只有前 25 個胺基酸改變",
+   "只有最後 8 個胺基酸改變"
   ]
  },
  {
@@ -243,6 +269,12 @@
    "只是其中一個步驟。",
    "是之後的應用。",
    ""
+  ],
+  "ozh": [
+   "Clearly identify and characterize a particular microorganism.",
+   "Isolate microorganisms from diseased animals.",
+   "Develop vaccines for specific diseases.",
+   "證明某個病是由某種微生物造成的"
   ]
  },
  {
@@ -397,7 +429,7 @@
   "id": "m1-25",
   "source": "考古 W1",
   "num": 25,
-  "stem": "Most bacterial species are approximately in diameter and are therefore visible using the light microscope.",
+  "stem": "Most bacterial species are approximately ____ in diameter and are therefore visible using the light microscope.",
   "options": [
    "10 μm",
    "100 μm",
@@ -612,6 +644,12 @@
    "對，藥還沒到靶就被切掉。",
    "題意是多了外膜，所以較抗藥，視為正確。",
    ""
+  ],
+  "ozh": [
+   "周質間隙有很多蛋白酶、脂肪酶和其他水解酵素",
+   "周質間隙的 β-內醯胺酶會分解抗生素",
+   "有細胞膜，所以比革蘭氏陽性菌更能抵抗抗生素",
+   "內膜上像孔蛋白的多醣，調節小顆粒進出"
   ]
  },
  {
@@ -639,7 +677,14 @@
    "相反：**菌種很多樣，功能卻相近**。",
    "也會和宿主互動。"
   ],
-  "note": "考古是回憶版，原本 D 也是對的敘述。已改寫。"
+  "note": "考古是回憶版，原本 D 也是對的敘述。已改寫。",
+  "ozh": [
+   "同一個人不同部位的微生物種類都一樣",
+   "不同人同一部位的微生物組成相近",
+   "有些慢性代謝病可能是腸道菌相失衡造成的",
+   "人體微生物相的分類多樣性低，但功能差很多",
+   "微生物相只是占住表面擋病原，和宿主沒有互動"
+  ]
  },
  {
   "id": "m1-35",
@@ -665,6 +710,13 @@
    "前 40 個不變。",
    "讀碼框沒移，後面照做。",
    ""
+  ],
+  "ozh": [
+   "No effect on the polypeptide",
+   "Only active site affected",
+   "只有前 40 個胺基酸改變",
+   "從第 41 個胺基酸起就沒有合成",
+   "蛋白質序列不變，只少了第 41 個胺基酸"
   ]
  },
  {
@@ -689,6 +741,12 @@
    "對。",
    "對，所以 penicillin 無效。",
    ""
+  ],
+  "ozh": [
+   "溶菌酶是人類眼淚和黏液裡的酵素",
+   "多數原核生物的細胞膜外面有堅硬的肽聚醣層",
+   "黴漿菌完全沒有細胞壁",
+   "磷壁酸是溶於有機溶劑的多元醇磷酸聚合物，帶有脂肪酸，固定在細胞膜上"
   ]
  },
  {
@@ -715,6 +773,13 @@
    "壓力不夠。",
    "壓力不夠。",
    ""
+  ],
+  "ozh": [
+   "Only use in food sterilization.",
+   "Extraction of cell membrane lipids.",
+   "壓力至少超過 34 atm、45℃",
+   "壓力至少超過 54 atm、45℃",
+   "壓力至少超過 74 atm、45℃"
   ]
  },
  {
@@ -765,6 +830,12 @@
    "也和代謝、免疫有關。",
    "人和人不同。",
    ""
+  ],
+  "ozh": [
+   "同一個人不同部位的微生物組成完全相同",
+   "腸道菌相失衡只和腸道疾病有關",
+   "不同人同一部位的微生物組成完全相同",
+   "人體微生物相的分類多樣性很高，但功能相近"
   ]
  },
  {
@@ -843,6 +914,13 @@
    "teichoic acid 是 G(**+**) 的。",
    "細胞壁讓它**不怕**低張。",
    "A 對。"
+  ],
+  "ozh": [
+   "外膜有脂多醣",
+   "沒有孔、不能通透",
+   "細胞壁只有肽聚醣和磷壁酸",
+   "讓細菌只能在等張環境存活",
+   "None of the above."
   ]
  },
  {
@@ -919,6 +997,12 @@
    "染不進去，看起來空空的。",
    "",
    "幾乎停止。"
+  ],
+  "ozh": [
+   "內孢子是用來繁殖的",
+   "內孢子用革蘭氏染色很容易上色",
+   "Endospores help cells survive environment change.",
+   "內孢子的代謝活性很高"
   ]
  },
  {
@@ -997,6 +1081,13 @@
    "",
    "是**誘導**型（lac）。",
    "要先和 repressor 合體。"
+  ],
+  "ozh": [
+   "Allosteric transit",
+   "終產物結合啟動子",
+   "輔抑制物和抑制蛋白的複合體結合操作子",
+   "受質結合抑制蛋白",
+   "輔抑制物結合操作子"
   ]
  },
  {
@@ -1021,6 +1112,12 @@
    "是**真核**。",
    "operon 是**一起**轉錄。",
    "不少基因一直開著（housekeeping）。"
+  ],
+  "ozh": [
+   "mRNA 和蛋白質同時合成",
+   "mRNA 要先修飾、運送，才能合成蛋白質",
+   "操縱子是指基因一個接一個排列、各自轉錄",
+   "細菌大部分的代謝基因受到調控，條件對了才表現"
   ]
  },
  {

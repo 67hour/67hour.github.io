@@ -68,6 +68,12 @@
    "NE 要先有，才變 Epi。",
    "DOPA 在 dopamine 前面。",
    ""
+  ],
+  "ozh": [
+   "Tyrosine → 多巴胺 → L-DOPA → 腎上腺素 → 正腎上腺素",
+   "Tyrosine → L-DOPA → 多巴胺 → 腎上腺素 → 正腎上腺素",
+   "Tyrosine → 多巴胺 → L-Dopa → 正腎上腺素 → 腎上腺素",
+   "Tyrosine → L-DOPA → 多巴胺 → 正腎上腺素 → 腎上腺素"
   ]
  },
  {
@@ -91,6 +97,11 @@
    "只占一小部分。",
    "",
    "膽鹼會被回收，ACh 本身不會。"
+  ],
+  "ozh": [
+   "diffusion",
+   "被乙醯膽鹼酯酶分解",
+   "突觸前和突觸後回收"
   ]
  },
  {
@@ -190,7 +201,7 @@
    "Norepinephrine",
    "Epinephrine",
    "Acetylcholine",
-   "Nicotin"
+   "Nicotine"
   ],
   "answer": 2,
   "explain": "**ACh**，接 muscarinic。",
@@ -223,6 +234,12 @@
    "NE 在 Epi 前面。",
    "DOPA 要先有。",
    ""
+  ],
+  "ozh": [
+   "細胞質：Tyrosine → 多巴胺 → L-DOPA；囊泡：L-DOPA → 腎上腺素 → 正腎上腺素",
+   "細胞質：Tyrosine → L-DOPA → 多巴胺；囊泡：多巴胺 → 腎上腺素 → 正腎上腺素",
+   "細胞質：Tyrosine → 多巴胺 → L-DOPA；囊泡：L-DOPA → 正腎上腺素 → 腎上腺素",
+   "細胞質：Tyrosine → L-DOPA → 多巴胺；囊泡：多巴胺 → 正腎上腺素 → 腎上腺素"
   ]
  },
  {
@@ -243,6 +260,11 @@
    "只占一部分。",
    "分解的是回收後或跑掉的那些。",
    ""
+  ],
+  "ozh": [
+   "Diffusion",
+   "被 MAO 和 COMT 分解",
+   "突觸前和突觸後回收"
   ]
  },
  {
@@ -268,6 +290,12 @@
    "放鬆是看**遠**。",
    "收縮是看近。",
    "這是看遠，但不是副交感。"
+  ],
+  "ozh": [
+   "睫狀肌收縮；看近",
+   "睫狀肌放鬆；看近",
+   "睫狀肌收縮；看遠",
+   "睫狀肌放鬆；看遠"
   ]
  },
  {
@@ -290,6 +318,12 @@
    "對，但不只它。",
    "對，但不只它。",
    ""
+  ],
+  "ozh": [
+   "Adrenal medulla",
+   "皮膚的豎毛肌（接在哺乳類毛囊上的小肌肉，收縮時毛會豎起來）",
+   "Most blood vessels",
+   "以上皆是"
   ]
  },
  {
@@ -334,6 +368,12 @@
    "是，神經節靠近脊柱。",
    "是，多數血管只有交感。",
    "是，T1–L2。"
+  ],
+  "ozh": [
+   "不刺激汗腺",
+   "Short preganglionic neurons",
+   "Synapses with blood vessels",
+   "Thoracolumbar output"
   ]
  },
  {
@@ -359,6 +399,12 @@
    "",
    "擴散不是 ACh 的主要方式。",
    "ACh 主要靠分解。"
+  ],
+  "ozh": [
+   "突觸後回收；酵素分解",
+   "酵素分解；突觸前回收",
+   "擴散；突觸前回收",
+   "Reuptake and diffusion"
   ]
  },
  {
@@ -427,6 +473,13 @@
    "",
    "是交感。",
    "是交感，起雞皮疙瘩。"
+  ],
+  "ozh": [
+   "increased heart rate and force",
+   "骨骼肌的血流增加",
+   "消化道壁的平滑肌收縮增強",
+   "increased glucose in the blood",
+   "contraction of arrector pili muscles"
   ]
  },
  {
@@ -473,6 +526,12 @@
    "這是**節後**。",
    "這也是**節後**。",
    "會離開脊髓到神經節。"
+  ],
+  "ozh": [
+   "是有髓鞘的軸突",
+   "是沒有髓鞘的軸突",
+   "終止在平滑肌、心肌或腺體",
+   "only found in the spinal cord"
   ]
  },
  {
@@ -561,6 +620,12 @@
    "",
    "這是交感。",
    "交感的節後才長。"
+  ],
+  "ozh": [
+   "神經纖維走在脊神經裡",
+   "突觸在末端神經節，位在它支配的器官旁邊或裡面",
+   "從胸段和腰段脊髓出發",
+   "節後軸突比交感系統的長"
   ]
  },
  {
@@ -605,6 +670,12 @@
    "",
    "相反，NE 較強（只縮血管）。",
    "B 對。"
+  ],
+  "ozh": [
+   "Metabolic effect: norepinephrine>epinephrine",
+   "Cardiac stimulation: norepinephrine<epinephrine",
+   "Elevating blood pressure: norepinephrine<epinephrine",
+   "以上皆非"
   ]
  },
  {
@@ -627,6 +698,12 @@
    "方向相反。",
    "匯合發生在**脊髓**，不在皮質。",
    "也不在視丘。"
+  ],
+  "ozh": [
+   "內臟的痛，感覺在體表某些部位",
+   "體表某些部位的痛，感覺在內臟",
+   "因為內臟和體感覺傳入在大腦皮質互相干擾",
+   "因為內臟和體感覺傳入在視丘互相干擾"
   ]
  },
  {
@@ -697,13 +774,19 @@
    "這是副交感的位置。",
    "這是副交感。",
    "節前一律放 ACh。"
+  ],
+  "ozh": [
+   "胸腰段；節前纖維分泌乙醯膽鹼",
+   "頭薦段；節前纖維分泌正腎上腺素",
+   "頭薦段；節前纖維分泌乙醯膽鹼",
+   "胸腰段；節前纖維分泌正腎上腺素"
   ]
  },
  {
   "id": "nv-16-1",
   "source": "考古（ANS 二）",
   "num": 1,
-  "stem": "Sympathetic stimulation causes contraction of and results in .",
+  "stem": "Sympathetic stimulation causes contraction of ____ and results in ____.",
   "options": [
    "The radial muscles of the iris; mydriasis",
    "The radial muscle of the iris; miosis",
@@ -783,6 +866,12 @@
    "α₁ 主要在血管。",
    "",
    "β₂ 在支氣管和血管。"
+  ],
+  "ozh": [
+   "α2；If（節律電流）",
+   "α1; ICa (L-type calcium current)",
+   "β1；If",
+   "β2; Ica"
   ]
  },
  {
@@ -827,6 +916,12 @@
    "副交感對代謝率影響很小。",
    "只有交感。",
    "A 對。"
+  ],
+  "ozh": [
+   "交感刺激會讓它上升",
+   "副交感刺激會讓它下降",
+   "A 和 B 都對",
+   "A 和 B 都錯"
   ]
  },
  {
@@ -896,6 +991,12 @@
    "主要管**腹腔**。",
    "",
    "它們**穿過**不換站。"
+  ],
+  "ozh": [
+   "Connect neighboring sympathetic trunk ganglia",
+   "Control sympathetic functions in the thoracic cavity",
+   "由走到椎前神經節的節前軸突組成",
+   "Synapse in the sympathetic trunk ganglia"
   ]
  },
  {
@@ -924,7 +1025,7 @@
   "id": "nv-17-5",
   "source": "考古（ANS 三）",
   "num": 5,
-  "stem": "Sympathetic stimulation causes due to .",
+  "stem": "Sympathetic stimulation causes ____ due to ____.",
   "options": [
    "miosis; contraction of the radial muscle of iris",
    "miosis; contraction of the circular muscle of iris",
@@ -940,6 +1041,12 @@
    "這是副交感。",
    "",
    "環狀肌收縮是縮瞳。"
+  ],
+  "ozh": [
+   "縮瞳；虹膜放射狀肌收縮",
+   "縮瞳；虹膜環狀肌收縮",
+   "散瞳；虹膜放射狀肌收縮",
+   "散瞳；虹膜環狀肌收縮"
   ]
  },
  {
@@ -962,6 +1069,12 @@
    "血管才用 α₁。",
    "是增加。",
    "是增加。"
+  ],
+  "ozh": [
+   "增加；muscarinic",
+   "增加；α1",
+   "減少；muscarinic",
+   "減少；β2"
   ]
  },
  {
@@ -1004,13 +1117,19 @@
    "完全相反，這是血壓**低**時。",
    "",
    "只說了一半。"
+  ],
+  "ozh": [
+   "Increased sympathetic nerve activity",
+   "交感活性增加，副交感活性降低",
+   "交感活性降低，副交感活性增加",
+   "Decreased sympathetic nerve activity"
   ]
  },
  {
   "id": "nv-18-3",
   "source": "考古（ANS 四）",
   "num": 3,
-  "stem": "Adrenal medulla is innervated by , and releases upon stimulation.",
+  "stem": "Adrenal medulla is innervated by ____, and releases ____ upon stimulation.",
   "options": [
    "sympathetic preganglionic neurons; norepinephrine alone",
    "sympathetic preganglionic neurons; norepinephrine and epinephrine",
@@ -1076,7 +1195,7 @@
   "id": "nv-18-10",
   "source": "考古（ANS 四）",
   "num": 10,
-  "stem": "During parasympathetic stimulation, activation of receptor in the heart results in .",
+  "stem": "During parasympathetic stimulation, activation of ____ receptor in the heart results in ____.",
   "options": [
    "nicotinic; increased current through funny channel",
    "nicotinic; increased current through M type potassium channel",
@@ -1092,6 +1211,12 @@
    "nicotinic 在神經節。",
    "",
    "動到的是 ACh 敏感的鉀通道，而且是**增加**。"
+  ],
+  "ozh": [
+   "nicotinic; increased current through funny channel",
+   "nicotinic；M 型鉀通道的電流增加",
+   "muscarinic; decreased current through funny channel",
+   "muscarinic；M 型鉀通道的電流減少"
   ]
  },
  {
@@ -1114,6 +1239,12 @@
    "這是灰交通枝。",
    "只有 T1–L2 才有。",
    "方向和種類都不對。"
+  ],
+  "ozh": [
+   "從 T1–L2 脊神經到交感幹的節前交感軸突",
+   "從交感幹到脊神經的節後交感軸突",
+   "從所有脊神經到交感幹的節前交感軸突",
+   "從交感幹到 T1–L2 脊神經的節後交感軸突"
   ]
  },
  {
@@ -1188,7 +1319,7 @@
   "id": "nv-26-29",
   "source": "考古（110 年第三次）",
   "num": 29,
-  "stem": "Sympathetic stimulation causes an increase in the permeability of and, therefore, an increase in heart rate.",
+  "stem": "Sympathetic stimulation causes an increase in the permeability of ____ and, therefore, an increase in heart rate.",
   "options": [
    "Potassium channel",
    "Voltage-gated sodium channel",

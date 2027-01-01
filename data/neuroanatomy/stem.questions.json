@@ -307,7 +307,7 @@
    "錐體系統（pyramidal system）",
    "體感覺系統（somatosensory system）",
    "錐體外系統（extrapyramidal system）",
-   "邊缘系統（limbic system） &"
+   "邊缘系統（limbic system）"
   ],
   "answer": 3,
   "explain": "獎賞迴路：**VTA → 伏隔核**，屬邊緣系統，靠多巴胺。",
@@ -972,7 +972,7 @@
    "前庭脊髓纖維（vestibulospinal fiber）",
    "紅核脊髓纖維（rubrospinal fiber）",
    "内側網狀脊髓纖維（medial reticulospinal fiber）",
-   "外側網狀脊髓纖維（lateral reticulospinal fiber） &"
+   "外側網狀脊髓纖維（lateral reticulospinal fiber）"
   ],
   "answer": 1,
   "explain": "**紅核脊髓**興奮**屈肌**；前庭脊髓興奮伸肌。",
@@ -1212,5 +1212,194 @@
    "這一項符合，不是答案。",
    "這句是對的。"
   ]
+ },
+ {
+  "id": "na-stem-p1",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "這張大腦冠狀切，箭頭 4 所指、兩個視丘中間那條細縫是？",
+  "options": [
+   "Internal capsule",
+   "Hypothalamus",
+   "Third ventricle",
+   "Lateral ventricle"
+  ],
+  "answer": 2,
+  "explain": "正中間、**左右視丘夾著的細縫**是**第三腦室**。上面透過 interventricular foramen 接側腦室，下面接中腦的大腦導水管。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "內囊是 2，白色的一條",
+   "下視丘在細縫的兩旁、靠下面",
+   "",
+   "側腦室是 5，在上面"
+  ],
+  "image": "assets/pic/coro.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖，原題的星星改成數字。"
+ },
+ {
+  "id": "na-stem-p2",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "同一張圖，編號 2 的白色構造是？",
+  "options": [
+   "Lateral ventricle",
+   "Internal capsule",
+   "Third ventricle",
+   "Hypothalamus"
+  ],
+  "answer": 1,
+  "explain": "**內側是視丘、外側是豆狀核**，中間那條白質就是**內囊（internal capsule）**。大腦下來的運動纖維都擠在這裡，**一小塊中風就半身不遂**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "側腦室是 5",
+   "",
+   "第三腦室是 4",
+   "下視丘在第三腦室兩旁的下半部"
+  ],
+  "image": "assets/pic/coro.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "na-stem-p3",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "同一張圖，編號 1 的構造是？",
+  "options": [
+   "Internal capsule",
+   "Putamen",
+   "Third ventricle",
+   "Thalamus"
+  ],
+  "answer": 3,
+  "explain": "第三腦室**兩旁**一大顆灰質是**視丘（thalamus）**，在內囊的**內側**。除了嗅覺，所有感覺上大腦前都要在這裡換一次手。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "內囊是 2",
+   "殼核是 3，在內囊外面",
+   "第三腦室是 4",
+   ""
+  ],
+  "image": "assets/pic/coro.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "na-stem-p4",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "同一張圖，編號 3 的構造是？",
+  "options": [
+   "Third ventricle",
+   "Thalamus",
+   "Putamen",
+   "Internal capsule"
+  ],
+  "answer": 2,
+  "explain": "內囊**外側**最靠外的那一塊是**殼核（putamen）**，裡面一小塊是蒼白球，合起來叫豆狀核。**高血壓腦出血最常在 putamen**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "第三腦室是 4",
+   "視丘是 1，在內囊裡面",
+   "",
+   "內囊是 2"
+  ],
+  "image": "assets/pic/coro.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原題同一張圖問了兩個位置，這一題的答案依本站畫的示意圖。"
+ },
+ {
+  "id": "na-stem-p5",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "小腦的 feed-forward inhibition：A 興奮了 B、C、D 三種細胞，B 和 C 再作用在 D 上（E）。A、D、E 依序是？",
+  "options": [
+   "Parallel fiber、Purkinje cell、抑制",
+   "Climbing fiber、Purkinje cell、興奮",
+   "Mossy fiber、granule cell、抑制",
+   "Parallel fiber、Golgi cell、興奮"
+  ],
+  "answer": 0,
+  "explain": "**A＝平行纖維**（顆粒細胞的軸突），興奮 **B 星狀細胞、C 籃狀細胞、D Purkinje cell**；B 和 C 再**抑制** D。作用是讓 Purkinje cell 的反應**又快又短**。這幾種細胞裡只有**顆粒細胞是興奮性的**，星狀、籃狀、Golgi、Purkinje 都是抑制。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "攀爬纖維從下橄欖核來，一條只纏一個 Purkinje cell",
+   "苔狀纖維接的是顆粒細胞",
+   "輸出的細胞是 Purkinje cell"
+  ],
+  "image": "assets/pic/cereb.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原題是填空，改成選擇題；圖是本站畫的。"
+ },
+ {
+  "id": "na-stem-p6",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "四張脊髓橫切面，B 是哪一個 level 的 spinal cord？",
+  "options": [
+   "Cervical",
+   "Thoracic",
+   "Lumbar",
+   "Sacral"
+  ],
+  "answer": 1,
+  "explain": "**灰質瘦瘦的 H 形、旁邊多一個小尖角（lateral horn，側角）**，是**胸段**。側角裡是**交感神經**的節前神經元（T1～L2）。沒有手腳要管，所以前角很瘦。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "頸段是 A：最寬、扁扁的、白質很多",
+   "",
+   "腰段是 C：圓圓的、前角很胖",
+   "薦段是 D：最小、幾乎都是灰質"
+  ],
+  "image": "assets/pic/cord.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原題是填空，改成選擇題；圖是本站畫的。"
+ },
+ {
+  "id": "na-stem-p7",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "同一張圖，D 是哪一個 level 的 spinal cord？",
+  "options": [
+   "Cervical",
+   "Thoracic",
+   "Lumbar",
+   "Sacral"
+  ],
+  "answer": 3,
+  "explain": "**最小、灰質占得比白質多**，是**薦段**。愈往下，要上去的路還沒加入、要下來的路都走光了，所以**白質愈來愈少**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "頸段是 A",
+   "胸段是 B，有側角",
+   "腰段是 C，比 D 大很多",
+   ""
+  ],
+  "image": "assets/pic/cord.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原題是填空，改成選擇題；圖是本站畫的。"
  }
 ]

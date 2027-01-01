@@ -25,7 +25,8 @@
 | **Topiramate** | **體重下降**、結石、講話慢；**也防偏頭痛** |
 | Lamotrigine | 慢慢加，太快會 SJS；懷孕較安全 |
 | Levetiracetam | 脾氣變差；交互作用少 |
-::pts |Phenytoin 會**誘導肝酵素**，讓避孕藥、warfarin 變弱；代謝會飽和，加一點就中毒。 || 發呆幾秒＋3 Hz 棘波是**失神發作**：ethosuximide 或 valproate。Carbamazepine、phenytoin 會更糟。 || **Topiramate** 一藥兩用：癲癇、偏頭痛，還會瘦。Valproate 也可以，但會胖、不能懷孕。 || **3 Hz 棘慢波**：兒童失神癲癇。 || **Topiramate** 會瘦、腎結石、想字想不出來。 || **Levetiracetam** 幾乎不經肝，沒什麼交互作用；要看腎功能、注意脾氣變差。 || 新分類把 partial 改叫 **focal**。
+::real https://upload.wikimedia.org/wikipedia/commons/7/74/EEG_Absence_seizure.png|889x689@Bromfield EB, et al.@CC BY-SA 4.0|失神發作|全部導程同時出現 3 Hz 棘慢波。用 ethosuximide。
+::pts |Phenytoin 會**誘導肝酵素**，讓避孕藥、warfarin 變弱；代謝會飽和，加一點就中毒。 || **Topiramate** 一藥兩用：癲癇、偏頭痛，還會瘦。Valproate 也可以，但會胖、不能懷孕。 || **3 Hz 棘慢波**：兒童失神癲癇。 || **Topiramate** 會瘦、腎結石、想字想不出來。 || **Levetiracetam** 幾乎不經肝，沒什麼交互作用；要看腎功能、注意脾氣變差。 || 新分類把 partial 改叫 **focal**。
 ::q nd-epil-1,nd-epil-2
 ## 3. 癲癇重積
 **抽超過 5 分鐘，或中間沒醒**。
@@ -43,6 +44,7 @@
 | 巨細胞動脈炎 | >50、咬東西痠 | **類固醇先給** | |
 | 特發性顱內高壓 | 年輕胖女、視乳突水腫、CT 正常 | acetazolamide、減重 | |
 有先兆的偏頭痛**不要吃含雌激素的避孕藥**（中風）。一個月吃止痛藥 **≥10～15 天**會變藥物過度使用頭痛。
+::svg heads|620x326|三種頭痛先看位置|單側抽痛、整圈緊、眼睛旁劇痛。
 ::pts |**神經痛**是神經自己壞：三叉神經痛、帶狀疱疹後、糖尿病、中風後視丘痛。椎間盤的腰痛是組織痛。 || 偏頭痛：**單側、一跳一跳、怕光怕吵、想吐**。瞳孔縮小是叢發性頭痛。 || 叢發性頭痛同側流淚、鼻水、眼皮下垂、**出汗**。 || 神經痛**組織好了還在痛**，一般止痛藥沒用，要用 gabapentin、TCA、duloxetine。 || 頭痛紅旗：**突然最痛、發燒脖子硬、癲癇或變個人、受傷或運動後、50 歲後第一次、癌症或免疫差**。 || 預防偏頭痛：**propranolol、metoprolol、topiramate、valproate、amitriptyline**、CGRP 抗體。SSRI 沒用。
 ::q nd-epil-4
 ## 5. 頭暈
@@ -53,12 +55,14 @@
 | **梅尼爾** | **20 分～12 小時** | **耳鳴、聽力掉、耳悶** |
 | 中樞 | 不一定 | **HINTS**（只用在**一直暈、又有眼震**的人）：甩頭**正常**、眼震會變方向、眼睛一上一下 → 很像中風，做 MRI |
 站起來暈是**姿勢性低血壓**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Epley_maneuver.jpg/960px-Epley_maneuver.jpg|960x252@Ruhrgur@CC BY-SA 4.0|Epley 復位|坐著轉頭 45 度 → 躺下 → 頭轉到另一邊 → 側躺 → 坐起來。把掉進後半規管的耳石倒出來。
 ::q nd-epil-5
 ## 6. 昏迷
 要昏，得**兩側大腦**都壞，或**腦幹上行網狀系統（橋腦中腦）**壞。單側額葉**不會**昏。
 瞳孔：**針尖**＝鴉片、橋腦；**一邊大**＝腦疝；兩邊大不動＝缺氧、晚期。
 先給：**氧、糖、thiamine、naloxone**。
 癲癇重積沒有抽的樣子（NCSE）要靠腦波。
+::svg postur|520x450|兩種僵直的姿勢|手往「心」彎是去皮質，往外伸是去大腦，後者位置更低、更嚴重。
 ::pts |清醒要**腦幹網狀系統＋兩邊大腦（或兩側視丘）**。只壞一邊、只壞枕葉、只壞延髓都不會昏迷。 || 清醒靠**上行網狀活化系統（ARAS）**：橋腦上部到中腦，再到視丘。 || 去皮質（abnormal flexion，M3）：手**往身體夾、彎起來**，腳伸直。去大腦（M2）手也伸直。
 ## 7. 臨床：早上刷牙會甩牙刷
 ::case 16 歲女孩早上刷牙手會突然彈一下，牙刷飛出去。熬夜考試後第一次全身抽搐。醫師給 carbamazepine，手抖反而更多。 || 為什麼藥讓她更糟？ || 青少年肌躍型是兩邊大腦一起放電的全身型 > carbamazepine 適合局部發作 > 對全身型會讓肌躍和失神更多 > 睡不夠、閃光、酒是誘因 || JME。改 levetiracetam（育齡女性避免 valproate），規律睡覺，多半要長期吃。 || 來源|

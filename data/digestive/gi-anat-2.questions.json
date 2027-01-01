@@ -84,6 +84,12 @@
    "",
    "對，中下段在腹膜後和腹膜下。",
    "對，像樓梯。"
+  ],
+  "ozh": [
+   "Lack teniae coli",
+   "管腔裡有肛柱（縱向的黏膜皺褶）",
+   "Retroperitoneal organ",
+   "有三條橫皺襞"
   ]
  },
  {
@@ -159,7 +165,7 @@
   "stem": "Which one of the following is a false statement about the rectum?",
   "options": [
    "It does not have villi.",
-   "There are many goblet cell in the mucos",
+   "There are many goblet cell in the mucosa",
    "There are teniae coli.",
    "The mucosal epithelium is simple columnar."
   ],
@@ -172,6 +178,12 @@
    "對，做黏液潤滑。",
    "",
    "對，到肛管才變扁平。"
+  ],
+  "ozh": [
+   "沒有絨毛",
+   "黏膜有很多杯狀細胞",
+   "有結腸帶",
+   "黏膜上皮是單層柱狀"
   ]
  },
  {
@@ -203,7 +215,7 @@
   "stem": "Which one of the following is a true statement about the small intestine?",
   "options": [
    "It locates central and superior part of abdominal cavity.",
-   "Circular folds are transverse ridges of mucosa and submucos",
+   "Circular folds are transverse ridges of mucosa and submucosa",
    "Jejunum is in the inferior left part of coiled intestinal mass.",
    "Duodenum is in the left upper quadrant."
   ],
@@ -216,6 +228,12 @@
    "",
    "空腸在**左上**。",
    "大部分在中間偏**右**。"
+  ],
+  "ozh": [
+   "在腹腔的中央和上部",
+   "環形皺襞是黏膜和黏膜下層的橫向隆起",
+   "空腸在盤繞腸團的左下部",
+   "十二指腸在左上腹"
   ]
  },
  {

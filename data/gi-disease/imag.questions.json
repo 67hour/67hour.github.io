@@ -830,5 +830,461 @@
    "對",
    ""
   ]
+ },
+ {
+  "id": "gi-imag-p1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "請問這張是哪一種放射線影像檢查？",
+  "options": [
+   "Standing abdomen",
+   "KUB",
+   "Double contrast study of colon",
+   "IVU"
+  ],
+  "answer": 1,
+  "explain": "**KUB** 是躺著照的腹部 X 光，範圍從**腎臟、輸尿管到膀胱**。沒有顯影劑，腸子的氣散在各處，**看不到水平的氣液平面**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "站著照會有氣液平面，胃裡的氣浮在上面、水平一條線",
+   "",
+   "大腸會被鋇劑和空氣塗滿",
+   "腎盂和輸尿管會被顯影劑填白"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Kidney_stones_abdominal_X-ray.jpg",
+  "by": "Bill Rhodes",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kidney_stones_abdominal_X-ray.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "這張骨盆 X 光，恥骨上方那一大團白色的東西最可能是什麼？",
+  "options": [
+   "Urinary bladder stone（膀胱結石）",
+   "Foreign body（異物）",
+   "Normal（正常）",
+   "Gallstone（膽結石）"
+  ],
+  "answer": 0,
+  "explain": "**膀胱結石**在 KUB 上是骨盆正中、恥骨上方的白色團塊。考古是一張圖同時有腎結石和膀胱結石，看法一樣：**順著腎、輸尿管、膀胱的位置找白點**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "邊緣放射狀、正好在膀胱的位置，像結石不像器具",
+   "正常膀胱在 X 光上看不到白色團塊",
+   "膽囊在右上腹，不在骨盆"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Bladder_Stone_08783.jpg/960px-Bladder_Stone_08783.jpg",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bladder_Stone_08783.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題的答案是「Renal stone & urinary bladder stones」，這張配圖只看得到膀胱結石，所以選項改過。"
+ },
+ {
+  "id": "gi-imag-p3",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "請問這張是哪一種放射線影像檢查？（圖上標了 prostate、rectum 的位置）",
+  "options": [
+   "Double contrast barium study of LGI",
+   "CT",
+   "MRI",
+   "KUB"
+  ],
+  "answer": 2,
+  "explain": "骨盆的**軟組織分得很清楚、骨頭沒有亮白**，是 **MRI**。看直腸癌侵犯多深、有沒有碰到前列腺，MRI 比 CT 清楚。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "會看到整條塗了鋇劑的大腸",
+   "CT 的骨頭是亮白的，軟組織分得沒這麼細",
+   "",
+   "平面 X 光看不到橫切面"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Prostate_spacer.jpg",
+  "by": "Pkcemail",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prostate_spacer.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p4",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "請問這張是哪一種放射線影像檢查？",
+  "options": [
+   "Non-contrast enhanced axial CT",
+   "Contrast enhanced coronal CT",
+   "Non-contrast enhanced coronal CT",
+   "Contrast enhanced axial CT"
+  ],
+  "answer": 1,
+  "explain": "兩步：**切面**——從肝看到骨盆是**冠狀面（coronal）**；**有沒有打顯影劑**——**腎臟皮質變亮**就是有打。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "橫切面看到的是一圈身體，不會同時看到肝和骨盆",
+   "",
+   "腎臟已經被顯影劑染亮，不是沒打藥",
+   "方向不對：這張是從前面切的"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/CT_of_a_normal_abdomen_and_pelvis,_coronal_plane_72.png",
+  "by": "Mikael Häggström, M.D.",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_coronal_plane_72.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p5",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "請問這張是哪一種放射線影像檢查？",
+  "options": [
+   "KUB",
+   "Standing abdomen",
+   "Small bowel barium study",
+   "CT"
+  ],
+  "answer": 2,
+  "explain": "喝下鋇劑後，**胃、十二指腸和中間一圈一圈的小腸**都被填白，是 **small bowel barium study（小腸鋇劑攝影）**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "KUB 沒有顯影劑",
+   "站立腹部 X 光也沒有顯影劑",
+   "",
+   "CT 是切面"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Smallbowel.jpg",
+  "by": "Glitzy queen00",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Smallbowel.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p6",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "承上題同一張圖：胃出口之後、在畫面左上繞成 C 字形的那一段腸子是哪裡？",
+  "options": [
+   "Stomach",
+   "Duodenum",
+   "Jejunum",
+   "Ileum"
+  ],
+  "answer": 1,
+  "explain": "鋇劑走的順序是**胃 → 十二指腸（C 字形）→ 空腸 → 迴腸**。畫面左邊是病人的右邊，所以十二指腸在左上。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "胃是右上方那一大袋",
+   "",
+   "空腸在中間偏左上腹，皺褶細",
+   "迴腸在右下腹和骨盆"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Smallbowel.jpg",
+  "by": "Glitzy queen00",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Smallbowel.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是用箭頭指十二指腸，配圖沒有箭頭，改用文字說位置。"
+ },
+ {
+  "id": "gi-imag-p7",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "Standing abdomen",
+   "KUB",
+   "Double contrast study of colon",
+   "IVU"
+  ],
+  "answer": 0,
+  "explain": "看左上腹的胃：**上面是黑的氣、下面是水，中間一條水平線**，這叫**氣液平面（air-fluid level）**，要用**水平的 X 光**照才看得到：站著，或側躺照。橫膈膜也照得到，方便找腹腔裡的游離氣體。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "KUB 是躺著照，氣不會形成水平線",
+   "沒有看到鋇劑",
+   "沒有看到被染白的腎盂"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Medical_X-Ray_imaging_HNC04_nevit.jpg/960px-Medical_X-Ray_imaging_HNC04_nevit.jpg",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_HNC04_nevit.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p8",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "Standing abdomen",
+   "Supine abdomen",
+   "Double contrast study of colon",
+   "IVU"
+  ],
+  "answer": 1,
+  "explain": "**躺著照（supine）**：腸子的氣攤平散開，**沒有氣液平面**。看腸子脹不脹用躺著的，看有沒有破（游離氣體）用站著的。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "站著照會看到氣液平面",
+   "",
+   "沒有鋇劑",
+   "沒有顯影劑進到腎盂"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Medical_X-Ray_imaging_LFJ05_nevit.jpg/960px-Medical_X-Ray_imaging_LFJ05_nevit.jpg",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_LFJ05_nevit.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p9",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "這張腹部 CT，肝臟中間、靠近肝門的地方有黑色的氣體。影像診斷為何？",
+  "options": [
+   "Pneumobilia",
+   "Pneumatosis intestinalis",
+   "Normal",
+   "Portal air"
+  ],
+  "answer": 0,
+  "explain": "氣在**膽管**裡叫 **pneumobilia**：膽汁往肝門流，所以氣**集中在中央、靠肝門**。做過 ERCP 切開或膽道接腸子的人常見，不一定危險。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "那是氣體在腸壁裡面",
+   "正常肝臟裡不會有氣",
+   "門脈的氣會被血流帶到肝臟邊緣"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/PneumoBilia.png/960px-PneumoBilia.png",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PneumoBilia.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p10",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "這張腹部 CT，肝臟裡的黑色細枝一直延伸到肝的邊緣。影像診斷為何？",
+  "options": [
+   "Pneumobilia",
+   "Pneumatosis intestinalis",
+   "Normal",
+   "Portal air"
+  ],
+  "answer": 3,
+  "explain": "**門脈氣（portal venous gas）**：血往肝的**周邊**流，所以氣也跑到**離肝包膜 2 公分內**。最怕是**腸壞死**，要馬上處理。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "膽管的氣集中在中央、靠肝門",
+   "那是氣體在腸壁裡面",
+   "肝臟裡不該有氣",
+   ""
+  ],
+  "image": "assets/pic/pvg.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實影像，這張是本站畫的示意圖；原題是躺著照的腹部 X 光。"
+ },
+ {
+  "id": "gi-imag-p11",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "Esophagogram",
+   "CT",
+   "LGI",
+   "KUB"
+  ],
+  "answer": 0,
+  "explain": "吞下鋇劑、照**脖子到胸口的食道**，叫 **esophagogram（食道攝影）**。這張後面多出一個小袋子，是 **Zenker 憩室**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "CT 是切面",
+   "LGI 是從肛門灌，看大腸",
+   "KUB 不用顯影劑"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/ZenkerSchraeg.gif",
+  "by": "Bernd Brägelmann",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZenkerSchraeg.gif",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p12",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "承上題，這是哪個部位的影像檢查？",
+  "options": [
+   "Stomach",
+   "Small intestine",
+   "Ascending colon",
+   "Esophagus"
+  ],
+  "answer": 3,
+  "explain": "旁邊就是**頸椎**，鋇劑從喉嚨往下走，是**食道**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "胃在左上腹",
+   "小腸在肚子中間",
+   "升結腸在右側腹",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/ZenkerSchraeg.gif",
+  "by": "Bernd Brägelmann",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZenkerSchraeg.gif",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p13",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "KUB",
+   "Standing abdomen",
+   "LGI",
+   "Small bowel barium study"
+  ],
+  "answer": 2,
+  "explain": "**LGI（lower GI series，鋇劑灌腸）**：從肛門灌進去，**又粗、有一節一節袋狀（haustra）的大腸**圍在肚子外圈。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "沒有顯影劑才是 KUB",
+   "沒有顯影劑，而且會有氣液平面",
+   "",
+   "小腸在中間，細細的一圈一圈"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Dolichocolon_case_1_5.jpg",
+  "by": "Jmarchn",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dolichocolon_case_1_5.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p14",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "這張鋇劑灌腸，箭頭指的地方突然變細、兩端像肩膀。影像診斷為何？",
+  "options": [
+   "Gastric CA",
+   "Colon CA",
+   "Ulcerative colitis",
+   "GIST"
+  ],
+  "answer": 1,
+  "explain": "腫瘤**繞腸子一圈**長，把中間吃細，兩端突出來，像**啃過的蘋果核（apple-core sign）**，就是**大腸癌**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這是大腸不是胃",
+   "",
+   "潰瘍性大腸炎是整段變平滑、沒有袋狀，像水管",
+   "GIST 長在黏膜下，是圓圓鼓進來的"
+  ],
+  "image": "assets/pic/apple.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實影像，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "gi-imag-p15",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "這張 KUB，箭頭指的白點在第 3～4 腰椎旁、輸尿管會經過的路線上（虛線）。影像診斷可能為何？",
+  "options": [
+   "Gallstone",
+   "Foreign body",
+   "Right ureteral stone",
+   "Calcified tumor"
+  ],
+  "answer": 2,
+  "explain": "輸尿管沿著**腰椎橫突的尖端**往下走，再進骨盆。白點落在這條線上，就是**輸尿管結石**。畫面左邊是病人的**右邊**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "膽結石在右上腹，而且大多照不出來",
+   "位置剛好在輸尿管上，也沒有器具的形狀",
+   "",
+   "腫瘤鈣化多是一片不規則的點"
+  ],
+  "image": "assets/pic/ureter.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "gi-imag-p16",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "請問此圖為何種放射線影像檢查？",
+  "options": [
+   "Double contrast barium study of UGI",
+   "CT",
+   "MRI",
+   "Double contrast barium study of colon"
+  ],
+  "answer": 0,
+  "explain": "喝一點鋇劑、再吞**發泡劑產生空氣**：鋇劑塗在胃壁上是白邊，空氣是黑的，兩種對比所以叫 **double contrast**。看得出**胃的皺褶**，是 **UGI（上腸胃道攝影）**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "CT 是切面",
+   "MRI 也是切面",
+   "大腸是圍在外圈、一節一節的"
+  ],
+  "image": "assets/pic/ugi.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實影像，這張是本站畫的示意圖。"
  }
 ]

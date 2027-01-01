@@ -274,7 +274,14 @@
    "這一項符合，不是答案。",
    "這句是對的。"
   ],
-  "zh": "哪一個不能用來長期預防多發性硬化？"
+  "zh": "哪一個不能用來長期預防多發性硬化？",
+  "ozh": [
+   "Corticosteroids",
+   "Interferon beta-1a",
+   "Natalizumab",
+   "Glatiramer acetate",
+   "以上都可以選"
+  ]
  },
  {
   "id": "nd-dmyl-o78",

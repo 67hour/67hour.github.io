@@ -1299,5 +1299,41 @@
    "腦膜瘤多從神經根長出",
    "硬膜尾徵提示硬膜內的腦膜瘤"
   ]
+ },
+ {
+  "id": "nd-nsur-p1",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "The characteristic features of the CT shown do NOT include:",
+  "options": [
+   "A crescent-shaped hematoma",
+   "A hematoma not limited by calvarial sutures",
+   "An acute subdural hemorrhage",
+   "An acute epidural hemorrhage"
+  ],
+  "answer": 3,
+  "explain": "**新月形、越過骨縫**＝**硬腦膜下出血（SDH）**，斷的是**橋靜脈**。**硬腦膜外出血（EDH）**是**凸透鏡形、被骨縫擋住**，斷的是**中腦膜動脈**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對：彎彎像月亮",
+   "對：在硬腦膜下，可以越過骨縫",
+   "對：新鮮的血是白的",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Trauma_subdural.jpg/960px-Trauma_subdural.jpg",
+  "by": "Glitzy queen00",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Trauma_subdural.jpg",
+  "sub": 1,
+  "zh": "這張 CT 的特徵「不包括」下列哪一項？",
+  "ozh": [
+   "新月形的血腫",
+   "不受骨縫限制的血腫",
+   "急性硬腦膜下出血",
+   "急性硬腦膜外出血"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

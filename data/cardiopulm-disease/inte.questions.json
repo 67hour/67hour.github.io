@@ -1420,5 +1420,65 @@
    "這句是對的。",
    "這句是對的。"
   ]
+ },
+ {
+  "id": "cd-inte-p1",
+  "source": "歷屆考古",
+  "num": 46,
+  "stem": "這張 CT 的兩側肺底可以看到蜂窩狀（honeycombing）的纖維化，下列何者為真？",
+  "options": [
+   "慢性間質性肺病（chronic interstitial lung disease）",
+   "塵肺症（pneumoconiosis）",
+   "肺結核（pulmonary tuberculosis）",
+   "肺癌（lung cancer）"
+  ],
+  "answer": 0,
+  "explain": "**兩側、肺底、靠胸膜**的蜂窩肺，是**慢性間質性肺病**走到最後的樣子，最典型的是 **IPF（病理叫 UIP）**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "塵肺多在上肺、有小結節",
+   "肺結核愛上肺，會有空洞",
+   "肺癌是一顆腫塊"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/UIP_(Usual_interstitial_pneumonia)-CT_scan.jpg",
+  "by": "Yale Rosen",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:UIP_(Usual_interstitial_pneumonia)-CT_scan.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是胸部 X 光，這裡配的是 CT。"
+ },
+ {
+  "id": "cd-inte-p2",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "一位 45 歲男性，沒有吸菸病史，養了近百隻鴿子，最近半年間歇性發燒、咳嗽，雙側下肢沒有水腫。休假離開鴿舍時症狀會緩解。影像如圖，有很多小葉中心的小結節（centrilobular micronodules）。最可能的診斷為",
+  "options": [
+   "慢性阻塞性肺病（COPD）",
+   "氣喘（Asthma）",
+   "過敏性肺炎（Hypersensitivity pneumonitis）",
+   "特發性肺纖維化（IPF）",
+   "心臟衰竭（Congestive heart failure）"
+  ],
+  "answer": 2,
+  "explain": "**接觸鴿子 → 發燒咳嗽；離開 → 好轉**，再加上 CT 滿滿的小葉中心小結節，就是**過敏性肺炎（鳥飼養者肺）**。治療第一步是**離開過敏原**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "沒抽菸，離開環境不會就好",
+   "氣喘是喘鳴，影像多半正常",
+   "",
+   "IPF 是肺底蜂窩，不會休假就好",
+   "沒有水腫，也和鴿子無關"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Neumonitis_por_hipersensibilidad.jpg",
+  "by": "Mluisamtz11",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Neumonitis_por_hipersensibilidad.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
  }
 ]

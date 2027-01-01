@@ -1099,5 +1099,368 @@
    "這一項符合，不是答案。",
    "這一項符合，不是答案。"
   ]
+ },
+ {
+  "id": "as-entt-p1",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "What space（箭頭所指位置）？",
+  "options": [
+   "Carotid space",
+   "Parotid space",
+   "Posterior cervical space",
+   "Perivertebral space",
+   "Parapharyngeal space"
+  ],
+  "answer": 4,
+  "explain": "夾在**咽部（內側）和嚼肌區（外側）中間**、三角形、裡面都是脂肪的是 **parapharyngeal space（咽旁間隙）**。腫瘤把它**往哪邊推**，就知道腫瘤從哪裡來。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "裝頸動脈的鞘，在更後面",
+   "在最外側、耳朵前下方",
+   "在脖子後外側",
+   "包著頸椎",
+   ""
+  ],
+  "image": "assets/pic/neck1.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "箭頭所指的位置是哪一個間隙？",
+  "ozh": [
+   "頸動脈間隙",
+   "腮腺間隙",
+   "後頸間隙",
+   "椎旁間隙",
+   "咽旁間隙"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原題是 CT，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p2",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "What space is the lesion（箭頭所指）in?",
+  "options": [
+   "Perivertebral space",
+   "Pharyngeal mucosal space",
+   "Retropharyngeal space",
+   "Carotid space",
+   "Visceral space"
+  ],
+  "answer": 4,
+  "explain": "舌骨以下，**氣管、食道、甲狀腺**被包在同一個空間，叫 **visceral space（臟器間隙）**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "包著頸椎",
+   "下頸部已經沒有咽黏膜了",
+   "在食道後面薄薄一層",
+   "在兩旁的血管鞘",
+   ""
+  ],
+  "image": "assets/pic/neck2.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "箭頭所指的病灶在哪一個間隙？",
+  "ozh": [
+   "椎旁間隙",
+   "咽黏膜間隙",
+   "咽後間隙",
+   "頸動脈間隙",
+   "臟器間隙"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原題是 CT，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p3",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial T2-weighted MRI image",
+   "Lesion at pharyngeal mucosal space",
+   "Lesion with homogeneous signal intensity",
+   "Lesion could be nasopharyngeal carcinoma"
+  ],
+  "answer": 0,
+  "explain": "看**脊髓外面那圈水（CSF）**：水是**黑的＝T1**，水是**白的＝T2**。這張水是黑的、脂肪很亮，是 **T1**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "對：病灶在咽黏膜，把空氣擠歪",
+   "對：整塊顏色一樣",
+   "對：鼻咽癌最愛長在 Rosenmüller fossa"
+  ],
+  "image": "assets/pic/npc.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 T2 加權 MRI",
+   "病灶在咽黏膜間隙",
+   "病灶訊號均勻",
+   "病灶可能是鼻咽癌"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p4",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "關於下圖的敘述何者錯誤？（病灶在咽部和頸椎之間，把呼吸道往前推）",
+  "options": [
+   "Axial CT image, post-contrast",
+   "Lesion with lower density than muscle",
+   "Airway is pushed by the lesion",
+   "Lesion in perivertebral space",
+   "Lesion could be abscess"
+  ],
+  "answer": 3,
+  "explain": "病灶在**咽部後面、頸椎前面**，是 **retropharyngeal space（咽後間隙）的膿瘍**，不是椎旁間隙。危險的是它往下可以**一路流到縱隔腔**，小孩會流口水、脖子不敢動。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：血管是亮的，有打顯影劑",
+   "對：比旁邊的肌肉暗一點",
+   "對：呼吸道被擠歪了",
+   "",
+   "對：發燒、脖子痛，加上低密度的一塊，先想到膿"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/LargeRetroAbsTra.png/960px-LargeRetroAbsTra.png",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LargeRetroAbsTra.png",
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 CT，有打顯影劑",
+   "病灶的密度比肌肉低",
+   "呼吸道被病灶推開",
+   "病灶在椎旁間隙",
+   "病灶可能是膿瘍"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。原題有「邊緣顯影」和「病灶裡有空氣」兩個選項，這張配圖看不清楚，已改寫。"
+ },
+ {
+  "id": "as-entt-p5",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial CT image, post-contrast",
+   "Lesion in left posterior cervical space of infrahyoid neck",
+   "Lesion with well-defined margin",
+   "Lesion with heterogeneous enhancement",
+   "Lesion could be nerve sheath tumor"
+  ],
+  "answer": 1,
+  "explain": "病灶把**頸動脈往前內側推**，長在血管旁邊，是 **carotid space（頸動脈間隙）**；後頸間隙還要再更後外側。舌骨以下的這一段只剩**迷走神經（第 10 對）**，旁邊還有**交感神經鏈**；第 9、11、12 對在舌骨上面就離開了。長在這裡的腫瘤先想**神經鞘瘤**和**副神經節瘤**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：頸部血管是亮的",
+   "",
+   "對：邊緣清楚",
+   "對：裡面有亮有暗",
+   "對：神經鞘瘤"
+  ],
+  "image": "assets/pic/csch.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 CT，有打顯影劑",
+   "病灶在舌骨下頸部的左側後頸間隙",
+   "病灶邊緣清楚",
+   "病灶顯影不均勻",
+   "病灶可能是神經鞘瘤"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p6",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Pre-contrast CT in soft tissue window",
+   "Lesions with fluid density",
+   "Lesions in both sides",
+   "Lesions involving several suprahyoid neck spaces"
+  ],
+  "answer": 1,
+  "explain": "病灶的黑度**和皮下脂肪一樣**，是**脂肪密度**（約 −100 HU），不是水（約 0 HU）。多發的**脂肪瘤（lipoma）**。看 CT 先拿旁邊的皮下脂肪來比。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：血管不亮，沒打顯影劑",
+   "",
+   "對：兩邊都有",
+   "對：嚼肌區、咽旁、腮腺旁都有"
+  ],
+  "image": "assets/pic/lipo2.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "沒打顯影劑的 CT，軟組織窗",
+   "病灶是液體密度",
+   "病灶在兩側",
+   "病灶侵犯好幾個舌骨上的間隙"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p7",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial T1-weighted MR image, pre-contrast",
+   "Lesion with blurred margin",
+   "Lesion with fat content",
+   "Lesion in perivertebral space",
+   "Could be lipoma"
+  ],
+  "answer": 1,
+  "explain": "T1 上**和皮下脂肪一樣亮、邊緣清清楚楚**，是**脂肪瘤**。邊緣模糊要擔心發炎或惡性。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：CSF 是黑的、脂肪是亮的",
+   "",
+   "對：和皮下脂肪一樣亮",
+   "對：在頸椎旁的肌肉裡",
+   "對"
+  ],
+  "image": "assets/pic/peri.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 T1 加權 MRI，沒打顯影劑",
+   "病灶邊緣模糊",
+   "病灶含有脂肪",
+   "病灶在椎旁間隙",
+   "可能是脂肪瘤"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p8",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "How to describe this lesion（箭頭所指）?",
+  "options": [
+   "Lesion with fat content",
+   "Lesion with ill-defined margin",
+   "Linear lesion with enhancement",
+   "Linear lesion with high density, suspect calcification"
+  ],
+  "answer": 3,
+  "explain": "**還沒打顯影劑就和骨頭一樣白**，是**鈣化**（或魚刺之類的異物）。「顯影（enhancement）」一定要**有打顯影劑**才能說。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "脂肪在 CT 是暗的",
+   "邊緣很清楚",
+   "沒打顯影劑，不能說是顯影",
+   ""
+  ],
+  "image": "assets/pic/calc.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "箭頭所指的病灶要怎麼描述？",
+  "ozh": [
+   "含脂肪的病灶",
+   "邊緣不清楚的病灶",
+   "有顯影的線狀病灶",
+   "高密度的線狀病灶，懷疑是鈣化"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p9",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial T2-weighted MR image",
+   "Lesion with well-defined margin",
+   "Lesion at left side",
+   "Lesion in masticator space",
+   "Could be benign tumor"
+  ],
+  "answer": 2,
+  "explain": "橫切影像是**從腳往頭看**，所以**畫面左邊是病人的右邊**。這顆在病人的**右側**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：CSF 是白的",
+   "對：邊緣清楚",
+   "",
+   "對：在下頷骨旁的嚼肌裡",
+   "對：清楚、均勻"
+  ],
+  "image": "assets/pic/mast1.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 T2 加權 MRI",
+   "病灶邊緣清楚",
+   "病灶在左側",
+   "病灶在嚼肌間隙",
+   "可能是良性腫瘤"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p10",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial CT image, post-contrast",
+   "Lesion in right masticator space",
+   "Lesion with well-defined margin",
+   "Lesion with ring enhancement",
+   "Lesion could be abscess"
+  ],
+  "answer": 2,
+  "explain": "**邊緣糊糊的、外圈顯影、中間是水**，是**發炎的膿瘍**，多半從**下排臼齒**來，病人會**嘴巴張不開（trismus）**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：血管是亮的",
+   "對：畫面左邊是病人的右邊",
+   "",
+   "對：外圈亮、中間暗",
+   "對：常從爛掉的牙齒來"
+  ],
+  "image": "assets/pic/mast2.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 CT，有打顯影劑",
+   "病灶在右側嚼肌間隙",
+   "病灶邊緣清楚",
+   "病灶有環狀顯影",
+   "病灶可能是膿瘍"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
  }
 ]

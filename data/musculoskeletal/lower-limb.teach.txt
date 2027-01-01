@@ -23,6 +23,7 @@
 縫匠肌就是盤腿：大腿彎、外展、外轉，小腿彎、內轉。
 內收肌群多半止在股骨後面的**粗線**。股薄肌起自恥骨、止於脛骨內側，是唯一跨過膝的內收肌。做內收的不只大腿：大圓肌內收上臂，掌側骨間肌收攏手指。
 **大腿前群的動作**：彎髖（股直、縫匠、髂腰肌）、伸膝（股四頭肌）、外轉大腿（縫匠肌）。**伸髖**不是它們做的，那是後面的臀大肌和大腿後肌。
+::real https://upload.wikimedia.org/wikipedia/commons/8/82/Gray432.png|683x700@Henry Vandyke Carter@公有領域|大腿橫切|中間是股骨，前面一大塊是股四頭肌，內側是內收肌，後面是大腿後肌，坐骨神經在後面正中。
 ::q ms-12-25,ms-4-12,h-ll2
 **股二頭在外側**，把小腿往外轉；半腱、半膜在內側，往內轉。
 ## 3. 內收大肌
@@ -31,12 +32,15 @@
 膕動脈往下分成脛前和脛後動脈。**脛前動脈**要從骨間膜上緣鑽到前面，正好在**腓骨頭、頸的旁邊**，所以那裡骨折會傷到它，也會傷到繞過腓骨頸的總腓神經。
 **靜脈血栓塞在哪裡，就看誰會流進去**。膕靜脈收脛靜脈和**小隱靜脈**，往上變成股靜脈，所以塞住時這幾條都受影響。**大隱靜脈**走在內側淺層，一路到鼠蹊下面才匯入股靜脈，不經過膕窩，血流最不會減少，反而成了繞路。
 **大隱靜脈的路線**：足背靜脈弓內側 → **內踝前面** → 膝蓋內後側 → 大腿內側 → 股靜脈。路上和小隱靜脈有相通的支。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Adductor_muscles_of_the_thigh,_anterior_view,_labeled.png/960px-Adductor_muscles_of_the_thigh,_anterior_view,_labeled.png|960x689@O-mega Enterprise, Inc.@CC BY-SA 4.0|內收肌群|adductor magnus 最大，在最深層。它的下端有個洞（adductor hiatus），股動脈從那裡鑽到膝蓋後面變成膕動脈。
 ::q ms-12-1,ms-0-82
 ## 4. 股三角
 上：鼠蹊韌帶；外：縫匠肌；內：內收長肌。由外到內 **NAVEL**：神經、動脈、靜脈、空、淋巴。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Femoral_triangle_(5551612882).jpg/960px-Femoral_triangle_(5551612882).jpg|960x1599@Double-M@CC BY 2.0|*股三角|上面是鼠蹊韌帶，外側是 sartorius，內側是 adductor longus。由外往內是神經、動脈、靜脈。
 ::ask 要從鼠蹊抽股靜脈，摸到動脈跳動後，針往哪邊？ || 往內側。動脈在中間，靜脈在它內側，神經在外側。
 ## 5. 鵝掌
 脛骨內側上面三條一起接：**縫匠（股）、股薄（閉孔）、半腱（脛）**，三條神經各出一條。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Pes_Anserine_Bursitis_Symptoms,_Causes_&_Treatment_-_Natomy.jpg/960px-Pes_Anserine_Bursitis_Symptoms,_Causes_&_Treatment_-_Natomy.jpg|960x537@Natomy@CC BY-SA 4.0|鵝掌在哪裡|脛骨內側上方，縫匠肌、股薄肌、半腱肌三條接在一起。右邊紅色的是發炎的滑液囊。
 ## 6. 小腿三間
 ::flow 前：深腓神經|**背屈**；脛前、伸趾；壞了**垂足** > 外：淺腓神經|**外翻**；腓骨長、短 > 後：脛神經|**蹠屈**；腓腸、比目魚、脛後
 **總腓神經**繞過腓骨頭，很淺，翹腳或石膏壓到就垂足。
@@ -52,6 +56,7 @@
 由前到後 **T**om, **D**ick **AN**d **H**arry：脛後、屈趾長、動脈＋神經、**屈拇趾長**。
 外踝後面走**腓骨長、短肌**；第三腓骨肌在外踝**前面**。小腿後深層由內往外：屈趾長、脛後、屈拇趾長。
 踝管又叫**跗骨隧道（tarsal tunnel）**，上面蓋著屈肌支持帶。腫起來時壓到的是**脛神經**，腳底會麻、會燒，和手的腕隧道是同一回事。**脛前肌不走這裡**，它在踝關節前面。
+::real https://upload.wikimedia.org/wikipedia/commons/9/92/Gray442.png|700x436@Henry Vandyke Carter@公有領域|內踝後面的隧道|由前往後：脛後肌、屈趾長肌、動脈、神經、屈拇趾長肌（Tom, Dick And Nervous Harry）。
 ::q ms-12-8
 ## 8. 腳底四層
 ::flow 第 1 層|外展拇趾、屈趾短、外展小趾 > 第 2 層|蹠方肌、**蚓狀肌** > 第 3 層|屈拇趾短、**內收拇趾**、屈小趾短 > 第 4 層|骨間肌

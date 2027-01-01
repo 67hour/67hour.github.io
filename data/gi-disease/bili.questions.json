@@ -618,5 +618,34 @@
   "rep": [
    "歷屆考古 108"
   ]
+ },
+ {
+  "id": "gi-bili-p1",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "有關這張手術示意圖的敘述，何者錯誤？",
+  "options": [
+   "這是 pancreaticoduodenectomy（胰十二指腸切除）後的重建",
+   "可用在 small cancer at ampulla of Vater",
+   "常用在 injury to the pancreatic body",
+   "空腸要分別接胰臟、膽管和胃（或十二指腸）"
+  ],
+  "answer": 2,
+  "explain": "這個手術拿掉的是**胰頭和十二指腸**，所以用在**胰頭、壺腹、遠端膽管、十二指腸**的腫瘤。**胰體的傷**做的是**遠端胰切除**，用不到這麼大的刀。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "對：胰頭和十二指腸不見了，空腸往上接",
+   "對：壺腹癌是常見的適應症",
+   "",
+   "對：三個接口"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Whipple_Surgery.png/960px-Whipple_Surgery.png",
+  "by": "BruceBlaus",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Whipple_Surgery.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題另外兩個選項（保留幽門、側對側接胰臟）要看原圖才能判斷，已改寫成不看原圖也成立的說法。"
  }
 ]

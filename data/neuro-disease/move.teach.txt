@@ -13,6 +13,7 @@
 | **MSA** | **自主神經**：低血壓、尿；小腦；α-synuclein |
 | CBD | 一手不聽話 |
 | 藥物性 | 抗精神病藥、metoclopramide；對稱 |
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Histological_sample_of_Substantia_nigra_in_Parkinson's_disease_cropped.jpg/960px-Histological_sample_of_Substantia_nigra_in_Parkinson's_disease_cropped.jpg|960x609@Werner CJ, et al.@CC BY 2.0|黑質裡的 Lewy body|箭頭指的粉紅色小球在有棕色素的神經元裡，是堆在一起的 α-synuclein。
 ::pts |Parkinson 是**僵硬（rigidity）**，不是痙攣（spasticity）。動作慢加上顫抖或僵硬，先從一側開始，吃 L-dopa 很有效。 || 動物實驗用 **MPTP、6-OHDA** 殺黑質細胞。人吃到 MPTP 也會變 Parkinson。 || 動作症狀**從一側開始**，便秘、嗅覺差、REM 睡眠行為異常反而早好幾年。 || **α-synuclein** 堆成 Lewy body。
 ::q nd-move-1
 ## 2. 藥和深部腦刺激
@@ -24,6 +25,7 @@
 | Amantadine | 治異動症 |
 | 抗膽鹼 | 抖；老人會糊塗 |
 **深部腦刺激（DBS）**：**對左多巴有反應、但起伏大或異動症**的人；年紀不太大、**沒有失智**。常打**視丘下核（STN）或 GPi**；原發性顫抖打**視丘 VIM**；肌張力不全打 GPi。它**不是第一線**、很貴、也不能停止退化。**對左多巴沒反應的動作問題，DBS 多半也沒用**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_seitl.jpg/960px-Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_seitl.jpg|960x805@Hellerhoff@CC BY-SA 3.0|深部腦刺激|兩條細電極插到深處（多半是 subthalamic nucleus），線從頭皮下拉到胸前的電池。
 ::pts |深部腦刺激用在 **Parkinson、原發性顫抖、肌張力不全**，不用在 Huntington。 || 開 DBS 的條件：**L-dopa 還有效，但出現 on-off、異動**。藥完全沒效、失智、只有走不穩，都不適合。
 ::q nd-move-2,nd-move-3
 ## 3. 其他動作

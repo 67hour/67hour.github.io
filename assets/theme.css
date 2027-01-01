@@ -579,3 +579,7 @@ html[data-mode][data-theme]{
 /* 第一次來：六個學期在手機排成一行，太窄就三個一行 */
 @media (max-width:480px){.setup .fld[aria-label^="學期"] .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.setup .fld[aria-label^="學期"] .tabs button{padding:8px 0!important;text-align:center;font-size:15px;white-space:nowrap}}
 @media (max-width:350px){.setup .fld[aria-label^="學期"] .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 看圖題的配圖：不撐破畫面，圖下面寫清楚不是原卷的圖 */
+html[data-mode][data-theme]{& .phw{display:block;margin:8px 0 18px}& .phw img:not(.ph){display:block;width:auto;height:auto;max-width:100%;max-height:min(460px,62vh);border:1px solid var(--line);border-radius:var(--r-chip);background:#fff}& .phw small{display:block;margin-top:6px;font-size:13px;line-height:1.5;color:var(--mut)}}
+/* 很長的英文字（例如三合一的藥名）在手機上自動斷行 */
+:is(.ans,.opt)>:not(.ltr){min-width:0;overflow-wrap:anywhere}.stem{overflow-wrap:anywhere}

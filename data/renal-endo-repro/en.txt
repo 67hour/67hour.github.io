@@ -80,7 +80,7 @@ endo-physio/re-22-16	Which statement about growth hormone is correct?	It stimula
 endo-physio/re-22-18	Which statement about insulin is correct?	Type 2 diabetes is mainly due to insufficient insulin secretion	It regulates blood glucose mainly by acting as a carrier that brings glucose into cells	Insulin deficiency causes respiratory acidosis	It promotes translocation of glucose transporters from the cytoplasm to the cell membrane
 endo-physio/re-22-21	Which statement about calcitonin is INCORRECT?	It is secreted by the thyroid gland	Its secretion is regulated mainly by blood calcium	It lowers blood calcium	It increases osteoclast formation
 endo-physio/re-22-22	When insulin is deficient, glucose uptake by which cells is most affected?	Neurons	Skeletal muscle cells	Intestinal epithelial cells	Pancreatic β cells
-endo-physio/re-22-23	Which of the following is LEAST related to the manifestations of diabetes mellitus?	Rapid breathing	Hyperkalemia	Decreased blood fatty acids	Weight loss
+endo-physio/re-22-23	Which of the following is LEAST related to the manifestations of diabetes mellitus?	Rapid breathing	Raised blood potassium (hyperkalemia)	Decreased blood fatty acids	Weight loss
 endo-physio/re-22-24	Which second messenger does the ADH V1 receptor use?
 endo-physio/re-22-25	Where is cortisol secreted?
 endo-physio/re-23-14	When insulin is deficient, glucose uptake by which cells is NOT affected?	Skeletal muscle cells and adipocytes	Neurons and epithelial cells of the small intestine	Cardiomyocytes and neurons	Epithelial cells of the small intestine and skeletal muscle cells
