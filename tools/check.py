@@ -73,4 +73,11 @@ if (R / "learn.json").read_text(encoding="utf-8") != json.dumps({"zero": z, "glo
 import maps
 d, e = maps.build(); bad += e
 if (R / "maps.json").read_text(encoding="utf-8") != json.dumps(d, ensure_ascii=False, separators=(",", ":"))+"\n": bad.append("maps.json 不是最新的，先跑 tools/maps.py")
+import bundle, files
+sw = (R.parent / "sw.js").read_text(encoding="utf-8"); N = re.search(r'N="(\d+)"', sw)[1]; F = files.build()
+if set(re.findall(r"\?v=(\d+)", (R.parent / "index.html").read_text(encoding="utf-8"))) != {N}: bad.append("index.html 的 ?v= 和 sw.js 的 N 不一樣")
+for u in json.loads(re.search(r"CORE=(\[.*?\])", sw, re.S)[1]):
+    if u != "./" and u not in F: bad.append(f"sw.js 要存的 {u} 不在 files.json，新版會裝不起來")
+if (R / "brief.json").read_text(encoding="utf-8") != bundle.brief(): bad.append("brief.json 不是最新的，先跑 tools/bundle.py")
+if json.loads((R / "files.json").read_text(encoding="utf-8")) != F: bad.append("files.json 不是最新的，最後要跑 tools/files.py")
 print("\n".join(bad) or f"通過，共 {n} 題，另有認圖 {occ} 題、課文圖 {pics} 張"); sys.exit(bool(bad))

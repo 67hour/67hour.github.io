@@ -13,12 +13,18 @@
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <script>try{var b=JSON.parse(localStorage.getItem("bs")||"{}"),d=document.documentElement.dataset;d.mode=b.mode||"calm";if(/Mac|iPhone|iPad/.test(navigator.platform))d.os="mac";d.theme=(b.theme&&b.theme!=="auto"?b.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light"}catch(e){}</script>
 <script>/* 程式檔沒抓到就自動重新整理，最多兩次 */addEventListener("error",function(e){var t=e.target;if(t&&(t.tagName==="SCRIPT"||t.tagName==="LINK"&&t.rel==="stylesheet")){try{var n=+sessionStorage.getItem("rl")||0;if(n<2){sessionStorage.setItem("rl",n+1);setTimeout(function(){location.reload()},700)}}catch(x){}}},true);addEventListener("load",function(){setTimeout(function(){if(window.IXok)try{sessionStorage.removeItem("rl")}catch(x){}},4000)})</script>
-<link rel="stylesheet" href="assets/style.css?v=82">
-<link rel="stylesheet" href="assets/ui.css?v=82">
-<link rel="stylesheet" href="assets/theme.css?v=82">
-<link rel="stylesheet" href="assets/land.css?v=82" media="(max-height:480px) and (min-width:560px) and (orientation:landscape)">
-<link rel="stylesheet" href="assets/pad-land.css?v=82" media="(pointer:coarse) and (min-height:481px) and (min-width:900px) and (orientation:landscape)">
-<link rel="stylesheet" href="assets/pad-port.css?v=82" media="(pointer:coarse) and (min-width:700px) and (min-height:900px) and (orientation:portrait)">
+<!-- 首頁一定會用到的資料先抓，不要等程式跑完才一個一個排隊 -->
+<link rel="preload" as="fetch" crossorigin href="data/index.json?v=83">
+<link rel="preload" as="fetch" crossorigin href="data/cloud.json?v=83">
+<link rel="preload" as="fetch" crossorigin href="data/regrade.json?v=83">
+<link rel="preload" as="fetch" crossorigin href="data/brief.json?v=83">
+<link rel="preload" as="fetch" crossorigin href="data/lines.json?v=83">
+<link rel="stylesheet" href="assets/style.css?v=83">
+<link rel="stylesheet" href="assets/ui.css?v=83">
+<link rel="stylesheet" href="assets/theme.css?v=83">
+<link rel="stylesheet" href="assets/land.css?v=83" media="(max-height:480px) and (min-width:560px) and (orientation:landscape)">
+<link rel="stylesheet" href="assets/pad-land.css?v=83" media="(pointer:coarse) and (min-height:481px) and (min-width:900px) and (orientation:landscape)">
+<link rel="stylesheet" href="assets/pad-port.css?v=83" media="(pointer:coarse) and (min-width:700px) and (min-height:900px) and (orientation:portrait)">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -34,26 +40,26 @@
 <script src="assets/vendor/marked.min.js"></script>
 <script src="assets/vendor/purify.min.js"></script>
 <script src="assets/vendor/fsrs.js"></script>
-<script src="assets/cloud.js?v=82"></script>
-<script src="assets/dress.js?v=82"></script>
-<script src="assets/art.js?v=82"></script>
-<script src="assets/passport.js?v=82"></script>
-<script src="assets/terms-data.js?v=82"></script>
-<script src="assets/terms.js?v=82"></script>
-<script src="assets/app.js?v=82"></script>
-<script src="assets/draw.js?v=82"></script>
-<script src="assets/guide.js?v=82"></script>
-<script src="assets/crew.js?v=82"></script>
-<script src="assets/trust.js?v=82"></script>
-<script src="assets/lab.js?v=82"></script>
-<script src="assets/learn.js?v=82"></script>
-<script src="assets/maps.js?v=82"></script>
-<script src="assets/mine.js?v=82"></script>
-<script src="assets/keep.js?v=82"></script>
-<script src="assets/crowd.js?v=82"></script>
-<script src="assets/cell.js?v=82"></script>
-<script src="assets/sprint.js?v=82"></script>
-<script src="assets/search.js?v=82"></script>
-<script src="assets/keys.js?v=82"></script>
+<script src="assets/cloud.js?v=83"></script>
+<script src="assets/dress.js?v=83"></script>
+<script src="assets/art.js?v=83"></script>
+<script src="assets/passport.js?v=83"></script>
+<script src="assets/terms-data.js?v=83"></script>
+<script src="assets/terms.js?v=83"></script>
+<script src="assets/app.js?v=83"></script>
+<script src="assets/draw.js?v=83"></script>
+<script src="assets/guide.js?v=83"></script>
+<script src="assets/crew.js?v=83"></script>
+<script src="assets/trust.js?v=83"></script>
+<script src="assets/lab.js?v=83"></script>
+<script src="assets/learn.js?v=83"></script>
+<script src="assets/maps.js?v=83"></script>
+<script src="assets/mine.js?v=83"></script>
+<script src="assets/keep.js?v=83"></script>
+<script src="assets/crowd.js?v=83"></script>
+<script src="assets/cell.js?v=83"></script>
+<script src="assets/sprint.js?v=83"></script>
+<script src="assets/search.js?v=83"></script>
+<script src="assets/keys.js?v=83"></script>
 </body>
 </html>

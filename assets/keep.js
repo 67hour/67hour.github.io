@@ -24,18 +24,20 @@ const Sec=(()=>{
 /* ---------- 接著讀 ---------- */
 const Read=(()=>{
   /* 這台瀏覽器的代號：亂數，只用來把兩台各自讀的時間分開加，和人、機型無關 */
-  const DEV=(()=>{const r=Math.random().toString(36).slice(2,8)||"x";try{const d=localStorage.getItem("bs-dev");if(d)return d;localStorage.setItem("bs-dev",r)}catch{}return r})();
+  const make=()=>{const r=Math.random().toString(36).slice(2,8)||"x";try{const d=localStorage.getItem("bs-dev");if(d)return d;localStorage.setItem("bs-dev",r)}catch{}return r};let DEV=make();
+  /* 還原較早的備份，這台的秒數會變少，但雲端還是舊的大數字，合併時新讀的就被蓋掉。換一個代號重新累計，兩邊相加就不會少 */
+  const anew=()=>{try{localStorage.removeItem("bs-dev")}catch{}DEV=make()};addEventListener("storage",e=>{if(e.key==="bs-dev"&&e.newValue)DEV=e.newValue});
   const time=(d=today())=>Object.values(S.rt?.[d]||{}).reduce((a,x)=>a+x,0);
   const MIN=480;/* 中文課文一分鐘大約讀幾個字，只用來估時間 */
   const len=(d,n)=>(d.teach.split(/^## /m)[n]||"").replace(/^::(real|img|svg|q|draw|fig|pic) .*$/gm,"").replace(/[#*|:\s-]/g,"").length;
-  const secs=d=>d.teach.split(/^## /m).slice(1).map((b,i)=>({n:i+1,t:plain(b.split("\n")[0].replace(/^\d+\. /,"")),len:len(d,i+1)}));
+  const secs=d=>d.lite?d.s.map(([t,len],i)=>({n:i+1,t,len})):d.teach.split(/^## /m).slice(1).map((b,i)=>({n:i+1,t:plain(b.split("\n")[0].replace(/^\d+\. /,"")),len:len(d,i+1)}));
   /* 還要幾分鐘：扣掉讀完的節。和原本「約幾分」用同一個算法 */
-  const left=(k,d)=>{const all=Math.max(6,Math.round(d.teach.length/200)),l=secs(d),sum=l.reduce((a,x)=>a+x.len,0)||1,s=S.rd?.[k]?.s||{};return Math.max(1,Math.round(all*l.filter(x=>!s[x.n]).reduce((a,x)=>a+x.len,0)/sum))};
+  const left=(k,d)=>{const all=Math.max(6,Math.round((d.lite?d.teach:d.teach.length)/200)),l=secs(d),sum=l.reduce((a,x)=>a+x.len,0)||1,s=S.rd?.[k]?.s||{};return Math.max(1,Math.round(all*l.filter(x=>!s[x.n]).reduce((a,x)=>a+x.len,0)/sum))};
   const where=(k,d)=>{const r=S.rd?.[k];if(!r||S.step[k]?.teach)return null;const x=secs(d).find(y=>y.n===r.n),done=Object.keys(r.s||{}).length;return x&&(r.i>1||done)?{...r,title:x.t,done,left:left(k,d)}:null};
   /* 最近讀到一半的那一章 */
-  async function last(){
-    const l=Object.entries(S.rd||{}).filter(([k,r])=>!S.step[k]?.teach&&(r.i>1||Object.keys(r.s||{}).length)&&Date.now()-r.t<30*DAY&&onNow(k)).sort((a,b)=>b[1].t-a[1].t);
-    for(const [k] of l.slice(0,3)){const [a,b]=k.split("/"),s=subject(a),c=s?.chapters.find(x=>x.id===b);if(!c)continue;const d=await chapter(a,b).catch(()=>null);const w=d?.teach&&where(k,d);if(w)return {k,sub:s,ch:c,n:w.n,i:w.i,N:w.N,t:w.t,title:w.title,done:w.done,left:w.left}}
+  async function last(sid,cs){
+    const l=Object.entries(S.rd||{}).filter(([k,r])=>(!sid||k.startsWith(sid+"/")&&cs.some(c=>c.id===k.split("/")[1]))&&!S.step[k]?.teach&&(r.i>1||Object.keys(r.s||{}).length)&&Date.now()-r.t<30*DAY&&(sid||onNow(k))).sort((a,b)=>b[1].t-a[1].t);
+    for(const [k] of l.slice(0,3)){const [a,b]=k.split("/"),s=subject(a),c=s?.chapters.find(x=>x.id===b);if(!c)continue;const d=await lite(a,b).catch(()=>null);const w=d?.teach&&where(k,d);if(w)return {k,sub:s,ch:c,n:w.n,i:w.i,N:w.N,t:w.t,title:w.title,done:w.done,left:w.left}}
     return null;
   }
   const bar=(k,d)=>{const w=where(k,d);return w&&w.i>1?el("p",{class:"resume"},el("span",{},`上次讀到第 ${w.i} 節「${w.title}」`),el("a",{class:"btn",href:`#/${k}/s${w.n}`},"接著讀")):null};
@@ -63,10 +65,10 @@ const Read=(()=>{
   async function pace(){
     const x=nextExam();if(!x)return null;const days=dleft(x.at);if(days<1)return null;
     const L=x.est?[{sid:x.est.sid,ch:x.est.ch}]:(x.scope||[]);if(!L.length)return null;let m=0,n=0;
-    for(const y of L){const s=subject(y.sid);if(!s)return null;for(const c of chapters(s).filter(c=>c.ready&&!c.nat&&c.notes!==false&&(!y.ch?.length||y.ch.includes(c.id)))){const d=await chapter(s.id,c.id),k=s.id+"/"+c.id;if(!d.teach||S.step[k]?.teach)continue;n++;m+=left(k,d)}}
+    for(const y of L){const s=subject(y.sid);if(!s)return null;for(const c of chapters(s).filter(c=>c.ready&&!c.nat&&c.notes!==false&&(!y.ch?.length||y.ch.includes(c.id)))){const d=await lite(s.id,c.id),k=s.id+"/"+c.id;if(!d.teach||S.step[k]?.teach)continue;n++;m+=left(k,d)}}
     return {n,m,days,per:Math.max(1,Math.ceil(m/days))};
   }
-  return{track,time,bar,last,where,left,pace,secs};
+  return{track,time,anew,bar,last,where,left,pace,secs};
 })();
 
 /* ---------- 畫重點和筆記 ---------- */
