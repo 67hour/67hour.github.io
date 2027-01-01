@@ -2422,3 +2422,8 @@ Wallerian 變性|Wallerian degeneration
 會陰壞死性筋膜炎|perineal necrotizing fasciitis
 腦下垂體壞死|pituitary necrosis
 直腸膀胱陷凹|rectovesical pouch
+薄束|gracile fasciculus
+楔束|cuneate fasciculus
+內側旋股動脈|medial circumflex femoral artery
+旋股內側動脈|medial circumflex femoral artery
+外側旋股動脈|lateral circumflex femoral artery
