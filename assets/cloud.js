@@ -1,6 +1,6 @@
 /* 雲端同步（選用）：Supabase。data/cloud.json 沒填就完全不連線 */
 const Cloud=(()=>{
-  let R=null,C={},T=null,timer=0,busy=false,last=0,on=()=>{},state="off";
+  let R=null,C={},T=null,timer=0,busy=false,last=0,on=()=>{},mark=()=>{},ep=0,state="off";
   const LS="bs-auth",say=s=>{state=s;on()};
   const call=async(p,o={},auth=true)=>{const r=await fetch(C.url+p,{...o,headers:{apikey:C.key,"Content-Type":"application/json",...(auth&&T?{Authorization:"Bearer "+T.access_token}:{}),...o.headers}});const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch{}if(!r.ok){const e=Error(j?.msg||j?.message||j?.error_description||"連線失敗 "+r.status);e.status=r.status;e.code=j?.error_code||j?.code;throw e}return j};
   const keep=j=>{T=j?.access_token?{access_token:j.access_token,refresh_token:j.refresh_token,exp:Date.now()+j.expires_in*1e3,email:j.user?.email,id:j.user?.id}:null;if(!T){R=null;try{localStorage.removeItem("bs-role")}catch{}}try{T?localStorage.setItem(LS,JSON.stringify(T)):localStorage.removeItem(LS)}catch{}};
@@ -21,9 +21,39 @@ const Cloud=(()=>{
     const u=(x,y,f)=>[...new Map([...(y||[]),...(x||[])].map(v=>[f(v),v])).values()];
     o.log=u(a.log,b.log,v=>v[0]+v[1]).sort((x,y)=>x[1]-y[1]).slice(-5000);o.exh=u(a.exh,b.exh,v=>v.t).sort((x,y)=>y.t-x.t).slice(0,40);return o;
   }
-  const strip=s=>{const {ex,cram,run,runs,rounds,ret,said,stn,attq,...r}=s;return r};
-  async function pull(S){await fresh();if(!T)return null;const r=await call("/rest/v1/progress?select=state,updated_at&user_id=eq."+T.id);return r[0]?merge(S,r[0].state):null}
-  async function push(S){await fresh();if(!T)return;await call("/rest/v1/progress?on_conflict=user_id",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({user_id:T.id,state:strip(S),updated_at:new Date().toISOString()})})}
+  const strip=s=>{const {ex,cram,run,runs,rounds,ret,said,stn,attq,_sv,...r}=s;return r};
+  /* 內容的指紋：和鍵的順序無關（資料庫會重排鍵的順序），只用來判斷「有沒有變」 */
+  const txt=(s,h=2166136261)=>{for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return h>>>0};
+  const mix=(a,b)=>{let h=Math.imul(a^(b>>>15)^b,2246822507);h^=h>>>13;h=Math.imul(h,3266489909);return(h^(h>>>16))>>>0};
+  const print=v=>{if(v===null||v===undefined||typeof v==="number"&&!isFinite(v))return 7;if(v.toJSON)v=v.toJSON();if(typeof v!=="object")return txt(typeof v+v);
+    if(Array.isArray(v)){let h=11;for(const x of v)h=mix(h,print(x));return h}let h=13,n=0;for(const k in v)if(v[k]!==undefined){h=(h+mix(txt(k),print(v[k])))>>>0;n++}return mix(h,n)};
+  const ROW="/rest/v1/progress",
+    /* 雲端版本：一定比上一版晚，後面再加三位亂數。裝置時鐘不準或兩台同一毫秒也不會撞號 */
+    now=v=>new Date(Math.max(Date.now(),(v&&Date.parse(v)||0)+1)).toISOString().replace("Z",String(Math.random()*1e3|0).padStart(3,0)+"Z");
+  /* 兩台會合併的欄位；其他的（外觀、排序、讀到哪）各裝置自己的，不一樣也不用為它上傳 */
+  const DATA=["q","cards","step","day","fav","exam","guess","conf","att","rgd","tg","tour","exams","pass","log","exh"],
+    data=(s,on=1)=>Object.fromEntries(Object.entries(s).filter(([k])=>DATA.includes(k)===!!on)),has=v=>v!==undefined&&v!==null&&(typeof v!=="object"||Object.keys(v).length>0),
+    core=s=>print(Object.fromEntries(Object.entries(data(s)).filter(x=>has(x[1]))));
+  /* 同步一次。S._sv=[誰, 雲端版本, 上次同步完的指紋]，和紀錄存在一起，代表「這份紀錄已經包含雲端的那一版」。
+     沒有新作答：只問雲端版本（幾十個字）。有新作答：直接上傳，但只在雲端還是那一版時才寫得進去。
+     等回應的時候紀錄被換掉（還原備份，ep 會加一）就不能記版本，要重新抓回來合併。
+     雲端是別台寫的新版本：整份抓回來合併，再上傳。這樣不用每題都下載整份，也不會蓋掉另一台 */
+  async function once(get,use){
+    await fresh();if(!T)return;const id=T.id,mine=ROW+"?user_id=eq."+id;
+    for(let i=0;i<5&&T?.id===id;i++){
+      const e=ep,s=get(),v=s._sv&&s._sv[0]===id?s._sv:null,up=strip(s),h=print(up);
+      if(v){
+        if(h===v[2]){const r=await call(mine+"&select=updated_at");if(r[0]?.updated_at===v[1])return}
+        else{const r=await call(mine+"&updated_at=eq."+encodeURIComponent(v[1])+"&select=updated_at",{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify({state:up,updated_at:now(v[1])})});if(r?.[0]){if(e!==ep)continue;mark([id,r[0].updated_at,h]);return}}
+      }
+      const r=await call(mine+"&select=state,updated_at");
+      if(r[0]){const a=get(),b=strip(r[0].state),c=a._sv,clean=c&&c[0]===id&&print(strip(a))===c[2];
+        /* 這台從上次同步到現在都沒有動：同一題兩邊不同時聽雲端的，兩台才會一致，不會輪流互相覆蓋 */
+        const m=clean?{...merge(b,a),...data(a,0)}:merge(a,b),done=core(m)===core(b);m._sv=[id,r[0].updated_at,done?print(strip(m)):0];use(m);if(done)return}
+      else{const e=ep,s=get(),up=strip(s),h=print(up),n=await call(ROW+"?on_conflict=user_id&select=updated_at",{method:"POST",headers:{Prefer:"resolution=ignore-duplicates,return=representation"},body:JSON.stringify({user_id:id,state:up,updated_at:now()})});if(n?.[0]){if(e!==ep)continue;mark([id,n[0].updated_at,h]);return}}
+    }
+    if(T)throw Error("另一台裝置也在同步，等一下再試。");
+  }
   const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
   return{
     /* open 不帶身分，api 帶登入身分 */
@@ -37,12 +67,14 @@ const Cloud=(()=>{
       const v=localStorage.getItem("bs-pkce");localStorage.removeItem("bs-pkce");if(!v||!this.ready)return "登入逾時，再按一次。";
       try{keep(await call("/auth/v1/token?grant_type=pkce",{method:"POST",body:JSON.stringify({auth_code:c,code_verifier:v})},false));say("idle");return ""}catch(x){return x.message}},
     merge,get ready(){return!!(C.url&&C.key)},get user(){return T},get state(){return state},
-    init(c,cb){C={url:(c.url||"").replace(/\/+$/,""),key:c.key||""};on=cb||on;if(!this.ready)return;try{T=JSON.parse(localStorage.getItem(LS));R=T&&localStorage.getItem("bs-role")}catch{}state=T?"idle":"out"},
+    /* 這台的紀錄被整份換掉：之前記的雲端版本不算數 */
+    forget(){ep++},
+    init(c,cb,mk){if(mk)mark=mk;C={url:(c.url||"").replace(/\/+$/,""),key:c.key||""};on=cb||on;if(!this.ready)return;try{T=JSON.parse(localStorage.getItem(LS));R=T&&localStorage.getItem("bs-role")}catch{}state=T?"idle":"out"},
     async sign(kind,email,password){const j=await call(kind==="up"?"/auth/v1/signup":"/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email,password})},false);if(!j.access_token)return"confirm";keep(j);say("idle")},
     async out(){try{await call("/auth/v1/logout",{method:"POST"})}catch{}keep(null);say("out")},
-    async sync(S,use){if(!this.ready||!T||busy)return;busy=true;say("busy");try{const m=await pull(S);if(m)use({...m,ex:S.ex,cram:S.cram});await push(m||S);last=Date.now();say(T?"ok":"out")}catch(e){say(T?"err":"out");throw e}finally{busy=false}},
-    /* 自動上傳也要先抓雲端再合併：直接蓋上去會弄丟另一台剛做的紀錄 */
-    later(get,use,ms=8e3){if(!this.ready||!T)return;clearTimeout(timer);timer=setTimeout(async()=>{if(busy)return this.later(get,use);busy=true;try{const m=await pull(get());if(m)use(m);await push(get());last=Date.now();say(T?"ok":"out")}catch{say(T?"err":"out")}finally{busy=false}},ms)},
+    async sync(get,use){if(!this.ready||!T||busy)return;busy=true;say("busy");try{await once(get,use);last=Date.now();say(T?"ok":"out")}catch(e){say(T?"err":"out");throw e}finally{busy=false}},
+    /* 做完題 8 秒後自動同步 */
+    later(get,use,ms=8e3){if(!this.ready||!T)return;clearTimeout(timer);timer=setTimeout(async()=>{if(busy)return this.later(get,use);busy=true;try{await once(get,use);last=Date.now();say(T?"ok":"out")}catch{say(T?"err":"out")}finally{busy=false}},ms)},
     /* 切回頁面、網路恢復：超過一分鐘沒同步就補一次 */
     wake(get,use){if(this.ready&&T&&(state==="err"||Date.now()-last>6e4))this.later(get,use,600)}
   }
