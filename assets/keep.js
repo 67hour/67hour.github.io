@@ -77,7 +77,15 @@ const Notes=(()=>{
     for(const [n,s] of b.L){const a=Math.max(at,s),e=Math.min(z,s+n.data.length);if(a>=e)continue;const m=el("mark",{class:"hl"+(x.x?" has":""),"data-n":x.id}),gl=n.parentElement.closest(".gl");/* 名詞按鈕整顆包起來，裡面不切開 */if(gl){if(gl.parentElement.closest(`mark.hl[data-n="${x.id}"]`))continue;gl.replaceWith(m);m.append(gl);continue}let t=n;if(a>s)t=t.splitText(a-s);if(e-a<t.data.length)t.splitText(e-a);if(!t.data.trim())continue;t.replaceWith(m);m.append(t)}
     return true;
   }
-  const paint=(art,k)=>{for(const x of of(k))wrap(art,x);if(want){const id=want;want=null;setTimeout(()=>{const m=art.querySelector(`mark.hl[data-n="${id}"]`),x=S.nt?.[id];if(!m){/* 課文改過，原句不在了：停在那一節，把當時畫的句子放在上面 */if(x&&!x.gone&&x.q)art.querySelector(`:scope>h2[data-n="${x.n}"]`)?.after(el("p",{class:"ntlost",role:"status"},"課文更新過，這一節找不到你畫的這一句：",el("q",{},x.q.length>80?x.q.slice(0,80)+"…":x.q)));return}m.closest("details")?.setAttribute("open","");m.scrollIntoView({block:"center"});art.querySelectorAll(`mark.hl[data-n="${id}"]`).forEach(y=>{y.classList.remove("landed");void y.offsetWidth;y.classList.add("landed")})},260)}};
+  const paint=(art,k)=>{for(const x of of(k))wrap(art,x);if(want)land(art,k)};
+  /* 從筆記或搜尋來的：捲到畫的那一句。want 只用一次，開到別章就不算 */
+  function land(art,k){
+    const id=want,x=S.nt?.[id];want=null;if(!x||x.gone||x.k!==k||!x.q)return;
+    setTimeout(()=>{const l=[...art.querySelectorAll(`mark.hl[data-n="${id}"]`)];
+      /* 課文改過，原句不在了：停在那一節，把當時畫的句子放在上面 */
+      if(!l.length){art.querySelector(".ntlost")?.remove();const h=art.querySelector(`:scope>h2[data-n="${x.n}"]`),p=el("p",{class:"ntlost",role:"status"},"課文更新過，這一節找不到你畫的這一句：",el("q",{},x.q.length>80?x.q.slice(0,80)+"…":x.q));h?h.after(p):art.prepend(p);p.scrollIntoView({block:"center"});return}
+      l[0].closest("details")?.setAttribute("open","");l[0].scrollIntoView({block:"center"});l.forEach(y=>{y.classList.remove("landed");void y.offsetWidth;y.classList.add("landed")})},260);
+  }
   /* 選起來的字 → 第幾節的哪一段 */
   function pick(){
     const g=getSelection();if(!g||g.isCollapsed||!g.rangeCount)return null;const r=g.getRangeAt(0),a=Sec.of(r.startContainer);if(!a)return null;const b=Sec.build(a[0],a[1]);if(!b)return null;let s=-1,e=-1;
@@ -117,7 +125,8 @@ const Notes=(()=>{
     const box=el("div",{class:"qnote"}),draw=()=>{const n=all().find(y=>y.k===x.key);box.replaceChildren(...(n?[el("p",{},el("b",{},"我的筆記"),el("span",{class:"pre"},n.x)),el("button",{type:"button",class:"lnk",onclick:()=>edit(n.id,draw)},"改筆記")]:[el("button",{type:"button",class:"lnk",onclick(){const id=newId();(S.nt||={})[id]={k:x.key,n:0,q:"",p:"",x:"",t:Date.now(),up:Date.now()};edit(id,draw,1)}},"寫筆記")]))};draw();return box;
   }
   const title=x=>{const [a,b]=x.k.split("/"),s=subject(a),c=s&&chapters(s).find(y=>y.id===b);return [s,c]};
-  const go=x=>()=>{want=x.id};
+  /* 已經在那一頁的話，網址不變就不會重新整理頁面，要自己捲過去 */
+  const go=x=>()=>{want=x.id;const a=document.querySelector("article.teach");if(a&&!isQ(x)&&location.hash===href(x))land(a,x.k)};
   const href=x=>isQ(x)?"#/find/one/"+encodeURIComponent(x.k):`#/${x.k}${x.n?"/s"+x.n:""}`;
   async function stem(x){const [a,b]=x.k.split("/");try{const q=(await chapter(a,b)).all.find(q=>q.key===x.k);return q?(q.zh||q.stem):""}catch{return ""}}
   async function page(a,b){

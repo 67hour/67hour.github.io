@@ -75,7 +75,7 @@ const Find=(()=>{
   function open(v=""){
     if(!dlg){dlg=el("dialog",{class:"find","aria-label":"搜尋"});document.body.append(dlg);dlg.addEventListener("click",e=>{if(e.target===dlg)close()});dlg.addEventListener("close",()=>{onload=()=>{};dlg.replaceChildren()})}
     if(dlg.open)return;items=items.filter(x=>!x.note).concat(Notes.items());
-    let only="",list=[],at=0,cur=null,rows=[];const wide=()=>innerWidth>=820;
+    let only="",list=[],at=0,cur=null,rows=[],hold=false;const wide=()=>innerWidth>=820;
     const inp=el("input",{type:"search",id:"fi","aria-label":"搜尋重點、圖解與題目",placeholder:"搜尋重點、圖解、題目，例如 TLR4、焦痂",autocomplete:"off",spellcheck:"false",role:"combobox","aria-expanded":"true","aria-controls":"fl",enterkeyhint:"search"});inp.value=v;
     const chips=el("div",{class:"fchips",role:"group","aria-label":"只看某一類"}),ul=el("div",{id:"fl",class:"flist",role:"listbox","aria-label":"搜尋結果"}),pane=el("div",{class:"fpane","aria-live":"polite"}),foot=el("div",{class:"ffoot"});
     const go=x=>{remember(inp.value);want=x.g==="重點"?squash(x.t).slice(0,28):"";close();if(location.hash===x.u&&want)land()};
@@ -98,7 +98,7 @@ const Find=(()=>{
         const l=by[g].slice(0,only?80:MAX[g]),q=isQ(by[g][0]);
         f.append(el("div",{class:"fg"},el("span",{},g),q&&by[g].length>1?el("a",{href:"#/find/"+encodeURIComponent(g)+"/"+encodeURIComponent(v.trim()),onclick(){remember(v);close()}},`練這 ${Math.min(30,by[g].length)} 題`):null));
         for(const x of l){const i=list.length;list.push(x);
-          const r=el("div",{class:"fr",role:"option",id:"fr"+i,"aria-selected":"false",onclick(){at=i;pick(1)},onpointermove(e){if(e.pointerType==="mouse"&&at!==i&&wide()){at=i;pick()}}},el("b",{},...lit(clip(x.t,v),v)),x.z?el("span",{class:"fz"},...lit(x.z,v)):null,el("small",{},...lit(x.sub,v),x.rep&&!x.q.slide?el("em",{},`出現 ${x.rep+1} 次`):null));rows.push(r);f.append(r)}
+          const r=el("div",{class:"fr",role:"option",id:"fr"+i,"aria-selected":"false",onclick(){at=i;hold=true;pick(1)},onpointermove(e){if(e.pointerType==="mouse"&&at!==i&&wide()){at=i;hold=true;pick()}}},el("b",{},...lit(clip(x.t,v),v)),x.z?el("span",{class:"fz"},...lit(x.z,v)):null,el("small",{},...lit(x.sub,v),x.rep&&!x.q.slide?el("em",{},`出現 ${x.rep+1} 次`):null));rows.push(r);f.append(r)}
         if(!only&&by[g].length>l.length)f.append(el("button",{type:"button",class:"fmore",onclick(){only=g;at=0;draw();inp.focus()}},`看全部 ${by[g].length} 筆${g}`));
       }
       if(!list.length){const n=ready?near(v):[];f.append(el("div",{class:"fstart"},el("p",{},ready?`找不到「${v.trim()}」。`:`目前載入的內容還沒有「${v.trim()}」，繼續載入中…`),n.length?el("p",{},"你是不是要找："):null,n.length?el("div",{class:"fsug"},n.map(t=>el("button",{type:"button",onclick:()=>put(t)},t))):ready?el("p",{class:"mut"},"換英文名、學名或少打幾個字試試。"):null))}
@@ -112,8 +112,8 @@ const Find=(()=>{
       hint();
     }
     function hint(){const x=list[at];foot.replaceChildren(...[["↑ ↓","選擇"],x?["Enter",isQ(x)?"看答案":"打開"]:null,["Esc","關閉"]].filter(Boolean).map(([k,t])=>el("span",{},el("kbd",{},k)," "+t)))}
-    const move=n=>{if(!list.length)return;at=(at+n+list.length)%list.length;if(wide())pick();else{rows.forEach((r,i)=>r.setAttribute("aria-selected",String(i===at)))}rows[at].scrollIntoView({block:"nearest"})};
-    inp.oninput=()=>{at=0;draw();ul.scrollTop=0};
+    const move=n=>{if(!list.length)return;hold=true;at=(at+n+list.length)%list.length;if(wide())pick();else{rows.forEach((r,i)=>r.setAttribute("aria-selected",String(i===at)))}rows[at].scrollIntoView({block:"nearest"})};
+    inp.oninput=()=>{at=0;hold=false;draw();ul.scrollTop=0};
     inp.onkeydown=e=>{
       if(e.isComposing||e.keyCode===229)return; /* 注音選字中的 Enter 和方向鍵留給輸入法 */
       if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();move(e.key==="ArrowDown"?1:-1)}
@@ -121,7 +121,10 @@ const Find=(()=>{
       else if(e.key==="Enter"){e.preventDefault();const x=list[at];if(!x)return;if(isQ(x)){remember(inp.value);if(!wide()&&!cur)pick(1);else cur?.enter?.()}else{if(x.note)Notes.go(x.note)();location.hash=x.u;go(x)}}
     };
     dlg.replaceChildren(el("div",{class:"fbox"},el("div",{class:"fin"},ICON("search"),inp,el("button",{type:"button",class:"fx",onclick:close,"aria-label":"關閉搜尋"},"關閉")),chips,el("div",{class:"fbody"},ul,pane),foot));
-    let tm=0;onload=()=>{clearTimeout(tm);tm=setTimeout(()=>{if(dlg.open){const y=ul.scrollTop;draw();ul.scrollTop=y}},ready?0:120)};
+    let tm=0;onload=()=>{clearTimeout(tm);tm=setTimeout(()=>{if(dlg.open){const y=ul.scrollTop,x=hold&&list[at],c=cur;draw();
+      /* 其他科目陸續載入時會重畫：已經點開的那一筆留著，不要收掉 */
+      const i=x?list.indexOf(x):-1;if(i>=0){at=i;rows.forEach((r,j)=>r.setAttribute("aria-selected",String(j===i)));if(c){cur=c;wide()?pane.replaceChildren(c):(ul.querySelectorAll(":scope>.pv").forEach(e=>e.remove()),rows[i].after(c))}hint()}
+      ul.scrollTop=y}},ready?0:120)};
     dlg.showModal();draw();inp.focus();inp.select();build().catch(()=>ul.append(el("p",{class:"err"},"內容載入失敗，請確認網路後再打開搜尋。")));
   }
 
