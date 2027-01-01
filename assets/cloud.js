@@ -28,6 +28,11 @@ const Cloud=(()=>{
     /* 考試取最後改的那份，刪除也算一次修改；護照的章取最早那天 */
     if(a.tour||b.tour)o.tour=Math.max(a.tour||0,b.tour||0);
     const E={};for(const x of [...(b.exams||[]),...(a.exams||[])])if(!E[x.id]||(x.up||0)>=(E[x.id].up||0))E[x.id]=x;o.exams=Object.values(E);o.pass={...b.pass};for(const k in a.pass||{})o.pass[k]=Math.min(a.pass[k],o.pass[k]||1/0);
+    /* 讀到哪裡：位置看最後讀的那台，讀完的節合在一起。閱讀秒數取大的。筆記看最後改的，刪掉也算一次修改。說一遍看最後一次 */
+    if(a.rd||b.rd){o.rd={...b.rd};for(const k in a.rd||{}){const x=o.rd[k],y=a.rd[k];if(!x){o.rd[k]=y;continue}const s={...x.s};for(const n in y.s||{})s[n]=Math.max(s[n]||0,y.s[n]);o.rd[k]={...((y.t||0)>=(x.t||0)?y:x),s}}}
+    if(a.rt||b.rt){o.rt={...b.rt};for(const k in a.rt||{})o.rt[k]=Math.max(a.rt[k],o.rt[k]||0)}
+    if(a.nt||b.nt){o.nt={...b.nt};for(const k in a.nt||{})if(!o.nt[k]||(a.nt[k].up||0)>=(o.nt[k].up||0))o.nt[k]=a.nt[k]}
+    if(a.rc||b.rc){o.rc={...b.rc};for(const k in a.rc||{})if(!o.rc[k]||a.rc[k][0]>=o.rc[k][0])o.rc[k]=a.rc[k]}
     const u=(x,y,f)=>[...new Map([...(y||[]),...(x||[])].map(v=>[f(v),v])).values()];
     o.log=u(a.log,b.log,v=>v[0]+v[1]).sort((x,y)=>x[1]-y[1]).slice(-5000);o.exh=u(a.exh,b.exh,v=>v.t).sort((x,y)=>y.t-x.t).slice(0,40);return o;
   }
@@ -41,7 +46,7 @@ const Cloud=(()=>{
     /* 雲端版本：一定比上一版晚，後面再加三位亂數。裝置時鐘不準或兩台同一毫秒也不會撞號 */
     now=v=>new Date(Math.max(Date.now(),(v&&Date.parse(v)||0)+1)).toISOString().replace("Z",String(Math.random()*1e3|0).padStart(3,0)+"Z");
   /* 兩台會合併的欄位；其他的（外觀、排序、讀到哪）各裝置自己的，不一樣也不用為它上傳 */
-  const DATA=["q","cards","step","day","fav","exam","guess","conf","att","rgd","tg","tour","exams","pass","log","exh"],
+  const DATA=["q","cards","step","day","fav","exam","guess","conf","att","rgd","tg","tour","exams","pass","log","exh","rd","rt","nt","rc"],
     data=(s,on=1)=>Object.fromEntries(Object.entries(s).filter(([k])=>DATA.includes(k)===!!on)),has=v=>v!==undefined&&v!==null&&(typeof v!=="object"||Object.keys(v).length>0),
     core=s=>print(Object.fromEntries(Object.entries(data(s)).filter(x=>has(x[1]))));
   /* 同步一次。S._sv=[誰, 雲端版本, 上次同步完的指紋]，和紀錄存在一起，代表「這份紀錄已經包含雲端的那一版」。

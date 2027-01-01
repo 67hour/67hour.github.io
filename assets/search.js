@@ -1,6 +1,6 @@
 /* 搜尋：任何頁面按 Ctrl K 或 / 打開。左邊是結果，右邊直接看內容；題目先看題、再看答案 */
 const Find=(()=>{
-  const GROUP=["章節","地圖","重點","圖解","考古題","練習題","國考題"],MAX={章節:4,地圖:3,重點:8,圖解:4,考古題:10,練習題:6,國考題:6};
+  const GROUP=["筆記","章節","地圖","重點","圖解","考古題","練習題","國考題"],MAX={筆記:4,章節:4,地圖:3,重點:8,圖解:4,考古題:10,練習題:6,國考題:6};
   let items=[],load=null,ready=false,step=[0,0],want="",dlg,onload=()=>{};
   const plain=t=>t.replace(/==|\*\*|`/g,"").replace(/^#{1,6}\s+|^[-*]\s+|^\d+\.\s+|^>\s*/,"").replace(/【[^】]{1,6}】/g,"").replace(/^\||\|$/g,"").replace(/\|/g,"，").replace(/<[^>]+>/g,"").replace(/\s+/g," ").trim();
   const squash=t=>t.replace(/[\s，|]/g,"").toLowerCase();
@@ -60,6 +60,7 @@ const Find=(()=>{
     }
     const link=t=>el("a",{class:"btn pri",href:x.u,onclick:()=>go(x)},t,kbd("Enter"));
     if(x.flow)return el("div",{class:"pv"},el("h3",{},x.t),el("ol",{},x.flow.nodes.map(n=>el("li",{},el("b",{},...lit(n.t,v)),n.d?el("span",{class:"mut"},"："+n.d):null))),link("打開圖解"));
+    if(x.note)return el("div",{class:"pv"},el("p",{class:"mut"},x.sub),x.note.q?el("blockquote",{},...lit(x.note.q,v)):null,x.note.x?el("p",{class:"pre"},...lit(x.note.x,v)):null,el("a",{class:"btn pri",href:x.u,onclick(){Notes.go(x.note)();go(x)}},x.note.q?"回課文這一句":"看這一題",kbd("Enter")));
     if(x.map)return el("div",{class:"pv"},el("h3",{},x.map.t),el("p",{class:"mut"},x.sub),el("ol",{},x.map.story.split(/\s*→\s*/).map(t=>el("li",{},...lit(t,v)))),link("打開知識地圖"));
     if(x.g==="章節")return el("div",{class:"pv"},el("h3",{},x.t),el("p",{class:"mut"},x.sub),link("打開這一章"));
     /* 重點：連同前後幾行一起看，表格要帶表頭 */
@@ -73,7 +74,7 @@ const Find=(()=>{
   function close(){if(dlg?.open)dlg.close()}
   function open(v=""){
     if(!dlg){dlg=el("dialog",{class:"find","aria-label":"搜尋"});document.body.append(dlg);dlg.addEventListener("click",e=>{if(e.target===dlg)close()});dlg.addEventListener("close",()=>{onload=()=>{};dlg.replaceChildren()})}
-    if(dlg.open)return;
+    if(dlg.open)return;items=items.filter(x=>!x.note).concat(Notes.items());
     let only="",list=[],at=0,cur=null,rows=[];const wide=()=>innerWidth>=820;
     const inp=el("input",{type:"search",id:"fi","aria-label":"搜尋重點、圖解與題目",placeholder:"搜尋重點、圖解、題目，例如 TLR4、焦痂",autocomplete:"off",spellcheck:"false",role:"combobox","aria-expanded":"true","aria-controls":"fl",enterkeyhint:"search"});inp.value=v;
     const chips=el("div",{class:"fchips",role:"group","aria-label":"只看某一類"}),ul=el("div",{id:"fl",class:"flist",role:"listbox","aria-label":"搜尋結果"}),pane=el("div",{class:"fpane","aria-live":"polite"}),foot=el("div",{class:"ffoot"});
@@ -117,7 +118,7 @@ const Find=(()=>{
       if(e.isComposing||e.keyCode===229)return; /* 注音選字中的 Enter 和方向鍵留給輸入法 */
       if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();move(e.key==="ArrowDown"?1:-1)}
       else if(e.key==="Escape"){e.preventDefault();close()}
-      else if(e.key==="Enter"){e.preventDefault();const x=list[at];if(!x)return;if(isQ(x)){remember(inp.value);if(!wide()&&!cur)pick(1);else cur?.enter?.()}else{location.hash=x.u;go(x)}}
+      else if(e.key==="Enter"){e.preventDefault();const x=list[at];if(!x)return;if(isQ(x)){remember(inp.value);if(!wide()&&!cur)pick(1);else cur?.enter?.()}else{if(x.note)Notes.go(x.note)();location.hash=x.u;go(x)}}
     };
     dlg.replaceChildren(el("div",{class:"fbox"},el("div",{class:"fin"},ICON("search"),inp,el("button",{type:"button",class:"fx",onclick:close,"aria-label":"關閉搜尋"},"關閉")),chips,el("div",{class:"fbody"},ul,pane),foot));
     let tm=0;onload=()=>{clearTimeout(tm);tm=setTimeout(()=>{if(dlg.open){const y=ul.scrollTop;draw();ul.scrollTop=y}},ready?0:120)};

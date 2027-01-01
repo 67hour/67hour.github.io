@@ -522,3 +522,124 @@
 治療|pharmacology/psyc#1|SSRI 要好幾週才看得到效果；和 MAOI 一起用，可能引起血清素症候群。
 治療|pharmacology/psyc#3|lithium 的安全範圍很窄，脫水或吃 NSAID 都可能中毒。
 = schizo,ad
+
+## brca|乳癌|Breast cancer|生殖|乳癌|breast (cancer|carcinoma)|HER2|trastuzumab|tamoxifen|BRCA|乳房攝影|mammogra
+> 雌激素叫乳腺一直長 → 長久下來 DNA 出錯 → 先待在管子裡，再鑽出去 → 多半先走到腋下。知道它靠哪個受體長，就知道用什麼藥
+正常|renal-endo-repro/female-repro#9|乳腺末端的 TDLU 是分泌單位，乳癌大多從這裡來。淋巴七成五走腋下。
+正常|pharmacology/horm#4|雌激素和受體結合後叫乳腺生長。脂肪等組織的 aromatase 也會做雌激素，所以停經後還是有。
+壞掉|pathology/repr#6|**有肌上皮細胞**代表還沒鑽出去（原位癌），沒有就是侵襲。小葉癌少了 E-cadherin，一個一個排成列。
+壞掉|adv-surgery/brea#2|危險因子多是碰雌激素的時間長：早來經、晚停經。BRCA1 多是三陰性，也會得卵巢癌。
+表現|adv-surgery/brea#1|像癌的：硬、不會動、皮膚凹陷或像橘皮、單側單孔自己流血。會跑、光滑的多是纖維腺瘤。
+檢查|adv-surgery/brea#1|30～40 歲以下先做超音波，40 歲以上攝影加超音波。影像可疑（BI-RADS 4、5）要用粗針切片確診。
+治療|adv-surgery/brea#4|保留手術加放療，存活和全切一樣；多處病灶、以前照過放療的不適合。腋下先看前哨淋巴結。
+治療|pharmacology/horm#4|ER 陽性用荷爾蒙藥：tamoxifen 要注意子宮內膜癌和血栓；aromatase 抑制劑用在停經後，要注意骨鬆。
+治療|pharmacology/canc#8|HER2 陽性用 trastuzumab，和 doxorubicin 都傷心臟，用藥前後要照心臟超音波。
+= op,cxca,pe
+
+## prost|攝護腺肥大和攝護腺癌|BPH and prostate cancer|泌尿|攝護腺|前列腺(?!素)|prostat(e|ic|itis)|\bPSA\b|\bBPH\b
+> 同一個腺體，長在不同的地方：肥大長在尿道旁邊，很早就尿不順；癌長在外圍，很晚才有感覺
+正常|renal-endo-repro/male-repro#5|過渡區貼著尿道；周邊區最大，靠後面，肛診摸得到。
+正常|male-uro-disease/andr#1|膀胱頸和攝護腺的平滑肌有最多 α₁ 受體，一收縮，尿就不好出來。
+壞掉|pathology/repr#7|肥大在過渡區，靠 DHT 長，不會變成癌；癌多在周邊區，轉移到骨頭是**造骨型**。
+表現|male-uro-disease/andr#1|儲存症狀：頻尿、急尿、夜尿。排空症狀：等很久、尿流細、斷斷續續。
+檢查|male-uro-disease/tumo#4|PSA 在癌、肥大、感染都會升高。摸到硬塊或 PSA 高，先做 MRI 再切片。
+檢查|male-uro-disease/andr#1|finasteride 吃半年以上會讓 PSA 降一半左右，判讀時要乘 2，不然會漏掉癌。
+治療|male-uro-disease/andr#1|α₁ 阻斷劑幾天見效，要小心姿勢性低血壓；5α 還原酶抑制劑要 6 個月，腺體大的才用。反覆尿滯留或腎臟受傷要手術。
+治療|male-uro-disease/tumo#4|低風險的可以主動監測；局限的手術或放療；轉移的去雄性素。LHRH 促效劑一開始睪固酮會先衝高，有脊椎轉移的要先給抗雄性素。
+= aki,uti
+
+## hypothy|甲狀腺低下和甲狀腺結節|Hypothyroidism and thyroid nodules|內分泌|(?<!副)甲狀腺(功能|機能)?(低下|結節|癌|炎)|橋本|Hashimoto|hypothyroid|thyroid (cancer|carcinoma|nodul)|黏液水腫|myxedema|levothyroxine
+> 看甲狀腺只問兩件事：做得夠不夠（驗 TSH），長得像不像癌（看超音波、用細針抽）
+正常|renal-endo-repro/endo-physio#7|抓碘、接碘、拼起來、切下來放出去，每一步都聽 TSH。T4 是庫存，變成 T3 才有活性。
+壞掉|endocrine-disease/thyr#3|碘夠的地方，最常見的低下是橋本：自己的免疫慢慢把腺體吃掉，常有 anti-TPO 抗體。
+壞掉|pathology/endo#2|最常見的甲狀腺癌是乳突癌，走淋巴；濾泡癌走血液。髓質癌來自 C 細胞，會做 calcitonin。
+表現|renal-endo-repro/endo-physio#7|太少：胖、怕冷、動作慢、便秘、黏液水腫。嬰兒缺甲狀腺素，腦會長不好。
+檢查|endocrine-disease/thyr#1|原發性：TSH 高、free T4 低。如果 T4 低但 TSH 沒有跟著升，要想腦下垂體壞了。
+檢查|endocrine-disease/thyr#4|結節先驗 TSH。TSH 低做核醫掃描，熱結節幾乎不是癌；正常或高就做超音波，可疑的用細針抽。濾泡腺瘤和濾泡癌用細針分不出來。
+治療|endocrine-disease/thyr#3|補 levothyroxine，空腹吃，和鈣、鐵隔 4 小時。老人和心臟病人從低劑量開始；懷孕要加量。
+治療|endocrine-disease/thyr#3|**黏液水腫昏迷**要先給 hydrocortisone，再給靜脈甲狀腺素，怕同時有腎上腺不足。
+治療|endocrine-disease/thyr#5|分化好的癌：手術，有風險的再打放射碘，之後補甲狀腺素。髓質癌不吃碘，開刀前要先排除嗜鉻細胞瘤。
+= graves,addison
+
+## ibd|發炎性腸病|Inflammatory bowel disease|消化|克隆|Crohn|潰瘍性(大腸|結腸)炎|ulcerative colitis|發炎性腸|inflammatory bowel
+> 免疫一直打自己的腸子。看它從哪裡開始、是不是連續、打多深，就能分出兩種病
+正常|digestive/gi-histo#6|迴腸有 Peyer 氏斑；大腸沒有絨毛，滿滿是杯狀細胞。
+壞掉|pathology/gut#4|Crohn 跳著長、打穿整層，所以會狹窄和瘻管；潰瘍性大腸炎從直腸連續往上，只到黏膜。
+表現|gi-disease/colo#2|潰瘍性大腸炎怕毒性巨結腸和大腸癌；Crohn 怕狹窄、瘻管、肛門膿瘍，還會缺 B₁₂。
+檢查|gi-disease/colo#2|大腸鏡加切片。Crohn 是縱走潰瘍、鵝卵石、非乾酪性肉芽腫；腸結核是橫的潰瘍、乾酪性肉芽腫。台灣要先分清楚這兩個。
+治療|gi-disease/colo#2|輕中度潰瘍性大腸炎用 5-ASA。類固醇只用在急性發作，不能拿來長期維持。
+治療|pharmacology/immu#2|比較重的用抗 TNF（infliximab、adalimumab），用之前先驗結核和 B 肝。
+治療|gi-disease/colo#2|潰瘍性大腸炎切掉整個大腸可以根治；Crohn 只切有問題的那段，會再發。得潰瘍性大腸炎 8 年以上要定期做大腸鏡。
+= crc,tb,stone
+
+## sah|顱內出血|Intracranial hemorrhage|神經|蜘蛛網?膜下腔?出血|subarachnoid hemorr|腦內?出血|intracerebral hemorr|硬腦?膜[外下上][^，。]{0,4}(出血|血腫|積液)|epidural hema|subdural hema|顱內出血|漿果樣動脈瘤|berry aneurysm|腦動脈瘤
+> 先看血在哪一層：硬膜外多是動脈、硬膜下多是靜脈、蜘蛛膜下多是動脈瘤（外傷也會）、腦裡面多是高血壓
+正常|neuroscience/neuro-intro#2|腦的硬膜外、硬膜下平常沒有空隙；蜘蛛網膜下腔裝著腦脊髓液和血管。
+壞掉|pathology/cns#2|硬膜外：中腦膜動脈。硬膜下：橋靜脈。蜘蛛膜下：漿果樣動脈瘤。腦實質：高血壓，老人的腦葉出血想類澱粉血管病。
+表現|surgery-intro/trau#4|硬膜外常有一段清醒期，再昏過去；硬膜下在老人可能慢慢變差。血壓高、心跳慢、呼吸亂，是快要腦疝。
+表現|neuro-disease/stro#5|蜘蛛膜下出血：瞬間就到最痛，這輩子最痛的頭痛。
+檢查|neuro-disease/stro#5|先做不打藥的腦部電腦斷層，6 小時內很準。正常但還是很像，再做腰椎穿刺看黃變。
+治療|neuro-disease/stro#5|盡早夾閉或栓塞動脈瘤，防止再出血；nimodipine 減少後來的腦缺血，4～14 天是血管痙攣的高峰。
+治療|neuro-disease/stro#4|腦內出血：收縮壓降到 140 左右，吃抗凝血藥的要逆轉。小腦出血超過 3 公分或壓到腦幹，馬上開刀。
+治療|surgery-intro/trau#4|腦壓高：頭抬高 30 度，給 mannitol 或高張鹽水。**頭部外傷不能用類固醇**。
+= stroke,htn,mening
+
+## uti|泌尿道感染|Urinary tract infection|泌尿|泌尿道感染|尿路感染|腎盂腎炎|(?<!間質性)(?<!息肉性)膀胱炎|urinary tract infection|pyelonephritis|\bUPEC\b
+> 腸子的細菌爬進尿道，一路往上。停在膀胱只會頻尿和痛；上到腎臟就會發燒、腰痛
+正常|renal-endo-repro/renal-anat#5|輸尿管斜著穿進膀胱，膀胱一脹就把它壓扁，尿不會倒流。角度太直的小孩會逆流。
+壞掉|micro-immuno/ente#3|最常見的是大腸桿菌（UPEC），靠 P fimbriae 黏在尿路上皮，不會被尿沖走。
+壞掉|pathology/rena#3|腎盂腎炎多是細菌從下面上來。尿裡有**白血球管柱**，代表發炎在腎臟。
+表現|male-uro-disease/ston#3|膀胱炎：頻尿、痛、不發燒。腎盂腎炎：發燒、發抖、腰痛。
+檢查|male-uro-disease/ston#3|驗尿：白血球酯酶敏感，亞硝酸鹽專一。治療 72 小時還沒退燒，要照影像找膿瘍或阻塞。
+治療|male-uro-disease/ston#3|膀胱炎用 nitrofurantoin 或 fosfomycin；腎盂腎炎要用進得了腎臟的，例如 ceftriaxone，懷孕也用它。
+治療|male-uro-disease/ston#3|沒有症狀的菌尿，只有孕婦和要做泌尿手術的人才治。
+治療|male-uro-disease/ston#4|小女孩反覆感染，要查膀胱輸尿管逆流（超音波、VCUG）。
+= stone,shock,prost
+
+## ectopic|子宮外孕|Ectopic pregnancy|生殖|子宮外孕|異位妊娠|ectopic pregnan|驗孕|pregnancy test|受精最常|輸卵管(著床|妊娠|懷孕)|能證明懷孕|分泌 hCG
+> 受精本來就在輸卵管，要走到子宮才著床。路不順就在半路著床 → 管壁很薄 → 撐破大出血
+正常|intro-human/gamete-week12#4|受精在輸卵管的壺腹，之後一邊分裂一邊往子宮走。
+正常|intro-human/gamete-week12#6|融合滋養層做 hCG，叫黃體不要停。正常早期約每 48 小時加倍。
+壞掉|intro-human/gamete-week12#6|滋養層一樣往下挖，輸卵管壁卻很薄，會破掉大出血。最常在壺腹。
+壞掉|female-repro-disease/comp#1|危險因子：骨盆腔發炎、以前外孕過、輸卵管手術、抽菸。
+表現|female-repro-disease/comp#1|三件事一起出現：月經沒來、下腹痛、陰道出血。育齡女性肚子痛，一定先驗孕。
+檢查|female-repro-disease/comp#1|hCG 已經夠高（約 2,000～3,500 以上），陰道超音波在子宮裡卻看不到胚囊，就要想它。
+治療|female-repro-disease/comp#1|methotrexate 只給血壓穩定、沒破、腫塊小於 3.5～4 公分、沒有胎心、hCG 低於 5,000、能回診的人。
+治療|female-repro-disease/comp#1|血壓掉下來或已經破裂，直接開刀。
+= appy,shock,pree
+
+## aorta|主動脈剝離和主動脈瘤|Aortic dissection and aneurysm|心血管|主動脈(剝離|瘤)|aortic (dissection|aneurysm)|Marfan|馬凡
+> 主動脈每次心跳都被撐一下。牆變弱：慢慢鼓起來是動脈瘤，內膜裂開、血鑽進牆裡是剝離
+正常|cardiopulmonary/cv-histo#2|主動脈是彈性動脈，中膜有一圈圈彈性板，心臟收縮時撐開、舒張時彈回。
+壞掉|pathology/cvs#1|腹主動脈瘤多在腎動脈以下，和動脈硬化、抽菸有關。剝離最大的原因是高血壓。
+壞掉|pathology/gene#2|年輕人要想 Marfan：FBN1 壞掉，少了 fibrillin-1，TGF-β 過度活化，主動脈根部變寬。
+表現|cardiopulm-disease/vasc#2|剝離：突然像撕裂的痛，跑到背，兩手血壓差超過 20。裂到根部會主動脈瓣逆流，血流進心包會填塞。
+表現|cardiopulm-disease/vasc#3|腹主動脈瘤破掉：腹背痛、低血壓、會跳的腫塊。這樣的人直接手術。
+檢查|cardiopulm-disease/vasc#2|電腦斷層血管攝影確診；血壓不穩的做經食道超音波。
+治療|cardiopulm-disease/vasc#2|**不能給溶血栓藥和 heparin**，所以胸痛要先想到它。先用 esmolol 把心跳降到 60 以下，再用血管擴張劑。
+治療|cardiopulm-disease/vasc#2|裂到升主動脈（A 型）馬上開刀；只有降主動脈（B 型）先用藥，有缺血或快破才放支架。
+治療|cardiopulm-disease/vasc#3|腹主動脈瘤：男性 5.5 公分、女性 5 公分以上，長太快或有症狀就要修。
+= mi,htn,valve
+
+## jaund|黃疸和新生兒黃疸|Jaundice|消化|黃疸|jaundice|膽紅素|bilirubin|膽道閉鎖|biliary atresia
+> 老紅血球拆出膽紅素 → 肝臟加工成水溶性 → 跟膽汁流進腸子。哪一段卡住，就是哪一型高
+正常|biochem/deri#5|膽紅素剛做出來不溶於水，要搭 albumin 到肝臟，接上糖醛酸才溶於水。
+壞掉|biochem/deri#5|未結合型高：溶血，或新生兒肝酵素還沒成熟。結合型高：膽道塞住。
+表現|biochem/deri#5|膽道塞住：茶色尿、灰白大便。溶血：大便顏色深；未結合型不溶於水，尿裡驗不到膽紅素。
+表現|pediatrics/newb#3|出生 24 小時內就黃，一定是病理性，先想 ABO、Rh 溶血和 G6PD 缺乏。
+檢查|pediatrics/newb#3|黃超過 2 週要驗**直接膽紅素**，超過 1 mg/dL 就要查膽道閉鎖，不能只說是喝母奶。
+治療|pediatrics/newb#3|未結合型太高會進到腦（核黃疸）。用藍光照，讓它變成能排出去的形狀；太高就換血。
+治療|pediatrics/newb#3|膽道閉鎖要在 60 天內做 Kasai 手術，越晚越容易失敗。
+= gall,cirr,hbv
+
+## leuk|白血病|Leukemia|血液免疫|白血病|leuka?emia|Auer|Philadelphia|BCR-ABL|imatinib|PML-RARA
+> 骨髓被長不大的血球佔滿，正常的做不出來 → 貧血、感染、出血。急性看芽細胞，慢性看是哪一種基因
+正常|pathology/heme#4|骨髓平常只有少少的母細胞。超過 20% 就是急性白血病。
+壞掉|hem-onc/leuk#1|AML 多是大人，可能看到 Auer 桿（看到就不是 ALL）；ALL 多是小孩，會跑到中樞神經和睪丸。有招牌基因的 AML，不到 20% 也算。
+壞掉|hem-onc/leuk#3|CML 是 t(9;22) 做出 BCR-ABL1，一直踩油門。CLL 多是老人，常常沒有症狀。
+表現|pathology/heme#4|ALL 和 AML 都是三樣：貧血、感染、出血。CML 的脾臟很大。
+檢查|hem-onc/leuk#1|APL 是 t(15;17)，很容易 DIC 出血。**一懷疑就先給 ATRA**，不等基因報告。
+治療|hem-onc/leuk#1|AML 用 7+3（cytarabine 打七天、anthracycline 打三天）。ALL 一定要做腦膜預防，因為化療藥過不了血腦屏障。
+治療|hem-onc/leuk#3|CML 用 imatinib 等 TKI。CLL 沒有症狀可以先觀察。
+治療|hem-onc/leuk#2|腫瘤溶解症候群：鉀、磷、尿酸高，鈣低。先給大量水和 allopurinol 或 rasburicase；G6PD 缺乏不能用 rasburicase。
+= ida,aki,k

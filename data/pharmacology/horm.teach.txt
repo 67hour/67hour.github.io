@@ -52,6 +52,7 @@
 | **finasteride** | 擋 **5α-還原酶**，DHT 少 | **攝護腺肥大、禿頭**；**不是擋受體** |
 | flutamide、enzalutamide | 擋雄性素受體 | 攝護腺癌 |
 | leuprolide | GnRH 一直給，反而關掉 | 攝護腺癌、內膜異位 |
+雌激素叫乳腺長。停經後卵巢不做了，改由**脂肪等組織的 aromatase** 做，所以停經後的乳癌用 aromatase 抑制劑擋。
 **testosterone** 補充：**HDL 降、LDL 升**、黃疸、男性乳房（一部分變雌激素）、紅血球變多。
 **生長激素**：矮小、Turner、Prader-Willi；**肢端肥大不能用**（它本來就太多）。它的受體是 **JAK/STAT，不是 GPCR**。
 **bromocriptine**：D₂ 致效，治泌乳素瘤。
