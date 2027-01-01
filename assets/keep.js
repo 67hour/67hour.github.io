@@ -1,7 +1,7 @@
 "use strict";
 /* 讀到哪裡、畫重點和筆記、自己說一遍。三個都存在學習紀錄裡，會跟著帳號同步：
    S.rd[科/章]={n 最後停在第幾節, i 畫面上第幾節, N 共幾節, t 時間, s:{節:讀完的時間}}
-   S.rt[那天零點]=當天真的在讀課文的秒數
+   S.rt[那天零點]={這台的代號:當天真的在讀課文的秒數}
    S.nt[代號]={k 科/章 或題目代號, n 第幾節, q 畫起來的原文, p 前面幾個字, x 筆記, t 建立, up 最後修改, gone 已刪}
    S.rc[科/章/s節]=[時間, 說到幾點, 共幾點] */
 
@@ -23,6 +23,9 @@ const Sec=(()=>{
 
 /* ---------- 接著讀 ---------- */
 const Read=(()=>{
+  /* 這台瀏覽器的代號：亂數，只用來把兩台各自讀的時間分開加，和人、機型無關 */
+  const DEV=(()=>{const r=Math.random().toString(36).slice(2,8)||"x";try{const d=localStorage.getItem("bs-dev");if(d)return d;localStorage.setItem("bs-dev",r)}catch{}return r})();
+  const time=(d=today())=>Object.values(S.rt?.[d]||{}).reduce((a,x)=>a+x,0);
   const MIN=480;/* 中文課文一分鐘大約讀幾個字，只用來估時間 */
   const len=(d,n)=>(d.teach.split(/^## /m)[n]||"").replace(/^::(real|img|svg|q|draw|fig|pic) .*$/gm,"").replace(/[#*|:\s-]/g,"").length;
   const secs=d=>d.teach.split(/^## /m).slice(1).map((b,i)=>({n:i+1,t:plain(b.split("\n")[0].replace(/^\d+\. /,"")),len:len(d,i+1)}));
@@ -45,9 +48,12 @@ const Read=(()=>{
     const flush=()=>{if(dirty){dirty=false;save()}},hide=()=>{if(document.hidden)flush()};
     const T=setInterval(()=>{
       if(!art.isConnected){stop();return}if(document.hidden||Date.now()-act>9e4)return;
-      const i=cur();if(i<0)return;dwell[i]=(dwell[i]||0)+1;const d=today();(S.rt||={})[d]=(S.rt[d]||0)+1;dirty=true;
+      const i=cur();if(i<0)return;
+      /* 已經捲到課文下面（知識地圖、來源）就不是在讀 */
+      const past=art.getBoundingClientRect().bottom<innerHeight*.25;if(past&&(!(dwell[i]>=need[i])||S.rd?.[k]?.s?.[Sec.num(hs[i])]))return;
+      if(!past){dwell[i]=(dwell[i]||0)+1;const t=(S.rt||={})[today()]||={};t[DEV]=(t[DEV]||0)+1}dirty=true;
       const n=Sec.num(hs[i]),r=(S.rd||={})[k]||={n,i:i+1,N:hs.length,t:Date.now(),s:{}};
-      if(dwell[i]>=3){r.n=n;r.i=i+1;r.N=hs.length;r.t=Date.now()}
+      if(!past&&dwell[i]>=3){r.n=n;r.i=i+1;r.N=hs.length;r.t=Date.now()}
       for(const j of [i-1,i])if(j>=0&&!r.s[Sec.num(hs[j])]&&dwell[j]>=need[j]&&(j<i||end(j))){r.s[Sec.num(hs[j])]=Date.now();done(j)}
       /* 先存在這台，離開這一頁或滿兩分鐘才一起上傳 */
       if(++tick%10===0)put();if(tick%120===0)flush()},1e3);
@@ -60,7 +66,7 @@ const Read=(()=>{
     for(const y of L){const s=subject(y.sid);if(!s)return null;for(const c of chapters(s).filter(c=>c.ready&&!c.nat&&c.notes!==false&&(!y.ch?.length||y.ch.includes(c.id)))){const d=await chapter(s.id,c.id),k=s.id+"/"+c.id;if(!d.teach||S.step[k]?.teach)continue;n++;m+=left(k,d)}}
     return {n,m,days,per:Math.max(1,Math.ceil(m/days))};
   }
-  return{track,bar,last,where,left,pace,secs};
+  return{track,time,bar,last,where,left,pace,secs};
 })();
 
 /* ---------- 畫重點和筆記 ---------- */

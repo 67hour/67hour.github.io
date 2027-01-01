@@ -934,7 +934,7 @@ function cover(next,t,rd){
   const any=IX.subjects.some(s=>s.term===t&&chapters(s).some(c=>c.ready));
   return pack(IX.terms.find(x=>x.id===t)?.title||"",any?"這學期都讀完了":"這學期還沒有教材",any?"可以去練習，或換一個學期。":"先看其他學期，或匯入自己的教材包。",null,any?"#/practice":"#/data",any?"去練習":"匯入教材包");
 }
-const minutesToday=()=>{const d=S.day[today()]||[0,0];let m=(d[0]+d[1])*.7;const rt=S.rt?.[today()];for(const o of Object.values(S.step))for(const [k,v] of Object.entries(o))if(v>=today()&&!(k==="teach"&&rt))m+=STEPMIN[k]??10;return Math.round(m+(rt||0)/60)};
+const minutesToday=()=>{const d=S.day[today()]||[0,0];let m=(d[0]+d[1])*.7;const rt=Read.time();for(const o of Object.values(S.step))for(const [k,v] of Object.entries(o))if(v>=today()&&!(k==="teach"&&rt))m+=STEPMIN[k]??10;return Math.round(m+(rt||0)/60)};
 /* 上課那一步用真的讀課文的時間（S.rt，只在看課文、有在動的時候才計），其他步驟是估的 */
 /* 今天多會了幾題：今天之前不會（沒做過或最後一次答錯），今天最後一次答對。只看作答紀錄 */
 function gained(){

@@ -527,12 +527,12 @@
 > 雌激素叫乳腺一直長 → 長久下來 DNA 出錯 → 先待在管子裡，再鑽出去 → 多半先走到腋下。知道它靠哪個受體長，就知道用什麼藥
 正常|renal-endo-repro/female-repro#9|乳腺末端的 TDLU 是分泌單位，乳癌大多從這裡來。淋巴七成五走腋下。
 正常|pharmacology/horm#4|雌激素和受體結合後叫乳腺生長。脂肪等組織的 aromatase 也會做雌激素，所以停經後還是有。
-壞掉|pathology/repr#6|**有肌上皮細胞**代表還沒鑽出去（原位癌），沒有就是侵襲。小葉癌少了 E-cadherin，一個一個排成列。
+壞掉|pathology/repr#6|一般的乳管病灶看**外圍**：還有肌上皮細胞就是還沒鑽出去（原位癌），沒有多半是侵襲。乳突狀的要另外看：原位癌的乳突中軸本來就沒有。小葉癌少了 E-cadherin，一個一個排成列。
 壞掉|adv-surgery/brea#2|危險因子多是碰雌激素的時間長：早來經、晚停經。BRCA1 多是三陰性，也會得卵巢癌。
 表現|adv-surgery/brea#1|像癌的：硬、不會動、皮膚凹陷或像橘皮、單側單孔自己流血。會跑、光滑的多是纖維腺瘤。
 檢查|adv-surgery/brea#1|30～40 歲以下先做超音波，40 歲以上攝影加超音波。影像可疑（BI-RADS 4、5）要用粗針切片確診。
 治療|adv-surgery/brea#4|保留手術加放療，存活和全切一樣；多處病灶、以前照過放療的不適合。腋下先看前哨淋巴結。
-治療|pharmacology/horm#4|ER 陽性用荷爾蒙藥：tamoxifen 要注意子宮內膜癌和血栓；aromatase 抑制劑用在停經後，要注意骨鬆。
+治療|pharmacology/horm#4|ER 陽性用荷爾蒙藥：tamoxifen 停經前後都能用，要注意子宮內膜癌和血栓；aromatase 抑制劑用在停經後，要注意骨鬆。
 治療|pharmacology/canc#8|HER2 陽性用 trastuzumab，和 doxorubicin 都傷心臟，用藥前後要照心臟超音波。
 = op,cxca,pe
 
@@ -554,7 +554,7 @@
 壞掉|endocrine-disease/thyr#3|碘夠的地方，最常見的低下是橋本：自己的免疫慢慢把腺體吃掉，常有 anti-TPO 抗體。
 壞掉|pathology/endo#2|最常見的甲狀腺癌是乳突癌，走淋巴；濾泡癌走血液。髓質癌來自 C 細胞，會做 calcitonin。
 表現|renal-endo-repro/endo-physio#7|太少：胖、怕冷、動作慢、便秘、黏液水腫。嬰兒缺甲狀腺素，腦會長不好。
-檢查|endocrine-disease/thyr#1|原發性：TSH 高、free T4 低。如果 T4 低但 TSH 沒有跟著升，要想腦下垂體壞了。
+檢查|endocrine-disease/thyr#1|原發性：TSH 高、free T4 低。TSH 高但 free T4 正常叫亞臨床低下。如果 T4 低但 TSH 沒有跟著升，要想腦下垂體壞了。
 檢查|endocrine-disease/thyr#4|結節先驗 TSH。TSH 低做核醫掃描，熱結節幾乎不是癌；正常或高就做超音波，可疑的用細針抽。濾泡腺瘤和濾泡癌用細針分不出來。
 治療|endocrine-disease/thyr#3|補 levothyroxine，空腹吃，和鈣、鐵隔 4 小時。老人和心臟病人從低劑量開始；懷孕要加量。
 治療|endocrine-disease/thyr#3|**黏液水腫昏迷**要先給 hydrocortisone，再給靜脈甲狀腺素，怕同時有腎上腺不足。
@@ -569,13 +569,13 @@
 檢查|gi-disease/colo#2|大腸鏡加切片。Crohn 是縱走潰瘍、鵝卵石、非乾酪性肉芽腫；腸結核是橫的潰瘍、乾酪性肉芽腫。台灣要先分清楚這兩個。
 治療|gi-disease/colo#2|輕中度潰瘍性大腸炎用 5-ASA。類固醇只用在急性發作，不能拿來長期維持。
 治療|pharmacology/immu#2|比較重的用抗 TNF（infliximab、adalimumab），用之前先驗結核和 B 肝。
-治療|gi-disease/colo#2|潰瘍性大腸炎切掉整個大腸可以根治；Crohn 只切有問題的那段，會再發。得潰瘍性大腸炎 8 年以上要定期做大腸鏡。
+治療|gi-disease/colo#2|潰瘍性大腸炎切掉整個大腸可以根治；Crohn 只切有問題的那段，會再發。潰瘍性大腸炎 8 年以上要定期做大腸鏡；**合併 PSC 的不能等 8 年**，兩個病都確定後就每年做。
 = crc,tb,stone
 
 ## sah|顱內出血|Intracranial hemorrhage|神經|蜘蛛網?膜下腔?出血|subarachnoid hemorr|腦內?出血|intracerebral hemorr|硬腦?膜[外下上][^，。]{0,4}(出血|血腫|積液)|epidural hema|subdural hema|顱內出血|漿果樣動脈瘤|berry aneurysm|腦動脈瘤
-> 先看血在哪一層：硬膜外多是動脈、硬膜下多是靜脈、蜘蛛膜下多是動脈瘤（外傷也會）、腦裡面多是高血壓
+> 先看血在哪一層：硬膜外多是動脈、硬膜下多是靜脈、蜘蛛膜下整體最多是外傷、自己破的多是動脈瘤，腦裡面多是高血壓
 正常|neuroscience/neuro-intro#2|腦的硬膜外、硬膜下平常沒有空隙；蜘蛛網膜下腔裝著腦脊髓液和血管。
-壞掉|pathology/cns#2|硬膜外：中腦膜動脈。硬膜下：橋靜脈。蜘蛛膜下：漿果樣動脈瘤。腦實質：高血壓，老人的腦葉出血想類澱粉血管病。
+壞掉|pathology/cns#2|硬膜外：中腦膜動脈。硬膜下：橋靜脈。沒有外傷的蜘蛛膜下出血：漿果樣動脈瘤。腦實質：高血壓，老人的腦葉出血想類澱粉血管病。
 表現|surgery-intro/trau#4|硬膜外常有一段清醒期，再昏過去；硬膜下在老人可能慢慢變差。血壓高、心跳慢、呼吸亂，是快要腦疝。
 表現|neuro-disease/stro#5|蜘蛛膜下出血：瞬間就到最痛，這輩子最痛的頭痛。
 檢查|neuro-disease/stro#5|先做不打藥的腦部電腦斷層，6 小時內很準。正常但還是很像，再做腰椎穿刺看黃變。
@@ -592,14 +592,14 @@
 表現|male-uro-disease/ston#3|膀胱炎：頻尿、痛、不發燒。腎盂腎炎：發燒、發抖、腰痛。
 檢查|male-uro-disease/ston#3|驗尿：白血球酯酶敏感，亞硝酸鹽專一。治療 72 小時還沒退燒，要照影像找膿瘍或阻塞。
 治療|male-uro-disease/ston#3|膀胱炎用 nitrofurantoin 或 fosfomycin；腎盂腎炎要用進得了腎臟的，例如 ceftriaxone，懷孕也用它。
-治療|male-uro-disease/ston#3|沒有症狀的菌尿，只有孕婦和要做泌尿手術的人才治。
+治療|male-uro-disease/ston#3|沒有症狀的菌尿，只有孕婦，和要做會傷到黏膜的泌尿道內視鏡手術的人才治。老人、糖尿病、長期放尿管的都不用。
 治療|male-uro-disease/ston#4|小女孩反覆感染，要查膀胱輸尿管逆流（超音波、VCUG）。
 = stone,shock,prost
 
 ## ectopic|子宮外孕|Ectopic pregnancy|生殖|子宮外孕|異位妊娠|ectopic pregnan|驗孕|pregnancy test|受精最常|輸卵管(著床|妊娠|懷孕)|能證明懷孕|分泌 hCG
 > 受精本來就在輸卵管，要走到子宮才著床。路不順就在半路著床 → 管壁很薄 → 撐破大出血
 正常|intro-human/gamete-week12#4|受精在輸卵管的壺腹，之後一邊分裂一邊往子宮走。
-正常|intro-human/gamete-week12#6|融合滋養層做 hCG，叫黃體不要停。正常早期約每 48 小時加倍。
+正常|intro-human/gamete-week12#6|融合滋養層做 hCG，叫黃體不要停。正常早期約每 48 小時加倍，升得太慢要想到子宮外孕或流產。
 壞掉|intro-human/gamete-week12#6|滋養層一樣往下挖，輸卵管壁卻很薄，會破掉大出血。最常在壺腹。
 壞掉|female-repro-disease/comp#1|危險因子：骨盆腔發炎、以前外孕過、輸卵管手術、抽菸。
 表現|female-repro-disease/comp#1|三件事一起出現：月經沒來、下腹痛、陰道出血。育齡女性肚子痛，一定先驗孕。
@@ -639,7 +639,7 @@
 壞掉|hem-onc/leuk#3|CML 是 t(9;22) 做出 BCR-ABL1，一直踩油門。CLL 多是老人，常常沒有症狀。
 表現|pathology/heme#4|ALL 和 AML 都是三樣：貧血、感染、出血。CML 的脾臟很大。
 檢查|hem-onc/leuk#1|APL 是 t(15;17)，很容易 DIC 出血。**一懷疑就先給 ATRA**，不等基因報告。
-治療|hem-onc/leuk#1|AML 用 7+3（cytarabine 打七天、anthracycline 打三天）。ALL 一定要做腦膜預防，因為化療藥過不了血腦屏障。
+治療|hem-onc/leuk#1|AML 用 7+3（cytarabine 打七天、anthracycline 打三天）。ALL 一定要做腦膜預防（把藥打進脊髓腔），因為多數打血管的化療藥過不了血腦屏障。
 治療|hem-onc/leuk#3|CML 用 imatinib 等 TKI。CLL 沒有症狀可以先觀察。
 治療|hem-onc/leuk#2|腫瘤溶解症候群：鉀、磷、尿酸高，鈣低。先給大量水和 allopurinol 或 rasburicase；G6PD 缺乏不能用 rasburicase。
 = ida,aki,k

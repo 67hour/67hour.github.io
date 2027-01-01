@@ -28,9 +28,9 @@ const Cloud=(()=>{
     /* 考試取最後改的那份，刪除也算一次修改；護照的章取最早那天 */
     if(a.tour||b.tour)o.tour=Math.max(a.tour||0,b.tour||0);
     const E={};for(const x of [...(b.exams||[]),...(a.exams||[])])if(!E[x.id]||(x.up||0)>=(E[x.id].up||0))E[x.id]=x;o.exams=Object.values(E);o.pass={...b.pass};for(const k in a.pass||{})o.pass[k]=Math.min(a.pass[k],o.pass[k]||1/0);
-    /* 讀到哪裡：位置看最後讀的那台，讀完的節合在一起。閱讀秒數取大的。筆記看最後改的，刪掉也算一次修改。說一遍看最後一次 */
+    /* 讀到哪裡：位置看最後讀的那台，讀完的節合在一起。閱讀秒數每台分開記，同一台取大的，兩台各讀的加起來才對，重複同步也不會重算。筆記看最後改的，刪掉也算一次修改。說一遍看最後一次 */
     if(a.rd||b.rd){o.rd={...b.rd};for(const k in a.rd||{}){const x=o.rd[k],y=a.rd[k];if(!x){o.rd[k]=y;continue}const s={...x.s};for(const n in y.s||{})s[n]=Math.max(s[n]||0,y.s[n]);o.rd[k]={...((y.t||0)>=(x.t||0)?y:x),s}}}
-    if(a.rt||b.rt){o.rt={...b.rt};for(const k in a.rt||{})o.rt[k]=Math.max(a.rt[k],o.rt[k]||0)}
+    if(a.rt||b.rt){o.rt={...b.rt};for(const k in a.rt||{}){const x={...o.rt[k]};for(const d in a.rt[k])x[d]=Math.max(a.rt[k][d],x[d]||0);o.rt[k]=x}}
     if(a.nt||b.nt){o.nt={...b.nt};for(const k in a.nt||{})if(!o.nt[k]||(a.nt[k].up||0)>=(o.nt[k].up||0))o.nt[k]=a.nt[k]}
     if(a.rc||b.rc){o.rc={...b.rc};for(const k in a.rc||{})if(!o.rc[k]||a.rc[k][0]>=o.rc[k][0])o.rc[k]=a.rc[k]}
     const u=(x,y,f)=>[...new Map([...(y||[]),...(x||[])].map(v=>[f(v),v])).values()];
