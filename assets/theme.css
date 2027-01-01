@@ -583,3 +583,32 @@ html[data-mode][data-theme]{
 html[data-mode][data-theme]{& .phw{display:block;margin:8px 0 18px}& .phw img:not(.ph){display:block;width:auto;height:auto;max-width:100%;max-height:min(460px,62vh);border:1px solid var(--line);border-radius:var(--r-chip);background:#fff}& .phw small{display:block;margin-top:6px;font-size:13px;line-height:1.5;color:var(--mut)}}
 /* 很長的英文字（例如三合一的藥名）在手機上自動斷行 */
 :is(.ans,.opt)>:not(.ltr){min-width:0;overflow-wrap:anywhere}.stem{overflow-wrap:anywhere}
+/* 知識地圖 */
+html[data-mode][data-theme]{
+  & .mplist{list-style:none;margin:6px 0 30px;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line)}& .mplist li{border-bottom:1px solid var(--line)}
+  & .mplist li>a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-items:baseline;padding:13px 0;min-height:var(--tap);color:var(--ink);text-decoration:none}
+  & .mplist b{font:600 19px/1.45 var(--f-head)}& .mplist span{grid-column:1;font-size:15px;color:var(--mut)}& .mplist small{grid-column:2;grid-row:1;font-size:15px;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}& .mplist a:hover b{color:var(--vein)}
+  & .mpen{margin-top:-6px}& .mstory{font-size:19px;line-height:1.8;padding-left:16px;border-left:3px solid var(--vein);margin:16px 0 20px;max-width:46em}
+  & .mpath{list-style:none;margin:22px 0 34px;padding:0}& .mpath>li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 26px;padding:20px 0;position:relative}
+  & .mpath>li::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:2px;background:var(--line)}& .mpath>li:first-child::before{top:34px}& .mpath>li:last-child::before{bottom:auto;height:34px}& .mst{position:relative;padding-left:26px}& .mst::before{content:"";position:absolute;left:0;top:10px;width:12px;height:12px;border-radius:50%;background:var(--vein);box-shadow:0 0 0 4px var(--bg)}
+  & .mst b{display:block;font:600 22px/1.35 var(--f-head)}& .mst span{font-size:15px;color:var(--mut)}
+  & .mpath ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 30px;align-items:start}& .mpath ul li{--subc:var(--sub);display:grid;gap:4px;min-width:0}& .mpath p{margin:0;line-height:1.75}
+  & .mpath ul a{display:block;font-size:15px;line-height:1.5;color:var(--mut);text-decoration:none;padding:5px 0;overflow-wrap:anywhere}& .mpath ul a small{display:block;font-size:14px;color:var(--subc,var(--sub))}& .mpath ul a span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}& .mpath ul a:hover span{color:var(--vein);text-decoration-color:currentColor}& .mpath ul a i{font-style:normal;margin-left:8px;color:var(--ok)}
+  & .msee{display:none;justify-self:start}& .hid li:not(.up)>p{display:none}& .hid li:not(.up)>.msee{display:inline-flex}& .mpfoot{margin:26px 0 8px}
+}
+html:is([data-theme=dark],[data-mode=sprint])[data-mode][data-theme] .mpath ul li{--subc:color-mix(in srgb,var(--sub,#93cfb3) 48%,#fff)}
+@media(max-width:760px){html[data-mode][data-theme]{& .mplist{grid-template-columns:1fr}& .mpath>li{grid-template-columns:1fr;gap:10px;padding:16px 0}& .mpath ul{padding-left:26px}& .mst{display:flex;gap:10px;align-items:baseline}& .mpath ul{grid-template-columns:1fr;gap:16px}& .mstory{font-size:17px}}}
+/* 我的講義 */
+html[data-mode][data-theme]{
+  & .mplist.one{grid-template-columns:1fr}& .mrow>p{margin:-8px 0 12px;font-variant-numeric:tabular-nums}& .mtitle{overflow-wrap:anywhere}
+  & .pdrop{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:20px 0;padding:22px;border:2px dashed var(--line);border-radius:var(--r-card)}& .pdrop.over{border-color:var(--vein);background:var(--veinbg)}& .pdrop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}& .pdrop label{cursor:pointer}& .pdrop:focus-within label{outline:3px solid var(--vein);outline-offset:3px}& .pdrop.busy1 label{opacity:.5;pointer-events:none}
+  & .pnav{align-items:center;justify-content:flex-start;gap:14px;margin:14px 0}& .pnav span{font-variant-numeric:tabular-nums;color:var(--mut)}
+  & .pview{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:30px;align-items:start}& .ppage{min-height:200px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}& .ppage canvas{display:block;width:100%;height:auto}& .ppage .msg{padding:18px;color:#8a2318}
+  & .pview aside h2{margin-top:0;font-size:20px}& .psec{display:grid;gap:12px;margin:10px 0 16px}& .psec a{display:block;color:var(--ink);text-decoration:none;line-height:1.5;padding:4px 0}& .psec small{display:block;color:var(--mut);font-size:14px}& .psec span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}& .psec a:hover span{color:var(--vein)}
+  & .ptext{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.7 inherit;font-family:inherit;max-height:50vh;overflow:auto;margin:0 0 12px;background:none;padding:0;color:var(--ink)}
+  & .pq{list-style:none;margin:20px 0;padding:0;border-top:1px solid var(--line)}& .pq li{padding:18px 0;border-bottom:1px solid var(--line)}& .pq .stem{margin:0 0 10px;overflow-wrap:anywhere}& .pq li.off .stem,& .pq li.off .popt{opacity:.38}
+  & .popt{display:grid;gap:6px}& .popt button{display:flex;gap:10px;text-align:left;justify-content:flex-start;min-height:var(--tap);padding:9px 14px;font-weight:400;background:none;border:1px solid var(--line);color:var(--ink);line-height:1.5}& .popt button>span:last-child{min-width:0;overflow-wrap:anywhere}& .popt button[aria-pressed=true]{border-color:var(--ok);background:var(--okbg);color:var(--ink);font-weight:600}& .popt .ltr{flex:none}
+  & .lnk{background:none;border:0;padding:6px 2px;min-height:0;font:inherit;color:var(--mut);text-decoration:underline;text-underline-offset:4px;box-shadow:none}
+  & .pmiss{list-style:none;margin:16px 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}& .pmiss small{margin-left:6px;color:var(--mut)}
+}
+@media(max-width:820px){html[data-mode][data-theme]{& .pview{grid-template-columns:1fr;gap:18px}& .pdrop{padding:16px}& .pdrop .pcx{display:none}}}

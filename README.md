@@ -90,6 +90,7 @@
 | [markmap](https://github.com/markmap/markmap) | 心智圖 | MIT |
 | [D3](https://github.com/d3/d3) | markmap 的繪圖基礎 | ISC |
 | [marked](https://github.com/markedjs/marked) | Markdown | MIT |
+| [PDF.js](https://github.com/mozilla/pdf.js) | 在瀏覽器裡讀匯入的 PDF，用到才載入 | Apache-2.0（授權在 `assets/vendor/pdf/`） |
 | [DOMPurify](https://github.com/cure53/DOMPurify) | 過濾匯入內容 | Apache-2.0／MPL-2.0 |
 
 單元名稱暫依 [Study Hub](https://github.com/yienlyu/study-hub) 列出的單元，每學期依課表更正。其餘程式為自行撰寫。
@@ -115,6 +116,10 @@
 
 - `<章>.teach.txt`：`> ` 開場、`## ` 小節，其餘照 Markdown 寫。`::flow A|說明 > B` 流程、`::vs 左|點;點 || 右|點` 對照、`::fig 課.圖` 取 `guide.json` 的分步圖、`::main` 放這章的流程圖、`::ask 問題 || 答案` 想一想。
 - `<章>.map.txt`：心智圖，用縮排表示層級。
+
+## 知識地圖
+
+`tools/maps.txt` 一張地圖一段：`## 代號|名稱|英文|系統|找題目的關鍵字`、`> 一句話的因果`、`階段|科/章#第幾節|一句話`、`= 相關的地圖`。改完跑 `python3 tools/maps.py`（加 `-v` 會列出和那一節對不太起來的句子），再打包。課文的節增加或調順序時，這裡的節號要跟著改，`tools/check.py` 會檢查。
 
 ## 改完資料要打包
 

@@ -6,7 +6,7 @@ const Crowd=(()=>{
   const C={},MIN=5;let timer=0,busy=false,off=false;
   const on=()=>Cloud.ready&&Cloud.user&&S.crowd!==0;
   function note(key,ok,again,fresh){
-    if(!on()||again||off)return;const a=S.att?.[key]||0,n=fresh&&!a?1:a===1?2:0;if(!n)return;
+    if(!on()||again||off||isMine({key}))return;const a=S.att?.[key]||0,n=fresh&&!a?1:a===1?2:0;if(!n)return;
     (S.att||={})[key]=n;(S.attq||=[]).push([key,n,ok?1:0,Cloud.user.id]);clearTimeout(timer);timer=setTimeout(send,3e3);
   }
   async function send(){
@@ -22,7 +22,7 @@ const Crowd=(()=>{
   const part=(t,n,ok)=>n?el("div",{},el("span",{},t),el("i",{class:"track","aria-hidden":"true"},el("i",{style:`width:${pc(ok,n)}%`})),el("b",{},pc(ok,n)+"%"),el("small",{},n+" 人")):el("div",{class:"few"},el("span",{},t),el("small",{},`還不到 ${MIN} 人，先不顯示`));
   /* 作答後才出現，先看到會變成提示 */
   function line(x){
-    if(!Cloud.ready||S.crowd===0)return null;
+    if(!Cloud.ready||S.crowd===0||isMine(x))return null;
     if(!Cloud.user)return el("p",{class:"mut crowd0"},el("a",{href:"#/account"},"登入"),"後可以看這題全站的答對率。");
     const box=el("div",{class:"crowd",role:"group","aria-label":"全站答對率"},el("p",{class:"mut"},"全站答對率讀取中…"));
     const go=()=>load(x.key.split("/").slice(0,2).join("/")).then(m=>{const r=m[x.key];box.replaceChildren(...(r?[el("h4",{},"全站答對率"),part("第一次作答",r.n1,r.ok1),part("第二次作答",r.n2,r.ok2)]:[el("p",{class:"mut"},`全站答對率：做過這題的人還不到 ${MIN} 人，先不顯示。`)]))}).catch(()=>box.replaceChildren(el("p",{class:"mut"},"全站答對率讀不到。"),el("button",{type:"button",class:"lnk",onclick(){box.replaceChildren(el("p",{class:"mut"},"讀取中…"));go()}},"再試一次")));

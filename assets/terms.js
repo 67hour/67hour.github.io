@@ -51,4 +51,4 @@ const Terms=(()=>{
     return["flow","vs","story","because","ask","pts"].includes(m[1])?m[0]+safe(l.slice(m[0].length),key):l}).join("\n")};
   /* 換名詞出錯也不能讓解析打不開 */
   const safe=(...a)=>{try{return fix(...a)}catch(e){console.warn("名詞對照",e);return a[0]}};
-  return{fix:(s,k)=>safe(s,k),lesson}})();
+  return{fix:(s,k)=>/\/my-/.test(k||"")?s:safe(s,k),lesson}})();

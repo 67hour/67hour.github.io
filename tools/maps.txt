@@ -1,0 +1,523 @@
+# 知識地圖：一個病，把正常構造到治療串起來。改完跑 python3 tools/maps.py
+# ## 代號|名稱|英文|系統|找題目用的字（正規式）
+# > 一句話串起來
+# 階段|科/章#第幾節|一兩句話（階段：正常、壞掉、表現、檢查、治療）
+# = 常一起考的代號
+## mi|心肌梗塞|Myocardial infarction|心血管|心肌梗塞|myocardial infarct|\bN?STEMI\b|troponin|冠狀動脈阻塞|acute coronary
+> 冠狀動脈沒有什麼備用的路 → 斑塊破掉、血栓塞住 → 那一塊心肌沒有氧 → 細胞破了漏出酵素 → 越快打通，救得越多
+正常|cardiopulmonary/heart-anat#6|左前降支（LAD）供應左心室前壁和心室中隔前 2/3；右冠狀動脈多半供應下壁和房室結。
+正常|cardiopulmonary/cardiac-cycle#10|左心室主要在**舒張期**拿到血。心跳越快，舒張越短，越容易缺血。
+壞掉|pathology/cvs#1|膽固醇堆在內膜變成斑塊。纖維帽薄的容易破，血小板馬上黏上去。
+壞掉|pathology/cvs#2|缺血約 **20～40 分鐘**開始不可逆的凝固性壞死；3～7 天最軟，最怕破裂。
+表現|cardiopulm-disease/hear#2|胸口悶痛、冒冷汗，休息也不會好。老人和糖尿病人可能只說喘或肚子痛。
+檢查|general-medicine/phys#3|心電圖看哪幾個導程 ST 上升，就知道傷到哪一面；troponin 幾小時內上升。
+治療|cardiopulm-disease/hear#3|STEMI 盡快做心導管打通；短時間內做不到才打溶栓。
+治療|pharmacology/bloo#1|aspirin 加 P2Y12 抑制劑擋血小板。放了支架不能自己停藥。
+治療|cardiopulm-disease/hear#4|打通以後還要防：心律不整、乳突肌斷裂、心室破裂。
+= hf,af,shock
+## hf|心衰竭|Heart failure|心血管|心衰竭|心臟衰竭|heart failure|HFrEF|HFpEF|\bBNP\b
+> 心臟打不出去 → 腎臟以為缺水，打開 RAAS 和交感 → 留鹽留水、血管變緊 → 心臟更累。藥就是把這個圈剪斷
+正常|cardiopulmonary/cardiac-cycle#5|心輸出量＝心搏量 × 心跳。裝得越多，打得越有力（Frank–Starling）。
+正常|renal-endo-repro/renal-physio#7|腎血流少 → renin → angiotensin II → aldosterone：血管縮、留鈉留水。
+壞掉|pathology/hemo#2|左心打不出去，血回堵到肺；右心打不出去，血回堵到肝和腳。
+壞掉|cardiopulm-disease/fail#1|HFrEF 是縮得不好（EF ≤ 40%），HFpEF 是放鬆得不好（EF ≥ 50%）。
+表現|general-medicine/phys#2|左邊壞：躺下會喘、肺底有濕囉音、S3。右邊壞：頸靜脈鼓起來、腳腫。
+檢查|cardiopulm-disease/fail#1|BNP 或 NT-proBNP 上升；心臟超音波量 EF。
+治療|cardiopulm-disease/fail#2|HFrEF 有四類藥能延長壽命：ARNI／ACEI／ARB、β 阻斷劑、MRA、SGLT2 抑制劑。
+治療|pharmacology/diur#2|furosemide 把水排掉，人就不喘；它改善症狀，沒有證明能延長壽命。
+= mi,htn,aki
+## htn|高血壓|Hypertension|心血管|(?<!肺)(?<!門脈)(?<!門靜脈)高血壓|(?<!pulmonary )(?<!portal )(?<!pulmonary arterial )hypertension|降血壓|降壓藥
+> 血壓＝心輸出量 × 周邊阻力。其中一個長期太高，血管壁就變厚變硬，傷到心、腦、腎、眼
+正常|cardiopulmonary/cardiac-cycle#8|幾秒內的變化靠壓力受器，長期的高低靠腎臟決定留多少鹽和水。
+正常|neuroscience/ans#9|頸動脈竇走舌咽神經、主動脈弓走迷走神經，把血壓報給延腦。
+壞掉|pathology/rena#4|長期高血壓讓小動脈玻璃樣變；惡性高血壓會變成洋蔥皮樣。
+表現|cardiopulm-disease/vasc#1|大多沒有感覺。很年輕、突然、很難控制的，要找次發原因。
+檢查|endocrine-disease/adre#3|高血壓加低血鉀，想醛固酮過多；一陣一陣頭痛、心悸、冒汗，想嗜鉻細胞瘤。
+治療|pharmacology/diur#4|ACEI 和 ARB 擋腎素這條路。ACEI 會乾咳，兩種懷孕都不能用。
+治療|pharmacology/card#1|鈣離子阻斷劑直接讓血管放鬆，常見副作用是腳腫。
+= hf,stroke,pree,cushing
+## af|心房顫動|Atrial fibrillation|心血管|心房顫動|心房纖維顫動|心房纖顫|atrial fibrillation|\bAF\b|\bAFib\b
+> 心房亂抖不收縮 → 血停在左心耳 → 結成血塊 → 飛到腦就是中風。所以要做兩件事：控制心跳、預防血塊
+正常|cardiopulmonary/cv-histo#6|竇房結帶頭，房室結故意慢一拍，讓心房先把血擠進心室。
+正常|cardiopulmonary/cardiac-cycle#4|P 波是心房去極化。心房沒有整齊地收縮，就沒有 P 波。
+壞掉|pathology/hemo#3|Virchow 三要素裡的「血流停滯」：左心耳的血不動，就容易結塊。
+表現|cardiopulm-disease/arrh#4|脈搏完全不規則。有人覺得心悸，有人中風才發現。
+檢查|cardiopulm-disease/arrh#1|心電圖沒有 P 波，RR 間距完全不規則。
+治療|pharmacology/card#5|β 阻斷劑、diltiazem 或 digoxin 讓房室結放慢，控制心跳。
+治療|pharmacology/bloo#2|中風風險高的要吃抗凝血藥（DOAC 或 warfarin），aspirin 不能代替。
+= stroke,hf,graves
+## valve|瓣膜病和心雜音|Valvular heart disease|心血管|主動脈瓣|二尖瓣|雜音|aortic stenosis|mitral|murmur|風濕熱|rheumatic fever
+> 雜音是血衝過太窄的門，或從關不緊的門漏回去。先問「這時候哪個門該開」，就知道是誰壞了
+正常|cardiopulmonary/cardiac-cycle#3|收縮期主動脈瓣該開、二尖瓣該關；舒張期相反。
+正常|cardiopulmonary/heart-anat#4|乳突肌和腱索拉住二尖瓣，不讓它翻回心房。
+壞掉|pathology/cvs#3|老人的主動脈瓣狹窄多是鈣化；二尖瓣狹窄多半是風濕熱留下的。
+壞掉|cardiopulm-disease/valv#3|A 群鏈球菌咽喉炎後 2～4 週，抗體認錯人，傷到瓣膜。
+表現|cardiopulm-disease/valv#1|主動脈瓣狹窄的三個症狀：胸痛、昏倒、喘。出現後不處理，預後很差。
+檢查|general-medicine/phys#2|收縮期雜音傳到脖子，想主動脈瓣狹窄；傳到腋下，想二尖瓣逆流。
+治療|cardiopulm-disease/valv#2|有症狀的嚴重狹窄要換瓣膜（開刀或 TAVI），吃藥不能讓門變大。
+= ie,hf
+## ie|感染性心內膜炎|Infective endocarditis|心血管|心內膜炎|endocarditis|Osler|Janeway|贅生物|vegetation
+> 瓣膜表面先受傷 → 細菌黏上去，長成贅生物 → 一塊塊掉到全身
+正常|cardiopulmonary/cv-histo#5|心內膜是一層光滑的內皮，正常時細菌黏不住。
+壞掉|micro-immuno/gpos#4|草綠色鏈球菌住在嘴巴，拔牙後進到血裡，黏在原本就不好的瓣膜。
+壞掉|micro-immuno/gpos#2|金黃色葡萄球菌很兇，連正常的瓣膜都能破壞。
+表現|cardiopulm-disease/valv#4|發燒、新的雜音；會痛的 Osler node、不痛的 Janeway lesion。
+檢查|cardiopulm-disease/valv#4|給抗生素**之前**先抽血液培養，再做心臟超音波，經食道的比較清楚。
+治療|cardiopulm-disease/valv#4|靜脈抗生素要打好幾週，因為贅生物裡沒有血管，藥不容易進去。有心衰竭、膿瘍或一直有菌，要開刀。
+= valve,shock,stroke
+## shock|休克和敗血症|Shock and sepsis|心血管|休克|(?<!heat )(?<!heat-)shock|敗血症|敗血性|sepsis|\bseptic
+> 組織拿不到足夠的氧。先分四種：水不夠、幫浦壞、管子太鬆、路被塞住。處理完全不同
+正常|cardiopulmonary/cardiac-cycle#6|小動脈的阻力撐住血壓，大部分的血存在靜脈。
+壞掉|pathology/hemo#6|低血容、心因性、分布性（敗血、過敏、神經）、阻塞性（肺栓塞、心包填塞、張力性氣胸）。
+壞掉|micro-immuno/path#3|革蘭氏陰性菌的內毒素（LPS）讓巨噬細胞放出 TNF、IL-1，血管就鬆開。
+表現|surgery-intro/flui#3|手又冷又濕，多是低血容或心因性；手溫暖發紅，多是早期敗血性。
+檢查|emergency/crit#1|乳酸（lactate）上升代表組織灌流不好。先抽血液培養，再給抗生素，但不能因此拖延。
+治療|emergency/resu#4|先分種類：出血要止血、輸血；心因性不能一直灌水；阻塞性要把塞住的解開。
+治療|pharmacology/symp#2|敗血性休克補水後血壓還低，第一線升壓藥是 norepinephrine。
+= anaph,mi,pe
+## tof|法洛氏四重症|Tetralogy of Fallot|心血管|法洛|Fallot|\bTOF\b|先天性心臟病|congenital heart|發紺性
+> 分隔主動脈和肺動脈的牆歪了一點，四個問題一次出現。缺氧的血繞過肺去全身，所以發紫
+正常|cardiopulmonary/cv-embryo#4|心臟出口的隔要剛好分在中間，主動脈和肺動脈才會一樣大。
+正常|cardiopulmonary/cv-embryo#7|胎兒靠卵圓孔和動脈導管繞過肺，出生後才關起來。
+壞掉|pathology/cvs#6|隔往前偏：肺動脈出口變窄、心室中隔缺損、主動脈跨在中間、右心室變厚。
+表現|pediatrics/hear#2|哭或喝奶時突然更紫；大一點的孩子會自己蹲下。
+檢查|cardiopulm-disease/valv#5|心臟超音波確定。胸部 X 光的心臟像靴子。
+治療|cardiopulmonary/cv-embryo#11|蹲下讓全身的阻力變大，血就比較肯走肺。根本的治療是開刀。
+= valve,hf
+## asthma|氣喘|Asthma|呼吸|氣喘|asthma|支氣管擴張劑|bronchodilat
+> 氣道太敏感，碰到刺激就縮起來、腫起來、塞滿痰。藥分兩種：打開氣管的，和消炎的
+正常|cardiopulmonary/resp-physio#3|氣道半徑變一半，阻力變 16 倍，所以縮一點點就很喘。
+正常|neuroscience/ans#5|支氣管的 β2 受體讓它打開，M3 受體讓它縮。
+壞掉|micro-immuno/hype#2|IgE 站在肥大細胞上，過敏原一來就放出組織胺和白三烯（第一型過敏）。
+壞掉|pathology/resp#1|嗜酸性球發炎、平滑肌變厚、黏液塞住。大多**可逆**，和 COPD 不同。
+表現|cardiopulm-disease/obst#2|晚上和清晨咳、喘，吐氣有哮鳴聲。嚴重到聽不到聲音，反而最危險。
+檢查|cardiopulm-disease/obst#1|FEV₁/FVC 下降；吸了支氣管擴張劑，FEV₁ 明顯回升。
+治療|pharmacology/resp#1|短效 β2 致效劑幾分鐘就打開氣管，用來救急。
+治療|pharmacology/resp#2|吸入性類固醇消炎，才是長期控制的主角。
+= copd,anaph
+## copd|慢性阻塞性肺病|COPD|呼吸|COPD|慢性阻塞性肺|肺氣腫|emphysema|慢性支氣管炎|chronic bronchitis
+> 抽菸讓拆彈性纖維的酵素太強 → 肺泡壁被吃掉 → 肺失去彈性 → 吐氣時小氣道塌掉，氣吐不完
+正常|cardiopulmonary/resp-physio#2|肺的彈性像橡皮筋：吐氣靠它縮回去，也靠它拉住小氣道。
+壞掉|pathology/resp#1|抽菸的肺氣腫多在上肺、小葉中央；α1-抗胰蛋白酶缺乏是全小葉、下肺。
+表現|cardiopulm-disease/obst#3|慢慢加重的喘、咳、痰；桶狀胸、噘著嘴吐氣。
+檢查|cardiopulmonary/resp-control#5|吸了擴張劑，FEV₁/FVC 仍小於 0.7；殘餘容積和肺總量變大。
+治療|cardiopulm-disease/obst#3|**戒菸**最能減慢惡化；用藥以長效支氣管擴張劑為主。
+治療|cardiopulmonary/resp-control#9|給氧目標約 88～92%。給太多，二氧化碳會升高，人會想睡。
+= asthma,lungca,pna
+## pna|肺炎|Pneumonia|呼吸|肺炎(?!鏈球菌|球菌|黴漿菌|披衣菌)|pneumonia(?!e)
+> 病菌下到肺泡 → 白血球和液體跑進來 → 那一塊沒有空氣 → 敲起來悶，X 光變白
+正常|cardiopulmonary/resp-histo#5|第一型肺泡細胞換氣，第二型做表面張力素，巨噬細胞巡邏。
+壞掉|micro-immuno/gpos#4|最常見的細菌是肺炎鏈球菌：莢膜讓吞噬細胞抓不住。
+壞掉|pathology/resp#5|大葉性肺炎四步：充血、紅色肝樣變、灰色肝樣變、消散。
+表現|general-medicine/phys#1|肺實質化：敲診變濁、語音震顫變強。積水也變濁，但震顫變弱。
+檢查|cardiopulm-disease/infe#1|X 光看哪一片變白、蓋掉哪一條邊，就知道在哪一葉。
+治療|cardiopulm-disease/infe#2|用 CURB-65（意識、BUN、呼吸、血壓、65 歲）幫忙決定要不要住院。
+治療|infection-immunity/abxs#1|先依情境猜菌：社區型要蓋到肺炎鏈球菌和非典型菌。
+= tb,shock,copd
+## tb|肺結核|Tuberculosis|呼吸|結核|tubercul|\bTB\b|抗酸(性|染|菌)|acid.fast
+> 結核菌被巨噬細胞吃掉卻殺不死 → T 細胞來幫忙，圍成肉芽腫 → 關著不等於死掉 → 免疫一弱就跑出來
+正常|micro-immuno/tact#3|Th1 放出 IFN-γ，讓巨噬細胞更會殺菌。
+壞掉|micro-immuno/myco#2|細菌不讓吞噬體和溶酶體合在一起，就住在巨噬細胞裡。
+壞掉|pathology/infl#4|肉芽腫：中間乾酪樣壞死，外面圍著類上皮細胞和 Langhans 巨細胞。
+表現|infection-immunity/bact#5|第一次感染多半被關起來，沒有症狀。免疫變弱後常在肺尖復發：咳很久、晚上冒汗、變瘦、咳血。
+檢查|micro-immuno/myco#4|皮膚試驗和 IGRA 只說「感染過」；要知道是不是發病，得驗痰。
+治療|micro-immuno/myco#5|前 2 個月四種藥一起（RIPE），再用兩種 4 個月，避免抗藥。
+治療|adv-internal/infc#2|會空氣傳染：住負壓病房，照顧的人戴 N95。
+= pna,hiv,ra
+## pe|深層靜脈血栓和肺栓塞|DVT and pulmonary embolism|呼吸|肺栓塞|pulmonary embol|深層靜脈血栓|深部靜脈|靜脈血栓|deep vein|\bDVT\b
+> 腿的靜脈結血塊 → 順著血流到右心 → 卡在肺動脈 → 有空氣、沒有血流，氧進不去
+正常|cardiopulmonary/blood#8|止血三步：血管縮、血小板塞住、凝血因子織網。
+正常|cardiopulmonary/resp-physio#6|有通氣、沒有血流，V/Q 變很大，等於死腔。
+壞掉|pathology/hemo#3|Virchow 三要素：血流慢（久坐、開刀後）、血管受傷、血太容易凝。
+壞掉|hem-onc/clot#4|年輕又找不到原因，要想到遺傳性的易凝體質或抗磷脂抗體。
+表現|cardiopulm-disease/inte#1|突然喘、胸痛、心跳快，常有一隻腳腫。
+檢查|cardiopulm-disease/inte#1|機率低先驗 D-dimer，正常就能排除；機率高直接做電腦斷層血管攝影。
+治療|pharmacology/bloo#2|主要靠抗凝血藥：heparin 或 DOAC。
+治療|pharmacology/bloo#3|血壓掉下來的嚴重病人，才考慮溶血栓藥。
+= shock,af,ptx
+## ptx|氣胸|Pneumothorax|呼吸|氣胸|pneumothorax|胸管(?=引流|置|插)|胸腔引流|chest tube
+> 胸膜腔本來是負壓，把肺撐開。空氣一跑進去，負壓不見，肺就縮成一團
+正常|cardiopulmonary/resp-physio#1|胸壁想往外、肺想往內，互相拉，胸膜腔就是負壓。
+正常|cardiopulmonary/resp-anat#7|臟層胸膜貼著肺，壁層貼著胸壁，中間只有一點點液體。
+壞掉|cardiopulm-disease/inte#5|瘦高的年輕人，肺尖的小泡破掉，是原發性；COPD 引起的是次發性。
+表現|general-medicine/phys#1|那一邊聽不到呼吸音，敲起來像鼓。
+檢查|cardiopulm-disease/inte#5|胸部 X 光看得到一條細細的肺邊緣，線外面沒有肺紋。
+治療|surgery-intro/trau#2|**張力性氣胸**不等 X 光：血壓掉、頸靜脈鼓，馬上減壓，再放胸管。
+= pe,shock
+## lungca|肺癌|Lung cancer|呼吸|肺癌|lung cancer|lung carcinoma|小細胞|small.cell (lung|carcinoma|ca)|Pancoast|(?-i:EGFR)|肺腺癌
+> 先看位置和細胞分四種。症狀來自三個地方：壓到旁邊、跑到遠處、亂放荷爾蒙
+正常|cardiopulmonary/resp-histo#1|大氣道是有纖毛的偽複層柱狀上皮，越往外越薄。
+壞掉|pathology/neop#4|致癌基因像油門卡住。不抽菸的東亞病人，肺腺癌常有 EGFR 突變。
+壞掉|pathology/resp#6|腺癌多在周邊，最常見；鱗狀和小細胞癌多在中央，和抽菸最有關。
+表現|cardiopulm-disease/canc#2|壓到交感神經：Horner；壓到上腔靜脈：臉腫；壓到喉返神經：聲音沙啞。
+表現|pathology/neop#7|小細胞癌會放 ADH（低血鈉）或 ACTH；鱗狀細胞癌會放 PTHrP（高血鈣）。
+檢查|cardiopulm-disease/canc#3|結節越大、邊緣有毛刺、越長越大，越像惡性；先找舊片子比。
+治療|cardiopulm-disease/canc#4|早期開刀；小細胞癌發現時多半已經擴散，以化療、放療為主。
+治療|pharmacology/canc#6|有 EGFR 突變的用 -tinib 類標靶藥，常見疹子和腹瀉。
+= ca,copd
+## aki|急性腎損傷|Acute kidney injury|泌尿|急性腎損傷|急性腎衰竭|急性腎小管壞死|acute kidney|acute renal failure|acute tubular|\bAKI\b|\bATN\b
+> 腎功能突然掉下來，先問三個地方：血有沒有進來、腎臟本身有沒有壞、尿有沒有出去
+正常|renal-endo-repro/renal-physio#2|GFR 靠入球和出球小動脈一起調。NSAID 讓入球縮、ACEI 讓出球鬆，一起用 GFR 就掉。
+壞掉|pathology/rena#3|缺血和腎毒性藥物傷到腎小管：急性腎小管壞死（ATN）。
+壞掉|male-uro-disease/fail#1|腎前：缺水、心衰竭。腎性：ATN、腎炎。腎後：攝護腺、結石。
+表現|male-uro-disease/ston#4|尿不出來又摸到漲滿的膀胱，先想腎後性，引流就可能好。
+檢查|male-uro-disease/fail#1|腎前：腎小管還會拼命留鈉，所以 FENa < 1%。尿裡有泥棕色圓柱，想 ATN。
+治療|male-uro-disease/fail#2|藥壓不住的酸中毒、高血鉀、水太多，或有尿毒症狀，要緊急洗腎。
+= k,shock,hf
+## ns|腎病症候群|Nephrotic syndrome|泌尿|腎病症候群|nephrotic|微小病變|minimal change|膜性腎|membranous (nephro|glomer)|\bFSGS\b|蛋白尿
+> 濾網漏蛋白 → 血裡白蛋白少 → 水跑出血管，人就腫；肝臟拼命補，連脂蛋白也多做了
+正常|renal-endo-repro/renal-histo#1|三層濾網：有孔的內皮、帶負電的基底膜、足細胞。
+壞掉|pathology/rena#1|小孩最多是微小病變（足突融合）；大人常見膜性和 FSGS。
+壞掉|pathology/hemo#1|白蛋白太少，血管抓不住水，水留在組織就是水腫。
+表現|renal-endo-repro/renal-histo#8|早上眼皮腫、尿有很多泡。
+檢查|male-uro-disease/glom#2|一天漏超過 3.5 公克蛋白、白蛋白低、血脂高。
+治療|pediatrics/gast#4|小孩先給類固醇，大多會好；沒反應再做切片。
+= gn,dm,pe
+## gn|腎絲球腎炎|Glomerulonephritis|泌尿|(?<!盂)(?<!間質性)(?<!腎盂腎)腎炎|glomerulonephritis|nephritic|IgA (腎|neph)|Goodpasture|新月體|crescent
+> 抗體或免疫複合體打在濾網上 → 發炎把洞打破 → 漏血、尿變少、血壓上升
+正常|micro-immuno/hype#4|抗原和抗體結成小塊，漂到濾網就卡住（第三型過敏）。
+壞掉|pathology/rena#2|IgA 腎病在感冒後 1～3 天內；鏈球菌後腎炎在 1～3 週後，C3 會低。
+表現|male-uro-disease/glom#6|可樂色的尿、血壓高、輕微水腫。
+檢查|male-uro-disease/glom#3|尿裡有紅血球圓柱，就是腎絲球在流血。再看 C3、ANCA、抗基底膜抗體。
+治療|male-uro-disease/glom#3|幾週內快速變壞、切片有新月體，要趕快用高劑量類固醇和免疫抑制劑。
+= ns,sle
+## acid|代謝性酸中毒|Metabolic acidosis|泌尿|代謝性酸中毒|metabolic acidosis|陰離子間隙|anion gap|酮酸中毒|ketoacidosis|腎小管酸中毒
+> 先看 pH，再看是誰造成的，最後看另一邊補償得夠不夠。酸中毒再算陰離子間隙，就能猜原因
+正常|renal-endo-repro/renal-physio#8|腎臟收回 HCO₃⁻、把 H⁺ 變成 NH₄⁺ 排掉；肺臟吐掉 CO₂。
+正常|biochem/fato#5|胰島素太少時，肝臟把脂肪酸變成酮體，酮體是酸。
+壞掉|male-uro-disease/acid#6|陰離子間隙＝Na⁺ −（Cl⁻ ＋ HCO₃⁻）。變大代表多了別的酸：酮酸、乳酸、尿毒、甲醇。
+壞掉|male-uro-disease/acid#4|間隙正常，代表 HCO₃⁻ 漏掉：拉肚子，或腎小管酸中毒。
+表現|endocrine-disease/diab#2|呼吸又深又快（Kussmaul），是肺在幫忙吐酸。
+檢查|general-medicine/phys#5|Winter 公式：預期 PaCO₂＝1.5 × HCO₃⁻ ＋ 8（± 2）。差太多，就還有別的問題。
+治療|male-uro-disease/fail#2|先治原因；藥壓不住的嚴重酸中毒才洗腎。
+= dm,k,aki
+## k|高血鉀和低血鉀|Potassium disorders|泌尿|高血鉀|低血鉀|血鉀|hyperkal|hypokal
+> 鉀大多關在細胞裡。細胞外只要變一點，心臟和肌肉的電就亂
+正常|musculoskeletal/membrane#3|靜止電位主要由鉀決定：外面的鉀變多，電位就往上跑。
+正常|renal-endo-repro/renal-physio#4|集尿管聽 aldosterone 的話：留鈉、排鉀。
+壞掉|male-uro-disease/acid#3|高血鉀：排不出去（腎衰竭、ACEI、保鉀利尿劑），或從細胞跑出來（酸中毒、細胞破掉）。
+壞掉|male-uro-disease/acid#2|低血鉀：從腸子漏（拉肚子），或從尿漏（利尿劑、醛固酮太多）。
+表現|musculoskeletal/membrane#10|全身沒力，心跳也可能變慢、變亂。
+檢查|emergency/resu#6|高血鉀的心電圖：T 波變尖、P 波不見、QRS 變寬。
+治療|surgery-intro/flui#2|高血鉀順序：**鈣**先保護心臟 → 胰島素加葡萄糖把鉀趕進細胞 → 再排出體外。
+= aki,acid,addison
+## stone|尿路結石|Urolithiasis|泌尿|(腎|尿路|輸尿管|膀胱|泌尿道|草酸鈣|尿酸|鹿角)結石|urolith|nephrolith|(renal|kidney|ureter\w*|struvite) (stone|calcul)|腎絞痛
+> 尿太濃，溶不下的東西就結晶。石頭往下掉，容易卡在輸尿管三個窄的地方
+正常|renal-endo-repro/renal-anat#4|三個窄口：腎盂接輸尿管、跨過髂血管、進膀胱。
+壞掉|male-uro-disease/ston#1|草酸鈣最多。鹿角狀的常和會分解尿素的細菌有關；純尿酸結石一般 X 光看不到。
+表現|renal-endo-repro/renal-anat#10|腰痛到打滾，一路痛到鼠蹊。
+檢查|male-uro-disease/ston#5|不打顯影劑的電腦斷層最準；懷孕和小孩先用超音波。
+治療|male-uro-disease/ston#2|小的先止痛、多喝水，等它掉；大的碎石或內視鏡。
+治療|male-uro-disease/ston#6|**發燒加上塞住**要馬上引流，不是先碎石。
+= ca,gout,aki
+## dm|糖尿病|Diabetes mellitus|內分泌|糖尿病|diabetes mellitus|diabetic|\bDKA\b|HbA1c|insulin resistance|胰島素阻抗
+> 胰島素不夠，或細胞不聽話。糖進不去細胞，身體以為在餓，一直做糖、燒脂肪
+正常|biochem/orga#3|葡萄糖進 β 細胞 → ATP 變多 → 鉀通道關 → 鈣進來 → 放出胰島素。
+正常|biochem/orga#2|肌肉和脂肪的 GLUT4，要胰島素叫才會到細胞表面。
+壞掉|pathology/endo#5|第一型：T 細胞殺掉 β 細胞。第二型：阻抗，再加上 β 細胞累壞。
+壞掉|endocrine-disease/diab#2|DKA 是胰島素太少，酮體一直做；HHS 還有一點胰島素，酮體少，但脫水更嚴重。
+表現|endocrine-disease/diab#5|久了傷小血管（眼、腎、神經），也傷大血管（心、腦、腳）。
+檢查|endocrine-disease/diab#1|空腹 ≥ 126、喝糖水後兩小時 ≥ 200、HbA1c ≥ 6.5%；沒有症狀時要再確認一次。
+治療|pharmacology/horm#1|metformin 是常用的第一線；有心臟或腎臟病，優先考慮 SGLT2 抑制劑或 GLP-1 類。
+治療|endocrine-disease/diab#6|DKA 和 HHS 都先補水。給胰島素前要看鉀，太低要先補鉀。
+= acid,ns,mi
+## graves|甲狀腺亢進|Hyperthyroidism|內分泌|(?<!副)甲狀腺(機能|功能)?亢進|hyperthyroid|Graves|methimazole|propylthiouracil
+> 抗體假裝成 TSH，一直按油門。甲狀腺素太多，全身都加速
+正常|renal-endo-repro/endo-physio#7|抓碘、接到甲狀腺球蛋白、切下來放出去，每一步都聽 TSH。
+壞掉|micro-immuno/auto#3|Graves 的 TSH 受體抗體是**刺激**的；重症肌無力的抗體剛好相反，會擋住受體。
+壞掉|pathology/endo#2|Graves 是整顆變大；也可能是毒性結節，或甲狀腺炎把存貨漏出來。
+表現|endocrine-disease/thyr#2|怕熱、手抖、變瘦、心跳快。凸眼和小腿前面的皮膚變厚，是 Graves 才有的。
+檢查|endocrine-disease/thyr#1|TSH 低、free T4 高。碘吸收高代表正在製造，低代表在漏。
+治療|pharmacology/horm#2|methimazole 擋合成；懷孕前三個月改用 PTU。β 阻斷劑先壓住心跳。
+治療|endocrine-disease/thyr#6|吃藥後喉嚨痛、發燒，要馬上停藥驗白血球，怕顆粒球缺乏。
+= af,addison
+## cushing|庫欣症候群|Cushing syndrome|內分泌|庫欣|Cushing|皮質醇|cortisol
+> 皮質醇太多：把肌肉拆成糖、把脂肪搬到身體中間。先證明真的太多，再找是誰下的命令
+正常|renal-endo-repro/endo-physio#8|CRH → ACTH → 皮質醇；皮質醇再回頭關掉上面兩個。
+正常|renal-endo-repro/endo-anat#4|腎上腺皮質由外到內：鹽（aldosterone）、糖（皮質醇）、性（雄性素）。
+壞掉|pathology/endo#4|最常見是吃類固醇；身體自己做太多的，最多是腦下垂體腺瘤（庫欣病）。
+表現|endocrine-disease/adre#1|月亮臉、水牛肩、紫色的紋、大腿和上臂沒力、血壓高、血糖高。
+檢查|endocrine-disease/adre#1|小劑量 dexamethasone 壓不下去就是太多；再驗 ACTH，看是誰在叫。
+治療|pharmacology/horm#3|長期吃類固醇不能突然停：腎上腺睡著了，會變成腎上腺危象。
+= addison,htn,op
+## addison|腎上腺不足|Adrenal insufficiency|內分泌|腎上腺(皮質)?(功能|機能)?(不足|低下)|Addison|adrenal insuff|adrenal crisis|腎上腺危象
+> 沒有皮質醇，撐不住壓力；沒有 aldosterone，就漏鈉、留鉀
+正常|renal-endo-repro/endo-physio#8|皮質醇維持血糖，也讓血管聽得到升壓激素的話。
+壞掉|pathology/endo#4|原發是腎上腺自己壞（自體免疫、結核）；次發是腦下垂體壞，aldosterone 還在。
+表現|endocrine-disease/adre#2|累、變瘦、血壓低。原發的 ACTH 很高，皮膚會變黑。
+檢查|endocrine-disease/adre#2|原發會低血鈉、高血鉀；打了 ACTH，皮質醇還是升不上去。
+治療|pharmacology/horm#6|危象先給 hydrocortisone 和生理食鹽水，不等報告。
+= cushing,k,shock
+## ca|高血鈣|Hypercalcemia|內分泌|高血鈣|hypercalc|副甲狀腺|parathyroid|PTHrP
+> 鈣由骨頭、腎臟、腸子三個地方管，PTH 是總管。血鈣高，先看 PTH 有沒有乖乖降下來
+正常|renal-endo-repro/endo-physio#10|PTH 讓骨頭放鈣、腎臟留鈣排磷，還叫醒維生素 D。
+正常|musculoskeletal/bone-histo#3|PTH 的受體在成骨細胞，由它再叫破骨細胞去拆骨頭。
+壞掉|pathology/endo#3|門診最多是副甲狀腺腺瘤，住院病人最多是癌症。
+壞掉|pathology/neop#7|鱗狀細胞癌放出像 PTH 的 PTHrP，真正的 PTH 反而低。
+表現|endocrine-disease/calc#6|結石、骨頭痛、肚子痛、便秘、想睡、反應變慢。
+檢查|endocrine-disease/calc#1|PTH 高，想副甲狀腺；PTH 低，想癌症、維生素 D 太多、肉芽腫。
+治療|endocrine-disease/calc#2|先大量生理食鹽水；calcitonin 快但短，bisphosphonate 慢但久。
+= stone,lungca,op
+## pud|消化性潰瘍|Peptic ulcer disease|消化|消化性潰瘍|胃潰瘍|十二指腸潰瘍|peptic ulcer|gastric ulcer|duodenal ulcer|幽門(螺旋)?桿菌|Helicobacter|H\. ?pylori
+> 胃酸和保護力在拔河。幽門桿菌和 NSAID 把保護力那邊拉倒
+正常|digestive/gi-histo#4|壁細胞做酸和內在因子，主細胞做 pepsinogen，表面的黏液擋酸。
+正常|digestive/gi-physio#4|ACh、gastrin、組織胺三個老闆，最後都叫 H⁺/K⁺ 幫浦工作。
+壞掉|micro-immuno/neis#3|幽門桿菌用尿素酶做出氨，把身邊變鹼，躲在黏液裡。
+壞掉|pharmacology/pain#1|NSAID 擋 COX-1，前列腺素少了，黏液和血流都變少。
+表現|gi-disease/stom#1|典型的十二指腸潰瘍空腹痛、吃了好一點；胃潰瘍要切片，排除癌。
+檢查|gi-disease/stom#2|呼氣試驗或糞便抗原。檢查前要先停 PPI 和抗生素，不然會假陰性。
+治療|pharmacology/gast#1|PPI 降酸，有幽門桿菌就加抗生素殺掉。
+治療|gi-disease/stom#3|突然劇痛、肚子硬得像木板，是穿孔，要開刀；後壁潰瘍怕咬破血管。
+= ida,cirr
+## cirr|肝硬化|Cirrhosis|消化|肝硬化|cirrhosis|門脈高壓|門靜脈高壓|portal hypertension|腹水|ascites|食道靜脈瘤|varices|肝腦病變|hepatic enceph
+> 肝臟一直受傷、一直結疤 → 血流不過去 → 從旁邊的小路繞 → 食道、肚臍、直腸的靜脈鼓起來
+正常|digestive/gi-anat-2#6|門靜脈和全身的靜脈有幾個交通的地方，平常很細。
+正常|digestive/gi-histo#7|肝小葉裡，血從門脈區流向中央靜脈，膽汁走反方向。
+壞掉|pathology/hepa#4|星狀細胞變成做膠原的細胞，肝臟變成一顆顆再生結節。
+表現|gi-disease/cirr#3|門脈高壓加上白蛋白少，就有腹水；腹水感染會發燒、肚子痛。
+表現|gi-disease/cirr#4|毒素（主要是氨）進到腦：講話怪、手像拍翅膀。
+檢查|gi-disease/cirr#1|Child–Pugh 看五樣：膽紅素、白蛋白、凝血、腹水、肝腦病變。
+治療|gi-disease/cirr#2|預防出血用非選擇性 β 阻斷劑；正在出血要給血管收縮藥、抗生素，再用內視鏡綁起來。
+治療|pharmacology/diur#2|腹水以 spironolactone 為主，因為 aldosterone 太多。
+= hbv,pud
+## hbv|B 型肝炎到肝癌|Hepatitis B to liver cancer|消化|B ?型肝炎|B 肝|hepatitis B|\bHBV\b|HBsAg|HBeAg|肝細胞癌|hepatocellular|肝癌
+> 傷肝的主要不是病毒，是來殺它的 T 細胞。打了幾十年，疤變成硬化，DNA 出錯變成癌
+正常|micro-immuno/tact#5|CTL 看到細胞表面 MHC I 上的病毒碎片，就殺掉那個細胞。
+壞掉|micro-immuno/hepa#3|病毒在細胞核裡留下 cccDNA，藥很難清掉。
+壞掉|pathology/hepa#5|B 肝可以不經過硬化就變成肝癌。
+表現|gi-disease/hepa#1|出生時被媽媽傳染的，多半變成慢性；成人感染大多自己好。
+檢查|gi-disease/hepa#2|HBsAg 陽性是現在有病毒；anti-HBs 陽性是有保護；空窗期只看得到 anti-HBc。
+檢查|gi-disease/cirr#5|高風險的人定期做超音波。電腦斷層動脈期亮、靜脈期暗，很像肝癌。
+治療|pharmacology/anti#5|entecavir、tenofovir 壓住病毒，很少能根治。
+治療|pediatrics/grow#3|預防最有用：出生後盡快打疫苗，媽媽帶原再加免疫球蛋白。
+= cirr
+## gall|膽結石和膽管炎|Gallstones and cholangitis|消化|膽結石|膽囊炎|膽管炎|膽石|總膽管|cholecyst|cholangitis|gallstone|choledocho|Murphy
+> 石頭卡在不同的地方，就是不同的病：卡在膽囊管會痛，卡在總膽管會黃，感染了就會燒
+正常|digestive/gi-physio#7|吃到油 → CCK → 膽囊收縮、Oddi 括約肌打開。
+正常|digestive/gi-anat-2#5|膽囊貼在肝臟下面，膽汁經膽囊管、總膽管流到十二指腸。
+壞掉|gi-disease/bili#1|膽固醇結石最多；黑色的和溶血有關，棕色的和感染有關。
+表現|gi-disease/bili#2|膽囊炎：右上腹痛，按著那裡吸氣會突然停住（Murphy sign）。
+表現|gi-disease/bili#3|膽管炎：痛、燒、黃（Charcot）；再加上休克和意識不清，就是 Reynolds 五徵。
+檢查|gi-disease/bili#2|先做超音波：石頭後面有黑影、膽囊壁變厚。
+治療|gi-disease/bili#8|膽管炎要給抗生素，並**盡快引流**。
+= panc
+## panc|急性胰臟炎|Acute pancreatitis|消化|胰臟炎|胰腺炎|pancreatitis|(?<!蛋)(?<!salivary )amylase.{0,40}lipase|澱粉酶和脂肪酶
+> 消化酵素本來要到腸子才打開。在胰臟裡提早打開，就把自己消化掉
+正常|digestive/gi-physio#7|胰臟放的是關著的酵素原；腸壁的 enterokinase 先打開 trypsin，再打開其他。
+壞掉|gi-disease/bili#5|兩大原因是膽結石和酒；再來是三酸甘油酯太高、ERCP 之後。
+壞掉|pathology/cell#4|脂肪被拆開，和鈣結成像肥皂的東西：脂肪壞死。
+表現|gi-disease/bili#5|上腹痛傳到背，往前彎比較舒服。
+檢查|gi-disease/bili#5|三項符合兩項：典型的痛、lipase 或 amylase 超過上限 3 倍、影像。
+治療|gi-disease/bili#5|先輸液和止痛；能吃就早點吃，不預防性給抗生素。
+= gall,dm
+## crc|大腸癌|Colorectal cancer|消化|大腸(直腸)?癌|結腸癌|直腸癌|colorectal|colon cancer|adenomatous polyp|腺瘤性?瘜肉|家族性腺瘤|\bFAP\b|Lynch
+> 一顆小瘜肉，花十年左右，一個一個基因壞掉才變成癌。所以找到瘜肉切掉，就能預防
+正常|digestive/gi-histo#6|大腸沒有絨毛，只有隱窩和很多杯狀細胞。
+壞掉|pathology/neop#5|抑癌基因像煞車，要兩份都壞才失靈；APC 常是最早壞的一個。
+壞掉|gi-disease/colo#4|FAP 是 APC 壞掉，上百顆瘜肉；Lynch 是修 DNA 的壞掉，瘜肉不多，但很年輕就得癌。
+表現|pathology/gut#6|右邊的多半是貧血、累；左邊的多半是大便變細、血便、塞住。
+檢查|gi-disease/colo#8|糞便潛血陽性就要做大腸鏡，不是再驗一次。
+治療|gi-disease/colo#5|以開刀為主；有淋巴結轉移再加化療。
+= ida
+## appy|闌尾炎|Appendicitis|消化|闌尾|appendic|McBurney
+> 闌尾的洞被塞住 → 裡面脹、發炎。一開始痛在肚臍，碰到腹膜才跑到右下
+正常|intro-human/body-overview#7|內臟的痛跟著神經回到肚臍附近；碰到壁層腹膜，才痛得準。
+正常|digestive/gi-anat-2#3|三條結腸帶往下追，會合的地方就是闌尾。
+壞掉|pathology/infl#1|急性發炎先來的是嗜中性球。
+表現|gi-disease/colo#6|先肚臍痛、想吐，再移到右下腹，按下去放開更痛。
+檢查|gi-disease/colo#6|大人常用電腦斷層；小孩和孕婦先做超音波。
+治療|gi-disease/imag#4|多用腹腔鏡切除。
+= gall
+## stroke|缺血性中風|Ischemic stroke|神經|中風|腦梗塞|\bstroke\b(?! volume| work)|cerebral infarct|(大腦|腦)(前|中|後)動脈|大腦[前中後]動脈|(middle|anterior|posterior) cerebral|\bMCA\b|\btPA\b
+> 先看哪裡沒力、會不會講話，就知道哪條血管塞住。再問幾點開始，決定能不能打通
+正常|neuroscience/neuro-intro#4|前大腦動脈管腳；中大腦動脈管臉和手，左邊還管語言；後大腦動脈管視覺。
+正常|neuroscience/motor#3|皮質脊髓徑在延腦交叉，所以左腦受傷，右邊沒力。
+壞掉|neuro-disease/stro#1|三大類：大血管粥狀硬化、心臟飛來的血塊、小血管塞住。
+壞掉|pathology/cell#4|腦的壞死是液化性壞死，最後留下一個洞。
+表現|neuroscience/cn-578#5|中風的臉歪，額頭還會皺；周邊神經壞掉，整個半邊都不動。
+檢查|neuro-disease/stro#2|先做不打顯影劑的電腦斷層，目的是**排除出血**。
+治療|neuro-disease/stro#2|符合條件的，發作 4.5 小時內可以打溶栓；大血管塞住可以用導管取栓。
+治療|neuro-disease/stro#3|有心房顫動的用抗凝血藥；其他多用抗血小板藥加 statin。
+= af,htn,bell
+## bell|顏面神經麻痺|Facial nerve palsy|神經|顏面神經|facial nerve|facial palsy|Bell.?s palsy|鼓索|chorda tympani
+> 顏面神經有好幾件工作。看少了哪幾件，就知道斷在哪一段
+正常|neuroscience/cn-578#2|表情、舌前 2/3 的味覺、眼淚和口水、鐙骨肌，還有耳朵一小塊皮膚。
+壞掉|neuroscience/cn-578#4|岩大神經管眼淚，鼓索管味覺和口水。斷得越靠近腦，少掉的工作越多。
+表現|neuroscience/cn-578#11|水從嘴角流出來、眼睛閉不緊、聲音聽起來太大聲。
+檢查|neuroscience/cn-578#5|請他皺額頭：還會皺是中樞型，要想中風；不會皺是周邊型。
+治療|neuro-disease/peri#3|盡早給類固醇（三天內最好）；眼睛閉不緊要保護角膜。
+= stroke
+## pd|帕金森病|Parkinson disease|神經|帕金森|巴金森|(?<!Wolff-)(?<!Wolff–)(?<!Wolff )Parkinson(?!.?White)|黑質|substantia nigra|levodopa
+> 黑質少了多巴胺 → 基底核的煞車踩太緊 → 動得慢、身體硬、手會抖
+正常|neuroscience/motor#5|直接路讓動作開始，間接路踩煞車；多巴胺幫前者、壓後者。
+壞掉|pathology/cns#3|α-synuclein 堆成 Lewy body，黑質的顏色變淡。
+表現|neuro-disease/move#1|休息時抖、動作慢、僵硬，常從一邊開始。
+檢查|neuro-disease/move#1|主要靠問診和檢查；吃 levodopa 明顯變好，就更支持。
+治療|pharmacology/cnsd#3|levodopa 進得了腦；carbidopa 擋住它在外面就被用掉。
+治療|neuro-disease/move#2|吃久了藥效忽好忽壞、身體亂動，合適的人可以做深部腦刺激。
+= ad,schizo
+## ad|失智和譫妄|Dementia and delirium|神經|阿茲海默|Alzheimer|失智|dementia|譫妄|delirium
+> 先分：突然、忽好忽壞的是譫妄，慢慢退步的是失智。失智再看最先壞的是記憶、個性，還是看東西
+正常|neuroscience/memory#6|海馬迴把短期記憶變成長期，它先壞，就先忘記新的事。
+壞掉|pathology/cns#3|β-amyloid 在細胞外變成斑塊，tau 在細胞內打結。
+表現|neuro-disease/move#4|阿茲海默先忘事；額顳葉型先變個性；路易體型有幻視和帕金森的樣子。
+表現|psychiatry/chil#4|譫妄：沒辦法專心、晚上更糟，通常有身體的原因。
+檢查|neuro-disease/move#4|先排除能治的：甲狀腺低下、B12 缺乏、憂鬱、水腦。
+治療|pharmacology/cnsd#4|donepezil 讓 ACh 多一點，memantine 擋 NMDA 受體；主要是減輕症狀。
+= pd,depr
+## mening|腦膜炎|Meningitis|神經|腦膜炎|meningitis|腰椎穿刺|lumbar puncture
+> 病菌進到腦膜 → 白血球來 → 細菌和發炎讓糖變少、蛋白變多。抽脊髓液看這幾個數字就能分
+正常|neuroscience/neuro-intro#3|腦脊髓液由脈絡叢製造，在蜘蛛網膜下腔繞一圈，再回到靜脈。
+正常|neuroscience/neuro-intro#5|成人脊髓大約在 L1–L2 結束，所以從 L3–L4 或 L4–L5 抽。
+壞掉|micro-immuno/neis#1|腦膜炎雙球菌有莢膜，可能很快出現紫斑和休克。
+壞掉|micro-immuno/bacl#5|新生兒、老人、孕婦要想到李斯特菌，cephalosporin 對它沒有用。
+表現|neuroscience/neuro-intro#12|發燒、頭痛、脖子硬、意識變差。
+檢查|neuro-disease/dmyl#3|細菌：嗜中性球多、糖低、蛋白高。病毒：淋巴球多、糖大多正常。
+治療|neuro-disease/dmyl#4|不要等：抽完血液培養，馬上給抗生素和 dexamethasone。
+= shock
+## mg|重症肌無力|Myasthenia gravis|神經|重症肌無力|肌無力症|myasthenia|Lambert.?Eaton|nicotinic|尼古丁(型|性)?(乙醯膽鹼)?受體|菸鹼|神經肌肉(接合|交接|接頭)|neuromuscular junction|胸腺瘤|thymoma
+> 命令有送到，但肌肉上的接收器被抗體擋掉、拆掉。越用越沒力，休息就好一點
+正常|musculoskeletal/muscle-physio#1|神經放出 ACh，打開肌肉上的尼古丁受體。
+壞掉|micro-immuno/hype#3|第二型過敏：抗體直接打在自己的受體上。
+壞掉|pathology/immu#8|常和胸腺有關：胸腺增生，或胸腺瘤。
+壞掉|neuroscience/motor#7|和 Lambert–Eaton 比：它打**前面**的鈣通道，用力一下反而變好，常和小細胞肺癌一起。
+表現|neuro-disease/peri#4|眼皮垂、看東西兩個影子，晚上更嚴重；感覺和反射大多正常。
+檢查|neuro-disease/peri#4|驗 AChR 抗體；連續刺激神經，肌肉的反應越來越小。
+治療|pharmacology/para#3|pyridostigmine 擋住分解酵素，讓 ACh 留久一點。
+治療|neuro-disease/peri#4|快要不能呼吸時，用血漿置換或免疫球蛋白，並準備插管。
+= lungca,graves
+## epil|癲癇|Epilepsy|神經|癲癇|epilep|seizure|抗癲癇|convuls
+> 一群神經元同時放電，停不下來。藥不是讓它難放電，就是幫忙踩煞車
+正常|intro-human/synapse#4|glutamate 是油門，GABA 是煞車。
+壞掉|neuro-disease/epil#2|從一個地方開始的是局部型；一開始就兩邊都有的是全面型。
+表現|neuro-disease/epil#1|癲癇後會迷糊一陣子；單純昏倒很快就清醒。
+檢查|neuroscience/eeg#6|腦波看放電。典型的失神發作是 3 Hz 棘慢波。
+治療|pharmacology/cnsd#2|phenytoin、carbamazepine 擋鈉通道；valproate 對胎兒有害，可能懷孕的人要避開。
+治療|neuro-disease/epil#3|抽超過 5 分鐘就當作重積狀態：先給 benzodiazepine，再給長效的藥。
+= mening
+## cts|腕隧道和上肢神經|Carpal tunnel and arm nerves|骨肌|腕隧道|carpal tunnel|正中神經|median nerve|尺神經|ulnar nerve|橈神經|radial nerve|臂神經叢|臂叢|brachial plexus
+> 三條神經各有容易被壓的地方。看哪幾根手指麻、哪個動作做不到，就知道是誰、在哪裡
+正常|musculoskeletal/upper-limb#6|腕隧道裡有正中神經和 9 條屈肌腱，很擠。
+正常|neuroscience/pns#4|臂叢來自 C5–T1：橈神經伸、正中神經抓、尺神經讓手指開合。
+壞掉|musculoskeletal/appendicular#4|肱骨骨折：外科頸傷腋神經，中段傷橈神經，內上髁傷尺神經。
+表現|musculoskeletal/upper-limb#8|橈神經：手腕垂下來。尺神經：爪形手。正中神經：拇指不能對掌。
+檢查|msk-disease/limb#2|敲手腕會麻（Tinel）、手腕彎著會麻（Phalen），再用神經傳導確定。
+治療|musculoskeletal/upper-limb#11|先戴護具、少用力；拇指根部的肌肉萎縮了，要考慮開刀。
+= disc
+## disc|椎間盤突出|Disc herniation|骨肌|椎間盤|(disc|disk) (hernia|protru)|herniated|坐骨神經|sciatic|馬尾|cauda equina|神經根病變|radiculopathy
+> 椎間盤的果凍從後外側擠出來，壓到正要往下走的那條神經根
+正常|musculoskeletal/axial#4|後縱韌帶擋在正後方，所以多半從後外側突出。
+正常|neuroscience/pns#6|坐骨神經來自薦叢（L4–S3），走到小腿和腳，所以痛會一路往下傳。
+壞掉|msk-disease/spin#2|常見的後外側突出：L4/5 壓 L5（大拇趾翹不起來），L5/S1 壓 S1（踝反射變弱）。
+表現|musculoskeletal/axial#10|腰痛往下傳到小腿，咳嗽更痛。
+檢查|msk-disease/spin#1|先找紅旗：大小便控制不了、會陰麻、越來越沒力。
+治療|msk-disease/spin#2|大多不開刀就會好；**馬尾症候群**要緊急開刀。
+= cts
+## op|骨質疏鬆和髖部骨折|Osteoporosis and hip fracture|骨肌|骨質疏鬆|osteopor|股骨頸|股骨頭|femoral neck|髖部骨折|hip fracture|bisphosphonate|雙磷酸鹽|RANKL
+> 拆骨頭比蓋骨頭快 → 骨頭變薄 → 輕輕一跌就斷 → 股骨頸斷了，股骨頭可能沒有血
+正常|musculoskeletal/bone-histo#3|成骨細胞蓋、破骨細胞拆。RANKL 叫破骨細胞來，OPG 擋住它。
+正常|cardiopulmonary/arteries#7|股骨頭的血主要來自內側旋股動脈，沿著股骨頸往上走。
+壞掉|pathology/bone#1|停經後雌激素變少，拆骨頭的速度變快。
+表現|msk-disease/limb#3|跌倒後腳變短、往外轉，不能走。
+檢查|msk-disease/rheu#5|骨密度 T 值 ≤ −2.5，或輕輕一跌就骨折。
+治療|pharmacology/horm#5|bisphosphonate 讓破骨細胞停工；要空腹、坐直、配一大杯白開水。
+治療|msk-disease/limb#3|移位的股骨頸骨折，老人多半換關節；轉子間骨折多半用釘子固定。
+= ca,cushing
+## gout|痛風|Gout|骨肌|痛風|\bgout|尿酸|uric acid|allopurinol|colchicine
+> 嘌呤拆到最後是尿酸。太多或排不掉，就在關節結晶；白血球吃了結晶，就大發炎
+正常|biochem/deri#7|xanthine oxidase 把嘌呤變成尿酸，再由腎臟排掉。
+壞掉|pathology/bone#3|多半是腎臟排太少。尿酸結晶啟動發炎小體，放出 IL-1β。
+表現|msk-disease/rheu#7|半夜大腳趾突然又紅又腫又痛。
+檢查|msk-disease/rheu#4|抽關節液：針狀、**負**雙折射。假性痛風是菱形、弱正。
+治療|pharmacology/pain#3|急性期用 NSAID、colchicine 或類固醇；平常用 allopurinol 等降尿酸。
+治療|pharmacology/pain#6|剛開始降尿酸反而會發作，要先配低劑量 colchicine。
+= stone,ra
+## ra|類風濕性關節炎|Rheumatoid arthritis|骨肌|類風濕|rheumatoid|anti-CCP|退化性關節炎|osteoarthritis
+> 滑膜被自己的免疫攻擊，長成一片增生的組織，慢慢吃掉軟骨和骨頭
+正常|musculoskeletal/appendicular#2|會動的關節有滑膜和滑液潤滑，骨頭表面蓋著軟骨。
+壞掉|pathology/bone#3|類風濕是發炎把關節吃掉；退化性是軟骨磨掉、長骨刺。
+表現|msk-disease/rheu#1|兩邊對稱的小關節，早上僵硬超過 1 小時；最末端的指關節多半沒事。
+檢查|adv-internal/rheu#1|RF 不夠專一，anti-CCP 比較專一。
+治療|pharmacology/immu#3|盡早用 methotrexate，不夠再加抗 TNF 等生物製劑。
+治療|pharmacology/immu#4|用生物製劑前，先驗結核和 B 肝，不然可能復發。
+= gout,tb,sle
+## ida|小球性貧血|Microcytic anemia|血液免疫|缺鐵|iron deficiency|地中海(型)?貧血|thalassemia|小球性|microcytic|ferritin|儲鐵
+> 紅血球變小，只有一個意思：血紅素做不夠。不是缺鐵，就是球蛋白做不好
+正常|biochem/deri#4|血紅素要兩樣：血基質（heme，要鐵）和球蛋白。
+正常|cardiopulmonary/blood#2|紅血球像扁扁的袋子，裡面幾乎都是血紅素。
+壞掉|pathology/heme#1|小球性常見三種：缺鐵、地中海型、慢性病。
+表現|hem-onc/anem#2|累、臉色白、走路喘；缺鐵久了指甲會凹。
+檢查|hem-onc/anem#2|ferritin 低就是缺鐵。MCV 很小、紅血球數卻不少，想地中海型。
+治療|hem-onc/anem#6|補鐵以外一定要找原因；補了還是小，要想地中海型。
+= crc,pud
+## sle|全身性紅斑性狼瘡|Systemic lupus erythematosus|血液免疫|紅斑性狼瘡|狼瘡|lupus|\bSLE\b|anti-dsDNA|hydroxychloroquine
+> 細胞死掉的垃圾沒清乾淨，身體對自己的細胞核做抗體，結成複合物，卡到哪裡就傷哪裡
+正常|micro-immuno/inna#3|補體除了殺菌，也幫忙清掉免疫複合物。
+壞掉|micro-immuno/hype#4|第三型過敏：免疫複合物卡在皮膚、關節、腎臟。
+壞掉|pathology/immu#2|ANA 敏感但不專一；anti-dsDNA 和 anti-Sm 比較專一。
+表現|infection-immunity/auto#2|多是年輕女性：臉上的蝴蝶斑、曬太陽就發、關節痛、口腔潰瘍。
+治療|infection-immunity/auto#2|每個人都用 hydroxychloroquine，要定期看眼底。
+檢查|adv-internal/rheu#2|發作時 C3、C4 常變低。尿有蛋白或紅血球，要想狼瘡腎炎。
+治療|pharmacology/immu#1|傷到腎臟等器官，要用類固醇加免疫抑制劑（例如 mycophenolate）壓住免疫。
+= gn,ra
+## anaph|過敏性休克|Anaphylaxis|血液免疫|過敏性休克|anaphyla|第一型過敏|第一型(立即)?(型)?過敏|type I hypersens|\bIgE\b|肥大細胞|mast cell
+> 幾分鐘內，全身的肥大細胞一起放出組織胺：血管鬆、氣管縮、喉嚨腫
+正常|micro-immuno/antb#2|IgE 在血裡很少，大多站在肥大細胞表面。
+壞掉|micro-immuno/hype#2|第一次碰到只做出 IgE；下次過敏原把兩個 IgE 連起來，細胞就把顆粒倒出來。
+表現|emergency/resu#5|蕁麻疹、喘、吐或拉肚子、血壓掉，常常好幾個系統一起來。
+檢查|emergency/resu#5|看症狀就診斷，不等抽血。
+治療|emergency/resu#5|**epinephrine 肌肉注射，打大腿外側**，越早越好。抗組織胺和類固醇只是輔助。
+治療|pharmacology/symp#2|α1 讓血管縮、β2 讓氣管開、β1 讓心臟有力，一個藥解決三件事。
+= asthma,shock
+## hiv|HIV 和愛滋病|HIV and AIDS|感染|\bHIV\b|(?-i:\bAIDS\b)|愛滋|後天免疫缺乏
+> 病毒專找 CD4 T 細胞。指揮官越來越少，平常不會生病的小東西也會要命
+正常|micro-immuno/tact#3|CD4 T 細胞分成幾種，各自指揮巨噬細胞、B 細胞和其他免疫細胞。
+壞掉|micro-immuno/reto#2|病毒先抓 CD4，再抓 CCR5 或 CXCR4，然後和細胞膜融合。
+表現|micro-immuno/reto#4|剛感染像感冒；中間安靜好幾年；CD4 低於 200 就算愛滋病。
+表現|infection-immunity/hivo#2|低於 200 怕肺囊蟲；低於 100 怕弓蟲、隱球菌；低於 50 怕 CMV、MAC。
+檢查|infection-immunity/hivo#1|第四代檢驗同時驗抗原和抗體；剛感染的那幾週可能驗不到。
+治療|micro-immuno/reto#3|幾個擋不同步驟的藥一起吃，才不容易抗藥。
+= tb
+## malaria|瘧疾|Malaria|感染|瘧|malaria|Plasmodium|primaquine
+> 蚊子咬 → 先躲進肝 → 再一輪一輪打破紅血球，所以一陣一陣發燒
+正常|parasitology/arth#3|瘧蚊（Anopheles）負責傳瘧疾；斑蚊、家蚊傳的是別的病。
+壞掉|parasitology/blop#1|間日瘧和卵形瘧會在肝裡留下休眠體，過一陣子再發作。
+壞掉|parasitology/blop#2|惡性瘧讓紅血球黏在小血管，腦和腎都會缺血。
+檢查|parasitology/blop#3|厚片找有沒有，薄片看是哪一種。惡性瘧的配子體像香蕉。
+治療|pharmacology/anti#6|重症用 artesunate。primaquine 清掉肝裡的休眠體，用之前先驗 G6PD。
+= shock
+## pree|子癇前症|Preeclampsia|生殖|子癇|子癲|preeclampsia|pre-eclampsia|eclampsia|HELLP|妊娠高血壓|硫酸鎂|magnesium sulfate
+> 胎盤的血管沒有打通好 → 胎盤缺血 → 放出東西，傷到媽媽全身的血管 → 血壓高、漏蛋白、抽搐
+正常|intro-human/fetal-placenta#3|胎盤由寶寶的絨毛和媽媽的子宮內膜一起組成。
+壞掉|pathology/repr#5|子宮的螺旋動脈沒有變寬，胎盤拿不到足夠的血。
+表現|female-repro-disease/comp#6|頭痛、看到閃光、右上腹痛，都是變嚴重的警訊。
+檢查|female-repro-disease/comp#3|20 週以後血壓 ≥ 140/90，加上蛋白尿或器官受傷。HELLP 是溶血、肝指數高、血小板低。
+治療|female-repro-disease/comp#3|真正的治療是生下來。硫酸鎂是預防抽搐，不是降血壓。
+= htn
+## cxca|子宮頸癌|Cervical cancer|生殖|子宮頸(癌|上皮|抹片|鱗狀)|cervical (cancer|carcinoma|intra)|\bHPV\b|人類乳突|\bCIN\b|Pap smear
+> HPV 感染轉形區的細胞，用兩個蛋白把兩個煞車拆掉，再花十年左右慢慢變成癌
+正常|renal-endo-repro/female-repro#7|子宮頸的柱狀上皮和鱗狀上皮交界，叫轉形區，最容易被感染。
+壞掉|micro-immuno/herp#5|E6 拆掉 p53，E7 拆掉 Rb。
+壞掉|pathology/repr#1|CIN 1 大多自己會好，CIN 3 才比較會變成癌。
+表現|female-repro-disease/canc#1|早期多半沒感覺；典型的症狀是性行為後出血。
+檢查|female-repro-disease/canc#1|抹片和 HPV 檢測是篩檢，要切片才能診斷。
+治療|female-repro-disease/canc#1|早期開刀；局部晚期用放療加化療。
+治療|micro-immuno/vacc#2|HPV 疫苗是沒有基因的空殼，不會造成感染，要在接觸病毒前打最有效。
+= crc
+## schizo|思覺失調症|Schizophrenia|精神|思覺失調|精神分裂|schizophren|抗精神病|antipsychotic|錐體外|extrapyramidal|haloperidol|clozapine
+> 多巴胺有好幾條路。其中一條太強，就有幻覺和妄想；藥一擋，其他幾條也被擋，就出現副作用
+正常|neuroscience/limbic#6|腹側被蓋區到伏隔核是獎賞的路，用的就是多巴胺。
+壞掉|psychiatry/schi#1|正性症狀是多出來的：幻聽、妄想。負性症狀是少掉的：沒動力、沒表情。
+檢查|psychiatry/schi#3|先排除毒品、藥物和身體的病。
+治療|pharmacology/psyc#2|第一代擋 D2 比較強，容易僵硬、坐不住；第二代比較少，但容易變胖、血糖高。
+治療|pharmacology/psyc#6|打針後脖子歪掉，是急性肌張力不全，要給抗膽鹼藥。
+= pd,depr
+## depr|憂鬱症和躁鬱症|Depression and bipolar disorder|精神|憂鬱症|重鬱|抗憂鬱|antidepress|major depress|\bSSRI|躁鬱|雙相|雙極|bipolar|lithium
+> 抗憂鬱的藥多半在調血清素和正腎上腺素。開藥前一定要先問有沒有躁過
+正常|intro-human/synapse#6|血清素用完會被收回去；擋住回收，突觸裡就多一點。
+壞掉|psychiatry/mood#1|至少兩週、五項以上，其中一定要有心情低落或失去興趣。
+表現|psychiatry/chil#4|老人的憂鬱常說自己記性變差，看起來像失智。
+檢查|psychiatry/mood#3|先問有沒有躁期。躁鬱的人只吃抗憂鬱藥，可能變成躁。
+治療|pharmacology/psyc#1|SSRI 要好幾週才看得到效果；和 MAOI 一起用，可能引起血清素症候群。
+治療|pharmacology/psyc#3|lithium 的安全範圍很窄，脫水或吃 NSAID 都可能中毒。
+= schizo,ad

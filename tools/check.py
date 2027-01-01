@@ -70,4 +70,7 @@ for f in R.glob("*/*.teach.txt"):
 import learn
 z = learn.zero(); g = learn.gloss(z); b, o = learn.more(); bad += learn.bad
 if (R / "learn.json").read_text(encoding="utf-8") != json.dumps({"zero": z, "gloss": g, "books": b, "open": o}, ensure_ascii=False, separators=(",", ":")): bad.append("learn.json 不是最新的，先跑 tools/learn.py")
+import maps
+d, e = maps.build(); bad += e
+if (R / "maps.json").read_text(encoding="utf-8") != json.dumps(d, ensure_ascii=False, separators=(",", ":"))+"\n": bad.append("maps.json 不是最新的，先跑 tools/maps.py")
 print("\n".join(bad) or f"通過，共 {n} 題，另有認圖 {occ} 題、課文圖 {pics} 張"); sys.exit(bool(bad))

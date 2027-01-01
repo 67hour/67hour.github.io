@@ -36,7 +36,7 @@ const Trust=(()=>{
   }
   /* 詳解最下面一行：題目從哪來、詳解誰寫的、查核到哪裡 */
   const own=q=>/本站練習|原創|新題|變化題/.test(q.source||"");
-  const q=x=>{const t=isNat(x)?"國考原題":x.occ||x.by||x.photo?"看圖題，圖片來源寫在圖下":own(x)?"本站出的練習題，不是考古題":isPast(x)?"歷屆考題，由同學整理，題目可能和原卷有出入":"系上整理的練習題";
+  const q=x=>{if(isMine(x))return el("p",{class:"mut tq"},"從你匯入的 PDF 抓出來的，網站沒有查核過答案和詳解。");const t=isNat(x)?"國考原題":x.occ||x.by||x.photo?"看圖題，圖片來源寫在圖下":own(x)?"本站出的練習題，不是考古題":isPast(x)?"歷屆考題，由同學整理，題目可能和原卷有出入":"系上整理的練習題";
     return el("p",{class:"mut tq"},t+"。",x.explain||x.why?"詳解由 AI 整理，沒有真人查核。":"",DB.has(x.key)?el("a",{href:"#/doubt/"+x.key.split("/")[0]},"這題答案有爭議"):null,S.rgd?.[x.key]?"這題的答案更正過，更正前的作答不算。":"")};
 
   /* 答案更正：更正日期以前的作答不算，錯題本和複習排程都拿掉，等你重做。
