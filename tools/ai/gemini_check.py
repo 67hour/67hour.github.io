@@ -1,11 +1,13 @@
 """Gemini 資料檢查：看改過的題目、課文和知識地圖，交一份問題清單。不改任何檔案。
 用法：GEMINI_API_KEY=… python3 tools/ai/gemini_check.py <比較的起點> <輸出.md>      這個 PR 改過的
-      GEMINI_API_KEY=… python3 tools/ai/gemini_check.py --all <路徑> <輸出.md>     整個檔案或資料夾，例如 data/nat-1/path、data/endo、tools/maps.txt"""
+      GEMINI_API_KEY=… python3 tools/ai/gemini_check.py --all <路徑> <輸出.md>     整個檔案或資料夾，例如 data/nat-1/path、data/endo、tools/maps.txt
+結束碼：0 該查的都查完了（或沒有該查的）；3 沒有查完；4 查完了，但抽考沒過，「沒有問題」不能當真。
+每做完一批就把報告重寫一次，中途被停掉也留得下看完的部分。"""
 import glob,json,os,re,subprocess,sys,time,urllib.error,urllib.request
 # 免費額度用完（每天幾次）就換下一個；較小的那個額度多，但比較會看錯
 MODELS=(os.environ.get("GEMINI_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest").split(",")
 END=time.time()+60*float(os.environ.get("GEMINI_MINUTES") or 24)  # 時間到就停，把看完的交出來
-GAP=float(os.environ.get("GEMINI_GAP") or 13); USED,LAST,NOW={},[0],[""]    # 免費版一分鐘只能問幾次，中間要隔開
+GAP=float(os.environ.get("GEMINI_GAP") or 13); USED,LAST,NOW,STRIKE,STOP,SENT={},[0],[""],{},[],[0]    # 免費版一分鐘只能問幾次，中間要隔開
 URL=os.environ.get("GEMINI_URL") or "https://generativelanguage.googleapis.com/v1beta/models/"
 SIZE,CAP=20,int(os.environ.get("GEMINI_MAX") or 200)      # 題目：一次送幾題、最多幾題
 SIZE2,CAP2=8,int(os.environ.get("GEMINI_MAX_TEXT") or 80)  # 課文：一次送幾節、最多幾節
@@ -57,35 +59,49 @@ def lessons(fs,base=None):
         o=before(base,f); old=set(parts(f,o).values()) if o else set()
         out+=[{"id":k,"text":v[:6000]} for k,v in parts(f,open(f,encoding="utf-8").read()).items() if v not in old]
     return out
+# 報告和紀錄都是公開的：只寫錯誤的種類、代號和要等多久，不轉貼 API 回的文字
+KIND={400:"請求格式不對",401:"金鑰無效",403:"金鑰沒有權限",404:"沒有這個模型",408:"逾時",429:"額度用完或問太快",500:"Gemini 出錯",502:"Gemini 出錯",503:"Gemini 太忙",504:"Gemini 逾時"}
 def why(e):
-    """錯誤的代號和原因；金鑰就算出現在裡面也拿掉"""
-    try: d=json.loads(e.read().decode("utf-8","replace")).get("error",{})
-    except Exception: d={}
-    t=json.dumps(d,ensure_ascii=False); m=re.search(r'"retryDelay": ?"(\d+)',t)
-    return f"HTTP {e.code} {d.get('status','')}：{clean(d.get('message'),160)}".replace(os.environ["GEMINI_API_KEY"],"***"),int(m[1]) if m else 0,"PerDay" in t
+    """（說明, 要等幾秒, 是不是整天的額度用完, 是不是金鑰的問題）"""
+    try: t=e.read().decode("utf-8","replace")
+    except Exception: t=""
+    m=re.search(r'"retryDelay": ?"(\d+)',t); w=int(m[1]) if m else 0; day="PerDay" in t; key=e.code in (401,403) or "API_KEY_INVALID" in t
+    return f"HTTP {e.code}（{'金鑰無效' if key and e.code==400 else KIND.get(e.code,'其他錯誤')}{'，今天的額度' if day else ''}{f'，要等 {w} 秒' if w else ''}）",w,day,key
+def read(d,ids):
+    """檢查回應：要是清單，每筆都要有這一批的代號。回傳（看得懂的, 哪裡不對）"""
+    try: v=json.loads("".join(p.get("text","") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought")))
+    except Exception: return [],"回傳的格式壞掉"
+    if not isinstance(v,list): return [],"回傳的不是清單"
+    ok=[x for x in v if isinstance(x,dict) and x.get("id") in ids and isinstance(x.get("problem") or "",str)]
+    return [x for x in ok if (x.get("problem") or "").strip()],"" if len(ok)==len(v) else "回傳了不屬於這一批的代號"
 def ask(qs,rule=RULE):
-    body=json.dumps({"contents":[{"parts":[{"text":rule+"\n\n"+json.dumps(qs,ensure_ascii=False)}]}],"generationConfig":{"responseMimeType":"application/json"}}).encode(); err=""; W=float(os.environ.get("GEMINI_WAIT") or 20)
-    while MODELS:
-        m,full=MODELS[0],False
-        for n in range(3):
-            if time.time()>END: return err or "時間到了"
-            time.sleep(max(0,LAST[0]+GAP-time.time())); LAST[0]=t0=time.time(); wait=W*(n+1)
+    """回傳（問題清單, 為什麼沒查完）；第二個是空字串才算查完"""
+    body=json.dumps({"contents":[{"parts":[{"text":rule+"\n\n"+json.dumps(qs,ensure_ascii=False)}]}],"generationConfig":{"responseMimeType":"application/json"}}).encode(); ids={q["id"] for q in qs}; err=""; part=[]; W=float(os.environ.get("GEMINI_WAIT") or 20)
+    for m in list(MODELS):
+        n=0
+        while n<3:
+            # 間隔也要算進時間：等完就超過的話，現在就交出看完的部分
+            if max(time.time(),LAST[0]+GAP)>=END: STOP.append("時間到了"); return part,err or "時間到了"
+            time.sleep(max(0,LAST[0]+GAP-time.time())); LAST[0]=t0=time.time(); SENT[0]+=1; n+=1; wait=W*n
             try:
                 r=urllib.request.Request(f"{URL}{m}:generateContent",body,{"Content-Type":"application/json","x-goog-api-key":os.environ["GEMINI_API_KEY"]})
-                d=json.load(urllib.request.urlopen(r,timeout=max(30,min(240,END-t0))))
-                v=json.loads("".join(p.get("text","") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought")))
-                if isinstance(v,list): USED[m]=USED.get(m,0)+len(qs)-1; NOW[0]=m; print(f"  {m}：{len(qs)-1} 筆，{time.time()-t0:.0f} 秒，回報 {len(v)} 個",flush=True); return v
-                err="回傳的不是清單"
+                v,err=read(json.load(urllib.request.urlopen(r,timeout=max(30,min(240,END-t0)))),ids)
+                if not err: USED[m]=USED.get(m,0)+len(qs)-1; NOW[0]=m; STRIKE[m]=0; print(f"  {m}：{len(qs)-1} 筆，{time.time()-t0:.0f} 秒，回報 {len(v)} 個",flush=True); return v,""
+                part=v or part; print(f"  {m}：{err}",flush=True)
+                if n>1: break
             except urllib.error.HTTPError as e:
-                err,d,day=why(e); print(f"  {m}：{err}",flush=True)
-                if e.code not in (404,429,500,502,503,504): return err
-                if e.code==404 or day or (e.code==429 and n): full=True; break
+                err,d,day,key=why(e); print(f"  {m}：{err}",flush=True)
+                if key: STOP.append(err); return part,err                     # 金鑰的問題，再問幾次都一樣
+                if e.code==404 or day or (e.code==429 and n>1): STRIKE[m]=9; break
+                if e.code not in (408,429,500,502,503,504): break
                 wait=max(wait,d+2)
-            except Exception as e: err=type(e).__name__; print(f"  {m}：{err}，{time.time()-t0:.0f} 秒",flush=True)
-            if n<2: time.sleep(max(0,min(wait,END-time.time())))
-        if not full: return err
-        MODELS.pop(0)
-    return err or "每個模型的額度都用完了"
+            except Exception as e: err=f"連線失敗（{type(e).__name__}）"; print(f"  {m}：{err}，{time.time()-t0:.0f} 秒",flush=True)
+            if n<3: time.sleep(max(0,min(wait,END-time.time())))
+        # 一個模型連兩批都失敗，就不再用它
+        STRIKE[m]=STRIKE.get(m,0)+1
+        if STRIKE[m]>=2: MODELS.remove(m)
+    if not MODELS: STOP.append(err)
+    return part,err or "沒有可用的模型"
 # 留言會公開：拿掉 HTML、連結和 @，免得被夾帶東西或通知到別人
 def clean(s,n=400): return re.sub(r"\s+"," ",re.sub(r"https?://\S+","（連結已移除）",re.sub(r"[<>|`\[\]]"," ",str(s or "")))).replace("@","＠").strip()[:n]
 TEST={}
@@ -94,14 +110,14 @@ def trap(g,n,text):
     k=re.sub(r"[^/#]+$","",g[0]["id"])+f"ref{n+1}"
     while any(q["id"]==k for q in g): k+="a"
     return k,[*g[:len(g)//2],{"id":k,**({"text":TRAP_T[n%len(TRAP_T)]} if text else TRAP_Q[n%len(TRAP_Q)])},*g[len(g)//2:]]
-def run(l,size,rule,unit,bad):
-    hit=[]
+def run(l,size,rule,unit,st,save):
     for i in range(0,len(l),size):
-        g=l[i:i+size]; ids={q["id"] for q in g}; t,h=trap(g,i//size,rule is RULE2); print(f"{unit} {i+1}～{i+len(g)} / {len(l)}",flush=True); r=ask(h,rule)
-        if isinstance(r,str): bad.append(f"第 {i+1}～{i+len(g)} {unit}沒有檢查：{r}"); continue
-        r=[x for x in r if isinstance(x,dict) and x.get("problem")]; c=TEST.setdefault(NOW[0],[0,0]); c[1]+=1; ok=any(x.get("id")==t for x in r); c[0]+=ok; print("  抽考："+("抓到" if ok else "沒抓到"),flush=True)
-        hit+=[x for x in r if x.get("id") in ids]
-    return hit
+        g=l[i:i+size]; name=f"{unit} {i+1}～{i+len(g)}（{g[0]['id']}"+(f" 到 {g[-1]['id']}" if len(g)>1 else "")+"）"
+        if STOP: st["bad"].append(f"{name}：沒有檢查（沒有送出，{STOP[0]}）"); continue
+        t,h=trap(g,i//size,rule is RULE2); print(f"{unit} {i+1}～{i+len(g)} / {len(l)}",flush=True); k=SENT[0]; r,err=ask(h,rule); st["sent"]+=len(g) if SENT[0]>k else 0
+        st["hit"]+=[x for x in r if x.get("id")!=t]
+        if err: st["bad"].append(f"{name}：沒有檢查（{'送出後沒有結果' if SENT[0]>k else '沒有送出'}，{err}）"); save(); continue
+        st["done"]+=len(g); c=TEST.setdefault(NOW[0],[0,0]); c[1]+=1; ok=any(x.get("id")==t for x in r); c[0]+=ok; print("  抽考："+("抓到" if ok else "沒抓到"),flush=True); save()
 def main(*a):
     if a[0]=="--all":
         base,path,out=None,a[1].strip("/"),a[2]
@@ -109,20 +125,28 @@ def main(*a):
         fs=[path] if path=="tools/maps.txt" else sorted(x.replace(os.sep,"/") for x in glob.glob(path+"/*.*")+glob.glob(path+".*"))
         if not any(f.endswith((".questions.json",".teach.txt","maps.txt")) for f in fs): sys.exit("這個路徑沒有題目或課文："+path)
     else: base,out=a[0],a[1]; fs=files(base)
-    qs,ts=questions(fs,base),lessons(fs,base); use,us2=qs[:CAP],ts[:CAP2]; bad=[]
-    hit=run(use,SIZE,RULE,"題",bad)+run(us2,SIZE2,RULE2,"節課文",bad)
-    hit.sort(key=lambda x:{"高":0,"中":1}.get(x.get("confidence"),2))
-    L=["<!-- gemini-data -->","## Gemini 資料檢查",(f"範圍 {path}：" if not base else "這個 PR 改過的：")+f"題目 {len(qs)} 題，送出 {len(use)} 題；課文和知識地圖 {len(ts)} 節，送出 {len(us2)} 節。回報 {len(hit)} 個可能的問題。"]
-    if len(qs)>CAP: L.append(f"還有 {len(qs)-CAP} 題超過一次的上限，這次沒有看。")
-    if len(ts)>CAP2: L.append(f"還有 {len(ts)-CAP2} 節課文超過一次的上限，這次沒有看。")
-    if USED: L.append("用的模型："+"、".join(f"{k}（{n} 筆）" for k,n in USED.items())+"。")
-    if TEST:
-        L.append("抽考（每批夾一筆故意寫錯的）："+"；".join(f"{k} 抓到 {a} / {b}" for k,(a,b) in TEST.items())+"。")
-        if sum(a for a,_ in TEST.values())<.7*sum(b for _,b in TEST.values()): L.append("⚠️ 漏掉不少，這次的「沒有問題」**不能當真**。")
-    pic=[q["id"] for q in qs if q.get("has_image")]
-    if pic: L.append(f"⚠️ 其中 {len(pic)} 題要看圖，圖和答案對不對**沒有檢查**，要由人或 Claude 打開看："+"、".join(pic[:30])+("…" if len(pic)>30 else ""))
-    L+=["- "+b for b in bad]
-    if hit: L+=["","| 位置 | 問題 | 正確說法 | 來源 | 把握 |","|---|---|---|---|---|"]+["| "+" | ".join(clean(x.get(k)) for k in ("id","problem","correct","source","confidence"))+" |" for x in hit]
-    L+=["","這是 AI 的意見，要查過來源才能改，不算真人查核。"]
-    open(out,"w",encoding="utf-8").write("\n".join(L)[:60000]+"\n"); print(L[2],*bad,sep="\n")
-if __name__=="__main__": main(*sys.argv[1:])
+    qs,ts=questions(fs,base),lessons(fs,base); use,us2=qs[:CAP],ts[:CAP2]; need=len(qs)+len(ts); st={"hit":[],"bad":[],"done":0,"sent":0}; pic=[q["id"] for q in qs if q.get("has_image")]; E=os.environ.get
+    if len(qs)>CAP: st["bad"].append(f"題 {CAP+1}～{len(qs)}：沒有檢查（沒有送出，超過一次的上限）")
+    if len(ts)>CAP2: st["bad"].append(f"節課文 {CAP2+1}～{len(ts)}：沒有檢查（沒有送出，超過一次的上限）")
+    def verdict():
+        got,of=sum(a for a,_ in TEST.values()),sum(b for _,b in TEST.values())
+        if not need: return 0,"不適用：沒有改到題目、課文或知識地圖"
+        if st["done"]<need: return 3,"**沒有查完，不能算通過**"
+        if got<.7*of: return 4,"**查完了，但抽考沒過，「沒有問題」不能當真**"
+        return 0,"查完了"
+    def save():
+        code,say=verdict(); hit=sorted(st["hit"],key=lambda x:{"高":0,"中":1}.get(x.get("confidence"),2))
+        L=["<!-- gemini-data -->","## Gemini 資料檢查",f"結果：{say}。應查 {need}（題目 {len(qs)}、課文和地圖 {len(ts)}），完成 {st['done']}/{need}，未查 {need-st['done']}/{need}，實際送出 {st['sent']}。回報 {len(hit)} 個可能的問題。",
+           "版本："+"、".join(x for x in [f"範圍 {path}" if not base else "",f"PR #{E('PR')}" if E("PR") else "",f"提交 {E('HEAD_SHA')[:7]}" if E("HEAD_SHA") else "",f"執行 {E('GITHUB_RUN_ID')} 第 {E('GITHUB_RUN_ATTEMPT','1')} 次" if E("GITHUB_RUN_ID") else "本機"] if x)+"。"]
+        if USED: L.append("用的模型："+"、".join(f"{k}（{n} 筆）" for k,n in USED.items())+"。")
+        if TEST: L.append("抽考（每批夾一筆故意寫錯的）："+"；".join(f"{k} 抓到 {a} / {b}" for k,(a,b) in TEST.items())+"。")
+        if pic: L.append(f"⚠️ 其中 {len(pic)} 題要看圖，圖和答案對不對**沒有檢查**，要由人或 Claude 打開看："+"、".join(pic[:30])+("…" if len(pic)>30 else ""))
+        if st["bad"]: L+=["","沒有查到的："]+["- "+clean(b) for b in st["bad"][:60]]
+        if hit: L+=["","| 位置 | 問題 | 正確說法 | 來源 | 把握 |","|---|---|---|---|---|"]+["| "+" | ".join(clean(x.get(k)) for k in ("id","problem","correct","source","confidence"))+" |" for x in hit]
+        L+=["","這是 AI 的意見，要查過來源才能改，不算真人查核。"]
+        with open(out+".tmp","w",encoding="utf-8") as f: f.write("\n".join(L)[:60000]+"\n")
+        os.replace(out+".tmp",out); return code,L[2]
+    if need and not E("GEMINI_API_KEY"): STOP.append("還沒有設定 GEMINI_API_KEY")
+    save(); run(use,SIZE,RULE,"題",st,save); run(us2,SIZE2,RULE2,"節課文",st,save)
+    code,say=save(); print(say,*st["bad"],sep="\n"); return code
+if __name__=="__main__": sys.exit(main(*sys.argv[1:]))

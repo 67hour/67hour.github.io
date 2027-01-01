@@ -7,9 +7,21 @@ const Mine=(()=>{
   const openPdf=async data=>{const L=await lib(),u=new URL(DIR,location.href).href;return L.getDocument({data,cMapUrl:u+"cmaps/",cMapPacked:true,wasmUrl:u+"wasm/",useSystemFonts:true,isEvalSupported:false}).promise};
   /* 資料庫：file 放文字和比對結果，blob 放原檔（ArrayBuffer；Safari 的無痕視窗存不了 Blob） */
   const db=()=>new Promise((ok,no)=>{const r=indexedDB.open("bs-mine",1);r.onupgradeneeded=()=>{r.result.createObjectStore("file",{keyPath:"id"});r.result.createObjectStore("blob")};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
-  const on=async(st,mode,f)=>{const d=await db();try{return await new Promise((ok,no)=>{const t=d.transaction(st,mode),r=f(t.objectStore(st));t.oncomplete=()=>ok(r.result);t.onerror=t.onabort=()=>no(t.error||r.error)})}finally{d.close()}};
-  const files=()=>on("file","readonly",s=>s.getAll()).then(l=>l.sort((a,b)=>b.at-a.at)),file=id=>on("file","readonly",s=>s.get(id)),keep=f=>on("file","readwrite",s=>s.put(f));
-  const drop=async id=>{await on("file","readwrite",s=>s.delete(id));await on("blob","readwrite",s=>s.delete(id))};
+  const on=async(st,mode,f)=>{const d=await db();try{return await new Promise((ok,no)=>{const t=d.transaction(st,mode),r=f(st.map?st.map(x=>t.objectStore(x)):t.objectStore(st),t);t.oncomplete=()=>ok(r?.result);t.onerror=t.onabort=()=>no(t.error||r?.error||Error("沒有存進去"))})}finally{d.close()}};
+  const files=()=>on("file","readonly",s=>s.getAll()).then(l=>l.sort((a,b)=>b.at-a.at)),file=id=>on("file","readonly",s=>s.get(id));
+  /* 更新：在同一個交易裡先讀現在的內容再改。別的分頁已經刪掉就停下來，不能把它存回去 */
+  const GONE="這份講義已經在另一個分頁刪除了，剛剛的修改沒有存。";
+  const change=async(id,f)=>{let gone=false;const r=await on("file","readwrite",s=>{const g=s.get(id);g.onsuccess=()=>{const c=g.result;if(!c){gone=true;return}f(c);s.put(c)};return g});if(gone){const e=Error(GONE);e.gone=true;throw e}return r};
+  const packName=r=>"我的講義："+r.name+"（"+r.id+"）",ours=(p,id)=>p.name.startsWith("我的講義：")&&p.name.endsWith("（"+id+"）");
+  /* 題庫包在另一個資料庫。看資料庫裡真的有沒有，不看這個分頁記得的 */
+  const inBank=async id=>(await tx("readonly",s=>s.getAll())).filter(p=>ours(p,id));
+  const unbank=async id=>{for(const p of await inBank(id))await tx("readwrite",s=>s.delete(p.name))};
+  const again=async()=>{await loadPacks();for(const k in cache)delete cache[k];Find.reset()};
+  /* 刪除：題庫包 → 講義和原檔（同一個交易）→ 再看一次題庫包，別的分頁可能剛好加進去 */
+  const drop=async id=>{await unbank(id);await on(["file","blob"],"readwrite",([a,b])=>{a.delete(id);b.delete(id)});if(OPEN.id===id){OPEN.doc?.loadingTask?.destroy?.();OPEN={id:null,doc:null}}await unbank(id)};
+  /* 告訴其他分頁 */
+  const CH="BroadcastChannel" in window?new BroadcastChannel("bs-mine"):null,tell1=id=>CH?.postMessage(id);
+  if(CH)CH.onmessage=async e=>{if(!window.IXr)return;await again().catch(()=>{});const h=location.hash;if(h==="#/mine"||h.startsWith("#/mine/"+e.data)||h==="#/data")route()};
   const doc=async id=>{if(OPEN.id===id)return OPEN.doc;OPEN.doc?.loadingTask?.destroy?.();OPEN={id:null,doc:null};const b=await on("blob","readonly",s=>s.get(id));if(!b)throw Error("找不到原檔，請重新匯入");const d=await openPdf(new Uint8Array(b));OPEN={id,doc:d};return d};
   const rest=()=>new Promise(r=>setTimeout(r));
 
@@ -98,12 +110,13 @@ const Mine=(()=>{
     const pages=await text(d,tell);OPEN={id:null,doc:null};d.loadingTask?.destroy?.();
     const r={id:Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36),name:f.name.replace(/\.pdf$/i,""),size:f.size,at:Date.now(),pages,only:"",last:1};
     await study(r,tell);
-    try{await on("blob","readwrite",s=>s.put(buf,r.id));await keep(r)}catch{await drop(r.id).catch(()=>{});throw Error("瀏覽器存不下，可能是空間不足或無痕模式")}
-    navigator.storage?.persist?.();return r;
+    try{await on(["file","blob"],"readwrite",([a,b])=>{b.put(buf,r.id);a.put(r)})}catch{throw Error("瀏覽器存不下，可能是空間不足或無痕模式")}
+    navigator.storage?.persist?.();tell1(r.id);return r;
   }
   async function study(r,tell){
-    tell("找題目…");await rest();const q=ask(r.pages),np=r.pages.length,m=await match([...r.pages,...q.map(x=>x.s+" "+x.o.join(" ")+" "+x.e)],r.only,tell,np);r.hit=m.hit.slice(0,np);r.v=VER;
-    q.forEach((x,i)=>{const h=m.hit[np+i][0]||r.hit[x.p-1][0];x.k=h?h[0]+"/"+h[1]:""});const old=Object.fromEntries((r.q||[]).map(x=>[x.s,x]));r.q=q.map(x=>{const o=old[x.s];if(!o)return x;const y={...x,off:!!o.off};if(o.m!=null)y.m=o.m;if(o.u){y.a=o.a;y.u=1;y.t=0;delete y.c}return y});
+    /* 題目只在匯入時抓一次。重新比對只換章節，你補的答案、單複選、不要的題都留著，題目代號也不會變 */
+    tell("找題目…");await rest();const q=r.q||=ask(r.pages),np=r.pages.length,m=await match([...r.pages,...q.map(x=>x.s+" "+x.o.join(" ")+" "+x.e)],r.only,tell,np);r.hit=m.hit.slice(0,np);r.v=VER;
+    q.forEach((x,i)=>{const h=m.hit[np+i][0]||r.hit[x.p-1][0];x.k=h?h[0]+"/"+h[1]:""});
     const C={};for(const t of r.pages)for(const w of new Set(t.match(/[A-Za-z][A-Za-z-]{4,}/g)||[])){const k=w.toLowerCase();(C[k]||=[w,0])[1]++}
     r.miss=Object.entries(C).filter(([k,x])=>x[1]>1&&!m.known.has(k)&&!m.known.has(k.replace(/s$/,""))&&!m.known.has(k+"s")).sort((a,b)=>b[1][1]-a[1][1]).slice(0,40).map(x=>x[1]);
   }
@@ -124,43 +137,53 @@ const Mine=(()=>{
       L.length?el("ul",{class:"mplist one"},L.map(r=>{const g=groups(r);return el("li",{},el("a",{href:"#/mine/"+r.id},el("b",{},r.name),el("span",{},g.length?[...new Set(g.map(x=>subject(x[0].split("/")[0])?.title))].slice(0,2).join("、"):"沒有對到章節"),el("small",{},`${r.pages.length} 頁`+(r.q.length?`・${r.q.length} 題`:""))))})):null];
   }
   async function page(id,tab,n){
-    const r=await file(id);if(!r)return [el("h1",{},"找不到這份講義"),el("p",{},"它可能是在別台裝置匯入的。"),el("a",{class:"btn",href:"#/mine"},"我的講義")];
+    const r=await file(id);if(!r)return [el("h1",{},"找不到這份講義"),el("p",{},"可能已經在另一個分頁刪除，或是在別台裝置匯入的。"),el("a",{class:"btn",href:"#/mine"},"我的講義")];
+    try{if(!!added(r)!==!!(await inBank(id)).length)await again()}catch{}
     const base="#/mine/"+id,T=[["","對到的章節"],["p","一頁一頁看"],["q",`抓到的題目 ${r.q.length}`],["w","網站沒教的字"]].filter(t=>(t[0]!=="q"||r.q.length)&&(t[0]!=="w"||r.miss.length));
     const head=[el("p",{class:"mut"},el("a",{href:"#/mine"},"我的講義")),el("h1",{class:"mtitle"},r.name),el("div",{class:"tabs chtabs"},T.map(([k,t])=>el("a",{class:"btn",href:k==="p"?`${base}/p/${r.last||1}`:k?base+"/"+k:base,"aria-current":(tab||"")===k?"page":null},t)))];
     return [...head,...(tab==="p"?await view(r,+n||1):tab==="q"?quiz(r):tab==="w"?miss(r):over(r))];
   }
   function over(r){
     const g=groups(r),no=r.hit.map((h,i)=>h[0]?0:i+1).filter(Boolean),pg=l=>span(l).flatMap(([a,b],i)=>[i?"、":"",el("a",{href:`#/mine/${r.id}/p/${a}`},a===b?String(a):`${a}–${b}`)]),sc=scan(r);
-    const msg=el("p",{class:"msg","aria-live":"polite"}),sel=el("select",{id:"psub",async onchange(){this.disabled=true;r.only=this.value;try{await study(r,t=>{msg.textContent=t});if(!await file(r.id))return;await keep(r);if(location.hash==="#/mine/"+r.id)await route()}catch(e){this.disabled=false;msg.className="msg err";msg.textContent="沒有比對完："+e.message}}},el("option",{value:""},"自動判斷"),IX.subjects.filter(s=>s.chapters.some(c=>c.teach)).map(s=>el("option",{value:s.id,selected:r.only===s.id||null},s.title)));
-    const del=el("button",{type:"button",async onclick(){if(this.dataset.ok!=="1"){this.dataset.ok="1";this.textContent=added(r)?"連同題庫裡的題目一起刪，再按一次":"確定刪除，再按一次";return}await drop(r.id);if(added(r)){await tx("readwrite",s=>s.delete(packName(r)));await loadPacks();for(const k in cache)delete cache[k];Find.reset()}location.hash="#/mine"}},"刪除這份講義");
+    const msg=el("p",{class:"msg","aria-live":"polite"}),sel=el("select",{id:"psub",async onchange(){this.disabled=true;const n={...r,only:this.value,q:r.q.map(x=>({...x}))};
+      try{await study(n,t=>{msg.textContent=t});await change(r.id,c=>{c.only=n.only;c.hit=n.hit;c.miss=n.miss;c.v=n.v;c.q.forEach((x,i)=>{x.k=n.q[i].k})});tell1(r.id);if(location.hash==="#/mine/"+r.id)await route()}
+      catch(e){if(e.gone)return gone();this.disabled=false;this.value=r.only;msg.className="msg err";msg.textContent="沒有比對完："+e.message}}},el("option",{value:""},"自動判斷"),IX.subjects.filter(s=>s.chapters.some(c=>c.teach)).map(s=>el("option",{value:s.id,selected:r.only===s.id||null},s.title)));
+    const del=el("button",{type:"button",async onclick(){
+      if(this.dataset.ok!=="1"){let n=0;try{n=(await inBank(r.id)).length}catch{}this.dataset.ok="1";this.textContent=n?"連同題庫裡的題目一起刪，再按一次":"確定刪除，再按一次";return}
+      this.disabled=true;try{await drop(r.id)}catch{this.disabled=false;const p=document.querySelector("#delmsg");p.className="msg err";p.textContent="沒有刪完，請再按一次。";await again().catch(()=>{});return}
+      await again().catch(()=>{});tell1(r.id);location.hash="#/mine"}},"刪除這份講義");
     return [sc===r.pages.length?el("p",{},"這份整份都是圖片（掃描或拍照），抓不到文字，所以不能比對章節和找題目。還是可以一頁一頁看。"):sc?el("p",{class:"mut"},`有 ${sc} 頁是圖片，抓不到文字，沒有比對。`):null,
       g.length?el("ul",{class:"mplist one"},g.map(([k,l])=>{const [s,c]=k.split("/"),S=subject(s),C=S.chapters.find(x=>x.id===c);return el("li",{class:"mrow"},el("a",{href:"#/"+k},el("b",{},C.title),el("span",{},S.title)),el("p",{class:"mut"},"第 ",pg(l)," 頁"))})):el("p",{},"沒有對到網站的章節。可能是網站還沒有這個主題。"),
       no.length&&g.length?el("p",{class:"mut"},"沒有對到的：第 ",pg(no)," 頁。多半是封面、目錄、圖片，或網站還沒教的內容。"):null,
       el("details",{class:"unit opts"},el("summary",{},el("b",{},"對錯科了？")),el("div",{class:"fld"},el("label",{for:"psub"},"只和這一科比對"),sel),msg),
-      el("p",{class:"mut src"},"用文字比對的，少數頁可能放錯。"),el("p",{},del)];
+      el("p",{class:"mut src"},"用文字比對的，少數頁可能放錯。"),el("p",{},del),el("p",{class:"msg",id:"delmsg","aria-live":"polite"})];
   }
   async function view(r,n){
-    n=Math.max(1,Math.min(r.pages.length,n));if(r.last!==n){r.last=n;keep(r).catch(()=>{})}
+    n=Math.max(1,Math.min(r.pages.length,n));if(r.last!==n){r.last=n;change(r.id,c=>{c.last=n}).catch(e=>e.gone&&gone())}
     const to=i=>`#/mine/${r.id}/p/${i}`,N=r.pages.length,cv=el("canvas",{role:"img","aria-label":`第 ${n} 頁`}),box=el("div",{class:"ppage"},cv),h=r.hit[n-1]||[],q=r.q.filter(x=>x.p===n).length;
     const nav=c=>el("div",{class:"tabs pnav "+c},n>1?el("a",{class:"btn",href:to(n-1),rel:"prev"},"上一頁"):null,el("span",{},`${n} / ${N}`),n<N?el("a",{class:"btn pri",href:to(n+1),rel:"next"},"下一頁"):null);
     (async()=>{try{const d=await doc(r.id),p=await d.getPage(n);await rest();const w=Math.max(280,box.clientWidth||700),v=p.getViewport({scale:1}),k=w/v.width*Math.min(2.5,Math.max(1.5,devicePixelRatio||1)),V=p.getViewport({scale:Math.min(k,4000/Math.max(v.width,v.height))});cv.width=V.width;cv.height=V.height;await p.render({canvas:cv,viewport:V}).promise;cv.dataset.ok="1"}catch(e){if(e.name!=="RenderingCancelledException")box.replaceChildren(el("p",{class:"msg err"},"這一頁畫不出來："+e.message))}})();
     return [nav("top"),el("div",{class:"pview"},box,el("aside",{},el("h2",{},"這一頁在講"),h.length?el("div",{class:"psec"},h.map(x=>secA(x))):el("p",{class:"mut"},r.pages[n-1].length<5?"這一頁是圖片，抓不到文字。":"沒有對到網站的章節。"),q?el("p",{},el("a",{href:`#/mine/${r.id}/q`},`這一頁有 ${q} 題選擇題`)):null,
       r.pages[n-1].length>4?el("details",{class:"unit"},el("summary",{},el("b",{},"這一頁的文字")),el("pre",{class:"ptext"},r.pages[n-1])):null)),nav("bot")];
   }
-  const packName=r=>"我的講義："+r.name+"（"+r.id+"）",added=r=>packs.find(p=>p.name===packName(r));
+  const added=r=>packs.find(p=>ours(p,r.id));
+  /* 這一頁還開著，講義卻被別的分頁刪了 */
+  const gone=()=>{main.replaceChildren(el("h1",{},"找不到這份講義"),el("p",{class:"msg err"},GONE),el("a",{class:"btn",href:"#/mine"},"我的講義"));again().catch(()=>{})};
   function quiz(r){
     const msg=el("p",{class:"msg","aria-live":"polite"}),had=added(r),main=groups(r)[0]?.[0],ready=()=>r.q.filter(x=>x.a.length&&!x.off).length,btn=el("button",{type:"button",class:"pri",onclick:save1}),cnt=()=>{const n=ready();btn.textContent=had?`更新題庫（${n} 題）`:`加入題庫（${n} 題）`;btn.disabled=!n};cnt();
     async function save1(){
-      const by={},ids=new Set;for(const x of r.q){let i=`my-${r.id}-${x.p}-${x.n}`;while(ids.has(i))i+="b";ids.add(i);x.id=i}
-      for(const x of r.q)if(x.a.length&&!x.off){const k=x.k||main;if(!k)continue;(by[k]||=[]).push(x)}
+      /* 用資料庫裡現在的答案，別的分頁可能改過 */
+      const now=await file(r.id).catch(()=>null);if(!now)return gone();const by={},ids=new Set;for(const x of now.q){let i=`my-${r.id}-${x.p}-${x.n}`;while(ids.has(i))i+="b";ids.add(i);x.id=i}
+      for(const x of now.q)if(x.a.length&&!x.off){const k=x.k||main;if(!k)continue;(by[k]||=[]).push(x)}
       if(!Object.keys(by).length){msg.className="msg err";msg.textContent="沒有對到章節，不知道要放哪一科。先到「對到的章節」選科目。";return}
       const p={name:packName(r),chapters:Object.entries(by).map(([k,l])=>({subject:k.split("/")[0],id:k.split("/")[1],questions:l.map(x=>({id:x.id,stem:x.s,options:x.o,answer:x.a.length>1?x.a:x.a[0],explain:x.e||"這題是從你匯入的 PDF 抓出來的，沒有附詳解。",source:"我的講義",note:`「${r.name}」第 ${x.p} 頁第 ${x.n} 題`}))}))};
       const e=checkPack(p);if(e){msg.className="msg err";msg.textContent="沒有加入："+e;return}
-      try{await tx("readwrite",s=>s.put(p));await keep(r);await loadPacks();for(const k in cache)delete cache[k];Find.reset();await route();const m=document.querySelector("main .msg");if(m)m.textContent="已加入。這些題目也會出現在各章的「做題」裡。"}catch{msg.className="msg err";msg.textContent="瀏覽器存不下。"}
+      /* 先確定講義還在，寫完再看一次：別的分頁可能剛好在這中間刪掉 */
+      try{await change(r.id,()=>{});await tx("readwrite",s=>s.put(p));if(!await file(r.id)){await unbank(r.id);return gone()}await again();tell1(r.id);await route();const m=document.querySelector("main .msg");if(m)m.textContent="已加入。這些題目也會出現在各章的「做題」裡。"}catch(e){if(e.gone)return gone();msg.className="msg err";msg.textContent="瀏覽器存不下。"}
     }
     const noa=r.q.filter(x=>!x.a.length).length;
-    return [el("p",{},`找到 ${r.q.length} 題。`+(noa?`其中 ${noa} 題沒有抓到答案，點選項就能補上。`:"每題都有抓到答案，加入前請大概看一下。")),el("div",{class:"tabs"},btn,had?el("button",{type:"button",async onclick(){const l=[];for(const c of had.chapters){const d=await chapter(c.subject,c.id),s=new Set(c.questions.map(q=>q.id));l.push(...d.qs.filter(q=>s.has(q.id)))}goRun(byNeed(l).slice(0,20).map(q=>({q})),{title:r.name,back:[`#/mine/${r.id}/q`,"回這份講義"]})}},"開始練"):null,had?el("button",{type:"button",async onclick(){await tx("readwrite",s=>s.delete(had.name));await loadPacks();for(const k in cache)delete cache[k];Find.reset();await route()}},"從題庫拿掉"):null),msg,
-      el("ol",{class:"pq"},r.q.map(x=>{const li=el("li",{class:x.off?"off":null}),draw=()=>li.replaceChildren(el("p",{class:"stem"},x.s),el("div",{class:"popt",role:"group","aria-label":"答案"},x.o.map((o,i)=>el("button",{type:"button","aria-pressed":String(x.a.includes(i)),onclick(){const on=x.a.includes(i);x.a=x.m?(on?x.a.filter(j=>j!==i):[...x.a,i].sort()):on&&x.a.length===1?[]:[i];x.u=1;x.t=0;delete x.c;save2()}},el("span",{class:"ltr"},"ABCDE"[i]),el("span",{},o)))),el("p",{class:"mut"},el("a",{href:`#/mine/${r.id}/p/${x.p}`},`第 ${x.p} 頁`),`・第 ${x.n} 題・`+(x.a.length?"答案 "+x.a.map(i=>"ABCDE"[i]).join("、")+(x.c?"（答案表），詳解寫 "+x.c+"，自己確認一下":x.t===1?"（從答案表對到）":x.t?"（從詳解對到）":""):"還沒有答案")+"・",el("button",{type:"button",class:"lnk",onclick(){x.m=!x.m;if(!x.m&&x.a.length>1){x.a=[];x.u=1;x.t=0;delete x.c}save2()}},x.m?"改成單選":"改成複選"),"・",el("button",{type:"button",class:"lnk",onclick(){x.off=!x.off;li.classList.toggle("off",!!x.off);save2()}},x.off?"放回來":"這題不要"))),save2=()=>{draw();cnt();keep(r).catch(()=>{})};draw();return li}))];
+    return [el("p",{},`找到 ${r.q.length} 題。`+(noa?`其中 ${noa} 題沒有抓到答案，點選項就能補上。`:"每題都有抓到答案，加入前請大概看一下。")),el("div",{class:"tabs"},btn,had?el("button",{type:"button",async onclick(){const l=[];for(const c of had.chapters){const d=await chapter(c.subject,c.id),s=new Set(c.questions.map(q=>q.id));l.push(...d.qs.filter(q=>s.has(q.id)))}goRun(byNeed(l).slice(0,20).map(q=>({q})),{title:r.name,back:[`#/mine/${r.id}/q`,"回這份講義"]})}},"開始練"):null,had?el("button",{type:"button",async onclick(){await unbank(r.id);await again();tell1(r.id);await route()}},"從題庫拿掉"):null),msg,
+      el("ol",{class:"pq"},r.q.map((x,i)=>{const li=el("li",{class:x.off?"off":null}),draw=()=>li.replaceChildren(el("p",{class:"stem"},x.s),el("div",{class:"popt",role:"group","aria-label":"答案"},x.o.map((o,i)=>el("button",{type:"button","aria-pressed":String(x.a.includes(i)),onclick(){const on=x.a.includes(i);x.a=x.m?(on?x.a.filter(j=>j!==i):[...x.a,i].sort()):on&&x.a.length===1?[]:[i];x.u=1;x.t=0;delete x.c;save2()}},el("span",{class:"ltr"},"ABCDE"[i]),el("span",{},o)))),el("p",{class:"mut"},el("a",{href:`#/mine/${r.id}/p/${x.p}`},`第 ${x.p} 頁`),`・第 ${x.n} 題・`+(x.a.length?"答案 "+x.a.map(i=>"ABCDE"[i]).join("、")+(x.c?"（答案表），詳解寫 "+x.c+"，自己確認一下":x.t===1?"（從答案表對到）":x.t?"（從詳解對到）":""):"還沒有答案")+"・",el("button",{type:"button",class:"lnk",onclick(){x.m=!x.m;if(!x.m&&x.a.length>1){x.a=[];x.u=1;x.t=0;delete x.c}save2()}},x.m?"改成單選":"改成複選"),"・",el("button",{type:"button",class:"lnk",onclick(){x.off=!x.off;li.classList.toggle("off",!!x.off);save2()}},x.off?"放回來":"這題不要"))),save2=()=>{draw();cnt();change(r.id,c=>{c.q[i]={...c.q[i],a:x.a,m:x.m,u:x.u,t:x.t,c:x.c,off:x.off}}).catch(e=>{if(e.gone)gone();else{msg.className="msg err";msg.textContent="剛剛的修改沒有存進去，瀏覽器可能沒有空間。"}})};draw();return li}))];
   }
   function miss(r){return [el("p",{},"這些英文字在這份講義出現兩頁以上，網站的課文、重點和題目都沒有。可能是網站還沒教的內容，也可能只是人名或圖片出處。"),el("ul",{class:"pmiss"},r.miss.map(([w,n])=>el("li",{},w,el("small",{},`${n} 頁`))))]}
   return{list,page,files,ask,match,words};

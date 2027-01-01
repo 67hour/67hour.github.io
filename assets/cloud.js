@@ -1,10 +1,20 @@
 /* 雲端同步（選用）：Supabase。data/cloud.json 沒填就完全不連線 */
 const Cloud=(()=>{
-  let R=null,C={},T=null,timer=0,busy=false,last=0,on=()=>{},mark=()=>{},ep=0,state="off";
+  /* OK1：憑證真的存進瀏覽器過。存不了的時候（無痕），不能把「讀不到」當成登出 */
+  let OK1=false,R=null,C={},T=null,timer=0,busy=false,last=0,on=()=>{},mark=()=>{},ep=0,state="off";
   const LS="bs-auth",say=s=>{state=s;on()};
   const call=async(p,o={},auth=true)=>{const r=await fetch(C.url+p,{...o,headers:{apikey:C.key,"Content-Type":"application/json",...(auth&&T?{Authorization:"Bearer "+T.access_token}:{}),...o.headers}});const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch{}if(!r.ok){const e=Error(j?.msg||j?.message||j?.error_description||"連線失敗 "+r.status);e.status=r.status;e.code=j?.error_code||j?.code;throw e}return j};
-  const keep=j=>{T=j?.access_token?{access_token:j.access_token,refresh_token:j.refresh_token,exp:Date.now()+j.expires_in*1e3,email:j.user?.email,id:j.user?.id}:null;if(!T){R=null;try{localStorage.removeItem("bs-role")}catch{}}try{T?localStorage.setItem(LS,JSON.stringify(T)):localStorage.removeItem(LS)}catch{}};
-  const fresh=async()=>{if(T&&T.exp-Date.now()<6e4){try{keep(await call("/auth/v1/token?grant_type=refresh_token",{method:"POST",body:JSON.stringify({refresh_token:T.refresh_token})},false))}catch(e){if(e.status===400||e.status===401||e.status===403)keep(null);throw e}}};
+  const keep=j=>{T=j?.access_token?{access_token:j.access_token,refresh_token:j.refresh_token,exp:Date.now()+j.expires_in*1e3,email:j.user?.email,id:j.user?.id}:null;if(!T){R=null;try{localStorage.removeItem("bs-role")}catch{}}try{T?(localStorage.setItem(LS,JSON.stringify(T)),OK1=true,localStorage.removeItem("bs-out")):localStorage.removeItem(LS)}catch{}};
+  /* 換新憑證。每一把只能用一次，用過的再拿去換，伺服器會當成被盜用，把這台登出。
+     所以同一台電腦的分頁要排隊，輪到時先看別的分頁是不是已經換好了 */
+  const peek=()=>{try{return JSON.parse(localStorage.getItem(LS))}catch{return null}},old=()=>T&&T.exp-Date.now()<6e4;
+  const renew=async()=>{const s=peek();if(s?.refresh_token&&T&&s.refresh_token!==T.refresh_token&&(s.exp>T.exp||s.id!==T.id))T=s;if(!old())return;const t=T.refresh_token;
+    try{const j=await call("/auth/v1/token?grant_type=refresh_token",{method:"POST",body:JSON.stringify({refresh_token:t})},false);if(T?.refresh_token===t)keep(j)}
+    catch(e){if([400,401,403].includes(e.status)){const s=peek();if(s?.refresh_token&&s.refresh_token!==t){T=s;return old()?renew():undefined}if(T?.refresh_token===t)keep(null)}throw e}};
+  /* 排隊最多等 8 秒：別的分頁可能被手機暫停，不能一直卡住 */
+  const line=async()=>{if(!navigator.locks)return renew();const c=new AbortController(),t=setTimeout(()=>c.abort(),8e3);
+    try{return await navigator.locks.request("bs-auth",{signal:c.signal},()=>{clearTimeout(t);return renew()})}catch(e){if(e.name!=="AbortError")throw e;return renew()}finally{clearTimeout(t)}};
+  let going=null;const fresh=async()=>{if(old())await(going||=line().finally(()=>{going=null}))};
   /* 兩台裝置的紀錄合併：作答取次數多的，卡片取較晚複習的，天數取大的 */
   function merge(a,b){
     const o={...b,...a};o.q={...b.q};for(const k in a.q||{})if(!o.q[k]||a.q[k].n>=o.q[k].n)o.q[k]=a.q[k];
@@ -69,9 +79,16 @@ const Cloud=(()=>{
     merge,get ready(){return!!(C.url&&C.key)},get user(){return T},get state(){return state},
     /* 這台的紀錄被整份換掉：之前記的雲端版本不算數 */
     forget(){ep++},
-    init(c,cb,mk){if(mk)mark=mk;C={url:(c.url||"").replace(/\/+$/,""),key:c.key||""};on=cb||on;if(!this.ready)return;try{T=JSON.parse(localStorage.getItem(LS));R=T&&localStorage.getItem("bs-role")}catch{}state=T?"idle":"out"},
+    init(c,cb,mk){if(mk)mark=mk;C={url:(c.url||"").replace(/\/+$/,""),key:c.key||""};on=cb||on;if(!this.ready)return;try{T=JSON.parse(localStorage.getItem(LS));OK1=!!T;R=T&&localStorage.getItem("bs-role")}catch{}state=T?"idle":"out"},
     async sign(kind,email,password){const j=await call(kind==="up"?"/auth/v1/signup":"/auth/v1/token?grant_type=password",{method:"POST",body:JSON.stringify({email,password})},false);if(!j.access_token)return"confirm";keep(j);say("idle")},
-    async out(){try{await call("/auth/v1/logout",{method:"POST"})}catch{}keep(null);say("out")},
+    /* 只登出這台，其他裝置不動 */
+    async out(){try{await call("/auth/v1/logout?scope=local",{method:"POST"})}catch{}keep(null);this.quiet();say("out")},
+    /* 以前同步過、現在沒登入，又不是自己按登出的 */
+    lost(s){let q=null;try{q=localStorage.getItem("bs-out")}catch{}return this.ready&&!T&&!!s._sv&&!q},quiet(){try{localStorage.setItem("bs-out","1")}catch{}},
+    /* 同一台的另一個分頁存了紀錄：併進來，外觀和正在做的事維持這個分頁自己的 */
+    join:(s,o)=>({...s,...data(merge(s,o))}),
+    /* 另一個分頁登入、登出或換了憑證 */
+    other(){const s=peek();if(s?.refresh_token){if(s.refresh_token===T?.refresh_token)return;const was=T?.id;T=s;if(was!==s.id){try{R=localStorage.getItem("bs-role")}catch{}say("idle")}}else if(T&&OK1){T=R=null;say("out")}},LS,
     async sync(get,use){if(!this.ready||!T||busy)return;busy=true;say("busy");try{await once(get,use);last=Date.now();say(T?"ok":"out")}catch(e){say(T?"err":"out");throw e}finally{busy=false}},
     /* 做完題 8 秒後自動同步 */
     later(get,use,ms=8e3){if(!this.ready||!T)return;clearTimeout(timer);timer=setTimeout(async()=>{if(busy)return this.later(get,use);busy=true;try{await once(get,use);last=Date.now();say(T?"ok":"out")}catch{say(T?"err":"out")}finally{busy=false}},ms)},

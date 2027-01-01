@@ -7,13 +7,18 @@ const DAY=864e5, kbd=k=>el("kbd",{},k);
 /* 學習紀錄：存在這台裝置的瀏覽器 */
 let S={cards:{},q:{},term:null,saved:0,music:null,cram:null,exam:{},mode:"calm",step:{},theme:"auto",day:{},fav:{},sort:"order",log:[],pf:{},ex:null,exh:[],part:{}};
 try{S=Object.assign(S,JSON.parse(localStorage.getItem("bs")||"{}"))}catch{}
-const save=()=>{try{localStorage.setItem("bs",JSON.stringify(S))}catch{}badge();if(window.IXok)Cloud.later(()=>S,took)};
+let WROTE="";const put=()=>{try{localStorage.setItem("bs",WROTE=JSON.stringify(S))}catch{}};
+const save=()=>{put();badge();if(window.IXok)Cloud.later(()=>S,took)};
 /* 收藏、猜測、單科考試日期的最後一次動作（正＝加上，負＝拿掉），合併時才知道是刪掉的還是別台還沒有的 */
 const last1=(t,k,on)=>{(S.tg||={})[t+":"+k]=on?Date.now():-Date.now()};
 /* 雲端合併進來的紀錄：安靜收下，不重畫正在做的題目，也不再觸發一次上傳 */
-const took=m=>{S={...S,...m,ex:S.ex,cram:S.cram};try{localStorage.setItem("bs",JSON.stringify(S))}catch{}badge()};
+const took=m=>{S={...S,...m,ex:S.ex,cram:S.cram};put();badge()};
+/* 同一台電腦開兩個分頁：另一個分頁存了紀錄就併進來，才不會輪到這頁存檔時把它蓋掉 */
+const pull=()=>{let t=null;try{t=localStorage.getItem("bs")}catch{}if(!t||t===WROTE)return;WROTE=t;try{S=Cloud.join(S,JSON.parse(t));badge()}catch{}};
+addEventListener("storage",e=>{if(e.key==="bs")pull();else if(e.key===Cloud.LS)Cloud.other();else if(e.key==="bs-ep"&&e.newValue){/* 另一個分頁還原了備份：整份換掉，不能併 */LEAVE=null;try{S={...S,...JSON.parse(localStorage.getItem("bs"))}}catch{}location.reload()}});
+addEventListener("pageshow",e=>{if(e.persisted){pull();Cloud.other()}});document.addEventListener("visibilitychange",()=>{if(!document.hidden){pull();Cloud.ready&&Cloud.other()}});
 /* 記下這份紀錄已經包含雲端的哪一版（和紀錄存在同一格，不會對不起來） */
-const sv=v=>{S._sv=v;try{localStorage.setItem("bs",JSON.stringify(S))}catch{}};
+const sv=v=>{S._sv=v;put()};
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&window.IXok)Cloud.wake(()=>S,took)});addEventListener("online",()=>window.IXok&&Cloud.wake(()=>S,took));
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
 /* 複習排程用 ts-fsrs（FSRS 演算法）。設了考試時間時，下次複習不會排到考試之後 */
@@ -974,13 +979,13 @@ async function today1(){
 const V={
   cram,
   async home(){
-    if(S.mode==="sprint")return [el("h1",{class:"sr"},"衝刺"),...await Sprint.home()];
+    if(S.mode==="sprint")return [el("h1",{class:"sr"},"衝刺"),lostNote(),...await Sprint.home()];
     const {t,n,next,rest}=await today1();
     const old=Object.keys(S.q).length>=30&&Date.now()-(S.saved||0)>14*DAY,fresh=!S.me&&!Object.keys(S.q).length&&!Object.keys(S.step).length;
     const now=new Date();
     return [el("h1",{class:"sr"},"今天讀什麼"),
       el("div",{class:"mast"},el("span",{},`${now.getMonth()+1} 月 ${now.getDate()} 日　星期${"日一二三四五六"[now.getDay()]}`),(x=>x&&(fresh||EDIT)?el("a",{href:x.href},x.t,"　",el("b",{},(d=>d?`${x.est?"約":"還有"} ${d} 天`:"今天考")(dleft(x.at)))):null)(nextExam())),
-      termNote(),
+      lostNote(),termNote(),
       el("div",{class:"front"+(fresh||EDIT?" one":"")},fresh||EDIT?setup():cover(next,t),window.Cell?.L?Cell.scene({sid:lastRun()?.q[0]?.k.split("/")[0]||next?.s.id,done:minutesToday()>=(S.me?.min||30)}):null),
       fresh||EDIT?null:tourBox(next),
       fresh||EDIT?null:todaySide(n,next,t,rest),
@@ -1260,7 +1265,7 @@ const V={
       el("button",{onclick(){S.saved=Date.now();save();const a=el("a",{href:URL.createObjectURL(new Blob([JSON.stringify({kind:"block-study-backup",v:1,state:S,packs})],{type:"application/json"})),download:`block-study-${new Date().toISOString().slice(0,10)}.json`});a.click();say("已下載備份。")}},"下載備份"),
       el("h3",{},el("label",{for:"pr"},"還原備份")),el("p",{class:"mut"},"會取代這台裝置目前的學習紀錄。"),el("input",{type:"file",id:"pr",accept:".json",async onchange(){
         try{const p=JSON.parse(await this.files[0].text());if(p.kind!=="block-study-backup"||!p.state.cards||!p.state.q||!Array.isArray(p.packs))throw 0;
-          for(const k of p.packs)if(checkPack(k))throw 0;for(const k of p.packs)await tx("readwrite",s=>s.put(k));S={...S,exam:{},step:{},day:{},fav:{},log:[],pf:{},ex:null,exh:[],mode:"calm",...p.state,_sv:null};Cloud.forget();save();mode();await fresh("已還原備份。")}catch{say("無法還原：這不是本站的備份檔。",1)}}})];
+          for(const k of p.packs)if(checkPack(k))throw 0;for(const k of p.packs)await tx("readwrite",s=>s.put(k));S={...S,exam:{},step:{},day:{},fav:{},log:[],pf:{},ex:null,exh:[],mode:"calm",...p.state,_sv:null};Cloud.forget();save();try{localStorage.setItem("bs-ep",Date.now())}catch{}mode();await fresh("已還原備份。")}catch{say("無法還原：這不是本站的備份檔。",1)}}})];
   },
   async account(){
     const msg=el("p",{class:"msg","aria-live":"polite"}),u=Cloud.user,say=(t,e)=>{msg.className="msg"+(e?" err":"");msg.textContent=t};
@@ -1344,10 +1349,13 @@ addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()===
 $(".skip").onclick=e=>{e.preventDefault();main.focus()};
 /* 有新版：裝好以後才提醒，做題、考試、跑台途中先不跳出來 */
 let FRESH=false,LATER=0;
+/* 登入過期、被登出時說一聲，不然會以為還在同步 */
+const lostNote=()=>{if(!Cloud.lost(S))return null;const p=el("p",{class:"mut lost"},"這台已經登出，新的紀錄只存在這台。",el("a",{href:"#/account"},"重新登入"),el("button",{type:"button",class:"lnk",onclick(){Cloud.quiet();p.remove();Cloud.ready&&document.querySelector("#acc .lb")&&(document.querySelector("#acc .lb").textContent="登入")}},"知道了"));return p};
 const newVer=()=>{const o=document.querySelector(".newv"),b=/^#\/(run|sec|mix|weak|set|occ|go|station|win|surprise)\b|^#\/exam\/run/.test(location.hash);if(!FRESH||b||Date.now()<LATER){o?.remove();return}if(o)return;
   document.body.append(el("div",{class:"newv",role:"status"},el("span",{},"有新版可以用"),el("button",{type:"button",class:"pri",onclick(){save();location.reload()}},"更新"),el("button",{type:"button",class:"lnk",onclick(){LATER=Date.now()+36e5;newVer()}},"等一下")))};
 if("serviceWorker" in navigator&&location.protocol==="https:"){const sw=navigator.serviceWorker;let had=!!sw.controller,at=Date.now();
-  sw.addEventListener("controllerchange",()=>{if(had){FRESH=true;newVer()}had=true});
+  /* 這頁本來就是新版的話不用提醒 */
+  sw.addEventListener("controllerchange",async()=>{const h=had;had=true;if(h&&!(await caches.keys().catch(()=>[])).includes("67h-"+VER)){FRESH=true;newVer()}});
   addEventListener("load",()=>setTimeout(()=>sw.register("sw.js").then(r=>{const ask=()=>{if(Date.now()-at>6e5){at=Date.now();r.update().catch(()=>{})}};document.addEventListener("visibilitychange",()=>document.hidden||ask());setInterval(ask,18e5)}).catch(()=>{}),4000))}
-(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();window.IXr=1;roll();const acc=$("#acc"),lab=()=>{const t=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號";acc.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>';acc.append(el("span",{class:"lb"},t));acc.setAttribute("aria-label",t);acc.title=t;acc.dataset.s=Cloud.user?Cloud.state:"out"};try{Cloud.init(await get("data/cloud.json",1),lab,sv)}catch{}acc.hidden=!Cloud.ready;const bk=await Cloud.back();if(bk)V.fail=bk;lab();await window.Crew?.start();await Trust.regrade();Crowd.send();Trust.load().catch(()=>{});if(Cloud.user)Cloud.me().catch(()=>{});window.IXok=1;Cloud.sync(()=>S,m=>{took(m);route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
+(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await landed();await loadPacks();window.IXr=1;roll();const acc=$("#acc"),lab=()=>{const t=!Cloud.user?Cloud.lost(S)?"重新登入":"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號";acc.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>';acc.append(el("span",{class:"lb"},t));acc.setAttribute("aria-label",t);acc.title=t;acc.dataset.s=Cloud.user?Cloud.state:"out";/* 打開首頁以後才發現登入失效：補上那一行 */if(window.IXok&&/^#?\/?$/.test(location.hash)&&!document.querySelector(".lost")){const n=lostNote();n&&main.querySelector(".mast,h1")&&(main.querySelector(".mast")||main.querySelector("h1")).after(n)}else if(Cloud.user)document.querySelector(".lost")?.remove()};try{Cloud.init(await get("data/cloud.json",1),lab,sv)}catch{}acc.hidden=!Cloud.ready;const bk=await Cloud.back();if(bk)V.fail=bk;lab();await window.Crew?.start();await Trust.regrade();Crowd.send();Trust.load().catch(()=>{});if(Cloud.user)Cloud.me().catch(()=>{});window.IXok=1;Cloud.sync(()=>S,m=>{took(m);route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
   document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});if(early)Find.open();await Cell.start();await visit()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();
