@@ -1,0 +1,19 @@
+怎麼選藥
+  猜菌
+    肺：肺鏈
+    尿：大腸桿菌
+    腦：三合一
+  特殊菌
+    MRSA：vanco
+    ESBL：carbapenem
+  這個人
+    懷孕
+    G6PD
+    QT
+  黴菌
+    麴：vori
+    毛黴：ampho＋刀
+  免疫
+    CNI：腎
+    mTOR：血脂
+    TNF：先驗結核

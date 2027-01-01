@@ -141,6 +141,13 @@
    "對。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "集尿管愈靠近腎乳頭，間細胞愈少",
+   "篩狀區是乳頭管的開口形成的",
+   "緻密斑是較窄較高的遠端腎小管細胞",
+   "腎的間質組織從皮質到髓質愈來愈多",
+   "集尿管的暗細胞有單一條初級纖毛"
   ]
  },
  {
@@ -596,6 +603,12 @@
    "對。",
    "對。",
    "對。"
+  ],
+  "ozh": [
+   "有血管張力素轉化酶",
+   "secrete renin",
+   "是特化的平滑肌",
+   "expressed in afferent arteriole"
   ]
  },
  {
@@ -666,7 +679,7 @@
   "id": "re-9-50",
   "source": "考古（107 年）",
   "num": 50,
-  "stem": "The formation of trigon is the incorporation of mesonephric duct and .",
+  "stem": "The formation of trigon is the incorporation of mesonephric duct and ____.",
   "options": [
    "Ureter",
    "Urethra",

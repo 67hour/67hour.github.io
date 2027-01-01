@@ -650,6 +650,11 @@
    "無髓軸突也躺在許旺細胞的溝裡。",
    "包一束的叫 **perineurium**；epineurium 包整條。",
    ""
+  ],
+  "ozh": [
+   "無髓鞘軸突外面沒有 Schwann 細胞",
+   "包住每條神經束的構造叫神經外膜",
+   "一條有髓鞘軸突由好幾個 Schwann 細胞包住"
   ]
  },
  {
@@ -700,7 +705,7 @@
   "id": "nv-18-13",
   "source": "考古（ANS 四）",
   "num": 13,
-  "stem": "Neuroglia that engulf and destroy microbes and cellular debris in the CNS are the .",
+  "stem": "Neuroglia that engulf and destroy microbes and cellular debris in the CNS are the ____.",
   "options": [
    "astrocytes",
    "microglial cells",

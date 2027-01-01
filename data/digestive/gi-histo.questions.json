@@ -206,6 +206,12 @@
    "是，讓黏膜自己動。",
    "",
    "是，血管中膜。"
+  ],
+  "ozh": [
+   "Arrector pili muscle",
+   "Muscularis mucosa",
+   "食道前三分之一的肌層",
+   "Muscularis in the wall of blood vessel"
   ]
  },
  {
@@ -228,6 +234,12 @@
    "",
    "對，所以摸起來粗粗的。",
    "對，在溝的兩側。"
+  ],
+  "ozh": [
+   "唇的外面是薄皮膚",
+   "唇的內面，真皮有漿黏液腺",
+   "絲狀乳頭蓋著高度角化的複層鱗狀上皮",
+   "輪廓乳頭的側面有味蕾"
   ]
  },
  {
@@ -737,6 +749,12 @@
    "對，但不只這個。",
    "對，但不只這個。",
    ""
+  ],
+  "ozh": [
+   "in mixed units",
+   "漿液細胞在周邊",
+   "crescent-shaped groups",
+   "all of the above"
   ]
  },
  {
@@ -803,6 +821,12 @@
    "對，保護食道交界。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "壁細胞有小管",
+   "Mucus-secreting cells predominant in cardiac glands",
+   "主細胞分泌消化酵素 pepsin 和脂肪酶",
+   "幽門腺有漿液分泌細胞，也有神經內分泌細胞"
   ]
  },
  {
@@ -869,6 +893,12 @@
    "是 M 細胞下方的樹突細胞和巨噬細胞。",
    "是軟骨和結締組織的細胞。",
    ""
+  ],
+  "ozh": [
+   "在大腸的 Lieberkühn 隱窩裡",
+   "是抗原呈現細胞",
+   "manufacture and release chondroitin sulfate",
+   "manufacture and release lysozymes"
   ]
  },
  {
@@ -891,6 +921,12 @@
    "迴腸的杯狀細胞比前段多。",
    "",
    "腸腺都伸到黏膜肌層附近，不能用來分。"
+  ],
+  "ozh": [
+   "黏膜下層有腺體",
+   "杯狀細胞很少",
+   "有培氏斑",
+   "Lieberkühn 隱窩往下到黏膜肌層的一半"
   ]
  },
  {
@@ -957,6 +993,12 @@
    "對（只看小腸），但不只這個。",
    "對，但不只這個。",
    ""
+  ],
+  "ozh": [
+   "Brunner 腺只在十二指腸的黏膜下層",
+   "杯狀細胞在小腸遠端最多",
+   "十二指腸在上腹部，大部分在腹膜後",
+   "All of the above"
   ]
  },
  {
@@ -965,7 +1007,7 @@
   "num": 38,
   "stem": "Which of the following depiction is incorrect?",
   "options": [
-   "triated ducts elongated granules are enclosed in the infoldings",
+   "Striated ducts: elongated granules are enclosed in the infoldings",
    "The striated ducts are located between a secretory acinus and a larger duct",
    "Excretory ducts, which are the larger ducts that empty into the oral cavity",
    "Mucous cells have a pyramidal shape, with a relatively wide basal surface facing the basal lamina and a small apical surface facing the lumen of the acinus"
@@ -979,6 +1021,12 @@
    "對（中間還有閏管）。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "紋狀管：內摺裡包著長條的顆粒",
+   "紋狀管在分泌腺泡和較大的導管之間",
+   "排泄管是較大的導管，通到口腔",
+   "黏液細胞是錐形，基底面寬、朝向基底層，頂面小、朝向腺泡腔"
   ]
  },
  {
@@ -1001,6 +1049,12 @@
    "是環**咽**肌的功勞，不是完整的一圈骨骼肌層。",
    "",
    "是疏鬆結締組織。"
+  ],
+  "ozh": [
+   "黏膜肌層是上皮和黏膜下層的分界",
+   "環狀骨骼肌層形成食道上括約肌",
+   "漿膜和腸繫膜、腹腔的內襯相連",
+   "Lamina propria composed of smooth muscle"
   ]
  },
  {
@@ -1067,6 +1121,12 @@
    "對。",
    "",
    "對。"
+  ],
+  "ozh": [
+   "主細胞分泌消化酵素 pepsin 和脂肪酶",
+   "壁細胞有小管",
+   "幽門腺有漿液分泌細胞，也有神經內分泌細胞",
+   "Mucus-secreting cells predominate in cardiac glands"
   ]
  },
  {

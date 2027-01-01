@@ -1,0 +1,1466 @@
+[
+ {
+  "id": "as-entt-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "病人右耳聽不清楚。Weber 偏右，右耳 Rinne 骨傳導大於氣傳導。哪一種？",
+  "options": [
+   "右耳感音性",
+   "右耳傳導性",
+   "左耳傳導性",
+   "正常"
+  ],
+  "answer": 1,
+  "explain": "右耳**外面的聲音進不來**，骨傳來的就更清楚。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "Weber 會偏左。",
+   "",
+   "Weber 會偏左。",
+   "不正常。"
+  ]
+ },
+ {
+  "id": "as-entt-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "良性陣發性姿勢性眩暈最主要的原因是？",
+  "options": [
+   "內淋巴水腫",
+   "前庭神經發炎",
+   "耳石掉進半規管",
+   "小腦中風"
+  ],
+  "answer": 2,
+  "explain": "最多在**後半規管**，因為位置最低。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "梅尼爾。",
+   "前庭神經炎。",
+   "",
+   "會走不了。"
+  ]
+ },
+ {
+  "id": "as-entt-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "鼻塞噴藥用了三個月，愈噴愈塞。最適合？",
+  "options": [
+   "停掉，改鼻噴類固醇",
+   "換更強的去充血劑",
+   "馬上手術",
+   "吃抗生素"
+  ],
+  "answer": 0,
+  "explain": "**藥物性鼻炎**，血管反彈擴張。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "更糟。",
+   "先停藥。",
+   "不是感染。"
+  ]
+ },
+ {
+  "id": "as-entt-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "58 歲男性抽菸喝酒嚼檳榔，左頸 3 cm 硬塊兩個月不痛。第一步？",
+  "options": [
+   "直接切開拿掉",
+   "抗生素三週再說",
+   "觀察半年",
+   "頭頸內視鏡加細針抽吸"
+  ],
+  "answer": 3,
+  "explain": "多半是**頭頸癌轉移**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "可能把癌撒開。",
+   "太久。",
+   "太久。",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "單側聲帶麻痺的病人，治療主要目的不包括？",
+  "options": [
+   "改善聲音",
+   "馬上做氣切才能呼吸",
+   "減少喝水嗆到",
+   "讓聲帶靠近中間"
+  ],
+  "answer": 1,
+  "explain": "**兩側**麻痺才會塞住要氣切。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "是。",
+   "",
+   "是。",
+   "是方法。"
+  ]
+ },
+ {
+  "id": "as-entt-o97",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "請問耳部構造哪一些對聽力傳導有著不可缺的角色?",
+  "options": [
+   "鼓膜",
+   "外耳道",
+   "聽小骨",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "聲音要靠**外耳道 → 鼓膜 → 聽小骨**傳進內耳，哪裡壞都是傳導性聽損。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o102",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "關於突發性耳聾的敘述，何者為非？",
+  "options": [
+   "俗稱耳中風，表示病因均與內耳微血管病變有關",
+   "有治療黃金時期，越早接受治療恢復情形愈佳",
+   "診斷標準為 72 小時內，相鄰 3 個檢查頻率的感音性聽力都下降 30 分貝以上",
+   "目前首選是類固醇，可以口服、靜脈或耳膜內注射"
+  ],
+  "answer": 0,
+  "explain": "突發性耳聾**多半找不到原因**（病毒、血管、免疫都有可能）；兩週內用類固醇。標準：三天內連續三個頻率掉 30 分貝。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 C 寫「聽力閾值超過 30 分貝」，老毛病也會這樣，要看的是**掉了多少**，已改正。D 原寫「耳膜內注射效果優於其他」，證據不支持，會變成兩個錯，也已改。"
+ },
+ {
+  "id": "as-entt-o103",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "關於耳鼻喉頭頸部的異物急診，以下描述何者錯誤？",
+  "options": [
+   "對於活體耳道異物如昆蟲等，最好是先讓它不要在耳道內造成傷害，再以工具取出",
+   "喉部異物是台灣地區耳鼻喉科急診最常見的病例",
+   "小兒氣道異物為耳鼻喉急診中非常棘手。亦有可能致死之嚴重情況，處理過程中必須完全仰賴耳鼻喉科醫師的專業，不需要其他專科如麻醉科的協助",
+   "小兒氣管異物於取出後，必須當場繼續檢查同側近端及對側支氣管，以避免有多重氣管異物的情形"
+  ],
+  "answer": 2,
+  "explain": "小孩氣管異物要**耳鼻喉和麻醉科一起**。活蟲先用油或酒精弄不動再夾。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-entt-o104",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "關於外傷引起的耳鼻急症，以下描述何者錯誤?",
+  "options": [
+   "頭部外傷導致顳骨骨折(Temporal bone fracture)，縱型(Longitudunal)骨折造成之傷害通常比橫斷型(Transverse)骨折嚴重，因前者較會傷及內耳",
+   "若患者因鼻部外傷立刻被送至急診，X 光或電腦斷層上見到單純性鼻骨骨折(Nasal bone fracture, simple type)，可先等 1-2 周待傷處消腫後再進行復位",
+   "喉部外傷造成甲狀軟骨骨折(Thyroid cartilage fracture)，先確認患者呼吸道是否有壓迫導致呼吸困難，不須立刻做甲狀軟骨骨折復位固定術",
+   "因大型爆炸性燒傷（如八仙塵爆事件）之急診患者，耳鼻喉科醫師需先注意呼吸道的確保及供應足夠的水分及氧氣"
+  ],
+  "answer": 0,
+  "explain": "**橫斷型**顳骨骨折比較嚴重：傷內耳、面神經；縱型較多，多是傳導性聽損。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-entt-o105",
+  "source": "歷屆考古",
+  "num": 35,
+  "stem": "關於深頸部感染的描述，何者錯誤?",
+  "options": [
+   "側頸椎(C-spine lateral view)x 光檢查可見 Thumb sign 為強力診斷依據",
+   "頸部電腦斷層(CT)檢查可見深頸部筋膜間隙(Deep cervical fascia space)呈現膿瘍堆積，可影響側咽(parapharyngeal)、後頸(retropharyngeal)，甚至往下延伸至縱膈腔(mediastinum)",
+   "因深頸部筋膜間隙的延伸性及膿瘍形成的組織腫脹，病況進展十分迅速。必須提醒病人有呼吸道阻塞等致命風險，不要以為當時沒有呼吸困難症狀便掉以輕心",
+   "口腔內的感染如扁桃腺發炎、齒源感染、血糖控制不佳的糖尿病患者，都可能是造成深頸部感染的潛在因子"
+  ],
+  "answer": 0,
+  "explain": "側頸 X 光**拇指徵是會厭炎**；深頸感染看椎前軟組織變寬，要做打藥 CT。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-entt-o106",
+  "source": "歷屆考古",
+  "num": 36,
+  "stem": "關於單側聲帶麻痹何者為是?",
+  "options": [
+   "以治療聲音為主",
+   "可打脂肪增加聲帶容量",
+   "喉整形術置入矽狀物有助於發音",
+   "甲狀腺或肺部手術可能造成",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "單側聲帶麻痺：**聲音沙啞、會嗆**，要查胸腔和甲狀腺；打脂肪或放矽膠推過去。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o107",
+  "source": "歷屆考古",
+  "num": 37,
+  "stem": "關於雙側聲帶麻痹何者為是",
+  "options": [
+   "以呼吸順暢為主",
+   "通常聲音不會太沙啞",
+   "嚴重者需要氣管切開",
+   "可切除杓狀軟骨或聲帶側拉，來增加呼吸順暢",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "雙側聲帶麻痺：聲音還好，但**會喘**，先顧呼吸道。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o108",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "關於喉頭腫瘤何者為是?",
+  "options": [
+   "良性腫瘤以乳突瘤最多",
+   "惡性腫瘤治療多以 CCRT 器官保留為主",
+   "聲帶不能動的喉癌至少是 T3，聲音和呼吸要小心評估",
+   "食道氣管廔管有助於病人的無喉發音",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "喉部良性最多**乳突瘤**（HPV 6、11）；喉癌盡量保留喉；**聲帶不能動就是 T3 以上**。T3 很多還是可以用同步放化療保喉，喉已經沒功能或侵犯到外面才全喉切除。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "note": "原題的 C 寫「有聲帶麻痺通常建議全喉切除」，現在不是這樣，所以改掉。"
+ },
+ {
+  "id": "as-entt-o110",
+  "source": "歷屆考古",
+  "num": 40,
+  "stem": "有關於聲帶息肉或結節何者為是？",
+  "options": [
+   "常見於聲音的濫用或誤用",
+   "聲帶結節的患者常需要語言治療",
+   "聲帶淋巴水腫較常見於抽菸患者",
+   "現多用喉頭顯微手術治療",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "聲帶結節是**用聲過度**，先語言治療；抽菸的人是 Reinke 水腫。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o111",
+  "source": "歷屆考古",
+  "num": 41,
+  "stem": "慢性中耳炎耳膜破孔最常用來修補的材料為",
+  "options": [
+   "紙片",
+   "皮膚",
+   "顳肌膜",
+   "肌肉"
+  ],
+  "answer": 2,
+  "explain": "補耳膜用**顳肌膜**，就在旁邊、薄又好活。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "小洞才暫時用",
+   "會長膽脂瘤",
+   "",
+   "太厚"
+  ]
+ },
+ {
+  "id": "as-entt-o112",
+  "source": "歷屆考古",
+  "num": 42,
+  "stem": "下列哪一種中耳炎具侵蝕周圍骨質並有可能造成顏面神經麻痺及顱內併發症？",
+  "options": [
+   "具圓狀形耳膜破孔之慢性中耳炎",
+   "積液性中耳炎",
+   "急性中耳炎",
+   "膽脂瘤性慢性中耳炎"
+  ],
+  "answer": 3,
+  "explain": "**膽脂瘤**會咬骨頭：聽小骨、面神經、內耳、腦膜，要開刀。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "中央穿孔比較安全",
+   "沒有發燒，只是悶",
+   "急性，抗生素",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o113",
+  "source": "歷屆考古",
+  "num": 43,
+  "stem": "急性中耳炎常見致病菌種為",
+  "options": [
+   "Haemophilus influenza 及 Streptococcus pneumonia",
+   "Pseudomonas aeruginosa",
+   "大腸桿菌",
+   "黴菌"
+  ],
+  "answer": 0,
+  "explain": "急性中耳炎：**肺炎鏈球菌、流感桿菌、Moraxella**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "外耳炎、糖尿病",
+   "少見",
+   "外耳道"
+  ]
+ },
+ {
+  "id": "as-entt-o114",
+  "source": "歷屆考古",
+  "num": 44,
+  "stem": "哪一條神經通過中耳腔與味覺有關？",
+  "options": [
+   "Recurrent nerve",
+   "Vagal nerve",
+   "Chorda tympani nerve",
+   "Spinal accessory nerve"
+  ],
+  "answer": 2,
+  "explain": "**鼓索神經**穿過中耳，管舌前三分之二味覺；中耳手術後可能味覺怪。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "管聲帶",
+   "管喉和內臟",
+   "",
+   "管肩膀"
+  ]
+ },
+ {
+  "id": "as-entt-o116",
+  "source": "歷屆考古",
+  "num": 46,
+  "stem": "治療及診斷阻塞性唾液腺炎的利器為",
+  "options": [
+   "Sialendoscopy",
+   "Sialo-MRI",
+   "Cone beam CT",
+   "Sialogram"
+  ],
+  "answer": 0,
+  "explain": "唾液腺結石用**唾液腺內視鏡**，看得到又拿得出來。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "只看不能治",
+   "只看不能治",
+   "老方法，只能看"
+  ]
+ },
+ {
+  "id": "as-entt-o118",
+  "source": "歷屆考古",
+  "num": 48,
+  "stem": "先天性小兒呼吸道阻塞第一名為",
+  "options": [
+   "Laryngomalacia",
+   "Vocal palsy",
+   "Subglottic stenosis",
+   "Asthma"
+  ],
+  "answer": 0,
+  "explain": "嬰兒喉部喘鳴第一名：**軟喉症（laryngomalacia）**，趴著比較好，多半一歲半前自己好。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "第二",
+   "第三",
+   "不是先天"
+  ]
+ },
+ {
+  "id": "as-entt-o120",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "軟喉症的呼吸音為",
+  "options": [
+   "Inspiratory stridor",
+   "Expiratory stridor",
+   "Biphasic stridor",
+   "Wheezing"
+  ],
+  "answer": 0,
+  "explain": "聲帶以上塞是**吸氣**喘鳴；聲門下是雙相；下面的氣道是吐氣。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "胸腔內的氣道",
+   "聲門下",
+   "小支氣管"
+  ]
+ },
+ {
+  "id": "as-entt-o119",
+  "source": "歷屆考古",
+  "num": 49,
+  "stem": "嬰幼兒呼吸道最狹窄處在",
+  "options": [
+   "Vocal cord",
+   "Cricoid",
+   "Nasal airway",
+   "Trachea"
+  ],
+  "answer": 1,
+  "explain": "小孩呼吸道最窄在**環狀軟骨（cricoid）**，大人在聲門。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "是大人",
+   "",
+   "不是",
+   "不是"
+  ]
+ },
+ {
+  "id": "as-entt-o122",
+  "source": "歷屆考古",
+  "num": 52,
+  "stem": "美尼爾氏病(Meniere’s Disease)之診斷要件(diagnosis criteraia)為下列何者？",
+  "options": [
+   "耳鳴(Tinnitus)+聽力減損(Hearing loss)+頭痛(Headache)",
+   "聽力減損(Hearing loss)+暈眩(Vertigo)+頭痛(Headache)",
+   "暈眩(Vertigo)+耳鳴(Tinnitus)+聽力減損(Hearing loss)",
+   "暈眩(Vertigo)+耳鳴(Tinnitus)+頭痛(Headache)"
+  ],
+  "answer": 2,
+  "explain": "梅尼爾：**暈（20 分到數小時）＋耳鳴＋低頻聽損**，耳朵脹。內淋巴水腫。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "少了暈",
+   "少了耳鳴",
+   "",
+   "少了聽損"
+  ]
+ },
+ {
+  "id": "as-entt-o123",
+  "source": "歷屆考古",
+  "num": 53,
+  "stem": "正常耳膜與聽小骨對聲音的法大作用(impedance matching)主要是靠",
+  "options": [
+   "Hydraulic effect and occlusion effect",
+   "Lever action and cancel effect",
+   "Occlusion effect and cancel effect",
+   "Hydraulic effect and lever action"
+  ],
+  "answer": 3,
+  "explain": "中耳把聲音放大約 22 倍：**鼓膜大、卵圓窗小（水壓）＋槓桿**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "沒有 occlusion effect",
+   "沒有 cancel effect",
+   "都不是",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o124",
+  "source": "歷屆考古",
+  "num": 54,
+  "stem": "良性一過性姿勢性暈眩(benign paroxysmal positional vertigo；BPPV)之病因(cause)主要是",
+  "options": [
+   "內淋巴水腫(Endolymphatic hydrops)",
+   "耳石脫落(Dislodged otoliths)",
+   "細菌感染(Bacterial infection)",
+   "前庭神經炎(Vestibular neuritis)"
+  ],
+  "answer": 1,
+  "explain": "**耳石掉到半規管**（多半後半規管），轉頭暈不到一分鐘。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "是梅尼爾",
+   "",
+   "是內耳炎",
+   "暈好幾天"
+  ]
+ },
+ {
+  "id": "as-entt-o134",
+  "source": "歷屆考古",
+  "num": 64,
+  "stem": "下列有關良性陣發性位置性暈眩(benign paroxysmal positional vertigo)的敘述，何者錯誤？",
+  "options": [
+   "病變部位在後半規管",
+   "因姿勢改變誘發，持續時間小於一分鐘",
+   "治療以藥物治療為主",
+   "復健療法有效"
+  ],
+  "answer": 2,
+  "explain": "BPPV 靠**復位術（Epley）**，不是吃藥。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-entt-o126",
+  "source": "歷屆考古",
+  "num": 56,
+  "stem": "常見造成急性鼻竇炎的病原體中，何種細菌是源自牙齒的感染？",
+  "options": [
+   "肺炎鏈球菌(Streptococcus pneumoniae)",
+   "流行嗜血桿菌(Haemophilus influenzae)",
+   "金黃色葡萄球菌(Staphylococcus aureus)",
+   "厭氧菌（anaerobic bacteria）"
+  ],
+  "answer": 3,
+  "explain": "牙齒來的鼻竇炎多是**厭氧菌**，臭、單側。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "最常見的社區感染",
+   "第二常見",
+   "慢性、住院",
+   ""
+  ],
+  "note": "回憶版答案寫 C，但牙源性以口腔厭氧菌為主，改成 D。"
+ },
+ {
+  "id": "as-entt-o127",
+  "source": "歷屆考古",
+  "num": 57,
+  "stem": "臨床上發現單側鼻竇炎的可能病因是？",
+  "options": [
+   "植牙感染",
+   "鼻腔異物",
+   "黴菌感染",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "單側鼻竇炎不尋常：**植牙、異物、黴菌球、腫瘤**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o128",
+  "source": "歷屆考古",
+  "num": 58,
+  "stem": "鼻出血最常見發生的部位是？",
+  "options": [
+   "後鼻孔",
+   "中鼻甲",
+   "下鼻甲",
+   "鼻中膈"
+  ],
+  "answer": 3,
+  "explain": "流鼻血九成在**鼻中膈前面（Kiesselbach）**。捏鼻翼、頭往前。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "老人、高血壓，比較難止",
+   "少",
+   "少",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o129",
+  "source": "歷屆考古",
+  "num": 59,
+  "stem": "最晚發育的副鼻竇是？",
+  "options": [
+   "額竇(frontal sinus)",
+   "篩竇(ethmoid sinus)",
+   "上頷竇(maxillary sinus)",
+   "蝶竇(sphenoid sinus)"
+  ],
+  "answer": 0,
+  "explain": "**額竇**最晚，約 6–7 歲才開始、青春期長好。上頷竇和篩竇一出生就有。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "出生就有",
+   "出生就有",
+   "約 3 歲"
+  ]
+ },
+ {
+  "id": "as-entt-o148",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which of the following does not drain into the middle meatus?",
+  "options": [
+   "Frontal sinuses",
+   "Anterior ethmoid sinuses",
+   "Maxillary sinuses",
+   "Sphenoid sinuses"
+  ],
+  "answer": 3,
+  "explain": "**蝶竇**開在上鼻道後面（蝶篩隱窩）；中鼻道：額竇、前篩、上頷竇；淚管開在下鼻道。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不開口到中鼻道？",
+  "ozh": [
+   "額竇",
+   "前篩竇",
+   "上頷竇",
+   "蝶竇"
+  ]
+ },
+ {
+  "id": "as-entt-o130",
+  "source": "歷屆考古",
+  "num": 60,
+  "stem": "過敏性鼻炎的治療藥物，比較不建議長期連續使用的是？",
+  "options": [
+   "H1 antihistamines",
+   "Cromolyn",
+   "Intranasal decongestant",
+   "Intranasal corticosteroid"
+  ],
+  "answer": 2,
+  "explain": "**去充血噴劑**超過 5–7 天會反彈（藥物性鼻炎）。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "可以長期",
+   "可以長期",
+   "",
+   "可以長期，是首選"
+  ]
+ },
+ {
+  "id": "as-entt-o131",
+  "source": "歷屆考古",
+  "num": 61,
+  "stem": "治療周圍前庭病變所引起的暈眩，在急性期(acute phase)緩解之後，接下來應該怎麼做最為適當？",
+  "options": [
+   "繼續使用 vestibular suppressive 藥物",
+   "前庭復健手術或前庭運動(vestibular rehabilitation or exercise)",
+   "破壞性手術療法(ablative surgery)",
+   "年齡是影響前庭功能障礙恢復中最重要的決定因素，因此年長者不考慮前庭復健"
+  ],
+  "answer": 1,
+  "explain": "急性期過了要**停止暈藥、早點動、做前庭復健**，老人也一樣有效。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "會拖慢恢復",
+   "",
+   "最後才考慮",
+   "老人也有效"
+  ]
+ },
+ {
+  "id": "as-entt-o132",
+  "source": "歷屆考古",
+  "num": 62,
+  "stem": "臨床上常見的暈眩病人中，哪一類需要避免含有或產生 tyramine 的食物如起司、巧克力、紅酒、番茄？",
+  "options": [
+   "Meniere’s disease 梅尼爾氏症",
+   "Vertebrobasilary artery insufficiency 脊椎基底動脈循環不全",
+   "Migraine associated vertigo 偏頭痛相關暈眩",
+   "Psychophysiological dizziness 心理生理性暈眩"
+  ],
+  "answer": 2,
+  "explain": "偏頭痛性眩暈避開 **tyramine**：起司、巧克力、紅酒。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "要少鹽、少咖啡因",
+   "看血管",
+   "",
+   "看心理"
+  ]
+ },
+ {
+  "id": "as-entt-o133",
+  "source": "歷屆考古",
+  "num": 63,
+  "stem": "若患者出現以下何種情形應考慮中樞病灶？",
+  "options": [
+   "方向變換眼振（direction-changing nystagmus）",
+   "向下眼振(down-beating nystagmus)",
+   "無固視抑制(failure of fixation suppression)時",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "中樞的眼振：**會換方向、往下跳、盯著看也不停**。周邊的盯著看會變少。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o98",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "一個人要維持身體動靜態的平衡需要那些系統互相協同配合?",
+  "options": [
+   "視覺系統",
+   "前庭系統",
+   "本體感覺系統",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "平衡靠三樣：**眼睛、前庭、本體覺**，少一樣還行，少兩樣就倒。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o135",
+  "source": "歷屆考古",
+  "num": 65,
+  "stem": "下列何種疾病或情況較易引起雙側性前庭功能低下？",
+  "options": [
+   "梅尼爾氏症(Meniere’s disease)",
+   "前庭神經元炎(Vestibular neuronitis)",
+   "胺基糖苷類中毒症(Aminoglycoside intoxication)",
+   "聽神經瘤(acoustic neuroma)"
+  ],
+  "answer": 2,
+  "explain": "**Aminoglycoside** 兩邊前庭一起壞：走路晃、看東西跳，不一定暈。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "多半單側",
+   "單側",
+   "",
+   "單側"
+  ]
+ },
+ {
+  "id": "as-entt-o125",
+  "source": "歷屆考古",
+  "num": 55,
+  "stem": "下列何者為藥物性耳毒症(ototoxicity)之誘發因素(predisposing factor)？",
+  "options": [
+   "藥在血中濃度低(low serum drug level)",
+   "腎功能衰竭(renal failure)",
+   "正常體溫(normal body temperature)",
+   "藥的總劑量低(low total drug dosage)"
+  ],
+  "answer": 1,
+  "explain": "耳毒性藥：**腎不好、劑量高、用很久、合併 loop 利尿劑、發燒**都更危險。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "高才會",
+   "",
+   "發燒才會",
+   "總量高才會"
+  ]
+ },
+ {
+  "id": "as-entt-o136",
+  "source": "歷屆考古",
+  "num": 66,
+  "stem": "6 歲兒童打鼾 3 年、張嘴呼吸、白天嗜睡，做了整夜睡眠檢查。怎樣確定有呼吸中止症？",
+  "options": [
+   "呼吸障礙指數(RDI)>5",
+   "以側頸 X 光或鼻咽內視鏡檢查是否有腺樣體增生阻塞",
+   "呼吸障礙指數(RDI)>1",
+   "以上皆非"
+  ],
+  "answer": 2,
+  "explain": "小孩呼吸中止標準比較嚴：**AHI ≥1** 就算；大人要 ≥5。首選是扁桃腺腺樣體切除。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "是大人的標準",
+   "只看得到大不大",
+   "",
+   "C 對"
+  ]
+ },
+ {
+  "id": "as-entt-o137",
+  "source": "歷屆考古",
+  "num": 67,
+  "stem": "睡眠外科手術前常施行 Friedman stage 作為是否適合手術之參考，請問此 stage 是如何斷定？",
+  "options": [
+   "軟式鼻咽內視鏡檢查並 Muller 視手法",
+   "扁桃腺大小、舌根位置及 BMI",
+   "頭顱測量術(cephalometry)",
+   "藥物誘導睡眠內視鏡檢查"
+  ],
+  "answer": 1,
+  "explain": "Friedman 分期看**扁桃腺大小、舌根位置、BMI**，預測 UPPP 有沒有用。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "看塌陷位置",
+   "",
+   "看骨架",
+   "看塌陷位置"
+  ]
+ },
+ {
+  "id": "as-entt-o138",
+  "source": "歷屆考古",
+  "num": 68,
+  "stem": "有關懸雍垂顎咽成形術(Uvulopalatopharyngoplasty，UPPP)之敘述，何者為非？",
+  "options": [
+   "UPPP 手術是治療阻塞型睡眠呼吸中止症的最常用手術方式",
+   "UPPP 最被詬病的是術後高合併症與低成功率",
+   "UPPP 的預後因素中，Friedman stage 是可靠的因子",
+   "UPPP 術後無法再使用陽壓呼吸器治療"
+  ],
+  "answer": 3,
+  "explain": "UPPP 術後**還可以戴 CPAP**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o139",
+  "source": "歷屆考古",
+  "num": 69,
+  "stem": "阻塞型睡眠呼吸中止症的治療方式為何？",
+  "options": [
+   "連續陽壓呼吸器",
+   "呼吸軟組織及骨架手術",
+   "止鼾牙套",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "睡眠呼吸中止：**CPAP（首選）、減重、口內牙套、手術**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o140",
+  "source": "歷屆考古",
+  "num": 70,
+  "stem": "有關阻塞型睡眠呼吸中止症患者外科治療實證醫學的證據敘述中，何者為非？",
+  "options": [
+   "若僅單以鼻部手術來治療阻塞型睡眠呼吸中止症，有 33%左右患者可成功治療",
+   "單以懸雍垂顎咽成形術(Uvulopalatopharyngoplasty，UPPP)，可能有 40%以上成效",
+   "顏面正顎手術(Maxillomandibular advancement)之手術成功率約 85%",
+   "由於多數阻塞型睡眠呼吸中止症患者均有上呼吸道之多層次多部位阻塞(multi-level obstructions)，因此以多層次多部位手術(multi-level surgery)治療，其效果可達 65%以上的手術成功率"
+  ],
+  "answer": 0,
+  "explain": "只開鼻子**很少治好呼吸中止**（約 <20%），但可以讓 CPAP 比較好戴。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-entt-o101",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "關於急性外傷性耳膜穿孔(Acute eardrum perforation)，下列敘述何者為非?",
+  "options": [
+   "可能因至鹽水看蜂炮，火花噴濺進入耳道引起",
+   "也可能因臉部遭外力重擊（如：被打耳光）導致",
+   "保持耳膜傷口清潔十分重要",
+   "必須立刻進行手術以挽救聽力"
+  ],
+  "answer": 3,
+  "explain": "外傷耳膜破**九成自己會好**：保持乾燥，等三個月，不隨便點藥。**很髒、有感染**要用不傷耳朵的抗生素耳滴；**很暈或聽力掉很多**要馬上給耳鼻喉科看。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "as-entt-o121",
+  "source": "歷屆考古",
+  "num": 51,
+  "stem": "有關正常耳蝸對不同頻率的感受性之敘述，下列何者正確",
+  "options": [
+   "耳蝸之基底部(base)對高頻音(high frequency)感受較佳",
+   "耳蝸之基底部(base)對低頻音(low frequency)感受較佳",
+   "耳蝸之頂部(apex)對高頻音(high frequency)感受較佳",
+   "耳蝸之頂部（apex）對高、低頻音感受一樣好"
+  ],
+  "answer": 0,
+  "explain": "耳蝸**底部聽高頻、頂部聽低頻**。老化和噪音先傷底部，所以先聽不到高音。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "底部是高頻",
+   "頂部是低頻",
+   "頂部只對低頻敏感"
+  ],
+  "note": "原題 D「頂部對低頻感受較佳」也是對的，會有兩個答案，所以改了 D。"
+ },
+ {
+  "id": "as-entt-o143",
+  "source": "歷屆考古",
+  "num": 73,
+  "stem": "頸部淋巴結分區，下列何者為非？",
+  "options": [
+   "Level Ia（頦下）lateral border → digastric muscle anterior belly",
+   "Level II posterior border → SCM posterior border",
+   "Level IV inferior border → clavicle",
+   "Level VI inferior border → hyoid bone"
+  ],
+  "answer": 3,
+  "explain": "第 VI 區（中央）**上到舌骨、下到胸骨上切跡**。甲狀腺癌最先到這裡。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "原題的 A、B 界線寫得不對（二腹肌前腹是 Ia 的**兩側**；第 II 區前緣是莖突舌骨肌），已改正。"
+ },
+ {
+  "id": "as-entt-o144",
+  "source": "歷屆考古",
+  "num": 75,
+  "stem": "根據 2016 ATA thyroid cancer guideline，下列超音波特徵並不屬於 high suspicious？",
+  "options": [
+   "Irregular margin",
+   "Hypoechoic solid without suspicious feature",
+   "Microcalcification",
+   "Taller than wide"
+  ],
+  "answer": 1,
+  "explain": "甲狀腺結節**低回音但沒有其他惡性特徵**是中度；高度懷疑還要加：邊不整、微鈣化、高大於寬。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-entt-p1",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "What space（箭頭所指位置）？",
+  "options": [
+   "Carotid space",
+   "Parotid space",
+   "Posterior cervical space",
+   "Perivertebral space",
+   "Parapharyngeal space"
+  ],
+  "answer": 4,
+  "explain": "夾在**咽部（內側）和嚼肌區（外側）中間**、三角形、裡面都是脂肪的是 **parapharyngeal space（咽旁間隙）**。腫瘤把它**往哪邊推**，就知道腫瘤從哪裡來。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "裝頸動脈的鞘，在更後面",
+   "在最外側、耳朵前下方",
+   "在脖子後外側",
+   "包著頸椎",
+   ""
+  ],
+  "image": "assets/pic/neck1.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "箭頭所指的位置是哪一個間隙？",
+  "ozh": [
+   "頸動脈間隙",
+   "腮腺間隙",
+   "後頸間隙",
+   "椎旁間隙",
+   "咽旁間隙"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原題是 CT，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p2",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "What space is the lesion（箭頭所指）in?",
+  "options": [
+   "Perivertebral space",
+   "Pharyngeal mucosal space",
+   "Retropharyngeal space",
+   "Carotid space",
+   "Visceral space"
+  ],
+  "answer": 4,
+  "explain": "舌骨以下，**氣管、食道、甲狀腺**被包在同一個空間，叫 **visceral space（臟器間隙）**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "包著頸椎",
+   "下頸部已經沒有咽黏膜了",
+   "在食道後面薄薄一層",
+   "在兩旁的血管鞘",
+   ""
+  ],
+  "image": "assets/pic/neck2.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "箭頭所指的病灶在哪一個間隙？",
+  "ozh": [
+   "椎旁間隙",
+   "咽黏膜間隙",
+   "咽後間隙",
+   "頸動脈間隙",
+   "臟器間隙"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原題是 CT，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p3",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial T2-weighted MRI image",
+   "Lesion at pharyngeal mucosal space",
+   "Lesion with homogeneous signal intensity",
+   "Lesion could be nasopharyngeal carcinoma"
+  ],
+  "answer": 0,
+  "explain": "看**脊髓外面那圈水（CSF）**：水是**黑的＝T1**，水是**白的＝T2**。這張水是黑的、脂肪很亮，是 **T1**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "",
+   "對：病灶在咽黏膜，把空氣擠歪",
+   "對：整塊顏色一樣",
+   "對：鼻咽癌最愛長在 Rosenmüller fossa"
+  ],
+  "image": "assets/pic/npc.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 T2 加權 MRI",
+   "病灶在咽黏膜間隙",
+   "病灶訊號均勻",
+   "病灶可能是鼻咽癌"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p4",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "關於下圖的敘述何者錯誤？（病灶在咽部和頸椎之間，把呼吸道往前推）",
+  "options": [
+   "Axial CT image, post-contrast",
+   "Lesion with lower density than muscle",
+   "Airway is pushed by the lesion",
+   "Lesion in perivertebral space",
+   "Lesion could be abscess"
+  ],
+  "answer": 3,
+  "explain": "病灶在**咽部後面、頸椎前面**，是 **retropharyngeal space（咽後間隙）的膿瘍**，不是椎旁間隙。危險的是它往下可以**一路流到縱隔腔**，小孩會流口水、脖子不敢動。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：血管是亮的，有打顯影劑",
+   "對：比旁邊的肌肉暗一點",
+   "對：呼吸道被擠歪了",
+   "",
+   "對：發燒、脖子痛，加上低密度的一塊，先想到膿"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/LargeRetroAbsTra.png/960px-LargeRetroAbsTra.png",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LargeRetroAbsTra.png",
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 CT，有打顯影劑",
+   "病灶的密度比肌肉低",
+   "呼吸道被病灶推開",
+   "病灶在椎旁間隙",
+   "病灶可能是膿瘍"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。原題有「邊緣顯影」和「病灶裡有空氣」兩個選項，這張配圖看不清楚，已改寫。"
+ },
+ {
+  "id": "as-entt-p5",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial CT image, post-contrast",
+   "Lesion in left posterior cervical space of infrahyoid neck",
+   "Lesion with well-defined margin",
+   "Lesion with heterogeneous enhancement",
+   "Lesion could be nerve sheath tumor"
+  ],
+  "answer": 1,
+  "explain": "病灶把**頸動脈往前內側推**，長在血管旁邊，是 **carotid space（頸動脈間隙）**；後頸間隙還要再更後外側。舌骨以下的這一段只剩**迷走神經（第 10 對）**，旁邊還有**交感神經鏈**；第 9、11、12 對在舌骨上面就離開了。長在這裡的腫瘤先想**神經鞘瘤**和**副神經節瘤**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：頸部血管是亮的",
+   "",
+   "對：邊緣清楚",
+   "對：裡面有亮有暗",
+   "對：神經鞘瘤"
+  ],
+  "image": "assets/pic/csch.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 CT，有打顯影劑",
+   "病灶在舌骨下頸部的左側後頸間隙",
+   "病灶邊緣清楚",
+   "病灶顯影不均勻",
+   "病灶可能是神經鞘瘤"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p6",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Pre-contrast CT in soft tissue window",
+   "Lesions with fluid density",
+   "Lesions in both sides",
+   "Lesions involving several suprahyoid neck spaces"
+  ],
+  "answer": 1,
+  "explain": "病灶的黑度**和皮下脂肪一樣**，是**脂肪密度**（約 −100 HU），不是水（約 0 HU）。多發的**脂肪瘤（lipoma）**。看 CT 先拿旁邊的皮下脂肪來比。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：血管不亮，沒打顯影劑",
+   "",
+   "對：兩邊都有",
+   "對：嚼肌區、咽旁、腮腺旁都有"
+  ],
+  "image": "assets/pic/lipo2.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "沒打顯影劑的 CT，軟組織窗",
+   "病灶是液體密度",
+   "病灶在兩側",
+   "病灶侵犯好幾個舌骨上的間隙"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p7",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial T1-weighted MR image, pre-contrast",
+   "Lesion with blurred margin",
+   "Lesion with fat content",
+   "Lesion in perivertebral space",
+   "Could be lipoma"
+  ],
+  "answer": 1,
+  "explain": "T1 上**和皮下脂肪一樣亮、邊緣清清楚楚**，是**脂肪瘤**。邊緣模糊要擔心發炎或惡性。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：CSF 是黑的、脂肪是亮的",
+   "",
+   "對：和皮下脂肪一樣亮",
+   "對：在頸椎旁的肌肉裡",
+   "對"
+  ],
+  "image": "assets/pic/peri.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 T1 加權 MRI，沒打顯影劑",
+   "病灶邊緣模糊",
+   "病灶含有脂肪",
+   "病灶在椎旁間隙",
+   "可能是脂肪瘤"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p8",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "How to describe this lesion（箭頭所指）?",
+  "options": [
+   "Lesion with fat content",
+   "Lesion with ill-defined margin",
+   "Linear lesion with enhancement",
+   "Linear lesion with high density, suspect calcification"
+  ],
+  "answer": 3,
+  "explain": "**還沒打顯影劑就和骨頭一樣白**，是**鈣化**（或魚刺之類的異物）。「顯影（enhancement）」一定要**有打顯影劑**才能說。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "脂肪在 CT 是暗的",
+   "邊緣很清楚",
+   "沒打顯影劑，不能說是顯影",
+   ""
+  ],
+  "image": "assets/pic/calc.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "箭頭所指的病灶要怎麼描述？",
+  "ozh": [
+   "含脂肪的病灶",
+   "邊緣不清楚的病灶",
+   "有顯影的線狀病灶",
+   "高密度的線狀病灶，懷疑是鈣化"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p9",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial T2-weighted MR image",
+   "Lesion with well-defined margin",
+   "Lesion at left side",
+   "Lesion in masticator space",
+   "Could be benign tumor"
+  ],
+  "answer": 2,
+  "explain": "橫切影像是**從腳往頭看**，所以**畫面左邊是病人的右邊**。這顆在病人的**右側**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：CSF 是白的",
+   "對：邊緣清楚",
+   "",
+   "對：在下頷骨旁的嚼肌裡",
+   "對：清楚、均勻"
+  ],
+  "image": "assets/pic/mast1.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 T2 加權 MRI",
+   "病灶邊緣清楚",
+   "病灶在左側",
+   "病灶在嚼肌間隙",
+   "可能是良性腫瘤"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "as-entt-p10",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "關於下圖的敘述何者錯誤？",
+  "options": [
+   "Axial CT image, post-contrast",
+   "Lesion in right masticator space",
+   "Lesion with well-defined margin",
+   "Lesion with ring enhancement",
+   "Lesion could be abscess"
+  ],
+  "answer": 2,
+  "explain": "**邊緣糊糊的、外圈顯影、中間是水**，是**發炎的膿瘍**，多半從**下排臼齒**來，病人會**嘴巴張不開（trismus）**。",
+  "tags": [
+   "耳鼻喉：聽力、暈、鼻子、聲音、頭頸"
+  ],
+  "why": [
+   "對：血管是亮的",
+   "對：畫面左邊是病人的右邊",
+   "",
+   "對：外圈亮、中間暗",
+   "對：常從爛掉的牙齒來"
+  ],
+  "image": "assets/pic/mast2.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "關於下圖的敘述何者錯誤？",
+  "ozh": [
+   "橫切面 CT，有打顯影劑",
+   "病灶在右側嚼肌間隙",
+   "病灶邊緣清楚",
+   "病灶有環狀顯影",
+   "病灶可能是膿瘍"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ }
+]

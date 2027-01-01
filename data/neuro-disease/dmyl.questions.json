@@ -1,0 +1,726 @@
+[
+ {
+  "id": "nd-dmyl-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "多發性硬化最常見的型態是？",
+  "options": [
+   "原發進行型",
+   "復發緩解型",
+   "次發進行型",
+   "一次就好"
+  ],
+  "answer": 1,
+  "explain": "約 **85%** 一開始是發作、好轉、再發作。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "約一成。",
+   "",
+   "前一型久了變的。",
+   "那比較像 ADEM。"
+  ]
+ },
+ {
+  "id": "nd-dmyl-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "關於 Devic 病（NMOSD），哪一項錯誤？",
+  "options": [
+   "AQP4 抗體很專一",
+   "脊髓病灶常超過三節",
+   "用 interferon-β 可以預防復發",
+   "常有嚴重、甚至兩眼的視神經炎"
+  ],
+  "answer": 2,
+  "explain": "MS 的 **interferon** 會讓 NMOSD 變差。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "nd-dmyl-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "高燒、脖子硬、右手沒力、視乳突水腫。最適合的順序？",
+  "options": [
+   "血液培養→抗生素加類固醇→CT→再決定穿刺",
+   "腰椎穿刺→抗生素→CT",
+   "CT→腰椎穿刺→等結果→抗生素",
+   "MRI→抗生素"
+  ],
+  "answer": 0,
+  "explain": "**抗生素不等影像**。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "",
+   "會腦疝。",
+   "太慢。",
+   "太慢。"
+  ]
+ },
+ {
+  "id": "nd-dmyl-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "22 歲女性兩週來幻覺、嘴巴一直嚼、癲癇、體溫忽高忽低。MRI 正常。最該再找？",
+  "options": [
+   "子宮肌瘤",
+   "肺結核",
+   "甲狀腺結節",
+   "卵巢畸胎瘤"
+  ],
+  "answer": 3,
+  "explain": "**抗 NMDA 接受器腦炎**，切掉畸胎瘤會好很多。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "沒關係。",
+   "不像。",
+   "不是首要。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-dmyl-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "關於腸病毒 71 型重症，哪一項正確？",
+  "options": [
+   "只在冬天流行",
+   "嗜睡、肌躍型抽搐是前兆",
+   "最怕侵犯大腦皮質造成失語",
+   "糞便不會傳染"
+  ],
+  "answer": 1,
+  "explain": "**腦幹腦炎**會讓心肺一下子垮掉。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "台灣多在 4～9 月。",
+   "",
+   "是腦幹。",
+   "口水和糞便都會。"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o90",
+  "source": "歷屆考古 105",
+  "num": 17,
+  "stem": "以下何者是 lumbar puncture 的禁忌？",
+  "options": [
+   "Female",
+   "Elderly",
+   "Encephalitis",
+   "Brain abscess"
+  ],
+  "answer": 3,
+  "explain": "**腦膿瘍、一邊有腫塊、視乳突水腫**時不能先做腰椎穿刺，會腦疝。先照 CT。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "可以做",
+   "可以做",
+   "腦炎正要抽 CSF",
+   ""
+  ]
+ },
+ {
+  "id": "nd-dmyl-o106",
+  "source": "歷屆考古 105",
+  "num": 38,
+  "stem": "Which of the following is not the function of astrocyte？",
+  "options": [
+   "maintain blood-brain barrier",
+   "regulate ion, nutrient, and dissolved gas concentration",
+   "form scar tissue after injury",
+   "myelinate CNS axons"
+  ],
+  "answer": 3,
+  "explain": "中樞的髓鞘由 **oligodendrocyte** 做；星狀細胞顧血腦屏障、離子、疤。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是星狀細胞的工作？",
+  "ozh": [
+   "維持血腦屏障",
+   "調節離子、養分、氣體",
+   "受傷後形成疤",
+   "幫中樞軸突包髓鞘"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o22",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "關於 viral encephalitis 的敘述，以下何者為真？",
+  "options": [
+   "在腰椎穿刺的脊髓液檢體可見到壓力略微上升，白血球則主要為多核球表現（PMN）",
+   "像是 Japanese B encephalitis、West Nile virus 等黃病毒屬的傳播主要為藉由蚊子的叮咬",
+   "死亡率最高的是 HSV（human simplex virus）-1 & HSV-2，容易以侵犯枕葉為起始表現",
+   "以上皆非"
+  ],
+  "answer": 1,
+  "explain": "日本腦炎、西尼羅病毒是**黃病毒**，靠蚊子。病毒性腦炎的 CSF 以**淋巴球**為主；HSV-1 咬**顳葉**。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "是淋巴球為主",
+   "",
+   "先咬**顳葉**，不是枕葉",
+   "B 對"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o24",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "有關腸病毒 71 型的敘述，以下何者為非？",
+  "options": [
+   "一年四季都有，夏天盛行，並且在發病前就有傳染力",
+   "會出現手足口症狀，並且容易造成神經系統的傷害",
+   "目前是以預防為主要對策，並無有效的疫苗或藥物",
+   "以上皆是"
+  ],
+  "answer": 2,
+  "explain": "EV71 會傷腦幹、神經。臺灣 **2023 年起有 EV71 疫苗**（自費）。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "note": "考古當年沒有疫苗，答案是 D（都對）。現在有疫苗，錯的是 C。",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o54",
+  "source": "歷屆考古 103",
+  "num": 15,
+  "stem": "What is the most common form of multiple sclerosis (MS)?",
+  "options": [
+   "Relapsing remitting MS",
+   "Primary progressive MS",
+   "Secondary progressive MS",
+   "Benign MS"
+  ],
+  "answer": 0,
+  "explain": "八成五以上一開始是**復發緩解型（RRMS）**。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "",
+   "約一成多",
+   "是 RRMS 幾年後轉過來的",
+   "不是正式的主要分型"
+  ],
+  "zh": "多發性硬化最常見的是哪一型？",
+  "ozh": [
+   "復發緩解型",
+   "原發進行型",
+   "次發進行型",
+   "良性"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o56",
+  "source": "歷屆考古 103",
+  "num": 17,
+  "stem": "Which of the following is NOT a choice for long-term prevention of multiple sclerosis?",
+  "options": [
+   "Corticosteroids",
+   "Interferon beta-1a",
+   "Natalizumab",
+   "Glatiramer acetate",
+   "All of the above are choices"
+  ],
+  "answer": 0,
+  "explain": "類固醇只救**急性發作**，不能預防復發。長期用 interferon-β、glatiramer、natalizumab、ocrelizumab。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不能用來長期預防多發性硬化？",
+  "ozh": [
+   "Corticosteroids",
+   "Interferon beta-1a",
+   "Natalizumab",
+   "Glatiramer acetate",
+   "以上都可以選"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o78",
+  "source": "歷屆考古 103",
+  "num": 60,
+  "stem": "About the Devic’s disease, which is NOT true?",
+  "options": [
+   "Optic neuritis is common prodrome of the Devic’s disease",
+   "AQP4 Ab is specific to Devic’s disease",
+   "High signal T2 lesions in brain MRI are often seen",
+   "Short relapsing time and poor prognosis are the difference to MS"
+  ],
+  "answer": 2,
+  "explain": "NMO 打**視神經和脊髓**（連續三節以上），大腦 MRI 早期常是正常的。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 Devic 病，哪一句不對？",
+  "ozh": [
+   "常先視神經炎",
+   "AQP4 抗體很專一",
+   "腦部 MRI 常看到 T2 高訊號病灶",
+   "復發間隔短、預後比 MS 差"
+  ],
+  "note": "現在知道 NMOSD 也會有腦部病灶（最後區、下視丘、第三腦室旁），但位置和 MS 不同。"
+ },
+ {
+  "id": "nd-dmyl-o79",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "What does “Dawson’s finger” indicate in MRI",
+  "options": [
+   "An acute cerebral abscess",
+   "An acute demyelinating plaque in multiple sclerosis",
+   "A finger like necrosis of astrocytoma",
+   "A congenital cyclopia"
+  ],
+  "answer": 1,
+  "explain": "**Dawson's finger**：MS 的斑塊沿著腦室旁的小靜脈，像手指插向腦室。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "是環狀顯影",
+   "",
+   "不是",
+   "不是"
+  ],
+  "zh": "MRI 看到 Dawson's finger 代表什麼？",
+  "ozh": [
+   "急性腦膿瘍",
+   "多發性硬化的脫髓鞘斑塊",
+   "星狀細胞瘤的指狀壞死",
+   "先天獨眼"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o88",
+  "source": "歷屆考古 105",
+  "num": 15,
+  "stem": "About the neuromyelitis optica spectrum disorder (NMOSD), which one is not the true?",
+  "options": [
+   "More common in Asia people than Caucasian",
+   "An autoimmune disease mainly driven by T cell activation in peripheral blood",
+   "AQP4-IgG is a specific marker",
+   "Poor prognosis than multiple sclerosis",
+   "Related to other autoimmune disease"
+  ],
+  "answer": 1,
+  "explain": "NMOSD 主角是 **B 細胞做的 AQP4 抗體**，不是 T 細胞；所以用 rituximab，不用 interferon。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 NMOSD，哪一句不對？",
+  "ozh": [
+   "亞洲人比白人多",
+   "主要由周邊 T 細胞活化造成的自體免疫病",
+   "AQP4-IgG 是專一標記",
+   "預後比 MS 差",
+   "和其他自體免疫病有關"
+  ],
+  "note": "原題 B、C 重複，C 改成抗體。"
+ },
+ {
+  "id": "nd-dmyl-o91",
+  "source": "歷屆考古 105",
+  "num": 18,
+  "stem": "細菌性腦膜炎的 CSF data 何者為非？",
+  "options": [
+   "WBC 100-5000/mm3",
+   "Neutrophil predominant",
+   "Protein 100-1000mg/dL",
+   "Glucose>100mg/dL"
+  ],
+  "answer": 3,
+  "explain": "細菌性腦膜炎：白血球上千、**嗜中性球**、蛋白高、**糖低（<40）**。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-dmyl-o124",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "According to 2010 McDonald criteria, which is not common location brain lesion in MS?",
+  "options": [
+   "Spinal cord",
+   "Juxtacortical",
+   "Periventricular",
+   "Cortical",
+   "Infra-tentorial"
+  ],
+  "answer": 3,
+  "explain": "四個地方找兩個：**腦室旁、皮質旁、幕下、脊髓**。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "依 2010 McDonald 準則，哪一個不是 MS 常見的病灶位置？",
+  "ozh": [
+   "脊髓",
+   "皮質旁",
+   "腦室旁",
+   "皮質",
+   "幕下"
+  ],
+  "note": "2017 年版把**皮質**也算進去（皮質和皮質旁合成一項）；2024 年版再加視神經。考古照 2010。"
+ },
+ {
+  "id": "nd-dmyl-o125",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which is not the poor prognosis factor of MS",
+  "options": [
+   "Female",
+   "Old age",
+   "Early disability",
+   "High relapsing rate",
+   "Incomplete remission"
+  ],
+  "answer": 0,
+  "explain": "MS 預後差：**男生、年紀大才發病、很快失能、復發多、恢復不完全**。女生比較好。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是 MS 預後差的因子？",
+  "ozh": [
+   "女性",
+   "年紀大",
+   "早期失能",
+   "復發率高",
+   "恢復不完全"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o126",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "Which of the following statements of immunological neurological disease is not true?",
+  "options": [
+   "Those diseases happen not only in central nerve system but also peripheral system.",
+   "T cell and B cell are involved in such pathomechanism",
+   "The medical treatments are the same in all immune-mediated diseases",
+   "T cell-mediated immune response can be a possible pathogenesis in multiple sclerosis",
+   "Circulating antibodies could be isolated in some diseases"
+  ],
+  "answer": 2,
+  "explain": "每種免疫神經病用的藥**不一樣**：interferon 對 MS 好，對 NMOSD 反而更壞。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於免疫性神經疾病，哪一句錯？",
+  "ozh": [
+   "中樞和周邊都會發生",
+   "T 細胞和 B 細胞都有份",
+   "所有免疫病的治療都一樣",
+   "MS 可能是 T 細胞免疫反應造成",
+   "有些病可以找到抗體"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o145",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the following laboratory study is included in the McDonald Criteria for the diagnosis of multiple sclerosis?",
+  "options": [
+   "Somatosensory evoker potential",
+   "Visual evoked potential",
+   "Auditory evoked potential",
+   "CSF study",
+   "Blink reflex"
+  ],
+  "answer": 3,
+  "explain": "McDonald 準則收了 **CSF 的寡株帶（oligoclonal band）**，可以代替「時間多次」。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "沒有收",
+   "2010 版沒有收",
+   "沒有收",
+   "",
+   "沒有收"
+  ],
+  "zh": "哪一個檢查列在 McDonald 診斷準則？",
+  "ozh": [
+   "體感覺誘發電位",
+   "視覺誘發電位",
+   "聽覺誘發電位",
+   "腦脊髓液",
+   "眨眼反射"
+  ],
+  "note": "回憶版答案寫 E，眨眼反射沒有列在準則裡，改成 D。"
+ },
+ {
+  "id": "nd-dmyl-o147",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Which one of the following features about multiple sclerosis is correct?",
+  "options": [
+   "More prevalent in Caucasians and people living in temperate area then in Asians.",
+   "More often in young male.",
+   "A chronic, inflammatory, demyelinating disease that affects the peripheral nervous system.",
+   "CSF analysis may show elevated protein and marked pleocytosis.",
+   "Coldness can transiently worsen symptoms."
+  ],
+  "answer": 0,
+  "explain": "MS 在**白人、溫帶、年輕女性**比較多。熱會讓症狀變重。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "",
+   "是年輕**女性**",
+   "是**中樞**",
+   "細胞只多一點，很多就不像 MS",
+   "是**熱**（Uhthoff）"
+  ],
+  "zh": "關於多發性硬化，哪一個對？",
+  "ozh": [
+   "白人和溫帶居民比亞洲人多",
+   "年輕男性多",
+   "影響周邊神經的慢性發炎脫髓鞘病",
+   "CSF 蛋白高、細胞明顯增多",
+   "冷會讓症狀暫時變差"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o148",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which one of the following features about multiple sclerosis is correct?",
+  "options": [
+   "An autoimmunological disease not related to the environment.",
+   "A central nerve demyelinating disease, caused by T cell activation.",
+   "Related to virus infection, such as HIV.",
+   "Co-stimulation molecule is unnecessary, only the TCR engagement, to induce a cell-mediated immune response.",
+   "Optic nerve could not be involved in MS."
+  ],
+  "answer": 1,
+  "explain": "MS 是 **T 細胞被活化**後鑽進中樞，把髓鞘當敵人。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "和維生素 D、抽菸、EBV 都有關",
+   "",
+   "有關的是 EBV",
+   "一定要第二訊號",
+   "視神經常常先中"
+  ],
+  "zh": "關於多發性硬化，哪一個對？",
+  "ozh": [
+   "和環境無關的自體免疫病",
+   "T 細胞活化造成的中樞脫髓鞘病",
+   "和 HIV 感染有關",
+   "只要 TCR 結合就好，不用共同刺激",
+   "不會侵犯視神經"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o149",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Which of the followings should be considered as a differential diagnosis of multiple sclerosis?",
+  "options": [
+   "Lyme’s disease",
+   "Neurosarcoidosis",
+   "Behcet syndrome",
+   "HIV infection",
+   "All the above should be considered"
+  ],
+  "answer": 4,
+  "explain": "像 MS 的還有：**萊姆病、神經類肉瘤、Behçet、HIV、梅毒、NMOSD、狼瘡**。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "多發性硬化要和哪些病鑑別？",
+  "ozh": [
+   "萊姆病",
+   "神經類肉瘤病",
+   "Behçet 症候群",
+   "HIV 感染",
+   "以上都要考慮"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o150",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "CSF oligoclonal bands may be seen in patients with?",
+  "options": [
+   "subacute sclerosing panencephalitis",
+   "neurosyphilis",
+   "multiple sclerosis",
+   "CNS lymphoma",
+   "All of the above"
+  ],
+  "answer": 4,
+  "explain": "**寡株帶不是 MS 專有**：神經梅毒、SSPE、中樞淋巴瘤也有。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "CSF 寡株帶可能出現在哪些病？",
+  "ozh": [
+   "亞急性硬化性全腦炎",
+   "神經梅毒",
+   "多發性硬化",
+   "中樞神經淋巴瘤",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o87",
+  "source": "歷屆考古 105",
+  "num": 14,
+  "stem": "Which is not common finding in MS?",
+  "options": [
+   "Oligoclonal band of IgG in CSF",
+   "Abnormal VEP",
+   "Pleocytosis in CSF",
+   "Elevated total protein in CSF"
+  ],
+  "answer": 2,
+  "explain": "MS 的 CSF 細胞**不太多**（<50）；很多就要想感染或別的病。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是 MS 常見的發現？",
+  "ozh": [
+   "CSF 有 IgG 寡株帶",
+   "視覺誘發電位異常",
+   "CSF 細胞明顯增多",
+   "CSF 總蛋白略高"
+  ]
+ },
+ {
+  "id": "nd-dmyl-o23",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "關於兹卡病毒的敘述，下列何者為真？",
+  "options": [
+   "會發生小頭症（microcephalia）的後遺症，主要是因爲影響 Nogo 的過度抑制與神經的發育形成有關",
+   "臺灣目前沒有任何病例，也未列為法定傳染病",
+   "一旦被傳染，發病率極高，藉由蚊子（mosquitoes of the Aedes genus）傳播",
+   "盛行地區在中美洲，目前尙未有有效的治療藥物"
+  ],
+  "answer": 3,
+  "explain": "茲卡：伊蚊傳播，**八成沒症狀**，也會性傳染、母傳胎兒（小頭症），沒有疫苗和藥。",
+  "tags": [
+   "脫髓鞘、腦膜炎和腦炎"
+  ],
+  "why": [
+   "是直接殺神經幹細胞",
+   "臺灣有境外病例，也是法定傳染病",
+   "大多沒症狀",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ }
+]

@@ -1,0 +1,540 @@
+[
+ {
+  "id": "si-flui-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "35 公斤的小孩禁食，照 4-2-1 規則每小時要多少維持輸液？",
+  "options": [
+   "55 mL",
+   "140 mL",
+   "95 mL",
+   "75 mL"
+  ],
+  "answer": 3,
+  "explain": "40 ＋ 20 ＋ 15 ＝ **75**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "少算。",
+   "每公斤都給 4 就錯了。",
+   "那是 55 公斤。",
+   ""
+  ]
+ },
+ {
+  "id": "si-flui-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "幽門狹窄的嬰兒一直吐。血液最可能是？",
+  "options": [
+   "高氯性代謝性酸中毒",
+   "低氯低鉀代謝性鹼中毒",
+   "呼吸性鹼中毒",
+   "高血鉀代謝性酸中毒"
+  ],
+  "answer": 1,
+  "explain": "吐掉 **HCl**，腎臟又為了留鈉丟掉鉀和氫。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "那是拉肚子。",
+   "",
+   "沒有過度呼吸。",
+   "相反。"
+  ]
+ },
+ {
+  "id": "si-flui-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "血鈉 108 的病人補了一天變成 128，三天後四肢癱、不能說話，只剩眼睛會動。原因？",
+  "options": [
+   "腦水腫",
+   "新的中風",
+   "滲透壓髓鞘溶解",
+   "癲癇後麻痺"
+  ],
+  "answer": 2,
+  "explain": "一天升了 **20**，太快。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "那是鈉降太快。",
+   "時間對不上。",
+   "",
+   "不會這麼久。"
+  ]
+ },
+ {
+  "id": "si-flui-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "休克病人：手腳冰冷、頸靜脈鼓、心音遠、兩邊呼吸音正常。哪一型？",
+  "options": [
+   "阻塞性",
+   "分布性",
+   "低血容",
+   "神經性"
+  ],
+  "answer": 0,
+  "explain": "**心包膜填塞**把心臟包住，血進不來。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "",
+   "手腳熱。",
+   "頸靜脈是扁的。",
+   "心跳慢、皮膚熱。"
+  ]
+ },
+ {
+  "id": "si-flui-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "哪一種情況「不能」放主動脈氣球幫浦？",
+  "options": [
+   "心肌梗塞後心因性休克",
+   "急性二尖瓣逆流",
+   "等開刀的左主幹病變",
+   "主動脈瓣逆流"
+  ],
+  "answer": 3,
+  "explain": "舒張期充氣會把更多血**推回左心室**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "常見適應症。",
+   "適合。",
+   "可以。",
+   ""
+  ]
+ },
+ {
+  "id": "si-flui-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "輸血 10 分鐘後，病人發抖、腰痛、尿變紅。第一步？",
+  "options": [
+   "給退燒藥，繼續輸",
+   "馬上停止輸血",
+   "放慢速度",
+   "給 furosemide 繼續輸"
+  ],
+  "answer": 1,
+  "explain": "**ABO 不合**的急性溶血。停掉、換管路、輸液，核對血袋。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "會害死他。",
+   "",
+   "還是在輸錯的血。",
+   "不是水太多。"
+  ]
+ },
+ {
+  "id": "si-flui-o183",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "55 kg、禁食（NPO）的病人，依 Holliday-Segar 法，每天需要多少維持點滴（mL）？",
+  "options": [
+   "1800",
+   "2000",
+   "2200",
+   "2400"
+  ],
+  "answer": 2,
+  "explain": "**100×10＋50×10＋20×35＝2200 mL**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "少了",
+   "少了",
+   "",
+   "多了"
+  ]
+ },
+ {
+  "id": "si-flui-o182",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "有關靜脈輸液（intravenous fluid）的成分（每公升），何者為非？",
+  "options": [
+   "Lactated Ringer’s：Na 130 mEq，K 4 mEq，dextrose 0",
+   "D5W：Na 0，K 0，dextrose 50 g",
+   "D5／0.45NS：Na 77 mEq，K 4 mEq，dextrose 50 g",
+   "NS：Na 154 mEq，K 0，dextrose 0"
+  ],
+  "answer": 2,
+  "explain": "D5／0.45NS **沒有鉀**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-flui-o172",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "哪些是脫水（dehydration）常見的表現？（1）尿比重＜1.010　（2）體溫 38 ℃　（3）頸靜脈膨脹　（4）皮膚溼冷　（5）脈搏 110 次／分　（6）尿量少",
+  "options": [
+   "1、2、5",
+   "2、3、6",
+   "1、3、5",
+   "2、5、6",
+   "3、5、6"
+  ],
+  "answer": 3,
+  "explain": "脫水：**體溫高、心跳快、尿少又濃**，皮膚乾、頸靜脈扁。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "尿會變濃",
+   "頸靜脈會扁",
+   "都相反",
+   "",
+   "頸靜脈會扁"
+  ]
+ },
+ {
+  "id": "si-flui-o173",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "有關血液、電解質的敘述，何者正確？",
+  "options": [
+   "人體細胞外液比細胞內液多",
+   "鈣是細胞外液最主要陽離子",
+   "鉀是細胞內液最主要陽離子",
+   "成人體內水分比例比嬰兒高",
+   "氯是細胞內液最多的陰離子"
+  ],
+  "answer": 2,
+  "explain": "細胞**裡**最多是**鉀、磷酸根**；外面是**鈉、氯**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "細胞**內**占三分之二",
+   "是鈉",
+   "",
+   "嬰兒水分更多",
+   "是磷酸根"
+  ]
+ },
+ {
+  "id": "si-flui-o174",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "下列電解質數據何者不在正常範圍內？",
+  "options": [
+   "血鉀 4.2 mEq/L",
+   "血鈉 142 mEq/L",
+   "血鈣 6.0 mg/dl",
+   "血鎂 2.0 mg/dL",
+   "血磷 3.6 mg/dl"
+  ],
+  "answer": 2,
+  "explain": "血鈣正常 **8.5–10.5 mg／dL**，6 太低，手腳抽筋。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "正常",
+   "正常",
+   "",
+   "正常",
+   "正常"
+  ]
+ },
+ {
+  "id": "si-flui-o184",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "50 kg 男性（全身水分約體重的 60%），血鈉 123 mEq/L，給予 1 L normal saline，血鈉大約上升多少？",
+  "options": [
+   "1.0 mEq/L",
+   "3.0 mEq/L",
+   "6.2 mEq/L",
+   "10 mEq/L"
+  ],
+  "answer": 0,
+  "explain": "1 L 食鹽水讓血鈉上升 ＝（154 − 123）÷（全身水 30 ＋ 1）＝ **1 mEq/L**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "",
+   "太多",
+   "是只看 154 除以體重",
+   "太快會傷腦"
+  ],
+  "note": "考古沒寫性別所以有兩個答案（男 1.00、女 1.19）；這裡補成男性，並把其他選項改掉。"
+ },
+ {
+  "id": "si-flui-o16",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "下列對於出血性休克的處理何者不當？",
+  "options": [
+   "給予大量輸液",
+   "輸血",
+   "找出出血點並加壓止血",
+   "給予升壓藥"
+  ],
+  "answer": 3,
+  "explain": "流血先**補水、輸血、壓住**，不要先給升壓藥。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-flui-o167",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "Which of the following statements about hemodynamic profiles is correct?",
+  "options": [
+   "Hypovolemic hypotension revealed high cardiac output",
+   "Cardiogenic hypotension revealed low central venous pressure",
+   "Left heart failure revealed low PCWP",
+   "Vasogenic hypotension revealed low CVP"
+  ],
+  "answer": 3,
+  "explain": "血管擴張型（敗血、過敏）：**CVP 低、心輸出量初期高**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "是低",
+   "是高",
+   "是高",
+   ""
+  ],
+  "zh": "關於血流動力學，哪句對？",
+  "ozh": [
+   "低血容積時心輸出量高",
+   "心因性時 CVP 低",
+   "左心衰竭時 PCWP 低",
+   "血管擴張型時 CVP 低"
+  ]
+ },
+ {
+  "id": "si-flui-o170",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "下列敘述何者正確？",
+  "options": [
+   "左心的 preload 看 PCWP",
+   "左心的 afterload 看 PVR",
+   "右心的 afterload 看 SVR",
+   "左心的 preload 看 CVP"
+  ],
+  "answer": 0,
+  "explain": "左心**前負荷看 PCWP**、後負荷看 SVR；右心前負荷看 CVP、後負荷看 PVR。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "",
+   "是 SVR",
+   "是 PVR",
+   "是右心"
+  ]
+ },
+ {
+  "id": "si-flui-o160",
+  "source": "歷屆考古 107",
+  "num": 8,
+  "stem": "關於循環系統，以下何者為非?",
+  "options": [
+   "心臟有左右心室，分別負擔體循環及肺循環的工作",
+   "肺循環指的是將缺氧血送到肺部進行氣體交換，變成充氧血回到心臟",
+   "無論體型大小，每個人的心輸出量至少要 5 L/min 以上才足夠",
+   "血液中的含氧量和血紅素濃度、血氧飽和度都有關係",
+   "休克的定義是全身組織灌流不足，跟血壓沒有絕對關係"
+  ],
+  "answer": 2,
+  "explain": "心輸出量要看**體型**（心指數 2.5–4）。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-flui-o161",
+  "source": "歷屆考古 107",
+  "num": 9,
+  "stem": "關於心輸出量不足(Low cardiac output)的臨床徵候，以下何者為非?",
+  "options": [
+   "胃口大開",
+   "皮膚冰冷",
+   "尿量減少",
+   "靜脈血氧濃度下降",
+   "血中乳酸濃度上升"
+  ],
+  "answer": 0,
+  "explain": "心輸出量不夠：**皮膚冰、尿少、混合靜脈血氧低、乳酸高**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-flui-o157",
+  "source": "歷屆考古 109",
+  "num": 5,
+  "stem": "Which of the following is a contraindication to intra-aortic balloon pump (IABP)?",
+  "options": [
+   "Acute myocardial infraction with hypotension",
+   "Acute mitral valve regurgitation post myocardial infraction",
+   "Aortic valve regurgitation",
+   "Unstable angina with cardiogenic shock"
+  ],
+  "answer": 2,
+  "explain": "主動脈瓣**逆流**不能放 IABP（吹氣會逆流更多），主動脈剝離也不行。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "適應症",
+   "適應症",
+   "",
+   "適應症"
+  ],
+  "zh": "哪個是 IABP 的禁忌？",
+  "ozh": [
+   "急性心肌梗塞併低血壓",
+   "心梗後急性二尖瓣逆流",
+   "主動脈瓣逆流",
+   "不穩定心絞痛併心因性休克"
+  ]
+ },
+ {
+  "id": "si-flui-o153",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "下列何種情況不適合使用體外維生系統（ECMO）？",
+  "options": [
+   "急性心臟衰竭，對傳統藥物沒有反應",
+   "急性肺栓塞合併休克",
+   "不明原因心肺衰竭",
+   "敗血症兩週後產生多種器官衰竭及成人呼吸窘迫症"
+  ],
+  "answer": 3,
+  "explain": "ECMO 給**還會好**的；多器官衰竭很久就不適合。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "si-flui-o155",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "Which statement about cardiopulmonary resuscitation and shock is incorrect?",
+  "options": [
+   "Patients who are initially in ventricular tachycardia (VT) or ventricular fibrillation (VF) have a two times greater chance of survival.",
+   "Patients who are initially in pulseless electrical activity (PEA) arrest have a two to three times greater chance of survival.",
+   "Epinephrine at a dose of 1 mg is still the current recommendation for patients with any non-perfusing rhythm.",
+   "Recognizing hypovolemic / hemorrhagic shock early is paramount to timely treatment."
+  ],
+  "answer": 1,
+  "explain": "**PEA 存活比 VT／VF 差**。VT／VF 可以電。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 CPR 和休克，哪句錯？",
+  "ozh": [
+   "一開始是 VT 或 VF 的存活機會較高",
+   "一開始是 PEA 的存活機會高 2–3 倍",
+   "沒有脈搏的心律，epinephrine 1 mg 仍是建議",
+   "及早認出出血性休克很重要"
+  ]
+ },
+ {
+  "id": "si-flui-o14",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "下列何者不是吸入性肺炎常見的原因？",
+  "options": [
+   "下消化道出血的病人",
+   "腸阻塞的病人",
+   "意識不清的病人",
+   "老年人"
+  ],
+  "answer": 0,
+  "explain": "會嗆到的是**意識不清、腸塞住、老人、上消化道出血**。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-flui-o15",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "下列何者不是瀰漫性血管內凝血（DIC）常見的原因？",
+  "options": [
+   "術中大量出血",
+   "輕微的表淺傷口感染",
+   "骨折造成脂肪栓塞(fat embolism)",
+   "敗血症(sepsis)"
+  ],
+  "answer": 1,
+  "explain": "DIC：**大出血、敗血症、脂肪栓塞、羊水栓塞、癌**。單純小傷口感染不會。",
+  "tags": [
+   "輸液、電解質、休克和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ }
+]

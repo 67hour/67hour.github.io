@@ -194,6 +194,13 @@
    "不是。",
    "",
    "有正確答案。"
+  ],
+  "ozh": [
+   "active macrophage",
+   "active antigen-presenting cells",
+   "引起吞噬作用",
+   "stimulate TH cell maturation",
+   "None of the above"
   ]
  },
  {
@@ -316,6 +323,13 @@
    "**沒有**專一性。",
    "是**訊號**，叫細胞做抗病毒蛋白。",
    ""
+  ],
+  "ozh": [
+   "Beta interferon attacks invading viruses",
+   "Alpha interferon promotes phagocytosis",
+   "Alpha interferon acts against specific viruses",
+   "α 干擾素是抗病毒蛋白",
+   "γ 干擾素讓巨噬細胞有殺菌活性"
   ]
  },
  {
@@ -394,6 +408,13 @@
    "",
    "主要是 Th。",
    "只有 C。"
+  ],
+  "ozh": [
+   "stimulate B cell proliferation",
+   "lack specificity for a target cell",
+   "分泌顆粒酶和穿孔素，傷害目標細胞",
+   "分泌 interleukin-2，刺激 B 細胞和 T 細胞",
+   "以上皆是"
   ]
  },
  {

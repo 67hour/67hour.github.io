@@ -30,12 +30,12 @@ def build():
     df = collections.Counter(w for _, c in S for w in c); N = len(S); av = sum(sum(c.values()) for _, c in S)/N
     idf = {w: math.log(1+(N-n+.5)/(n+.5)) for w, n in df.items()}; L = [sum(c.values()) for _, c in S]
     def best(q, ok):
-        W = set(words(text(q))) & idf.keys(); top = (0, None); full = sum(idf[w] for w in W) or 1
+        W = sorted(set(words(text(q))) & idf.keys()); top = (0, None); full = sum(idf[w] for w in W) or 1  # 排序和四捨五入：不同電腦算出來要一樣
         for (k, c), n in zip(S, L):
             if not ok(k): continue
-            sc = sum(idf[w]*c[w]*2.2/(c[w]+1.2*(.4+.6*n/av)) for w in W if w in c)
+            sc = round(sum(idf[w]*c[w]*2.2/(c[w]+1.2*(.4+.6*n/av)) for w in W if w in c), 6)
             if sc > top[0]: top = (sc, k)
-        return top[1], top[0]/full, top[0]
+        return top[1], round(top[0]/full, 6), top[0]
     out = {}
     PIN, have = {}, {k: k for k, _ in S}
     for l in (R.parent/"tools/pins.txt").read_text(encoding="utf-8").splitlines():

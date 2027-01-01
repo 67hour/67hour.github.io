@@ -1,0 +1,60 @@
+> 胸腹跑台的訣竅是**找門**：肺門、肝門、腎門。每一道門裡的東西都有固定順序，認出門就認出三個答案。
+::story 心臟、肺、腸子都念過[[cardiopulmonary/heart-anat]][[digestive/gi-anat-2]]。||拿起一顆肺，怎麼知道是左還右？||頭頸[[head]]。
+::because 器官靠血管吃飯，血管都從「門」進出 > 同一道門裡，誰在前誰在後每個人幾乎一樣 > 記住順序，就算標本翻過來也認得
+依據：系上大體實驗考古的考點、網站現有的解剖章節。圖是公有領域或開放授權的圖，不是系上的標本照片。這一章還沒有老師審過。
+## 1. 左肺還是右肺
+| | 右肺 | 左肺 |
+|---|---|---|
+| 葉 | **3 葉**、兩條裂 | **2 葉**、一條斜裂 |
+| 特徵 | 短、寬 | **心切跡、舌葉（lingula）** |
+| 肺門（動脈和支氣管） | 動脈在支氣管**前面** | 動脈在支氣管**上面** |
+| 壓痕 | 奇靜脈 | 主動脈弓 |
+口訣 **RALS**：Right Anterior、Left Superior。**肺靜脈**都在最前面和最下面。
+::q al-trun-1
+## 2. 心臟和縱隔
+::real https://upload.wikimedia.org/wikipedia/commons/a/a4/Heart_dissection.jpg|960x720@Anatomist90@CC BY-SA 3.0|*心臟在胸腔裡|正面看到的大多是右心室。圖的左邊（病人的右邊）看到 right auricle 和 superior vena cava，下面坐在橫膈上。
+::real https://upload.wikimedia.org/wikipedia/commons/1/13/Heart,_aorta_and_pulmonary_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*大血管怎麼排|由右到左：superior vena cava、aorta、pulmonary artery。肺動脈在前面偏左，剪開看得到瓣膜。
+| 看到 | 就是 |
+|---|---|
+| **卵圓窩、梳狀肌、三個洞** | 右心房 |
+| **moderator band（隔緣肉柱）** | 右心室 |
+| 壁最厚、兩個大乳突肌 | 左心室 |
+| 房室溝裡的大靜脈 | **冠狀竇** |
+| 前室間溝 | **LAD ＋ 大心靜脈** |
+| 後室間溝 | PDA ＋ 中心靜脈 |
+**膈神經走在肺門前面**，**迷走神經走在肺門後面**。左**喉返神經**繞過**主動脈弓**（動脈韌帶旁），右邊繞過鎖骨下動脈。
+**胸管**在奇靜脈和主動脈中間往上爬，最後進到**左**靜脈角。
+肋間由上到下：**靜脈、動脈、神經（VAN）**，躲在肋骨下緣，所以插胸腔引流管要沿**肋骨上緣**。
+::q al-trun-2,al-trun-3
+## 3. 肝門和小網膜
+::real https://upload.wikimedia.org/wikipedia/commons/0/03/Gallbladder_and_hepatic_artery_1.jpg|960x720@Anatomist90@CC BY-SA 3.0|*肝門|膽管在右、肝動脈在左、portal vein 在後面。這三個一起走在 hepatoduodenal ligament 裡。
+::real https://upload.wikimedia.org/wikipedia/commons/e/e5/Common_hepatic_artery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*肝動脈的分枝|common hepatic artery 分成往上的 proper hepatic artery，和往下的 gastroduodenal artery。portal vein 在它們後面。
+**肝十二指腸韌帶**裡：**前右是總膽管、前左是固有肝動脈、後面是門靜脈**（DAV，由右到左到後）。出血時用手指夾住它（Pringle）。
+肝的 H：左邊縱是**圓韌帶、靜脈韌帶**，右邊縱是**膽囊、下腔靜脈**，橫的是肝門。
+**Calot 三角**：膽囊管、總肝管、肝下緣；裡面是**膽囊動脈**。
+::q al-trun-4
+## 4. 腸子和血管
+::real https://upload.wikimedia.org/wikipedia/commons/d/d8/Mesentery.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腸繫膜|黃綠色是 mesentery，血管和神經都走在裡面。圖的上方是 jejunum，左邊是 ileum。
+::real https://upload.wikimedia.org/wikipedia/commons/3/3b/Abdominal_aorta_2.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腹主動脈|aorta 在左、inferior vena cava 在右，在 L4 分成兩條 common iliac artery。inferior mesenteric artery 往左邊走。
+| 分辨 | |
+|---|---|
+| 空腸 | 血管弓**少**、直血管**長**、壁厚、皺褶多 |
+| 迴腸 | 血管弓**多**、直血管短、脂肪多、Peyer 斑 |
+| 大腸 | **結腸帶、結腸袋、腸脂垂** |
+主動脈三根單支：**腹腔幹（T12）、上腸繫膜（L1）、下腸繫膜（L3）**；分岔在 **L4**。
+**左腎靜脈**走在主動脈**前面**、上腸繫膜動脈**下面**，會被夾住（胡桃鉗）。左性腺靜脈回到**左腎靜脈**，右邊直接回下腔靜脈。
+**十二指腸第三段**也被這兩條動脈夾著。
+::q al-trun-5
+## 5. 腎和後腹壁
+::real https://upload.wikimedia.org/wikipedia/commons/e/e4/Kidneys.jpg|960x720@Anatomist90@CC BY-SA 3.0|*腎臟的血管|由前往後：vein、artery、ureter。left renal vein 要從 aorta 前面跨過去，所以比較長。
+**腎門由前到後：靜脈、動脈、腎盂（VAP）**。
+後腹壁神經：**生殖股神經**穿出**腰大肌**表面；**股神經**在腰大肌和髂肌中間；**閉孔神經**在腰大肌內側。
+## 6. 骨盆
+::real https://upload.wikimedia.org/wikipedia/commons/f/fc/Uterus.jpg|960x720@Anatomist90@CC BY-SA 3.0|*子宮和附件|子宮往前倒在膀胱上。兩側 uterine tube 往後包住 ovary，round ligament 往前走進鼠蹊管。
+::real https://upload.wikimedia.org/wikipedia/commons/6/63/Seminal_vesicles.jpg|960x720@Anatomist90@CC BY-SA 3.0|*膀胱後面|ductus deferens 從兩側過來，到膀胱後面轉進 seminal vesicle 的內側。這裡夾在膀胱和直腸中間，所以肛門指診可以摸到下面的 prostate。
+**輸尿管**：從**髂動脈分岔前面**跨過；女生在**子宮動脈下面**（水在橋下）；男生在**輸精管下面**。
+子宮是**前傾前屈**。最低的腹膜腔：女生是**直腸子宮陷凹（Douglas）**，男生是直腸膀胱陷凹。
+男生膀胱後面：**精囊在外、輸精管壺腹在內**。
+::q al-trun-6
+## 7. 臨床：切膽囊時一直流血
+::case 切膽囊時血噴出來看不清楚，醫師用手指從後面伸進一個洞，把前面那條韌帶夾住，血就慢下來。 || 手指伸進哪個洞？夾到哪三樣？ || 肝的血有兩條來源，肝動脈和門靜脈 > 兩條都走在肝十二指腸韌帶裡，旁邊是總膽管 > 這條韌帶後面就是網膜孔（Winslow） > 從這個洞伸手指進去，和大拇指一夾，兩條血管一起停 || 網膜孔；夾到總膽管、固有肝動脈、門靜脈。如果還在流，血可能來自肝靜脈或下腔靜脈。 || 來源|

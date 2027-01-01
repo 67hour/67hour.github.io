@@ -31,7 +31,7 @@
   "options": [
    "The hinge region of antibody is rich in proline residues and gives IgG, IgD, and IgA segmental flexibility.",
    "The κ and λ light-chain families contain V, J, and C gene segments.",
-   "A nor mal antibody molecule contains only one light-chain type, either κ or λ, never both.",
+   "A normal antibody molecule contains only one light-chain type, either κ or λ, never both.",
    "T-cell epitopes may be composed of sequential or nonsequential amino acids"
   ],
   "answer": 3,
@@ -45,6 +45,12 @@
    "對，輕鏈沒有 D。",
    "對，一隻抗體只用一種。",
    ""
+  ],
+  "ozh": [
+   "抗體鉸鏈區有很多脯胺酸，讓 IgG、IgD、IgA 可以彎曲",
+   "κ 和 λ 輕鏈家族有 V、J、C 基因片段",
+   "一個正常抗體只有一種輕鏈，不是 κ 就是 λ，不會兩種都有",
+   "T 細胞的抗原決定位可以由連續或不連續的胺基酸組成"
   ]
  },
  {
@@ -69,6 +75,12 @@
    "對。",
    "對，所以叫體液免疫。",
    ""
+  ],
+  "ozh": [
+   "抗體對抗原決定位的立體形狀很專一",
+   "抗體有五類：IgG、IgA、IgM、IgD 和 IgE",
+   "循環中的抗體在血清和組織液裡辨認抗原",
+   "抗體的基本單位是兩條輕鏈和兩條重鏈，排成輕-重-輕-重"
   ]
  },
  {
@@ -117,6 +129,12 @@
    "對，就是 CDR。",
    "",
    "對，靠 FcRn。"
+  ],
+  "ozh": [
+   "輕鏈有兩個功能域，重鏈依類別有四個或五個",
+   "Hypervariable regions form the antigen-binding sites.",
+   "抗體輕鏈由 V、D、J 基因片段編碼",
+   "人類所有亞型的 IgG 都能通過胎盤，給新生兒很好的被動免疫"
   ]
  },
  {
@@ -192,6 +210,12 @@
    "",
    "對。",
    "對，IgM 和 IgE 沒有樞紐，用多一個區代替。"
+  ],
+  "ozh": [
+   "重鏈和輕鏈由雙硫鍵相連",
+   "抗體的類別和亞型由輕鏈決定",
+   "人類 IgG 有四個亞型（IgG1、IgG2、IgG3、IgG4）",
+   "IgM 沒有鉸鏈區"
   ]
  },
  {
@@ -762,6 +786,13 @@
    "只說了一半。",
    "只說了一半。",
    ""
+  ],
+  "ozh": [
+   "H 鏈和 L 鏈的恆定區",
+   "its valence",
+   "the H chains",
+   "the L chains",
+   "H 鏈和 L 鏈的可變區"
   ]
  },
  {
@@ -860,6 +891,12 @@
    "對。",
    "對，約占 75%。",
    ""
+  ],
+  "ozh": [
+   "It confers congenital immunity",
+   "是次級抗體反應的重要角色",
+   "是循環中最主要的抗體",
+   "在過敏反應中非常重要"
   ]
  },
  {
@@ -886,6 +923,13 @@
    "對。",
    "對，而且最有效率。",
    ""
+  ],
+  "ozh": [
+   "有 10 個抗原結合位",
+   "中央有 J 鏈",
+   "是漿細胞最先合成的抗體",
+   "可以固定補體",
+   "是二聚體"
   ]
  },
  {

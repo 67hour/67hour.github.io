@@ -19,6 +19,12 @@
    "對，大多伴著微血管。",
    "對，腦靠腦脊髓液和膠淋巴系統。",
    ""
+  ],
+  "ozh": [
+   "Close ended tubes",
+   "Among most blood capillary networks",
+   "中樞神經系統沒有",
+   "Found in cartilage"
   ]
  },
  {
@@ -107,6 +113,12 @@
    "",
    "大致對，都是單層內皮，但淋巴管更鬆。",
    "對，重疊處像單向門，組織液進得去出不來。"
+  ],
+  "ozh": [
+   "Close-ended tubes",
+   "Among all the blood capillary networks",
+   "和微血管類似",
+   "有重疊的內皮細胞"
   ]
  },
  {
@@ -129,6 +141,12 @@
    "對，像網子分隔。",
    "對，第 III、IV 型在皮髓質交界。",
    ""
+  ],
+  "ozh": [
+   "第一型在皮質，當作屏障，隔開發育中的 T 細胞",
+   "第二型在皮質，把皮質隔成一個個小區",
+   "第三型在皮質和髓質的交界",
+   "第五型在髓質，和第一型相似"
   ]
  },
  {
@@ -195,6 +213,12 @@
    "對，像洋蔥。",
    "",
    "對，有角質透明顆粒。"
+  ],
+  "ozh": [
+   "In the thymic medulla",
+   "Closely packed, concentrically arranged cells",
+   "Aged, degenerated thymocytes",
+   "細胞裡有角質透明蛋白顆粒"
   ]
  },
  {
@@ -239,6 +263,12 @@
    "",
    "對。",
    "對，吸收脂肪。"
+  ],
+  "ozh": [
+   "Collect excess tissue fluid",
+   "Open-ended tubes",
+   "大多數有微血管網的地方都有，骨頭、牙齒和中樞神經系統除外",
+   "小腸裡特別的微淋巴管叫乳糜管"
   ]
  },
  {
@@ -347,6 +377,12 @@
    "最大的是**胸管**。",
    "",
    "走**主動脈裂孔**（T12），下腔靜脈孔是 T8。"
+  ],
+  "ozh": [
+   "右淋巴管接收右半身的淋巴",
+   "右淋巴管是最大的淋巴管",
+   "thoracic duct travels from cisterna chyli",
+   "胸管穿過橫膈的腔靜脈孔"
   ]
  },
  {
@@ -391,6 +427,12 @@
    "對。",
    "",
    "對，脂溶性維生素 A、D、E、K 走這裡。"
+  ],
+  "ozh": [
+   "是小腸裡特別的微淋巴管",
+   "pick up interstitial fluids",
+   "是連續型微血管",
+   "absorb dietary fat and fat-soluble vitamins"
   ]
  },
  {

@@ -1,0 +1,693 @@
+[
+ {
+  "id": "ho-clot-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "35 歲女性 APTT 58 秒、PT 正常，從來沒流血過多，但有兩次流產和一次腿血栓。混合試驗沒變正常。最可能？",
+  "options": [
+   "血友病 A",
+   "vWD",
+   "第 XII 因子缺乏",
+   "抗磷脂症候群"
+  ],
+  "answer": 3,
+  "explain": "抗體在試管裡擋凝血，在**身體裡反而長血栓**。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "混合會變正常，也會流血。",
+   "會流血。",
+   "混合會變正常。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-clot-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "發燒、講話混亂、血小板 9,000、Hb 7.8、抹片很多裂片紅血球、PT 和 APTT 正常。最該馬上做？",
+  "options": [
+   "輸血小板",
+   "血漿置換",
+   "只給類固醇觀察",
+   "開刀切脾"
+  ],
+  "answer": 1,
+  "explain": "**TTP**，每拖一天死亡率都上升，懷疑就開始。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "像火上加油。",
+   "",
+   "太慢。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "ho-clot-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "哪一種出血「不是」因為血小板太少？",
+  "options": [
+   "大量輸血後",
+   "DIC",
+   "血友病 A",
+   "ITP"
+  ],
+  "answer": 2,
+  "explain": "血友病缺的是**第 VIII 因子**，血小板正常。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "稀釋掉了。",
+   "被用光。",
+   "",
+   "被打掉。"
+  ]
+ },
+ {
+  "id": "ho-clot-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "吃 warfarin 的病人車禍腦出血，INR 3.8。最快的逆轉？",
+  "options": [
+   "四因子 PCC 加靜脈維生素 K",
+   "只給口服維生素 K",
+   "Protamine",
+   "血小板"
+  ],
+  "answer": 0,
+  "explain": "PCC 幾分鐘見效，**維生素 K 讓它撐住**。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "",
+   "要一天。",
+   "解 heparin。",
+   "不是問題。"
+  ]
+ },
+ {
+  "id": "ho-clot-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "預防輸血相關移植物抗宿主病，要用哪一種血品？",
+  "options": [
+   "減白血球的（leukoreduced）",
+   "冷凍血漿",
+   "洗過的",
+   "照過光的（irradiated）"
+  ],
+  "answer": 3,
+  "explain": "照光讓 **T 細胞不能分裂**。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "減少但不夠。",
+   "沒有細胞。",
+   "防過敏。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-clot-o25",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "周先生患有再生不良性貧血，血小板只有 13,000/µL，原本輸血小板的效果很好，但輸了幾次後，發現再怎麼輸，血小板都上升不了，最可能的原因是？",
+  "options": [
+   "發生肝硬化合併脾腫大",
+   "產生 HLA-mismatched antibody",
+   "輸了 ABO 不合的血小板袋，產生 ABO-mismatched antibody",
+   "因 ADAMTS-13 之缺乏，導致 von Willebrand factor 常和血小板的消耗（consumptive thrombocytopenia），使得輸血小板無效"
+  ],
+  "answer": 1,
+  "explain": "輸很多次之後，身體做出**抗 HLA 抗體**，把別人的血小板都打掉，叫血小板輸注無效。改輸 HLA 相合的。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "脾大也會，但不是「原本有效、愈輸愈沒效」",
+   "",
+   "ABO 不合影響小",
+   "那是 TTP，題目沒有溶血"
+  ]
+ },
+ {
+  "id": "ho-clot-o13",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "According to the Bombay and para-Bombay blood type, which of the following is WRONG?",
+  "options": [
+   "In Taiwan, most of the Bombay (para-Bombay) blood type is para-Bombay type III.",
+   "It is caused by the mutation of H gene and/or Se gene.",
+   "We cannot detect any ABH antigen in Bombay blood type.",
+   "The para-Bombay blood type has non-functional Se gene and functional H gene, thus we can detect the ABH antigen in the saliva."
+  ],
+  "answer": 3,
+  "explain": "para-Bombay：**H 基因壞、Se 基因好**，所以紅血球沒有 H，口水裡還有。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於 Bombay 和 para-Bombay 血型，哪一句錯？",
+  "ozh": [
+   "臺灣多半是 para-Bombay（第三型）",
+   "H 基因或 Se 基因突變造成",
+   "Bombay 型測不到 ABH 抗原",
+   "para-Bombay 的 Se 沒功能、H 有功能，所以口水測得到"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-clot-o14",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "About choosing the blood product, which of the following is TRUE?",
+  "options": [
+   "Whole blood is better than packed RBC for massive bleeding patient.",
+   "For coagulopathy, the most appropriate blood product is cryoprecipitate.",
+   "For chronic anemia, whole blood is better than packed RBC since it contains plasma protein such as hemoglobin.",
+   "For preventing transfusion related allo-immunization, platelet concentrate is better than platelet pheresis since it is prepared by concentrating one donor’s blood."
+  ],
+  "answer": 0,
+  "explain": "大量出血要紅血球、血漿、血小板**一起補**，全血三樣都有。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "",
+   "凝血因子缺，先給 FFP",
+   "慢性貧血只缺紅血球，給濃厚紅血球，免得水太多；血紅素也不在血漿裡",
+   "分離術血小板只來自**一個**捐血人，比較不會產生抗體"
+  ],
+  "zh": "選血品，哪一句對？",
+  "ozh": [
+   "大量出血，全血比濃厚紅血球好",
+   "凝血異常最適合用冷凍沉澱品",
+   "慢性貧血用全血比較好",
+   "要預防同種免疫，濃縮血小板比分離術血小板好"
+  ],
+  "note": "現在大量輸血多用紅血球、血漿、血小板 1:1:1，或低效價 O 型全血。",
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-clot-o16",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which of the following is TRUE?",
+  "options": [
+   "The only possible way for preventing transfusion related graft-versus-host disease is blood product irradiation.",
+   "Only the packed RBC can be washed by normal saline.",
+   "About 1/3 RBCs will be lost during washing process.",
+   "Leukocyte filter is to remove human immunodeficiency virus."
+  ],
+  "answer": 0,
+  "explain": "**照射**讓捐血人的 T 細胞不能分裂，預防輸血 GVHD；**白血球過濾不能**取代它。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "",
+   "血小板也能洗",
+   "洗一次大約掉一到兩成",
+   "濾掉的是白血球：少發燒、少 CMV、少抗體"
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "預防輸血 GVHD 只能靠血品照射",
+   "只有濃厚紅血球能洗",
+   "洗的過程會少掉三分之一紅血球",
+   "白血球過濾器是為了去除 HIV"
+  ],
+  "note": "這是舊的考試答案。現在還有**病原去活化**處理的血小板，也能讓捐血人的 T 細胞不分裂，不用再照射。",
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ho-clot-o22",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which one of the following coagulation factors can stabilize and maintain fibrin clot?",
+  "options": [
+   "XIII",
+   "XII",
+   "XI",
+   "IX"
+  ],
+  "answer": 0,
+  "explain": "**XIII** 把 fibrin 交聯，血塊才牢。XIII 缺乏時 PT、aPTT 都正常。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "",
+   "內在路徑的起點，缺了不流血",
+   "內在路徑",
+   "B 型血友病"
+  ],
+  "zh": "哪一個凝血因子讓 fibrin 血塊穩固？"
+ },
+ {
+  "id": "ho-clot-o23",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "Von Willebrand factor binds to which of the following coagulation factors in plasma?",
+  "options": [
+   "Factor V",
+   "Factor X",
+   "Factor IX",
+   "Factor VIII"
+  ],
+  "answer": 3,
+  "explain": "vWF 帶著 **VIII**，沒有它 VIII 很快就壞。所以 vWD 的 aPTT 也會長。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "不是它載的",
+   "不是它載的",
+   "不是它載的",
+   ""
+  ],
+  "zh": "vWF 在血漿裡和哪一個凝血因子結合？"
+ },
+ {
+  "id": "ho-clot-o44",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "About hemophilia A disease，which one of the followings is NOT correct?",
+  "options": [
+   "sex-linked disease",
+   "activity 1-5% is classified as moderate type",
+   "laboratory abnormal findings including prolonged PTT and bleeding time",
+   "most bleeding sites are joint and muscle"
+  ],
+  "answer": 2,
+  "explain": "血友病只有 **PTT 長**，出血時間（bleeding time）看血小板，是正常的。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 A 型血友病，哪一句不對？",
+  "ozh": [
+   "性聯遺傳",
+   "活性 1–5% 是中度",
+   "檢查會看到 PTT 和出血時間延長",
+   "最常流到關節和肌肉"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-clot-o46",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "The incidence of inhibitor development in severe hemophilia A and B are",
+  "options": [
+   "10-30%，3%",
+   "3%，10-30%",
+   "40%，30%",
+   "50%，5% respectively"
+  ],
+  "answer": 0,
+  "explain": "重度 A 型 **10–30%**，B 型約 **3%** 會長出抑制抗體。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "",
+   "A 型比較多",
+   "B 型沒那麼高",
+   "太高"
+  ],
+  "zh": "重度 A 型、B 型血友病長出抑制抗體的比例各是？"
+ },
+ {
+  "id": "ho-clot-o47",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "The size of genes of hemophilia A and hemophilia B are",
+  "options": [
+   "34 kb，8 exons and 186 kb，26 exons",
+   "186 kb，26 exons and 34 kb，8 exons",
+   "5 kb，2 exons and 352 kb，50 exons",
+   "352 kb，50 exons and 5 kb，2 exons respectively"
+  ],
+  "answer": 1,
+  "explain": "VIII 基因很大：**186 kb、26 個 exon**；IX 只有 34 kb、8 個 exon。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "寫反了",
+   "",
+   "都不對",
+   "都不對"
+  ],
+  "zh": "A 型和 B 型血友病的基因大小各是？",
+  "ozh": [
+   "34 kb，8 exons and 186 kb，26 exons",
+   "186 kb，26 exons and 34 kb，8 exons",
+   "5 kb，2 exons and 352 kb，50 exons",
+   "分別是 352 kb、50 個 exon，和 5 kb、2 個 exon"
+  ]
+ },
+ {
+  "id": "ho-clot-o48",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "About the care of hemophilia patients，which one is wrong?",
+  "options": [
+   "Avoid acetyl salicyclic acid (ASA, aspirin)",
+   "Avoid exercise",
+   "Acute bleeds should be treated early by infusion of factor",
+   "Antifibrinolytic agent for mucosa bleeding except hematuria"
+  ],
+  "answer": 1,
+  "explain": "要運動，肌肉強才護得住關節；避開的是**會碰撞**的運動。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "照顧血友病人，哪一個錯？",
+  "ozh": [
+   "不要用 aspirin",
+   "不要運動",
+   "急性出血要早點補因子",
+   "黏膜出血可用抗纖維蛋白溶解藥，血尿不用"
+  ]
+ },
+ {
+  "id": "ho-clot-o49",
+  "source": "歷屆考古 103",
+  "num": 6,
+  "stem": "A severe hemophilia A patient has developed high responder inhibitor，now he sufferd from Lt knee hemarthrosis. Which one is not the right medication?",
+  "options": [
+   "Antifibrinolytic agent",
+   "Recominant factor VIIa，NovoSeven",
+   "FEIBA Factor Eight by Pass Agent，activated prothrombin complex concentrate",
+   "Factor VIII replacement"
+  ],
+  "answer": 3,
+  "explain": "抗體效價很高，補 VIII 會馬上被中和。要用**繞道藥**：rFVIIa、FEIBA。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "重度 A 型血友病有高反應的抑制抗體，左膝關節出血。哪一個不適合？",
+  "ozh": [
+   "抗纖維蛋白溶解藥",
+   "重組活化第七因子",
+   "FEIBA（活化凝血酶原複合物）",
+   "補第八因子"
+  ],
+  "note": "FEIBA 和抗纖維蛋白溶解藥一起用會增加血栓，要小心。"
+ },
+ {
+  "id": "ho-clot-o50",
+  "source": "歷屆考古 103",
+  "num": 7,
+  "stem": "Which one is not the common symptom in type I von-Willebrand’s disease?",
+  "options": [
+   "Epistaxis",
+   "Bleeding after dental procedure",
+   "Joint bleeding",
+   "Menorrhagia"
+  ],
+  "answer": 2,
+  "explain": "第一型是輕的，流**黏膜**：鼻血、拔牙、經血多。關節出血是血友病或第三型。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "第一型 vWD 哪一個不是常見症狀？",
+  "ozh": [
+   "流鼻血",
+   "拔牙後出血",
+   "關節出血",
+   "經血過多"
+  ]
+ },
+ {
+  "id": "ho-clot-o51",
+  "source": "歷屆考古 103",
+  "num": 8,
+  "stem": "Which one is not the role of von-Willebrand’s factor?",
+  "options": [
+   "mediate platelet to platelet aggregation",
+   "carrier protein for plasma factor VIII",
+   "fibrin stabilizing",
+   "binds glycoprotein Ib receptor on platelets to damaged vessel wall"
+  ],
+  "answer": 2,
+  "explain": "穩定 fibrin 的是 **XIII**。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是 vWF 的工作？",
+  "ozh": [
+   "讓血小板黏血小板",
+   "在血漿載第八因子",
+   "讓 fibrin 穩固",
+   "用 GP Ib 把血小板黏到受傷的血管"
+  ]
+ },
+ {
+  "id": "ho-clot-o64",
+  "source": "歷屆考古 104",
+  "num": 16,
+  "stem": "有關 Microangiopathic Hemolytic Anemia（MAHA）的描述，何者為錯？",
+  "options": [
+   "Thrombotic thrombocytopenia purpura (TTP)和 ADAMTS13 的抗體，造成 ADAMTS13 減少有關",
+   "TTP 常有溶血＋血小板低下，發燒，腎功能不全，神經學症狀（如癲癇）等症狀",
+   "臨床上最常見造成 MAHA 是 vasculitis 造成的",
+   "DIC (disseminated intravascular coagulopathy) 可見 PT/aPTT 延長"
+  ],
+  "answer": 2,
+  "explain": "MAHA 常見的是 **TTP、HUS、DIC**，不是血管炎。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-clot-o73",
+  "source": "歷屆考古 105",
+  "num": 10,
+  "stem": "有關出血異常的敘述，下列何者不正確？",
+  "options": [
+   "血小板病變會發生皮膚或黏膜出血",
+   "凝血因子異常會引起紫斑症",
+   "血小板異常的出血通常發生在切割傷後",
+   "凝血因子異常的出血通常在手術或外傷 1-2 天後出現"
+  ],
+  "answer": 1,
+  "explain": "紫斑是**血小板或血管**的問題；缺凝血因子是關節、肌肉的深部出血。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ho-clot-o74",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "Which one of the following is responsible for primary hemostasis？",
+  "options": [
+   "Blood vessel and coagulation factors",
+   "Platelet and coagulation factors",
+   "Coagulation factors and fibrinolysis factors",
+   "Blood vessel and Platelet"
+  ],
+  "answer": 3,
+  "explain": "第一道止血：**血管收縮＋血小板塞子**。凝血因子是第二道。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "凝血因子是第二道",
+   "凝血因子是第二道",
+   "都是後面的",
+   ""
+  ],
+  "zh": "誰負責第一道止血？",
+  "ozh": [
+   "血管和凝血因子",
+   "血小板和凝血因子",
+   "凝血和纖溶因子",
+   "血管和血小板"
+  ]
+ },
+ {
+  "id": "ho-clot-o88",
+  "source": "歷屆考古 105",
+  "num": 31,
+  "stem": "Which one is WRONG in regard to thrombotic microangiopathy (TMA)?",
+  "options": [
+   "Thrombotic thrombocytopenic purpura (TTP) is caused by an increased activity of the von Willebrand factor-cleaving protease ADAMTS13.",
+   "Hemolytic uremic syndrome (HUS) can be caused by infection or regulatory gene mutation that activate alternative complement pathway.",
+   "Both TTP and HUS have clinical triad which includes microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury.",
+   "Schistocytes are often seen in the peripheral blood."
+  ],
+  "answer": 0,
+  "explain": "TTP 是 ADAMTS13 **不夠**，vWF 剪不斷。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於血栓性微血管病變，哪一句錯？",
+  "ozh": [
+   "TTP 是 ADAMTS13 活性太高",
+   "HUS 可由感染或補體調控基因突變引起",
+   "兩個都有溶血、血小板低、急性腎傷害",
+   "血片常見碎紅血球（schistocyte）"
+  ]
+ },
+ {
+  "id": "ho-clot-o15",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Choosing correct blood type is very important, about choosing the correct blood type, which of the following is WRONG?",
+  "options": [
+   "Type O packed RBC can be transfused to every recipient.",
+   "Type AB frozen plasma can be transfused to every recipient.",
+   "Type O whole blood can be transfused to every recipient.",
+   "In Taiwan, Rh negative recipient can be transfused with Rh positive blood if there is no anti-D in recipient’s serum and under emergent circumstance"
+  ],
+  "answer": 2,
+  "explain": "O 型**全血**的血漿裡有抗 A、抗 B，不能給每個人。給每個人的是 O 型**濃厚紅血球**。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "選血型，哪一句錯？",
+  "ozh": [
+   "O 型濃厚紅血球可以給所有人",
+   "AB 型冷凍血漿可以給所有人",
+   "O 型全血可以給所有人",
+   "臺灣 Rh 陰性的人，沒有抗 D 而且緊急時，可以輸 Rh 陽性的血"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "ho-clot-o72",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "有關 vWF 蛋白質在凝血功能角色的敘述，下列何者不正確？",
+  "options": [
+   "在血管受傷時可促進血小板附著於血管內皮細胞上",
+   "vWF 透過血小板表面上 GPIb 與血管皮下的 matrix 形成附著連結性",
+   "血小板內的α顆粒可以釋放出 vWF 促成血小板與受傷的血管內皮細胞附著連結",
+   "vWF 缺乏病人均會產生出血症狀"
+  ],
+  "answer": 3,
+  "explain": "第一型很輕，很多人**一輩子沒發現**。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-clot-o87",
+  "source": "歷屆考古 105",
+  "num": 30,
+  "stem": "Which one is WRONG in regard to thrombocytopenia?",
+  "options": [
+   "Thrombocytopenia is defined as a platelet count <150,000/microL for adults.",
+   "Parvovirus, hepatitis C, and Epstein-Barr virus can suppress bone marrow and decrease the production of platelets.",
+   "Anti-convulsion drugs such as carbamazepine and phenytoin cause thrombocytopenia only by suppressing bone-marrow megakaryocytes.",
+   "The megakaryocyte number in bone marrow is usually normal or increased in primary immune thrombocytopenia(ITP) patients."
+  ],
+  "answer": 2,
+  "explain": "Carbamazepine、phenytoin 多半是**免疫**把血小板打掉。**Valproate** 不同：劑量愈高愈會壓骨髓，血小板做得少。",
+  "tags": [
+   "出血、血栓和輸血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於血小板低，哪一句錯？",
+  "ozh": [
+   "成人 <150,000 就算",
+   "細小病毒、C 肝、EBV 會壓骨髓",
+   "carbamazepine、phenytoin 只會壓巨核細胞造成血小板低",
+   "ITP 的骨髓巨核細胞正常或增加"
+  ],
+  "note": "原題的 C 把 valproic acid 也放進來，又寫「可能」，這樣就不算錯，所以改清楚。"
+ }
+]

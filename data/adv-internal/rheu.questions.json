@@ -1,0 +1,722 @@
+[
+ {
+  "id": "ai-rheu-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "哪個抗體和「快速惡化的間質性肺病」最有關？",
+  "options": [
+   "抗 CCP",
+   "抗 centromere",
+   "抗 dsDNA",
+   "抗 MDA5"
+  ],
+  "answer": 3,
+  "explain": "皮肌炎但**肌力可能正常**，幾週內呼吸衰竭。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "類風濕關節。",
+   "肺高壓。",
+   "腎炎。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "狼瘡腎炎最主要是哪一型過敏反應？",
+  "options": [
+   "第一型",
+   "第三型",
+   "第二型",
+   "第四型"
+  ],
+  "answer": 1,
+  "explain": "**免疫複合體**沉在腎絲球。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "IgE。",
+   "",
+   "直接打細胞。",
+   "T 細胞。"
+  ]
+ },
+ {
+  "id": "ai-rheu-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "50 歲女性硬皮症，吃 prednisolone 40 mg 兩週後，血壓 210／120、肌酸酐 3.5、裂片紅血球。先給？",
+  "options": [
+   "更多類固醇",
+   "Cyclophosphamide",
+   "Captopril",
+   "血漿置換"
+  ],
+  "answer": 2,
+  "explain": "**硬皮腎危象**，ACEI 讓存活大增，肌酸酐升也繼續。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "是它誘發的。",
+   "不是血管炎。",
+   "",
+   "不是 TTP。"
+  ]
+ },
+ {
+  "id": "ai-rheu-4",
+  "source": "期末考古改寫",
+  "num": 4,
+  "stem": "關於痛風，哪一項錯誤？",
+  "options": [
+   "急性發作時血尿酸一定很高",
+   "確診是關節液看到針狀負雙折光",
+   "急性期可用 colchicine",
+   "開始 allopurinol 前在台灣建議驗 HLA-B\\*58:01"
+  ],
+  "answer": 0,
+  "explain": "約**三成**發作時正常。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "",
+   "對。",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "ai-rheu-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "類風濕病人準備用抗 TNF，IGRA 陽性，X 光正常。怎麼做？",
+  "options": [
+   "直接打",
+   "換 NSAID 就好",
+   "永遠不能用",
+   "先治療潛伏結核至少約一個月再開始"
+  ],
+  "answer": 3,
+  "explain": "TNF 在**圍住結核菌**，拿掉就跑出來。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "會發作。",
+   "控制不住。",
+   "可以治。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-o24",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "全腎性紅斑狼瘡若有腎絲球炎，與下列何種機轉最有關係",
+  "options": [
+   "Type I hypersensitivity",
+   "Type II hypersensitivity",
+   "Type III hypersensitivity",
+   "Type IV hypersensitivity"
+  ],
+  "answer": 2,
+  "explain": "狼瘡腎炎是**抗原抗體複合物**卡在腎：第三型。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "過敏",
+   "抗體直接打細胞",
+   "",
+   "T 細胞"
+  ]
+ },
+ {
+  "id": "ai-rheu-o25",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "SLE 與偽陽性梅毒血清反應抗體最有關係之抗體為？",
+  "options": [
+   "RNP 抗體",
+   "Phospholipid 抗體",
+   "HIV 抗體",
+   "dsDNA 抗體"
+  ],
+  "answer": 1,
+  "explain": "**抗磷脂抗體**會讓梅毒檢查（VDRL）假陽性，因為試劑裡就是磷脂。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "是混合結締組織病",
+   "",
+   "無關",
+   "是狼瘡腎炎"
+  ]
+ },
+ {
+  "id": "ai-rheu-o27",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列何種抗體不在 SLE 的 1997 ACR 條件裡？",
+  "options": [
+   "Anti SM",
+   "Ro 抗體",
+   "Anti cardiolipin 抗體",
+   "Anti dsDNA 抗體"
+  ],
+  "answer": 1,
+  "explain": "1997 年 ACR 狼瘡條件的抗體：**anti-dsDNA、anti-Sm、抗磷脂、ANA**。Ro 不算。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "在裡面",
+   "",
+   "在裡面",
+   "在裡面"
+  ]
+ },
+ {
+  "id": "ai-rheu-o28",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列何種症狀不是美國風濕病學院（1997 ACR）紅斑性狼瘡的診斷條件？",
+  "options": [
+   "蝶形紅斑",
+   "盤狀紅斑",
+   "口腔黏膜潰瘍",
+   "白血球減少",
+   "雷諾現象"
+  ],
+  "answer": 4,
+  "explain": "雷諾現象狼瘡會有，但**不在診斷條件**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "在裡面",
+   "在裡面",
+   "在裡面",
+   "在裡面",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-o127",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "對於紅斑性狼瘡病患，哪種抗體最能代表診斷性？",
+  "options": [
+   "Anti-Scl 70 antibody",
+   "Anti-SSA antibody",
+   "Anti-SM antibody",
+   "Anti-U1 RNP antibody"
+  ],
+  "answer": 2,
+  "explain": "狼瘡最**專一**的是 **anti-Sm**（和 anti-dsDNA）；ANA 最敏感但不專一。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "硬皮症",
+   "乾燥症、狼瘡",
+   "",
+   "混合結締組織病"
+  ]
+ },
+ {
+  "id": "ai-rheu-o26",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Sjogren syndrome 最常見的標誌抗體為？",
+  "options": [
+   "Ro 抗體",
+   "Sj 抗體",
+   "Jo 抗體",
+   "Mi 抗體"
+  ],
+  "answer": 0,
+  "explain": "乾燥症看 **anti-Ro（SSA）、anti-La（SSB）**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "",
+   "沒有這個",
+   "多發性肌炎，肺纖維化",
+   "皮肌炎"
+  ]
+ },
+ {
+  "id": "ai-rheu-o63",
+  "source": "歷屆考古 106",
+  "num": 21,
+  "stem": "以下標靶藥物何者不適用於類風濕性關節炎？",
+  "options": [
+   "T cell co-stimulatory pathway inhibition (Abatacept)",
+   "Anti IL-6 receptor (Tocilizumab )",
+   "JAK 1, 2 inhibitor－(Baricitinib)",
+   "Anti IL-23 (Risankizumab)",
+   "Anti CD20 (Rituximab)"
+  ],
+  "answer": 3,
+  "explain": "類風濕標靶：**TNF-α、IL-6、T 細胞（abatacept）、B 細胞（rituximab）、JAK**。IL-23 是**乾癬**用。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-rheu-o64",
+  "source": "歷屆考古 106",
+  "num": 25,
+  "stem": "下列有關 axial spondyloarthritis 發炎性下背痛的組合，何者最正確？(1) 40 歲以後發病　(2) HLA-B27 陽性　(3) 急性下背痛　(4) 運動緩解　(5) 半夜或清晨痠痛、僵硬 >30 分　(6) 休息會緩解　(7) MRI 幫助不大",
+  "options": [
+   "(1) + (2) + (3)",
+   "(2) + (4) + (5)",
+   "(2) + (5) + (7)",
+   "(3) + (5) + (7)"
+  ],
+  "answer": 1,
+  "explain": "發炎性背痛：**40 歲前、慢慢來 3 個月、動了會好、休息更糟、半夜痛醒、早上僵 >30 分**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "急性不是",
+   "",
+   "MRI 很有用",
+   "急性不是、MRI 很有用"
+  ]
+ },
+ {
+  "id": "ai-rheu-o65",
+  "source": "歷屆考古 106",
+  "num": 26,
+  "stem": "僵直性脊椎炎（Ankylosing Spondylitis）最常見關節外症狀（extra-articular symptom）是？",
+  "options": [
+   "肺部纖維化",
+   "葡萄膜炎（Anterior uveitis）",
+   "口腔潰瘍",
+   "皮膚紅疹"
+  ],
+  "answer": 1,
+  "explain": "僵直性脊椎炎關節外最常見：**前葡萄膜炎**（紅、痛、怕光）。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "晚期，少見",
+   "",
+   "是 Behçet、狼瘡",
+   "是乾癬性"
+  ]
+ },
+ {
+  "id": "ai-rheu-o66",
+  "source": "歷屆考古 106",
+  "num": 27,
+  "stem": "24 歲男性患者，在長途開車時會腰酸背痛，下車活動 20 分鐘之後會有所改善。另外。早上剛起床時會全身僵硬。請問下列的何種檢查對疾病的診斷最有幫助？",
+  "options": [
+   "HLA-B27",
+   "Rheumatoid factor（RF）",
+   "Whole body bone scan",
+   "薦腸關節核磁共振檢查"
+  ],
+  "answer": 3,
+  "explain": "早期 X 光還正常，**薦腸關節 MRI** 最早看到發炎。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "陽性只是支持",
+   "是類風濕",
+   "不準",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-o69",
+  "source": "歷屆考古 106",
+  "num": 32,
+  "stem": "具有下列何種基因之患者，在使用降尿酸藥物 allopurinol 時會有較高機率產生嚴重過敏反應？",
+  "options": [
+   "HLA-B27",
+   "HLA-DRB1",
+   "PTPN22",
+   "HLA-B1502",
+   "HLA-B5801"
+  ],
+  "answer": 4,
+  "explain": "**HLA-B*5801** 吃 allopurinol 容易嚴重藥疹；臺灣人約兩成有，吃之前要驗。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "僵直性脊椎炎",
+   "類風濕",
+   "類風濕",
+   "是 carbamazepine",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-o70",
+  "source": "歷屆考古 106",
+  "num": 33,
+  "stem": "痛風石是尿酸鈉鹽(monosodium urate)的結晶，在偏光顯微鏡下為針狀，並且呈現？",
+  "options": [
+   "正向雙折射結晶，平行於光軸時呈現黃色，垂直於光軸時呈現淺藍色",
+   "正向雙折射結晶，平行於光軸時呈現淺藍色，垂直於光軸時呈現黃色",
+   "負向雙折射結晶，平行於光軸時呈現黃色，垂直於光軸時呈現淺藍色",
+   "負向雙折射結晶，平行於光軸時呈現淺藍色，垂直於光軸時呈現黃色"
+  ],
+  "answer": 2,
+  "explain": "痛風是**負**的雙折射，針狀，**平行黃、垂直藍**。假痛風是弱正、菱形、相反。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "那是假痛風的方向顛倒",
+   "那是假痛風",
+   "",
+   "方向顛倒"
+  ]
+ },
+ {
+  "id": "ai-rheu-o79",
+  "source": "歷屆考古 106",
+  "num": 45,
+  "stem": "Which of the following is NOT a treatment for osteoarthritis?",
+  "options": [
+   "NSAIDS（nonsteroidal anti-inflammatory drugs）",
+   "Duloxetine",
+   "High impact exercise（running and jumping）",
+   "Intraarticcular glucocorticoid injections"
+  ],
+  "answer": 2,
+  "explain": "退化性關節炎要**低衝擊**運動（游泳、騎車），不要跑跳。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是退化性關節炎的治療？",
+  "ozh": [
+   "NSAID",
+   "Duloxetine",
+   "高衝擊運動（跑、跳）",
+   "關節內類固醇"
+  ]
+ },
+ {
+  "id": "ai-rheu-o77",
+  "source": "歷屆考古 106",
+  "num": 43,
+  "stem": "請問下列何者非退化性關節炎的 X 光表徵？",
+  "options": [
+   "Osteophyte",
+   "Joint space narrowing",
+   "Subchondral cyst",
+   "Synovial proliferation"
+  ],
+  "answer": 3,
+  "explain": "退化性 X 光：**骨刺、關節縫變窄、軟骨下硬化、囊腫**。滑膜增生是類風濕，X 光也看不到。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-o78",
+  "source": "歷屆考古 106",
+  "num": 44,
+  "stem": "請問手部退化性關節炎若在 DIP(Distal interphalangeal)關節有紅腫硬痛叫什麼？",
+  "options": [
+   "Henry's node",
+   "Heberden's node",
+   "Bach node",
+   "Bouchard node"
+  ],
+  "answer": 1,
+  "explain": "遠端（DIP）是 **Heberden**，近端（PIP）是 **Bouchard**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "不是",
+   "",
+   "不是",
+   "是 PIP"
+  ]
+ },
+ {
+  "id": "ai-rheu-o120",
+  "source": "歷屆考古",
+  "num": 60,
+  "stem": "退化性關節炎的病理變化，下列何者為非？",
+  "options": [
+   "軟骨變厚",
+   "滑膜發炎",
+   "骨刺增生",
+   "關節積水"
+  ],
+  "answer": 0,
+  "explain": "退化是**軟骨變薄**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-rheu-o119",
+  "source": "歷屆考古",
+  "num": 59,
+  "stem": "退化性關節炎的治療，下列何者為非？",
+  "options": [
+   "抗腫瘤因子注射劑",
+   "復健治療",
+   "類固醇關節腔注射",
+   "止痛消炎藥"
+  ],
+  "answer": 0,
+  "explain": "退化性關節炎**不用** TNF 抑制劑；那是發炎性關節炎用的。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-rheu-o99",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "關於血管炎的敘述何者錯誤？",
+  "options": [
+   "Henoch-Schönlein Purpura 常見於小孩",
+   "Churg-Strauss vasculitis 是一種 ANCA related vasculitis，容易有 p-ANCA",
+   "小血管炎常見皮膚表現為 non-palpable purpura",
+   "小血管炎常見病理表現為 leukocytoclastic vasculitis"
+  ],
+  "answer": 2,
+  "explain": "小血管炎的紫斑**摸得到（palpable）**，因為血管壁發炎腫起來。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-rheu-o105",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "Which of the following is not in the classification criteria for antiphospholipid syndrome?",
+  "options": [
+   "Venous thrombosis",
+   "Lupus anti-coagulant",
+   "Anti-Ro/SSA",
+   "Anti-cardiolipin antibody"
+  ],
+  "answer": 2,
+  "explain": "抗磷脂症候群：**血栓或流產 ＋ 三個抗體之一（lupus anticoagulant、anti-cardiolipin、anti-β2GPI）** 隔 12 週兩次陽性。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是抗磷脂症候群的分類條件？",
+  "ozh": [
+   "靜脈血栓",
+   "狼瘡抗凝血因子",
+   "Anti-Ro（SSA）",
+   "抗心磷脂抗體"
+  ]
+ },
+ {
+  "id": "ai-rheu-o104",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "A 23 years old female suffered from gum bleeding and low leg subcutaneous petechiaes for 2 weeks. Her platelet count is 10000/mm3 .The physical examination showed low grade fever and peripheral arthralgia with Raynaud’s phenomenon. What will be an appropriate and significant examination to make your diagnosis?",
+  "options": [
+   "ESR",
+   "ANA（anti-nuclear anti-body）",
+   "Anti-Ro/Anti-La",
+   "Anti-CCP",
+   "Rheumatoid factor"
+  ],
+  "answer": 1,
+  "explain": "年輕女生血小板低＋發燒＋關節痛＋雷諾：想**狼瘡，先驗 ANA**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "不專一",
+   "",
+   "ANA 陽性後再驗",
+   "類風濕",
+   "類風濕"
+  ],
+  "zh": "23 歲女性牙齦出血、下肢瘀點兩週，血小板 10,000，低燒、關節痛、雷諾現象。最適合的檢查是？"
+ },
+ {
+  "id": "ai-rheu-o125",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "26 歲紅斑性狼瘡病人病況穩定，準備懷孕。下列哪種藥必須停用？",
+  "options": [
+   "奎寧 hydroxychloroquine",
+   "類固醇 steroids",
+   "怡護寧 azathioprine",
+   "山喜多 Cellcept"
+  ],
+  "answer": 3,
+  "explain": "懷孕前 **6 週停 mycophenolate**（致畸），換 azathioprine。HCQ 要**繼續吃**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "要繼續",
+   "低劑量可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "ai-rheu-o138",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "下列何者為大型血管炎（Large vessel vasculitis）",
+  "options": [
+   "Takayasu’s arteritis",
+   "Kawasaki disease",
+   "Churg-Strauss vasculitis",
+   "Henoch-schonlein purpura"
+  ],
+  "answer": 0,
+  "explain": "大血管炎兩個：**Takayasu（年輕女、沒脈搏）、巨細胞動脈炎（老人、頭痛失明）**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "",
+   "中血管",
+   "小血管",
+   "小血管"
+  ]
+ },
+ {
+  "id": "ai-rheu-o153",
+  "source": "歷屆考古",
+  "num": 44,
+  "stem": "下列敘述何者錯誤？",
+  "options": [
+   "Juvenile dermatomyositis 較常有 calcinosis cutis 表現",
+   "Dermatomyositis 在亞洲男性常和鼻咽癌相關",
+   "Limited systemic scleroderma 常會有 anti-scl 70 antibody positive",
+   "Subacute cutaneous lupus erythematosus 抽血可能會有 anti-Ro/La antibody positive"
+  ],
+  "answer": 2,
+  "explain": "局限型硬皮症是 **anti-centromere**；anti-Scl-70 是瀰漫型，肺纖維化。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-rheu-o136",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "超音波可檢查關節炎時的何種病理變化？下列何者為非？",
+  "options": [
+   "骨髓炎",
+   "關節積水",
+   "骨頭侵蝕",
+   "滑膜增生"
+  ],
+  "answer": 0,
+  "explain": "關節超音波看得到**積水、滑膜厚、骨侵蝕**；骨頭**裡面**（骨髓炎）看不到，要 MRI。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-rheu-o103",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "Which of the following statements on the epidemiology of SLE is not correct?",
+  "options": [
+   "The highest incidence rate of SLE is found on African-American female lupus.",
+   "Total oriental and Caucasian prevalence rates are significant different.",
+   "The socioeconomic may affect the mortality of lupus patients.",
+   "The 5-year lupus survival rate is less than 50%."
+  ],
+  "answer": 3,
+  "explain": "狼瘡五年存活超過 **90%**。",
+  "tags": [
+   "風濕免疫進階：狼瘡、肌炎、硬皮、血管炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於狼瘡的流行病學，哪一句不對？",
+  "ozh": [
+   "非裔美國女性發生率最高",
+   "東方人和白人的盛行率明顯不同",
+   "社經地位會影響死亡率",
+   "五年存活不到 50%"
+  ]
+ }
+]

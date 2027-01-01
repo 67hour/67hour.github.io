@@ -1,0 +1,1417 @@
+[
+ {
+  "id": "eh-food-1",
+  "source": "期中考古改寫",
+  "num": 1,
+  "stem": "哪一種「不是」控制粒狀污染物的技術？",
+  "options": [
+   "活性碳吸附",
+   "袋式過濾",
+   "靜電集塵",
+   "旋風集塵"
+  ],
+  "answer": 0,
+  "explain": "活性碳抓的是**氣體**，像甲醛、有機溶劑。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "像吸塵器袋子。",
+   "讓顆粒帶電再吸走。",
+   "用離心力甩。"
+  ]
+ },
+ {
+  "id": "eh-food-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "開放性肺結核病人要住哪一種病房？",
+  "options": [
+   "正壓病房",
+   "只要戴口罩，哪裡都可以",
+   "一般病房開電風扇",
+   "負壓病房"
+  ],
+  "answer": 3,
+  "explain": "**負壓**讓空氣只進不出，病菌不會飄到走廊。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "給免疫差的人住，空氣往外吹。",
+   "不夠。",
+   "會吹得到處都是。",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-3",
+  "source": "期中考古改寫",
+  "num": 3,
+  "stem": "下列哪一種病原最不容易被加氯消毒殺死？",
+  "options": [
+   "霍亂弧菌",
+   "梨形鞭毛蟲的囊體",
+   "志賀氏菌",
+   "傷寒桿菌"
+  ],
+  "answer": 1,
+  "explain": "寄生蟲的**囊體有厚殼**，比細菌耐氯很多，要更濃更久，所以再加過濾擋。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "很怕氯。",
+   "",
+   "很怕氯。",
+   "很怕氯。"
+  ]
+ },
+ {
+  "id": "eh-food-4",
+  "source": "期中考古改寫",
+  "num": 4,
+  "stem": "關於感染型的細菌性食物中毒，哪一項錯誤？",
+  "options": [
+   "常會發燒",
+   "潛伏期比毒素型長",
+   "吃下去一小時內就吐",
+   "沙門氏菌是例子"
+  ],
+  "answer": 2,
+  "explain": "一小時內就吐是**毒素型**，毒已經在食物裡了。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "對。",
+   "對，菌要時間長。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "eh-food-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "吃完自己處理的河豚，半小時後嘴唇麻、手腳沒力、呼吸變弱。毒素做了什麼？",
+  "options": [
+   "擋住電壓控制的鈉通道",
+   "擋住膽鹼酯酶",
+   "擋住細胞色素氧化酶",
+   "打開氯通道"
+  ],
+  "answer": 0,
+  "explain": "**Tetrodotoxin** 讓神經不能放電。沒有解藥，插管撐過去就會好。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "那是有機磷。",
+   "那是氰化物。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "eh-food-6",
+  "source": "期中考古改寫",
+  "num": 6,
+  "stem": "水中污染物 5 mg/L，10 公斤的小孩一天喝 1 公升，天天喝。每日劑量是多少 mg/kg？",
+  "options": [
+   "0.05",
+   "0.14",
+   "5",
+   "0.5"
+  ],
+  "answer": 3,
+  "explain": "5 × 1 ÷ 10 ＝ **0.5** mg/kg/天。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "少了十倍。",
+   "那是 70 公斤大人喝 2 公升的結果。",
+   "忘了除以體重。",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-7",
+  "source": "期中考古改寫",
+  "num": 7,
+  "stem": "下列哪一項是氣候變遷的「調適」？",
+  "options": [
+   "改用太陽能發電",
+   "建立熱浪預警系統",
+   "課徵碳費",
+   "搭大眾運輸少開車"
+  ],
+  "answer": 1,
+  "explain": "調適是**已經變熱了，想辦法少受傷**。少排碳是減緩。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "減緩。",
+   "",
+   "減緩。",
+   "減緩。"
+  ]
+ },
+ {
+  "id": "eh-food-o0",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which control technique is NOT for particulate air pollutants?",
+  "options": [
+   "Electric-precipitator（靜電捕集）",
+   "Filter（過濾）",
+   "Silica gel adsorption（矽膠吸附）",
+   "Cyclone（旋風分離器）"
+  ],
+  "answer": 2,
+  "explain": "粒狀物用**靜電、過濾、旋風**；矽膠吸附是抓**氣體**的。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個方法不是控制粒狀空氣污染物？",
+  "ozh": [
+   "靜電集塵",
+   "過濾",
+   "矽膠吸附",
+   "旋風分離"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "eh-food-o1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Pollutant Standard Index (PSI) does not use which of the following for data collection?",
+  "options": [
+   "O3",
+   "CO",
+   "SO2",
+   "CO2"
+  ],
+  "answer": 3,
+  "explain": "指標看 **PM、O₃、CO、SO₂、NO₂**，不看 CO₂。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "空氣污染指標（PSI）不用哪個？",
+  "ozh": [
+   "O₃",
+   "CO",
+   "SO₂",
+   "CO₂"
+  ],
+  "note": "臺灣 2016 年底起改用 AQI（多了 PM2.5），一樣沒有 CO₂。",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "eh-food-o2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Pollutant Standard Index (PSI) of 150 means that the air quality is",
+  "options": [
+   "Good",
+   "Moderate",
+   "Unhealthy",
+   "Very unhealthy"
+  ],
+  "answer": 2,
+  "explain": "PSI **101–199 不良**，200–299 非常不良。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "0–50",
+   "51–100",
+   "",
+   "200–299"
+  ],
+  "zh": "PSI 150 代表空氣品質？",
+  "ozh": [
+   "良好",
+   "普通",
+   "不良",
+   "非常不良"
+  ],
+  "note": "現在的 AQI：101–150 橘色「對敏感族群不健康」，151–200 紅色「對所有族群不健康」。"
+ },
+ {
+  "id": "eh-food-o3",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "What is the main weakness of emission trading?",
+  "options": [
+   "shortness of funding",
+   "no reasonable system",
+   "lack of motivation",
+   "no manpower"
+  ],
+  "answer": 1,
+  "explain": "排放權交易的缺點：**交易和抵換的制度不完整**。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "不是主因",
+   "",
+   "減排反而能賣錢，有動機",
+   "不是主因"
+  ],
+  "zh": "排放權交易的主要缺點？",
+  "ozh": [
+   "資金不足",
+   "沒有完善的制度",
+   "缺乏動機",
+   "沒有人力"
+  ]
+ },
+ {
+  "id": "eh-food-o4",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which one is NOT Taiwan’s pollution from local sources?",
+  "options": [
+   "vehicle emission（汽機車排放）",
+   "River fugitive dust（河川揚塵）",
+   "incinerator emission（焚化爐排放）",
+   "Asian dust storm（沙塵暴）"
+  ],
+  "answer": 3,
+  "explain": "**沙塵暴**是境外來的；車、河川揚塵、焚化爐是本地的。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪個不是臺灣本地的污染源？",
+  "ozh": [
+   "汽機車排放",
+   "河川揚塵",
+   "焚化爐排放",
+   "亞洲沙塵暴"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "eh-food-o5",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Which one should be controlled according to Taiwan’s Indoor Air Quality Management Act?",
+  "options": [
+   "HCHO",
+   "SO2",
+   "NO2",
+   "Pb"
+  ],
+  "answer": 0,
+  "explain": "室內空氣品質管理法：**CO₂、CO、甲醛、TVOC、細菌、真菌、PM10、PM2.5、O₃**。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "室外指標",
+   "室外指標",
+   "不在清單"
+  ],
+  "zh": "依室內空氣品質管理法，哪個要管制？",
+  "ozh": [
+   "甲醛（HCHO）",
+   "SO₂",
+   "NO₂",
+   "鉛"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "eh-food-o6",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "An ignitable hazardous waste is a waste with a flash point less than",
+  "options": [
+   "40°C",
+   "50°C",
+   "60°C",
+   "70°C"
+  ],
+  "answer": 2,
+  "explain": "閃火點**小於 60 °C** 就是易燃性有害廢棄物。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "太低",
+   "太低",
+   "",
+   "太高"
+  ],
+  "zh": "易燃性有害廢棄物的閃火點低於？",
+  "ozh": [
+   "40 °C",
+   "50 °C",
+   "60 °C",
+   "70 °C"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "eh-food-o54",
+  "source": "歷屆考古 110",
+  "num": 26,
+  "stem": "下列何者不是過濾袋操作原理？",
+  "options": [
+   "重力沈降",
+   "擴散",
+   "吸附",
+   "靜電吸引"
+  ],
+  "answer": 2,
+  "explain": "濾袋靠**重力、撞擊、擴散、靜電**抓灰塵；吸附是抓氣體。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "eh-food-o56",
+  "source": "歷屆考古 110",
+  "num": 30,
+  "stem": "靜電集塵器去除粒狀污染物的主要原理為何？",
+  "options": [
+   "同性電相吸",
+   "異性電相吸",
+   "同性電互斥",
+   "異性電互斥"
+  ],
+  "answer": 1,
+  "explain": "靜電集塵：讓灰塵帶電，再用**相反的電**吸過去。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "同性是互斥",
+   "",
+   "不是主要靠推開",
+   "異性是相吸"
+  ],
+  "note": "回憶版答案寫 D，但異性電是相吸，改成 B。"
+ },
+ {
+  "id": "eh-food-o22",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Which of the following compounds is free chlorine?",
+  "options": [
+   "HClO",
+   "NHCl2",
+   "CHCl3",
+   "NH2Cl"
+  ],
+  "answer": 0,
+  "explain": "**自由餘氯＝HClO、OCl⁻**；和氨結合的 NH₂Cl、NHCl₂ 是結合餘氯。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "結合餘氯",
+   "消毒副產物",
+   "結合餘氯"
+  ],
+  "zh": "哪個是自由餘氯？",
+  "ozh": [
+   "HClO",
+   "NHCl₂",
+   "CHCl₃",
+   "NH₂Cl"
+  ]
+ },
+ {
+  "id": "eh-food-o20",
+  "source": "歷屆考古 103",
+  "num": 11,
+  "stem": "Which kind of bacteria is used to examine the drinkability of water?",
+  "options": [
+   "Vibrio Cholera（霍亂）",
+   "Salmonella（沙門氏菌）",
+   "Shigella（志賀氏菌）",
+   "Escherichia coli（大腸桿菌）"
+  ],
+  "answer": 3,
+  "explain": "驗水看**大腸桿菌**：有它代表有糞便污染。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "數量少，不好驗",
+   "數量少，不好驗",
+   "數量少，不好驗",
+   ""
+  ],
+  "zh": "用哪種細菌檢查水能不能喝？",
+  "ozh": [
+   "霍亂弧菌",
+   "沙門氏菌",
+   "志賀氏菌",
+   "大腸桿菌"
+  ]
+ },
+ {
+  "id": "eh-food-o23",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which chemical is a disinfection by-product?",
+  "options": [
+   "NaClO",
+   "NH3",
+   "CHCl3",
+   "O3"
+  ],
+  "answer": 2,
+  "explain": "氯＋水裡的有機物 → **三鹵甲烷（CHCl₃）**，可能致癌。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "是消毒劑",
+   "會和氯結合",
+   "",
+   "是消毒劑"
+  ],
+  "zh": "哪個是消毒副產物？",
+  "ozh": [
+   "NaClO",
+   "NH₃",
+   "CHCl₃",
+   "O₃"
+  ]
+ },
+ {
+  "id": "eh-food-o34",
+  "source": "歷屆考古 108",
+  "num": 8,
+  "stem": "下列哪種病原較無法經由加氯消毒去除？",
+  "options": [
+   "Giardiasis（梨形鞭毛蟲）",
+   "Vibrio cholera（霍亂弧菌）",
+   "Shigella（志賀氏菌）"
+  ],
+  "answer": 0,
+  "explain": "**梨形鞭毛蟲**有**囊體**，比細菌耐氯，要夠濃、夠久才殺得掉；**隱孢子蟲**更耐，幾乎要靠過濾或 UV。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "怕氯",
+   "怕氯"
+  ]
+ },
+ {
+  "id": "eh-food-o42",
+  "source": "歷屆考古 110",
+  "num": 2,
+  "stem": "隱孢子蟲無法被傳統淨水處理中的消毒程序去除，主要的原因是？",
+  "options": [
+   "繁殖力強",
+   "可穿透砂濾床",
+   "會產生囊胞",
+   "有抗藥性"
+  ],
+  "answer": 2,
+  "explain": "隱孢子蟲的**卵囊**殼很厚，氯殺不死。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "不是主因",
+   "這是過濾不掉的原因，不是消毒",
+   "",
+   "不是抗藥性"
+  ],
+  "note": "回憶版答案寫 B，但那是砂濾的問題；題目問消毒，原因是卵囊，改成 C。"
+ },
+ {
+  "id": "eh-food-o35",
+  "source": "歷屆考古 108",
+  "num": 3,
+  "stem": "下列何種薄膜不能阻攔新型冠狀病毒？",
+  "options": [
+   "Microfiltration",
+   "Reverse osmosis",
+   "Ultra filtration",
+   "Nano filtration"
+  ],
+  "answer": 0,
+  "explain": "孔由大到小：**微過濾 → 超過濾 → 奈米過濾 → 逆滲透**。微過濾孔太大，病毒會過。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "最小，擋得住",
+   "擋得住",
+   "擋得住"
+  ],
+  "zh": "下列何種薄膜不能阻攔新型冠狀病毒？",
+  "ozh": [
+   "微過濾",
+   "逆滲透",
+   "超過濾",
+   "奈米過濾"
+  ],
+  "rep": [
+   "歷屆考古 110"
+  ]
+ },
+ {
+  "id": "eh-food-o7",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "What is the major toxin found in sprouting potatoes?",
+  "options": [
+   "Aflatoxin",
+   "Nitrite",
+   "Solanine",
+   "Mercury"
+  ],
+  "answer": 2,
+  "explain": "發芽的馬鈴薯：**solanine（茄靈）**，煮不掉。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "發霉的花生、玉米",
+   "加工肉品",
+   "",
+   "大型魚"
+  ],
+  "zh": "發芽馬鈴薯的主要毒素？",
+  "ozh": [
+   "黃麴毒素",
+   "亞硝酸鹽",
+   "茄靈",
+   "汞"
+  ]
+ },
+ {
+  "id": "eh-food-o8",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "What is the correct statement regarding bacterial intoxication poisoning?",
+  "options": [
+   "It is mainly caused by the presence of toxins generated by bacteria in food.",
+   "Salmonella spp. belong to this type of food poisoning.",
+   "It always takes a longer incubation period for the symptoms to occur.",
+   "None of above."
+  ],
+  "answer": 0,
+  "explain": "**毒素型**：菌先在食物裡做好毒素。**金葡菌**幾小時內就吐；**肉毒**約 12～36 小時，先是看東西兩個、吞不下，再往下癱。沙門氏菌、腸炎弧菌是感染型。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "是感染型",
+   "反而比較短",
+   "A 對"
+  ],
+  "zh": "關於細菌毒素型中毒，哪句對？",
+  "ozh": [
+   "主要由細菌在食物中產生的毒素造成",
+   "沙門氏菌屬於這型",
+   "潛伏期一定比較長",
+   "以上皆非"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "eh-food-o9",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "Which is the compound associated with Minamata disease?",
+  "options": [
+   "Cd",
+   "Hg",
+   "Pb",
+   "Zn"
+  ],
+  "answer": 1,
+  "explain": "水俁病：**汞（甲基汞）**。痛痛病：鎘。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "痛痛病",
+   "",
+   "貧血、手腕垂下",
+   "少見"
+  ],
+  "zh": "水俁病和哪個有關？",
+  "ozh": [
+   "鎘",
+   "汞",
+   "鉛",
+   "鋅"
+  ]
+ },
+ {
+  "id": "eh-food-o10",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "What is the food containing tetrodotoxin?",
+  "options": [
+   "Cassava roots",
+   "Shellfish",
+   "Pufferfish",
+   "Cow"
+  ],
+  "answer": 2,
+  "explain": "河豚毒擋住**鈉離子通道**，嘴麻、全身沒力、停呼吸。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "氰苷",
+   "麻痺性貝毒",
+   "",
+   "狂牛症是 prion"
+  ],
+  "zh": "哪種食物有河豚毒素？",
+  "ozh": [
+   "樹薯根",
+   "貝類",
+   "河豚",
+   "牛"
+  ]
+ },
+ {
+  "id": "eh-food-o11",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "What is the major etiologic agent of mad cow disease?",
+  "options": [
+   "Aflatoxin",
+   "Polycyclic aromatic hydrocarbons",
+   "GMO",
+   "Prion"
+  ],
+  "answer": 3,
+  "explain": "狂牛症：摺錯的蛋白 **prion**，煮不死。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "肝癌",
+   "燒烤",
+   "不是病原",
+   ""
+  ],
+  "zh": "狂牛症的病原？",
+  "ozh": [
+   "黃麴毒素",
+   "多環芳香烴",
+   "基因改造",
+   "普利昂蛋白"
+  ]
+ },
+ {
+  "id": "eh-food-o24",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which of the following may contain mutant prion?",
+  "options": [
+   "Shellfish",
+   "bovine brain",
+   "corn",
+   "pork sausage"
+  ],
+  "answer": 1,
+  "explain": "Prion 在牛的**腦、脊髓、眼睛**最多。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "不是",
+   "",
+   "不是",
+   "不是"
+  ],
+  "zh": "哪個可能有變異的 prion？",
+  "ozh": [
+   "貝類",
+   "牛腦",
+   "玉米",
+   "豬肉香腸"
+  ]
+ },
+ {
+  "id": "eh-food-o12",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "During food cooking, which undesired toxin may be generated?",
+  "options": [
+   "Acrylamide",
+   "Borax",
+   "GMO",
+   "Nitrate"
+  ],
+  "answer": 0,
+  "explain": "澱粉高溫炸烤 → **丙烯醯胺（acrylamide）**。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "是違法加的",
+   "不是毒素",
+   "本來就在菜裡"
+  ],
+  "zh": "烹調過程可能產生哪個不好的東西？",
+  "ozh": [
+   "丙烯醯胺",
+   "硼砂",
+   "基因改造",
+   "硝酸鹽"
+  ]
+ },
+ {
+  "id": "eh-food-o21",
+  "source": "歷屆考古 103",
+  "num": 15,
+  "stem": "During food processing, which of the following undesired compounds may be generated?",
+  "options": [
+   "Melamine",
+   "PCB",
+   "Solanine",
+   "Trans fatty acid"
+  ],
+  "answer": 3,
+  "explain": "油加氫 → **反式脂肪**，傷血管。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "是違法加的",
+   "是工業污染",
+   "本來就在發芽馬鈴薯",
+   ""
+  ],
+  "zh": "食品加工過程可能產生哪個不好的東西？",
+  "ozh": [
+   "三聚氰胺",
+   "多氯聯苯",
+   "茄靈",
+   "反式脂肪酸"
+  ]
+ },
+ {
+  "id": "eh-food-o25",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "BBQ may increase the production of what types of the compound？",
+  "options": [
+   "Dioxins",
+   "polycyclic aromatic hydrocarbons（PAH）",
+   "trans fatty acid",
+   "cyanogenic glycosides"
+  ],
+  "answer": 1,
+  "explain": "烤肉滴油冒煙：**多環芳香烴（PAH）**，致癌。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "主要是燒塑膠、焚化",
+   "",
+   "加氫、反覆油炸",
+   "樹薯"
+  ],
+  "zh": "烤肉可能增加哪種東西？",
+  "ozh": [
+   "戴奧辛",
+   "多環芳香烴",
+   "反式脂肪酸",
+   "氰苷"
+  ]
+ },
+ {
+  "id": "eh-food-o26",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "Cassava roots may contain which of the following toxic components?",
+  "options": [
+   "Nitrite",
+   "PCB",
+   "cyanogenic glycoside",
+   "aflatoxin"
+  ],
+  "answer": 2,
+  "explain": "樹薯沒處理好有**氰苷**，會放出氰化物。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "加工肉",
+   "工業污染",
+   "",
+   "發霉花生"
+  ],
+  "zh": "樹薯根可能有哪個毒？",
+  "ozh": [
+   "亞硝酸鹽",
+   "多氯聯苯",
+   "氰苷",
+   "黃麴毒素"
+  ]
+ },
+ {
+  "id": "eh-food-o16",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which one is a toxin can induce liver cancer?",
+  "options": [
+   "Tetrodotoxin",
+   "Saxitoxin",
+   "Ciguatoxin",
+   "Solanine",
+   "Aflatoxin",
+   "Melamine"
+  ],
+  "answer": 4,
+  "explain": "**黃麴毒素**：肝癌，和 B 肝加乘，p53 突變。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "河豚",
+   "貝類",
+   "珊瑚礁魚",
+   "馬鈴薯",
+   "",
+   "奶粉，腎結石"
+  ],
+  "zh": "哪個毒素會引起肝癌？",
+  "ozh": [
+   "河豚毒素",
+   "蛤蚌毒素",
+   "雪卡毒素",
+   "茄靈",
+   "黃麴毒素",
+   "三聚氰胺"
+  ]
+ },
+ {
+  "id": "eh-food-o17",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Which one is a toxin-type bacterial intoxication that can induce neurotoxicity?",
+  "options": [
+   "Salmonella",
+   "Staphylococcus",
+   "Vibrio",
+   "Clostridium"
+  ],
+  "answer": 3,
+  "explain": "**肉毒桿菌（Clostridium）**：先眼皮掉、看兩個，再往下癱。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "感染型",
+   "毒素型，但只會吐",
+   "感染型",
+   ""
+  ],
+  "zh": "哪個是毒素型、會傷神經？",
+  "ozh": [
+   "沙門氏菌",
+   "葡萄球菌",
+   "弧菌",
+   "梭菌"
+  ]
+ },
+ {
+  "id": "eh-food-o19",
+  "source": "歷屆考古 103",
+  "num": 7,
+  "stem": "Which one is the chemical of concern in beef imported from the USA?",
+  "options": [
+   "Tetrodotoxin",
+   "Ractopamine",
+   "Ciguatoxin",
+   "Solanine",
+   "DEHP",
+   "Melamine"
+  ],
+  "answer": 1,
+  "explain": "**萊克多巴胺**是瘦肉精。塑化劑是 DEHP、奶粉是三聚氰胺。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "河豚",
+   "",
+   "珊瑚礁魚",
+   "馬鈴薯",
+   "2011 塑化劑事件",
+   "2008 毒奶粉"
+  ],
+  "zh": "美國牛肉有爭議的化學物是？",
+  "ozh": [
+   "河豚毒素",
+   "萊克多巴胺",
+   "雪卡毒素",
+   "茄靈",
+   "DEHP",
+   "三聚氰胺"
+  ]
+ },
+ {
+  "id": "eh-food-o43",
+  "source": "歷屆考古 110",
+  "num": 5,
+  "stem": "台灣歷年食品中毒統計資料顯示造成中毒案件數最多的病因物質是：",
+  "options": [
+   "肉毒桿菌",
+   "金黄色葡萄球菌",
+   "病原性大腸桿菌",
+   "腸炎弧菌"
+  ],
+  "answer": 3,
+  "explain": "長年下來案件最多是**腸炎弧菌**（生的海鮮）。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "很少但很兇",
+   "常見，便當、飯糰",
+   "也常見",
+   ""
+  ],
+  "note": "近幾年諾羅病毒的案件愈來愈多，有些年是第一名；考古照長年統計答腸炎弧菌。"
+ },
+ {
+  "id": "eh-food-o44",
+  "source": "歷屆考古 110",
+  "num": 6,
+  "stem": "芬普尼是一種：",
+  "options": [
+   "肥料",
+   "農藥",
+   "瘦肉精",
+   "塑化劑"
+  ],
+  "answer": 1,
+  "explain": "芬普尼（fipronil）是**殺蟲的農藥**，2017 毒雞蛋。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "不是",
+   "",
+   "是萊克多巴胺",
+   "是 DEHP"
+  ]
+ },
+ {
+  "id": "eh-food-o15",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "Which one is NOT included in toxicokinetics?",
+  "options": [
+   "absorption",
+   "adsorption",
+   "distribution",
+   "excretion"
+  ],
+  "answer": 1,
+  "explain": "毒物動力學 ADME：**吸收 absorption**、分布、代謝、排泄。Adsorption 是「貼在表面」。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不屬於毒物動力學？",
+  "ozh": [
+   "吸收",
+   "吸附",
+   "分布",
+   "排泄"
+  ]
+ },
+ {
+  "id": "eh-food-o49",
+  "source": "歷屆考古 110",
+  "num": 13,
+  "stem": "下列何者為毒物動力學（toxicokinetics）的定義？",
+  "options": [
+   "體內毒物的吸收、分佈、代謝及排泄過程",
+   "利用靠毒物動力學數據對毒物進行毒理學安全性評估",
+   "毒物動力學為分析血中特定化學物質在不同時間點的濃度分佈",
+   "以上皆是"
+  ],
+  "answer": 0,
+  "explain": "毒物動力學＝身體**怎麼處理毒物**（ADME）；毒物**怎麼傷身體**是毒物效力學。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "是應用",
+   "只是其中一部分",
+   "只有 A 是定義"
+  ]
+ },
+ {
+  "id": "eh-food-o27",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which association is important to determine the biological toxicity induced by environmental toxicants？",
+  "options": [
+   "Dose-response relationship",
+   "Temporal association",
+   "Spatial association"
+  ],
+  "answer": 0,
+  "explain": "**劑量決定毒性**：劑量反應關係。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "",
+   "流病在看",
+   "流病在看"
+  ],
+  "zh": "要決定環境毒物的生物毒性，哪個關係重要？",
+  "ozh": [
+   "劑量反應關係",
+   "時序關係",
+   "空間關係"
+  ]
+ },
+ {
+  "id": "eh-food-o29",
+  "source": "歷屆考古 108",
+  "num": 1,
+  "stem": "試問下列何者為生物檢測可使用的檢體 ？",
+  "options": [
+   "尿液",
+   "血液",
+   "頭髮",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "尿、血、頭髮、呼氣都能驗。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "可以",
+   "可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-o36",
+  "source": "歷屆考古 108",
+  "num": 5,
+  "stem": "下列何者非生物檢測之檢體？",
+  "options": [
+   "血液",
+   "飲用水",
+   "尿液",
+   "頭髮"
+  ],
+  "answer": 1,
+  "explain": "飲用水是**環境測定**，不是人身上的檢體。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "eh-food-o46",
+  "source": "歷屆考古 110",
+  "num": 9,
+  "stem": "試問何者為影響生物指標濃度的重要因素？",
+  "options": [
+   "危害物質半衰期",
+   "化學物質在生物體的特性（吸收、分布、代謝、排除）",
+   "生物檢體的取樣時刻",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "生物指標要看**半衰期、怎麼代謝、什麼時候採**。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "重要",
+   "重要",
+   "重要",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-o48",
+  "source": "歷屆考古 110",
+  "num": 11,
+  "stem": "試問下列何者可用來作為暴露評估的方式？",
+  "options": [
+   "使用問卷資料",
+   "環境測定",
+   "生物偵測",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "暴露評估：**問卷、環境測定、生物偵測**。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "可以",
+   "可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-o32",
+  "source": "歷屆考古 108",
+  "num": 6,
+  "stem": "根據美國政府工業衛生協會所訂定的生物測定檢體採計標準，下列何者錯誤？",
+  "options": [
+   "測定物排出半衰期小於十小時，於工作中或一天工作結束後採樣，濃度可以代表當時的暴露強度",
+   "測定物排出半衰期大於十小時，於一週工作結束後採樣，濃度代表數日的累積暴露",
+   "若半衰期很長，則可隨時採檢，代表體內累積量",
+   "不需要管半衰期，想採檢就採檢"
+  ],
+  "answer": 3,
+  "explain": "半衰期短（<10 小時）**下班時採**；長的**週末**採；很長隨時採。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-o33",
+  "source": "歷屆考古 108",
+  "num": 7,
+  "stem": "下列何者是影響生物暴露指標的因素？",
+  "options": [
+   "年齡",
+   "飲食",
+   "藥物",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "年齡、飲食、藥、抽菸、體重都會影響。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "會",
+   "會",
+   "會",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-o50",
+  "source": "歷屆考古 110",
+  "num": 17,
+  "stem": "環境毒物針對致癌性的描述，下列何者為非？",
+  "options": [
+   "環境毒物引起細胞不能控制的生長",
+   "環境毒物具有致癌性，也可稱為致癌物",
+   "環境致癌物全都會引起細胞突變與致癌",
+   "環境毒物暴露導致腫瘤發生的過程"
+  ],
+  "answer": 2,
+  "explain": "致癌物**不一定會突變**，有些只是推著長（促進劑）。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "eh-food-o51",
+  "source": "歷屆考古 110",
+  "num": 18,
+  "stem": "下列有關風險評估(Risk assessment)的敘述何者錯誤？",
+  "options": [
+   "暴露評估的準確性會影響風險評估的準確性",
+   "需考量關切污染物的各種暴露途徑與來源進行暴露劑量的估算",
+   "進行風險特徵描述時可量化致癌或非致癌風險",
+   "風險評估之可接受風險應為零"
+  ],
+  "answer": 3,
+  "explain": "風險**不可能是零**；致癌的可接受風險多用**百萬分之一**（10⁻⁶）。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "eh-food-o39",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which is not the principal concern of climate change for human health?",
+  "options": [
+   "Infectious diseases",
+   "Cardiovascular disease",
+   "Allergic disease",
+   "Hereditary diseases",
+   "Fatalities"
+  ],
+  "answer": 3,
+  "explain": "氣候變遷影響**傳染病、心血管、過敏、死亡**；遺傳病無關。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是氣候變遷對健康的主要問題？",
+  "ozh": [
+   "傳染病",
+   "心血管疾病",
+   "過敏",
+   "遺傳疾病",
+   "死亡"
+  ]
+ },
+ {
+  "id": "eh-food-o40",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which is not included in climate change?",
+  "options": [
+   "Extreme temperature",
+   "Air pollution",
+   "Civilization",
+   "Flood",
+   "Drought"
+  ],
+  "answer": 2,
+  "explain": "氣候變遷是**極端溫度、淹水、乾旱、空污**；文明不是。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不屬於氣候變遷？",
+  "ozh": [
+   "極端溫度",
+   "空氣污染",
+   "文明",
+   "淹水",
+   "乾旱"
+  ]
+ },
+ {
+  "id": "eh-food-o41",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which sentence is not correct?",
+  "options": [
+   "Coronary artery disease is associated with ambient temperature in elders.",
+   "Cerebral infarction is related to ambient temperature in elders.",
+   "Cancer is associated with ambient temperature in elders.",
+   "Mortality is related to ambient temperature in elders."
+  ],
+  "answer": 2,
+  "explain": "溫度和**冠心病、中風、死亡**有關；癌症沒有直接關係。",
+  "tags": [
+   "空氣、水、食物和風險計算"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪句不對？",
+  "ozh": [
+   "老人冠狀動脈病和氣溫有關",
+   "老人腦梗塞和氣溫有關",
+   "老人癌症和氣溫有關",
+   "老人死亡和氣溫有關"
+  ]
+ }
+]

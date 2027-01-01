@@ -1,0 +1,641 @@
+[
+ {
+  "id": "en-calc-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "血鈣 11.2、PTH 稍高，媽媽和舅舅也一樣，都沒症狀。24 小時尿鈣很低。最可能是？",
+  "options": [
+   "原發性副甲狀腺亢進",
+   "家族性低尿鈣高血鈣症（FHH）",
+   "癌症",
+   "維生素 D 中毒"
+  ],
+  "answer": 1,
+  "explain": "**CaSR** 壞掉，體染色體顯性。不要開刀。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "尿鈣會高。",
+   "",
+   "PTH 會低，也不會全家有。",
+   "PTH 低。"
+  ]
+ },
+ {
+  "id": "en-calc-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "沒有症狀的原發性副甲狀腺亢進，哪一項「不是」手術理由？",
+  "options": [
+   "45 歲，血鈣高過上限 0.6 mg/dL",
+   "T-score −2.7",
+   "血鈣只高過上限 0.3 mg/dL，65 歲，其他都正常",
+   "有腎結石，但是完全沒有症狀"
+  ],
+  "answer": 2,
+  "explain": "要高過上限 **1 mg/dL** 才算。她可以追蹤。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "小於 50 歲是。",
+   "骨鬆是。",
+   "",
+   "是。"
+  ]
+ },
+ {
+  "id": "en-calc-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "假性副甲狀腺低下 1A 型的抽血是？",
+  "options": [
+   "正常血鈣、只有外表",
+   "低血鈣、高血磷、PTH 低",
+   "低血鈣、高血磷、PTH 高",
+   "高血鈣、低血磷、PTH 高"
+  ],
+  "answer": 2,
+  "explain": "細胞**聽不懂** PTH，所以拚命做也沒用。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "假假性。",
+   "真的副低。",
+   "",
+   "原發性亢進。"
+  ]
+ },
+ {
+  "id": "en-calc-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "酒癮病人手腳抽筋，血鈣 6.8，打了很多次鈣都補不上來。最該查？",
+  "options": [
+   "血鎂",
+   "血鐵",
+   "尿酸",
+   "皮質醇"
+  ],
+  "answer": 0,
+  "explain": "沒有鎂，副甲狀腺**放不出 PTH**，骨頭也不理它。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "",
+   "沒關係。",
+   "沒關係。",
+   "不是首要。"
+  ]
+ },
+ {
+  "id": "en-calc-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "自體免疫多腺體症候群第 1 型包含哪三個？",
+  "options": [
+   "副甲狀腺、腦下垂體、胰臟腫瘤",
+   "Addison、Hashimoto、第 1 型糖尿病",
+   "髓質癌、嗜鉻細胞瘤、副甲狀腺亢進",
+   "副甲狀腺低下、Addison、黏膜皮膚念珠菌"
+  ],
+  "answer": 3,
+  "explain": "基因是 **AIRE**，胸腺沒把壞 T 細胞刪掉。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "MEN1。",
+   "那是第 2 型。",
+   "MEN2A。",
+   ""
+  ]
+ },
+ {
+  "id": "en-calc-o24",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which is a cardiac manifestation of chronic hypocalcemia?",
+  "options": [
+   "Increase sensitivity to digitalis",
+   "Prolonged QT interval",
+   "Bradycardia",
+   "Hypertension"
+  ],
+  "answer": 1,
+  "explain": "低血鈣 **QT 延長**、心收縮差、血壓低；對 digitalis 反而不敏感。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "高血鈣才會更敏感",
+   "",
+   "不典型",
+   "低血鈣是低血壓"
+  ],
+  "zh": "慢性低血鈣的心臟表現是哪一個？",
+  "ozh": [
+   "對毛地黃更敏感",
+   "QT 延長",
+   "心跳慢",
+   "高血壓"
+  ]
+ },
+ {
+  "id": "en-calc-o12",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列針對荷爾蒙對於血中鈣、磷濃度調控的敘述那些是正確的? 甲、 Endogenous and continuous PTH cause a net decrease in bone mass 乙、 Parathyroid hormone（PTH）stimulates the excretion of calcium by kidney 丙、 The activation of vitamin D3 in the kidney is a PTH dependent process 丁、 Calcitriol enhance the reabsorption of both calcium and phosphate by kidney 戊、 Calcitonin enhance the clearance of calcium but enhance phosphate reabsorption by kidney",
+  "options": [
+   "乙丁戊",
+   "甲丙丁戊",
+   "乙丁",
+   "甲丙丁",
+   "甲乙丙"
+  ],
+  "answer": 3,
+  "explain": "PTH：骨頭放鈣、腎**留鈣**丟磷、叫腎把維生素 D 活化。Calcitriol 鈣和磷都留。Calcitonin 鈣和磷都丟。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "乙錯",
+   "戊錯",
+   "乙錯",
+   "",
+   "乙錯"
+  ],
+  "zh": "下列哪些對？甲：內生、持續的 PTH 讓骨量淨減少。乙：PTH 促進腎排鈣。丙：腎活化維生素 D3 要靠 PTH。丁：calcitriol 增加腎對鈣和磷的再吸收。戊：calcitonin 增加鈣排出，但增加磷再吸收。"
+ },
+ {
+  "id": "en-calc-o25",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which of the following is the best way to determine if vitamin D deficiency is present？",
+  "options": [
+   "1,25-dihydroxy vitamin D",
+   "25-hydroxy vitamin D",
+   "Alkaline phosphatase",
+   "Parathyroid hormone",
+   "Serum total and ionized calcium level"
+  ],
+  "answer": 1,
+  "explain": "看維生素 D 夠不夠，驗 **25-OH**：它最多、最久（約 2–3 週）。活化型反而可能正常或高。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "PTH 會把它撐住，看起來正常",
+   "",
+   "骨頭有變化才升",
+   "是後果，不是量",
+   "後面才變"
+  ],
+  "zh": "要知道有沒有缺維生素 D，最好驗哪一個？"
+ },
+ {
+  "id": "en-calc-o26",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "A 55-year-old man complaining of fatigue and thirst for the past months was found to have elevated serum calcium of 13mg/dL（normal：8.8-10.2mg/dL）at your clinic. A chest radiograph demonstrated a 4cm mass in the right lower lobe. Which of the following test will most likely to reveal the cause of hypercalcemia？",
+  "options": [
+   "Adrenocorticotropic hormone（ACTH）",
+   "Antidiuretic hormone（ADH）",
+   "Insulin-like growth factor",
+   "Parathyroid hormone（PTH）",
+   "Parathyroid hormone related protein（PTH-rp）"
+  ],
+  "answer": 4,
+  "explain": "肺有腫塊又高血鈣：癌做出 **PTHrP**，像 PTH，但真的 PTH 會被壓低。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "庫欣，小細胞癌",
+   "SIADH，小細胞癌",
+   "低血糖",
+   "會被壓低",
+   ""
+  ],
+  "zh": "55 歲男性疲倦、口渴，血鈣 13，胸部 X 光右下肺 4 公分腫塊。哪一個檢查最能找到高血鈣原因？",
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o27",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which cause of hypocalcemia is due to reduced or absent parathyroid hormone (PTH) secretion?",
+  "options": [
+   "Surgical damage of parathyroid gland",
+   "Vitamin D Deficiency",
+   "Hereditary resistance in 1,25(OH)2vitamin D",
+   "Pseudohypoparathyroidism",
+   "Medications"
+  ],
+  "answer": 0,
+  "explain": "低血鈣又 **PTH 低**：最常是開脖子時傷到副甲狀腺。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "",
+   "PTH 會高",
+   "PTH 會高",
+   "PTH 會高，是受體後面壞",
+   "看藥"
+  ],
+  "zh": "哪一個低血鈣是因為 PTH 分泌太少？",
+  "ozh": [
+   "手術傷到副甲狀腺",
+   "維生素 D 缺乏",
+   "遺傳性對活性維生素 D 沒反應",
+   "假性副甲狀腺低下",
+   "藥物"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-calc-o28",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Recommendation for parathyroid surgery in an asymptomatic primary hyperparathyroidism patient？",
+  "options": [
+   "24 hour urine calcium＞400mg/Dl",
+   "Bone mineral density（BMD）T score＜-1.0 at any sites and or previous fracture fragility",
+   "Estimated glomerular filtration rate reduced to＜60 ml/min",
+   "Age＞50 years old",
+   "Absent of kidney stone"
+  ],
+  "answer": 2,
+  "explain": "沒症狀的原發性副甲狀腺亢進，這些要開刀：血鈣超過上限 1、**eGFR <60**、骨密 T ≤ −2.5 或骨折、腎結石、**<50 歲**。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "舊版標準，現在看 24 小時尿鈣男 >300、女 >250",
+   "要 ≤ −2.5 或有骨折",
+   "",
+   "是**小於** 50 歲",
+   "**有**結石才開"
+  ],
+  "zh": "沒有症狀的原發性副甲狀腺亢進，哪一個建議手術？",
+  "ozh": [
+   "24 小時尿鈣 >400 mg",
+   "骨密 T <−1.0 或曾經骨折",
+   "eGFR <60",
+   "大於 50 歲",
+   "沒有腎結石"
+  ]
+ },
+ {
+  "id": "en-calc-o29",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "What are the features of Pseudopseudohypoparathyroidism？",
+  "options": [
+   "Hypocalcemia, hyperphosphatemia, with somatic phenotype Albright hereditary osteodystrophy",
+   "Hypocalcemia, hyperphosphatemia, without somatic phenotype Albright hereditary osteodystrophy",
+   "Hypocalcemia, hypophosphatemia, with somatic phenotype Albright hereditary osteodystrophy",
+   "Hypocalcemia, hypophosphatemia, without somatic phenotype Albright hereditary osteodystrophy",
+   "Normal calcium and phosphate level, with somatic phenotype Albright hereditary osteodystrophy"
+  ],
+  "answer": 4,
+  "explain": "假假性：**樣子像**（圓臉、矮、第四掌骨短），**血鈣和磷都正常**。假性是樣子像又低血鈣、高血磷。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "那是假性（1a 型）",
+   "那是 1b 型",
+   "磷不會低",
+   "磷不會低",
+   ""
+  ],
+  "zh": "假假性副甲狀腺低下的特徵是？",
+  "ozh": [
+   "低鈣、高磷，有 Albright 外觀",
+   "低鈣、高磷，沒有 Albright 外觀",
+   "低鈣、低磷，有 Albright 外觀",
+   "低鈣、低磷，沒有 Albright 外觀",
+   "鈣磷正常，有 Albright 外觀"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o30",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何種基因的變異與 autoimmune polyglandular syndrome type 2 最無關？",
+  "options": [
+   "Autoimmune regulator gene（AIRE）",
+   "HLA-DR3",
+   "CD40",
+   "Cytogenic T-lymphocyte associated antigen-4",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "**AIRE** 是第一型（單一基因）；第二型是 HLA-DR3、DR4、CTLA-4 這些多基因。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-calc-o32",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Autoimmune polyglandular syndrome type 1 consists of",
+  "options": [
+   "Hypoparathyroidism, Addison’s disease, pernicious anemia",
+   "Hypoparathyroidism, Addison’s disease, mucocutaneous candidias",
+   "Hypoparathyroidism, Medullary thyroid cancer, Pheochromocytoma",
+   "Hyperparathyroidism, Medullary thyroid cancer, Pheochromocytoma",
+   "Hypoparathyroidism, Pancreatic tumor, Addison’s disease"
+  ],
+  "answer": 1,
+  "explain": "第一型三樣：**黏膜皮膚念珠菌、副甲狀腺低下、Addison**。小孩發病。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "惡性貧血不是主角",
+   "",
+   "那是 MEN 2",
+   "那是 MEN 2A",
+   "不是這組"
+  ],
+  "zh": "第一型自體免疫多腺體症候群包含？",
+  "ozh": [
+   "副甲狀腺低下、Addison、惡性貧血",
+   "副甲狀腺低下、Addison、黏膜皮膚念珠菌",
+   "副甲狀腺低下、甲狀腺髓質癌、嗜鉻細胞瘤",
+   "副甲狀腺亢進、甲狀腺髓質癌、嗜鉻細胞瘤",
+   "副甲狀腺低下、胰臟腫瘤、Addison"
+  ]
+ },
+ {
+  "id": "en-calc-o49",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "Which of the following description for the regulation of calcium and phosphate homeostasis by parathyroid hormone(PTH) is incorrect?",
+  "options": [
+   "Endogenous and continuous PTH cause a net decrease in bone mass",
+   "The activation of vitamin D3 in the kidney is a PTH dependent process",
+   "Teriparatide, which corresponds to the N-terminal fragment (1-34) of parathyroid hormone shows the same activity and pharmacological profiles as the native peptide hormone",
+   "Parathyroid hormone (PTH) stimulates the excretion of calcium by kidney",
+   "Exogenous application of recombinat PTH can stimulate the net increase in bone formation that has been used for treatment of osteoporosis"
+  ],
+  "answer": 3,
+  "explain": "PTH 叫腎把鈣**留下來**，不是排掉。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 PTH 調控鈣和磷，哪一句錯？",
+  "ozh": [
+   "內生、持續的 PTH 讓骨量減少",
+   "腎活化維生素 D3 要靠 PTH",
+   "Teriparatide 是 PTH 的前 34 個胺基酸，作用一樣",
+   "PTH 促進腎排鈣",
+   "每天打一次重組 PTH 反而長骨，用來治骨鬆"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o50",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "對於副甲狀腺手術敘述何者錯誤?",
+  "options": [
+   "Primary hyperparathyroidism 85%是因為 single parathyroid adenoma",
+   "Parathyroid sonography 和 Tc 99m sestamibi imaging 可用於術前定位",
+   "Intraoperartive PTH assay 可以用於確認 adequacy of resection",
+   "Subtotal parathyroidectomy 和 Total parathyroidectomy with autoimplatation 都是處理 Tertiary hyperparathyroidism 的選項",
+   "對於 hyperparathyroidism 的手術一定要 radical resection 以避免以後復發"
+  ],
+  "answer": 4,
+  "explain": "副甲狀腺手術只拿**腺瘤那一顆**，不做根除。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o55",
+  "source": "歷屆考古 105",
+  "num": 31,
+  "stem": "下列何者把 inactive precursor hormone 變成 active hormone 的敘述為誤？",
+  "options": [
+   "Kidney: 25-(OH)-vit. D → 1,25-(OH)-vit. D",
+   "Liver: vit. D → 1-(OH)-vit. D",
+   "Liver: thyroxine(T4) → triiodothyronine(T3)",
+   "Kidney: T4 → T3",
+   "Pituitary: T4 → T3"
+  ],
+  "answer": 1,
+  "explain": "肝做的是 **25-OH**（第 25 個碳），1 號碳在**腎**做。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-calc-o56",
+  "source": "歷屆考古 105",
+  "num": 32,
+  "stem": "What is the etiology associated with target organ resistance, EXCEPT?",
+  "options": [
+   "Hypomagnesemia",
+   "Type 1 pseudohypoparathyroidism",
+   "Vit. D dependent rickets, type 1",
+   "Vit. D dependent rickets, type 2",
+   "Type 2 pseudohypoparathyroidism"
+  ],
+  "answer": 2,
+  "explain": "第一型維生素 D 依賴性佝僂症是**做不出** 1,25(OH)₂D（缺 1α-hydroxylase）；第二型才是受體沒反應。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "下列都是標的器官沒反應，除了？",
+  "ozh": [
+   "低血鎂",
+   "第一型假性副甲狀腺低下",
+   "第一型維生素 D 依賴性佝僂症",
+   "第二型維生素 D 依賴性佝僂症",
+   "第二型假性副甲狀腺低下"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o59",
+  "source": "歷屆考古 105",
+  "num": 38,
+  "stem": "下列藥物何者有可能讓血鈣上升，EXCEPT？",
+  "options": [
+   "Vitamin A intoxication",
+   "Aminophylline",
+   "Loop diuretics",
+   "Thiazide diuretics",
+   "Vitamin D"
+  ],
+  "answer": 2,
+  "explain": "**Loop 利尿劑**讓鈣跟著尿走；thiazide 反而留鈣。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o60",
+  "source": "歷屆考古 105",
+  "num": 41,
+  "stem": "Which of the following statement is true about familial hypocalciuric hypercalcemia (FHH)?",
+  "options": [
+   "It is inherited in an autosomal recessive pattern",
+   "The cause is a defect in the parathyroid hormone",
+   "Clinical symptoms first manifest in the third and fourth decades of life",
+   "Treatment is rarely necessary",
+   "Patients with FHH have <99% renal calcium reabsorption with 24 hour urine calcium excretion of >200 mg/24hours"
+  ],
+  "answer": 3,
+  "explain": "FHH 是鈣感測受體（CaSR）遲鈍，血鈣高、尿鈣**很少**，**不用治療、不用開刀**。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "是**顯性**",
+   "是感測鈣的受體壞",
+   "一輩子都有，多半沒症狀",
+   "",
+   "再吸收 >99%，尿鈣 <200"
+  ],
+  "zh": "關於家族性低尿鈣高血鈣症（FHH），哪一句對？",
+  "ozh": [
+   "體隱性遺傳",
+   "PTH 本身有缺陷",
+   "三、四十歲才出現症狀",
+   "很少需要治療",
+   "腎再吸收 <99%，24 小時尿鈣 >200 mg"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o61",
+  "source": "歷屆考古 105",
+  "num": 42,
+  "stem": "Which of the following genes is involved in Multiple endocrine neoplasia (MEN) 2A?",
+  "options": [
+   "Menin gene",
+   "RET proto-oncogene",
+   "HRPT2 parabiromin",
+   "CASR gene",
+   "CDKN1B gene"
+  ],
+  "answer": 1,
+  "explain": "MEN 2A、2B 都是 **RET**；MEN 1 是 menin。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "MEN 1",
+   "",
+   "副甲狀腺亢進合併下頷腫瘤",
+   "FHH",
+   "MEN 4"
+  ],
+  "zh": "MEN 2A 是哪一個基因？",
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-calc-o58",
+  "source": "歷屆考古 105",
+  "num": 37,
+  "stem": "下列何者為 PTH dependent hypercalcemia?",
+  "options": [
+   "Tuberculosis induced hypercalcemia",
+   "Osteolytic metastasis",
+   "Lithium intoxication",
+   "thytotoxicosis",
+   "以上皆是"
+  ],
+  "answer": 2,
+  "explain": "**Lithium** 讓副甲狀腺的鈣設定點變高，PTH 跟著高。其他都是 PTH 被壓低。",
+  "tags": [
+   "血鈣、副甲狀腺和多發性內分泌腫瘤"
+  ],
+  "why": [
+   "肉芽腫自己做活性維生素 D",
+   "骨頭被癌破壞",
+   "",
+   "骨頭轉換太快",
+   "只有 C"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ }
+]

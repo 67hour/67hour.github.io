@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "cd-canc-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "52 歲不抽菸女性，右下肺周邊 2 cm 腫瘤。最可能的病理型態？",
+  "options": [
+   "腺癌",
+   "小細胞癌",
+   "鱗狀細胞癌",
+   "大細胞癌"
+  ],
+  "answer": 0,
+  "explain": "**不抽菸、女性、周邊**，是腺癌。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "抽菸很重、中央。",
+   "抽菸、中央。",
+   "較少，多和抽菸有關。"
+  ]
+ },
+ {
+  "id": "cd-canc-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "抽菸 50 年的男性，中央肺腫塊有空洞，血鈣 13.5，沒有骨轉移。高血鈣的原因？",
+  "options": [
+   "維生素 D 吃太多",
+   "腫瘤做 ACTH",
+   "腫瘤做 ADH",
+   "腫瘤做 PTHrP"
+  ],
+  "answer": 3,
+  "explain": "**鱗狀細胞癌**做的 PTHrP 假裝成副甲狀腺素。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "沒有線索。",
+   "那是 Cushing，多是小細胞癌。",
+   "那是低血鈉。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-canc-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "哪一種肺結節最像惡性？",
+  "options": [
+   "爆米花樣鈣化",
+   "毛玻璃裡面有一塊實心，邊緣有毛刺",
+   "兩年大小都不變的實心結節",
+   "裡面有脂肪"
+  ],
+  "answer": 1,
+  "explain": "**部分實心加毛刺**惡性機會最高。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "過誤瘤。",
+   "",
+   "多是良性。",
+   "過誤瘤。"
+  ]
+ },
+ {
+  "id": "cd-canc-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "第四期肺腺癌，EGFR exon 19 缺失。第一線最適合？",
+  "options": [
+   "化療",
+   "單用免疫治療",
+   "Osimertinib",
+   "手術切除原發"
+  ],
+  "answer": 2,
+  "explain": "有開關就先關開關，**標靶**第一線。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "留給沒有驅動基因或後線。",
+   "EGFR 突變的反應差。",
+   "",
+   "已經轉移。"
+  ]
+ },
+ {
+  "id": "cd-canc-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "肺癌腫瘤 2.1 公分，沒有侵犯肋膜，沒有轉移。T 分期（第八、九版）是？",
+  "options": [
+   "T1c",
+   "T1b",
+   "T1a",
+   "T2a"
+  ],
+  "answer": 0,
+  "explain": "超過 2、不超過 3 公分是 **T1c**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "1 到 2 公分。",
+   "1 公分以內。",
+   "3 到 4 公分。"
+  ]
+ },
+ {
+  "id": "cd-canc-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "35 歲女性下午眼皮下垂、看東西兩個影子，抗乙醯膽鹼受體抗體陽性。CT 最該看哪裡？",
+  "options": [
+   "中縱隔",
+   "後縱隔",
+   "肺尖",
+   "前縱隔"
+  ],
+  "answer": 3,
+  "explain": "重症肌無力要找**胸腺瘤**，在前縱隔。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "淋巴結、囊腫。",
+   "神經源性腫瘤。",
+   "Pancoast。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-canc-o13",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "一位 52 歲不抽煙女性，胸部 X 光檢查發現右下肺有一2 × 2公分的腫瘤，經開刀證實為肺癌。請問最有可能的病理型態為：",
+  "options": [
+   "adenocarcinoma",
+   "large cell carcinoma",
+   "squamous cell carcinoma",
+   "small cell carcinoma"
+  ],
+  "answer": 0,
+  "explain": "**不抽菸、女性、周邊**：腺癌。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "少",
+   "抽菸、中央",
+   "抽菸、中央"
+  ]
+ },
+ {
+  "id": "cd-canc-o14",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於不同病理形態肺癌的描述，下列何者為非？",
+  "options": [
+   "Small cell carcinoma 及 squamous cell carcinoma 與抽煙有關。",
+   "Small cell carcinoma 通常為中央型態的腫瘤。",
+   "Adenocarcinoma 不容易開洞（cavitation）。",
+   "Adenocarcinoma 最常發生於長期抽煙且大於 80 歲的老年男性。"
+  ],
+  "answer": 3,
+  "explain": "腺癌最常在**不抽菸的人、女性**也有。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-canc-o61",
+  "source": "歷屆考古 94",
+  "num": 29,
+  "stem": "下列何種病理型態為台灣目前最常見之肺癌？",
+  "options": [
+   "Squamous cell carcinoma",
+   "Adenocarcinoma",
+   "Small cell carcinoma",
+   "Bronchioalveolar cell carcinoma"
+  ],
+  "answer": 1,
+  "explain": "臺灣最多是**腺癌**（六成以上）。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "變少了",
+   "",
+   "約一成",
+   "現在改名，屬腺癌"
+  ]
+ },
+ {
+  "id": "cd-canc-o63",
+  "source": "歷屆考古 94",
+  "num": 32,
+  "stem": "關於肺癌，下列何者為非？",
+  "options": [
+   "就其生物特性和臨床表現，分為小細胞肺癌和非小细胞肺癌兩大類，後者主要包括腺癌、鱗狀細胞癌與大细胞癌三種類型",
+   "在臺灣非小細胞肺癌約佔 12-15%，小細胞肺癌約 85-88%",
+   "小細胞肺癌生長快速，很快就會發生擴散轉移，但是它對化學及放射線治療相當敏感",
+   "相對於小細胞肺癌，非小細胞肺癌的生長較緩、轉移較慢。"
+  ],
+  "answer": 1,
+  "explain": "**非小細胞約 85–90%**，小細胞約 10–15%。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-canc-o171",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "關於不同病理型態肺癌的描述，下列何者正確？",
+  "options": [
+   "Small cell carcinoma 及 squamous cell carcinoma 通常與抽菸有關",
+   "Small cell carcinoma 通常為周邊型態的腫瘤",
+   "Adenocarcinoma 常表現為中央型態的開洞性（cavitation）腫瘤",
+   "Squamous cell carcinoma 是現在台灣最常見的病理型態",
+   "Large cell carcinoma 約佔 20%的肺癌"
+  ],
+  "answer": 0,
+  "explain": "**S 開頭的（Small、Squamous）和 Smoking、Sentral（中央）**有關。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "是中央",
+   "鱗狀才會中央開洞",
+   "是腺癌",
+   "比 10% 少"
+  ]
+ },
+ {
+  "id": "cd-canc-o98",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "下列何種肺癌病理型態較易發生 epidermal growth factor receptor (EGFR)的突變 (mutation)，因此可考慮給予標靶治療(target therapy)？",
+  "options": [
+   "Adenocarcinoma",
+   "Large cell carcinoma",
+   "Squamous cell carcinoma",
+   "Small cell carcinoma."
+  ],
+  "answer": 0,
+  "explain": "**腺癌**才常有 EGFR 突變：吃 osimertinib 等。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "少",
+   "少",
+   "少"
+  ]
+ },
+ {
+  "id": "cd-canc-o87",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "Which of the followings is one of microscopic findings in squamous cell carcinoma of lung?",
+  "options": [
+   "Single cell keratinization",
+   "Presence of mucinous type neoplastic epithelium",
+   "Pepper-salt nuclear pattern",
+   "Neurosecretory granules in cytoplasm."
+  ],
+  "answer": 0,
+  "explain": "鱗狀細胞癌：**角化、細胞間橋**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "腺癌",
+   "小細胞癌",
+   "小細胞癌"
+  ],
+  "zh": "肺鱗狀細胞癌的顯微鏡特徵？",
+  "ozh": [
+   "單一細胞角化",
+   "黏液型腫瘤上皮",
+   "胡椒鹽樣的核",
+   "細胞質有神經分泌顆粒"
+  ]
+ },
+ {
+  "id": "cd-canc-o85",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which of the following pleuropulmonary diseases is rarely associated with squamous cell carcinoma of lung?",
+  "options": [
+   "Bronchiectasis",
+   "Pneumothorax",
+   "Obstructive pneumonia",
+   "Lung abscess."
+  ],
+  "answer": 1,
+  "explain": "鱗狀在**中央氣管**，堵住 → 肺炎、膿瘍、支擴。氣胸少見。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "腫瘤塞住支氣管，後面會撐成支氣管擴張",
+   "",
+   "塞住後面會肺炎",
+   "塞住或中間壞死會變膿瘍"
+  ],
+  "zh": "哪個肋膜肺病很少和肺鱗狀細胞癌有關？",
+  "ozh": [
+   "支氣管擴張",
+   "氣胸",
+   "阻塞性肺炎",
+   "肺膿瘍"
+  ]
+ },
+ {
+  "id": "cd-canc-o62",
+  "source": "歷屆考古 94",
+  "num": 30,
+  "stem": "肺癌病患如出現臉及上半身水腫，且有頸靜脈擴張的現象，可能是罹患：",
+  "options": [
+   "Inferior vena cava syndrome",
+   "Superior vena cava syndrome",
+   "Pancoast tumor",
+   "Horner’s Syndrome"
+  ],
+  "answer": 1,
+  "explain": "臉腫、手腫、頸靜脈大：**上腔靜脈症候群**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "腳腫",
+   "",
+   "肩膀痛、手麻",
+   "眼皮掉、瞳孔小"
+  ]
+ },
+ {
+  "id": "cd-canc-o88",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "Patients with superior vena cava syndrome caused by small cell lung carcinoma will be expected to develop?",
+  "options": [
+   "Cor pulmonale",
+   "Hoarseness",
+   "Swelling and congestion on the neck and arms",
+   "Ptosis, miosis, and anhydrosis"
+  ],
+  "answer": 2,
+  "explain": "上腔靜脈被壓：**脖子和手臂腫**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "是肺病",
+   "是喉返神經",
+   "",
+   "是 Horner"
+  ],
+  "zh": "小細胞肺癌造成上腔靜脈症候群會？",
+  "ozh": [
+   "肺心症",
+   "聲音沙啞",
+   "頸部和手臂腫脹充血",
+   "眼皮下垂、瞳孔縮小、不流汗"
+  ]
+ },
+ {
+  "id": "cd-canc-o97",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "一位 68 歲男性肺癌病人如出現眼睛瞳孔縮小(miosis)、上眼瞼部分下垂(partial ptosis)及臉部無汗 (anhidrosis)等現象，可能是罹患：",
+  "options": [
+   "Superior vena cava syndrome",
+   "Horner syndrome",
+   "Pancoast tumor",
+   "Inferior vena cava syndrome."
+  ],
+  "answer": 1,
+  "explain": "眼皮掉、瞳孔小、不流汗：**Horner**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "臉和手腫",
+   "",
+   "是腫瘤的位置，會造成 Horner",
+   "腳腫"
+  ]
+ },
+ {
+  "id": "cd-canc-o68",
+  "source": "歷屆考古 94",
+  "num": 38,
+  "stem": "Horner’s Syndrome in patient with Pancoast tumor is caused by invasion of",
+  "options": [
+   "Cranial nerve, 12th",
+   "Facial nerve",
+   "Superior cervical ganglion",
+   "Stellate ganglion of sympathetic chain",
+   "Brachial plexus, especially C7, C8 and T1"
+  ],
+  "answer": 3,
+  "explain": "Pancoast 腫瘤吃到**星狀神經節**（頸下交感）。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "舌頭",
+   "臉歪",
+   "位置太高",
+   "",
+   "造成手痛、手無力"
+  ],
+  "zh": "Pancoast 腫瘤的 Horner 症候群是侵犯？",
+  "ozh": [
+   "第十二對腦神經",
+   "顏面神經",
+   "頸上神經節",
+   "交感鏈的星狀神經節",
+   "臂神經叢 C7、C8、T1"
+  ]
+ },
+ {
+  "id": "cd-canc-o64",
+  "source": "歷屆考古 94",
+  "num": 33,
+  "stem": "關於肺癌之 Paraneoplastic syndromes 表現，下列何者為非？",
+  "options": [
+   "可以出現 Hypercalcemia",
+   "發生機轉已全部研究清楚",
+   "可以出現 Hyponatremia",
+   "可以出現 Clubbing"
+  ],
+  "answer": 1,
+  "explain": "副腫瘤症候群的機轉**還沒全懂**。高血鈣（鱗狀 PTHrP）、低血鈉（小細胞 ADH）。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-canc-o20",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Regarding a solitary pulmonary nodule (SPN), which of the following is the least appropriate?",
+  "options": [
+   "It is usually defined as a lung nodule less than 3 cm in diameter",
+   "Malignant nodules usually grow in a constant rate expressed as doubling time (DT)",
+   "The most commonly detected SPN is lung cancer",
+   "High resolution computed tomography（HRCT）is the most sensitive and specific radiologic study for a SPN",
+   "The most common benign tumor presenting as an SPN is hamartoma"
+  ],
+  "answer": 2,
+  "explain": "單一結節**多半是良性的**（肉芽腫最多），不是肺癌。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於單一肺結節，哪句最不恰當？",
+  "ozh": [
+   "直徑小於 3 公分",
+   "惡性以固定的倍增時間長大",
+   "最常被發現的是肺癌",
+   "HRCT 是最好的影像檢查",
+   "良性「腫瘤」裡最常見的是缺陷瘤"
+  ],
+  "note": "原題的 E 寫「最常見的良性結節是 hamartoma」。良性結節最多的其實是**感染後的肉芽腫**，缺陷瘤是良性「腫瘤」的第一名，所以把 E 改清楚。"
+ },
+ {
+  "id": "cd-canc-o15",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "一位 71 歲男性肺癌病人的胸部電腦斷層檢查顯示右上肺葉的腫瘤為 1.2 公分；腫瘤未侵犯到肋膜及右上肺葉氣管，也並無任何其他肺部轉移。請問此病人的腫瘤（T）屬於：",
+  "options": [
+   "T1a",
+   "T1b",
+   "T2a",
+   "T2b"
+  ],
+  "answer": 1,
+  "explain": "8 版：≤1 cm T1a、**>1–2 cm T1b**、>2–3 cm T1c、>3–4 cm T2a。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "≤1 公分",
+   "",
+   ">3–4 公分",
+   ">4–5 公分"
+  ]
+ },
+ {
+  "id": "cd-canc-o66",
+  "source": "歷屆考古 94",
+  "num": 36,
+  "stem": "Presence of malignant pleural effusion in lung cancer belongs to (8th edition TNM):",
+  "options": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "M1a"
+  ],
+  "answer": 4,
+  "explain": "惡性肋膜積液現在是 **M1a＝第四期**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "不是看大小",
+   "不是看大小",
+   "不是看大小",
+   "舊版才放這裡",
+   ""
+  ],
+  "zh": "肺癌有惡性肋膜積液屬於？",
+  "ozh": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "M1a"
+  ],
+  "note": "舊版（第 6 版以前）放在 T4，所以考古答 T4；現在的版本是 M1a，選項 E 依現況改寫。"
+ },
+ {
+  "id": "cd-canc-o67",
+  "source": "歷屆考古 94",
+  "num": 37,
+  "stem": "Multiple tumor nodules of the same pathology in the same lobe belong to:",
+  "options": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "Tx"
+  ],
+  "answer": 2,
+  "explain": "同一葉有另一顆同樣的：**T3**；同側不同葉 T4；對側 M1a。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "只有一顆",
+   "只有一顆",
+   "",
+   "同側不同葉",
+   "找不到腫瘤"
+  ],
+  "zh": "同一肺葉有多顆同病理的腫瘤屬於？",
+  "ozh": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "Tx"
+  ]
+ },
+ {
+  "id": "cd-canc-o16",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "關於肺癌的治療原則，下列何者為非？",
+  "options": [
+   "小細胞癌以化學治療為原則",
+   "鱗狀細胞癌（squamous cell carcinoma）在早期以開刀為原則",
+   "若有骨頭轉移並有嚴重疼痛可考慮放射線治療來減輕疼痛",
+   "若病人為擴敷期（extensive stage）的小細胞癌病人，等待基因檢測，再決定治療方式"
+  ],
+  "answer": 3,
+  "explain": "小細胞擴散期**馬上化療（＋免疫）**，不等基因。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-canc-o65",
+  "source": "歷屆考古 94",
+  "num": 34,
+  "stem": "關於肺癌之檢査，下列何者為非？",
+  "options": [
+   "電腦斷層檢查應包括注射顯影劑",
+   "胸部 X 光對於縱膈腔淋巴腺的偵測非常敏感",
+   "電腦斷層檢查範圍應包括上腹部（liver 及 adrenal gland）",
+   "支氣管鏡檢查對於周邊的小腫瘤，診斷能力並不佳"
+  ],
+  "answer": 1,
+  "explain": "X 光看不清**縱膈淋巴結**，要 CT、PET、EBUS。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-canc-o82",
+  "source": "歷屆考古 98",
+  "num": 9,
+  "stem": "For which one of the following stages of lung cancer is surgery not indicated as a curative method?",
+  "options": [
+   "IA",
+   "IIA",
+   "IIB",
+   "IIIA",
+   "IIIB"
+  ],
+  "answer": 4,
+  "explain": "**IIIB** 不開刀，化療＋放療。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "可以",
+   "可以",
+   "可以",
+   "部分可以",
+   ""
+  ],
+  "zh": "哪一期不適合以手術根治？",
+  "ozh": [
+   "IA",
+   "IIA",
+   "IIB",
+   "IIIA",
+   "IIIB"
+  ]
+ },
+ {
+  "id": "cd-canc-o174",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "Regarding lung cancer surgery, which of the following description is the least appropriate?",
+  "options": [
+   "Parenchymal preserving lung resection should always be considered.",
+   "All stage IIIA disease is an absolute contraindication for surgical resection.",
+   "Mediastinoscopy remains the gold standard in nodal staging for lung cancer.",
+   "Right pneumonectomy carries higher morbidity and mortality than those for the left pneumonectomy.",
+   "Mediastinal lymph node dissection is needed for definitive pathological staging."
+  ],
+  "answer": 1,
+  "explain": "IIIA **不是全部不能開**，有些可以先治療再開。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於肺癌手術，哪句最不恰當？",
+  "ozh": [
+   "要盡量保留肺",
+   "IIIA 期都絕對不能開刀",
+   "縱膈腔鏡是淋巴分期的標準",
+   "右全肺切除比左邊危險",
+   "要清縱膈淋巴結才能確定分期"
+  ]
+ },
+ {
+  "id": "cd-canc-o152",
+  "source": "歷屆考古",
+  "num": 41,
+  "stem": "For preoperative assessment for a planned lung cancer resection, which description of the following is the least appropriate?",
+  "options": [
+   "A patient with confirmed diabetes and congestive heart failure should have non-invasive test （e.g. treadmill exercise test or thallium-201 cardiac perfusion scan）",
+   "A predicted postoperative FEV1 or DLCO < 40% should exclude a lung resection",
+   "A patient with cardiac cath. Confirmed 3 vessel disease including left main coronary artery should undergo CABG before lung resection",
+   "Predicted postoperative FEV1 and DLCO> 40% carry average risk for a lung resection",
+   "Performance status 0 or 1 is generally acceptable for a major lung resection such as lobectomy"
+  ],
+  "answer": 1,
+  "explain": "術後預測 FEV₁ 或 DLCO <40% **要再做運動測試**，不是直接不能開。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "肺癌手術前評估，哪句最不恰當？",
+  "ozh": [
+   "糖尿病、心衰竭者要做非侵入心臟檢查",
+   "術後預測 FEV₁ 或 DLCO <40% 就不能開",
+   "三條血管病含左主幹先做 CABG",
+   "兩者 >40% 風險一般",
+   "體能狀態 0–1 可以做肺葉切除"
+  ]
+ },
+ {
+  "id": "cd-canc-o81",
+  "source": "歷屆考古 98",
+  "num": 8,
+  "stem": "Which one of the following patients can receive a lobectomy more safely?",
+  "options": [
+   "The patient can climb three floors of stairs without taking a rest",
+   "The patient has congestive heart failure",
+   "The patient has COPD and his FEV1 is 1.0 L/sec",
+   "ppoFEV1 < 0.8 L/sec",
+   "All of above"
+  ],
+  "answer": 0,
+  "explain": "爬樓梯是粗略看體力：能一口氣爬**三層以上**，多半撐得住肺葉切除；**一層都爬不上去**風險很高。真正決定要看 **FEV₁、DLCO、術後預測值**，不夠好再做運動測試。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "心臟撐不住",
+   "肺太差",
+   "肺太差",
+   "只有 A"
+  ],
+  "zh": "哪個病人做肺葉切除比較安全？",
+  "ozh": [
+   "能爬三層樓不用休息",
+   "有心衰竭",
+   "COPD，FEV₁ 1.0 L",
+   "術後預測 FEV₁ <0.8 L",
+   "以上皆可"
+  ],
+  "note": "原題寫「一層樓」。評估肺葉切除常用的是三層左右，一層不能代表安全，所以改掉。"
+ },
+ {
+  "id": "cd-canc-o151",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "開胸手術患者，何者最可以減少肺部擴張不全（atelectasis）?",
+  "options": [
+   "給予氧氣，以避免血氧濃度下降",
+   "有氧運動",
+   "節律呼吸法，以改善 CO2濃度",
+   "誘導式呼吸（incentive spirometry），讓患者練習呼吸",
+   "給予營養支持，避免呼吸肌無力"
+  ],
+  "answer": 3,
+  "explain": "開胸後防塌：**誘導式肺量計（吸球）**、早下床、止痛。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "沒有把肺撐開",
+   "太早做不到",
+   "沒用",
+   "",
+   "不是最直接"
+  ]
+ },
+ {
+  "id": "cd-canc-o153",
+  "source": "歷屆考古",
+  "num": 42,
+  "stem": "Which of the following is not a prognostic indicator for pulmonary metastasectomy?",
+  "options": [
+   "Disease free interval （DFI）",
+   "Tumor doubling time",
+   "Number of metastasis",
+   "Involvement of bilateral lungs",
+   "Complete resection"
+  ],
+  "answer": 3,
+  "explain": "肺轉移切除看：**多久才復發、長多快、幾顆、切不切得乾淨**；兩邊都有不影響。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是肺轉移切除的預後指標？",
+  "ozh": [
+   "無病間隔",
+   "腫瘤倍增時間",
+   "轉移顆數",
+   "兩側肺都有",
+   "完全切除"
+  ]
+ },
+ {
+  "id": "cd-canc-o52",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "Which one is the most common etiology of malignant pleural effusion?",
+  "options": [
+   "Adenocarcinoma of lung",
+   "Breast cancer",
+   "Lymphoma",
+   "Ovarian cancer",
+   "Gastric cancer"
+  ],
+  "answer": 0,
+  "explain": "惡性肋膜積液最多是**肺腺癌**，第二乳癌。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "",
+   "第二",
+   "第三",
+   "較少",
+   "較少"
+  ],
+  "zh": "惡性肋膜積液最常見的原因？",
+  "ozh": [
+   "肺腺癌",
+   "乳癌",
+   "淋巴瘤",
+   "卵巢癌",
+   "胃癌"
+  ]
+ },
+ {
+  "id": "cd-canc-o86",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "Which of the following statements about malignant mesothelioma of the pleura is CORRECT?",
+  "options": [
+   "Malignant mesothelioma is the most common pleural tumor",
+   "Paraneoplastic syndrome is less likely to occur in the patients with malignant mesothelioma",
+   "Malignant mesothelioma is the most common cause of pleural effusion",
+   "Malignant mesothelioma is thought to be derived from neuroendocrine cell in the pleural cavity."
+  ],
+  "answer": 1,
+  "explain": "間皮瘤**很少**副腫瘤症候群；最多的肋膜腫瘤是**轉移**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "轉移才是",
+   "",
+   "心衰竭、肺炎才是",
+   "來自間皮細胞"
+  ],
+  "zh": "關於惡性間皮瘤，哪句對？",
+  "ozh": [
+   "是最常見的肋膜腫瘤",
+   "較少有副腫瘤症候群",
+   "是肋膜積液最常見原因",
+   "來自神經內分泌細胞"
+  ]
+ },
+ {
+  "id": "cd-canc-o21",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "A 72-year-old woman presents with general fatigue, ptosis, and dysarthria. The chest radiograph reveals a mediastinal mass. What is the most appropriate next step?",
+  "options": [
+   "Check tumor markers.",
+   "Arrange chest MRI.",
+   "Arrange bronchoscopy.",
+   "Arrange chest CT scan.",
+   "Arrange mediastinoscopy."
+  ],
+  "answer": 3,
+  "explain": "眼皮掉、講話不清、縱膈有東西：先照**胸部 CT**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "不能診斷",
+   "CT 先",
+   "在氣管外",
+   "",
+   "太早"
+  ],
+  "zh": "72 歲女性疲倦、眼皮下垂、構音不清，X 光有縱膈腫塊。下一步？",
+  "ozh": [
+   "驗腫瘤標記",
+   "胸部 MRI",
+   "支氣管鏡",
+   "胸部電腦斷層",
+   "縱膈腔鏡"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 98"
+  ]
+ },
+ {
+  "id": "cd-canc-o22",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "A 72-year-old woman with general fatigue, ptosis, dysarthria and a mediastinal mass. What is the most probable diagnosis?",
+  "options": [
+   "Teratoma.",
+   "Thyroid goiter.",
+   "Thymoma.",
+   "Lymphoma.",
+   "Ganglioneuroma"
+  ],
+  "answer": 2,
+  "explain": "重症肌無力＋前縱膈：**胸腺瘤**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "年輕人，有牙和油",
+   "在上面",
+   "",
+   "發燒、變瘦",
+   "在後縱膈"
+  ],
+  "zh": "72 歲女性疲倦、眼皮下垂、構音不清，有縱膈腫塊。最可能是？",
+  "ozh": [
+   "畸胎瘤",
+   "甲狀腺腫",
+   "胸腺瘤",
+   "淋巴瘤",
+   "神經節細胞瘤"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 98"
+  ]
+ },
+ {
+  "id": "cd-canc-p1",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "女性 35 歲主訴胸痛，前縱隔有一顆單側的腫瘤，切下來的剖面如圖。診斷為何？",
+  "options": [
+   "胸腺瘤（thymoma）",
+   "淋巴瘤（lymphoma）",
+   "畸胎瘤（teratoma）",
+   "胸內甲狀腺腫（intrathoracic goiter）"
+  ],
+  "answer": 2,
+  "explain": "前縱隔腫瘤記 **3T1L**：**T**hymoma、**T**eratoma、**T**hyroid、**L**ymphoma。**年輕、單側、裡面油脂和囊腔混雜**，就是**畸胎瘤**。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "胸腺瘤多在 40 歲以後，剖面均勻",
+   "淋巴瘤是均勻的魚肉樣，常兩側",
+   "",
+   "甲狀腺腫會從脖子連下來、把氣管推歪"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mature_teratoma,_mediastinum.jpg",
+  "by": "Armed Forces Institute of Pathology",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Mature_teratoma,_mediastinum.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是 CT，找不到可以公開使用的，改配手術標本。"
+ },
+ {
+  "id": "cd-canc-p2",
+  "source": "歷屆考古",
+  "num": 48,
+  "stem": "85 歲重度吸菸男性，右中葉肺門旁有一顆 5.6 公分的腫瘤，切除後的切片如圖。下列何者比較不會在這位病人身上看到？",
+  "options": [
+   "Superior vena cava syndrome",
+   "Hypercalcemia",
+   "EGFR mutation in cancer cells",
+   "p53 mutation in cancer cells"
+  ],
+  "answer": 2,
+  "explain": "切片有**角化、粉紅色的細胞質和一圈一圈的角質珠**，是**鱗狀細胞癌（SCC）**：吸菸、靠中央、**高血鈣**。**EGFR 突變是腺癌**、不吸菸的人比較多。",
+  "tags": [
+   "肺癌、肺結節和縱隔腫瘤"
+  ],
+  "why": [
+   "靠中央的腫瘤可能壓到上腔靜脈",
+   "鱗狀細胞癌會分泌 PTHrP，血鈣變高",
+   "",
+   "鱗狀細胞癌很常有 p53 突變"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Lung_squamous_carcinoma_--_high_mag.jpg/960px-Lung_squamous_carcinoma_--_high_mag.jpg",
+  "by": "Nephron",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lung_squamous_carcinoma_--_high_mag.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ }
+]

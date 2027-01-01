@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "fr-gyne-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "16 歲女生沒來過月經，身高 142 公分、沒有第二性徵、FSH 很高。最可能？",
+  "options": [
+   "苗勒氏管發育不全",
+   "處女膜閉鎖",
+   "Kallmann",
+   "Turner 症候群"
+  ],
+  "answer": 3,
+  "explain": "**45,X**，卵巢變成條索。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "有胸部、FSH 正常。",
+   "發育正常。",
+   "FSH 低。",
+   ""
+  ]
+ },
+ {
+  "id": "fr-gyne-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "哪一個「不是」子宮鏡手術的適應症？",
+  "options": [
+   "內膜息肉",
+   "雙角子宮",
+   "子宮腔沾黏",
+   "黏膜下肌瘤"
+  ],
+  "answer": 1,
+  "explain": "雙角是**外面就分成兩個**，從裡面切會穿破。中隔才可以。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "可以切。",
+   "",
+   "可以剪開。",
+   "可以切。"
+  ]
+ },
+ {
+  "id": "fr-gyne-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "哪一個「不是」內膜異位症的治療？",
+  "options": [
+   "GnRH 促效劑",
+   "Danazol",
+   "單獨給雌激素",
+   "GnRH 拮抗劑"
+  ],
+  "answer": 2,
+  "explain": "異位的內膜**靠雌激素長**。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "可以。",
+   "可以。",
+   "",
+   "可以。"
+  ]
+ },
+ {
+  "id": "fr-gyne-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "PCOS 女性 BMI 24，想懷孕，其他檢查正常。第一線的促排卵藥？",
+  "options": [
+   "Letrozole",
+   "複方避孕藥",
+   "Bromocriptine",
+   "Metformin 單用"
+  ],
+  "answer": 0,
+  "explain": "降雌激素，腦下垂體就**多放 FSH**，活產率比 clomiphene 高。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "會擋排卵。",
+   "泌乳素高才用。",
+   "效果較差。"
+  ]
+ },
+ {
+  "id": "fr-gyne-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "58 歲停經 7 年，只有陰道乾、性交痛和小便刺痛，沒有熱潮紅。最適合？",
+  "options": [
+   "口服雌激素加黃體素",
+   "什麼都不用",
+   "抗生素",
+   "局部（陰道）雌激素"
+  ],
+  "answer": 3,
+  "explain": "局部效果**比口服好**，吸收很少。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "全身的風險，沒必要。",
+   "很困擾可以治。",
+   "沒有感染。",
+   ""
+  ]
+ },
+ {
+  "id": "fr-gyne-o41",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "What is NOT an indication for preimplantation genetic screening (PGS, now PGT-A)?",
+  "options": [
+   "Women of advanced maternal age",
+   "History of recurrent early pregnancy loss",
+   "Single gene defect",
+   "Previous aneuploidy abortion",
+   "Repeated implantation failure"
+  ],
+  "answer": 2,
+  "explain": "**單基因病**做的是 PGT-M（以前叫 PGD）；**看染色體數目**才是 PGT-A（PGS）。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是胚胎著床前染色體篩檢（PGS，現稱 PGT-A）的適應症？",
+  "ozh": [
+   "高齡",
+   "反覆早期流產",
+   "單基因缺陷",
+   "曾因染色體數目異常流產",
+   "反覆著床失敗"
+  ]
+ },
+ {
+  "id": "fr-gyne-o116",
+  "source": "歷屆考古 104",
+  "num": 1,
+  "stem": "Which one of the following changes is not related to postmenopausal metabolic syndrome?",
+  "options": [
+   "Increased total cholesterol and triglyceride",
+   "Higher fibrinogen and factor VII",
+   "Gynoid fat distribution",
+   "Increased insulin resistance",
+   "Decreased HDL-Cholesterol"
+  ],
+  "answer": 2,
+  "explain": "停經後脂肪跑到**肚子（男性型）**，不是臀部。膽固醇、凝血因子、胰島素阻抗都升。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個和停經後代謝症候群無關？",
+  "ozh": [
+   "總膽固醇、三酸甘油酯升高",
+   "fibrinogen、第七因子升高",
+   "女性型脂肪分布",
+   "胰島素阻抗增加",
+   "HDL 下降"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-gyne-o6",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "When the LH surge is detected, ovulation occurs within approximately how many hours?",
+  "options": [
+   "16",
+   "26",
+   "36",
+   "46",
+   "56"
+  ],
+  "answer": 2,
+  "explain": "**LH 開始上升後約 36 小時**排卵，驗到就可以安排同房。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "太早",
+   "太早",
+   "",
+   "太晚",
+   "太晚"
+  ],
+  "zh": "測到 LH 高峰開始後，大約幾小時內排卵？"
+ },
+ {
+  "id": "fr-gyne-o127",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "對排卵（ovulation）之敘述，下列何者是錯誤的？",
+  "options": [
+   "在排卵卵泡未破裂前之 LH 上升（surge），可以較正確的預測排卵時間",
+   "排卵發生在 LH peak 之後約 36 小時",
+   "LH 之 threshold 濃度必需維持 14-27 小時來完成卵子之成熟",
+   "在同一位婦女，每週期之排卵時間仍有差異存在"
+  ],
+  "answer": 1,
+  "explain": "36 小時是從 LH **開始上升**算；從**最高點**算只有 10–12 小時。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-gyne-o62",
+  "source": "歷屆考古 103",
+  "num": 17,
+  "stem": "Anti-Mullerian Hormone Testing is to check",
+  "options": [
+   "Ovarian reserve",
+   "Male fertility",
+   "Testis function",
+   "LH level"
+  ],
+  "answer": 0,
+  "explain": "**AMH** 看卵巢庫存，月經哪一天抽都可以。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "驗精液",
+   "驗 testosterone、FSH",
+   "直接驗 LH"
+  ],
+  "zh": "抗穆勒氏管荷爾蒙（AMH）是檢查什麼？",
+  "ozh": [
+   "卵巢庫存量",
+   "男性生育力",
+   "睪丸功能",
+   "LH 濃度"
+  ]
+ },
+ {
+  "id": "fr-gyne-o123",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "A 30-year-old woman, G0P0, being infertile for years came to our clinic for fertility counseling. She complained of heavy menstrual bleeding. She has uterine myoma and anemia. In infertility treatment, which type of myoma needs surgical treatment?",
+  "options": [
+   "Subserosal myoma",
+   "Intramural myoma",
+   "Submucosal myoma",
+   "All of above"
+  ],
+  "answer": 2,
+  "explain": "**黏膜下肌瘤**占掉子宮腔，流血又不容易懷，要用子宮鏡拿掉。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "不影響著床",
+   "大的、壓到腔的才考慮",
+   "",
+   "不是全部"
+  ],
+  "zh": "30 歲不孕、經血多、貧血、有子宮肌瘤。治療不孕時哪一種肌瘤要手術？",
+  "ozh": [
+   "漿膜下",
+   "肌層內",
+   "黏膜下",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-gyne-o126",
+  "source": "歷屆考古 104",
+  "num": 1,
+  "stem": "For an infertility treatment you decided to transfer the embryos back to the uterus on day 3, what kind of embryos you would select for transfer?",
+  "options": [
+   "1-cell embryos",
+   "2-cell embryos",
+   "4-cell embryos",
+   "8-cell embryos"
+  ],
+  "answer": 3,
+  "explain": "第三天的胚胎應該是 **8 細胞**；第二天 4 細胞；第五天囊胚。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "太慢",
+   "太慢",
+   "第二天的樣子",
+   ""
+  ],
+  "zh": "決定第三天植入胚胎，會選哪一種？",
+  "ozh": [
+   "1 細胞",
+   "2 細胞",
+   "4 細胞",
+   "8 細胞"
+  ]
+ },
+ {
+  "id": "fr-gyne-o23",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Which of the following is not a treatment choice for endometriosis?",
+  "options": [
+   "Estrogen",
+   "Danazol",
+   "GnRH agonist",
+   "GnRH antagonist",
+   "Oral pill"
+  ],
+  "answer": 0,
+  "explain": "內膜異位吃**雌激素**，所以給雌激素會更糟。治療：NSAID、避孕藥、黃體素、GnRH 作用或拮抗劑、danazol。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是子宮內膜異位的治療？",
+  "ozh": [
+   "雌激素",
+   "Danazol",
+   "GnRH 作用劑",
+   "GnRH 拮抗劑",
+   "口服避孕藥"
+  ],
+  "note": "回憶版答案寫 D，但 GnRH 拮抗劑（elagolix）已核准使用；不該給的是單獨雌激素，改成 A。"
+ },
+ {
+  "id": "fr-gyne-o24",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which is not a surgical finding in endometriosis?",
+  "options": [
+   "Chocolate cyst",
+   "Douglas pouch atresia",
+   "Peritoneal petechiae",
+   "Endometrial hypertrophy",
+   "Tubal adhesion"
+  ],
+  "answer": 3,
+  "explain": "手術看到：**巧克力囊腫、藍黑點和瘀點、子宮後面黏死（Douglas 封閉）、輸卵管黏連**。內膜增生不是。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是子宮內膜異位的手術發現？",
+  "ozh": [
+   "巧克力囊腫",
+   "Douglas 凹閉鎖",
+   "腹膜瘀點",
+   "子宮內膜增生",
+   "輸卵管沾黏"
+  ],
+  "note": "回憶版答案寫 C，但腹膜上的紅色瘀點正是早期病灶，改成 D。"
+ },
+ {
+  "id": "fr-gyne-o38",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "Complete Androgen insensitivity syndrome 可能有以下特徵",
+  "options": [
+   "出生時外觀像女生，常被當女孩養育，青春期沒有月經才求醫",
+   "染色體是 46XY",
+   "青春期後，胸部有發育，有陰道，性生活正常",
+   "有些人除了不能生育外，其他完全正常且在社會上表現出色",
+   "以上皆對"
+  ],
+  "answer": 4,
+  "explain": "完全型雄性素不敏感：**46,XY、外觀女生、有胸部、沒有陰毛、沒有子宮**，陰道短。睪丸青春期後拿掉。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "fr-gyne-o52",
+  "source": "歷屆考古 103",
+  "num": 13,
+  "stem": "14 歲女性無初經、下腹痛，乳房、陰毛、腋毛都有發育。超音波有腹腔內腫塊，MRI 顯示腫塊從子宮延伸到陰道上三分之一，右腎缺失。哪項處置最正確？",
+  "options": [
+   "腎臟移植(renal transplantation)",
+   "陰道橫膈切開術(resection of transverse vaginal septum)",
+   "子宮腫瘤切開術(incision of uterine mass)",
+   "賀爾蒙檢查(hormone exam)"
+  ],
+  "answer": 1,
+  "explain": "有胸部、有陰毛，每月肚子痛卻沒月經：**經血出不來**。陰道橫膈切開。少一顆腎常合併穆勒氏管異常。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "一顆腎就夠",
+   "",
+   "不是腫瘤，是血",
+   "荷爾蒙正常才會發育"
+  ],
+  "note": "回憶版答案寫 D，但第二性徵正常就不是荷爾蒙問題，腫塊是積住的經血，改成 B。"
+ },
+ {
+  "id": "fr-gyne-o53",
+  "source": "歷屆考古 103",
+  "num": 14,
+  "stem": "一位 28 歲女性，主訴半年多來因產後持續出血接受過子宮內膜刮搔手術(dilation and curettage)後就無月經，當時手術前並無其他不適，也無貧血症需要輸血，下列何項是最適合的診斷？",
+  "options": [
+   "性腺發育不全(Gonadal dysgenesis)",
+   "席恩氏症候群(Sheehan Syndrome)",
+   "卡門氏症候群(Kallmann syndrome)",
+   "阿謝曼氏症候群(Asherman syndrome)"
+  ],
+  "answer": 3,
+  "explain": "刮過子宮後沒月經：**Asherman**，子宮腔黏住。Sheehan 是大出血，還會沒奶。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "一直沒月經",
+   "要大出血",
+   "聞不到、沒青春期",
+   ""
+  ]
+ },
+ {
+  "id": "fr-gyne-o75",
+  "source": "歷屆考古 103",
+  "num": 36,
+  "stem": "Which one is not used for the prediction of ovarian reserve?",
+  "options": [
+   "Basal body temperature",
+   "Day 3 serum FSH",
+   "Day 3 sonography: antral follicle count",
+   "Serum Anti-Müllerian hormone (AMH)",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "看庫存：**AMH、濾泡數（AFC）、第三天 FSH**。基礎體溫只知道**有沒有排卵**。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不能用來預測卵巢庫存量？",
+  "ozh": [
+   "基礎體溫",
+   "第三天 FSH",
+   "第三天超音波濾泡數",
+   "血清 AMH",
+   "以上皆非"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-gyne-o78",
+  "source": "歷屆考古 103",
+  "num": 39,
+  "stem": "By the 2003 Rotterdam criteria, the diagnostic components of polycystic ovary syndrome (PCOS) are the following, EXCEPT:",
+  "options": [
+   "Hyperandrogenism",
+   "LH/FSH > 2",
+   "Polycystic ovary morphology",
+   "Oligomenorrhea"
+  ],
+  "answer": 1,
+  "explain": "Rotterdam 三選二：**雄性素多、不排卵、超音波多顆**。LH÷FSH 不算在內。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "依 2003 Rotterdam 準則，PCOS 的診斷條件，除了？",
+  "ozh": [
+   "雄性素過高",
+   "LH÷FSH >2",
+   "多囊性卵巢外觀",
+   "月經稀少"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-gyne-o79",
+  "source": "歷屆考古 103",
+  "num": 43,
+  "stem": "Which biological effect of progesterone on the reproductive system is WRONG?",
+  "options": [
+   "Reduced contractility of uterus",
+   "Associated with vacuoles of glycogen in the early secretory phase",
+   "Inhibition of estrogen-induced growth in the endometrium",
+   "Decrease 17β-dehydrogenase activity"
+  ],
+  "answer": 3,
+  "explain": "黃體素讓 17β-dehydrogenase **增加**，把強的 estradiol 變成弱的 estrone，內膜就不再增生。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "黃體素對生殖系統的作用，哪一個錯？",
+  "ozh": [
+   "讓子宮少收縮",
+   "早期分泌期有肝醣空泡",
+   "抑制雌激素引起的內膜生長",
+   "降低 17β-dehydrogenase 活性"
+  ]
+ },
+ {
+  "id": "fr-gyne-o80",
+  "source": "歷屆考古 103",
+  "num": 44,
+  "stem": "About steroidogenesis, which of the following is NOT correct?",
+  "options": [
+   "Progesterone consisted of 21 carbons",
+   "Estrogen consistes of 18 carbons",
+   "Androgen consistes of 19 carbons",
+   "Cortisol consists of 22 carbons",
+   "Cholesterol consisted of 27 carbons"
+  ],
+  "answer": 3,
+  "explain": "碳數：膽固醇 27、**黃體素和皮質醇 21**、雄性素 19、雌激素 18。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於類固醇合成，哪一句不對？",
+  "ozh": [
+   "黃體素 21 個碳",
+   "雌激素 18 個碳",
+   "雄性素 19 個碳",
+   "皮質醇 22 個碳",
+   "膽固醇 27 個碳"
+  ]
+ },
+ {
+  "id": "fr-gyne-o90",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "These are the clinical presentations of endometriosis, except",
+  "options": [
+   "Dysmenorrhea",
+   "Hypermenorrhea",
+   "Infertility",
+   "Dyspareunia",
+   "Dyschezia"
+  ],
+  "answer": 1,
+  "explain": "內膜異位三痛一不孕：**經痛、行房痛、排便痛、不孕**。經血多是腺肌症或肌瘤。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "子宮內膜異位的表現，除了？",
+  "ozh": [
+   "經痛",
+   "經血過多",
+   "不孕",
+   "性交痛",
+   "排便痛"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-gyne-o91",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which management should be avoided for a 35-year-old woman with a 3-cm endometrioma who is eager for pregnancy?",
+  "options": [
+   "Start fertility evaluation now while trying to conceive naturally",
+   "Laparoscopic surgery to remove the endometrioma",
+   "Continuous progestogens to control the endometrioma",
+   "Superovulation and intrauterine insemination",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "想懷孕就不能用**一直壓住排卵的藥**（黃體素、避孕藥）。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "35 歲又有內膜異位，不要等，邊試邊查",
+   "切掉囊腫也可以幫助懷孕，但要小心傷到卵巢庫存",
+   "",
+   "試不到就打排卵針加人工授精",
+   "有一個要避免，所以不對"
+  ],
+  "zh": "35 歲女性有 3 公分巧克力囊腫、很想懷孕，哪一個應避免？",
+  "ozh": [
+   "現在就開始做不孕評估，同時自然試",
+   "腹腔鏡拿掉囊腫",
+   "持續用黃體素控制",
+   "超排卵加人工授精",
+   "以上皆非"
+  ],
+  "note": "原題的 A 是「先自然試一年」。35 歲以上試 6 個月沒懷孕就要查，有內膜異位的更不該等，所以改掉。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-gyne-o92",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Which management should be avoided for a 35-year-old woman with a 3-cm endometrioma who has completed her family?",
+  "options": [
+   "Long-term use of gonadotropin releasing hormone analogue",
+   "Laparoscopic surgery to remove the ovary with endometrioma",
+   "Expectant management",
+   "Laparoscopic removal of endometrioma followed by long-term use of contraceptive",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "GnRH 作用劑**超過 6 個月會骨鬆**，不能長期單獨用；要就加一點荷爾蒙（add-back）。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "不再生育，可以切掉",
+   "不痛又不大，可以追蹤",
+   "切完長期吃藥，防復發",
+   "有一個要避免，所以不對"
+  ],
+  "zh": "35 歲女性有 3 公分巧克力囊腫、不再生育，哪一個應避免？",
+  "ozh": [
+   "長期用 GnRH 作用劑",
+   "腹腔鏡切除有囊腫的卵巢",
+   "觀察",
+   "切除後長期吃避孕藥",
+   "以上皆非"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-gyne-o99",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "Which endometrial pattern on ultrasonography is seen in the peri-ovulatory period?",
+  "options": [
+   "triple-line pattern",
+   "Prominent midline echo with anechoic endometrium",
+   "a homogenous echogenic layer",
+   "a heterogeneous echogenic layer",
+   "A homogeneous anechoic layer"
+  ],
+  "answer": 0,
+  "explain": "排卵前後的內膜是**三條線**；排卵後變成整片亮。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "太早期的內膜",
+   "是分泌期（排卵後）",
+   "不正常",
+   "不正常"
+  ],
+  "zh": "排卵前後，超音波的子宮內膜是什麼樣子？",
+  "ozh": [
+   "三線型",
+   "中線明顯、內膜無回音",
+   "均勻的高回音",
+   "不均勻的高回音",
+   "均勻的無回音"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-gyne-o118",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "Which statement related to hormone therapy（HT）in menopausal women is wrong?",
+  "options": [
+   "HT is a first-line preventive therapy for osteoporosis in women who experience menopause before age 45.",
+   "The effects of local vaginal estrogen therapy on menopausal urogenital problems are better than those of systemic HT.",
+   "HT reduces osteoporotic fracture, except hip fracture.",
+   "Low-dose HT is also effective to increase bone mineral density.",
+   "Initiation of hormone therapy near onset of menopause reduces the risk of coronary heart disease."
+  ],
+  "answer": 2,
+  "explain": "荷爾蒙治療**連髖骨骨折也會減少**（WHI）。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於停經後荷爾蒙治療（HT），哪一句錯？",
+  "ozh": [
+   "45 歲前停經的人，HT 是預防骨鬆的第一線",
+   "局部雌激素對泌尿生殖症狀比全身好",
+   "HT 減少骨鬆骨折，但髖骨除外",
+   "低劑量也能增加骨密度",
+   "剛停經就開始可降低冠心病風險"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-gyne-o124",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "Which one is the definitive treatment of adenomyosis?",
+  "options": [
+   "Medical treatment by GnRH agonist",
+   "Total hysterectomy",
+   "Debulking surgery（removing only adenomyosis part）",
+   "Uterine artery ligation",
+   "None of above"
+  ],
+  "answer": 1,
+  "explain": "腺肌症唯一根治是**拿掉子宮**。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "只能暫時",
+   "",
+   "挖不乾淨",
+   "不夠",
+   "B 才對"
+  ],
+  "zh": "子宮腺肌症的根治方法是？",
+  "ozh": [
+   "GnRH 作用劑",
+   "全子宮切除",
+   "只切掉腺肌症部分",
+   "結紮子宮動脈",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "fr-gyne-o131",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "Which of the following condition is the most correlated with insulin resistance in women with Polycystic ovary syndrome（PCOS) in Taiwanese women?",
+  "options": [
+   "Hyperandrogenism",
+   "Obesity",
+   "Polycystic ovary morphology",
+   "Oligomenorrhea"
+  ],
+  "answer": 1,
+  "explain": "臺灣 PCOS 的胰島素阻抗最相關的是**胖**。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "也有關，但不是最強",
+   "",
+   "只是外觀",
+   "結果"
+  ],
+  "zh": "臺灣 PCOS 女性的胰島素阻抗，和哪一個最有關？",
+  "ozh": [
+   "雄性素過高",
+   "肥胖",
+   "多囊性卵巢外觀",
+   "月經稀少"
+  ]
+ },
+ {
+  "id": "fr-gyne-o161",
+  "source": "歷屆考古 104",
+  "num": 49,
+  "stem": "About the medications of IVF, please choose the correct statement:",
+  "options": [
+   "Human menopausal gonadotropin (HMG) is produced by DNA recombinant technology.",
+   "Corifollitropin alfa (Elonva) is a long-acting rec-FSH. The duration of action lasts for 10 days.",
+   "Ovulation will occur 36 hours after injection of rec-hCG (Ovidrel) for trigger of ovulation.",
+   "Clomiphene citrate will increase the endometrial thickness and cervical mucus.",
+   "Letrozole inhibits the effect of 5a-reductase and cause a decrease of serum estrogen level."
+  ],
+  "answer": 2,
+  "explain": "打 **hCG 破卵針後 36 小時**排卵，所以 34–36 小時取卵。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "從停經婦女的**尿**抽的",
+   "大約 7 天",
+   "",
+   "會讓內膜和黏液**變差**",
+   "擋 **aromatase**"
+  ],
+  "zh": "關於試管嬰兒用藥，哪一句對？",
+  "ozh": [
+   "HMG 是基因重組做的",
+   "Corifollitropin alfa 作用 10 天",
+   "打 rec-hCG 後 36 小時排卵",
+   "Clomiphene 會增厚內膜、增加黏液",
+   "Letrozole 擋 5α-reductase"
+  ]
+ },
+ {
+  "id": "fr-gyne-o162",
+  "source": "歷屆考古 104",
+  "num": 50,
+  "stem": "For endometriosis, please choose the best statement:",
+  "options": [
+   "Non-steroid anti-inflammatory drugs (NSAIDs) could diminish the endometriosis lesions and should be long-term used.",
+   "Gonadotropin-releasing hormone agonist (GnRHa) inhibit the pituitary gland causing down regulation of estrogen, regression of the endometriosis lesions, and the increase of bone mineral density.",
+   "Dienogest will cause bone mineral density loss. So it can be used only for 6 months to prevent osteoporosis.",
+   "Levonorgestrel-releasing intrauterine system (LNG-IUS) delivers levonorgestrel directly and is one of the treatments for endometriosis.",
+   "Danazol and gestrinone have antiestrogenic and anti-androgenic effect to the endometriosis lesions."
+  ],
+  "answer": 3,
+  "explain": "**LNG-IUS（蜜蕊娜）** 直接放黃體素，可以治內膜異位、經血多。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "只止痛，不會消病灶",
+   "骨密會**下降**",
+   "dienogest 不太傷骨頭，可以長期吃",
+   "",
+   "是**有**雄性素作用（長痘、多毛）"
+  ],
+  "zh": "關於子宮內膜異位，哪一句最對？",
+  "ozh": [
+   "NSAID 會縮小病灶，要長期用",
+   "GnRH 作用劑降雌激素、病灶萎縮、骨密增加",
+   "Dienogest 會骨鬆，只能用 6 個月",
+   "LNG-IUS 直接釋放 levonorgestrel，是治療之一",
+   "Danazol、gestrinone 有抗雌激素和抗雄性素作用"
+  ]
+ },
+ {
+  "id": "fr-gyne-o186",
+  "source": "歷屆考古 104",
+  "num": 50,
+  "stem": "About gonadotropin-releasing hormone agonist (GnRHa) in the treatment of endometriosis, all statements are true, except:",
+  "options": [
+   "Down regulation of estrogen, and immune/ nervous/ endocrine system",
+   "Pseudomenopausal status",
+   "Decrease bone mineral density",
+   "Suppress gonadotropins immediately without flare-up effect",
+   "All of the above are true"
+  ],
+  "answer": 3,
+  "explain": "GnRH 作用劑一開始會**先衝高（flare-up）**1–2 週才壓下去；拮抗劑才是馬上壓。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於用 GnRH 作用劑治療內膜異位，哪一句不對？",
+  "ozh": [
+   "雌激素往下調",
+   "像假性停經",
+   "骨密下降",
+   "馬上壓低促性腺激素，沒有 flare-up",
+   "以上皆對"
+  ]
+ },
+ {
+  "id": "fr-gyne-o25",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Most common site of endometriosis:",
+  "options": [
+   "Uterine muscle",
+   "Ovary",
+   "Fallopian tube",
+   "Douglas pouch",
+   "Pelvic lymph node"
+  ],
+  "answer": 1,
+  "explain": "內膜異位最常在**卵巢**，再來是子宮後面的 Douglas 凹、子宮薦韌帶。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "是腺肌症",
+   "",
+   "比較少",
+   "第二",
+   "少見"
+  ],
+  "zh": "子宮內膜異位最常發生在？",
+  "ozh": [
+   "子宮肌肉",
+   "卵巢",
+   "輸卵管",
+   "Douglas 凹",
+   "骨盆淋巴結"
+  ]
+ },
+ {
+  "id": "fr-gyne-o56",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "About oocyte maturation, which of the following is WRONG?",
+  "options": [
+   "Fertilization occurs at ampullar portion of fallopian tube",
+   "2nd meiotic division arrested in metaphase until fertilization",
+   "Before puberty there is a prolonged prophase of 1st meiotic division",
+   "In adult ovary, the resumption of 1st meiotic division need LH surge",
+   "LH surge gives rise to 2nd polar body extrusion"
+  ],
+  "answer": 4,
+  "explain": "LH 高峰讓**第一**極體出來，停在第二次減數的中期；**受精**後第二極體才出來。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於卵子成熟，哪一句錯？",
+  "ozh": [
+   "受精在輸卵管壺腹",
+   "第二次減數停在中期直到受精",
+   "青春期前停在第一次減數前期很久",
+   "成人要 LH 高峰才恢復第一次減數",
+   "LH 高峰讓第二極體排出"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-gyne-o71",
+  "source": "歷屆考古 103",
+  "num": 32,
+  "stem": "In spermatogenesis, which cell has a haploid set of chromosomes with a single copy of DNA (1n, 1c)?",
+  "options": [
+   "Primary spermatocyte",
+   "Secondary spermatocyte",
+   "Spermatogonia",
+   "Spermatid",
+   "Residual body"
+  ],
+  "answer": 3,
+  "explain": "單倍體 n：**精細胞（spermatid）** 一套 DNA；次級精母細胞是 n 但 DNA 兩份。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "4c，雙倍體",
+   "1n 但是 2c",
+   "雙倍體",
+   "",
+   "只是剩下的細胞質"
+  ],
+  "zh": "精子形成過程中，哪一個是單倍體、DNA 只有一份？",
+  "ozh": [
+   "初級精母細胞",
+   "次級精母細胞",
+   "精原細胞",
+   "精細胞",
+   "殘餘體"
+  ],
+  "note": "次級精母細胞的染色體數也是單倍體，所以題幹加上「DNA 只有一份」。"
+ },
+ {
+  "id": "fr-gyne-o76",
+  "source": "歷屆考古 103",
+  "num": 37,
+  "stem": "Which hormone profile suggests premature ovarian insufficiency?",
+  "options": [
+   "E2 150 pg/mL; FSH 6.0 mIU/mL",
+   "E2 < 20 pg/mL; FSH 6.0 mIU/mL",
+   "E2 < 20 pg/mL; FSH 86.0 mIU/mL",
+   "E2 < 20 pg/mL; FSH 0.5 mIU/mL"
+  ],
+  "answer": 2,
+  "explain": "卵巢早衰：**E2 低、FSH 很高**（>25–40），因為下面沒回應，上面拼命叫。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "正常",
+   "不合理",
+   "",
+   "是上面（下視丘、垂體）壞"
+  ],
+  "zh": "哪一組荷爾蒙最像卵巢早衰？",
+  "note": "原題題幹被貼成別題，依選項和答案補回問法。"
+ },
+ {
+  "id": "fr-gyne-o150",
+  "source": "歷屆考古 104",
+  "num": 11,
+  "stem": "With TVS(Trans-Vaginal Sonography), findings of diffuse adenomyosis may include:",
+  "options": [
+   "Anterior or posterior myometrial wall appearing thicker than its counterpart",
+   "Small myometrial hypoechoic cysts",
+   "Striated projections extending from the endometrium into the myometrium",
+   "Globally enlarged uterus",
+   "All of the above"
+  ],
+  "answer": 4,
+  "explain": "腺肌症超音波：**一面牆比較厚、肌肉裡小黑點、內膜往肌肉長條紋、子宮圓圓大大**。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "陰道超音波看到瀰漫性腺肌症，可能有哪些？",
+  "ozh": [
+   "前後壁厚度不同",
+   "肌層小的低回音囊",
+   "從內膜往肌層的條紋",
+   "子宮整個變大",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-gyne-o167",
+  "source": "歷屆考古 104",
+  "num": 10,
+  "stem": "A 42-year-old female presents to her gynecologist with dysmenorrhea, menorrhagia, and pelvic pain. The patient is not taking any medication and has no evidence of fever. Transvaginal sonogram reveals an enlarged, soft, and tender uterus, and uterine biopsy shows normal-appearing endometrial glands within the myometrium. Which of the following is the most likely diagnosis in the patients？",
+  "options": [
+   "Leiomyoma",
+   "Endometriosis",
+   "Adenomyosis",
+   "Endometritis",
+   "Endometrial carcinoma"
+  ],
+  "answer": 2,
+  "explain": "子宮**均勻變大、軟、會痛**，肌肉裡有正常的內膜腺體：腺肌症。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "硬、不規則",
+   "在子宮外面",
+   "",
+   "會發燒",
+   "腺體是惡性的"
+  ],
+  "zh": "42 歲女性經痛、經血多、骨盆痛，超音波子宮大、軟、壓痛，切片在肌層看到正常內膜腺體。最可能是？",
+  "ozh": [
+   "肌瘤",
+   "子宮內膜異位",
+   "腺肌症",
+   "子宮內膜炎",
+   "內膜癌"
+  ]
+ },
+ {
+  "id": "fr-gyne-o168",
+  "source": "歷屆考古 104",
+  "num": 11,
+  "stem": "Which of the following description of uterine fibroids is wrong？",
+  "options": [
+   "Uterine leiomyomas or fibroids are benign smooth muscle tumors found in the human uterus",
+   "Most women with uterine fibroids have no symptoms, consequently get less clinical attention",
+   "The most common symptoms of uterine leiomyomas include abnormal uterine bleeding, especially in terms of heavy and prolonged bleeding, and pain in the lower abdomen or back",
+   "Regarding the description of urinary symptoms, partial ureteral obstruction is commonly found on the left side."
+  ],
+  "answer": 3,
+  "explain": "肌瘤壓輸尿管多在**右邊**，左邊有乙狀結腸墊著。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於子宮肌瘤，哪一句錯？",
+  "ozh": [
+   "是良性平滑肌腫瘤",
+   "大多沒症狀",
+   "最常見的症狀是經血多、久和下腹或背痛",
+   "輸尿管部分阻塞多在左側"
+  ]
+ },
+ {
+  "id": "fr-gyne-o185",
+  "source": "歷屆考古 104",
+  "num": 49,
+  "stem": "About letrozole (Femara), all the statements are true, except:",
+  "options": [
+   "Aromatase inhibitor",
+   "Block the conversion of testosterone and androstenedione to estradiol and estrone",
+   "Negative feedback at pituitary↓",
+   "FSH output↓",
+   "No effect on endometrium and cervical mucus"
+  ],
+  "answer": 3,
+  "explain": "**Letrozole** 擋 aromatase，雌激素降，腦以為不夠，**FSH 上升**，濾泡就長。不傷內膜。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 letrozole，哪一句不對？",
+  "ozh": [
+   "是 aromatase 抑制劑",
+   "擋住 testosterone 和 androstenedione 變成雌激素",
+   "垂體的負回饋減少",
+   "FSH 分泌減少",
+   "不影響內膜和黏液"
+  ]
+ },
+ {
+  "id": "fr-gyne-o74",
+  "source": "歷屆考古 103",
+  "num": 35,
+  "stem": "Menstrual cycle length can vary as a result of differing lengths of the",
+  "options": [
+   "Menstruation",
+   "Ovulation",
+   "Follicular phase",
+   "Luteal phase",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "週期長短差在**濾泡期**；黃體期固定約 14 天，所以排卵日＝下次月經往回推 14 天。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "差幾天而已",
+   "只有一瞬間",
+   "",
+   "固定約 14 天",
+   "C 對"
+  ],
+  "zh": "月經週期長短不同，是因為哪一段長短不一？",
+  "ozh": [
+   "月經期",
+   "排卵",
+   "濾泡期",
+   "黃體期",
+   "以上皆非"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-gyne-o117",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "Which of the following findings from the WHI trial and epidemiologic reports is correct?",
+  "options": [
+   "Studies of breast cancer mortality risk with hormone therapy do not exhibit a significant increase",
+   "In WHI studies, conjugated equine estrogen alone hormone therapy significantly increases hazard ratio for breast cancer",
+   "Moderate-to-severe vasomotorsymptoms associated with menopause are not indications for hormone therapy",
+   "According to the consensus of FDA and other menopausal society, all hormone therapy should be prescribed at the highest dose to achieve the most effective benefit",
+   "Combined hormone therapy with conjugated equine estrogen and medroxyprogesterone acetate does not significantly affect hazard ratio of ischemic stroke"
+  ],
+  "answer": 0,
+  "explain": "WHI：**雌激素＋黃體素**乳癌、中風、血栓增加；只用雌激素乳癌沒有增加。乳癌**死亡率**沒有明顯增加。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "",
+   "只用雌激素**沒有**增加",
+   "就是**最主要**的適應症",
+   "用**最低有效**劑量",
+   "中風**會**增加"
+  ],
+  "zh": "WHI 等研究，哪一個對？",
+  "ozh": [
+   "荷爾蒙治療的乳癌死亡率沒有明顯增加",
+   "單用 CEE 明顯增加乳癌",
+   "中重度潮熱不是適應症",
+   "要用最高劑量",
+   "CEE 加 MPA 不影響缺血性中風"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-gyne-o128",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "The complications associated with assisted reproductive technology (ART) include the following, except?",
+  "options": [
+   "Pelvic infection",
+   "Internal bleeding after oocyte retrieval",
+   "Multiple fetal pregnancy",
+   "Earlier menopause",
+   "Ovarian hyper-stimulation syndrome"
+  ],
+  "answer": 3,
+  "explain": "試管嬰兒不會讓人提早停經，因為用的是**那個月本來要死掉的濾泡**。真的併發症：OHSS、多胞胎、感染、出血。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "人工生殖的併發症，除了？",
+  "ozh": [
+   "骨盆感染",
+   "取卵後內出血",
+   "多胞胎",
+   "提早停經",
+   "卵巢過度刺激症候群"
+  ]
+ },
+ {
+  "id": "fr-gyne-p1",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "一對 32 歲的夫妻結婚超過兩年沒有懷孕。太太的超音波如圖：卵巢旁邊有一條彎彎的、裝滿液體的管子。造成不孕的原因為何？",
+  "options": [
+   "子宮因素",
+   "男性因素",
+   "輸卵管因素",
+   "卵巢因素",
+   "不明原因"
+  ],
+  "answer": 2,
+  "explain": "管子末端黏住、水出不去，叫**輸卵管積水（hydrosalpinx）**，多半是以前的**骨盆腔發炎（披衣菌）**留下的。檢查輸卵管用 **HSG（子宮輸卵管攝影）**。做試管嬰兒前常先把它切掉，著床率比較高。",
+  "tags": [
+   "月經、不孕、內膜異位和更年期"
+  ],
+  "why": [
+   "看到的是子宮外面的管子",
+   "要看精液分析",
+   "",
+   "卵巢囊腫是圓的，不是彎管",
+   "已經看到原因了"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hydrosalpinx.jpg",
+  "by": "Drhan9394",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hydrosalpinx.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題附的是子宮輸卵管攝影，找不到可以公開使用的，改配超音波。"
+ }
+]

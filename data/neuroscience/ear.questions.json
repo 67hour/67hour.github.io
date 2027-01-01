@@ -186,6 +186,12 @@
    "裝**內**淋巴。",
    "螺旋器在耳蝸。",
    ""
+  ],
+  "ozh": [
+   "是骨性迷路的一部分",
+   "裡面是外淋巴",
+   "有架在聽斑上的螺旋器",
+   "有毛細胞，偵測頭部的直線加速度"
   ]
  },
  {
@@ -300,6 +306,12 @@
    "是內淋巴。",
    "",
    "偵測加減速的在前庭。"
+  ],
+  "ozh": [
+   "是骨性迷路的一部分",
+   "裡面是外淋巴",
+   "有架在基底膜上的螺旋器",
+   "有毛細胞，偵測頭部的加速或減速"
   ]
  },
  {
@@ -327,6 +339,13 @@
    "放電變慢是小聲。",
    "振幅變小是小聲。",
    ""
+  ],
+  "ozh": [
+   "受刺激的內毛細胞變少",
+   "受刺激的外毛細胞變少",
+   "毛細胞興奮神經末梢的頻率變低",
+   "基底膜振動的幅度變小",
+   "基底膜振動的幅度變大"
   ]
  },
  {
@@ -515,7 +534,7 @@
   "id": "nv-26-23",
   "source": "考古（110 年第三次）",
   "num": 23,
-  "stem": "Mismatches between vestibular, visual, and proprioceptive sensory inputs activate the autonomic nervous system, leading to symptoms that are characteristic of .",
+  "stem": "Mismatches between vestibular, visual, and proprioceptive sensory inputs activate the autonomic nervous system, leading to symptoms that are characteristic of ____.",
   "options": [
    "The vomiting reflex",
    "Fainting",

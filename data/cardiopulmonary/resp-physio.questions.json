@@ -17,6 +17,11 @@
    "",
    "淺快時大部分的氣都只在死腔來回。",
    "總量一樣，肺泡得到的不一樣。"
+  ],
+  "ozh": [
+   "Deep but slow",
+   "Shallow but rapid",
+   "A 和 B 沒有差別"
   ]
  },
  {
@@ -605,6 +610,12 @@
    "肺泡數量少會影響面積，但不是塌陷原因。",
    "厚度影響擴散，不影響塌陷。",
    "第一型不夠不會塌。"
+  ],
+  "ozh": [
+   "no sufficient surfactant",
+   "no sufficient alveoli",
+   "上皮不夠薄",
+   "no sufficient type I alveolar cells"
   ]
  },
  {
@@ -696,6 +707,12 @@
    "是靜脈血氧分壓的數字。",
    "",
    "約是嚴重貧血的含量。"
+  ],
+  "ozh": [
+   "100",
+   "40",
+   "22",
+   "每 dl（100 ml）血液有 11 ml O2"
   ]
  },
  {
@@ -787,6 +804,12 @@
    "增加親和力是左移，兩者矛盾。",
    "下降是右移，兩者矛盾。",
    ""
+  ],
+  "ozh": [
+   "增加；左移",
+   "增加；右移",
+   "降低；左移",
+   "降低；右移"
   ]
  },
  {
@@ -879,6 +902,12 @@
    "",
    "約 100。",
    "三處並不相同。"
+  ],
+  "ozh": [
+   "exhaled gas",
+   "吸氣結束時的解剖死腔",
+   "alveolar gas",
+   "上面幾處都差不多（100 mmHg）"
   ]
  },
  {
@@ -923,6 +952,12 @@
    "沒有缺氧。",
    "NO 讓肺血管**放鬆**，是治療。",
    "長期抽菸會造成 COPD 後才影響，不是最直接的。"
+  ],
+  "ozh": [
+   "站在聖母峰上（題目寫海拔 3000 ft）",
+   "walking at moon",
+   "inhalation of nitric oxide",
+   "inhalation of cigarette smoke"
   ]
  },
  {
@@ -965,6 +1000,11 @@
    "",
    "動脈小於肺泡是 zone 1。",
    "相等是交界。"
+  ],
+  "ozh": [
+   "Greater than",
+   "Lesser than",
+   "相等"
   ]
  },
  {
@@ -993,7 +1033,7 @@
   "id": "cp-4-37",
   "source": "考古（呼吸生理彙整）",
   "num": 37,
-  "stem": "During upright position, going up to the lung, the ventilation-perfusion ratio and alveolar PO2 are and , respectively.",
+  "stem": "During upright position, going up to the lung, the ventilation-perfusion ratio and alveolar PO2 are ____ and ____, respectively.",
   "options": [
    "Increase, increase",
    "Increase, decrease",
@@ -1009,13 +1049,19 @@
    "V/Q 高時氧分壓不會低。",
    "這是往下走。",
    "方向矛盾。"
+  ],
+  "ozh": [
+   "增加，增加",
+   "增加，降低",
+   "降低，降低",
+   "降低，增加"
   ]
  },
  {
   "id": "cp-4-40",
   "source": "考古（呼吸生理彙整）",
   "num": 40,
-  "stem": "During lung inflation from functional residual capacity to total lung capacity, pulmonary vascular resistance and airway resistance are and respectively.",
+  "stem": "During lung inflation from functional residual capacity to total lung capacity, pulmonary vascular resistance and airway resistance are ____ and ____, respectively.",
   "options": [
    "Increase, increase",
    "Increase, decrease",
@@ -1031,6 +1077,12 @@
    "",
    "血管阻力從 FRC 往上只會增加。",
    "兩個都反了。"
+  ],
+  "ozh": [
+   "增加，增加",
+   "增加，降低",
+   "降低，降低",
+   "降低，增加"
   ]
  },
  {
@@ -1649,6 +1701,12 @@
    "會減少漏水。",
    "不會造成水腫。",
    "只有 A。"
+  ],
+  "ozh": [
+   "肺動脈壓上升",
+   "肺動脈壓下降",
+   "肺泡氧分壓上升",
+   "Two of the above"
   ]
  },
  {
@@ -1700,7 +1758,7 @@
   "id": "cp-8-49",
   "source": "考古（111 年期中）",
   "num": 49,
-  "stem": "During lung ventilation from functional residual capacity to residual volume, pulmonary vascular resistance and airway resistance are and , respectively.",
+  "stem": "During lung ventilation from functional residual capacity to residual volume, pulmonary vascular resistance and airway resistance are ____ and ____, respectively.",
   "options": [
    "Increase, increase",
    "Increase, decrease",
@@ -1716,6 +1774,12 @@
    "氣道只有變大時才會下降。",
    "兩個方向都反了。",
    "血管阻力離開 FRC 只會增加。"
+  ],
+  "ozh": [
+   "增加，增加",
+   "增加，降低",
+   "降低，降低",
+   "降低，增加"
   ]
  },
  {

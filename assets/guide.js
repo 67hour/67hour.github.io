@@ -23,7 +23,7 @@ window.Guide=(()=>{
   /* 上課：data/<科目>/<章>.teach.txt。::flow 流程、::vs 對照、::fig 課.圖、::main 這章的圖解、::pic 真實圖編號、::ask 想一想 */
   const photos=l=>el("div",{class:"photos"+(l.some(q=>q.by)?" slides":"")},l.map(q=>el("figure",{},PIC(q,q.name),el("figcaption",{},el("b",{},q.name),bold(q.how),q.by?credit(q.by,q.lic,q.page):null))));
   /* ::real 網址|寬x高@作者@授權|標題|說明：Wikimedia Commons 的真實照片。標題前有 * 的是大體標本，先收起來 */
-  const LIC={"CC BY-SA 4.0":"by-sa/4.0","CC BY-SA 3.0":"by-sa/3.0","CC BY-SA 2.5":"by-sa/2.5","CC BY-SA 2.0":"by-sa/2.0","CC BY 3.0":"by/3.0","CC BY 2.0":"by/2.0"},out=(h,t)=>el("a",{href:h,target:"_blank",rel:"noopener"},t);
+  const LIC={"CC BY-SA 4.0":"by-sa/4.0","CC BY-SA 3.0":"by-sa/3.0","CC BY-SA 2.5":"by-sa/2.5","CC BY-SA 2.0":"by-sa/2.0","CC BY 3.0":"by/3.0","CC BY 2.0":"by/2.0","CC BY 4.0":"by/4.0","CC BY 2.5":"by/2.5","CC BY-SA 2.1":"by-sa/2.1/jp"},out=(h,t)=>el("a",{href:h,target:"_blank",rel:"noopener"},t);
   const credit=(by,lic,page)=>el("small",{},"圖：",by,"，",LIC[lic]?out("https://creativecommons.org/licenses/"+LIC[lic]+"/",lic):lic,"，",out(page,"Wikimedia Commons"));
   const cadOpen=()=>{try{return localStorage.getItem("67cad")==="1"}catch(e){return false}};
   function real(x){
@@ -64,9 +64,12 @@ window.Guide=(()=>{
       else if(k==="main"&&flow)box.append(flowFigure(flow,el));
       else if(k==="img"){const [f,wc,h,...r]=x.split("|"),[wh,cr]=wc.split("@"),[w,z]=wh.split("x");box.append(el("figure",{class:"ax"+(w/z<.85?" tall":w/z>1.7?" wide":"")},el("a",{href:`assets/ax/${f}.webp`,target:"_blank",rel:"noopener","aria-label":"放大看「"+h+"」"},el("img",{src:`assets/ax/${f}.webp`,width:w,height:z,style:w<700?`max-width:${Math.round(w*1.15)}px`:null,loading:"lazy",decoding:"async",alt:h+"。"+r.join("|")})),el("figcaption",{},el("b",{},h),bold(r.join("|")),el("small",{},"圖：OpenStax《"+({b:"Biology 2e",o:"Organic Chemistry",m:"Microbiology"}[f[0]]||"Anatomy and Physiology 2e")+"》"+(cr?"（"+cr+"）":"")+"，",el("a",{href:"https://creativecommons.org/licenses/by-nc-sa/4.0/",target:"_blank",rel:"noopener"},"CC BY-NC-SA 4.0"))),occb(f)))}
       else if(k==="real")box.append(real(x));
+      else if(k==="svg"){const [f,wh,h,...r]=x.split("|"),[w,z]=wh.split("x");box.append(el("figure",{class:"ax"+(w/z<.85?" tall":w/z>1.7?" wide":"")},el("a",{href:`assets/pic/${f}.svg`,target:"_blank",rel:"noopener","aria-label":"放大看「"+h+"」"},el("img",{src:`assets/pic/${f}.svg`,width:w,height:z,loading:"lazy",decoding:"async",alt:h+"。"+r.join("|")})),el("figcaption",{},el("b",{},h),bold(r.join("|")),el("small",{},"圖：本站畫的示意圖"))))}
       else if(k==="draw"){const [f,h,...r]=x.split("|"),d=el("div",{class:"drw",role:"img","aria-label":h+"。"+r.join("|")});d.innerHTML=html(Draw.svg(f),1);box.append(el("figure",{class:"ax"},d,el("figcaption",{},el("b",{},h),bold(r.join("|")),el("small",{},"圖：本站繪製"))))}
       else if(k==="story"){const [a,b,c]=x.split("||");box.append(el("section",{class:"story"},el("h3",{},"來龍去脈"),el("p",{class:"ask1"},b),el("p",{},el("b",{},"先會這個"),lnk(a)),el("p",{},el("b",{},"接著去"),lnk(c))))}
       else if(k==="because"){const w=box.querySelector(".story")||box;w.querySelector(".ask1")?.after(el("ol",{class:"because"},x.split(" > ").map(t=>el("li",{},bold(t)))))}
+      /* 考古問過的重點：先列 6 條，其餘按了才展開 */
+      else if(k==="pts"){const [t,b]=cut(x,"|"),l=b.split(" || ").map(p=>el("li",{},bold(p))),u=el("ul",{},l.length>8?l.slice(0,6):l);box.append(el("section",{class:"pts"},el("h3",{},t?"考古問過："+t:"考古問過的重點"),u,l.length>8?el("button",{type:"button",class:"moreq",onclick(e){u.append(...l.slice(6));e.currentTarget.remove();l[6].tabIndex=-1;l[6].focus({preventScroll:true})}},`再看 ${l.length-6} 條`):null))}
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }
     flush();close();

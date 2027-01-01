@@ -1,0 +1,1300 @@
+[
+ {
+  "id": "si-peri-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "糖尿病控制不好、走一層樓就喘的病人要做膽囊切除。ASA 是？",
+  "options": [
+   "III",
+   "II",
+   "I",
+   "V"
+  ],
+  "answer": 0,
+  "explain": "全身病已經**影響功能**，但還沒一直威脅生命。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "輕微、不影響生活。",
+   "健康。",
+   "不開刀會死。"
+  ]
+ },
+ {
+  "id": "si-peri-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "下週要做大手術，病人吃 metoprolol、empagliflozin、warfarin。哪一種照常吃？",
+  "options": [
+   "三種都停",
+   "Empagliflozin",
+   "Warfarin",
+   "Metoprolol"
+  ],
+  "answer": 3,
+  "explain": "β 阻斷劑**不能突然停**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "突然停 β 阻斷劑會心梗。",
+   "要停三天以上。",
+   "要停五天左右。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "肺葉切除手術，沒有明顯污染。傷口分類是？",
+  "options": [
+   "乾淨",
+   "清潔污染",
+   "污染",
+   "髒"
+  ],
+  "answer": 1,
+  "explain": "**打開了呼吸道**，但在控制之下。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "沒有打開呼吸、消化、泌尿道。",
+   "",
+   "有明顯漏出或新鮮外傷。",
+   "已經有膿。"
+  ]
+ },
+ {
+  "id": "si-peri-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "開腹手術後第六天，病人咳嗽後覺得「啪」一聲，紗布濕了一大片粉紅色水。最該想到？",
+  "options": [
+   "正常滲液",
+   "傷口感染",
+   "筋膜裂開",
+   "尿漏"
+  ],
+  "answer": 2,
+  "explain": "先用**溼紗布**蓋著，不要自己把腸子塞回去，回開刀房。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這時候不該突然很多。",
+   "多是膿、紅腫熱痛。",
+   "",
+   "沒有線索。"
+  ]
+ },
+ {
+  "id": "si-peri-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "酒癮、兩週沒吃的病人開始灌食，第三天沒力、呼吸變弱。最可能的異常？",
+  "options": [
+   "低血磷",
+   "高血鉀",
+   "高血鈉",
+   "高血鈣"
+  ],
+  "answer": 0,
+  "explain": "**再餵食症候群**。沒有磷做不出 ATP，橫膈沒力。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "會變低。",
+   "不是主要。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "si-peri-o110",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "麻醉風險的評估系統，現行的方法是？",
+  "options": [
+   "APACHE",
+   "ASA physical status classification",
+   "Apgar score",
+   "RISK"
+  ],
+  "answer": 1,
+  "explain": "麻醉風險用 **ASA 分級**：I 健康 → V 不開會死 → VI 腦死捐贈。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "加護病房用",
+   "",
+   "新生兒用",
+   "沒有這個"
+  ]
+ },
+ {
+  "id": "si-peri-o113",
+  "source": "歷屆考古 109",
+  "num": 5,
+  "stem": "高血壓已用藥物控制的病人，因下肢骨折接受非急診骨科手術並做 epidural anesthesia。依 ASA 身體狀況分類是？",
+  "options": [
+   "ASA Class II",
+   "ASA Class III",
+   "ASA Class IV",
+   "ASA Class V"
+  ],
+  "answer": 0,
+  "explain": "高血壓、糖尿病**控制得好＝II**；控制不好或有併發症＝III。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "控制不好才是",
+   "會危及生命",
+   "不開刀會死"
+  ]
+ },
+ {
+  "id": "si-peri-o115",
+  "source": "歷屆考古 102",
+  "num": 7,
+  "stem": "以 ASA scale 評估手術風險，糖尿病病人平日服藥控制良好，屬於哪一級？",
+  "options": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "V"
+  ],
+  "answer": 1,
+  "explain": "糖尿病吃藥**控制良好**：II。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "完全健康",
+   "",
+   "控制不好",
+   "危及生命",
+   "不開刀會死"
+  ]
+ },
+ {
+  "id": "si-peri-o114",
+  "source": "歷屆考古 109",
+  "num": 6,
+  "stem": "下列何者較適合接受 ERAS（enhanced recovery after surgery）術後加速恢復計畫？",
+  "options": [
+   "ASA Class I,II",
+   "ASA Class III",
+   "ASA Class IV",
+   "ASA Class V"
+  ],
+  "answer": 0,
+  "explain": "ERAS（術後加速恢復）最適合**本來就健康**的 ASA I、II。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "要個別評估",
+   "病太重",
+   "病太重"
+  ]
+ },
+ {
+  "id": "si-peri-o109",
+  "source": "歷屆考古 110",
+  "num": 1,
+  "stem": "有關 ERAS（術後加速恢復），何者錯誤？",
+  "options": [
+   "麻醉兩小時前可以 clear liquid diet",
+   "用短效麻醉、維持正常體溫，預防術後噁心嘔吐以及圍術期血容量正常",
+   "避免鼻胃管的使用，若有，則手術後移除",
+   "TAP（腹橫肌平面）注射會導致腹部手術中滲液，因此不可在手術前施打"
+  ],
+  "answer": 3,
+  "explain": "TAP 阻斷是**手術前就能打**的止痛，不會讓肚子滲液。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o117",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "Which statement about the Child-Pugh score for surgical prognosis is incorrect?",
+  "options": [
+   "Originally derived from patients undergoing portal-systemic shunting procedure for varices",
+   "The worst outcome is seen in class C patients",
+   "Clinical parameters include ascites and encephalopathy",
+   "Laboratory parameters include bilirubin, creatinine, and prothrombin time",
+   "Operations generally are not recommended in class C patients"
+  ],
+  "answer": 3,
+  "explain": "Child–Pugh 抽血看**膽紅素、白蛋白、凝血**，沒有肌酸酐（那是 MELD）。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 Child-Pugh，哪句錯？",
+  "ozh": [
+   "原本用在靜脈瘤分流手術病人",
+   "C 級結果最差",
+   "臨床看腹水、腦病變",
+   "抽血看膽紅素、肌酸酐、凝血時間",
+   "C 級通常不建議開刀"
+  ],
+  "note": "原題的 C 還寫了營養狀態，那是最早的 Child–Turcotte 版本；Pugh 改版後換成凝血時間。現在五項是：膽紅素、白蛋白、INR、腹水、腦病變。"
+ },
+ {
+  "id": "si-peri-o116",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "Which statement about surgical and anesthetic risks in renal insufficiency is incorrect?",
+  "options": [
+   "Further progression of renal disease and need for emergent or maintenance dialysis",
+   "Aggravates electrolytes and acid-base imbalances before and after surgery",
+   "Higher incidence of coronary artery peripheral vascular disease",
+   "Succinylcholine causes hypokalemia in patients with chronic renal failure"
+  ],
+  "answer": 3,
+  "explain": "Succinylcholine 讓鉀**升高**，腎衰竭會更高。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "腎功能不好會增加手術和麻醉風險，哪句錯？",
+  "ozh": [
+   "腎病可能更壞、需要洗腎",
+   "電解質和酸鹼更亂",
+   "冠狀動脈和周邊血管病較多",
+   "succinylcholine 讓慢性腎衰竭病人低血鉀"
+  ]
+ },
+ {
+  "id": "si-peri-o118",
+  "source": "歷屆考古 105",
+  "num": 10,
+  "stem": "Which statement about preoperative antisepsis and infection prevention is correct?",
+  "options": [
+   "Pro-op baths or showers with antiseptics reduce wound infection with Gram negative bacteria",
+   "Hair in the operative field should be removed the night before surgery",
+   "At surgery, the patients skin can be prepared with a povidone-iodine 10% solution; drying of the painted povidone-iodine must occur to reduce bacterial floral",
+   "The jejunum contains the largest number of bacteria in the gut",
+   "The goal of bowel preparation is to sterilize the gut Burns and Plastic"
+  ],
+  "answer": 2,
+  "explain": "優碘要**等它乾**才殺菌。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "皮膚主要是 G(+)",
+   "要當場用剪的",
+   "",
+   "是大腸",
+   "做不到無菌"
+  ],
+  "zh": "關於術前消毒，哪句對？",
+  "ozh": [
+   "術前用消毒劑洗澡主要減少 G(−) 感染",
+   "前一晚就剃毛",
+   "用 10% 優碘，要等乾才有效",
+   "空腸細菌最多",
+   "腸道準備是為了讓腸子無菌"
+  ]
+ },
+ {
+  "id": "si-peri-o112",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "執行麻醉前須審慎評估病人氣道（Airway），下列何者不是放置氣管內管困難的病人？",
+  "options": [
+   "頸椎受傷的病人",
+   "過度肥胖的病人",
+   "可以看到咽喉結構 Mallampati 分類第一級的病人",
+   "頸椎活動受限的僵直性脊椎炎（Ankylosing spondylitis）病人"
+  ],
+  "answer": 2,
+  "explain": "Mallampati **I 級看得最清楚**，最好插。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o12",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "Which of the following is NOT a major risk factor for postoperative respiratory complications?",
+  "options": [
+   "Surgical incision over lower abdomen",
+   "Pain and narcotics",
+   "Breathing mechanism shift from a predominantly diaphragmatic-driven to a rib-driven breathing pattern",
+   "Obesity",
+   "History of tobacco usage"
+  ],
+  "answer": 0,
+  "explain": "**上腹部和胸部**的刀才最影響呼吸，下腹部較小。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是術後呼吸併發症的主要危險因子？",
+  "ozh": [
+   "下腹部切口",
+   "疼痛和麻醉性止痛藥",
+   "呼吸從橫膈為主變成肋骨為主",
+   "肥胖",
+   "抽菸史"
+  ]
+ },
+ {
+  "id": "si-peri-o11",
+  "source": "歷屆考古 107",
+  "num": 1,
+  "stem": "下列何者不是術後換氣不足（hypoventilation）的常見原因？",
+  "options": [
+   "使用 Opioids",
+   "Hypothermia",
+   "Hyperkalemia",
+   "使用 Neuromuscular blocking agents"
+  ],
+  "answer": 2,
+  "explain": "換氣不足：**鴉片、肌肉鬆弛劑沒退、體溫低**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o13",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "下列對於術後發生delirium的病人處理何者較不正確？",
+  "options": [
+   "抽血看電解質有沒有平衡",
+   "給予強力鎮靜劑使其睡著",
+   "讓病人白天盡量不要睡覺",
+   "查看生命徵象有沒有穩定"
+  ],
+  "answer": 1,
+  "explain": "譫妄**不要打強力鎮靜劑**，先找原因、白天曬太陽。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-peri-o17",
+  "source": "歷屆考古 104",
+  "num": 7,
+  "stem": "對於手術後發生中風之處理，何者較不恰當？",
+  "options": [
+   "治療病人心律不整之情形",
+   "安排電腦斷層檢查",
+   "立即給予血栓溶解劑",
+   "照會神經內科醫師"
+  ],
+  "answer": 2,
+  "explain": "剛開完刀中風，**不能沒評估就馬上溶血栓**，開刀的地方可能大出血；先照 CT、會診，考慮機械取栓。小手術、出血好止的，專家評估後有時還是可以打。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o18",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "術後發生急性心肌梗塞之處理，何者較不恰當？",
+  "options": [
+   "立即給予血栓溶解劑打通血管",
+   "給予氧氣",
+   "緊急照會心臟內科醫師",
+   "監測心電圖及生命徵象"
+  ],
+  "answer": 0,
+  "explain": "同樣**不能打溶栓藥**，叫心臟科做心導管。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-peri-o20",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "下列何者不是傷口裂開（wound dehiscence）常見的原因？",
+  "options": [
+   "老年人",
+   "肥胖",
+   "COPD 患者",
+   "單純腹壁疝氣修補手術"
+  ],
+  "answer": 3,
+  "explain": "傷口裂開：**老、胖、咳嗽、營養差、感染、類固醇**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o36",
+  "source": "歷屆考古 104",
+  "num": 20,
+  "stem": "腹股溝疝氣手術屬於哪一種傷口？",
+  "options": [
+   "Clean",
+   "Clean contaminated",
+   "Contaminated",
+   "Dirty"
+  ],
+  "answer": 0,
+  "explain": "疝氣沒有開到腸子：**清潔傷口**（感染 <2–5%）。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "開到腸胃、呼吸道但有控制",
+   "有明顯污染",
+   "已經感染"
+  ]
+ },
+ {
+  "id": "si-peri-o24",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "急性闌尾炎（未破裂）的闌尾切除術，屬於下列何種傷口？",
+  "options": [
+   "清潔傷口",
+   "清潔污染傷口",
+   "污染傷口",
+   "髒或已感染傷口"
+  ],
+  "answer": 2,
+  "explain": "急性闌尾炎還沒破：**污染傷口**；破了化膿是髒。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "沒開到腸",
+   "沒發炎的腸胃手術",
+   "",
+   "破了、有膿才是"
+  ]
+ },
+ {
+  "id": "si-peri-o32",
+  "source": "歷屆考古 107",
+  "num": 13,
+  "stem": "常見之褥瘡是屬於下列何種傷口?",
+  "options": [
+   "清潔傷口",
+   "清潔污染傷口",
+   "污染傷口",
+   "髒或已感染傷口"
+  ],
+  "answer": 3,
+  "explain": "褥瘡早就有細菌和爛肉：**髒傷口**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "不是",
+   "不是",
+   "不是",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o37",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "Compound/open injuries more than four hours old belong to",
+  "options": [
+   "Clean wound",
+   "Clean – contaminated wound",
+   "Contaminated wound",
+   "Dirty wound"
+  ],
+  "answer": 3,
+  "explain": "開放性傷**超過 4 小時**：髒傷口。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "沒開到腸、沒發炎",
+   "有控制地開到腸",
+   "4 小時內才是",
+   ""
+  ],
+  "zh": "開放性傷口超過 4 小時屬於？",
+  "ozh": [
+   "清潔",
+   "清潔污染",
+   "污染",
+   "髒"
+  ]
+ },
+ {
+  "id": "si-peri-o41",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "The rate of infection for a contaminated wound is approximately",
+  "options": [
+   "15%",
+   "30%",
+   "50%",
+   "70%"
+  ],
+  "answer": 0,
+  "explain": "感染率：清潔 2%、清潔污染 5–10%、**污染約 15%**、髒 30–40%。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "是髒傷口",
+   "太高",
+   "太高"
+  ],
+  "zh": "污染傷口的感染率約？",
+  "ozh": [
+   "15%",
+   "30%",
+   "50%",
+   "70%"
+  ]
+ },
+ {
+  "id": "si-peri-o25",
+  "source": "歷屆考古 109",
+  "num": 6,
+  "stem": "有關手術抗生素的使用原則，以下何者為非？",
+  "options": [
+   "清潔傷口有植入物時，可使用預防性抗生素",
+   "使用預防性抗生素（prophylactic antibiotic）最多用到術後 72 小時",
+   "有感染性的傷口術後可持續使用抗生素",
+   "使用抗生素盡可能依照細菌培養之結果予以適當使用"
+  ],
+  "answer": 1,
+  "explain": "預防性抗生素術後**不超過 24 小時**；劃刀前 1 小時內給。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "si-peri-o38",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "Healing by epithelialization and granulation is described as",
+  "options": [
+   "Primary closure",
+   "Delayed primary closure",
+   "Secondary intention",
+   "Secondary suture"
+  ],
+  "answer": 2,
+  "explain": "不縫、讓它自己長肉長皮：**第二癒合**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "馬上縫",
+   "清乾淨幾天後再縫",
+   "",
+   "二期後再縫"
+  ],
+  "zh": "靠上皮和肉芽自己長好，叫做？",
+  "ozh": [
+   "一期縫合",
+   "延遲一期縫合",
+   "二期癒合",
+   "二次縫合"
+  ]
+ },
+ {
+  "id": "si-peri-o45",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "A contaminated wound (for example a human or dog bite) that is cleansed and debrided for 4 to 5 days before closure is an example of",
+  "options": [
+   "Primary closure",
+   "Delayed primary closure",
+   "Secondary closure",
+   "Secondary suture"
+  ],
+  "answer": 1,
+  "explain": "髒的先**清乾淨、開著 4–5 天再縫**：延遲一期縫合。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "馬上縫",
+   "",
+   "不縫",
+   "更晚才縫"
+  ],
+  "zh": "狗咬等污染傷口清洗清創 4–5 天後再縫，叫做？",
+  "ozh": [
+   "一期縫合",
+   "延遲一期縫合",
+   "二期癒合",
+   "二次縫合"
+  ]
+ },
+ {
+  "id": "si-peri-o158",
+  "source": "歷屆考古 107",
+  "num": 6,
+  "stem": "下列何種病患可能需要外科重症醫療照護?",
+  "options": [
+   "嚴重燒燙傷",
+   "腦部手術",
+   "心臟手術",
+   "器官移植手術",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "嚴重燒傷、腦、心臟、移植手術後都要。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "要",
+   "要",
+   "要",
+   "要",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o159",
+  "source": "歷屆考古 107",
+  "num": 7,
+  "stem": "關於外科重症病患的疼痛問題，以下何者為非?",
+  "options": [
+   "疼痛會使心跳加快，增加心肌耗氧量",
+   "疼痛會使交感神經興奮，促進周邊血管收縮",
+   "疼痛會抑制副交感神經作用，使腸胃道運動減緩",
+   "疼痛只是病患的主觀感受，不需要特別處理",
+   "疼痛會使全身組織耗氧量上升，增加心肺負荷"
+  ],
+  "answer": 3,
+  "explain": "疼痛**一定要處理**：心跳快、耗氧、不敢咳。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o162",
+  "source": "歷屆考古 107",
+  "num": 10,
+  "stem": "關於外科重症照護的原則，以下何者為非?",
+  "options": [
+   "腸道營養的好處遠大於靜脈營養",
+   "提供病患足夠的營養非常重要，即使無法消化也要強迫灌食",
+   "原發性感染的治療原則包括：引流(Drainage)、營養(Nutrition)、抗生素(Antibiotics)",
+   "即使無菌操作盡善盡美，重症病患仍可能因為腸道細菌移位（translocation）而引發敗血症",
+   "呼吸衰竭的病患，除了使用各式呼吸器，也可以考慮使用葉克膜(ECMO)提供輔助"
+  ],
+  "answer": 1,
+  "explain": "腸子不能用時**不能硬灌**；能用就先用腸。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o165",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which statement about enteral nutrition in the SICU is incorrect?",
+  "options": [
+   "Enteral nutrition can better preserve G.I. structure and function",
+   "Diarrhea is the most unusual problem related to hyperosmolarity of the solution or lactose intolerance",
+   "Enteral nutrition is simpler, cheaper, less complicated, and fewer complication",
+   "G.I. tract is the route of choice for nutrition support when its functional integrity is intact"
+  ],
+  "answer": 1,
+  "explain": "灌食最常見的問題就是**腹瀉**（太濃、乳糖）。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於加護病房的腸道營養，哪句錯？",
+  "ozh": [
+   "較能保護腸道構造和功能",
+   "腹瀉是最少見的問題",
+   "簡單、便宜、併發症少",
+   "腸道好時是首選"
+  ]
+ },
+ {
+  "id": "si-peri-o166",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which statement about parenteral nutrition in the SICU is correct?",
+  "options": [
+   "Complications of TPN include catheter-related and metabolic problems",
+   "The most common problem in TPN is hyperglycemia",
+   "Total Parenteral Nutrition (TPN) is indicated if the G.I. tract cannot be used or if absorption is inadequate",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "TPN：**腸不能用時**；最常見是**高血糖**，還有導管感染。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "zh": "關於加護病房的靜脈營養，哪句對？",
+  "ozh": [
+   "併發症有導管和代謝問題",
+   "最常見是高血糖",
+   "腸道不能用或吸收不夠時使用",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "si-peri-o175",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "計算重症病人的基礎能量消耗（basal energy expenditure, BEE）時，應考量的因素不包含下列何者？",
+  "options": [
+   "性別",
+   "身高及體重",
+   "年齡",
+   "血中 albumin 濃度"
+  ],
+  "answer": 3,
+  "explain": "基礎能量看**性別、身高、體重、年齡**（Harris–Benedict）。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o178",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "營養供給路徑，何者為非?",
+  "options": [
+   "Total parenteral nutrition (TPN)須由central venous catheter給予",
+   "Peripheral parenteral nutrition (PPN)可經由周邊靜脈給予",
+   "Feeding gastrostomy比feeding jejunostomy更符合生理機能",
+   "Feeding jejunostomy 比 feeding gastrostomy 有較少皮膚合併症"
+  ],
+  "answer": 3,
+  "explain": "空腸液很會咬皮膚，**空腸造口皮膚問題比較多**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o180",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "下列有關傾倒性症候群（Dumping syndrome）之敍述，何者為非？",
+  "options": [
+   "乃外科手術後造成食物快速通過胃腸道而引起",
+   "Early dumping 發作時間為進食後 10 至 20 分鐘",
+   "Early dumping 會引致低容積（Hypovolemic）之症狀",
+   "Early dumping 會引致高血糖（Hyperglycemia）"
+  ],
+  "answer": 3,
+  "explain": "早期傾食是水被拉進腸子 → **血容量少**；晚期（1–3 小時）是**低血糖**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o179",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "Billroth I 與 Billroth II 胃腸吻合手術比較，何者為非？",
+  "options": [
+   "Billroth II 會產生 Afferent loop syndrome",
+   "Billroth I 與 II 皆會產生傾食症候群（dumping syndrome）",
+   "Billroth II 較易產生胃部惡性病變",
+   "Billroth I 較易產生 Fe 吸收不良"
+  ],
+  "answer": 3,
+  "explain": "缺鐵比較常在 **Billroth II**（食物繞過十二指腸）。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o181",
+  "source": "歷屆考古 104",
+  "num": 10,
+  "stem": "Billroth I 與 Billroth II 胃腸吻合手術比較，何者錯誤？",
+  "options": [
+   "Billroth I 較符合原來的生理機能",
+   "Roux-en-Y 用於全胃切除後之重建，由於食道與小腸吻合處口徑小，不會產生傾食症候群（dumping syndrome）",
+   "Billroth II 後可同時產生小球性貧血（Microcytic anemia）及巨球性貧血（Macrocytic anemia）",
+   "Billroth II 與 Roux-en-Y 相對於 Billroth I，較易產生 Fe 吸收不良"
+  ],
+  "answer": 1,
+  "explain": "Roux-en-Y **也會傾食**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o176",
+  "source": "歷屆考古 109",
+  "num": 5,
+  "stem": "有關全靜脈營養（TPN）的敘述，下列何者為非？",
+  "options": [
+   "是由中心靜脈路徑供給營養",
+   "每天依無菌技術更換輸液管、溶液及濾過器",
+   "突然停止全靜脈營養治療，病患容易產生低血糖症狀",
+   "經此輸液管亦可給藥或抽血"
+  ],
+  "answer": 3,
+  "explain": "TPN 管**只走營養**，不抽血、不給藥，免得感染。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o0",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "Which of the following is NOT the content of “Four principles of biomedical ethics”?",
+  "options": [
+   "Principle of autonomy",
+   "Principle of altruism",
+   "Principle of justice",
+   "Principle of beneficence"
+  ],
+  "answer": 1,
+  "explain": "醫學倫理四原則：**自主、行善、不傷害、正義**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是生命倫理四原則？",
+  "ozh": [
+   "自主",
+   "利他",
+   "正義",
+   "行善"
+  ]
+ },
+ {
+  "id": "si-peri-o4",
+  "source": "歷屆考古 109",
+  "num": 5,
+  "stem": "Which of the following is NOT one of the fundamental principles of medical professionalism in the new millennium?",
+  "options": [
+   "The primacy of patient welfare",
+   "Patient autonomy",
+   "Social justice",
+   "Physician dutifulness"
+  ],
+  "answer": 3,
+  "explain": "新世紀醫師專業三原則：**病人福祉優先、病人自主、社會正義**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪個不是新世紀醫師專業精神的基本原則？",
+  "ozh": [
+   "病人福祉優先",
+   "病人自主",
+   "社會正義",
+   "醫師盡責"
+  ]
+ },
+ {
+  "id": "si-peri-o3",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "In terms of medical professionalism, which of the following is considered to be the duty of a doctor?",
+  "options": [
+   "To be honest and trustworthy to their patients",
+   "To share the patients’ information with their colleagues",
+   "To act quickly to protect themselves from risk",
+   "To make an appropriate decision to their patients’ treatment plan"
+  ],
+  "answer": 0,
+  "explain": "醫師對病人要**誠實、可信**；決定要和病人一起做。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "違反保密",
+   "病人優先",
+   "病人有決定權"
+  ],
+  "zh": "哪個是醫師的責任？",
+  "ozh": [
+   "對病人誠實可信",
+   "把病人資料告訴同事",
+   "先保護自己避免風險",
+   "替病人決定治療"
+  ]
+ },
+ {
+  "id": "si-peri-o8",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "下列有關 Professionalism，下列何者錯誤？",
+  "options": [
+   "看病人的權益重於自己的權益",
+   "重視醫生的職業道德",
+   "熱心於其他事業",
+   "執著於醫術的訓練"
+  ],
+  "answer": 2,
+  "explain": "專業精神看**本業**，忙別的事業不算。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-peri-o9",
+  "source": "歷屆考古 104",
+  "num": 10,
+  "stem": "外科醫師有創新（innovation）的術式，要如何處理，下列何者為非？",
+  "options": [
+   "須送 Institutional review board（IRB）",
+   "要取得病人的同意",
+   "要誇大手術的好處",
+   "由 Randomized clinical trials（RCTs）來評估"
+  ],
+  "answer": 2,
+  "explain": "新術式要 **IRB、同意、試驗**，不能誇大好處。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-peri-o7",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "「耶和華見證人」(Jehovah’s Witness)教派信徒在醫療上堅持不接受輸血。近年來基於尊重病人自主的倫理原則，法律與倫理逐漸接受耶和華見證人拒絕輸血的意願，應該予以尊重；下列那一種情形，醫師應該尊重一個表明為耶和華見證人的信徒拒絕輸血的意願?",
+  "options": [
+   "成年且有行為能力的病人情況緊急，不輸血會死亡，但有清楚的文書證據證明他的確拒絕輸血",
+   "懷孕 36 週的婦女，拒絕輸血會立即危及胎兒",
+   "15 歲的未成年人拒絕輸血",
+   "父母都是耶和華見證人信徒，為其 8 歲病童拒絕輸血"
+  ],
+  "answer": 0,
+  "explain": "**成年、有能力、有清楚文件**：尊重拒絕輸血。未成年不行。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "",
+   "考試因為牽涉胎兒而不選；現在的產科倫理認為，有能力的孕婦也可以拒絕",
+   "未成年要保護",
+   "不能替小孩拒絕救命"
+  ],
+  "note": "美國婦產科醫學會（2016）主張：孕婦有決定能力又清楚風險時，也要尊重她拒絕治療。考試選最沒有爭議的 A。"
+ },
+ {
+  "id": "si-peri-o6",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "60 歲癌症末期病人昏迷，家屬欲代簽不施行心肺復甦術同意書，以下誰的順位最高？",
+  "options": [
+   "79歲的母親",
+   "21歲的孫子",
+   "58歲的弟弟",
+   "42歲的姪子"
+  ],
+  "answer": 1,
+  "explain": "順序：**配偶 → 成年子女、孫子女 → 父母 → 兄弟姊妹**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "第三順位",
+   "",
+   "第四順位",
+   "更後面"
+  ]
+ },
+ {
+  "id": "si-peri-o5",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "何者不是 surgical error 最常見的原因？",
+  "options": [
+   "Inadequate experience",
+   "Carelessness",
+   "Fatigue",
+   "Appropriate confidence"
+  ],
+  "answer": 3,
+  "explain": "開刀出錯：**沒經驗、粗心、累、溝通不好**。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o10",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "Surgeon 和病人之間的 relationship 不包括下列何者？",
+  "options": [
+   "Rescue",
+   "Absence",
+   "Proximity",
+   "Aftermath"
+  ],
+  "answer": 1,
+  "explain": "外科醫師和病人的關係：**靠近、救援、陪伴、後續**，不能缺席。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-peri-o111",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "下列何者不是手術中生理功能監測之必備項目？",
+  "options": [
+   "心電圖",
+   "血壓",
+   "血氧飽和度",
+   "腦波（EEG）"
+  ],
+  "answer": 3,
+  "explain": "手術必備監測：**心電圖、血壓、血氧、體溫、CO₂**。腦波不是一定。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-peri-o101",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "Trendelenburg position 是什麼姿勢？",
+  "options": [
+   "頭高腳低",
+   "頭低腳高",
+   "左高右低",
+   "左低右高",
+   "以上皆非"
+  ],
+  "answer": 1,
+  "explain": "Trendelenburg：**頭低腳高**；反過來是 reverse。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "是 reverse Trendelenburg",
+   "",
+   "不是",
+   "不是",
+   "B 就是"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "si-peri-o154",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "Which statement about acute coronary syndrome and arrhythmias is incorrect?",
+  "options": [
+   "Elective noncardiac surgeries should be delayed in order to complete a full year of DAPT.",
+   "Broken heart syndrome (Takotsubo) is a permanent cardiomyopathy that closely resembles acute coronary syndrome.",
+   "After stent implantation for acute coronary syndrome, dual antiplatelet therapy should be continued for at least 12 months.",
+   "Betablockers are drugs of choice for patients with long QT syndrome, which is the most common inherited arrhythmia."
+  ],
+  "answer": 1,
+  "explain": "心碎症候群（Takotsubo）**會恢復**，不是永久。",
+  "tags": [
+   "手術前後：評估、傷口、發燒、營養"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於急性冠心症和心律不整，哪句錯？",
+  "ozh": [
+   "放支架後，非緊急手術應延後到完成雙抗血小板治療",
+   "心碎症候群是永久的心肌病",
+   "放支架後雙抗血小板至少 12 個月",
+   "長 QT 症候群首選 β 阻斷劑"
+  ]
+ }
+]

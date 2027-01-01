@@ -1,0 +1,20 @@
+心電圖
+  五步
+    快慢
+    齊
+    P
+    寬窄
+    配對
+  慢
+    Mobitz I：變長
+    Mobitz II：節律器
+  窄快
+    PSVT：adenosine
+    AF：抗凝血
+    WPW：別擋 AVN
+  寬快
+    先當 VT
+    沒脈：電
+    Torsades：鎂
+  電解質
+    高鉀尖 T

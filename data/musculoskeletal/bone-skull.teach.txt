@@ -12,6 +12,7 @@
 - **孔 foramen**：一整圈。**切跡 notch**：邊緣缺一口，所以眶上孔沒封起來就叫 supra-orbital notch。**裂 fissure**：兩塊骨頭之間的長縫。**管 canal、道 meatus**：有深度的通道。
 - 顱骨**裡面**沒有肌肉，嵴是給硬腦膜綁的：**雞冠（篩骨）接大腦鐮，內枕嵴接小腦鐮**。
 - **白線 linea alba** 是兩側腹肌腱膜交織成的，不是骨頭。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/701_Axial_Skeleton-01.jpg/960px-701_Axial_Skeleton-01.jpg|960x976@OpenStax College@CC BY 3.0|中軸骨和附肢骨|米白色是中軸骨：頭骨、脊柱、胸廓，共 80 塊；藍綠色是附肢骨，126 塊。
 ::q ms-0-18,ms-0-39
 ::q ms-2-7,ms-3-5
 ## 2. 腦殼 8 塊、臉 14 塊
@@ -35,6 +36,7 @@
 前囟關起來叫 **bregma**，是腦部手術的定位點。側邊四塊骨頭交會叫 **pterion**，骨頭薄，裡面就是**中腦膜動脈**。
 兩端的名字：冠狀縫接矢狀縫是 **bregma**（前囟），矢狀縫接人字縫是 **lambda**（後囟）。側面前下是 **pterion**（蝶囟），側面後下是 **asterion**（乳突囟）。**前囟和蝶囟都在冠狀縫上**，不是矢狀縫。
 囟門是天然的壓力計：**凸起來是顱內壓高，凹下去是脫水**；太晚關要想到佝僂症或甲狀腺低下。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/905_The_Newborn_Skull.jpg/960px-905_The_Newborn_Skull.jpg|960x641@OpenStax College@CC BY 3.0|新生兒的囟門|前囟最大、最晚關（1 歲半左右），後囟 2～3 個月就關。前囟鼓起來想腦壓高，凹下去想脫水。
 ::q ms-0-52,ms-0-53,ms-3-3,ms-0-2,ms-0-101
 ::ask 被球打到太陽穴，先清醒、幾小時後昏迷，是哪裡出血？ || 中腦膜動脈破了，血積在硬腦膜外面（硬膜外出血）。共筆這裡寫成蜘蛛膜下出血，要改過來。
 ::q ms-2-16

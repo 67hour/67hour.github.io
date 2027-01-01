@@ -7,7 +7,7 @@
   "options": [
    "The parotid duct runs along the zygomatic arch and penetrates the buccinator muscle.",
    "CN Ⅺ stimulates submandibular gland secretion.",
-   "Myoepithelial cells exist in the basement membrane of all the ductal system of glan"
+   "Myoepithelial cells exist in the basement membrane of all the ductal system of glands"
   ],
   "answer": 0,
   "explain": "**腮腺管**平行顴弓往前，越過嚼肌，**穿過頰肌**進口腔。頷下腺由 VII 管；肌上皮細胞只在腺泡和前段小管，不是全部管道都有。",
@@ -17,6 +17,11 @@
    "",
    "頷下腺由 **VII** 管，XI 只管斜方肌和胸鎖乳突肌。",
    "只在腺泡和潤管、紋管前段。"
+  ],
+  "ozh": [
+   "腮腺管沿著顴弓走，穿過頰肌",
+   "CN Ⅺ stimulates submandibular gland secretion.",
+   "腺體所有導管系統的基底膜都有肌上皮細胞"
   ]
  },
  {
@@ -138,7 +143,7 @@
    "The parotid duct runs along the zygomatic arch and penetrates the masseter muscle.",
    "CN IX stimulates submandibular gland secretion.",
    "Submandibular duct opens lateral to the lingual frenulum.",
-   "Myoepithelial cells exist in the basement membrane of all the ductal system of glan"
+   "Myoepithelial cells exist in the basement membrane of all the ductal system of glands"
   ],
   "answer": 2,
   "explain": "**頷下腺管開在舌繫帶兩旁**。腮腺管穿的是頰肌，不是嚼肌；頷下腺由 VII 管。",
@@ -149,6 +154,12 @@
    "IX 管**腮腺**。",
    "",
    "只在腺泡和前段小管。"
+  ],
+  "ozh": [
+   "腮腺管沿著顴弓走，穿過咬肌",
+   "CN IX stimulates submandibular gland secretion.",
+   "頷下腺管開口在舌繫帶的外側",
+   "腺體所有導管系統的基底膜都有肌上皮細胞"
   ]
  },
  {
@@ -309,6 +320,12 @@
    "對，但不只這個。",
    "對，但不只這個。",
    ""
+  ],
+  "ozh": [
+   "和顴弓平行",
+   "pierces the buccinator muscle",
+   "開口對著上排第二大臼齒",
+   "All of the above"
   ]
  },
  {

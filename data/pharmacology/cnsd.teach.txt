@@ -16,6 +16,7 @@
 **BZD 過量**：**flumazenil**（長期吃的人會抽搐，要小心）。
 肝不好的老人挑 **lorazepam、oxazepam、temazepam**，直接接上葡萄糖醛酸就排掉。
 **酒精戒斷**用 benzodiazepine。
+::pts |安眠藥**愈短效，停藥愈容易反彈睡不著**：triazolam 最明顯。 || **Oxazepam、lorazepam、temazepam** 都是中短效、只要肝做一次結合；nitrazepam 約一天。 || **Ketoconazole 擋 CYP3A4**，triazolam、alprazolam、estazolam 會堆積，不能一起吃。
 ::q px-cnsd-1,px-cnsd-2
 ## 2. 癲癇
 | 藥 | 怎麼做 | 記住 |

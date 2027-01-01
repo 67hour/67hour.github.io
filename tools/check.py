@@ -28,12 +28,13 @@ occ = 0
 draw = set(_re.findall(r"^  (\w+)\(\)\{", (R.parent/"assets/draw.js").read_text(encoding="utf-8"), _re.M)); pics = 0
 for f in R.glob("*/*.teach.txt"):
     for l in f.read_text(encoding="utf-8").splitlines():
-        m = _re.match(r"::(img|draw|real) ([^|]+)\|(.*)", l)
+        m = _re.match(r"::(img|draw|real|svg) ([^|]+)\|(.*)", l)
         if not m: continue
         pics += 1
         if m[1] == "img" and not (R.parent/"assets/ax"/(m[2]+".webp")).exists(): bad.append(f"課文缺圖 {f.name} {m[2]}")
+        if m[1] == "svg" and not (R.parent/"assets/pic"/(m[2]+".svg")).exists(): bad.append(f"課文缺示意圖 {f.name} {m[2]}")
         if m[1] == "draw" and m[2] not in draw: bad.append(f"沒有這張自繪圖 {f.name} {m[2]}")
-        if m[1] == "real" and not _re.match(r"\d+x\d+@[^@|]+@(CC0|公有領域|CC BY(-SA)? ([234]\.0|2\.5))\|", m[3]): bad.append(f"照片沒有作者或授權 {f.name} {m[2]}")
+        if m[1] == "real" and not _re.match(r"\d+x\d+@[^@|]+@(CC0|公有領域|CC BY(-SA)? ([234]\.0|2\.[15]))\|", m[3]): bad.append(f"照片沒有作者或授權 {f.name} {m[2]}")
         if not m[3].split("|")[-1].strip(): bad.append(f"圖沒有說明 {f.name} {m[2]}")
 for f in R.glob("*/*.questions.json"):
     for q in json.loads(f.read_text(encoding="utf-8")):

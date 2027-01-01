@@ -1,0 +1,1573 @@
+[
+ {
+  "id": "as-eyes-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "睫狀肌收縮時會發生什麼？",
+  "options": [
+   "懸韌帶拉緊，水晶體變扁",
+   "眼軸變長",
+   "瞳孔變大",
+   "懸韌帶放鬆，水晶體變圓，看近"
+  ],
+  "answer": 3,
+  "explain": "肌肉環變小，**線就鬆了**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "相反。",
+   "不會。",
+   "看近會縮。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "台灣糖尿病人眼睛紅痛、視力剩手動，同時發燒、右上腹痛。最可能的菌？",
+  "options": [
+   "金黃色葡萄球菌",
+   "克雷伯氏肺炎菌",
+   "綠膿桿菌",
+   "白色念珠菌"
+  ],
+  "answer": 1,
+  "explain": "從**肝膿瘍**經血跑到眼睛。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "手術後多。",
+   "",
+   "隱形眼鏡。",
+   "靜脈營養、藥癮。"
+  ]
+ },
+ {
+  "id": "as-eyes-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "戴隱形眼鏡睡覺，隔天眼睛劇痛怕光，角膜有白點和樹枝以外的不規則潰瘍。最該避免？",
+  "options": [
+   "停戴隱形眼鏡",
+   "刮下來培養",
+   "先擦類固醇眼藥",
+   "頻繁點抗生素"
+  ],
+  "answer": 2,
+  "explain": "綠膿桿菌**兩天就能穿孔**，類固醇更快。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "要停。",
+   "要做。",
+   "",
+   "要。"
+  ]
+ },
+ {
+  "id": "as-eyes-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "72 歲男性看門框變彎，右眼中間有黑影，眼底黃斑出血。最有效？",
+  "options": [
+   "眼內注射抗 VEGF",
+   "Prostaglandin 眼藥",
+   "口服維生素就好",
+   "換水晶體"
+  ],
+  "answer": 0,
+  "explain": "**濕性黃斑部退化**，愈早打愈好。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "青光眼。",
+   "是乾型中度。",
+   "不是白內障。"
+  ]
+ },
+ {
+  "id": "as-eyes-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "眼瞼的基底細胞癌，最可靠的治療是？",
+  "options": [
+   "先觀察，半年量一次大小",
+   "類固醇注射",
+   "擦抗生素",
+   "手術切除，確認邊緣乾淨"
+  ],
+  "answer": 3,
+  "explain": "位置重要，常用 **Mohs** 一層一層切。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "會吃掉眼眶。",
+   "無效。",
+   "不是感染。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o154",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The eyeball is composed of three layers of tissue, they are (from outer to inner)",
+  "options": [
+   "cornea-sclera, uvea, retina",
+   "cornea-sclera, retina, uvea",
+   "uvea, retina, cornea-sclera",
+   "retina, uvea, cornea-sclera"
+  ],
+  "answer": 0,
+  "explain": "眼球三層：**外（角膜、鞏膜）→ 中（葡萄膜：虹膜、睫狀體、脈絡膜）→ 內（視網膜）**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "順序錯",
+   "順序錯",
+   "順序錯"
+  ],
+  "zh": "眼球由外到內三層是？"
+ },
+ {
+  "id": "as-eyes-o157",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the following tissues normally contains NO vessels?",
+  "options": [
+   "iris",
+   "cornea",
+   "conjunctiva",
+   "retina"
+  ],
+  "answer": 1,
+  "explain": "**角膜沒有血管**，才透明；所以移植比較不會排斥。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "很多",
+   "",
+   "很多",
+   "很多"
+  ],
+  "zh": "哪一個組織正常沒有血管？",
+  "ozh": [
+   "虹膜",
+   "角膜",
+   "結膜",
+   "視網膜"
+  ]
+ },
+ {
+  "id": "as-eyes-o180",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which of the following is/are not the clinical presentations of thyroid eye disease（thyroid associated ophthalmopathy）？ a. Hyperthyroidism b. Hypothyroidism c. Exophthalmos（proptosis） d. Ptosis e. Diplopia f. Eyelid retraction",
+  "options": [
+   "b",
+   "d",
+   "bd",
+   "bde",
+   "All of the above are possible presentations"
+  ],
+  "answer": 1,
+  "explain": "甲狀腺眼症是**眼皮往上縮、凸眼、複視**；眼皮下垂要想重症肌無力。功能可以高、正常或低。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是甲狀腺眼症的表現？a 亢進 b 低下 c 凸眼 d 眼皮下垂 e 複視 f 眼皮後縮",
+  "ozh": [
+   "b",
+   "d",
+   "bd",
+   "bde",
+   "以上都可能是表現"
+  ]
+ },
+ {
+  "id": "as-eyes-o181",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following is not an indication for evisceration?",
+  "options": [
+   "Painful blind eye",
+   "Endophthalmitis（intraocular infection）",
+   "Eyeball rupture",
+   "Intraocular melanoma",
+   "All of them are indications"
+  ],
+  "answer": 3,
+  "explain": "眼內黑色素瘤要**整顆拿掉（enucleation）**，不能只挖內容物，會散開。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是眼內容物剜除（evisceration）的適應症？",
+  "ozh": [
+   "瞎又痛的眼",
+   "眼內炎",
+   "眼球破裂",
+   "眼內黑色素瘤",
+   "全部都是"
+  ]
+ },
+ {
+  "id": "as-eyes-o182",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "If a patient’s levator muscle function is 2 mm, which of the following procedure（s） would be effective for him/her？",
+  "options": [
+   "Levator muscle resection",
+   "Transconjunctival Muller’s muscle resection",
+   "Frontalis sling",
+   "All of the above are good procedures for this care"
+  ],
+  "answer": 2,
+  "explain": "提眼瞼肌力 **<4 mm**：用**額肌懸吊**。>4 mm 才縮短提眼瞼肌。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "肌力太差沒用",
+   "只給輕的、對 phenylephrine 有反應",
+   "",
+   "只有 C"
+  ],
+  "zh": "提眼瞼肌功能只有 2 mm，哪種手術有效？",
+  "ozh": [
+   "提眼瞼肌切除縮短",
+   "經結膜 Müller 肌切除",
+   "額肌懸吊",
+   "以上皆可"
+  ]
+ },
+ {
+  "id": "as-eyes-o186",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which is not an advantage of using a femtosecond laser to create flaps in LASIK?",
+  "options": [
+   "Thinner flap",
+   "Less flap complications",
+   "Less ablation depth",
+   "Increased predictability of flap thickness"
+  ],
+  "answer": 2,
+  "explain": "飛秒雷射做的瓣**比較薄、厚度準、併發症少**；要磨掉多少角膜看度數，和它無關。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是用飛秒雷射做 LASIK 瓣的優點？",
+  "ozh": [
+   "瓣較薄",
+   "瓣的併發症少",
+   "磨除深度較少",
+   "瓣厚度較準"
+  ]
+ },
+ {
+  "id": "as-eyes-o187",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which is not an advantage of using a femtosecond laser in cataract surgery?",
+  "options": [
+   "Less expenses",
+   "Accurate capsulorhexis size,shape and centration",
+   "Less phacoemulsification power needed",
+   "Precise corneal incision"
+  ],
+  "answer": 0,
+  "explain": "飛秒雷射白內障**比較貴**；好處是切口、撕囊準、超音波能量少。最後還是要超音波乳化。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是飛秒雷射白內障手術的優點？",
+  "ozh": [
+   "比較便宜",
+   "撕囊大小、形狀、位置準",
+   "超音波能量少",
+   "角膜切口精準"
+  ]
+ },
+ {
+  "id": "as-eyes-o188",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which step of cataract surgery cannot be done with the femtosecond laser?",
+  "options": [
+   "Corneal incision",
+   "Anterior capsulotomy",
+   "Lens fragmentation",
+   "Phacoemulsification"
+  ],
+  "answer": 3,
+  "explain": "飛秒雷射能做**切口、撕囊、把核切碎**；**吸出來還是靠超音波乳化**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "角膜切口可以用雷射做",
+   "前囊撕開可以用雷射做",
+   "先把晶體切成小塊，可以用雷射做",
+   ""
+  ],
+  "zh": "白內障手術哪一步不能用飛秒雷射做？",
+  "ozh": [
+   "角膜切口",
+   "前囊切開",
+   "水晶體切碎",
+   "超音波乳化"
+  ]
+ },
+ {
+  "id": "as-eyes-o195",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列哪一條肌肉與眼球 adduction 無關？",
+  "options": [
+   "Lateral rectus muscle",
+   "Inferior rectus muscle",
+   "Medial rectus muscle",
+   "Superior rectus muscle",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "往內看：**內直肌，加上、下直肌**幫忙。外直肌是往外。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "會幫忙內收",
+   "主要內收",
+   "會幫忙內收",
+   "A 才對"
+  ]
+ },
+ {
+  "id": "as-eyes-o155",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Differential diagnosis of a “red eye” includes the followings, except?",
+  "options": [
+   "acute glaucoma",
+   "corneal infection",
+   "central retinal vein occlusion",
+   "acute iritis"
+  ],
+  "answer": 2,
+  "explain": "紅眼要想：**急性青光眼、角膜感染、虹彩炎、結膜炎**。視網膜靜脈阻塞**不紅不痛**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "紅眼的鑑別診斷，除了？",
+  "ozh": [
+   "急性青光眼",
+   "角膜感染",
+   "視網膜中央靜脈阻塞",
+   "急性虹彩炎"
+  ]
+ },
+ {
+  "id": "as-eyes-o156",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which extraocular muscle has nerve supply from outside the muscle cone?",
+  "options": [
+   "superior rectus",
+   "inferior rectus",
+   "superior oblique",
+   "lateral rectus"
+  ],
+  "answer": 2,
+  "explain": "**上斜肌**的第四對神經從肌肉圓錐**外面**進來，所以球後麻醉時還會動。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "圓錐內",
+   "圓錐內",
+   "",
+   "圓錐內"
+  ],
+  "zh": "哪一條眼外肌的神經從肌肉圓錐外面進來？",
+  "ozh": [
+   "上直肌",
+   "下直肌",
+   "上斜肌",
+   "外直肌"
+  ]
+ },
+ {
+  "id": "as-eyes-o158",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which tissue should be penetrated to gain access to the retina during vitreoretinal surgery?",
+  "options": [
+   "cornea",
+   "lens",
+   "pars plana",
+   "pars plicata"
+  ],
+  "answer": 2,
+  "explain": "玻璃體手術從 **pars plana（角膜輪部後 3–4 mm）** 進去，避開水晶體和視網膜。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "前面進不去",
+   "會白內障",
+   "",
+   "有睫狀突，會出血"
+  ],
+  "zh": "玻璃體視網膜手術要從哪裡進去？",
+  "ozh": [
+   "角膜",
+   "水晶體",
+   "睫狀體平坦部",
+   "睫狀體皺褶部"
+  ]
+ },
+ {
+  "id": "as-eyes-o160",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於眼角膜的養分供應來自於？",
+  "options": [
+   "大氣中的氧氣",
+   "眼睛前房的房水",
+   "角膜和鞏膜交接處的輪部（limbus）的血管",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "角膜沒血管，養分來自**空氣的氧、房水、輪部血管**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o161",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "威爾遜氏病（Wilson’s disease）是一種銅代謝的先天異常，角膜會有 Kayser-Fleischer ring，以下敘述何者正確？",
+  "options": [
+   "該環狀銅質色素沉積於角膜中心",
+   "該色素沉積位於角膜上皮層",
+   "相同的銅質環狀色素，也會出現在圓錐角膜（keratoconus）的病人",
+   "色素沉積於 Descemet’s membrane"
+  ],
+  "answer": 3,
+  "explain": "Wilson 病的 K-F 環：銅沉在角膜**周邊的 Descemet 膜**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "在**周邊**",
+   "在很深的地方",
+   "圓錐角膜的是**鐵**（Fleischer 環）",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o162",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "以下何者是疱疹病毒性角膜炎的表現？",
+  "options": [
+   "Dendritic lesion with terminal bulb",
+   "Geographic ulcer",
+   "Disciform edema",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "疱疹性角膜炎：**樹枝狀潰瘍**（末端有球）、地圖狀、圓盤狀水腫。樹枝狀時**不能點類固醇**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o164",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Follicular conjunctivitis is associated with all of the following conditions EXCEPT",
+  "options": [
+   "Adenoviral keratoconjunctivitis",
+   "Molluscum contagiosum conjunctivitis",
+   "Adult Chlamydial conjunctivitis",
+   "Vernal keratoconjunctivitis"
+  ],
+  "answer": 3,
+  "explain": "濾泡：**病毒、披衣菌**；**乳突（大石頭）**：過敏，像春季角結膜炎。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "濾泡性結膜炎和下列都有關，除了？",
+  "ozh": [
+   "腺病毒",
+   "傳染性軟疣",
+   "成人披衣菌",
+   "春季角結膜炎"
+  ]
+ },
+ {
+  "id": "as-eyes-o165",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "All of the following can be seen with ocular adenoviral infection EXCEPT",
+  "options": [
+   "Preauricular lymphadenopathy",
+   "Subconjunctival hemorrhage",
+   "Enlarged corneal nerves",
+   "Multifocal subepithelial infiltrates"
+  ],
+  "answer": 2,
+  "explain": "腺病毒：**耳前淋巴結腫、結膜下出血、角膜小白點**。角膜神經變粗要想痲瘋、MEN 2B。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "腺病毒感染眼睛會有下列表現，除了？",
+  "ozh": [
+   "耳前淋巴結腫",
+   "結膜下出血",
+   "角膜神經變粗",
+   "多處上皮下浸潤"
+  ]
+ },
+ {
+  "id": "as-eyes-o166",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following conjunctival pigmentary lesion has the HIGHEST malignant potential?",
+  "options": [
+   "Conjunctival nevus",
+   "Primary acquired melanosis",
+   "Ocular melanocytosis",
+   "Conjunctival(racial) epithelial melanosis"
+  ],
+  "answer": 1,
+  "explain": "後天原發性黑變（PAM）要切片看**異型**：沒有或輕度的很少變；**重度異型**變黑色素瘤的機會明顯高（研究約一成多到五成），要切除追蹤。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "很少",
+   "",
+   "少（但葡萄膜要追蹤）",
+   "人種色素，不會"
+  ],
+  "zh": "哪一個結膜色素病灶最可能變惡性？",
+  "ozh": [
+   "結膜痣",
+   "原發性後天黑變",
+   "眼黑色素細胞增多",
+   "人種色素沉著"
+  ]
+ },
+ {
+  "id": "as-eyes-o167",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which one is the most common subtype of Scleritis?",
+  "options": [
+   "Diffuse scleritis",
+   "Nodular scleritis",
+   "Necrotizing scleritis",
+   "Scleromalacia perforans"
+  ],
+  "answer": 0,
+  "explain": "鞏膜炎最多是**瀰漫型前鞏膜炎**，結節型第二，壞死型最兇（要查血管炎）。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "第二",
+   "最兇但少",
+   "類風濕老人，不痛"
+  ],
+  "zh": "哪一型鞏膜炎最常見？",
+  "ozh": [
+   "瀰漫型",
+   "結節型",
+   "壞死型",
+   "穿孔性鞏膜軟化"
+  ],
+  "note": "回憶版答案寫 B，教科書上最常見的是瀰漫型前鞏膜炎，改成 A。"
+ },
+ {
+  "id": "as-eyes-o168",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which one of the following disease would NOT cause a diffuse blue sclera due to scleral thinning?",
+  "options": [
+   "Osteogenesis imperfecta",
+   "Alkaptonuria",
+   "Ehlers-Danlos syndrome",
+   "Turner syndrome"
+  ],
+  "answer": 1,
+  "explain": "藍鞏膜是鞏膜**太薄**，透出底下的脈絡膜：成骨不全、Ehlers–Danlos、Turner。**尿黑酸症**是色素堆在鞏膜，一塊一塊黑褐或藍黑。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不會因為鞏膜變薄而整片看起來藍藍的？",
+  "ozh": [
+   "成骨不全症",
+   "尿黑酸症",
+   "Ehlers–Danlos",
+   "Turner 症候群"
+  ]
+ },
+ {
+  "id": "as-eyes-o169",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "When the ciliary muscle contracts,",
+  "options": [
+   "The diameter of the muscle ring is reduced, thereby relaxing tension on the zonular fibers, which allows the lens to become more spherical.",
+   "The diameter of the muscle ring is increased, thereby relaxing tension on the zonular fibers, which allows the lens to become more spherical.",
+   "The diameter of the muscle ring is reduced, thereby increasing tension on the zonular fibers, which allows the lens to become more spherical.",
+   "The diameter of the muscle ring is increased, thereby increasing tension on the zonular fibers, which allows the lens to become more spherical."
+  ],
+  "answer": 0,
+  "explain": "看近：睫狀肌**收縮 → 圈變小 → 韌帶鬆 → 水晶體變圓**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "圈是變小",
+   "韌帶是變鬆",
+   "圈變小、韌帶變鬆"
+  ],
+  "zh": "睫狀肌收縮時？",
+  "ozh": [
+   "肌肉圈變小，韌帶放鬆，水晶體變圓",
+   "圈變大，韌帶放鬆，變圓",
+   "圈變小，韌帶拉緊，變圓",
+   "圈變大，韌帶拉緊，變圓"
+  ]
+ },
+ {
+  "id": "as-eyes-o170",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which of the following systemic diseases is not associated with ectopia lentis?",
+  "options": [
+   "Homocystinuria",
+   "Myotonic dystrophy",
+   "Ehlers-Danlos syndrome",
+   "Marfan syndrome",
+   "Sulfite oxidase deficiency"
+  ],
+  "answer": 1,
+  "explain": "水晶體脫位：**Marfan（往上外）、homocystinuria（往下內）、Ehlers–Danlos**。肌強直型是**聖誕樹白內障**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個和水晶體異位無關？",
+  "ozh": [
+   "高胱胺酸尿症",
+   "肌強直型失養症",
+   "Ehlers–Danlos",
+   "Marfan",
+   "亞硫酸鹽氧化酶缺乏"
+  ]
+ },
+ {
+  "id": "as-eyes-o171",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following statements about ectopia lentis in Marfan syndrome is false?",
+  "options": [
+   "It can cause monocular diplopia",
+   "The lens is usually subluxated in an inferior and nasal direction",
+   "Anterior dislocation is associated with pupillary-block glaucoma",
+   "Posterior dislocation into the vitreous cavity can occur",
+   "It occurs in a majority of patients with Marfan syndrome"
+  ],
+  "answer": 1,
+  "explain": "Marfan 是往**上、外**；homocystinuria 才往下、內。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 Marfan 的水晶體異位，哪一句錯？",
+  "ozh": [
+   "會單眼複視",
+   "多往下、往鼻側",
+   "前脫位會瞳孔阻塞性青光眼",
+   "會往後掉到玻璃體",
+   "多數病人都有"
+  ]
+ },
+ {
+  "id": "as-eyes-o174",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "在台灣 Klebsiella pneumonia（KP）菌造成的內因性眼內膜炎（Endogenous endophthalmitis），下列何者為非？",
+  "options": [
+   "是經血行傳播（菌血症）造成內因性眼內膜炎",
+   "若未早期診斷、及時治療，預後不佳，有很高失明機率",
+   "主要感染源（primary source of infection）是 Liver abscess",
+   "主要感染源（primary source of infection）是 Kidney abscess"
+  ],
+  "answer": 3,
+  "explain": "臺灣內因性眼內炎多半是 **Klebsiella 肝膿瘍**經血跑到眼睛；糖尿病人要小心。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o176",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "診斷原田病（Vogt-Koyanagi-Harada’s disease, VKH）的初期症狀，不包括下列何者？",
+  "options": [
+   "皮膚症狀 erythemanodosum 皮疹",
+   "Bilatera 前後房虹彩炎（panuveitis）",
+   "Serous retinal detachment（滲出性視網膜剝離）",
+   "內耳 hearing loss,tinnitus（耳鳴）"
+  ],
+  "answer": 0,
+  "explain": "原田氏病：**兩眼全葡萄膜炎＋視網膜剝離＋頭痛耳鳴**，後來白髮白斑。結節性紅斑是 Behçet、類肉瘤。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-eyes-o177",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "有關急性虹彩炎（Acute Anterior Uveitis），下列何者正確？",
+  "options": [
+   "台灣多數病人為 HLA-B27 抗原陽性",
+   "為台灣最常見的內因型葡萄膜炎",
+   "病人可能併合有 Ankylosing spondylitis（僵直性脊椎炎）",
+   "可能的併發症為虹膜黏連、白內障",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "急性前葡萄膜炎在臺灣多和 **HLA-B27** 有關；會黏住、白內障、青光眼。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o178",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "急性虹彩炎（Anterior Uveitis）主訴常見的症狀，不包括下列何者？",
+  "options": [
+   "Redness 眼紅充血",
+   "Pain 疼痛",
+   "Photophobia 畏光",
+   "Itching 眼癢"
+  ],
+  "answer": 3,
+  "explain": "虹彩炎是**紅、痛、怕光、模糊**；**癢**是過敏性結膜炎。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o179",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which parts of eyelid constitute the anterior lamella of the upper eyelid？ a. Skin b. Orbicularis muscle c. Levator aponeurosis d. Muller’s muscle e. Tarsus f. Conjunctiva",
+  "options": [
+   "a",
+   "ab",
+   "abc",
+   "abcd",
+   "abcdef"
+  ],
+  "answer": 1,
+  "explain": "眼皮前層：**皮膚＋眼輪匝肌**；後層：瞼板、提眼瞼肌、結膜。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "還有眼輪匝肌",
+   "",
+   "提眼瞼肌是後層",
+   "後層不算",
+   "後層不算"
+  ],
+  "zh": "上眼皮的前層包含哪些？a 皮膚 b 眼輪匝肌 c 提眼瞼肌腱膜 d Müller 肌 e 瞼板 f 結膜"
+ },
+ {
+  "id": "as-eyes-o184",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The ocular diseases can be treated with Nd- YAG laser, except",
+  "options": [
+   "After cataract",
+   "Age-related macular degeneration",
+   "Open angle glaucoma",
+   "Angle closure glaucoma"
+  ],
+  "answer": 1,
+  "explain": "Nd:YAG 打**後囊混濁、急性隅角閉鎖（虹膜開洞）**；老年黃斑部病變要打 **anti-VEGF**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "下列眼病可用 Nd:YAG 雷射，除了？",
+  "ozh": [
+   "後發性白內障",
+   "老年黃斑部病變",
+   "開角型青光眼",
+   "閉角型青光眼"
+  ]
+ },
+ {
+  "id": "as-eyes-o185",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Panretinal photocoagulation is used for the following retinal vascular diseases, except",
+  "options": [
+   "Proliferative diabetic retinopathy",
+   "Central retinal vein occlusion",
+   "Branch retinal vein occlusion",
+   "Diabetic macular edema"
+  ],
+  "answer": 3,
+  "explain": "黃斑水腫用 **anti-VEGF**（或局部雷射）；全視網膜雷射（PRP）是給**長新血管**的。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個通常不用全視網膜光凝？",
+  "ozh": [
+   "增殖性糖尿病視網膜病變",
+   "中央靜脈阻塞",
+   "分支靜脈阻塞",
+   "糖尿病黃斑水腫"
+  ]
+ },
+ {
+  "id": "as-eyes-o190",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於青光眼及患者的敘述，下列何者為是？",
+  "options": [
+   "一位 60 歲的男性，在健檢中，雙眼裸視都可以 1.2，雙眼眼壓分別為 14 及 15 mmHg，皆符合「眼壓低於 21」的正常標準中。幾乎確定不會有青光眼的疑慮",
+   "一位高度近視的 30 歲男性，由於其父親最近因青光眼已導致單眼失明，而來到眼科做檢查。雖然他的眼壓雙眼皆為 12 mmHg，但是仍需做進一步視神經盤檢查",
+   "一位 75 歲的長輩，在健檢中測量到了雙眼眼壓皆為 23 mmHg，很明顯皆超過「眼壓 21」的正常標準，確診為青光眼，應及早接受積極治療",
+   "青光眼好發於 40 歲以上之高度遠視族群，故有近視之年輕族群反而不易患有此病，而相對來說較不需做篩檢"
+  ],
+  "answer": 1,
+  "explain": "眼壓正常**也會青光眼**（亞洲人很多）。高度近視、家族史要看**視神經盤**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "眼壓正常不能排除",
+   "",
+   "眼壓高但神經沒壞叫高眼壓症",
+   "高度近視反而是危險因子"
+  ]
+ },
+ {
+  "id": "as-eyes-o191",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "75 歲女性突然頭痛、不停嘔吐，意識清楚、生命徵象穩定。右眼瞳孔比左眼大、對光反應差、只看得到 50 公分手指。急診醫師下一步該做什麼？",
+  "options": [
+   "緊急排 brain CT",
+   "緊急排 brain MRI",
+   "用手邊的手持式眼壓計量眼壓",
+   "會診眼科用眼底鏡看有沒有 papilledema"
+  ],
+  "answer": 2,
+  "explain": "老人頭痛、狂吐、一眼看不清、瞳孔大不動：**先量眼壓**，是急性隅角閉鎖。遠視、白內障的人容易。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "先量眼壓，一分鐘就好",
+   "先量眼壓",
+   "",
+   "要先量眼壓"
+  ]
+ },
+ {
+  "id": "as-eyes-o192",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列何種人，比較容易產生青光眼，應及早至眼科做篩檢？",
+  "options": [
+   "家人中，有人患有青光眼者",
+   "高度近視者",
+   "高度遠視者",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "青光眼高危：**家族史、高度近視（開角）、遠視（閉角）、老人、用類固醇**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o193",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "目前醫學上，青光眼的治療。何者為非？",
+  "options": [
+   "目前治療上，仍只是以「降低眼壓」為主要目的",
+   "透過雷射能打開狹窄的隅角，間接促進受損的視神經細胞能再生",
+   "大概可以分為眼藥水，雷射及手術治療",
+   "其實目前醫學上只能做到「減缓神經細胞退化速度，以控制病情」"
+  ],
+  "answer": 1,
+  "explain": "壞掉的視神經**不會長回來**，只能降眼壓讓它別再壞。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-eyes-o196",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何者敘述錯誤？",
+  "options": [
+   "小孩兩眼近視（myopia）二百度會有很大可能會弱視（amblyopia）",
+   "小孩兩眼遠視（Hyperopia）五百度會有很大可能會弱視（amblyopia）",
+   "小孩斜視比較不會有複視（diplopia）的情況",
+   "弱視小朋友經過治療後，大多矯正視力會慢慢進步，但是度數不會改變很多"
+  ],
+  "answer": 0,
+  "explain": "兩眼都近視 200 度**看近還清楚，不太會弱視**；遠視、散光、斜視、遮住才會。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "會",
+   "對，腦會把一隻眼關掉",
+   "對"
+  ],
+  "note": "回憶版答案寫 C，但小孩斜視確實比較不會複視（腦會抑制一眼）；錯的是 A，已改。"
+ },
+ {
+  "id": "as-eyes-o197",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列何者敘述錯誤？",
+  "options": [
+   "弱視遮眼（occlusion）治療是遮住視力較差（worse VA）的眼睛",
+   "小兒內斜視（esotropia）要小心可能會弱視（amblyopia）",
+   "小孩兩眼散光（astigmatism）三百度會有很大可能會弱視（amblyopia）",
+   "弱視治療 occlusion therapy 最好把貼布 patching 貼在臉上，避免偷看"
+  ],
+  "answer": 0,
+  "explain": "遮眼要遮**好的那隻**，逼弱的那隻看。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-eyes-o198",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列何者敘述錯誤？",
+  "options": [
+   "小兒弱視（amblyopia）最好觀察 follow up until age 8-10",
+   "先天性白內障（congenital cataract）可能要考慮盡早手術，否則容易弱視",
+   "重度弱視（3–7 歲），整天遮眼和每天 6 小時遮眼效果差不多",
+   "高度遠視造成的弱視，最好等到小學再配戴眼鏡"
+  ],
+  "answer": 3,
+  "explain": "遠視弱視**愈早戴眼鏡愈好**，不能等小學。先天白內障幾週大就要開。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o199",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Proliferative diabetic retinopathy 及 neovascular glaucoma 的治療，下列何者除外？",
+  "options": [
+   "Panretinal photocoagulation",
+   "Corneal transplantation",
+   "Vitrectomy",
+   "Cyclocryotherapy for neovascular glaucoma"
+  ],
+  "answer": 1,
+  "explain": "糖尿病新血管：**雷射、anti-VEGF、玻璃體手術**；角膜移植沒關係。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-eyes-o200",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Proliferative diabetic retinopathy 是指 neovascularization（新生血管）已突破 retina 哪一層？",
+  "options": [
+   "Retinal pigment epithelium",
+   "Internal limiting membrane",
+   "Inner nuclear layer",
+   "Outer nuclear layer"
+  ],
+  "answer": 1,
+  "explain": "新血管衝破**內界膜（ILM）**，長到玻璃體，一拉就出血、剝離。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "是最外層，AMD 才從這裡",
+   "",
+   "還在視網膜裡",
+   "還在視網膜裡"
+  ]
+ },
+ {
+  "id": "as-eyes-o201",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列為 retinal pigment epithelium 之功能，何者除外？",
+  "options": [
+   "形成 blood ocular barrier 之一部分",
+   "Vitamin A 代謝",
+   "將 subretinalfluid 排入 choroid",
+   "產生 aqueous humor"
+  ],
+  "answer": 3,
+  "explain": "房水是**睫狀體**做的；RPE 管屏障、維生素 A、把水抽到脈絡膜。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o202",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列均為 rhegmatogenous retinal detachment 的症狀，何者除外？",
+  "options": [
+   "Floaters",
+   "Photopsia",
+   "Itching",
+   "Curtain like vision"
+  ],
+  "answer": 2,
+  "explain": "視網膜剝離：**飛蚊、閃光、黑幕**，不痛不癢。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-eyes-o203",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Hypertension 可以造成眼睛病變，何者除外？",
+  "options": [
+   "Hypertensive retinopathy",
+   "Hypertensive keratopathy",
+   "Hypertensive choroidopathy",
+   "Hypertensive optic neuropathy"
+  ],
+  "answer": 1,
+  "explain": "高血壓傷**視網膜、脈絡膜、視神經**，不傷角膜。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-eyes-o204",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "有關 central retinal vein occlusion 之敘述，何者正確？",
+  "options": [
+   "Non-ischemic form 較 ischemic form 嚴重",
+   "Ischemic form 有可能造成 iris neovascularization",
+   "Non-ischemic form 有較差的視力預後",
+   "Non-ischemic form 視網膜上出血較多"
+  ],
+  "answer": 1,
+  "explain": "中央靜脈阻塞**缺血型**會長虹膜新血管，約三個月後「100 天青光眼」。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "缺血型比較嚴重",
+   "",
+   "非缺血型比較好",
+   "缺血型出血比較多"
+  ]
+ },
+ {
+  "id": "as-eyes-o205",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "下列有關 direct ophthalmoscope 及 indirect ophthalmoscope 何者為錯？",
+  "options": [
+   "Direct ophthalmoscope 一次能看到之 field 較大",
+   "Indirect ophthalmoscope 能看到 peripheral retina",
+   "Indirect ophthalmoscope 有立體感，而 direct ophthalmoscope 沒有",
+   "Indirect ophthalmoscope 所見之影像上下左右相反"
+  ],
+  "answer": 0,
+  "explain": "直接眼底鏡**視野小、放大多、正的**；間接**視野大、立體、上下左右相反**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-eyes-o206",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "糖尿病視網膜病變的表現，下列何者除外？",
+  "options": [
+   "Subretinal neovascularization",
+   "Microaneurysm",
+   "Vitreous hemorrhage",
+   "Macular edema",
+   "Cotton-wool spot"
+  ],
+  "answer": 0,
+  "explain": "糖尿病新血管長在視網膜**表面**；長在視網膜**下面**的是濕性黃斑部病變。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-eyes-o210",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the followings is not the standard treatment of anterior uveitis？",
+  "options": [
+   "Topical steroid eye drops",
+   "Periocular injection of steroid",
+   "Miotic",
+   "Mydriatics",
+   "Systemic anti-inflammatory agents"
+  ],
+  "answer": 2,
+  "explain": "虹彩炎要**放大瞳孔**（防黏、止痛）加類固醇；縮瞳會更痛更黏。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是前葡萄膜炎的標準治療？",
+  "ozh": [
+   "類固醇眼藥水",
+   "眼周類固醇注射",
+   "縮瞳劑",
+   "散瞳劑",
+   "全身抗發炎藥"
+  ]
+ },
+ {
+  "id": "as-eyes-o211",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which of the followings is not the presentation of chronic uveitis？",
+  "options": [
+   "Glaucoma",
+   "Hypotony or phthisis bulbi",
+   "Macular edema",
+   "Band keratopathy",
+   "Sarcoidosis"
+  ],
+  "answer": 4,
+  "explain": "類肉瘤是葡萄膜炎的**原因**，不是併發症。慢性會青光眼、黃斑水腫、帶狀角膜、眼球萎縮。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是慢性葡萄膜炎造成的表現？",
+  "ozh": [
+   "青光眼",
+   "低眼壓、眼球癆",
+   "黃斑水腫",
+   "帶狀角膜病變",
+   "類肉瘤病"
+  ],
+  "note": "回憶版答案寫 B，但長期發炎睫狀體壞掉確實會低眼壓、萎縮；類肉瘤是病因，改成 E。"
+ },
+ {
+  "id": "as-eyes-o212",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Which of the following statements is wrong？",
+  "options": [
+   "The collagenous lamella of the corneal stroma are regularly arranged.",
+   "Bowman’s layer of the cornea is a basement membrane.",
+   "The collagenous lamella of the sclera are irregularly arranged.",
+   "Descemet’s membrane is the basement membrane of corneal endothelium."
+  ],
+  "answer": 1,
+  "explain": "Bowman 層**不是**基底膜，是壓緊的膠原，受傷會留疤。Descemet 膜才是（內皮的）。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "角膜基質的膠原排得很整齊",
+   "Bowman 層是基底膜",
+   "鞏膜的膠原排得不規則",
+   "Descemet 膜是內皮的基底膜"
+  ]
+ },
+ {
+  "id": "as-eyes-o159",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "關於眼角膜構造，以下的敘述哪一項是正確的？",
+  "options": [
+   "Bowman 層是眼角膜上皮的基底層（basement membrane）",
+   "Bowman 層含有細胞構造",
+   "角膜內皮（endothelium）受傷後會再生",
+   "Descemet 氏膜厚度會隨年紀而改變"
+  ],
+  "answer": 3,
+  "explain": "**Descemet 膜**年紀愈大愈厚。內皮**不會再生**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "不是基底膜",
+   "沒有細胞",
+   "不會再生，靠旁邊的變大補",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o183",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which of the following does not comprise the orbit？",
+  "options": [
+   "Ethmoid",
+   "Sphenoid",
+   "Lacrimal bone",
+   "Palatine bone",
+   "All of the above comprise the orbit"
+  ],
+  "answer": 4,
+  "explain": "眼眶七塊骨：**額、顴、上頷、篩、蝶、淚、顎**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不組成眼眶？",
+  "ozh": [
+   "篩骨",
+   "蝶骨",
+   "淚骨",
+   "顎骨",
+   "全部都是"
+  ]
+ },
+ {
+  "id": "as-eyes-o209",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "甲狀腺眼症（thyroid ophthalmopathy）的敘述，正確的是",
+  "options": [
+   "是一種自體免疫疾病",
+   "手術可以完全治療",
+   "甲狀腺功能檢查值一定高過正常值",
+   "男性比女性多",
+   "不可能造成視神經萎縮"
+  ],
+  "answer": 0,
+  "explain": "甲狀腺眼症是**自體免疫**，抽菸會更嚴重；功能可以正常。嚴重會壓視神經。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "",
+   "手術只是減壓",
+   "可以正常",
+   "女生多",
+   "會"
+  ]
+ },
+ {
+  "id": "as-eyes-o175",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "診斷貝賽特氏症（Behçet's disease）的主要條件，不包括下列何者？",
+  "options": [
+   "Oral ulcer",
+   "Uveitis",
+   "Genital ulcer",
+   "Hearing loss"
+  ],
+  "answer": 3,
+  "explain": "Behçet：**口腔潰瘍、生殖器潰瘍、眼睛、皮膚**。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "as-eyes-o189",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Glaucoma is a clinical ＿＿ characterized by degeneration of ＿＿, with progressive changes at the optic nerve head and visual field loss.",
+  "options": [
+   "optic neuropathy；myelinated axons",
+   "retinopathy；pigmented layer of retina",
+   "optic neuropathy；retinal ganglion cells",
+   "keratopathy；corneal endothelial cells"
+  ],
+  "answer": 2,
+  "explain": "青光眼：**視網膜神經節細胞**慢慢死，視神經盤凹、視野缺。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "不是髓鞘",
+   "不是視網膜色素病",
+   "",
+   "不是角膜"
+  ],
+  "zh": "青光眼是一種臨床上的＿＿，特徵是＿＿退化，視神經盤和視野會慢慢變。",
+  "ozh": [
+   "視神經病變；有髓鞘的軸突",
+   "視網膜病變；色素層",
+   "視神經病變；視網膜神經節細胞",
+   "角膜病變；角膜內皮細胞"
+  ]
+ },
+ {
+  "id": "as-eyes-o208",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "有關“先天性鼻淚管阻塞”的敘述，何者為非？",
+  "options": [
+   "在鼻淚管的末端薄膜（valve of Hasner）未開",
+   "六個月以前，可施以局部按摩合併點抗生素眼藥水",
+   "六個月以上的嬰兒，一開始就應施以淚囊鼻腔吻合術",
+   "在保守療法治療一段時間後仍無法成功的患者，可施以淚囊灌洗術及探針術",
+   "多數會在一歲前自己好"
+  ],
+  "answer": 2,
+  "explain": "先天鼻淚管沒通在**下端（Hasner 瓣）**：先**按摩**，一歲左右沒好再**探通**，還不行才做鼻腔吻合。",
+  "tags": [
+   "眼科：紅眼、突然看不見、慢慢看不見"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題 C、E 都不對，會有兩個答案，把 E 改成正確的敘述。"
+ }
+]

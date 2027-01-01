@@ -1,0 +1,19 @@
+麻醉
+  前
+    ASA
+    2 4 6 8
+    氣道
+  管
+    CO₂ 確認
+    插不進：切
+  藥
+    propofol 低壓
+    ketamine 高壓
+    MH：dantrolene
+  區域
+    鈉通道
+    脂肪乳
+    L3–4
+  後
+    吐
+    舌掉

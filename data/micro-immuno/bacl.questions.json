@@ -166,6 +166,12 @@
    "對。",
    "對，由 β 噬菌體帶來。",
    ""
+  ],
+  "ozh": [
+   "可以用 Elek 試驗鑑定",
+   "An A-B toxin.",
+   "由 tox 基因編碼",
+   "和核糖體 60S 次單位結合，抑制細胞蛋白質合成"
   ]
  },
  {
@@ -216,6 +222,13 @@
    "沒有這個角色。",
    "是白喉，而且是 EF-**2**。",
    "是產氣莢膜梭菌的 α 毒素。"
+  ],
+  "ozh": [
+   "Protective antigen",
+   "Spore",
+   "Pili",
+   "抑制胜肽延長因子 EF-3 的毒素",
+   "Lecithinase"
   ]
  },
  {
@@ -242,6 +255,13 @@
    "是變形蟲和白血球。",
    "體內 37°C 時幾乎不做鞭毛。",
    "在室溫的培養基才看得到。"
+  ],
+  "ozh": [
+   "Inducing host cell actin polymerization.",
+   "李斯特菌表面長出線毛",
+   "Pseudopod formation.",
+   "The movement of listeria flagella.",
+   "Tumbling motility."
   ]
  },
  {
@@ -293,6 +313,12 @@
    "對，先中和還沒進細胞的毒素。",
    "對，台灣的時程也是 2 個月。",
    ""
+  ],
+  "ozh": [
+   "白喉的毒性來自外毒素",
+   "Treating first giving antitoxin then antibiotic",
+   "嬰兒出生後兩個月打第一劑疫苗",
+   "用免疫擴散試驗（Elek test）可以驗出人有沒有中和毒素的抗體"
   ]
  },
  {
@@ -319,6 +345,13 @@
    "是葡萄球菌。",
    "",
    "是輪狀病毒。"
+  ],
+  "ozh": [
+   "A gram-negative bacillus.",
+   "A single stranded positive strand RNA.",
+   "catalase 陽性、成串生長的革蘭氏陽性球菌",
+   "A club-shape gram positive bacterium.",
+   "A double stranded RNA virus."
   ]
  },
  {

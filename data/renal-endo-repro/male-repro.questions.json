@@ -213,6 +213,13 @@
    "那是**腹股溝韌帶**。",
    "走過管子的是**上**段。",
    "裡面沒有陰部神經。"
+  ],
+  "ozh": [
+   "腹股溝淺環是腹股溝管內側的開口",
+   "精索的上部在陰囊裡",
+   "腹股溝管是腹外斜肌腱膜游離的下緣",
+   "精索的下部穿過腹股溝管進入骨盆腔",
+   "精索裡有輸精管、睪丸血管和陰部神經"
   ]
  },
  {
@@ -309,6 +316,13 @@
    "對，膽固醇原料。",
    "",
    "對。"
+  ],
+  "ozh": [
+   "是大的、多角形、嗜酸性細胞",
+   "有 Reinke 結晶",
+   "有脂滴",
+   "製造雄性素結合蛋白",
+   "在細精管之間的結締組織基質裡"
   ]
  },
  {
@@ -535,6 +549,13 @@
    "對。",
    "對。",
    "對。"
+  ],
+  "ozh": [
+   "At the superior pole of testis.",
+   "With thickness of tunica albuginea.",
+   "睪丸網穿過它",
+   "往睪丸內面放射出很多不完全的睪丸小隔",
+   "血管進出睪丸時經過這裡"
   ]
  },
  {
@@ -559,6 +580,13 @@
    "是它做的。",
    "是它做的。",
    ""
+  ],
+  "ozh": [
+   "anti-Mullerian hormone (AMH)",
+   "androgen binding protein (ABP)",
+   "phagocytosis",
+   "blood testis barrier",
+   "Sertoli 細胞和基底層交界處的橋粒"
   ]
  },
  {
@@ -955,7 +983,7 @@
   "id": "re-9-36",
   "source": "考古（107 年）",
   "num": 36,
-  "stem": "The Corpus spongiosum does not form .",
+  "stem": "The Corpus spongiosum does not form ____.",
   "options": [
    "glans penis",
    "crus of penis",
@@ -1239,6 +1267,12 @@
    "LH 不管 Sertoli。",
    "FSH 不管 Leydig。",
    ""
+  ],
+  "ozh": [
+   "FSH 刺激 Sertoli 細胞製造睪固酮",
+   "LH 刺激 Sertoli 細胞製造睪固酮",
+   "FSH 刺激 Leydig 細胞製造睪固酮",
+   "LH 刺激 Leydig 細胞製造睪固酮"
   ]
  },
  {

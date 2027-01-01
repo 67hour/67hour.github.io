@@ -14,6 +14,7 @@
 | 外側區 | 餓、orexin | 不吃、猝睡 |
 | 乳頭體 | 記憶 | Korsakoff |
 **視前區（preoptic area）身兼三職**：**體溫**、**睡眠**（VLPO）、**性腺激素**（GnRH 神經元）。所以想睡時體溫會往下掉，熱水澡後散熱更容易睡著，道理是同一塊腦在管。
+::real https://upload.wikimedia.org/wikipedia/commons/8/8c/HypothalamicNuclei.PNG|769x603@Jul059（上傳者）@公有領域|下視丘的核|藍＝前區、綠＝中間、紅＝後區、黃＝外側。PV、SO 做 ADH 和催產素，SC 是生理時鐘，VM 是飽中樞，LT（外側）是餓中樞，MB 是乳頭體。
 ::q nv-20-5,nv-20-10,nv-25-24,nv-2-35,nv-25-20
 記法：外側壞了變瘦，腹內側壞了變胖。
 **不負責**：骨骼肌的感覺。
@@ -27,6 +28,7 @@
 ::q nv-20-3
 ## 4. 吃：誰讓你餓
 ::vs 餓|**Ghrelin（胃）**、**NPY**、AgRP || 飽|**Leptin（脂肪）**、**CCK（小腸）**、insulin、PYY
+::svg hunger|600x306|餓和飽|ghrelin 是唯一叫你吃的腸胃荷爾蒙。leptin 一邊踩煞車、一邊放開油門。
 ::q nv-24-27,nv-20-2,nv-20-19,nv-25-18,nv-25-21,nv-26-39
 **ghrelin 是唯一讓人餓的腸胃激素**，老師特別提醒。Leptin 是長期的油量表，胖的人很多，但腦子聽不進去。
 ## 5. 時鐘
@@ -35,6 +37,7 @@
 ::q nv-25-23
 ## 6. 獎賞
 **VTA → 伏隔核，dopamine**。毒品、賭博、滑手機都走這條。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Dopaminergic_system_and_reward_processing.jpg/960px-Dopaminergic_system_and_reward_processing.jpg|960x1036@Arias-Carrión O, et al.@CC BY 4.0|多巴胺的路|從 VTA 到 nucleus accumbens 是獎賞；黑質到紋狀體是動作；下視丘到腦下垂體是壓住泌乳素。
 ::q nv-20-1,nv-25-25
 ## 7. 邊緣系統
 成員：海馬、**杏仁核**、扣帶回、下視丘、乳頭體、中膈。**網狀結構、韁核不是**。
@@ -50,6 +53,7 @@
 ## 8. Papez 迴路
 海馬 → 穹窿 → **乳頭體 → 視丘前核** → 扣帶回 → 回海馬。管記憶，不管自主神經。
 **穹窿有四段，順著走**：**繖部（fimbria）→ 腳部（crura）→ 體部（body）→ 柱部（columns）** → 乳頭體。從海馬邊緣像流蘇一樣收集起來，兩隻腳往上合成一個身體，再分成兩根柱子往下插。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Papez_Circuit.jpg/960px-Papez_Circuit.jpg|960x827@NotMySecondOpinion@公有領域|Papez 迴路|海馬旁的 subiculum → fornix → 乳頭體 → 視丘前核 → 扣帶回 → 再回到海馬。
 ::q nv-2-23,nv-4-12
 ::ask 為什麼聞到某個味道會突然想起小時候？ || 嗅覺不經視丘，直接到杏仁核和內嗅皮質，離情緒和海馬只有一步。
 ## 9. 想深一層

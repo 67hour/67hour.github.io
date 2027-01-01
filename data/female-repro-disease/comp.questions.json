@@ -1,0 +1,668 @@
+[
+ {
+  "id": "fr-comp-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "沒來月經 7 週，右下腹劇痛、昏倒，血壓 78／40，子宮裡沒有胚囊，肚子有很多液體。做什麼？",
+  "options": [
+   "Methotrexate",
+   "輸液輸血同時馬上手術",
+   "48 小時後再驗 hCG",
+   "照 CT"
+  ],
+  "answer": 1,
+  "explain": "**子宮外孕破裂**。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "血壓不穩不能。",
+   "",
+   "會死。",
+   "浪費時間。"
+  ]
+ },
+ {
+  "id": "fr-comp-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "34 週陰道出血、不痛，懷疑前置胎盤。值班時哪件事「不該」做？",
+  "options": [
+   "直接用手指內診看子宮頸",
+   "超音波看胎盤位置",
+   "建立靜脈、備血",
+   "監測胎兒心跳"
+  ],
+  "answer": 0,
+  "explain": "手指可能**戳破胎盤**，大出血。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "",
+   "要做。",
+   "要做。",
+   "要做。"
+  ]
+ },
+ {
+  "id": "fr-comp-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "子癇前症用 MgSO₄ 的產婦，膝反射不見了，呼吸一分鐘 10 次。先做？",
+  "options": [
+   "加快 MgSO₄",
+   "不改藥，等抽血的鎂濃度結果",
+   "給 diazepam",
+   "停 MgSO₄，給 calcium gluconate"
+  ],
+  "answer": 3,
+  "explain": "反射消失是**第一個警告**。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "會停止呼吸。",
+   "太慢。",
+   "更不呼吸。",
+   ""
+  ]
+ },
+ {
+  "id": "fr-comp-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "26 週 75 g 糖水：空腹 94、一小時 165、二小時 140。診斷？",
+  "options": [
+   "正常",
+   "妊娠糖尿病",
+   "要再做 100 g",
+   "第二型糖尿病"
+  ],
+  "answer": 1,
+  "explain": "一步法**一項超過就算**。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "空腹已超過 92。",
+   "",
+   "一步法不用。",
+   "空腹要 ≥126。"
+  ]
+ },
+ {
+  "id": "fr-comp-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "30 週早產陣痛，給 betamethasone 最主要的目的是？",
+  "options": [
+   "停止子宮收縮",
+   "預防 GBS",
+   "讓胎兒的肺快點成熟",
+   "保護媽媽的血壓"
+  ],
+  "answer": 2,
+  "explain": "也減少**腦室出血和壞死性腸炎**。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "那是安胎藥。",
+   "要抗生素。",
+   "",
+   "不是。"
+  ]
+ },
+ {
+  "id": "fr-comp-o42",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Which of the following is the most common cause of early abortion?",
+  "options": [
+   "advanced maternal age (>34 years old)",
+   "fetal single gene disease",
+   "fetal exposure to virus",
+   "maternal ingestion of medicine",
+   "fetal chromosomal abnormality"
+  ],
+  "answer": 4,
+  "explain": "早期流產**一半以上是胎兒染色體異常**，最多是三染色體（trisomy 16）。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "是危險因子，結果還是染色體",
+   "少",
+   "少",
+   "少",
+   ""
+  ],
+  "zh": "早期流產最常見的原因是？",
+  "ozh": [
+   "母親高齡",
+   "胎兒單基因病",
+   "胎兒感染病毒",
+   "母親吃藥",
+   "胎兒染色體異常"
+  ]
+ },
+ {
+  "id": "fr-comp-o67",
+  "source": "歷屆考古 103",
+  "num": 25,
+  "stem": "For the evaluation of recurrent pregnancy loss, which of the following is recommended?",
+  "options": [
+   "Saline infusion sonohysterography",
+   "Lupus anticoagulant",
+   "Parental karyotyping",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "反覆流產查三塊：**子宮形狀、抗磷脂抗體、夫妻染色體**，還有甲狀腺、血糖。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "反覆流產建議做哪些檢查？",
+  "ozh": [
+   "生理食鹽水灌注超音波",
+   "狼瘡抗凝血因子",
+   "夫妻染色體",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-comp-o7",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "32 歲 A 小姐懷孕 34 週陰道出血，懷疑前置胎盤或胎盤早期剝離。何者正確？(1) 前置胎盤常是第三孕期無痛性出血；早期剝離常有腹痛、出血、胎心音異常和宮縮。(2) 妊娠高血壓和抽菸是早期剝離的危險因子；多次剖腹產和前置胎盤有關。(3) 超音波可以準確診斷這兩種病。(4) 前置胎盤要剖腹產，開刀時常看到子宮呈藍紫色（Couvelaire uterus）。",
+  "options": [
+   "1+2",
+   "1+2+4",
+   "1+3+4",
+   "1+2+3+4"
+  ],
+  "answer": 0,
+  "explain": "前置胎盤：**不痛的鮮紅血**，不能內診；早期剝離：**痛、子宮硬、胎心不好**，超音波常看不到。Couvelaire 子宮是早期剝離。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "",
+   "4 錯",
+   "3、4 錯",
+   "3、4 錯"
+  ]
+ },
+ {
+  "id": "fr-comp-o8",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "34 歲 C 小姐懷孕 30 週，有妊娠糖尿病，因早產徵象住院。何者正確？(1) 類固醇可以加速胎兒肺成熟，減少早產併發症。(2) 靜脈給 ritodrine 的副作用有心悸、潮紅、肺水腫、高血糖和高血鉀。(3) 用 indomethacin 超過 48 小時要注意羊水量。(4) 因為有妊娠糖尿病，可以考慮用 atosiban。",
+  "options": [
+   "1+3",
+   "1+3+4",
+   "2+3+4",
+   "1+2+3+4"
+  ],
+  "answer": 1,
+  "explain": "Ritodrine（β2）會**低**血鉀、高血糖、心悸、肺水腫；糖尿病的人改用 atosiban。Indomethacin 用超過 48 小時要看羊水變少。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "4 也對",
+   "",
+   "2 錯",
+   "2 錯"
+  ],
+  "note": "回憶版答案寫 D（全對），但 β2 作用劑會讓血鉀**降低**，所以 (2) 錯，改成 B。"
+ },
+ {
+  "id": "fr-comp-o17",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "A pregnant woman, G1P0, 35th gestational weeks, experienced profuse vaginal watery discharge. Nitrazine test was positive and she was admitted due to premature rupture of membrane. She received vaginal and anal group B streptococcus (GBS) culture 2 days ago, but the result was not available. What should be done?",
+  "options": [
+   "Do GBS culture immediately",
+   "Give penicillin if body temperature >39",
+   "Give gentamycin",
+   "Give penicillin"
+  ],
+  "answer": 3,
+  "explain": "早產破水、**GBS 還不知道**：先給 **penicillin**。破水超過 18 小時、發燒、以前生過 GBS 感染的孩子也要給。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "等報告來不及",
+   "不用等發燒",
+   "不是首選",
+   ""
+  ],
+  "zh": "35 週早期破水，兩天前採的 GBS 培養還沒報告。該怎麼做？",
+  "ozh": [
+   "馬上再做培養",
+   "體溫 >39 才給 penicillin",
+   "給 gentamicin",
+   "給 penicillin"
+  ]
+ },
+ {
+  "id": "fr-comp-o33",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "39 歲初產婦，39 週，懷孕期間血壓都正常。今天血壓 150／100，頭痛、視力模糊，複測 160／90，血小板 16 萬、肝功能正常，尿蛋白 2+。最可能的診斷是？",
+  "options": [
+   "子癲前症(Pre-eclampsia)",
+   "慢性高血壓(Chronic hypertension)",
+   "慢性高血壓合併子癲前症(Chronic hypertension with superimposed)",
+   "妊娠高血壓(Gestational hypertension)"
+  ],
+  "answer": 0,
+  "explain": "20 週後新的高血壓＋**蛋白尿或器官受傷**（頭痛、視力模糊）：子癲前症。有 160 或症狀就算重度。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "",
+   "20 週前就高",
+   "20 週前就高、後來變嚴重",
+   "沒有蛋白尿、也沒有症狀才是"
+  ]
+ },
+ {
+  "id": "fr-comp-o34",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "下列藥物何者不適合用來治療妊娠高血壓？",
+  "options": [
+   "Hydralazine",
+   "Nifedipine",
+   "Labetalol",
+   "Valsartan"
+  ],
+  "answer": 3,
+  "explain": "**ACEI、ARB 不能用**：胎兒的腎會壞、羊水少。能用：labetalol、nifedipine、hydralazine、methyldopa。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "fr-comp-o48",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "20 歲 E 小姐月經晚來、突然右下腹痛、少量出血，驗孕陽性。何者正確？(1) 要做經陰道超音波看胚胎在哪。(2) 子宮外孕最常在輸卵管。(3) β-hCG >2000 但子宮腔看不到胚胎，要高度懷疑子宮外孕。(4) 輸卵管切開比全切除有較高受孕率和較低的子宮外孕復發率。",
+  "options": [
+   "(1)(2)(3)",
+   "(2)(3)(4)",
+   "(1)(3)(4)",
+   "(1)(2)(3)(4)"
+  ],
+  "answer": 0,
+  "explain": "β-hCG **>2,000（或 3,500）子宮裡卻看不到胚囊**：想子宮外孕，九成多在輸卵管。切開保留輸卵管，復發反而**比較多**。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "",
+   "4 錯",
+   "4 錯",
+   "4 錯"
+  ]
+ },
+ {
+  "id": "fr-comp-o51",
+  "source": "歷屆考古 103",
+  "num": 12,
+  "stem": "關於 MgSO4 於子癲前症孕婦使用時，以下何者敘述為非？",
+  "options": [
+   "有效治療血清濃度為 4–7 mEq/L",
+   "過量時可用 Calcium gluconate 治療",
+   "過量時，會先出現深部肌腱反應(deep tendon reflex)下降，再出現呼吸心跳抑制",
+   "MgSO4 的使用目的是安胎，以避免早產"
+  ],
+  "answer": 3,
+  "explain": "子癲前症打 MgSO₄ 是**防抽筋**，不是安胎。先看膝反射：反射不見（約 7–10 mEq/L）→ 呼吸停。解藥 calcium gluconate。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "考古的 A 單位寫成 mEq/ml，也不對，會有兩個答案，已改成 mEq/L。"
+ },
+ {
+  "id": "fr-comp-o84",
+  "source": "歷屆考古 103",
+  "num": 49,
+  "stem": "28 歲 A 女士，兩次人工流產、兩次剖腹產，雙胞胎懷孕 31 週，抽菸，有前置胎盤。哪一項不是她發生前置胎盤的危險因子？",
+  "options": [
+   "雙胞胎妊娠",
+   "做過人工流產手術",
+   "年齡",
+   "抽菸",
+   "前胎剖腹"
+  ],
+  "answer": 2,
+  "explain": "前置胎盤的危險：**以前剖腹、刮過子宮、多胎、抽菸、高齡（>35）**。28 歲不算。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-comp-o86",
+  "source": "歷屆考古 103",
+  "num": 51,
+  "stem": "30 歲 C 女士懷孕 33 週，宮縮每 2–3 分鐘一次，子宮頸開 3 公分，胎心 145、變異性好，頭位。下一步？1. betamethasone　2. MgSO₄　3. nifedipine　4. 子宮頸環紮　5. 立即剖腹產",
+  "options": [
+   "1, 3, 5",
+   "1, 2, 3, 4, 5",
+   "1, 2, 5",
+   "1, 3",
+   "1, 2, 4"
+  ],
+  "answer": 3,
+  "explain": "24–34 週早產：**類固醇＋安胎藥（nifedipine）**。MgSO₄ 護腦是給 <32 週的。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "不用馬上剖腹",
+   "環紮是還沒宮縮前做",
+   "33 週不用 MgSO₄、不用剖腹",
+   "",
+   "33 週不用 MgSO₄、不用環紮"
+  ]
+ },
+ {
+  "id": "fr-comp-o160",
+  "source": "歷屆考古 104",
+  "num": 48,
+  "stem": "About the tocolytic agents, please choose the best answer:",
+  "options": [
+   "Nifedipine shoud be used concurrently with MgSO4 to enhance the tocolytic effect",
+   "Indomethacin is a non-steroidal anti-inflammatory drug and could be used after 32 weeks of gestation",
+   "Atosiban is an oxytocin receptor antagonist and works as effective as beta-agonist, with significant less maternal side effects.",
+   "Ritodrine is a calcium channel blocker, causing intracellular Ca decrease and inhibition of myometrial contraction."
+  ],
+  "answer": 2,
+  "explain": "**Atosiban** 擋 oxytocin 受體，效果差不多，副作用少很多。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "nifedipine＋MgSO₄ 會血壓太低、沒力",
+   "**32 週後不能用**（動脈導管會關）",
+   "",
+   "ritodrine 是 β2 作用劑"
+  ],
+  "zh": "關於安胎藥，哪一句最對？",
+  "ozh": [
+   "Nifedipine 要和 MgSO₄ 一起用加強效果",
+   "Indomethacin 可以用在 32 週以後",
+   "Atosiban 是 oxytocin 受體拮抗劑，效果和 β 作用劑一樣、副作用少",
+   "Ritodrine 是鈣離子阻斷劑"
+  ]
+ },
+ {
+  "id": "fr-comp-o182",
+  "source": "歷屆考古 104",
+  "num": 46,
+  "stem": "Which of the following are contraindications to tocolysis?",
+  "options": [
+   "Intrauterine fetal demise(IUFD)",
+   "Lethal fetal anomaly",
+   "Non-reassuring fetal status",
+   "Preeclampsia with severe features or eclampsia",
+   "All of the above"
+  ],
+  "answer": 4,
+  "explain": "**不該安胎**：胎死腹中、致命畸形、胎兒窘迫、重度子癲前症、絨毛膜羊膜炎、大出血。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "哪些情況不能安胎？",
+  "ozh": [
+   "胎死腹中",
+   "致命性胎兒畸形",
+   "胎兒狀況不良",
+   "重度子癲前症或子癲",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-comp-o183",
+  "source": "歷屆考古 104",
+  "num": 47,
+  "stem": "All are mechanisms of action of ritodrine and terbutaline on β2-adrenergic receptors, except:",
+  "options": [
+   "Intracellular cAMP↓",
+   "Intracellular free Ca↓",
+   "Inhibit the interaction between actin and myosin",
+   "Myometrial contractility↓",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "β2 作用劑讓 **cAMP 上升** → 細胞內鈣下降 → 子宮鬆。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "Ritodrine、terbutaline 接上 β2 受體後的作用，除了？",
+  "ozh": [
+   "細胞內 cAMP 下降",
+   "細胞內游離鈣下降",
+   "抑制 actin 和 myosin 作用",
+   "子宮肌收縮力下降",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "fr-comp-o66",
+  "source": "歷屆考古 103",
+  "num": 24,
+  "stem": "Which of the following will cause recurrent pregnancy loss?",
+  "options": [
+   "Antiphospholipid syndrome",
+   "Robertsonian translocation",
+   "Septate uterus",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "反覆流產：**抗磷脂、羅氏易位、子宮中膈**、糖尿病、甲狀腺。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "哪些會造成反覆流產？",
+  "ozh": [
+   "抗磷脂症候群",
+   "羅伯遜易位",
+   "子宮中膈",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-comp-o37",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "有關子宮異常以下何者建議手術治療",
+  "options": [
+   "Septate uterus",
+   "Bicornuate uterus",
+   "Arcuate uterus",
+   "Didelphis uterus",
+   "以上皆是"
+  ],
+  "answer": 0,
+  "explain": "建議手術的是**子宮中膈**：血流少、容易流產，子宮鏡切掉就好。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "",
+   "通常不開",
+   "正常變異",
+   "通常不開",
+   "不是全部"
+  ]
+ },
+ {
+  "id": "fr-comp-o108",
+  "source": "歷屆考古 104",
+  "num": 13,
+  "stem": "30 歲女性，有痛經病史，主訴下腹痛且有陰道出血，月經延遲 3 天，我們首先要做的檢查是",
+  "options": [
+   "抽血檢查 CA-125",
+   "驗尿是否懷孕",
+   "抽血檢查卵巢功能",
+   "做婦產科超音波",
+   "Pelvic CT"
+  ],
+  "answer": 1,
+  "explain": "育齡女生**下腹痛＋出血＋月經晚**：先驗孕，怕子宮外孕。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "之後再說",
+   "",
+   "不急",
+   "驗孕後再做",
+   "不急"
+  ]
+ },
+ {
+  "id": "fr-comp-o55",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "About progesterone, which of the following is WRONG?",
+  "options": [
+   "Progesterone may induce PIBF (Progesterone induced blocking factor)",
+   "Progesterone may induce Th1 response",
+   "RU-486 may decrease Th2 response",
+   "TNF-α and IFN-γ may induce the abortogenic effect of the Th1 response",
+   "Th2 response has protective immunomodulation from abortion"
+  ],
+  "answer": 1,
+  "explain": "黃體素把免疫往 **Th2** 推，保護懷孕；Th1（TNF-α、IFN-γ）會流產。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於黃體素，哪一句錯？",
+  "ozh": [
+   "會誘導 PIBF",
+   "會誘導 Th1 反應",
+   "RU-486 會降低 Th2 反應",
+   "TNF-α、IFN-γ 是 Th1，會引起流產",
+   "Th2 反應保護胎兒不流產"
+  ]
+ },
+ {
+  "id": "fr-comp-o81",
+  "source": "歷屆考古 103",
+  "num": 45,
+  "stem": "About progesterone and miscarriage, which of the following is WRONG?",
+  "options": [
+   "Luteal-placental shift at week 7-8 of gestation",
+   "Sharing the common allele of HLA in couples may result in habitual abortion",
+   "Dydrogesterone (duphaston) treatment may save threatened miscarriage",
+   "Increase Th2 responses is found in recurrent miscarriage",
+   "Pinopods appearance is progesterone dependent and the peak is in mid luteal phase"
+  ],
+  "answer": 3,
+  "explain": "反覆流產的人是 **Th1** 比較強，不是 Th2。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於黃體素和流產，哪一句錯？",
+  "ozh": [
+   "黃體和胎盤在 7–8 週交班",
+   "夫妻 HLA 相似可能習慣性流產",
+   "Dydrogesterone 可用在先兆性流產",
+   "反覆流產的人 Th2 反應增加",
+   "Pinopode 靠黃體素，黃體中期最多"
+  ]
+ },
+ {
+  "id": "fr-comp-o85",
+  "source": "歷屆考古 103",
+  "num": 50,
+  "stem": "22 歲 B 女士，停經 7 週，左下腹很痛、出血，生命徵象穩定，血紅素稍低，β-hCG 10,500，子宮腔內沒有胚胎，左側卵巢旁有 4.5 公分腫塊。下一步哪一個比較恰當？",
+  "options": [
+   "建議進行 methotrexate 注射",
+   "建議施行腹腔鏡輸卵管切除或切開手術",
+   "預約一週後再回門診追蹤",
+   "投予抗生素治療",
+   "會診一般外科醫師"
+  ],
+  "answer": 1,
+  "explain": "MTX 只給**β-hCG <5,000、腫塊 <3.5–4 公分、沒有胎心、穩定**的人。這位 10,500、4.5 公分又很痛，要手術。",
+  "tags": [
+   "懷孕出問題：出血、高血壓、糖尿病、早產"
+  ],
+  "why": [
+   "數值太高、腫塊太大",
+   "",
+   "會破掉出血",
+   "不是感染",
+   "先婦產科處理"
+  ],
+  "note": "回憶版答案寫 A，但她超過 MTX 的條件，改成 B。"
+ }
+]

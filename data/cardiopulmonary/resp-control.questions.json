@@ -244,7 +244,8 @@
   "id": "cp-4-33",
   "source": "考古（呼吸生理彙整）",
   "num": 33,
-  "stem": "A subject connected to and re-breathed with a 15-liter spirometer containing 6% of helium. While the steady status is approaching, the concentration of helium in this system is 2%. What is the gas volume of lung for this subject before connecting to the spirometer.", "note": "整理考古的同學註記：和另一份「非常類似」。",
+  "stem": "A subject connected to and re-breathed with a 15-liter spirometer containing 6% of helium. While the steady status is approaching, the concentration of helium in this system is 2%. What is the gas volume of lung for this subject before connecting to the spirometer.",
+  "note": "整理考古的同學註記：和另一份「非常類似」。",
   "options": [
    "45 liter",
    "30 liter",
@@ -345,6 +346,12 @@
    "中樞不管缺氧。",
    "反了，平常對 **CO₂** 比較敏感，CO₂ 升一點就喘。",
    "A 是對的。"
+  ],
+  "ozh": [
+   "缺氧和高碳酸血症都會刺激頸動脈體的化學受器",
+   "對缺氧的換氣反應，主要靠中樞化學受器",
+   "換氣對缺氧比對高碳酸血症更敏感",
+   "none of the above"
   ]
  },
  {

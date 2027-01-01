@@ -1,0 +1,374 @@
+[
+ {
+  "id": "as-imag-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "超音波和 CT、MRI 比，哪一項「不是」它的特點？",
+  "options": [
+   "看骨頭裡面和充滿氣的肺最清楚",
+   "即時、可以搬到床邊",
+   "沒有游離輻射",
+   "結果跟操作者有關"
+  ],
+  "answer": 0,
+  "explain": "聲波遇到**空氣和骨頭**就彈回來。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "",
+   "是。",
+   "是。",
+   "是。"
+  ]
+ },
+ {
+  "id": "as-imag-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "左邊無力一小時，CT 沒打顯影劑看起來正常。代表什麼？",
+  "options": [
+   "不是中風",
+   "腦部沒有問題，可以放心回家",
+   "要等明天再照",
+   "沒有出血，還是可能是缺血性中風"
+  ],
+  "answer": 3,
+  "explain": "CT 的目的是**排除出血**，可以接著評估溶栓。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "早期梗塞可以正常。",
+   "不能這樣想。",
+   "會錯過治療。",
+   ""
+  ]
+ },
+ {
+  "id": "as-imag-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "B 肝肝硬化病人，肝有 3 cm 病灶：動脈期很亮、門靜脈期變暗。最可能？",
+  "options": [
+   "血管瘤",
+   "肝細胞癌",
+   "單純囊腫",
+   "局部結節性增生"
+  ],
+  "answer": 1,
+  "explain": "高風險的人看到這樣就**可以不切片**診斷。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "從邊緣慢慢補滿。",
+   "",
+   "不會顯影。",
+   "不會洗掉。"
+  ]
+ },
+ {
+  "id": "as-imag-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "哪一個病人用碘顯影劑最需要擔心？",
+  "options": [
+   "對蝦子過敏的人",
+   "高血壓控制好的人",
+   "eGFR 22、正在脫水的人",
+   "吃 metformin、eGFR 80 的人"
+  ],
+  "answer": 2,
+  "explain": "先**補水**，想想有沒有別的檢查。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "沒有特別關係。",
+   "可以。",
+   "",
+   "可以。"
+  ]
+ },
+ {
+  "id": "as-imag-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "TAE 是哪個治療的縮寫？",
+  "options": [
+   "Transcatheter arterial embolization",
+   "Temporary aortic exclusion",
+   "Thermal ablation of esophagus",
+   "Total abdominal excision"
+  ],
+  "answer": 0,
+  "explain": "**經導管動脈栓塞**。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "",
+   "不是。",
+   "不是。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "as-imag-o145",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following bone changes caused by sinus lesion is least worrisome and mostly noted in benign lesion?",
+  "options": [
+   "Bone remodeling",
+   "Bone destruction",
+   "Bone erosion",
+   "All of the above should be considered finding of benign lesions"
+  ],
+  "answer": 0,
+  "explain": "良性的鼻竇病變慢慢推，骨頭是**變形重塑**；惡性是**咬掉**。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "",
+   "惡性、侵犯性感染",
+   "惡性、侵犯性感染",
+   "不是"
+  ],
+  "zh": "鼻竇病變造成的骨頭變化，哪一個最不用擔心、多見於良性？",
+  "ozh": [
+   "骨頭重塑",
+   "骨破壞",
+   "骨侵蝕",
+   "以上都是良性"
+  ]
+ },
+ {
+  "id": "as-imag-o146",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the following is not a typical finding in chronic paranasal sinusitis?",
+  "options": [
+   "Opacification of the sinus",
+   "Sclerotic thickened bone",
+   "Intrasinus calcification may be noted due to fungal ball formation",
+   "Bone destruction and intracranial extension"
+  ],
+  "answer": 3,
+  "explain": "慢性鼻竇炎：**白掉、骨頭變厚**；黴菌球會有鈣化。骨破壞要想癌或侵犯性黴菌。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是慢性鼻竇炎的典型表現？",
+  "ozh": [
+   "鼻竇變白",
+   "骨頭硬化變厚",
+   "黴菌球造成竇內鈣化",
+   "骨破壞、往顱內延伸"
+  ]
+ },
+ {
+  "id": "as-imag-o147",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which of the following is False?",
+  "options": [
+   "juvenile nasopharyngeal angiofibroma commonly arises in the maxillary sinus",
+   "juvenile nasopharyngeal angiofibroma is benign but locally invasive",
+   "juvenile nasopharyngeal angiofibroma can cause bone erosion",
+   "juvenile nasopharyngeal angiofibroma is a highly vascular lesion"
+  ],
+  "answer": 0,
+  "explain": "青少年鼻咽血管纖維瘤從**蝶顎孔**（鼻腔後外側）長，男生、一直流鼻血。**不能切片**。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於青少年鼻咽血管纖維瘤，哪一句錯？",
+  "ozh": [
+   "多從上頷竇長出",
+   "良性但會局部侵犯",
+   "會侵蝕骨頭",
+   "血管很多"
+  ]
+ },
+ {
+  "id": "as-imag-o142",
+  "source": "歷屆考古",
+  "num": 72,
+  "stem": "下列何者不是超音波常用的 mode？",
+  "options": [
+   "A mode",
+   "B mode",
+   "C mode",
+   "M mode"
+  ],
+  "answer": 2,
+  "explain": "超音波有 **A、B、M、都卜勒**；沒有常用的「C mode」。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-imag-o92",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "What does the abbreviation “TAE” stand for?",
+  "options": [
+   "Transcatheter arterial embolization",
+   "Temporary arterial enderectomy",
+   "Transaxial enhancement",
+   "Transparent arterial enforcement"
+  ],
+  "answer": 0,
+  "explain": "TAE：**經導管動脈栓塞**，止血、治肝癌。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "",
+   "沒有這個",
+   "沒有這個",
+   "沒有這個"
+  ],
+  "zh": "TAE 是什麼的縮寫？"
+ },
+ {
+  "id": "as-imag-o93",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "What does the abbreviation “PTCD” stand for?",
+  "options": [
+   "Percutaneous transarterial colon drainage",
+   "Percutaneous transhepatic cholangiography and drainage",
+   "Percussion transabdominal color Doppler",
+   "Pipeline transcranial dilatation"
+  ],
+  "answer": 1,
+  "explain": "PTCD：**經皮穿肝膽道引流**，膽管塞住、內視鏡進不去時用。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "沒有這個",
+   "",
+   "沒有這個",
+   "沒有這個"
+  ],
+  "zh": "PTCD 是什麼的縮寫？"
+ },
+ {
+  "id": "as-imag-o94",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "What is the possible treatment option for Hepatocellular Carcinoma",
+  "options": [
+   "Surgical resection",
+   "Radiofrequency Ablation",
+   "Transarterial Chemoembolization",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "肝癌：**切除、移植、燒灼（RFA）、栓塞（TACE）、標靶、免疫**。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "肝細胞癌的治療選擇有？",
+  "ozh": [
+   "手術切除",
+   "射頻燒灼",
+   "經動脈化學栓塞",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "as-imag-o95",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "What is the possible indication of TAE in GI bleeding patient?",
+  "options": [
+   "Endoscopy fail to cease the bleeding after several times of intervention.",
+   "Surgeon is unable to locate the bleeding point",
+   "Endoscopy fail to reach the bleeding site",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "腸胃出血做栓塞：**內視鏡止不住、到不了，或找不到出血點**。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "腸胃道出血什麼時候做 TAE？",
+  "ozh": [
+   "內視鏡多次止血失敗",
+   "外科找不到出血點",
+   "內視鏡到不了出血處",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "as-imag-p1",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which description is WRONG about the annotated lesion（紅色箭頭）in angiography?",
+  "options": [
+   "It can cause ptosis",
+   "It can result in subarachnoid hemorrhage",
+   "It is very likely to compress the 6th cranial nerve",
+   "This is a cerebral aneurysm"
+  ],
+  "answer": 2,
+  "explain": "內頸動脈和**後交通動脈（PCom）**交界的動脈瘤，旁邊就是**第三對腦神經**：**眼皮掉、眼睛往外往下、瞳孔放大**。**突然的第三對麻痺加瞳孔放大，要馬上照血管**。",
+  "tags": [
+   "影像怎麼選、怎麼看和介入治療"
+  ],
+  "why": [
+   "對：第三對腦神經管提眼瞼",
+   "對：破了就是 SAH",
+   "",
+   "對：血管旁鼓出一顆"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Volume_rendered_CT_angiography_of_posterior_communicating_artery_aneurysm.png",
+  "by": "Mirza S, Gokhale S",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Volume_rendered_CT_angiography_of_posterior_communicating_artery_aneurysm.png",
+  "sub": 1,
+  "zh": "關於血管攝影標示的病灶，何者錯誤？",
+  "ozh": [
+   "可以造成眼皮下垂",
+   "可能造成蜘蛛膜下腔出血",
+   "很可能壓到第六對腦神經",
+   "這是腦動脈瘤"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ }
+]

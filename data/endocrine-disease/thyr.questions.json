@@ -1,0 +1,922 @@
+[
+ {
+  "id": "en-thyr-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "TSH 低、free T4 低，病人累又怕冷。壞在哪？",
+  "options": [
+   "腦下垂體或下視丘",
+   "甲狀腺自己",
+   "正常變化",
+   "吃太多甲狀腺素"
+  ],
+  "answer": 0,
+  "explain": "工廠沒收到訂單，是**中樞性低下**。要看其他腦下垂體荷爾蒙。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "",
+   "TSH 應該很高。",
+   "兩個都低不正常。",
+   "free T4 會高。"
+  ]
+ },
+ {
+  "id": "en-thyr-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "哪一種甲狀腺毒症的碘吸收會「升高」？",
+  "options": [
+   "亞急性甲狀腺炎",
+   "吃太多甲狀腺素",
+   "產後甲狀腺炎",
+   "毒性多結節甲狀腺腫"
+  ],
+  "answer": 3,
+  "explain": "**自己在做**的才會吸很多碘。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "是漏出來，吸收低。",
+   "TSH 被壓掉，吸收低。",
+   "漏出來。",
+   ""
+  ]
+ },
+ {
+  "id": "en-thyr-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "Graves 病人發現懷孕 6 週，正在吃 methimazole。該怎麼辦？",
+  "options": [
+   "繼續吃",
+   "改成 PTU",
+   "放射碘",
+   "全部停掉不管"
+  ],
+  "answer": 1,
+  "explain": "**第一期 PTU**，第二期後可以考慮換回來，因為 PTU 傷肝。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "第一期可能致畸。",
+   "",
+   "會毀掉胎兒的甲狀腺。",
+   "嚴重亢進會流產。"
+  ]
+ },
+ {
+  "id": "en-thyr-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "感冒兩週後脖子痛到吞口水都痛，心悸，ESR 95，碘吸收很低。最適合？",
+  "options": [
+   "Methimazole",
+   "放射碘",
+   "NSAID 加 β 阻斷劑",
+   "切除"
+  ],
+  "answer": 2,
+  "explain": "**亞急性甲狀腺炎**，存貨漏出來而已。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "它沒有多做，擋也沒用。",
+   "吸不進去。",
+   "",
+   "會自己好。"
+  ]
+ },
+ {
+  "id": "en-thyr-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "FNA 報告「濾泡性腫瘤」。要分腺瘤和癌，得看？",
+  "options": [
+   "有沒有穿出包膜或侵犯血管",
+   "細胞核有沒有毛玻璃",
+   "血中 calcitonin",
+   "結節多大"
+  ],
+  "answer": 0,
+  "explain": "要**切下來**看整個包膜，細針看不到。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "",
+   "那是乳突癌。",
+   "髓質癌。",
+   "不夠。"
+  ]
+ },
+ {
+  "id": "en-thyr-6",
+  "source": "本站練習",
+  "num": 6,
+  "stem": "甲狀腺腫瘤切片有剛果紅陽性的東西，血中 calcitonin 很高。開刀前一定要先排除？",
+  "options": [
+   "肺癌",
+   "淋巴瘤",
+   "Graves 病",
+   "嗜鉻細胞瘤"
+  ],
+  "answer": 3,
+  "explain": "**MEN2** 可能同時有，沒處理就麻醉，血壓會衝到死。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "沒關係。",
+   "不是。",
+   "不是重點。",
+   ""
+  ]
+ },
+ {
+  "id": "en-thyr-o1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者不是 Primary hypothyroidism 的主要原因？",
+  "options": [
+   "Hashimoto’s thyroiditis",
+   "Post-I131 ablation",
+   "Pituitary macroadenoma",
+   "Iodine excess",
+   "C and D"
+  ],
+  "answer": 2,
+  "explain": "甲狀腺低下分兩種：腺體自己壞（原發性，TSH 高）；**腦下垂體壞**（次發性，TSH 不高）。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-thyr-o2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "有關分化良好甲狀腺癌的治療下列何者為是?",
+  "options": [
+   "手術切除",
+   "碘 131 治療",
+   "Eltroxin suppression",
+   "以上皆是",
+   "A and C"
+  ],
+  "answer": 3,
+  "explain": "分化良好的甲狀腺癌三步：**手術、碘 131、壓低 TSH 的甲狀腺素**。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "",
+   "少了碘 131"
+  ],
+  "note": "現在低風險的小癌不一定要碘 131，也不一定要把 TSH 壓很低。"
+ },
+ {
+  "id": "en-thyr-o5",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "The increasing Hormone Y concentration was noted. But the patient showed symptoms which were similar with hypofunction. Which cause is the most reasonable?",
+  "options": [
+   "The gland secreting Hormone Y was invaded by malignant tumor",
+   "Over-secretion of stimulating Hormone Y",
+   "Mutation of Hormone Y receptor results in Hormone Y resistance",
+   "The gland secreting Hormone Y was in inflammation status"
+  ],
+  "answer": 2,
+  "explain": "荷爾蒙很高、症狀卻像不夠：**受體壞掉**，叫荷爾蒙抗性。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "腺體被癌吃掉，荷爾蒙會低",
+   "刺激太多，症狀是亢進",
+   "",
+   "發炎慢慢壞，荷爾蒙會低"
+  ],
+  "zh": "荷爾蒙 Y 的濃度升高，病人卻像功能低下。最合理的原因是？",
+  "ozh": [
+   "分泌 Y 的腺體被惡性腫瘤侵犯",
+   "刺激 Y 的荷爾蒙太多",
+   "Y 的受體突變，造成抗性",
+   "分泌 Y 的腺體發炎"
+  ]
+ },
+ {
+  "id": "en-thyr-o6",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "下列對於 well-differentiated thyroid cancer 的敘述何者為誤？",
+  "options": [
+   "Well-differentiated thyroid cancer 是指 Papillary carcinoma 和 Follicular carcinoma",
+   "對於所有的 well-differentiated thyroid cancer 都一定要做 CT/MRI 或是 PET scan 去確認是否有轉移現象",
+   "在超音波底下若有 Calcification 是一個惡性徵兆",
+   "Total thyroidectomy 之後可以用 Radioactive iodine 治療",
+   "術中必須要保留 Parathyroid glands 和 recurrent laryngeal nerve"
+  ],
+  "answer": 1,
+  "explain": "乳突癌、濾泡癌預後好，**不用每個人都做 CT、PET**；超音波看脖子就夠，懷疑侵犯再加。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o7",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "有關 nonthyroid illness（sick euthyroid syndrome），下列敘述何者為非?",
+  "options": [
+   "Reverse T3 上升",
+   "T3 下降",
+   "嚴重者，T4 下降",
+   "需用 eltroxin 治療",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "重病時 T3 掉、rT3 升，TSH 多半正常，叫 **sick euthyroid**。治原本的病，**不補**甲狀腺素。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "en-thyr-o9",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "下列情況何者為 thyrotoxicosis 但 radioiodine uptake of thyroid 是下降的?",
+  "options": [
+   "Grave’s disease",
+   "Toxic adenoma",
+   "Toxic multinodular goiter",
+   "Subacute thyroiditis",
+   "B and D"
+  ],
+  "answer": 3,
+  "explain": "血裡甲狀腺素高、碘吸收卻低，是**發炎漏出來的**（亞急性甲狀腺炎）或吃藥。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "腺體自己拼命做，吸收高",
+   "熱結節，吸收高",
+   "熱結節，吸收高",
+   "",
+   "B 吸收是高的"
+  ]
+ },
+ {
+  "id": "en-thyr-o11",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列關於甲狀腺荷爾蒙：T3 及 T4 的敘述哪一個是正確的?",
+  "options": [
+   "T4 is much potent than T3",
+   "The half live of T3 is much longer than T4",
+   "The onset of therapeutic effect is much slower with Thyroxine",
+   "T3 is usually used for replacement therapy whereas T4 is mainly applied in life-saving events",
+   "More than 90% of the thyroid hormone in the circulation is in the form of T3"
+  ],
+  "answer": 2,
+  "explain": "T4 半衰期約 **7 天**，要 4–6 週才穩定；T3 很快、很強、約 1 天。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "T3 比較強",
+   "T4 才久",
+   "",
+   "補充用 **T4**；T3 用在黏液水腫昏迷這種急的",
+   "血裡 90% 以上是 T4"
+  ],
+  "zh": "關於甲狀腺荷爾蒙 T3、T4，哪一句對？",
+  "ozh": [
+   "T4 比 T3 強",
+   "T3 半衰期比 T4 長",
+   "用 T4 治療起效慢很多",
+   "補充用 T3、救命用 T4",
+   "血中九成以上是 T3"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o13",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "有關 antithyroid drugs 的 major side effect，下列何者為非？",
+  "options": [
+   "Agranulocytosis",
+   "Hepatitis",
+   "Vasculitis",
+   "Urticaria",
+   "C and D"
+  ],
+  "answer": 3,
+  "explain": "抗甲狀腺藥的**大副作用**：顆粒球缺乏、肝炎、血管炎。蕁麻疹、關節痛是小副作用。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-thyr-o43",
+  "source": "歷屆考古 105",
+  "num": 14,
+  "stem": "The most common cause of hypothyroidism in iodine sufficient area?",
+  "options": [
+   "Grave’s disease",
+   "Iodine deficiency",
+   "Hashimoto’s thyroiditis",
+   "Iatrogenic hypothyroidism",
+   "Radiation exposure"
+  ],
+  "answer": 2,
+  "explain": "碘夠的地方，甲狀腺低下第一名是 **橋本氏甲狀腺炎**；全世界第一名是缺碘。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "是亢進",
+   "缺碘地區才是",
+   "",
+   "開刀、碘 131 之後，排第二",
+   "少見"
+  ],
+  "zh": "碘充足的地區，甲狀腺低下最常見的原因是？",
+  "ozh": [
+   "Graves 病",
+   "缺碘",
+   "橋本氏甲狀腺炎",
+   "醫療造成",
+   "放射線"
+  ]
+ },
+ {
+  "id": "en-thyr-o45",
+  "source": "歷屆考古 105",
+  "num": 17,
+  "stem": "The following features suggest increased risk of malignancy in a thyroid nodule EXCEPT?",
+  "options": [
+   "History of head and neck irradiation",
+   "Female sex",
+   "Nodules fixed to adjacent structures",
+   "Age<20 or >65years",
+   "Vocal cord paralysis, hoarse voice"
+  ],
+  "answer": 1,
+  "explain": "結節惡性的警訊：小時候照過放射線、**男性**、太年輕或太老、硬又固定、聲音啞。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不會增加甲狀腺結節是惡性的機會？",
+  "ozh": [
+   "頭頸照過放射線",
+   "女性",
+   "結節和旁邊黏住",
+   "小於 20 或大於 65 歲",
+   "聲帶麻痺、聲音沙啞"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o46",
+  "source": "歷屆考古 105",
+  "num": 18,
+  "stem": "55 years old female, complained of palpitation, anxiety, diaphoresis and body weight loss of 3kg in 6 months. Physical examination showed resting hand tremor, rapid heart rate, thyroid gland grade 2,2.5cm nodule was palpated on the right gland. Lab data showed TSH 0.1uU/ml (normal values: 0.39-4.2), Free T4 1.0 ng/dL(normal; values: 0.89-1.79). Thyroid antibodies were negative. What will be your next exam?",
+  "options": [
+   "CT scan of the neck",
+   "Thyroid uptake and scan",
+   "Fine needle aspiration biopsy",
+   "Thyroid sonogram",
+   "MRI of the neck"
+  ],
+  "answer": 1,
+  "explain": "有結節又 **TSH 低**：先做核醫掃描，看是不是熱結節。熱的幾乎不是癌，不用抽。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "看不出功能",
+   "",
+   "TSH 正常或高才先抽",
+   "可以做，但分不出功能",
+   "沒必要"
+  ],
+  "zh": "55 歲女性心悸、焦慮、冒汗、瘦 3 公斤，右側 2.5 公分結節，TSH 低、free T4 正常、抗體陰性。下一個檢查是？",
+  "ozh": [
+   "頸部 CT",
+   "甲狀腺攝取和掃描",
+   "細針抽吸",
+   "超音波",
+   "頸部 MRI"
+  ]
+ },
+ {
+  "id": "en-thyr-o47",
+  "source": "歷屆考古 105",
+  "num": 19,
+  "stem": "A 45-year-old woman visited your Endocrine clinic due to identical finding of a 2 cm nodule on the left lobe of the thyroid gland. What is the most cost-effective investigation for diagnosis of the thyroid nodule?",
+  "options": [
+   "TSH and free T4",
+   "Radionuclide thyroid scan",
+   "Fine needle aspiration cytology",
+   "Serial of ultrasonography measurements",
+   "CT scan of the neck"
+  ],
+  "answer": 2,
+  "explain": "**細針抽吸細胞學**最划算、最準。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "只看功能，要先驗但不能診斷",
+   "TSH 低才做",
+   "",
+   "看不出良惡性",
+   "沒必要"
+  ],
+  "zh": "45 歲女性左葉 2 公分結節，最符合成本效益的診斷方法是？",
+  "ozh": [
+   "TSH 和 free T4",
+   "核醫掃描",
+   "細針抽吸細胞學",
+   "超音波追蹤",
+   "頸部 CT"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o48",
+  "source": "歷屆考古 105",
+  "num": 20,
+  "stem": "A30 years old female, 3 month pregnant visited your clinic for abnormal lab data. Physical examination showed thyroid gland was diffusely enlarged grade 2. Lab data showed Free T4 0.5 ng/dL (normal values: 0.89-1.79), T3 120 ng/dL (normal values:80-180), TSH 30uU/mL (normal values: 0.39-4.2). How will you interpret her lab data?",
+  "options": [
+   "Euthyroid state",
+   "Primary hyperthyroidism",
+   "Secondary hypothyroidism",
+   "Primary hypothyroidism",
+   "Secondary hyperthyroidism"
+  ],
+  "answer": 3,
+  "explain": "**T4 低、TSH 高**就是原發性低下。懷孕要馬上補，孩子的腦在長。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "T4 不正常",
+   "TSH 會低",
+   "TSH 不會高",
+   "",
+   "TSH 高、T4 也會高"
+  ],
+  "zh": "懷孕 3 個月，甲狀腺瀰漫性腫大，free T4 低、T3 正常、TSH 30。怎麼解讀？",
+  "ozh": [
+   "正常",
+   "原發性亢進",
+   "次發性低下",
+   "原發性低下",
+   "次發性亢進"
+  ]
+ },
+ {
+  "id": "en-thyr-o51",
+  "source": "歷屆考古 105",
+  "num": 27,
+  "stem": "在甲狀腺超音波偵測淋巴結轉移方面，下列何者並非轉移性淋巴結的特徵?",
+  "options": [
+   "Fatty hilum",
+   "Rounded rather than oval shape",
+   "Cystic change",
+   "Calcification"
+  ],
+  "answer": 0,
+  "explain": "正常淋巴結有**脂肪門（fatty hilum）**；轉移的會變圓、有囊、有鈣化、門不見。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o57",
+  "source": "歷屆考古 105",
+  "num": 35,
+  "stem": "Autoimmune thyroid disease 之誘發的環境因素，下列何者為對?",
+  "options": [
+   "壓力",
+   "HCV infection",
+   "懷孕",
+   "以上皆是",
+   "A and C"
+  ],
+  "answer": 3,
+  "explain": "自體免疫甲狀腺病的環境誘因：**壓力、C 肝、懷孕後、抽菸、碘太多**。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "",
+   "少了 C 肝"
+  ]
+ },
+ {
+  "id": "en-thyr-o63",
+  "source": "歷屆考古 106",
+  "num": 31,
+  "stem": "Which of the following statements about Graves’ disease is CORRECT?",
+  "options": [
+   "Grave’s disease is caused by anti-TPO (microsomal antigen)",
+   "Grave’s disease is more common in men",
+   "There is no direct correlation between thyroid stimulating Immunoglobulin (TSI) and thyroid hormone levels",
+   "There is three-fold increase in the occurrence of Graves’ disease in the postpartum period",
+   "C and D"
+  ],
+  "answer": 4,
+  "explain": "Graves 病的抗體（TSI）高低和 T4 不成正比；**產後**比較容易發作。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "抗的是 TSH 受體",
+   "女生多，5–10 倍",
+   "對，但 D 也對",
+   "對，但 C 也對",
+   ""
+  ],
+  "zh": "關於 Graves 病，哪一個對？",
+  "ozh": [
+   "由抗 TPO 抗體造成",
+   "男生比較多",
+   "刺激性抗體（TSI）和甲狀腺素濃度沒有直接相關",
+   "產後發生率約三倍",
+   "C 和 D"
+  ]
+ },
+ {
+  "id": "en-thyr-o64",
+  "source": "歷屆考古 106",
+  "num": 33,
+  "stem": "Which of the following differential diagnosis of thyroiditis is CORRECT ?",
+  "options": [
+   "Elevated erythrocyte sedimentation (ESR), white blood cells and thyroxine level can be found on lab evaluation of acute thyroiditis.",
+   "Silent thyroiditis will present with a painful goiter, but normal ESR and increase uptake of radioactive iodine.",
+   "Drug-induced thyroiditis presents with a painless thyroiditis in patient receiving cytokines such as interferon-α or interleukin-2.",
+   "Riedel’s thyroiditis is the most common cause of chronic thyroiditis.",
+   "A and C"
+  ],
+  "answer": 2,
+  "explain": "**Interferon-α、IL-2、amiodarone、lithium** 會引起不痛的甲狀腺炎。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "急性化膿的甲狀腺功能多半正常",
+   "不痛，而且碘吸收**低**",
+   "",
+   "最常見的是橋本",
+   "A 不對"
+  ],
+  "zh": "關於甲狀腺炎的鑑別，哪一個對？",
+  "ozh": [
+   "急性甲狀腺炎的 ESR、白血球、甲狀腺素都升高",
+   "無痛性甲狀腺炎會痛、碘吸收增加",
+   "藥物引起的甲狀腺炎不痛，見於用 interferon-α 或 IL-2 的病人",
+   "Riedel 是最常見的慢性甲狀腺炎",
+   "A 和 C"
+  ]
+ },
+ {
+  "id": "en-thyr-o65",
+  "source": "歷屆考古 106",
+  "num": 36,
+  "stem": "The following causes of thyrotoxicosis have decrease uptake of radioactive iodine EXCEPT ?",
+  "options": [
+   "Toxic multinodular goiter",
+   "Subacute thyroiditis",
+   "Chronic thyroiditis",
+   "Exogenous thyroid hormone",
+   "Thyrotoxicosis factitia"
+  ],
+  "answer": 0,
+  "explain": "**毒性多結節甲狀腺腫**是腺體自己在做，碘吸收高；其他都是漏出來或吃進來，吸收低。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "下列甲狀腺毒症的碘吸收都會下降，除了？",
+  "ozh": [
+   "毒性多結節甲狀腺腫",
+   "亞急性甲狀腺炎",
+   "慢性甲狀腺炎",
+   "外來的甲狀腺素",
+   "偷吃甲狀腺素"
+  ]
+ },
+ {
+  "id": "en-thyr-o66",
+  "source": "歷屆考古 106",
+  "num": 39,
+  "stem": "對於 Advanced thyroid cancer 的敘述何者錯誤？",
+  "options": [
+   "Laryngoscope 可以看 recurrent laryngeal nerve 是否被侵犯",
+   "Bronchoscope 可以看 Trachea 是否有被侵犯",
+   "CT/MRI 可以看 lymph nodes, vessel invasion, tracheal compression",
+   "PET 可看是否有 Distant metastasis",
+   "High dose Radioactive iodine(I-131)可用於術前 Down-staging"
+  ],
+  "answer": 4,
+  "explain": "碘 131 要在**甲狀腺全切除之後**才有用，不能用來術前縮小腫瘤。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "en-thyr-o33",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者基因變異與 autoimmune thyroid disease 最無關？",
+  "options": [
+   "Cytotoxic T-lymphocyte associated antigen-4",
+   "TSH Receptor",
+   "PPAR-gamma",
+   "Protein tyrosine phosphatase, non-receptor type 22",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "**PPAR-gamma**（PAX8–PPARG）是**濾泡癌**的基因。自體免疫甲狀腺病看 CTLA-4、PTPN22、TSH 受體、HLA。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-thyr-o4",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "甲狀腺賀爾蒙合成需要下列哪些基因參與?",
+  "options": [
+   "TSH receptor",
+   "Sodium iodine symporter（NIS）",
+   "Thyroglobulin",
+   "Thyroid peroxidase",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "做甲狀腺素四樣都要：**NIS 抓碘、TPO 加碘、thyroglobulin 當架子、TSH 受體收命令**。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "en-thyr-o10",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列哪個藥物者可抑制 Iodothyronine 5’-deiodinase 而運用於甲狀腺亢進的治療?",
+  "options": [
+   "Propylthiouracil",
+   "Perchlorate",
+   "Methimazole",
+   "Potassium iodide",
+   "Eltroxin"
+  ],
+  "answer": 0,
+  "explain": "**PTU** 多一招：擋周邊 T4 變 T3。所以甲狀腺風暴用它。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "",
+   "擋碘進來",
+   "只擋 TPO",
+   "擋釋放",
+   "是甲狀腺素本身"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o34",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何者是與 autoimmune thyroid disease 相關的 marker？",
+  "options": [
+   "Anti-thyroglobulin antibody",
+   "Anti-microsomal antibody",
+   "TSH receptor antibody",
+   "以上皆是",
+   "A and B"
+  ],
+  "answer": 3,
+  "explain": "三個抗體：**抗 thyroglobulin、抗 TPO（microsomal）、抗 TSH 受體**。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "",
+   "少了 TSH 受體抗體"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-thyr-o35",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於免疫的啟動，下列何者為非？",
+  "options": [
+   "與 HLA 及 T cell receptor 相關",
+   "與 CD40，CD28，ICOS 相關",
+   "Cytotoxic T-lymphocyte associated antigen-4(CTLA-4)會與 CD28 競爭 antigen-presenting cell 上的 B7",
+   "CTLA-4 為 positive regulator",
+   "A and D"
+  ],
+  "answer": 3,
+  "explain": "**CTLA-4 是煞車**，搶走 B7，讓 T 細胞不活化。壞掉就容易自體免疫。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "對的敘述",
+   "對的敘述",
+   "對的敘述",
+   "",
+   "A 是對的"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-thyr-o54",
+  "source": "歷屆考古 105",
+  "num": 30,
+  "stem": "下列都屬於 endocrine hyperfunction，除了？",
+  "options": [
+   "Adrenal Cushing’s syndrome",
+   "TSH-secreting tumor",
+   "Plummer’s disease",
+   "Hashimoto’s disease",
+   "Primary hyperaldosteronism"
+  ],
+  "answer": 3,
+  "explain": "**橋本**最後是低下；Plummer（毒性結節）、TSH 瘤、庫欣、醛固酮症都是太多。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-thyr-o52",
+  "source": "歷屆考古 105",
+  "num": 28,
+  "stem": "Delphian lymph node 是指哪裡的淋巴結？",
+  "options": [
+   "Pre-tracheal lymph nodes",
+   "Pre-cricoid laryngeal lymph nodes",
+   "Right paratracheal nodal basin",
+   "Left paratracheal nodal basin",
+   "Retropharyngeal lymph nodes"
+  ],
+  "answer": 1,
+  "explain": "**Delphian node** 在喉頭前（環甲膜上），腫起來要想甲狀腺癌、喉癌。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "第六區的一部分，但不叫這個",
+   "",
+   "不是",
+   "不是",
+   "不是"
+  ]
+ },
+ {
+  "id": "en-thyr-o0",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "有關 Grave’s disease 的敘述何者為非？",
+  "options": [
+   "Free T4 上升，TSH 下降",
+   "最重要的診斷 marker 為 anti-thyroid peroxidase antibody",
+   "約四分之一到一半的病人會有凸眼等眼睛症狀",
+   "治療方法包括藥物、手術、碘-131 治療",
+   "B and D"
+  ],
+  "answer": 1,
+  "explain": "Graves 的招牌抗體是 **TSH 受體抗體（TRAb）**；抗 TPO 是橋本。",
+  "tags": [
+   "甲狀腺疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "note": "考古的 C 寫「一半以上會凸眼」也不對，會變成兩個錯，已改成現在的數字。"
+ }
+]

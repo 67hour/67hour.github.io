@@ -1,0 +1,1339 @@
+[
+ {
+  "id": "nd-nsur-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "關於 Cushing 三徵，哪一項錯誤？",
+  "options": [
+   "心跳變慢",
+   "血壓降低",
+   "呼吸不規則",
+   "脈壓變大"
+  ],
+  "answer": 1,
+  "explain": "是血壓**升高**，身體想把血推進高壓的腦。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "nd-nsur-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "頭部外傷病人血壓 95／50（平均 65），腦壓 25。腦灌流壓是？",
+  "options": [
+   "70",
+   "65",
+   "40",
+   "90"
+  ],
+  "answer": 2,
+  "explain": "65 − 25 ＝ **40**，太低，要升血壓也要降腦壓。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "算錯。",
+   "那是平均血壓。",
+   "",
+   "加起來了。"
+  ]
+ },
+ {
+  "id": "nd-nsur-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "60 歲男性頭痛三週、一次癲癇，MRI 腫瘤穿過胼胝體到兩邊，邊緣亮、中間壞死。最可能是？",
+  "options": [
+   "膠質母細胞瘤",
+   "腦膜瘤",
+   "聽神經瘤",
+   "毛細胞星狀瘤"
+  ],
+  "answer": 0,
+  "explain": "**蝴蝶狀＋環狀顯影＋壞死**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "在外面、邊界清楚。",
+   "在小腦橋腦角。",
+   "小孩小腦。"
+  ]
+ },
+ {
+  "id": "nd-nsur-4",
+  "source": "期末考古改寫",
+  "num": 4,
+  "stem": "脊髓損傷病人的自主神經反射異常，最常見的誘因是？",
+  "options": [
+   "肺炎",
+   "太冷",
+   "吃太飽",
+   "膀胱太脹"
+  ],
+  "answer": 3,
+  "explain": "先看**尿管**，再看直腸。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "不是。",
+   "不是。",
+   "不是最常見。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-nsur-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "中風病人需要管灌超過一個月。哪一項正確？",
+  "options": [
+   "鼻胃管比 PEG 更適合長期",
+   "PEG 比較適合長期",
+   "兩種都能完全防止吸入性肺炎",
+   "只能靜脈營養"
+  ],
+  "answer": 1,
+  "explain": "超過 **4 週**考慮 PEG。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "鼻子會破、容易掉。",
+   "",
+   "都不能。",
+   "腸子能用就用。"
+  ]
+ },
+ {
+  "id": "nd-nsur-o13",
+  "source": "歷屆考古 106",
+  "num": 5,
+  "stem": "Which statement regarding stroke rehabilitation is incorrect?",
+  "options": [
+   "The stroke rehabilitation program should start only after transferring to rehabilitation ward",
+   "The outcome of stroke is associated with the intensity of rehabilitation",
+   "Risk factor modification is also an important consideration in stroke rehabilitation",
+   "The stroke rehabilitation should be delivered by multi-disciplinary mode",
+   "The stroke rehabilitation program should be problem- oriented and individualized"
+  ],
+  "answer": 0,
+  "explain": "中風復健**穩定後 24–48 小時**就在病房開始，不等轉到復健病房。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於中風復健，哪一句不對？",
+  "ozh": [
+   "要轉到復健病房才開始",
+   "復健強度和結果有關",
+   "控制危險因子也很重要",
+   "要跨團隊",
+   "要針對問題、個別化"
+  ]
+ },
+ {
+  "id": "nd-nsur-o41",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "Autonomic dysreflexia is a syndrome related to spinal cord injury, which is the most common cause of automonic dysreflexia?",
+  "options": [
+   "Urinary retention",
+   "Labor or delivery",
+   "Ingrowing nail",
+   "Surgical procedure"
+  ],
+  "answer": 0,
+  "explain": "T6 以上脊髓損傷，**膀胱脹（尿管塞住）** 最常引爆自主神經反射異常；再來是糞便塞住。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "會，但比較少",
+   "會，但比較少",
+   "會，但比較少"
+  ],
+  "zh": "脊髓損傷的自主神經反射異常，最常見的誘因是？",
+  "ozh": [
+   "尿滯留",
+   "生產",
+   "指甲內生",
+   "手術"
+  ]
+ },
+ {
+  "id": "nd-nsur-o42",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "A 25-year-old female with C6 cervical spine injury in traffic accident, suffered from weakness of right limbs and pain/temperature sensory loss of left side. Which is the most possible diagnosis of this patient?",
+  "options": [
+   "Anterior cord syndrome",
+   "Brown-Sequard syndrome",
+   "Central cord syndrome",
+   "Cauda equine syndrome"
+  ],
+  "answer": 1,
+  "explain": "半邊脊髓切斷（**Brown-Séquard**）：同側沒力、本體覺沒了；**對側**痛溫覺沒了。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "兩邊沒力＋痛溫覺沒，本體覺還在",
+   "",
+   "手比腳嚴重",
+   "是神經根，會大小便失禁"
+  ],
+  "zh": "25 歲女性車禍 C6 受傷，右側肢體沒力、左側痛溫覺喪失。最可能是？",
+  "ozh": [
+   "前脊髓症候群",
+   "Brown-Séquard 症候群",
+   "中央脊髓症候群",
+   "馬尾症候群"
+  ]
+ },
+ {
+  "id": "nd-nsur-o83",
+  "source": "歷屆考古 105",
+  "num": 10,
+  "stem": "Which of the following is a cause of increased intracranial pressure in CNS tumor?",
+  "options": [
+   "Mass effect",
+   "Hydrocephalus",
+   "Edema",
+   "All of the above are the possible causes of CNS tumor related IICP."
+  ],
+  "answer": 3,
+  "explain": "腦瘤腦壓高三個原因：**佔位、水腫、水腦**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "腦瘤造成腦壓升高的原因是？",
+  "ozh": [
+   "佔位效應",
+   "水腦",
+   "水腫",
+   "以上皆是"
+  ],
+  "note": "原題問「哪一個不是」，答案卻是「以上都是原因」，問法改成正面。"
+ },
+ {
+  "id": "nd-nsur-o105",
+  "source": "歷屆考古 105",
+  "num": 37,
+  "stem": "Which of the following neuronal cellular events would be most consistent in a patient who has a severe head injury？",
+  "options": [
+   "increased intracellular calcium",
+   "increased intracellular magnesium",
+   "increased intracellular potassium",
+   "increased intracellular sodium"
+  ],
+  "answer": 0,
+  "explain": "腦重傷或缺氧後，**細胞內鈣**衝進來，酵素全開，細胞自己吃自己。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "反而下降",
+   "鉀是跑**出去**",
+   "也會升高，但啟動死亡的是鈣"
+  ],
+  "zh": "嚴重頭部外傷的病人，神經細胞裡最符合的變化是？",
+  "ozh": [
+   "細胞內鈣增加",
+   "細胞內鎂增加",
+   "細胞內鉀增加",
+   "細胞內鈉增加"
+  ]
+ },
+ {
+  "id": "nd-nsur-o113",
+  "source": "歷屆考古 105",
+  "num": 53,
+  "stem": "Which of the following traumatic intracranial hematoma is often associated with skull fracture and injury of meningeal artery?",
+  "options": [
+   "Subdural hematoma",
+   "Epidural hematoma",
+   "Intracerebral hematoma",
+   "Subarachnoid hematoma"
+  ],
+  "answer": 1,
+  "explain": "**硬腦膜外出血**：顳骨骨折撕破中腦膜動脈，雙凸形，中間會清醒一下。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "撕破橋靜脈，新月形",
+   "",
+   "腦裡面",
+   "多半是動脈瘤或外傷"
+  ],
+  "zh": "哪一種外傷性顱內血腫常合併顱骨骨折和腦膜動脈受傷？",
+  "ozh": [
+   "硬腦膜下",
+   "硬腦膜外",
+   "腦內",
+   "蜘蛛膜下"
+  ]
+ },
+ {
+  "id": "nd-nsur-o114",
+  "source": "歷屆考古 105",
+  "num": 54,
+  "stem": "Which of the following statement is NOT appropriate?",
+  "options": [
+   "It is beneficial to maintain the cerebral perfusion pressure as high as possible in patients with traumatic brain injury.",
+   "Intracranial pressure is the sum of pressure from brain tissue, cerebrospinal fluid, and blood",
+   "Decompressive craniectomy is one of the surgical methods to reduce increased intracranial pressure"
+  ],
+  "answer": 0,
+  "explain": "腦灌流壓維持 **60–70** 就好，硬拉太高會害肺水腫、腦更腫。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句不適當？",
+  "ozh": [
+   "腦外傷病人把腦灌流壓拉愈高愈好",
+   "顱內壓是腦組織、腦脊髓液、血液的壓力總和",
+   "減壓性顱骨切除是降腦壓的手術之一"
+  ]
+ },
+ {
+  "id": "nd-nsur-o133",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "In case of Chiari Malformation, which one of the following statements is NOT true?",
+  "options": [
+   "Symptoms of Type I usually starts at Adolescent or Adult",
+   "Type II only present with progressive hydrocephalus occasionally",
+   "Symptomatic type I is usually treated with posterior fossa decompression",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "Chiari **第二型**幾乎都有脊膜膨出和水腦，不是偶爾。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "關於 Chiari 畸形，哪一句不對？",
+  "ozh": [
+   "第一型多在青少年或成人才有症狀",
+   "第二型只有偶爾合併進行性水腦",
+   "第一型有症狀時，常做後顱窩減壓",
+   "以上皆非"
+  ],
+  "note": "原題的 C 寫「第一型通常要減壓」。很多第一型沒有症狀，不用開刀，所以補上條件。"
+ },
+ {
+  "id": "nd-nsur-o29",
+  "source": "歷屆考古 106",
+  "num": 5,
+  "stem": "下列何者為 ICU Neuro-monitor?",
+  "options": [
+   "Intra-cranial pressure monitor（ICP）",
+   "Transcranial Doppler（TCD）",
+   "Continuous EEG",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "加護病房看腦：**腦壓監測、經顱都卜勒、連續腦波**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-nsur-o68",
+  "source": "歷屆考古 103",
+  "num": 42,
+  "stem": "頭頸理學檢查不包含下列何項？",
+  "options": [
+   "Lhermitte’s sign",
+   "Spurling sign",
+   "Straight Leg Raising test（SLRT）",
+   "Hoffmann’s sign",
+   "Dermatome"
+  ],
+  "answer": 2,
+  "explain": "**直腿抬高（SLRT）** 是腰椎的檢查；頸椎用 Spurling、Lhermitte、Hoffmann。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "nd-nsur-o94",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "Which one may not enhance neuroplasticity?",
+  "options": [
+   "Training the affected (hemiplegic) limb",
+   "Patient’s sufficient motivation and attention",
+   "Training only the healthy limb",
+   "Noninvasive cortical simulation applied during or shortly before skill training"
+  ],
+  "answer": 2,
+  "explain": "訓練**壞的那一側**才會讓腦重新接線；只練好的那邊，會變成「學會不用」。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "有動機、專心，學得更好",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不能促進神經可塑性？",
+  "ozh": [
+   "訓練偏癱那側肢體",
+   "病人有動機、專心",
+   "只訓練健康那側肢體",
+   "練習前或練習時給非侵入性大腦刺激"
+  ],
+  "note": "原本的答案寫 B，但動機和專心會幫助大腦重新接線；只練健康那側反而會變成「學會不用」，所以改成 C。"
+ },
+ {
+  "id": "nd-nsur-o120",
+  "source": "歷屆考古 105",
+  "num": 60,
+  "stem": "Which one of the following head shapes is true for metopic synostosis",
+  "options": [
+   "Plagiocephaly",
+   "Scaphocephaly",
+   "Trigonocephalus",
+   "Cloverleaf skull"
+  ],
+  "answer": 2,
+  "explain": "額縫（metopic）太早閉：頭變**三角形**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "斜的：單側冠狀縫或睡姿",
+   "長的：矢狀縫，最多",
+   "",
+   "好幾條縫一起"
+  ],
+  "zh": "額縫早閉的頭型是？",
+  "ozh": [
+   "斜頭",
+   "舟狀頭",
+   "三角頭",
+   "苜蓿葉頭"
+  ]
+ },
+ {
+  "id": "nd-nsur-o34",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "Expressive aphasia (non-fluent aphasia) is characterized by the loss of ability to produce language. Which one is an incorrect statement about expressive aphasia?",
+  "options": [
+   "Also described as Broca’s aphasia",
+   "Brodmann area 44 & 45 lesion",
+   "Posterior part of the superior temporal gyrus",
+   "Arcuate fasciculus is best known between Wernicke’s and Broca area"
+  ],
+  "answer": 2,
+  "explain": "講不出來是 **Broca**（額下回，44、45 區）；上顳回後部是 **Wernicke**，聽不懂。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於表達型失語，哪一句錯？",
+  "ozh": [
+   "又叫 Broca 失語",
+   "Brodmann 44、45 區病變",
+   "在上顳回後部",
+   "弓狀束連接 Wernicke 和 Broca"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-nsur-o12",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "Which is incorrect regarding advanced rehabilitation?",
+  "options": [
+   "Constrain induced movement therapy（CIMT）is to constrain the sound side of stroke patient and ask them to perform large amount of movement of affected side",
+   "The longer of constrains time in CIMT, the better outcome of training",
+   "Functional electrical stimulation can be used as an electrical prosthesis in stroke patients",
+   "Robot assisted training can substitute the conventional therapist delivered training",
+   "Suspension ambulation therapy may enhance gait generation center activity to improve walking ability"
+  ],
+  "answer": 3,
+  "explain": "機器人復健是**加上去**，不能取代治療師。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於進階復健，哪一句不對？",
+  "ozh": [
+   "CIMT 是綁住好的那一側，大量練壞的那側",
+   "CIMT 限制時間愈長，效果愈好",
+   "功能性電刺激可以當電子義肢",
+   "機器人可以取代治療師的傳統訓練",
+   "懸吊走路可活化步態中樞"
+  ]
+ },
+ {
+  "id": "nd-nsur-o101",
+  "source": "歷屆考古 105",
+  "num": 32,
+  "stem": "upper motor neuron 病灶造成之 weakness，不包括下列哪項特徵？",
+  "options": [
+   "spastic weakness",
+   "deep tendon reflex 增加",
+   "pathologic reflex 出現",
+   "flaccid weakness"
+  ],
+  "answer": 3,
+  "explain": "上運動神經元：**痙攣、反射強、Babinski**。軟趴趴是下運動神經元（剛中風、脊髓休克時會暫時軟）。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-nsur-o137",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "An aphasic patient comes to your clinic. On examination, she is able to understand simple verbal command but not complex ones. She also has poverty of speech, errors in naming, and echolalia. She is able to repeat (by speaking or writing) what you said, or what she read. What is the type of her aphasia?",
+  "options": [
+   "Wernicke aphasia",
+   "Broca’s aphasia",
+   "Transcortical motor and sensory aphasia",
+   "Global aphasia"
+  ],
+  "answer": 2,
+  "explain": "講不好、聽不太懂，但**會跟著念**：transcortical（混合型）。Broca、Wernicke、全失語都不會跟著念。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "不會複誦",
+   "不會複誦",
+   "",
+   "全都不會"
+  ],
+  "zh": "失語病人聽得懂簡單的、聽不懂複雜的，話少、叫錯名字、會仿說，而且能複誦。是哪一種？",
+  "ozh": [
+   "Wernicke",
+   "Broca",
+   "穿皮質運動感覺型",
+   "全失語"
+  ]
+ },
+ {
+  "id": "nd-nsur-o67",
+  "source": "歷屆考古 103",
+  "num": 41,
+  "stem": "脊椎退化性病變，下列何者為非？",
+  "options": [
+   "通常好發於頸椎，而年齡老化導致骨骼、肌肉退化是主因",
+   "危險因子包括年紀、外傷或是生活習慣如抽菸過度負重等",
+   "一般脊椎神經病變分為神經根病變（radiculopathy）及脊髓病變（myelopathy）",
+   "手術治療是必需的解決方式"
+  ],
+  "answer": 3,
+  "explain": "脊椎退化**多半先保守治療**；大小便失禁、愈來愈沒力、脊髓病變才開刀。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-nsur-o70",
+  "source": "歷屆考古 103",
+  "num": 44,
+  "stem": "下列何者並非 Brown Sequard Syndrome 的臨床特徵？",
+  "options": [
+   "Weakness and upper motor neuron sign ipsilateral to lesion",
+   "Impairment of vibration sense ipsilateral to lesion",
+   "Impairment of temperature sensation ipsilateral to lesion",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "Brown-Séquard 的痛溫覺是**對側**沒有，因為進脊髓就交叉。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是 Brown-Séquard 的特徵？",
+  "ozh": [
+   "同側無力和上運動神經元徵象",
+   "同側震動覺差",
+   "同側溫度覺差",
+   "以上皆是"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-nsur-o135",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which one of the following symptoms is NOT a component of the Gerstmann syndrome?",
+  "options": [
+   "Alexia",
+   "Right-and-left disorientation",
+   "Finger agnosia",
+   "Acalculia"
+  ],
+  "answer": 0,
+  "explain": "**Gerstmann**（左頂葉角回）：不會寫、不會算、分不清左右、認不出手指。不會讀不算。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是 Gerstmann 症候群？",
+  "ozh": [
+   "失讀",
+   "左右不分",
+   "手指失認",
+   "不會算"
+  ]
+ },
+ {
+  "id": "nd-nsur-o136",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which one of the following symptoms is NOT a component of Balint's syndrome?",
+  "options": [
+   "Simultanagnosia",
+   "Optic apraxia",
+   "Optic ataxia",
+   "Denial of blindness"
+  ],
+  "answer": 3,
+  "explain": "**Balint**（兩側頂枕葉）：一次只看到一樣、眼睛叫不動、手抓不準。不承認看不見是 **Anton**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是 Balint 症候群？",
+  "ozh": [
+   "同時失認",
+   "眼動失用",
+   "視覺性共濟失調",
+   "否認自己看不見"
+  ]
+ },
+ {
+  "id": "nd-nsur-o9",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "Which statement is incorrect?",
+  "options": [
+   "NG tube is more suitable than PEG（percutaneous endoscopic gastrostomy）for long term feeding in dysphagia stroke patients",
+   "Hemi-neglect is a poor prognostic factor to stroke recovery",
+   "Aphasia can be usually classified by the ability of naming, comprehension, expression and repetition",
+   "Patients with left hemineglect is usually associated with anosognosia",
+   "Motor recovery usually reaches the plateau in 6 months following a stroke"
+  ],
+  "answer": 0,
+  "explain": "要管灌**超過 4–6 週**，換成 PEG：不舒服少、營養好。動作恢復大多在 3–6 個月。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句不對？",
+  "ozh": [
+   "長期吞嚥困難，鼻胃管比胃造口適合",
+   "半側忽略是恢復不好的指標",
+   "失語依命名、理解、表達、複誦分類",
+   "左側忽略常合併病覺缺失",
+   "動作恢復通常在 6 個月到平台"
+  ],
+  "note": "回憶版答案寫 E，但動作恢復約 6 個月到平台是一般的講法；A 說反了，改成 A。"
+ },
+ {
+  "id": "nd-nsur-o10",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "Which statement is incorrect?",
+  "options": [
+   "Spasticity is manifested as a velocity-dependent hypertonia",
+   "The goals of treatments for spasticity are to maximize the function and decrease pain and should be totally eliminated in every stroke patient",
+   "Spasticity may cause joint deformity, pain and care difficulty in stroke patients",
+   "Botulinum toxin injection is suitable to treat regional spasticity",
+   "The effect of intrathecal baclofen pump for spasticity can be reversible"
+  ],
+  "answer": 1,
+  "explain": "痙攣**不用全部消掉**：有的人靠它才站得住。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於痙攣，哪一句不對？",
+  "ozh": [
+   "張力隨速度增加",
+   "治療目標是功能和止痛，而且每個人都要完全消除",
+   "會造成關節變形、痛、難照顧",
+   "局部痙攣適合打肉毒桿菌素",
+   "脊髓腔 baclofen 幫浦的效果可以調回來"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-nsur-o11",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "Which statement is incorrect?",
+  "options": [
+   "Modified Ashworth scale（MAS）is designed to evaluate spasticity",
+   "Barthel index can be used to assess the general functional status",
+   "Brunnstrom stage can be used to assess the muscle power following the stroke",
+   "National Institute of Health Stroke Scale（NIHSS）is used to be assess the neurological deficits and severity of stroke",
+   "BDAE (Boston diagnostic aphasia Examination) can be used to assess the aphasia"
+  ],
+  "answer": 2,
+  "explain": "**Brunnstrom** 看動作恢復到第幾階段，不是肌力（肌力用 MRC 0–5）。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句不對？",
+  "ozh": [
+   "MAS 評估痙攣",
+   "Barthel index 看日常功能",
+   "Brunnstrom 評估肌力",
+   "NIHSS 看中風嚴重度",
+   "BDAE 評估失語"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-nsur-o14",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "下列何者為最常見之良性神經腫瘤：",
+  "options": [
+   "Glioblastoma Multiforme",
+   "Meningioma",
+   "Metastasis tumor",
+   "以上皆對"
+  ],
+  "answer": 1,
+  "explain": "最常見的**良性**腦瘤是**腦膜瘤**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "最常見的原發**惡性**",
+   "",
+   "最常見的惡性，但不是良性",
+   "B 才對"
+  ]
+ },
+ {
+  "id": "nd-nsur-o15",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "下列何者為腦膜瘤（meningioma）最常見之病理發現：",
+  "options": [
+   "Highly vascular",
+   "Hyperostosis",
+   "Psammoma body",
+   "以上皆對"
+  ],
+  "answer": 3,
+  "explain": "腦膜瘤：**血管多、旁邊骨頭增厚、砂粒體（psammoma body）**、dural tail。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "nd-nsur-o17",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "水腦症的手術中，下列術式何者沒有植入物？",
+  "options": [
+   "Third ventriculostomy",
+   "Ventricular-peritoneal shunt",
+   "Ventricular-atrial shunt",
+   "Lumbar-peritoneal shunt"
+  ],
+  "answer": 0,
+  "explain": "**第三腦室造口**只在底部開個洞，不用放管子，少了分流管的感染和塞住；但洞**還是可能再關起來**，水腦會復發。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "有管子到腹腔",
+   "有管子到心房",
+   "有管子到腹腔"
+  ]
+ },
+ {
+  "id": "nd-nsur-o25",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "依台灣神經外科醫學會的嚴重腦外傷指引，腦灌流壓（cerebral perfusion pressure）應如何維持？",
+  "options": [
+   "一定要大於 70mmHg",
+   "在不刻意治療作為應維持 60mmHg 以上",
+   "台灣神經外科醫學會嚴重腦外傷 guideline 的建議與美國 Trauma foundation 建議不同",
+   "應大於 80mmHg"
+  ],
+  "answer": 1,
+  "explain": "腦灌流壓維持 **60 mmHg 以上**，不用硬拉超過 70。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "太高會害肺",
+   "",
+   "建議一致",
+   "太高"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-nsur-o26",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "治療顱內壓升高（IICP）類固醇（steroid）不建議用於？",
+  "options": [
+   "腦瘤（brain tumor）",
+   "腦內膿瘍（brain abscess）",
+   "頭部外傷（head injury）",
+   "以上情況都該使用"
+  ],
+  "answer": 2,
+  "explain": "**頭部外傷不能用類固醇**（CRASH 試驗：死亡增加）。腫瘤、膿瘍旁的水腫才有用。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "有用",
+   "有用，可短期",
+   "",
+   "外傷不行"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-nsur-o27",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "降低顱內壓升高（Intracranial pressure）下列何種處置不建議",
+  "options": [
+   "頭抬高 30°",
+   "過度換氣（Hyperventilation）使用二氧化碳分壓（PaCO2）降低到 20mmHg",
+   "低溫治療（Hypothermia）",
+   "腦室引流腦脊髓液（ventricular CSF drainage）"
+  ],
+  "answer": 1,
+  "explain": "PaCO₂ 降到 **30–35** 就好，而且只能短時間；20 會讓血管縮到缺血。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-nsur-o30",
+  "source": "歷屆考古 106",
+  "num": 6,
+  "stem": "關於腦灌流壓及 ICP 的敘述下列何者為是",
+  "options": [
+   "CPP =平均 ABP – ICP",
+   "維持 CPP 的目的是為了防止腦部血流不足進而導致缺氧",
+   "一般公認 ICP monitor 以 EVD（Extra-ventricle drainage）比較佳",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "**CPP = 平均血壓 − 腦壓**，低於 50–60 腦就缺氧。腦室引流管又能量、又能放水。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-nsur-o63",
+  "source": "歷屆考古 103",
+  "num": 36,
+  "stem": "位於大腦兩半球間（parasagittal）的腫瘤。如果壓迫運動皮質區，最可能造成得症狀可能是？",
+  "options": [
+   "失語症",
+   "視野缺損",
+   "一側偏癱",
+   "雙下肢乏力"
+  ],
+  "answer": 3,
+  "explain": "大腦鐮旁（parasagittal）壓到的是兩側**管腳**的運動皮質，所以兩腳沒力。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "外側、左半球",
+   "枕葉或視路",
+   "外側的皮質",
+   ""
+  ]
+ },
+ {
+  "id": "nd-nsur-o80",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "Which statement is correct",
+  "options": [
+   "Most of Stroke patients with dysphagia need long term tube feeding",
+   "Aphasia is a poor prognostic factor to stroke motor recovery",
+   "Nonfluent Aphasia syndrome is usually noted in the patients with lesion at Wernicke area",
+   "Patients with hemineglect is usually associated with Anosognosia"
+  ],
+  "answer": 3,
+  "explain": "半側忽略常合併**病覺缺失（anosognosia）**：不覺得自己有病。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "多半幾週會好",
+   "影響的是溝通",
+   "不流利是 **Broca** 區",
+   ""
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "吞嚥困難的中風病人大多需要長期管灌",
+   "失語是動作恢復差的指標",
+   "不流利型失語多在 Wernicke 區",
+   "半側忽略常合併病覺缺失"
+  ]
+ },
+ {
+  "id": "nd-nsur-o84",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "Which of the following epidemiological description is CORRECT for CNS tumor?",
+  "options": [
+   "Most common benign primary brain tumor is glioma.",
+   "Most common supratentorial benign tumor is meningioma.",
+   "Most common malignant CNS tumor is melanoma.",
+   "Most common infratentorial malignant tumor is acoustic neuroma"
+  ],
+  "answer": 1,
+  "explain": "幕上最常見的良性腫瘤是**腦膜瘤**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "腦膜瘤才是良性最多",
+   "",
+   "最多是轉移（肺、乳）和 GBM",
+   "聽神經瘤是**良性**"
+  ],
+  "zh": "關於中樞神經腫瘤的流行病學，哪一句對？",
+  "ozh": [
+   "最常見的良性原發腦瘤是膠質瘤",
+   "幕上最常見的良性腫瘤是腦膜瘤",
+   "最常見的惡性腫瘤是黑色素瘤",
+   "幕下最常見的惡性腫瘤是聽神經瘤"
+  ]
+ },
+ {
+  "id": "nd-nsur-o93",
+  "source": "歷屆考古 105",
+  "num": 23,
+  "stem": "Assessment of spasticity according to Ashworth Scale is “more marked increase in muscle tone through most of the range of motion, but affected limb is easily moved”. Which one is the score of the above description?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explain": "改良 Ashworth **2 分**：大部分角度都緊，但還扳得動。1 分只有最後卡一下，3 分很難扳，4 分僵住。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "只有開始或最後卡一下",
+   "",
+   "被動都困難",
+   "完全僵住"
+  ],
+  "zh": "依 Ashworth 量表，「大部分活動範圍張力明顯增加，但還容易移動」是幾分？",
+  "note": "回憶版答案寫 A（1 分），依量表定義是 2 分。"
+ },
+ {
+  "id": "nd-nsur-o100",
+  "source": "歷屆考古 105",
+  "num": 30,
+  "stem": "Which of the following is incorrect regarding DESH?",
+  "options": [
+   "DESH is the abbreviation for disproportionately enlarged subdural-space hydrocephalus",
+   "Is a type of hydrocephalus",
+   "May perform either shunting or ventriculostomy",
+   "Even if the diagnosis of hydrocephalus is not DESH ,shunting should still be considered",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "DESH 的 S 是 **subarachnoid**：下面的裂很寬、頭頂的腦溝很擠，是常壓性水腦的樣子，引流效果好。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "關於 DESH，哪一句不對？",
+  "ozh": [
+   "是 disproportionately enlarged subdural-space hydrocephalus 的縮寫",
+   "是水腦的一種",
+   "可以做引流或腦室造口",
+   "不是 DESH 型的水腦也可以考慮引流",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "nd-nsur-o118",
+  "source": "歷屆考古 105",
+  "num": 58,
+  "stem": "Which one of the following tumors is the most common type of brain tumors in Children?",
+  "options": [
+   "Astrocytic tumor",
+   "Craniopharyngioma",
+   "Choroid plexus tumor"
+  ],
+  "answer": 0,
+  "explain": "小孩最多的是**星狀細胞瘤**（低惡性度）；最常見的惡性是髓母細胞瘤。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "",
+   "鞍上，鈣化、尿崩",
+   "少見，水腦"
+  ],
+  "zh": "小孩最常見的腦瘤是哪一種？",
+  "ozh": [
+   "星狀細胞瘤",
+   "顱咽管瘤",
+   "脈絡叢腫瘤"
+  ]
+ },
+ {
+  "id": "nd-nsur-o119",
+  "source": "歷屆考古 105",
+  "num": 59,
+  "stem": "The following procedures are true for the possible choices of treatment in infants and children with hydrocephalus, except:",
+  "options": [
+   "Ventriculo-peritoneal shunt",
+   "Endoscopic third ventriculostomy(ETV)",
+   "Resection of obstructive lesion or tumor",
+   "Vagus nerve stimulation"
+  ],
+  "answer": 3,
+  "explain": "迷走神經刺激是治**難治癲癇**，不是水腦。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "嬰兒和小孩水腦的治療，除了？",
+  "ozh": [
+   "腦室腹腔引流",
+   "內視鏡第三腦室造口",
+   "切除阻塞的病灶或腫瘤",
+   "迷走神經刺激"
+  ]
+ },
+ {
+  "id": "nd-nsur-o132",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Possible cutaneous change of Tethered cord syndrome included:",
+  "options": [
+   "Lipoma",
+   "Dimples",
+   "Hypertrichosis",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "屁股上方有**脂肪瘤、凹洞、一撮毛、血管瘤**，要想脊髓拴住（tethered cord）。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "脊髓拴繫症候群的皮膚變化包括？",
+  "ozh": [
+   "脂肪瘤",
+   "凹洞",
+   "多毛",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "nd-nsur-o155",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "Which of the following statements is true in acute head trauma?",
+  "options": [
+   "Subdural hemorrhage is caused by arterial tear",
+   "Epidural hemorrhage is caused by venous tear",
+   "Diffuse axonal injury occurs most frequently corpus callosum",
+   "Gliding contusion occurs more often in the occipital lobe"
+  ],
+  "answer": 2,
+  "explain": "**瀰漫性軸突損傷**：胼胝體、灰白質交界、腦幹。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "是橋**靜脈**",
+   "是中腦膜**動脈**",
+   "",
+   "多在額葉、頂葉上面"
+  ],
+  "zh": "關於急性頭部外傷，哪一句對？",
+  "ozh": [
+   "硬腦膜下出血是動脈撕裂",
+   "硬腦膜外出血是靜脈撕裂",
+   "瀰漫性軸突損傷最常在胼胝體",
+   "滑動性挫傷多在枕葉"
+  ]
+ },
+ {
+  "id": "nd-nsur-o172",
+  "source": "歷屆考古 105",
+  "num": 58,
+  "stem": "The most common spine tumor is?",
+  "options": [
+   "Osteosarcoma",
+   "Chondrosarcoma",
+   "Schwannoma",
+   "Metastatic tumor"
+  ],
+  "answer": 3,
+  "explain": "脊椎最常見的腫瘤是**轉移**（肺、乳、攝護腺）。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "原發，年輕人",
+   "原發，少見",
+   "硬腦膜內最常見之一",
+   ""
+  ],
+  "zh": "脊椎最常見的腫瘤是？",
+  "ozh": [
+   "骨肉瘤",
+   "軟骨肉瘤",
+   "神經鞘瘤",
+   "轉移瘤"
+  ]
+ },
+ {
+  "id": "nd-nsur-o173",
+  "source": "歷屆考古 105",
+  "num": 59,
+  "stem": "Which of the following statements is correct?",
+  "options": [
+   "Schwannoma is commonly seen in cases of Neurofibromatosis type I.",
+   "Neurofibroma is commonly seen in cases of Neurofibromatosis type II.",
+   "Meningioma usually arises from nerve root.",
+   "The dural tail sign suggests the diagnosis of intradural meningioma"
+  ],
+  "answer": 3,
+  "explain": "影像有 **dural tail** 就想腦膜瘤。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "是第**二**型",
+   "是第**一**型",
+   "從硬腦膜（蛛網膜細胞）長",
+   ""
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "神經鞘瘤常見於第一型神經纖維瘤病",
+   "神經纖維瘤常見於第二型",
+   "腦膜瘤多從神經根長出",
+   "硬膜尾徵提示硬膜內的腦膜瘤"
+  ]
+ },
+ {
+  "id": "nd-nsur-p1",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "The characteristic features of the CT shown do NOT include:",
+  "options": [
+   "A crescent-shaped hematoma",
+   "A hematoma not limited by calvarial sutures",
+   "An acute subdural hemorrhage",
+   "An acute epidural hemorrhage"
+  ],
+  "answer": 3,
+  "explain": "**新月形、越過骨縫**＝**硬腦膜下出血（SDH）**，斷的是**橋靜脈**。**硬腦膜外出血（EDH）**是**凸透鏡形、被骨縫擋住**，斷的是**中腦膜動脈**。",
+  "tags": [
+   "腦壓、腦瘤、水腦和神經復健"
+  ],
+  "why": [
+   "對：彎彎像月亮",
+   "對：在硬腦膜下，可以越過骨縫",
+   "對：新鮮的血是白的",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Trauma_subdural.jpg/960px-Trauma_subdural.jpg",
+  "by": "Glitzy queen00",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Trauma_subdural.jpg",
+  "sub": 1,
+  "zh": "這張 CT 的特徵「不包括」下列哪一項？",
+  "ozh": [
+   "新月形的血腫",
+   "不受骨縫限制的血腫",
+   "急性硬腦膜下出血",
+   "急性硬腦膜外出血"
+  ],
+  "note": "圖是後來配的，不是考卷原圖。"
+ }
+]

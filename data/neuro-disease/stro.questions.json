@@ -1,0 +1,728 @@
+[
+ {
+  "id": "nd-stro-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "35 歲男性扭到脖子後右頸痛，隔天左手沒力，右眼皮下垂、瞳孔小。最可能？",
+  "options": [
+   "右頸動脈剝離",
+   "心房顫動",
+   "小洞梗塞",
+   "偏頭痛"
+  ],
+  "answer": 0,
+  "explain": "交感神經纏在頸動脈外面，**撕裂就 Horner**，血塊掉上去就中風。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "",
+   "沒有線索。",
+   "年輕人少，也不會 Horner。",
+   "不會有瞳孔小。"
+  ]
+ },
+ {
+  "id": "nd-stro-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "中風病人已經超過 12 小時，不適合血栓溶解和取栓。血壓 195／100。怎麼做？",
+  "options": [
+   "馬上降到 120／80",
+   "降到 140 以下",
+   "舌下含 nifedipine",
+   "先不降，觀察"
+  ],
+  "answer": 3,
+  "explain": "沒打血栓溶解，**220／120 以下不用急**。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "半影區會死。",
+   "那是腦出血。",
+   "掉太快。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-stro-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "打完 alteplase 八小時，病人突然頭痛、吐、意識變差。第一步？",
+  "options": [
+   "給 aspirin",
+   "停藥（若還在滴）並馬上做 CT",
+   "等明天做 MRI",
+   "加 heparin"
+  ],
+  "answer": 1,
+  "explain": "要想**腦出血**，準備 cryoprecipitate 等逆轉。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "會更糟。",
+   "",
+   "來不及。",
+   "會更糟。"
+  ]
+ },
+ {
+  "id": "nd-stro-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "高血壓病人突然後腦痛、一直吐、站不起來，CT 小腦 4 cm 出血，意識愈來愈差。最重要的治療？",
+  "options": [
+   "只給 mannitol",
+   "血栓溶解",
+   "緊急手術清血塊",
+   "腰椎穿刺"
+  ],
+  "answer": 2,
+  "explain": "後顱窩很小，一腫就壓**腦幹**和第四腦室。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "撐一下而已。",
+   "會害死他。",
+   "",
+   "會腦疝。"
+  ]
+ },
+ {
+  "id": "nd-stro-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "SAH 夾閉動脈瘤後第七天，病人左手開始沒力、想睡，CT 沒有新出血。最可能？",
+  "options": [
+   "血管痙攣造成缺血",
+   "再出血",
+   "癲癇後",
+   "手術傷到"
+  ],
+  "answer": 0,
+  "explain": "**4～14 天**是痙攣期。維持血壓、nimodipine，必要時導管撐開。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "",
+   "CT 會看到。",
+   "沒有抽搐。",
+   "會一開完就有。"
+  ]
+ },
+ {
+  "id": "nd-stro-6",
+  "source": "期末考古改寫",
+  "num": 6,
+  "stem": "腦動靜脈畸形（AVM），哪一項錯誤？",
+  "options": [
+   "是先天性的血管發育異常",
+   "最常以出血表現",
+   "也會癲癇",
+   "多在 70 歲以後才第一次發作"
+  ],
+  "answer": 3,
+  "explain": "多在 **20～40 歲**。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-stro-o4",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "有關腦內動靜脈畸形，下列何者為非?",
+  "options": [
+   "為一先天性疾病",
+   "以出血表現最常見",
+   "未曾出血者出血機率每年約 2-3%",
+   "腦內動靜脈畸形以放射手術治療效果不錯，是一個微創且可快速達到避免再出血的治療"
+  ],
+  "answer": 3,
+  "explain": "腦動靜脈畸形用放射手術，**要 2–3 年才閉起來**，這段時間還是會出血。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o5",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "關於硬腦膜上動靜脈廔管（dural arteriovenous fistula），何者為非?",
+  "options": [
+   "如果有 cortical vein 逆流（cortical vein regurgitation），出血機率高",
+   "放射線手術治療為非侵犯性治療，若患者以出血表現，建議放射線手術為首選",
+   "病灶常位於硬腦膜上，鄰近靜脈竇的位置",
+   "搏動式耳鳴（pulsatile tinnitus）為常見的 non-aggressive 臨床表現"
+  ],
+  "answer": 1,
+  "explain": "硬腦膜廔管已經出血或有皮質靜脈逆流：要**馬上栓塞或開刀**，放射手術太慢。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o6",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "關於顱內動脈瘤破裂，下列何者為非?",
+  "options": [
+   "造成病患病危的併發症包括再出血，血管痙攣，及急性水腦症",
+   "顱內動脈瘤的好發位置以後循環血管（如基底動脈）較前循環血管（如前交通枝動脈）常見",
+   "單側動眼神經麻痺可能是動脈瘤變大壓迫所致",
+   "選擇治療方式須考慮動脈瘤的位置，大小和形狀"
+  ],
+  "answer": 1,
+  "explain": "顱內動脈瘤八到九成在**前循環**：前交通最多，再來後交通、中大腦分叉。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-stro-o7",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "關於急性缺血性腦中風使用血栓溶解劑 TPA，下列何者為非：",
+  "options": [
+   "中風時間在 3 小時內應使用 IV TPA",
+   "血壓超過 185/110 mmHg 不應使用 TPA",
+   "TPA 使用之劑量為 0.6-0.9 mg/kg",
+   "嚴重之腦中風 NIHSS 大於 25 仍應使用 TPA"
+  ],
+  "answer": 3,
+  "explain": "tPA：發病 **3–4.5 小時內**、血壓先壓到 **<185/110**、每公斤 0.9 mg（臺灣也用 0.6）。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "臺灣仿單把 NIHSS >25 列為不建議，考試照這個；現在 AHA 指引認為 3 小時內很嚴重的中風仍可以打。原題 B 的血壓寫 185/100，改成 185/110。",
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o8",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "關於急性缺血性腦中風使用血栓溶解劑 TPA 治療的患者，下列何者為非：",
+  "options": [
+   "使用 TPA 腦出血率約 6%",
+   "使用 TPA 復原率增加約 30％",
+   "使用 TPA 死亡率會明顯下降",
+   "使用 TPA 的時間越快越好"
+  ],
+  "answer": 2,
+  "explain": "tPA 讓人**比較能自理**（多約三成），但**死亡率沒有明顯下降**，腦出血約 6%。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "nd-stro-o32",
+  "source": "歷屆考古 106",
+  "num": 8,
+  "stem": "關於急性缺血性腦中風使用 t-PA，下列何者不是排除條件（exclusion criteria）？",
+  "options": [
+   "最近 3 個月內有中風病史",
+   "最近 21 天內曾有胃腸道或泌尿系統出血",
+   "最近 14 天內曾動過大手術或嚴重創傷",
+   "血小板>100,000/ mm3"
+  ],
+  "answer": 3,
+  "explain": "tPA 不能打：血小板 **<100,000**、3 個月內中風或頭傷、14 天內大手術、21 天內腸胃或泌尿出血。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o37",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "目前缺血性腦中風的動物模式中主流是採用何種方式產生缺血性腦中風？",
+  "options": [
+   "缺氧（Hypoxia）",
+   "脫水（Dehydration）",
+   "心臟停止（Cardiac arrest）",
+   "中大腦動脈阻塞（Middle cerebral artery occlusion）"
+  ],
+  "answer": 3,
+  "explain": "缺血性中風的動物實驗多半綁或堵 **中大腦動脈（MCA）**，因為人也最常堵這條。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "全腦都缺，不像中風",
+   "不會局部壞死",
+   "全腦都缺，不像中風",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o39",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "If SAH impressed, what is the “Best” exam you should arrange to prove it?",
+  "options": [
+   "Lumbar puncture",
+   "Complete blood test",
+   "Computed Tomography（CT）",
+   "Magnetic Resonance Imaging（MRI）"
+  ],
+  "answer": 2,
+  "explain": "懷疑 SAH 先做**不打藥的腦部 CT**；6 小時內很準。CT 正常還是很像，再做腰椎穿刺。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "CT 正常才做",
+   "沒有用",
+   "",
+   "慢，後幾天才有用"
+  ],
+  "zh": "懷疑蜘蛛膜下腔出血，最好先安排哪一個檢查？",
+  "ozh": [
+   "腰椎穿刺",
+   "血液檢查",
+   "電腦斷層",
+   "磁振造影"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o40",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "Which is（are）the imaging exam（s）you can use to detect cerebral aneurysm:",
+  "options": [
+   "CT angiography",
+   "Angiography",
+   "Conventional angiography",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "找動脈瘤：**CTA、MRA、傳統血管攝影（最準）**。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "哪些影像可以找到腦動脈瘤？",
+  "ozh": [
+   "CT 血管攝影",
+   "血管攝影",
+   "傳統血管攝影",
+   "以上皆是"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-stro-o107",
+  "source": "歷屆考古 105",
+  "num": 39,
+  "stem": "Which events are happened within minutes after ischemic brain injury？ Ⅰ.necrosis in the core Ⅱ.apoptosis in ischemic penumbra Ⅲ.microglia activation Ⅳ.increase superoxide",
+  "options": [
+   "Ⅰ、Ⅱ、Ⅲ",
+   "Ⅰ、Ⅱ、Ⅳ",
+   "Ⅰ、Ⅲ、Ⅳ",
+   "Ⅱ、Ⅲ、Ⅳ"
+  ],
+  "answer": 2,
+  "explain": "缺血幾分鐘內：核心**壞死**、微膠細胞活化、自由基增加。半影區的**凋亡**是幾小時到幾天後。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "凋亡沒這麼快",
+   "凋亡沒這麼快",
+   "",
+   "凋亡沒這麼快"
+  ],
+  "zh": "缺血性腦損傷後幾分鐘內發生的有哪些？Ⅰ核心壞死 Ⅱ半影區凋亡 Ⅲ微膠細胞活化 Ⅳ超氧自由基增加"
+ },
+ {
+  "id": "nd-stro-o108",
+  "source": "歷屆考古 105",
+  "num": 42,
+  "stem": "關於顱內動脈瘤（cerebral aneurysm），何者為非？",
+  "options": [
+   "出血後，若不接受治療，再出血風險高",
+   "對所有顱內動脈瘤而言，不管位置、形狀、大小，血管內介入治療是一個微創且快速有效避免再出血的治療，應為首選治療",
+   "出血後，即使接受確切手術治療，仍有可能因血管痙攣導致缺血性腦中風",
+   "對於複雜不易直接夾閉的顱內動脈瘤，可以藉由顱內顱外血管重建輔助治療"
+  ],
+  "answer": 1,
+  "explain": "動脈瘤夾閉還是栓塞，要看**位置、形狀、大小、年紀**；頸寬的、中大腦分叉的常開刀夾。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "nd-stro-o109",
+  "source": "歷屆考古 105",
+  "num": 45,
+  "stem": "關於缺血性腦中風的 Brain CT findings，下列何者為非：",
+  "options": [
+   "Dense MCA sign",
+   "Hyperdensity of grey matter structures",
+   "Insular ribbon sign",
+   "Disappearing basal ganglia sign",
+   "Mass effect"
+  ],
+  "answer": 1,
+  "explain": "早期缺血的 CT：**灰白質分不清（灰質變黑）**、島葉帶消失、基底核看不到、MCA 變亮、腦溝變淺。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "note": "回憶版答案寫 C，但 insular ribbon sign 是真的早期徵象；灰質是**變黑**（hypodensity），所以錯的是 B。"
+ },
+ {
+  "id": "nd-stro-o121",
+  "source": "歷屆考古 106",
+  "num": 53,
+  "stem": "Which of the following aneurysm locations has the lowest risk of rupture?",
+  "options": [
+   "Posterior communication artery aneurysm",
+   "Anterior communication artery aneurysm",
+   "Internal carotid artery aneurysm, cavernous segment",
+   "Basilar artery tip aneurysm"
+  ],
+  "answer": 2,
+  "explain": "**海綿竇段的內頸動脈瘤**最不會破（破了也不是 SAH）。後交通、基底動脈頂最危險。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "高",
+   "高",
+   "",
+   "高"
+  ],
+  "zh": "哪個位置的動脈瘤破裂風險最低？",
+  "ozh": [
+   "後交通動脈",
+   "前交通動脈",
+   "海綿竇段內頸動脈",
+   "基底動脈頂端"
+  ],
+  "note": "原題的字缺了一部分，依考點補上。"
+ },
+ {
+  "id": "nd-stro-o123",
+  "source": "歷屆考古 106",
+  "num": 55,
+  "stem": "Which of the following is not a treatment principle for cerebral vasospasm after subarachnoid hemorrhage?",
+  "options": [
+   "Induced hypertension",
+   "Hypervolemia",
+   "Use Nimodipine as the vasodilator agent",
+   "Hyperventilation"
+  ],
+  "answer": 3,
+  "explain": "SAH 後血管痙攣：**nimodipine**、維持血量、血壓拉高。過度換氣會讓血管更縮，不行。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是 SAH 後血管痙攣的治療原則？",
+  "ozh": [
+   "拉高血壓",
+   "增加血量",
+   "用 nimodipine",
+   "過度換氣"
+  ],
+  "note": "現在不再故意灌成高血量，改成維持**正常**血量，血管痙攣有症狀時才拉高血壓。"
+ },
+ {
+  "id": "nd-stro-o134",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "In the case of Moyamoya Disease, which one of the following statements is NOT true?",
+  "options": [
+   "There are 2 peak age of presentation, which are around 10-year-old and between 30-40 year-old respectively",
+   "The pathology of Moyamoya vessels is intimal thickening and hyperplasia",
+   "The clinical presentation for children is usually TIA or infarction and for adult is intraventricular hemorrhage",
+   "None of the above"
+  ],
+  "answer": 3,
+  "explain": "Moyamoya：內頸動脈末端**內膜增厚**慢慢塞，長出像煙的細血管。小孩缺血、大人出血，兩個發病高峰。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於 Moyamoya，哪一句不對？",
+  "ozh": [
+   "發病高峰在約 10 歲和 30–40 歲",
+   "病理是內膜增厚、增生",
+   "小孩多是 TIA 或梗塞，大人多是腦室出血",
+   "以上皆非（都對）"
+  ]
+ },
+ {
+  "id": "nd-stro-o161",
+  "source": "歷屆考古",
+  "num": 55,
+  "stem": "Inflammation and apoptosis are more likely happen in which of the following regions after ischemia?",
+  "options": [
+   "Penumbra",
+   "Core",
+   "Infarction",
+   "Tissue repairing"
+  ],
+  "answer": 0,
+  "explain": "**半影區（penumbra）** 還沒死，慢慢發炎、凋亡，所以搶時間救的是它。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "",
+   "中心幾分鐘就壞死了，來不及凋亡",
+   "已經死了",
+   "後期"
+  ],
+  "zh": "缺血後，發炎和凋亡比較會發生在哪一區？",
+  "ozh": [
+   "半影區",
+   "核心",
+   "梗塞區",
+   "組織修復"
+  ]
+ },
+ {
+  "id": "nd-stro-o166",
+  "source": "歷屆考古",
+  "num": 60,
+  "stem": "Which is(are) the possible cause(s) of SAH?",
+  "options": [
+   "Ruptured aneurysm",
+   "Arterial dissection",
+   "Non-aneurysmal perimesencephalic hemorrhage",
+   "Trauma",
+   "All of the above"
+  ],
+  "answer": 4,
+  "explain": "SAH 原因：外傷最多；自發的約八成五是**動脈瘤破**，再來是中腦周圍非動脈瘤性、動脈剝離。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "SAH 可能的原因是？",
+  "ozh": [
+   "動脈瘤破裂",
+   "動脈剝離",
+   "非動脈瘤性中腦周圍出血",
+   "外傷",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "nd-stro-o103",
+  "source": "歷屆考古 105",
+  "num": 34,
+  "stem": "關於腦中風的定義，下列何者描述錯誤？",
+  "options": [
+   "症狀發生快速",
+   "症狀持續不到 24 小時就自行恢復",
+   "需要排除非血管因素的其他疾病",
+   "症狀大部分是局部性神經學症狀（focal cerebral disturbance）"
+  ],
+  "answer": 1,
+  "explain": "24 小時內就好、影像也沒有梗塞的叫 **TIA**，不是中風。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "nd-stro-o31",
+  "source": "歷屆考古 106",
+  "num": 7,
+  "stem": "有關中風病人的照護，下列何者為非",
+  "options": [
+   "中風病人不論出血或阻塞有足夠的證據支持使用類固醇會比較好",
+   "輸液一般建議低糖或無糖",
+   "一般出血性腦中風的病人血壓建議控制在 140~160 mmHg",
+   "一般昏迷指數小於 8 時建議氣管插管"
+  ],
+  "answer": 0,
+  "explain": "中風**不用類固醇**，沒用又會感染、血糖高。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-stro-p1",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "The MR image is most suggestive of:",
+  "options": [
+   "A normal study",
+   "An acute stroke in the middle and anterior cerebral artery territory",
+   "A contusional brain",
+   "A hypertensive hemorrhage"
+  ],
+  "answer": 1,
+  "explain": "**DWI 上白＝水擴散受限**，急性中風幾分鐘到幾小時就看得到；要對照 **ADC 是黑的**才算數。**外側一大片是中大腦動脈（MCA）**，**靠中線那一條是前大腦動脈（ACA）**，兩條都堵，要想到**內頸動脈**出問題。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "左邊有一大片白",
+   "",
+   "挫傷多在額葉底部和顳葉尖端",
+   "高血壓出血在基底核，是一團血"
+  ],
+  "image": "assets/pic/dwi.svg",
+  "own": 1,
+  "sub": 1,
+  "zh": "這張 MRI 最像？",
+  "ozh": [
+   "正常",
+   "中大腦動脈和前大腦動脈區的急性中風",
+   "腦挫傷",
+   "高血壓性腦出血"
+  ],
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "nd-stro-p2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "這張腦部 CT（沒打顯影劑），左側（畫面右邊）有一條血管特別白。最可能是哪一條血管塞住？",
+  "options": [
+   "前大腦動脈（ant. cerebral artery）",
+   "中大腦動脈（middle cerebral artery）",
+   "後大腦動脈（post. cerebral artery）",
+   "基底動脈（basilar artery）"
+  ],
+  "answer": 1,
+  "explain": "血塊比流動的血更白，所以塞住的**中大腦動脈**會亮成一條線，叫 **dense MCA sign**，是中風**最早**的 CT 變化之一。對側**臉和手**無力，左邊再加上**失語**。",
+  "tags": [
+   "中風和腦出血"
+  ],
+  "why": [
+   "在兩個額葉中間",
+   "",
+   "往後繞到枕葉",
+   "在腦幹前面正中間"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg/960px-Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg",
+  "by": "Hellerhoff",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dens_media_sign_mit_Mediainfarkt_-_CCT_001.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題問控制臉部的皮質損傷是哪一條血管，答案一樣，改成看圖。"
+ }
+]

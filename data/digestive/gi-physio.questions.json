@@ -3,7 +3,7 @@
   "id": "dg-3-1",
   "source": "考古（生理一）",
   "num": 1,
-  "stem": "The major factor that protects the duodenal mucosa from damage by gastric acid is .",
+  "stem": "The major factor that protects the duodenal mucosa from damage by gastric acid is ____.",
   "options": [
    "The endogenous mucosal barrier of the duodenum",
    "Duodenal bicarbonate secretion",
@@ -27,7 +27,7 @@
   "id": "dg-3-2",
   "source": "考古（生理一）",
   "num": 2,
-  "stem": "The origin of electrical slow wave activity in gastrointestinal tract smooth muscle is .",
+  "stem": "The origin of electrical slow wave activity in gastrointestinal tract smooth muscle is ____.",
   "options": [
    "The myenteric plexus",
    "The smooth muscle of the circular muscle layer",
@@ -49,6 +49,13 @@
    "是執行的肌肉。",
    "只讓黏膜自己動。",
    ""
+  ],
+  "ozh": [
+   "The myenteric plexus",
+   "環肌層的平滑肌",
+   "縱肌層的平滑肌",
+   "The smooth muscle of the muscularis mucosa",
+   "The interstitial cells of Cajal"
   ]
  },
  {
@@ -76,6 +83,13 @@
    "要和內在因子結合，靠受體。",
    "是**大**球性貧血。",
    "只有**迴腸末端**。"
+  ],
+  "ozh": [
+   "人類的內在因子由胃腺的主細胞分泌",
+   "切除胃的病人吸收可能變差",
+   "靠被動擴散進入腸上皮細胞",
+   "吸收不良會造成小球性貧血",
+   "成人整條小腸都能吸收維生素 B12"
   ]
  },
  {
@@ -106,7 +120,7 @@
   "id": "dg-3-7",
   "source": "考古（生理一）",
   "num": 7,
-  "stem": "Atrophy of the pancreatic acinar cells occur in response to .",
+  "stem": "Atrophy of the pancreatic acinar cells occur in response to ____.",
   "options": [
    "Increased gastrin secretion",
    "Decreased sympathetic stimulation",
@@ -146,13 +160,19 @@
    "對，靠通道順著走。",
    "",
    "對，水和 CO₂ 靠碳酸酐酶給出 H⁺。"
+  ],
+  "ozh": [
+   "頂端膜的 H⁺–K⁺ ATPase 反向運輸是原發性主動運輸",
+   "頂端膜的 Cl⁻ 靠促進性擴散運輸",
+   "基底膜的 HCO₃⁻–Cl⁻ ATPase 反向運輸是原發性主動運輸",
+   "壁細胞的氫離子來自水的解離，再打到管腔"
   ]
  },
  {
   "id": "dg-3-9",
   "source": "考古（生理一）",
   "num": 9,
-  "stem": "The majority of hydrolysis of disaccharides occur by the actions of enzyme is found .",
+  "stem": "The majority of hydrolysis of disaccharides occur by the actions of enzyme is found ____.",
   "options": [
    "In the pancreatic juice",
    "In the brush border of the small intestine",
@@ -170,6 +190,13 @@
    "只有澱粉酶。",
    "沒有切醣的酵素。",
    "腸腔裡只到寡醣和雙醣。"
+  ],
+  "ozh": [
+   "In the pancreatic juice",
+   "小腸的刷狀緣",
+   "In saliva",
+   "In the gastric mucosa",
+   "In the lumen of the small intestine"
   ]
  },
  {
@@ -203,7 +230,7 @@
   "id": "dg-3-11",
   "source": "考古（生理一）",
   "num": 11,
-  "stem": "Regarding iron absorption, which of the statements below is incorrect? （有點不確定答案跟選項的實際句子）",
+  "stem": "Regarding iron absorption, which of the statements below is incorrect?",
   "options": [
    "Vitamin C helps in iron absorption.",
    "Iron absorption is conducted through transport by certain transporters.",
@@ -218,13 +245,21 @@
    "對，DMT1、ferroportin。",
    "對，運鐵蛋白和鐵蛋白。",
    ""
-  ]
+  ],
+  "zh": "關於鐵的吸收，下列何者錯誤？",
+  "ozh": [
+   "維生素 C 幫助鐵吸收",
+   "鐵靠特定的運輸蛋白吸收",
+   "鐵在血漿主要以三價鐵（Fe³⁺）的形式儲存和運送",
+   "鐵主要以三價鐵（Fe³⁺）的形式吸收"
+  ],
+  "note": "這題是考後回想的，題目和選項的句子可能和考卷不完全一樣。"
  },
  {
   "id": "dg-3-12",
   "source": "考古（生理一）",
   "num": 12,
-  "stem": "Cholera toxin causes diarrhea by activating .（有點忘記詳細選項）",
+  "stem": "Cholera toxin causes diarrhea by activating ____.",
   "options": [
    "electrogenic Na+ absorption from the colon",
    "cAMP-activated intestinal Cl–secretion",
@@ -239,13 +274,21 @@
    "",
    "這條不受影響，所以能喝補液。",
    "是被**抑制**。"
-  ]
+  ],
+  "zh": "霍亂毒素活化什麼而造成腹瀉？",
+  "ozh": [
+   "大腸的產電性 Na⁺ 吸收",
+   "cAMP 活化的小腸 Cl⁻ 分泌",
+   "小腸的 Na⁺−葡萄糖偶聯吸收",
+   "小腸的 Na⁺/H⁺ 交換"
+  ],
+  "note": "這題是考後回想的，題目和選項的句子可能和考卷不完全一樣。"
  },
  {
   "id": "dg-3-13",
   "source": "考古（生理一）",
   "num": 13,
-  "stem": "Dietary fat, after being processed, is extruded from the mucosal cells of the gastrointestinal tract into the lymphatic ducts in the form of .",
+  "stem": "Dietary fat, after being processed, is extruded from the mucosal cells of the gastrointestinal tract into the lymphatic ducts in the form of ____.",
   "options": [
    "Monoglycerides",
    "diglycerides",
@@ -272,7 +315,7 @@
   "id": "dg-3-14",
   "source": "考古（生理一）",
   "num": 14,
-  "stem": "Removal of the terminal ileum will result in .",
+  "stem": "Removal of the terminal ileum will result in ____.",
   "options": [
    "a decrease in absorption of amino acids",
    "an increase in the absorption of iron",
@@ -293,6 +336,13 @@
    "會**減少**。",
    "會**增加**。",
    ""
+  ],
+  "ozh": [
+   "胺基酸吸收減少",
+   "鐵吸收增加",
+   "腸肝循環裡的膽酸濃度上升",
+   "糞便的脂肪減少",
+   "糞便的水分增加"
   ]
  },
  {
@@ -315,6 +365,12 @@
    "原題選項遺失，無法判斷。",
    "是**分泌**，換 Cl⁻ 進來。",
    "是**分泌**。"
+  ],
+  "ozh": [
+   "Na⁺ 在大腸是淨吸收",
+   "選項遺失",
+   "HCO₃⁻ 在大腸是淨吸收",
+   "K⁺ 在大腸是淨吸收"
   ]
  },
  {
@@ -363,7 +419,7 @@
   "id": "dg-4-3",
   "source": "考古（生理二）",
   "num": 3,
-  "stem": "As compared to long-chain fatty acids, medium-chain fatty acids .",
+  "stem": "As compared to long-chain fatty acids, medium-chain fatty acids ____.",
   "options": [
    "are also packaged as chylomicrons",
    "can be used as a source of calories in patients with malabsorption disease",
@@ -381,13 +437,20 @@
    "飲食裡以長鏈為主。",
    "比較**水溶**。",
    "直接進門靜脈。"
+  ],
+  "ozh": [
+   "也包成乳糜微粒",
+   "可以當吸收不良病人的熱量來源",
+   "在飲食裡比較多",
+   "比較不溶於水",
+   "也經淋巴回到循環"
   ]
  },
  {
   "id": "dg-4-4",
   "source": "考古（生理二）",
   "num": 4,
-  "stem": "Short-chain fatty acid absorption occurs almost exclusively from the .",
+  "stem": "Short-chain fatty acid absorption occurs almost exclusively from the ____.",
   "options": [
    "Stomach",
    "Duodenum",
@@ -642,6 +705,13 @@
    "最多的是**胃期**。",
    "是**抑制**。",
    ""
+  ],
+  "ozh": [
+   "pepsin 在 pH 3 以下會失去活性",
+   "enterooxyntin 是抑制胃酸分泌的小腸荷爾蒙",
+   "胃酸分泌在頭期最多",
+   "體抑素會增加胃竇 G 細胞釋放胃泌素",
+   "十二指腸潰瘍病人的最大胃酸分泌量可能增加"
   ]
  },
  {
@@ -690,6 +760,13 @@
    "是**次級**膽酸。",
    "",
    "兩性，結合後溶得不錯。"
+  ],
+  "ozh": [
+   "和甘胺酸結合後，膽酸更容易被動吸收",
+   "膽酸約占膽汁總溶質的 80%",
+   "去氧膽酸和石膽酸是初級膽酸",
+   "膽酸的合成由微粒體酵素 7α-hydroxylase 催化",
+   "膽酸基本上不溶於水"
   ]
  },
  {
@@ -738,6 +815,13 @@
    "在**空腹**時。",
    "是分節運動。",
    "和 **motilin** 有關。"
+  ],
+  "ozh": [
+   "只發生在小腸",
+   "需要完整的內在神經系統才能協調地往下傳",
+   "是食物撐開小腸造成的",
+   "把腸內容物和膽汁、消化酵素混合",
+   "和血漿胃泌素的週期性上升有關"
   ]
  },
  {
@@ -762,6 +846,13 @@
    "是減慢。",
    "是上升。",
    ""
+  ],
+  "ozh": [
+   "增加胃酸分泌",
+   "減少胰臟的重碳酸鹽分泌",
+   "加快固體的胃排空",
+   "降低血中 CCK",
+   "增加小腸的分節運動"
   ]
  },
  {
@@ -786,6 +877,13 @@
    "",
    "對，但在人體抑制胃的作用較弱。",
    "C 就是錯的。"
+  ],
+  "ozh": [
+   "和血糖上升一樣，會加強胰島素釋放、增加同化作用",
+   "由十二指腸和空腸的 K 細胞分泌",
+   "有大量胺基酸時，抑制胃排空",
+   "屬於腸抑胃素的一員",
+   "None of these answers"
   ]
  },
  {
@@ -834,6 +932,13 @@
    "是**大腸**。",
    "",
    "不受影響，所以能喝補液。"
+  ],
+  "ozh": [
+   "大部分的水和電解質來自喝進去的液體",
+   "小腸和大腸的吸收能力差不多",
+   "鉀在迴腸是淨分泌",
+   "食糜在十二指腸達到滲透平衡",
+   "霍亂毒素抑制和鈉偶聯的養分運輸"
   ]
  },
  {
@@ -882,6 +987,13 @@
    "是分泌性或運輸缺陷。",
    "是分泌性。",
    "哪一段都可能。"
+  ],
+  "ozh": [
+   "特徵是糞便滲透壓上升",
+   "是隱窩細胞分泌增加造成的",
+   "是電中性鈉吸收減少造成的",
+   "是細菌毒素造成的",
+   "只發生在大腸"
   ]
  },
  {
@@ -954,6 +1066,13 @@
    "不用。",
    "走門靜脈。",
    "不太需要。"
+  ],
+  "ozh": [
+   "比長鏈脂肪酸更溶於水",
+   "在腸上皮細胞裡用來重新合成三酸甘油酯",
+   "包成乳糜微粒",
+   "經淋巴運送",
+   "腸上皮細胞吸收前要先乳化"
   ]
  },
  {
@@ -1074,6 +1193,13 @@
    "有明顯作用。",
    "gastrin 走 Ca²⁺，不靠這條。",
    "幫浦變慢，鉀的運送也變少。"
+  ],
+  "ozh": [
+   "同時抑制胃泌素和乙醯膽鹼引起的胃酸分泌",
+   "抑制胃泌素引起的、但不抑制進食引起的胃酸分泌",
+   "對胃泌素或進食引起的胃酸分泌都沒有影響",
+   "阻止胃泌素活化腺苷酸環化酶",
+   "增加胃壁細胞的鉀運輸"
   ]
  },
  {
@@ -1242,6 +1368,13 @@
    "",
    "多半打嗝出來。",
    "很少。"
+  ],
+  "ozh": [
+   "HCO₃⁻ 和 H⁺ 作用放出的 CO2",
+   "Diffusion from the blood",
+   "細菌把沒消化的寡糖發酵",
+   "Swallowed atmospheric air",
+   "Air pockets within food stuffs"
   ]
  },
  {
@@ -1266,6 +1399,13 @@
    "沒有關係。",
    "",
    "酸不變，gastrin 也不變。"
+  ],
+  "ozh": [
+   "胃的順應性降低",
+   "最大胃酸分泌量增加",
+   "基礎胃酸分泌量增加",
+   "固體的胃排空變快",
+   "血清胃泌素上升"
   ]
  },
  {
@@ -1290,6 +1430,13 @@
    "是分泌。",
    "是分泌。",
    "是**負**的。"
+  ],
+  "ozh": [
+   "大腸的 Na⁺ 吸收受荷爾蒙（醛固酮）控制",
+   "膽酸會促進大腸吸收水分",
+   "HCO₃⁻ 在大腸是淨吸收",
+   "K⁺ 在大腸是淨吸收",
+   "大腸管腔的電位是正的"
   ]
  },
  {
@@ -1314,6 +1461,13 @@
    "atropine 會擋住 ACh，減弱。",
    "",
    "Oddi 這時要**放鬆**。"
+  ],
+  "ozh": [
+   "高脂的一餐會抑制它",
+   "十二指腸有胺基酸會抑制它",
+   "atropine 會刺激它",
+   "它是對膽囊收縮素的反應",
+   "它和 Oddi 括約肌同時收縮"
   ]
  },
  {
@@ -1338,6 +1492,13 @@
    "",
    "膽囊收縮主要靠脂肪和 CCK。",
    "不會。"
+  ],
+  "ozh": [
+   "減少胰臟分泌重碳酸鹽",
+   "增加胃酸分泌",
+   "減慢胃排空",
+   "增加膽囊收縮",
+   "增加 Oddi 括約肌收縮"
   ]
  },
  {
@@ -1409,6 +1570,13 @@
    "對。",
    "對，腸內分泌細胞自己會偵測。",
    ""
+  ],
+  "ozh": [
+   "在消化道的壁上",
+   "They include chemoreceptors, osmoreceptors, and mechanoreceptors",
+   "可以把訊息傳到中樞神經系統的整合中心，或腸神經叢",
+   "可以是內分泌細胞",
+   "They only activate feedforward pathways"
   ]
  },
  {
@@ -1433,6 +1601,13 @@
    "和無氧代謝無關，那是乳酸。",
    "是從脂肪酸變來的，不變回去。",
    "酮體不能變葡萄糖。"
+  ],
+  "ozh": [
+   "是胺基酸代謝的廢物，要由腎臟排出",
+   "可以給腦當能量來源",
+   "是無氧代謝的副產物",
+   "變成脂肪酸釋放到血中",
+   "經糖質新生用來合成葡萄糖"
   ]
  },
  {
@@ -1547,6 +1722,12 @@
    "漿液半月是分泌的細胞，不是改造。",
    "由腺泡做，管子只是通過。",
    ""
+  ],
+  "ozh": [
+   "在紋狀管的管腔形成",
+   "由漿液半月修改",
+   "在閏管的管腔形成",
+   "由分泌腺泡的腺泡細胞製造"
   ]
  },
  {
@@ -1594,6 +1775,12 @@
    "對。",
    "對。",
    "對，由細菌做。"
+  ],
+  "ozh": [
+   "不溶於水",
+   "在肝臟製造",
+   "膽紅素和葡萄糖醛酸結合",
+   "在腸道變成尿膽素原"
   ]
  },
  {

@@ -1,0 +1,835 @@
+[
+ {
+  "id": "mu-glom-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "尿沉渣看到變形紅血球和紅血球圓柱。血從哪來？",
+  "options": [
+   "腎絲球",
+   "輸尿管",
+   "膀胱",
+   "尿道"
+  ],
+  "answer": 0,
+  "explain": "擠過**濾網**被壓得變形。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "",
+   "正常形狀。",
+   "紅血球形狀正常。",
+   "正常形狀。"
+  ]
+ },
+ {
+  "id": "mu-glom-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "4 歲男孩眼皮和腳腫，尿蛋白 4+，沒有血尿，血壓和肌酸酐正常。下一步？",
+  "options": [
+   "馬上腎切片",
+   "抗生素",
+   "洗腎",
+   "給類固醇"
+  ],
+  "answer": 3,
+  "explain": "小孩八成是**微小變化**。沒效或不典型才切片。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "小孩先試藥。",
+   "不是感染。",
+   "腎功能正常。",
+   ""
+  ]
+ },
+ {
+  "id": "mu-glom-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "哪一個腎絲球腎炎「補體正常」？",
+  "options": [
+   "鏈球菌後",
+   "IgA 腎病",
+   "狼瘡",
+   "MPGN"
+  ],
+  "answer": 1,
+  "explain": "**IgA、抗 GBM、ANCA** 補體正常。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "C3 低。",
+   "",
+   "C3、C4 低。",
+   "C3 低。"
+  ]
+ },
+ {
+  "id": "mu-glom-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "60 歲男性三週內肌酸酐從 1.0 升到 5.2，咳血，螢光染色沿基底膜一條線。最急的治療？",
+  "options": [
+   "觀察",
+   "抗生素",
+   "血漿置換加類固醇和 cyclophosphamide",
+   "只給 ACEI，兩週後回診看蛋白尿"
+  ],
+  "answer": 2,
+  "explain": "**抗 GBM 病**，把抗體洗掉。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "幾天就永久洗腎。",
+   "不是感染。",
+   "",
+   "太慢。"
+  ]
+ },
+ {
+  "id": "mu-glom-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "關於體染色體顯性多囊腎，哪一項錯誤？",
+  "options": [
+   "新生兒就會因肺發育不良死亡",
+   "可能合併腦動脈瘤",
+   "肝囊腫很常見",
+   "多由 PKD1 突變造成"
+  ],
+  "answer": 0,
+  "explain": "那是**體隱性（ARPKD）**。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "",
+   "對。",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "mu-glom-o12",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "Diffuse effacement of foot processes of visceral epithelial cell are pathologic findings of which type of glomerulonephritis ?",
+  "options": [
+   "Focal segmental glomerulonephritis",
+   "Membranous nephropathy",
+   "Minimal change disease",
+   "Membranoproliferative glomerulonephritis"
+  ],
+  "answer": 2,
+  "explain": "微小變化病：光學顯微鏡看起來正常，**電子顯微鏡才看到足突整片抹平**。小孩最多，類固醇很有效。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "局部、部分腎絲球硬化",
+   "基底膜變厚、釘子（spike）",
+   "",
+   "雙軌，補體低"
+  ],
+  "zh": "上皮細胞足突瀰漫性抹平，是哪一種腎絲球病？",
+  "ozh": [
+   "局部節段性腎絲球硬化",
+   "膜性腎病",
+   "微小變化病",
+   "膜增生性腎絲球腎炎"
+  ]
+ },
+ {
+  "id": "mu-glom-o14",
+  "source": "歷屆考古 103",
+  "num": 6,
+  "stem": "A 49-year-old man presents with an unremarkable history. Six months ago, his serum creatinine was 0.9mg/dl. He presents with 2+ pitting edema to the knees and proteinuria （3+）. Which one of the following is the most likely diagnosis?",
+  "options": [
+   "Nephrotic syndrome",
+   "Nephritic syndrome",
+   "Chronic kidney disease",
+   "Acute renal failure"
+  ],
+  "answer": 0,
+  "explain": "水腫＋大量蛋白尿、腎功能還好：先想**腎病症候群**。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "",
+   "要有血尿、高血壓、少尿",
+   "要超過 3 個月腎功能差",
+   "肌酸酐會快速上升"
+  ],
+  "zh": "49 歲男性，半年前肌酸酐 0.9，現在兩腳水腫到膝、蛋白尿 3+。最可能是？",
+  "ozh": [
+   "腎病症候群",
+   "腎炎症候群",
+   "慢性腎臟病",
+   "急性腎衰竭"
+  ]
+ },
+ {
+  "id": "mu-glom-o28",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "有關 multiple myeloma 造成之 renal disease，下列何者為非?",
+  "options": [
+   "Treat the underlying disease of multiple myeloma 對腎臟預後並沒有影響",
+   "會出現 acute tubulointerstitial nephritis",
+   "可能會造成 light-chain deposition disease",
+   "對於老年人有不明的急性腎衰竭，排除其他原因後，要考慮此病"
+  ],
+  "answer": 0,
+  "explain": "骨髓瘤腎要趕快**把輕鏈壓下來**，治好本病腎才會好。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o36",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "關於 ARPKD 的臨床表現，下列何者錯誤？",
+  "options": [
+   "多數 ARPKD 患者有高血壓",
+   "多數患者於出生後一歲之內即診斷出來",
+   "會侵犯肝臟造成食道靜脈瘤出血",
+   "泌尿道感染為其常見之表現，且為新生兒時期之主要死因"
+  ],
+  "answer": 3,
+  "explain": "ARPKD 新生兒死因是**肺發育不全**（羊水少），不是感染。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "mu-glom-o45",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "A 26-year-old woman was found to have microscopic hematuria at physical examination. Which one of the following tests would you recommend be done next?",
+  "options": [
+   "An intravenous pyelogram",
+   "The ratio of urinary albumin to total protein in a random urine specimen",
+   "Check serum IgA, C3 and C4 levels",
+   "Arrange CT scan of kidney"
+  ],
+  "answer": 1,
+  "explain": "顯微血尿先看**有沒有蛋白尿**、紅血球變不變形，分是腎絲球還是泌尿道的。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "年輕女性不用先打顯影劑",
+   "",
+   "有蛋白尿再驗",
+   "輻射大，不是第一步"
+  ],
+  "zh": "26 歲女性健檢發現顯微血尿。下一步建議哪個檢查？",
+  "ozh": [
+   "靜脈腎盂攝影",
+   "隨機尿的白蛋白和總蛋白比",
+   "血清 IgA、C3、C4",
+   "腎臟 CT"
+  ]
+ },
+ {
+  "id": "mu-glom-o49",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "Diagnostic criteria of nephrotic syndrome include the following events, except",
+  "options": [
+   "Hypoalbuminemia",
+   "Hematuria",
+   "Hyperlipidemia",
+   "Nephrotic range proteinuria and edema"
+  ],
+  "answer": 1,
+  "explain": "腎病症候群四樣：**蛋白尿 >3.5 g、白蛋白低、水腫、血脂高**。血尿是腎炎。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "腎病症候群的診斷條件，除了？",
+  "ozh": [
+   "低白蛋白",
+   "血尿",
+   "高血脂",
+   "大量蛋白尿和水腫"
+  ]
+ },
+ {
+  "id": "mu-glom-o57",
+  "source": "歷屆考古 105",
+  "num": 34,
+  "stem": "Which of the following is not the definition of malignant hypertension?",
+  "options": [
+   "Sudden, uncontrolled elevation of blood pressure（diastolic blood pressure often＞130mmHg）",
+   "Association of acute progressive deterioration of renal function",
+   "Accompanied with malignant illness, for example：lung cancer",
+   "May be accompanied by papilloedema",
+   "May be accompanied by acute pulmonary edema"
+  ],
+  "answer": 2,
+  "explain": "惡性高血壓的「惡性」是**血管快速壞**：血壓很高、視乳突水腫、腎功能急掉。和癌無關。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是惡性高血壓的定義？",
+  "ozh": [
+   "血壓突然很高（舒張壓常 >130）",
+   "腎功能急速惡化",
+   "合併癌症，例如肺癌",
+   "可有視乳突水腫",
+   "可有急性肺水腫"
+  ]
+ },
+ {
+  "id": "mu-glom-o58",
+  "source": "歷屆考古 105",
+  "num": 36,
+  "stem": "關於自體顯性多囊性腎疾病（ADPKD），下列敘述何者錯誤？",
+  "options": [
+   "在臺灣末期腎病病因約有 3%是因 ADPKD 所致",
+   "確診 ADPKD 絕大部分靠家族史和超音波即可，不需要靠 GENE 檢驗",
+   "腎囊泡總體積與腎功能惡化速度成負相關性",
+   "ADPKD 約有 10%病人會侵犯顱內血管產生血管瘤"
+  ],
+  "answer": 2,
+  "explain": "ADPKD 的**腎總體積愈大，腎功能掉愈快**（正相關）。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-glom-o60",
+  "source": "歷屆考古 105",
+  "num": 38,
+  "stem": "關於 ADPKD 的致病機轉和治療，下列敘述何者錯誤？",
+  "options": [
+   "ADPKD 致病機轉是 Vasopressin-mediated cyclic AMP elevation",
+   "ADPKD 病人確定診斷就應開始服用 Tolvaptan（vasopressin V2 antagonist）",
+   "ADPKD 病人一旦出現 cyst infection 首選抗生素是 trimethoprim-sulfamethoxazole 或 fluoroquinolone 類藥物",
+   "ADPKD 病人服用 Tolvaptan 應定期追蹤肝功能"
+  ],
+  "answer": 1,
+  "explain": "Tolvaptan 只給**長得快、會惡化**的 ADPKD，不是確診就吃。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-glom-o10",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Henoch–Schönlein purpura is characterized by the following, except?",
+  "options": [
+   "Petechial rash on the extremities",
+   "Arthropathy and abdominal pain",
+   "IgA nephropathy",
+   "Focal segmental glomerulosclerosis"
+  ],
+  "answer": 3,
+  "explain": "HSP（IgA 血管炎）：**下肢紫斑、關節痛、肚子痛、IgA 腎炎**。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "Henoch–Schönlein 紫斑的特徵，除了？",
+  "ozh": [
+   "四肢紫斑",
+   "關節痛、腹痛",
+   "IgA 腎病",
+   "局部節段性腎絲球硬化"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o24",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "下列有關 tubulointerstitial disease 何者為非?",
+  "options": [
+   "Acute tubulointerstitial disease 有可能因病毒感染而引起",
+   "Tubulointerstitial disease 可能伴隨出現 hyperchloremic acidosis",
+   "Tubulointerstitial disease 伴隨出現的蛋白尿通常在 1g/day 以上",
+   "Tubulointerstitial disease 是指疾病影響 renal tubulointerstitial 部分遠較 glomerulus or vascular 明顯"
+  ],
+  "answer": 2,
+  "explain": "間質病的蛋白尿**少（每天 <1 g）**，因為腎絲球沒壞。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o26",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "下列有關 Chronic tubulointerstitial disease 何者為非?",
+  "options": [
+   "Analgesic nephropathy results from cumulative effect of combination of analgesic agents",
+   "Chronic tubulointerstitial disease can occur with systemic disease, including Sjogren’s disease and lupus nephritis",
+   "Lithium 和 lead 都會引起 chronic tubulointerstitial disease",
+   "Aristolochic acid nephropathy 造成的 anemia 和 azotemia 程度不成比例，通常較輕微"
+  ],
+  "answer": 3,
+  "explain": "馬兜鈴酸腎病的**貧血特別重**，和腎功能不成比例；還會長泌尿上皮癌。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o27",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "以下有關 renal tubule 功能失調引起的疾病，何者為是?",
+  "options": [
+   "Damage to proximal tubular reabsorption of glucose, bicarbonate, phosphate→Fanconi syndrome",
+   "Obliteration of microvasculature and obstruction of tubules→reduce GFR",
+   "Damage to medullary tubules and vasculature→Polyuria",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "近端小管壞 → **Fanconi**（糖、磷、重碳酸都漏）；髓質壞 → 尿多、不能濃縮。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o32",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "Which of following is not commonly noted in patients with renovascular hypertension?",
+  "options": [
+   "Early or late onset hypertension（＜30 years of ＞50 years）",
+   "Poorly control blood pressure in treated essential hypertension",
+   "Presence of abnormal renal function",
+   "Duration of hypertension is often known for more than 10 years"
+  ],
+  "answer": 3,
+  "explain": "腎血管性高血壓：**<30 歲或 >50 歲突然發生、吃三種藥還壓不住、用 ACEI 後腎變差**。不會是十幾年的老高血壓。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "腎血管性高血壓的病人，哪一個不常見？",
+  "ozh": [
+   "很早或很晚才發生（<30 或 >50 歲）",
+   "原本控制好的高血壓變難控制",
+   "腎功能異常",
+   "高血壓已經超過 10 年"
+  ]
+ },
+ {
+  "id": "mu-glom-o34",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "關於 Autosomal dominant polycystic kidney disease（ADPKD），下列敘述何者錯誤？",
+  "options": [
+   "確診 ADPKD 絕大部分靠家族史和超音波即可，不需要靠 GENE 檢驗",
+   "ADPKD 約有 20%的腎元會形成 cyst",
+   "在台灣末期腎病病因約有 3%是因 ADPKD 所致",
+   "較易發生 Colonic diverticula"
+  ],
+  "answer": 1,
+  "explain": "ADPKD 每個細胞都帶基因，但只有**約 1–5%** 的腎元長成囊。還會有大腸憩室、肝囊腫、腦動脈瘤。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-glom-o35",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "下列何者還不能診斷為 autosomal dominant polycystic kidney disease（ADPKD）？",
+  "options": [
+   "ADPKD 家族史＋33y/o＋2 right renal cysts and 2 left renal cysts",
+   "ADPKD 家族史＋18y/o＋2 right renal cysts and 1 left renal cyst",
+   "ADPKD 家族史＋62y/o＋4 right renal cysts and 3 left renal cysts",
+   "ADPKD 家族史＋52y/o＋3 right renal cysts and 2 left renal cysts"
+  ],
+  "answer": 2,
+  "explain": "有家族史時的超音波標準：**15–39 歲共 3 顆、40–59 歲每邊 2 顆、60 歲以上每邊 4 顆**。62 歲左邊只有 3 顆，不夠。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "note": "原題的 B 是 18 歲、共 2 顆，那是舊標準。現在 15–39 歲要共 3 顆，所以改成 3 顆，讓答案只剩 C。"
+ },
+ {
+  "id": "mu-glom-o47",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "Which of the following is a non-pathological cause of proteinuria?",
+  "options": [
+   "Chronic kidney disease",
+   "Type II diabetes mellitus",
+   "Orthostatic proteinuria",
+   "Lupus nephritis"
+  ],
+  "answer": 2,
+  "explain": "**姿勢性蛋白尿**：站著有、躺著沒有，年輕人，沒事。發燒、運動後也會。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "腎臟真的壞了",
+   "糖尿病腎病，是病",
+   "",
+   "狼瘡腎炎，是病"
+  ],
+  "zh": "哪一個是非病理性的蛋白尿？",
+  "ozh": [
+   "慢性腎臟病",
+   "第二型糖尿病",
+   "姿勢性蛋白尿",
+   "狼瘡腎炎"
+  ]
+ },
+ {
+  "id": "mu-glom-o11",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Nephrotic syndrome are characterized by the following event, except ?",
+  "options": [
+   "Hypoalbuminemia and edema",
+   "Hyperlipidemia",
+   "Bleeding tendency",
+   "Hypercoagulability and thromboembolism"
+  ],
+  "answer": 2,
+  "explain": "腎病症候群會尿掉 antithrombin III，所以**容易血栓**（腎靜脈），不是容易流血。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "腎病症候群的特徵，除了？",
+  "ozh": [
+   "低白蛋白、水腫",
+   "高血脂",
+   "容易出血",
+   "高凝血、血栓"
+  ]
+ },
+ {
+  "id": "mu-glom-o13",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "Poor prognostic factors of focal segmental glomerulosclerosis include the following event, except ?",
+  "options": [
+   "Hypertension",
+   "Abnormal renal function",
+   "Persistent heavy proteinuria",
+   "Microscopic hematuria"
+  ],
+  "answer": 3,
+  "explain": "FSGS 預後差：**高血壓、腎功能已經差、一直大量蛋白尿、間質纖維化**。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "FSGS 預後不好的因子，除了？",
+  "ozh": [
+   "高血壓",
+   "腎功能異常",
+   "持續大量蛋白尿",
+   "顯微血尿"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o30",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Hemolytic Uremic syndrome（HUS）is one of causes of microvascular injury to the kidney, which of the following description in relation to HUS is correct?",
+  "options": [
+   "HUS is accompanied with thrombocytopenia, microangiopathic hemolysis, microhematuria and significant renal failure.",
+   "Atypical presentation of HUS has good renal outcome, majority of patients suffered from diarrhea associated HUS, often has better prognosis than occurred in children.",
+   "HUS is a life-threatening disease, but in adults who suffered from diarrhea associated HUS, often has better prognosis than occurred in children.",
+   "Drug commonly induce HUS is non-steroidal anti-inflammatory drugs（NSAIDs）."
+  ],
+  "answer": 0,
+  "explain": "HUS：**碎紅血球溶血、血小板低、腎衰竭**。大腸桿菌 O157 引起的小孩多半會好，非典型（補體）的預後差。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "",
+   "非典型預後**差**，多半沒腹瀉",
+   "大人比小孩**差**",
+   "常見的藥是 mitomycin、CNI、ticlopidine，不是 NSAID"
+  ],
+  "zh": "關於溶血性尿毒症候群（HUS），哪一句對？",
+  "ozh": [
+   "會有血小板低、碎紅血球溶血、顯微血尿和明顯腎衰竭",
+   "非典型的腎預後好，多半有腹瀉",
+   "很致命，但成人腹瀉型預後比小孩好",
+   "常見的藥物原因是 NSAID"
+  ],
+  "note": "原題的 A 寫 consumptive coagulopathy。HUS 用掉的是血小板，**PT、aPTT 多半正常**；凝血因子也用光的是 DIC，所以改掉。",
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o50",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "Mechanism of hypercoagulability in nephrotic syndrome include the following events, except",
+  "options": [
+   "Increased factor V, factor VII",
+   "Increased fibrinogen, von Willebrand factor",
+   "Decreased antithrombin III",
+   "Increased plasminogen, protein S"
+  ],
+  "answer": 3,
+  "explain": "尿掉的是**抗凝血的**（antithrombin III、protein S、plasminogen），肝又多做 fibrinogen，所以血栓。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "腎病症候群高凝血的機轉，除了？",
+  "ozh": [
+   "第五、第七因子增加",
+   "fibrinogen、vWF 增加",
+   "antithrombin III 減少",
+   "plasminogen、protein S 增加"
+  ]
+ },
+ {
+  "id": "mu-glom-o31",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Which of the following is not a cause of renal vein thrombosis?",
+  "options": [
+   "Use of antiplatelet agents",
+   "Invasion by renal cell carcinoma",
+   "Vascular compression externally by tumor, lymph nodes or aortic aneurysm",
+   "Nephrotic syndrome with hypercoagulable state"
+  ],
+  "answer": 0,
+  "explain": "抗血小板藥不會造成腎靜脈血栓。會的是**腎病症候群（膜性最多）、腎癌長進靜脈、外面壓迫**。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是腎靜脈血栓的原因？",
+  "ozh": [
+   "用抗血小板藥",
+   "腎細胞癌侵犯",
+   "腫瘤、淋巴結或主動脈瘤從外面壓",
+   "腎病症候群的高凝血"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o33",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "Which of the following in description of thrombotic thrombocytopenic purpura TTP is not correct?",
+  "options": [
+   "The thienopyridine derivatives, including ticlopidine, clopidogrel are rare causes of TTP.",
+   "The incidence of TTP is increased in patients with herpes zoster infections.",
+   "The incidence of TTP is increased in patients with autoimmune disorders such as systemic lupus erythematosus, due to a propensity to develop autoantibodies.",
+   "The antiphospholipid syndrome is also associated with microangiopathic disorders that resemble TTP in many respects."
+  ],
+  "answer": 1,
+  "explain": "和 TTP 有關的感染是 **HIV**，不是帶狀疱疹。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 TTP，哪一句不對？",
+  "ozh": [
+   "Ticlopidine、clopidogrel 是少見原因",
+   "帶狀疱疹感染的人比較多",
+   "狼瘡等自體免疫病比較多，因為會產生抗體",
+   "抗磷脂症候群也有很像的微血管病變"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o25",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "以下有關 tubulointerstitial nephritis，何者為是?",
+  "options": [
+   "Tubulointerstitial nephritis 和 glomerulonephritis 都是獨立發生，不可能會同時存在",
+   "若有 fever, rash, peripheral eosinophilia, and oliguric renal failure 的症狀，要考慮是否有 allergic interstitial nephritis 的可能",
+   "Vesicoureteral reflux and nephropathy 是兒童的疾病，長大後不影響腎功能",
+   "以上皆非"
+  ],
+  "answer": 1,
+  "explain": "**發燒、疹子、嗜酸性球、腎變差**，又剛吃新藥：過敏性間質腎炎。先停藥。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "可以同時有",
+   "",
+   "反流會留下疤，長大可能高血壓、腎衰竭",
+   "B 對"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-glom-o29",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Which of the following in related to renal vascular injury is correct?",
+  "options": [
+   "Essential hypertension accounted for less than 5% cases of hypertension.",
+   "Fibromuscular dysplasia is one of the common causes of renal artery stenosis in elderly males.",
+   "20% of cardiac output drains blood to the kidneys, any vascular injury to the kidney would result in devastating event.",
+   "Doppler ultrasound is the golden standard method in diagnosis of renal artery stenosis."
+  ],
+  "answer": 2,
+  "explain": "兩顆腎吃掉**心輸出的 20%**，血管一傷就很嚴重。",
+  "tags": [
+   "腎絲球病、血尿和蛋白尿"
+  ],
+  "why": [
+   "本態性占九成以上",
+   "FMD 是**年輕女性**；老人是動脈硬化",
+   "",
+   "黃金標準是血管攝影"
+  ],
+  "zh": "關於腎血管傷害，哪一句對？",
+  "ozh": [
+   "本態性高血壓不到高血壓的 5%",
+   "肌纖維發育不良是老年男性腎動脈狹窄的常見原因",
+   "心輸出量 20% 流到腎，血管受傷會很嚴重",
+   "都卜勒超音波是診斷腎動脈狹窄的黃金標準"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ }
+]

@@ -136,5 +136,241 @@
    "不是。",
    "不是它。"
   ]
+ },
+ {
+  "id": "px-psyc-o0",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "下列有關中樞神經興奮劑之敘述何者不正確？",
+  "options": [
+   "Doxapram 能活化周邊頸動脈化學受體（peripheral carotid chemoreceptor），常用為麻醉後的呼吸興奮劑",
+   "安非他命（amphetamine）能夠用來治療過動症（ADHD）以及嗜睡症（narcolepsy）",
+   "Theophylline 能夠促進支氣管平滑肌收縮",
+   "Psilocybin（裸蓋菇鹼）的化學結構與 serotonin 類似，能夠活化 5-HT2A receptor",
+   "Cocaine 使用過量會造成 seizure 與 cardiac arrhythmia"
+  ],
+  "answer": 2,
+  "explain": "**Theophylline 放鬆**支氣管（擋 PDE 和 adenosine 受體），也會讓腦子興奮。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "這句是對的",
+   "這句是對的",
+   "",
+   "這句是對的",
+   "這句是對的"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "px-psyc-o1",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "下列關於迷幻藥（Hallucinogens）之藥理作用機轉，何者錯誤？",
+  "options": [
+   "Lysergic acid diethylamide（LSD）屬於 serotonin receptor agonist",
+   "△9-tetrahydrocannabinol 能夠抑制 presynaptic CB1 receptor，減少 GABA 釋放",
+   "Phencyclidine（PCP）能夠抑制 monoamine reuptake",
+   "MDMA 能夠促進 serotonin 釋放，抑制其 reuptake",
+   "Mescaline（仙人掌毒鹼）屬於 5-HT2A 的 partial agonist"
+  ],
+  "answer": 1,
+  "explain": "大麻的 **THC 是「活化」CB1**，讓前面的神經少放 GABA；不是抑制 CB1。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "這句是對的",
+   "",
+   "PCP 主要是擋 NMDA 受體，也會擋單胺回收",
+   "這句是對的",
+   "這句是對的"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "px-psyc-o60",
+  "source": "歷屆考古 103",
+  "num": 27,
+  "stem": "Which of the following pairs of adverse effects of typical antipsychotic drugs and their mechanisms is incorrect?",
+  "options": [
+   "Drowsiness by histamine receptor blockade",
+   "Dry mouth and blurred vision by muscarinic receptor blockade",
+   "Extrapyramidal motor disorder by dopamine receptor blockade",
+   "Orthostatic hypotension by beta-1 adrenergic receptor blockade"
+  ],
+  "answer": 3,
+  "explain": "傳統抗精神病藥的姿勢性低血壓是擋 **α₁**，不是 β₁。想睡是擋組織胺，口乾是擋毒蕈鹼，手抖僵硬是擋多巴胺。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "這句是對的",
+   "這句是對的",
+   "這句是對的",
+   ""
+  ],
+  "zh": "傳統抗精神病藥的副作用和原因，哪一個配錯？",
+  "ozh": [
+   "想睡：擋組織胺受體",
+   "口乾、視力模糊：擋毒蕈鹼受體",
+   "錐體外症狀：擋多巴胺受體",
+   "姿勢性低血壓：擋 β₁ 受體"
+  ]
+ },
+ {
+  "id": "px-psyc-o61",
+  "source": "歷屆考古 103",
+  "num": 28,
+  "stem": "What is the major mechanism of antidepressants such as fluoxetine?",
+  "options": [
+   "Block the receptor of serotonin",
+   "Inhibition of MAO-A activity",
+   "Interference with transmembrane cation fluxes",
+   "Inhibition of serotonin reuptake"
+  ],
+  "answer": 3,
+  "explain": "Fluoxetine 是 SSRI：擋住 **serotonin 的回收**，不是擋受體。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "擋的是回收，不是受體",
+   "那是 MAO 抑制劑",
+   "鋰鹽比較像這樣",
+   ""
+  ],
+  "zh": "Fluoxetine 這類抗憂鬱劑主要怎麼作用？",
+  "ozh": [
+   "擋住 serotonin 受體",
+   "抑制 MAO-A",
+   "影響陽離子通過細胞膜",
+   "抑制 serotonin 回收"
+  ]
+ },
+ {
+  "id": "px-psyc-o65",
+  "source": "歷屆考古 103",
+  "num": 38,
+  "stem": "關於成癮藥物的治療，哪些敘述不正確？ 1. Suboxone 加入 naloxone，是為了避免病人用不正確的方式使用 buprenorphine 2. Methadone 治療鴉片成癮，是靠它代謝比較慢 3. Methadone 的成癮風險比 buprenorphine 低很多 4. Varenicline 是 opioid 受體的 partial agonist，可改善尼古丁成癮 5. Bupropion 是 opioid 受體的 partial antagonist，可用來戒海洛因",
+  "options": [
+   "1,2,5",
+   "3,4,5",
+   "3,5",
+   "1,3,4"
+  ],
+  "answer": 1,
+  "explain": "Methadone 成癮風險**比 buprenorphine 高**；varenicline 是**尼古丁受體**的部分促效劑；bupropion 用來**戒菸**，不是戒海洛因。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "1、2 是對的",
+   "",
+   "4 也是錯的",
+   "1 是對的"
+  ]
+ },
+ {
+  "id": "px-psyc-o66",
+  "source": "歷屆考古 103",
+  "num": 40,
+  "stem": "下列何者為 Rimonabant 在臨床上用來作為 Marijuana 成癮治療的藥理機轉？",
+  "options": [
+   "CB1 cannabinoid 接受體的 partial agonist",
+   "CB1 cannabinoid 接受體的 antagonist",
+   "CB1 cannabinoid 接受體的 full agonist",
+   "CB1 cannabinoid 接受體的 partial antagonist"
+  ],
+  "answer": 1,
+  "explain": "Rimonabant **擋住 CB1**，把大麻的作用壓下來；因為會憂鬱、想自殺，已經下市。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "它不會活化 CB1",
+   "",
+   "它是擋住，不是活化",
+   "它是完全擋住"
+  ],
+  "note": "原題的 C 是 inverse agonist。Rimonabant 擋住大麻，同時也是 inverse agonist，兩個都對，所以換掉。它只在研究裡用在大麻成癮，沒有正式核准。"
+ },
+ {
+  "id": "px-psyc-o81",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "下列關於安非他命(amphetamine)類藥物之敘述，何者錯誤",
+  "options": [
+   "促進神經末梢 monoamine 釋放",
+   "長期使用會有憂鬱沮喪、精神分裂等副作用",
+   "能夠用來治療過動症(ADHD)以及嗜睡症(narcolepsy)",
+   "能夠促進食慾",
+   "Atomoxetine 屬於非中樞興奮性藥物，能夠阻斷 norepinephrine reuptake，用來治療 ADHD。"
+  ],
+  "answer": 3,
+  "explain": "安非他命會讓人**沒胃口**，以前拿來減肥。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "這句是對的",
+   "這句是對的",
+   "這句是對的",
+   "",
+   "這句是對的"
+  ]
+ },
+ {
+  "id": "px-psyc-o110",
+  "source": "歷屆考古 105",
+  "num": 49,
+  "stem": "吸菸成癮可以用哪些方法或藥物治療？",
+  "options": [
+   "尼古丁貼片或嚼錠",
+   "Bupropion",
+   "Varenicline",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "戒菸三招：**尼古丁貼片或嚼錠、bupropion、varenicline**，都有用。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "有用，但不只這個",
+   "有用，但不只這個",
+   "有用，但不只這個",
+   ""
+  ],
+  "note": "原本的答案寫 A，但三種都是戒菸的標準治療，所以是「以上皆是」。"
+ },
+ {
+  "id": "px-psyc-o111",
+  "source": "歷屆考古 105",
+  "num": 51,
+  "stem": "下列有關濫用藥物的敘述，何者正確？",
+  "options": [
+   "成癮物質中，酒精屬於中樞神經興奮劑",
+   "Benzodiazepine 作用在離子性通道接受體",
+   "大麻受體是一種離子性通道",
+   "治療鴉片類藥物成癮（opioid dependence）的美沙冬（methadone）替代療法，一般口服建議每兩天投藥一次"
+  ],
+  "answer": 1,
+  "explain": "Benzodiazepine 作用在 **GABA-A，是離子通道**；大麻的受體是 **G 蛋白**那種；methadone 要**每天**吃。",
+  "tags": [
+   "憂鬱、思覺失調、躁鬱、成癮的藥"
+  ],
+  "why": [
+   "酒精是抑制劑",
+   "",
+   "CB1、CB2 是 G 蛋白耦合受體",
+   "每天一次，不是兩天一次"
+  ]
  }
 ]

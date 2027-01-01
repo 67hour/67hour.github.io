@@ -1,10 +1,10 @@
 # 題庫自動檢查報告
 
-產生日期：2026-12-31。由 `python3 tools/audit.py --write` 實際跑出來，請不要手改。
+產生日期：2027-01-01。由 `python3 tools/audit.py --write` 實際跑出來，請不要手改。
 
 **這份報告只檢查格式和前後是否一致。全部通過也不代表醫學內容正確。**
 
-檢查範圍：7778 題（校內 5378 題、國考 2400 題），228 章課文。
+檢查範圍：11142 題（校內 8742 題、國考 2400 題），327 章課文。
 
 | 檢查項目 | 數量 | 一定要修 |
 |---|---|---|
@@ -32,7 +32,7 @@
 | 重複題的答案互相矛盾 | 0 | 是 |
 | 缺詳解（校內） | 0 | 否，列出來人工看 |
 | 缺詳解（國考） | 0 | 否，列出來人工看 |
-| 題目重複收錄 | 21 | 否，列出來人工看 |
+| 題目重複收錄 | 25 | 否，列出來人工看 |
 
 ## 錯誤選項沒寫理由（19）
 
@@ -56,7 +56,7 @@
 - `nat-1/path/111-1-2-079`
 - `nat-1/path/113-1-2-077`
 
-## 題目重複收錄（21）
+## 題目重複收錄（25）
 
 - `micro-immuno/tumo/n38、nat-1/micro/111-1-2-021`
 - `musculoskeletal/muscle-physio/ms-9-10、musculoskeletal/muscle-physio/ms-16-44`
@@ -79,3 +79,7 @@
 - `renal-endo-repro/endo-anat/re-25-13、nat-1/histo/112-1-1-046`
 - `renal-endo-repro/endo-anat/re-25-15、nat-1/histo/111-1-1-046`
 - `renal-endo-repro/endo-anat/re-25-18、nat-1/physio/110-2-1-049`
+- `general-intro/over/gt-over-o1、nat-1/micro/111-1-2-013`
+- `general-intro/over/gt-over-o3、nat-1/pharm/111-1-2-061`
+- `general-intro/over/gt-over-o110、nat-1/path/111-1-2-077`
+- `general-intro/over/gt-over-o111、nat-1/path/111-2-2-077`

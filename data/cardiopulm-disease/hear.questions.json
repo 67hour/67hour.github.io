@@ -1,0 +1,779 @@
+[
+ {
+  "id": "cd-hear-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "60 歲男性運動心電圖陽性。哪一項解釋最對？",
+  "options": [
+   "可能有缺血，要再做影像或冠狀動脈檢查",
+   "已經確診冠狀動脈阻塞，不用再檢查",
+   "馬上裝支架",
+   "正常，不用管"
+  ],
+  "answer": 0,
+  "explain": "陽性只是**可能**。要看風險高低，再決定下一個檢查。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "",
+   "會有偽陽性。",
+   "要先看血管。",
+   "也不對。"
+  ]
+ },
+ {
+  "id": "cd-hear-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "胸痛一小時，V1～V4 ST 抬高。哪條血管塞了？",
+  "options": [
+   "後降枝",
+   "右冠狀動脈",
+   "左迴旋枝",
+   "左前降枝"
+  ],
+  "answer": 3,
+  "explain": "**LAD** 供應前壁和中隔前三分之二。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "下壁後面。",
+   "II、III、aVF。",
+   "I、aVL、V5、V6。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-hear-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "胸痛病人：ST 下壓，troponin 升高。診斷是？",
+  "options": [
+   "STEMI",
+   "NSTEMI",
+   "不穩定心絞痛",
+   "穩定心絞痛"
+  ],
+  "answer": 1,
+  "explain": "**有心肌死掉，但 ST 沒抬高**。用抗血小板、抗凝血，安排導管，不用血栓溶解；一直痛或血壓掉就要馬上做導管。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "ST 要抬高。",
+   "",
+   "troponin 正常。",
+   "運動才痛，troponin 正常。"
+  ]
+ },
+ {
+  "id": "cd-hear-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "STEMI 病人在鄉下醫院，轉到有導管室的醫院要三小時。發作一小時，沒有禁忌。最適合？",
+  "options": [
+   "轉院再說",
+   "只給 aspirin 觀察",
+   "先給血栓溶解再轉院",
+   "等 troponin 結果"
+  ],
+  "answer": 2,
+  "explain": "超過 **120 分鐘**到不了導管，就先溶栓。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "太久，心肌死掉。",
+   "不夠。",
+   "",
+   "ST 抬高就不用等。"
+  ]
+ },
+ {
+  "id": "cd-hear-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "下壁心肌梗塞第四天突然肺水腫、休克，心尖有新的全收縮期雜音。最可能是？",
+  "options": [
+   "後內側乳突肌斷裂",
+   "心室中隔破裂",
+   "Dressler 症候群",
+   "游離壁破裂"
+  ],
+  "answer": 0,
+  "explain": "**急性二尖瓣逆流**。要緊急手術，先用主動脈氣球幫浦。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "",
+   "雜音在胸骨左緣，常有震顫。",
+   "幾週後，有摩擦音。",
+   "填塞，沒有雜音。"
+  ]
+ },
+ {
+  "id": "cd-hear-6",
+  "source": "期末考古改寫",
+  "num": 6,
+  "stem": "繞道手術用哪一條血管，長期最不容易塞？",
+  "options": [
+   "大隱靜脈",
+   "橈動脈",
+   "胃網膜動脈",
+   "左內乳動脈"
+  ],
+  "answer": 3,
+  "explain": "**LIMA 接 LAD**，十年約九成還通。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "十年約剩一半。",
+   "不錯，但不是最好。",
+   "少用。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-hear-o206",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "History taking of chest pain is the major key to the diagnosis of coronary artery disease. Which statement is not true?",
+  "options": [
+   "The chest pain quality is pressure like",
+   "The chest pain location is over retrosternal",
+   "Chest pain duration within 1-15 min",
+   "Typically the chest pain is relieved by antacid"
+  ],
+  "answer": 3,
+  "explain": "心絞痛：**悶、壓、胸骨後、1–15 分鐘**，休息或硝化甘油會好。胃藥有效比較像逆流。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "冠心病胸痛，哪句不對？",
+  "ozh": [
+   "像被壓住",
+   "在胸骨後",
+   "1–15 分鐘",
+   "吃制酸劑會好"
+  ]
+ },
+ {
+  "id": "cd-hear-o208",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "What agent is NOT suitable for symptom relief of angina?",
+  "options": [
+   "Nitrate",
+   "B-blocker",
+   "B-agonist",
+   "Ca-antagonist"
+  ],
+  "answer": 2,
+  "explain": "**β 促效劑**讓心跳快、更缺氧。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不適合緩解心絞痛？",
+  "ozh": [
+   "硝酸鹽",
+   "β 阻斷劑",
+   "β 促效劑",
+   "鈣離子阻斷劑"
+  ]
+ },
+ {
+  "id": "cd-hear-o245",
+  "source": "歷屆考古",
+  "num": 74,
+  "stem": "心絞痛緩解藥物 nitroglycerin 釋出 NO（nitric oxide），啟動細胞內訊息傳遞路徑以放鬆冠狀動脈，此過程中不包括下列何種分子？",
+  "options": [
+   "cGMP",
+   "soluble guanylyl cyclase（sGC）",
+   "protein kinase G",
+   "G-protein coupled receptor",
+   "Cytosolic guanylyl cyclase"
+  ],
+  "answer": 3,
+  "explain": "NO → **sGC → cGMP → PKG** → 血管放鬆，沒有經過 G 蛋白受體。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-hear-o204",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "For coronary artery disease, which drug is beneficial for secondary prevention?",
+  "options": [
+   "Lipid lowering agent（statin）",
+   "Aspirin",
+   "Both above two",
+   "None of above two"
+  ],
+  "answer": 2,
+  "explain": "次級預防：**statin＋aspirin**（加 β 阻斷劑、ACEI）。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "",
+   "都有好處"
+  ],
+  "zh": "冠心病次級預防哪個有好處？",
+  "ozh": [
+   "降血脂藥（statin）",
+   "aspirin",
+   "兩個都是",
+   "都不是"
+  ]
+ },
+ {
+  "id": "cd-hear-o234",
+  "source": "歷屆考古",
+  "num": 49,
+  "stem": "Which of the following are risk factors for coronary artery disease?",
+  "options": [
+   "dyslipidemia",
+   "diabetes",
+   "hypertension",
+   "all of the above are true"
+  ],
+  "answer": 3,
+  "explain": "血脂、糖尿病、高血壓、抽菸、年紀、家族史。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   ""
+  ],
+  "zh": "冠心病的危險因子？",
+  "ozh": [
+   "血脂異常",
+   "糖尿病",
+   "高血壓",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "cd-hear-o296",
+  "source": "歷屆考古",
+  "num": 61,
+  "stem": "以下何者不是冠狀動脈疾病的主要危險因子？",
+  "options": [
+   "運動",
+   "糖尿病",
+   "年齡",
+   "家族病史",
+   "抽菸"
+  ],
+  "answer": 0,
+  "explain": "運動是**保護**。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-hear-o235",
+  "source": "歷屆考古",
+  "num": 52,
+  "stem": "Which ECG presentation of coronary artery disease is true?",
+  "options": [
+   "ST elevation",
+   "ST depression",
+   "T wave inversion",
+   "All of the above are true"
+  ],
+  "answer": 3,
+  "explain": "缺血心電圖：**ST 上升、下降、T 波倒置**都可能。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "穿透性",
+   "內膜下",
+   "缺血",
+   ""
+  ],
+  "zh": "冠心病的心電圖表現？",
+  "ozh": [
+   "ST 上升",
+   "ST 下降",
+   "T 波倒置",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "cd-hear-o197",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "有關核子醫學心肌灌注掃描之敘述，何者為“非”？",
+  "options": [
+   "常見注射之血管擴張劑為 dipyridamole",
+   "常見注射之放射性同位素為 thallium-201",
+   "由阻塞之冠狀動脈所供應之心肌，於注射 dipyridamole 後，可得到更多血流灌注，故此區塊的心肌將有更好的顯影；正常冠狀動脈所供應的心肌區塊，於注射 dipyridamole 後會呈現陰影",
+   "橫隔膜與女性乳房的阻擋，易使放射線同位素投影減弱，呈現陰影，造成偽陽性結果",
+   "可由此檢查篩選出高危險群病患"
+  ],
+  "answer": 2,
+  "explain": "Dipyridamole 讓**正常血管**變寬、搶走血；**狹窄那邊血變少，呈現缺損**。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-hear-o216",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "核醫心臟灌流掃描為檢測心肌缺氧常用的工具之一，請問下列何者正確？",
+  "options": [
+   "核醫心臟灌流掃描正常即可排除心肌缺氧",
+   "因為心肌灌流掃描比較安全，因此沒有不適合接受檢查的禁忌症狀",
+   "缺氧的心肌在核醫掃描的影像中呈現無訊號的 cold area",
+   "患者檢查當天早上有吃早餐，仍可接受治療，僅需注意嘔吐反應即可"
+  ],
+  "answer": 2,
+  "explain": "缺血的地方**冷區（缺損）**：壓力時有、休息時補回來是缺血，兩個都有是疤。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "平衡的三條血管病會漏掉",
+   "氣喘不能用 dipyridamole",
+   "",
+   "要空腹、不能喝咖啡"
+  ]
+ },
+ {
+  "id": "cd-hear-o229",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "冠狀動脈心臟病患者安排心臟磁振造影檢查出現何種徵兆，表示已有壞死心肌組織？",
+  "options": [
+   "Late gadolinium enhancement",
+   "Early gadolinium enhancement",
+   "No gadolinium enhancement",
+   "Busan international tomography contrast hollow"
+  ],
+  "answer": 0,
+  "explain": "心臟 MRI **延遲顯影（LGE）**＝疤，壞死了。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "",
+   "早期顯影看微血管阻塞",
+   "沒有顯影是正常",
+   "亂寫的"
+  ]
+ },
+ {
+  "id": "cd-hear-o231",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "關於心導管，下列敘述何者錯誤？",
+  "options": [
+   "心導管檢查冠狀動脈進入人體的血管路徑包括 femoral 股動脈、radial 橈動脈、brachial 肱動脈",
+   "腹股溝的神經血管排列，由外而內依序為神經、靜脈、動脈",
+   "冠狀動脈狹窄>70%且伴有症狀，而判定該症狀是此狹窄引起的時候，該阻塞部位才需要放支架",
+   "在鎖骨下動脈竊血症候群（subclavian steal syndrome），阻塞側的手臂若用力過度，可能導致病人頭暈或暈倒"
+  ],
+  "answer": 1,
+  "explain": "腹股溝由外到內：**神經、動脈、靜脈**（NAVEL）。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-hear-o207",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which drug is NOT used for a patient with acute myocardial infarction?",
+  "options": [
+   "Aspirin",
+   "Clopidogrel",
+   "Heparin",
+   "None of the above (all are used)"
+  ],
+  "answer": 3,
+  "explain": "Aspirin、P2Y₁₂、heparin **都要用**。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "急性心肌梗塞不用哪個？",
+  "ozh": [
+   "aspirin",
+   "clopidogrel",
+   "heparin",
+   "以上都會用"
+  ]
+ },
+ {
+  "id": "cd-hear-o209",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "The initial treatment of acute ST-elevation myocardial infarction (STEMI) in the emergency department is \"MONA\". Which of the following is NOT true?",
+  "options": [
+   "M-morphine",
+   "O-oxygen",
+   "N-nitroglycerin",
+   "A: anti-anxiety drug"
+  ],
+  "answer": 3,
+  "explain": "MONA 的 A 是 **Aspirin**。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "STEMI 急診先給 MONA，哪個不對？",
+  "ozh": [
+   "M：嗎啡",
+   "O：氧氣",
+   "N：硝化甘油",
+   "A：抗焦慮藥"
+  ],
+  "note": "現在的做法：血氧低於 90% 才給氧，嗎啡也不是每個人都給。"
+ },
+ {
+  "id": "cd-hear-o205",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which is NOT an absolute contraindication for thrombolytic therapy?",
+  "options": [
+   "Active internal bleeding",
+   "Major surgery > 6 months ago",
+   "Aortic dissection",
+   "History of cerebral hemorrhage"
+  ],
+  "answer": 1,
+  "explain": "六個月**以前**的大手術不算；**兩三週內**才是（相對）禁忌。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪個不是溶栓藥的絕對禁忌？",
+  "ozh": [
+   "正在內出血",
+   "超過 6 個月前的大手術",
+   "主動脈剝離",
+   "曾經腦出血"
+  ]
+ },
+ {
+  "id": "cd-hear-o269",
+  "source": "歷屆考古 101",
+  "num": 84,
+  "stem": "在急性心肌梗塞後，會發生各種併發症，下列何種併發症發生後必須考慮儘速手術治療，以免病人病期惡化而死亡？（102 國考）",
+  "options": [
+   "呼吸窘迫症候群（acute respiratory distress syndrome）",
+   "壞死性心室中膈缺損",
+   "低心輸出量合併寡尿（oliguria）",
+   "細菌性心內膜炎"
+  ],
+  "answer": 1,
+  "explain": "**心室中隔破掉**：3–5 天後突然有全收縮期雜音、休克，要趕快開刀。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "用呼吸器",
+   "",
+   "先用強心藥和機械輔助",
+   "先用抗生素"
+  ]
+ },
+ {
+  "id": "cd-hear-o178",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the following coronary bypass conduits will provide the best long-term patency rate?",
+  "options": [
+   "Radial artery",
+   "Greater saphenous vein",
+   "Inferior epigastric artery",
+   "Left gastroepiploic artery",
+   "Left internal mammary artery"
+  ],
+  "answer": 4,
+  "explain": "最耐用：**左內乳動脈**接 LAD，十年九成以上還通。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "第二好",
+   "十年約一半",
+   "少用",
+   "少用",
+   ""
+  ],
+  "zh": "哪條繞道血管長期最通？",
+  "ozh": [
+   "橈動脈",
+   "大隱靜脈",
+   "腹壁下動脈",
+   "左胃網膜動脈",
+   "左內乳動脈"
+  ]
+ },
+ {
+  "id": "cd-hear-o268",
+  "source": "歷屆考古 103",
+  "num": 83,
+  "stem": "陳先生 62 歲，除患有糖尿病多年外，身體一向健康。某日午餐後返辦公室，突然感到胸痛不適。同事將陳先生送入醫院急診室，初步判斷為急性冠狀症候群（acute coronary syndrome）。住院一星期後病情穩定，各器官功能正常。經心導管檢查，發現冠狀動脈阻塞情形如下：左冠狀動脈主幹 （left main coronary artery）80%狹窄、左冠狀動脈左前降支近心端 76%狹窄與中段 70%狹窄、左回旋枝中段 65%狹窄、右冠狀動脈中段 83%狹窄與遠心端 90%狹窄。經心臟內外科團隊討論後，建議陳先生接受下列何種後續治療的一年存活最好？（101 國考）",
+  "options": [
+   "經皮穿徑冠狀動脈血管整形術（percutaneous transluminal coronary angioplasty）",
+   "經皮冠狀動脈血管整形術及冠狀動脈支架置放術",
+   "冠狀動脈繞道術（coronary artery bypass grafting）",
+   "藥物治療"
+  ],
+  "answer": 2,
+  "explain": "**左主幹＋三條血管＋糖尿病**：CABG。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "太多條",
+   "糖尿病、左主幹較差",
+   "",
+   "不夠"
+  ]
+ },
+ {
+  "id": "cd-hear-o263",
+  "source": "歷屆考古",
+  "num": 78,
+  "stem": "關於冠狀動脈疾病之外科治療方式，下列何者效果最差？（103 國考）",
+  "options": [
+   "以心臟麻痺將心臟靜止後，在進行冠狀動脈繞道術（cardioplegic arrest coronary artery bypass grafting）",
+   "不停跳冠狀動脈繞道術（off pump coronary artery bypass grafting）",
+   "經心肌雷射血管再通術（transmyocardial laser revascularization）",
+   "微創直接冠狀動脈繞道術（minimally invasive direct coronary artery bypass grafting）"
+  ],
+  "answer": 2,
+  "explain": "**雷射打洞**效果最差，只給沒辦法接的人。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "標準做法，效果好",
+   "有經驗的人做，效果和停跳差不多",
+   "",
+   "只接一兩條時效果也好"
+  ]
+ },
+ {
+  "id": "cd-hear-o267",
+  "source": "歷屆考古 104",
+  "num": 82,
+  "stem": "冠狀動脈繞道手術後 4 小時：心跳 130、血壓 90/50 mmHg、中心靜脈壓 4 mmHg，胸管 2 小時流出 600 mL 且漸增，下肢冰冷。何者正確？1 體溫過低活動性出血　2 活動性出血　3 給強心劑　4 通知心臟外科醫師",
+  "options": [
+   "1、2、3",
+   "1、3",
+   "2、4",
+   "4"
+  ],
+  "answer": 2,
+  "explain": "胸管 2 小時 600 mL、血壓低、CVP 低：**在流血**，叫外科，不是心臟沒力。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "不該先給強心劑",
+   "不該先給強心劑",
+   "",
+   "也要判斷是出血"
+  ]
+ },
+ {
+  "id": "cd-hear-o179",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which of following situation may be the indication for veno-arterial mode extracorporeal membrane oxygenation?",
+  "options": [
+   "Infrarenal aortic aneurysm rupture with hypovolemic shock",
+   "Ischemic bowel disease with profound sepsis",
+   "Significant left main coronary artery stenosis with unstable angina",
+   "Brugada syndrome with refractory ventricular arrhythmia",
+   "None of above"
+  ],
+  "answer": 3,
+  "explain": "VA-ECMO 是**心臟撐不住但還會好**的時候：猛爆心肌炎、停不下來的心室心律不整。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "先止血",
+   "先處理腸子",
+   "先通血管",
+   "",
+   "D 是"
+  ],
+  "zh": "哪個可能是 VA-ECMO 的適應症？",
+  "ozh": [
+   "腎下主動脈瘤破裂休克",
+   "缺血性腸病併敗血症",
+   "左主幹狹窄併不穩定心絞痛",
+   "Brugada 症候群併頑固心室心律不整",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "cd-hear-o177",
+  "source": "歷屆考古 1102",
+  "num": 2,
+  "stem": "下列有關心臟復健的敘述何者正確？",
+  "options": [
+   "Phase I 的重點在增進患者心肺耐力",
+   "Phase II 不需監測心跳和血壓",
+   "心臟復健的目的在改善心臟功能",
+   "在病患病情穩定下，從加護病房就開始心臟復健計劃"
+  ],
+  "answer": 3,
+  "explain": "心臟復健**從加護病房就開始**（病情穩定時）。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "第一期是避免躺壞",
+   "第二期要監測",
+   "主要讓體能和預後變好",
+   ""
+  ]
+ },
+ {
+  "id": "cd-hear-o250",
+  "source": "歷屆考古",
+  "num": 82,
+  "stem": "有關心臟復健，下列何者不是執行運動訓練的禁忌症？",
+  "options": [
+   "First degree AV block",
+   "Unstable angina",
+   "Recent embolism",
+   "未控制的疾病（如血壓、血糖、心衰竭）"
+  ],
+  "answer": 0,
+  "explain": "**一度房室阻斷**可以運動。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-hear-o271",
+  "source": "歷屆考古 102",
+  "num": 87,
+  "stem": "心臟病患者 68 歲，休息心跳 75 次／分。依 Karvonen 公式：目標心跳＝休息心跳＋（60～80%）×（最大心跳 − 休息心跳），運動時應維持在哪個範圍？",
+  "options": [
+   "120~140 次/分",
+   "125~145 次/分",
+   "130~150 次/分",
+   "135~155 次/分"
+  ],
+  "answer": 0,
+  "explain": "最大心跳 220 − 68＝152；152 − 75＝77；75 ＋ 46～62 ＝ **121～137**。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "",
+   "太高",
+   "太高",
+   "太高"
+  ]
+ },
+ {
+  "id": "cd-hear-p1",
+  "source": "歷屆考古",
+  "num": 82,
+  "stem": "請問 A～D 四張心臟 MRI，哪一位的心臟出現 non-viable myocardium（已經壞死的心肌）？",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": 3,
+  "explain": "打完 gadolinium 等 10 分鐘，正常心肌已經洗掉、變**黑**；**疤痕洗得慢、還是白的**，叫 **late gadolinium enhancement（LGE）**。D 的白色在**心內膜那一側**，是心肌梗塞的樣子。白的是**疤**。白色超過心肌厚度的**一半**，打通血管也很難恢復收縮；只有薄薄一層，剩下的心肌還可能救回來。",
+  "tags": [
+   "冠狀動脈疾病和心肌梗塞"
+  ],
+  "why": [
+   "心肌都是黑的，正常",
+   "心肌都是黑的，正常",
+   "心肌都是黑的，正常",
+   ""
+  ],
+  "image": "assets/pic/lge.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ }
+]

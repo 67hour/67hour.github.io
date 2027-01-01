@@ -563,7 +563,6 @@ A 型肝炎|hepatitis A
 細肌絲|thin filament
 肌漿網|sarcoplasmic reticulum
 肌紅素|myoglobin
-終板|motor end plate
 終板電位|end-plate potential
 神經肌肉接合處|neuromuscular junction
 神經肌肉接合|neuromuscular junction
@@ -2242,3 +2241,189 @@ Wallerian 變性|Wallerian degeneration
 閉孔外肌|obturator externus
 蜘蛛網膜下出血|subarachnoid hemorrhage
 微孢子蟲|microsporidia
+胸腔引流管|chest tube
+主動脈縮窄|coarctation of the aorta
+主動脈狹窄|aortic stenosis
+主動脈瘤|aortic aneurysm
+主動脈逆流|aortic regurgitation
+主動脈瓣逆流|aortic regurgitation
+二尖瓣脫垂|mitral valve prolapse
+二尖瓣狹窄|mitral stenosis
+三尖瓣閉鎖|tricuspid atresia
+肺動脈狹窄|pulmonary stenosis
+肺動脈瓣狹窄|pulmonary valve stenosis
+肺靜脈回流異常|anomalous pulmonary venous return
+永存動脈幹|persistent truncus arteriosus
+左心室肥厚|left ventricular hypertrophy
+右心室肥厚|right ventricular hypertrophy
+心包膜填塞|cardiac tamponade
+心包膜穿刺|pericardiocentesis
+血栓溶解|thrombolysis
+血栓溶解劑|thrombolytic agent
+血栓移除|thrombectomy
+下腔靜脈濾網|inferior vena cava filter
+血漿置換|plasma exchange
+膽固醇栓塞|cholesterol embolism
+十二指腸閉鎖|duodenal atresia
+幽門狹窄|pyloric stenosis
+肥厚性幽門狹窄|hypertrophic pyloric stenosis
+幽門切開|pyloromyotomy
+橫膈疝氣|diaphragmatic hernia
+橫膈裂孔疝氣|hiatal hernia
+食道蹼|esophageal web
+食道超音波|transesophageal echocardiography
+腸繫膜缺血|mesenteric ischemia
+膽囊切除|cholecystectomy
+膽囊切除術|cholecystectomy
+膽囊瘜肉|gallbladder polyp
+膽汁鬱積|cholestasis
+膽酸樹脂|bile acid resin
+黑色素石|black pigment stone
+假性囊腫|pseudocyst
+胰臟假性囊腫|pancreatic pseudocyst
+腹腔鏡|laparoscopy
+陰道鏡|colposcopy
+膀胱鏡|cystoscopy
+輸尿管鏡|ureteroscopy
+支氣管鏡|bronchoscopy
+硬式氣管鏡|rigid bronchoscopy
+陰道產|vaginal delivery
+陰道超音波|transvaginal ultrasound
+膀胱過動症|overactive bladder
+膀胱膨出|cystocele
+直腸膨出|rectocele
+膀胱出口阻塞|bladder outlet obstruction
+膀胱陰道廔管|vesicovaginal fistula
+輸尿管逆流|vesicoureteral reflux
+膀胱輸尿管逆流|vesicoureteral reflux
+腎盂輸尿管交界狹窄|ureteropelvic junction obstruction
+胎盤早期剝離|placental abruption
+子宮收縮不良|uterine atony
+子宮破裂|uterine rupture
+子宮翻出|uterine inversion
+子宮中隔|uterine septum
+子宮薦韌帶|uterosacral ligament
+子宮托|pessary
+臍帶脫垂|umbilical cord prolapse
+臍帶壓迫|umbilical cord compression
+羊水栓塞|amniotic fluid embolism
+羊水灌注|amnioinfusion
+羊膜穿刺|amniocentesis
+絨毛採樣|chorionic villus sampling
+絨毛膜羊膜炎|chorioamnionitis
+卵巢早衰|premature ovarian insufficiency
+卵巢過度刺激|ovarian hyperstimulation
+睪丸扭轉|testicular torsion
+癲癇重積|status epilepticus
+抗癲癇藥|antiseizure drug
+脊髓壓迫|spinal cord compression
+脊髓休克|spinal shock
+脊髓丘腦束|spinothalamic tract
+脊髓小腦束|spinocerebellar tract
+脊髓損傷|spinal cord injury
+自主神經反射異常|autonomic dysreflexia
+橋腦髓鞘溶解|central pontine myelinolysis
+橋腦小腦角|cerebellopontine angle
+小腦橋腦角|cerebellopontine angle
+小腦扁桃|cerebellar tonsil
+海馬硬化|hippocampal sclerosis
+毛細胞星狀瘤|pilocytic astrocytoma
+腦下垂體中風|pituitary apoplexy
+聲帶麻痺|vocal fold paralysis
+甲狀腺風暴|thyroid storm
+甲狀腺眼病|thyroid eye disease
+甲狀腺毒性週期性麻痺|thyrotoxic periodic paralysis
+黏液水腫昏迷|myxedema coma
+副甲狀腺亢進|hyperparathyroidism
+腎上腺危象|adrenal crisis
+腎上腺偶發瘤|adrenal incidentaloma
+胰島素阻抗|insulin resistance
+糖尿病視網膜病變|diabetic retinopathy
+糖尿病腳|diabetic foot
+糖尿病酮酸中毒|diabetic ketoacidosis
+半乳糖血症|galactosemia
+骨髓纖維化|myelofibrosis
+多發性骨髓瘤|multiple myeloma
+骨髓瘤|myeloma
+腫瘤溶解|tumor lysis
+腫瘤溶解症候群|tumor lysis syndrome
+腫瘤標記|tumor marker
+腫瘤減積|debulking surgery
+細胞激素釋放症候群|cytokine release syndrome
+淋巴結清除|lymph node dissection
+前哨淋巴結|sentinel lymph node
+造血幹細胞移植|hematopoietic stem cell transplantation
+白蛋白尿|albuminuria
+肌紅素尿|myoglobinuria
+尿素氮|urea nitrogen
+尿素呼氣|urea breath
+乳酸林格氏液|lactated Ringer solution
+乳酸林格|lactated Ringer
+乳糖不耐|lactose intolerance
+白血球圓柱|white cell cast
+紅血球圓柱|red cell cast
+白血球酯酶|leukocyte esterase
+多巴胺促效劑|dopamine agonist
+肋膜積水|pleural effusion
+肋膜斑|pleural plaque
+麴菌球|aspergilloma
+視網膜剝離|retinal detachment
+視網膜中央動脈阻塞|central retinal artery occlusion
+角膜潰瘍|corneal ulcer
+玻璃體出血|vitreous hemorrhage
+結膜下出血|subconjunctival hemorrhage
+椎弓解離|spondylolysis
+腰椎狹窄|lumbar spinal stenosis
+頸椎脊髓病|cervical myelopathy
+骨骺滑脫|slipped epiphysis
+髖關節發育不良|developmental dysplasia of the hip
+肩鎖關節分離|acromioclavicular separation
+旋轉肌袖斷裂|rotator cuff tear
+小兒麻痺後症候群|post-polio syndrome
+大動脈轉位|transposition of the great arteries
+子宮鏡|hysteroscopy
+皮質脊髓束|corticospinal tract
+食道壓力檢查|esophageal manometry
+中腦皮質路|mesocortical pathway
+中腦邊緣路|mesolimbic pathway
+脊髓空洞症|syringomyelia
+壞死游走性紅斑|necrolytic migratory erythema
+橫膈裂孔|esophageal hiatus
+支氣管空氣徵|air bronchogram
+空氣支氣管影|air bronchogram
+膀胱石|bladder stone
+膽囊石|gallstone
+顳動脈炎|temporal arteritis
+視乳突水腫|papilledema
+腦靜脈竇血栓|cerebral venous sinus thrombosis
+靜脈竇血栓|venous sinus thrombosis
+毛細胞白血病|hairy cell leukemia
+恥骨子宮頸筋膜|pubocervical fascia
+直腸陰道筋膜|rectovaginal fascia
+子宮胎盤|uteroplacental
+子宮底|uterine fundus
+食道念珠菌|esophageal candidiasis
+心肌缺氧|myocardial hypoxia
+股骨頭壞死|osteonecrosis of the femoral head
+股骨頭缺血壞死|avascular necrosis of the femoral head
+左心室血栓|left ventricular thrombus
+右心室梗塞|right ventricular infarction
+角膜水腫|corneal edema
+耳蝸毛細胞|cochlear hair cell
+睪丸腫瘤|testicular tumor
+妊娠滋養層腫瘤|gestational trophoblastic neoplasia
+滋養層腫瘤|trophoblastic neoplasia
+黑質紋狀體|nigrostriatal
+腎絲球血尿|glomerular hematuria
+直腸乙狀結腸|rectosigmoid
+顎骨壞死|osteonecrosis of the jaw
+腹腔鏡膽囊切除|laparoscopic cholecystectomy
+隱球菌腦膜炎|cryptococcal meningitis
+會陰壞死性筋膜炎|perineal necrotizing fasciitis
+腦下垂體壞死|pituitary necrosis
+直腸膀胱陷凹|rectovesical pouch
+薄束|gracile fasciculus
+楔束|cuneate fasciculus
+內側旋股動脈|medial circumflex femoral artery
+旋股內側動脈|medial circumflex femoral artery
+外側旋股動脈|lateral circumflex femoral artery

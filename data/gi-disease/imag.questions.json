@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "gi-imag-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "剛做完胃癌手術的病人，懷疑吻合處漏了。照攝影要用哪一種顯影劑？",
+  "options": [
+   "鋇劑",
+   "Gadolinium",
+   "水溶性含碘顯影劑",
+   "Tc-99m"
+  ],
+  "answer": 2,
+  "explain": "漏出去也能慢慢吸收的，是**水溶性**的碘劑。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "漏到腹腔會嚴重腹膜炎。",
+   "MRI 用的。",
+   "",
+   "核醫用的。"
+  ]
+ },
+ {
+  "id": "gi-imag-2",
+  "source": "期末考古改寫",
+  "num": 2,
+  "stem": "鋇劑灌腸看到大腸有一小段突然變細，兩端像肩膀，中間像啃過的蘋果。最可能是？",
+  "options": [
+   "大腸癌",
+   "潰瘍性大腸炎",
+   "憩室",
+   "胃腸道間質瘤"
+  ],
+  "answer": 0,
+  "explain": "**蘋果核（apple core）**是癌長一圈把腸腔夾小。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "像水管，沒有突然變細。",
+   "往外凸的小袋子。",
+   "多是平滑的凸起。"
+  ]
+ },
+ {
+  "id": "gi-imag-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "肝臟 CT 看到細細的樹枝狀空氣，一直延伸到肝的邊緣。最擔心什麼？",
+  "options": [
+   "以前做過 ERCP",
+   "脂肪肝",
+   "膽囊息肉",
+   "腸壞死"
+  ],
+  "answer": 3,
+  "explain": "空氣到**邊緣**是門靜脈氣體，血往外流把它帶過去，常表示腸子壞死。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "那是膽道氣體，在中央。",
+   "不會有空氣。",
+   "不會有空氣。",
+   ""
+  ]
+ },
+ {
+  "id": "gi-imag-4",
+  "source": "期末考古改寫",
+  "num": 4,
+  "stem": "腹腔鏡灌氣後，哪一個變化是錯的？",
+  "options": [
+   "吐氣末 CO₂ 上升",
+   "靜脈回流增加",
+   "心輸出量下降",
+   "氣道壓力上升"
+  ],
+  "answer": 1,
+  "explain": "下腔靜脈被壓，**靜脈回流變少**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "會，從腹膜吸收。",
+   "",
+   "會。",
+   "會，橫膈被頂上去。"
+  ]
+ },
+ {
+  "id": "gi-imag-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "機器手臂輔助手術的優點不包括？",
+  "options": [
+   "手腕靈活、可以轉",
+   "可以遠端操作",
+   "有觸覺回饋",
+   "在窄的地方也能做"
+  ],
+  "answer": 2,
+  "explain": "目前多數機器手臂**摸不到**組織的軟硬，要靠眼睛看。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "有。",
+   "有。",
+   "",
+   "有。"
+  ]
+ },
+ {
+  "id": "gi-imag-6",
+  "source": "期末考古改寫",
+  "num": 6,
+  "stem": "20 歲女性從小常流鼻血，舌頭和嘴唇有小紅點，最近貧血、大便潛血陽性，爸爸也一樣。最可能是？",
+  "options": [
+   "遺傳性出血性血管擴張症（HHT）",
+   "IgA 血管炎",
+   "Peutz–Jeghers",
+   "Plummer–Vinson"
+  ],
+  "answer": 0,
+  "explain": "**鼻血＋紅點＋家族史**，血管擴張在腸胃也會慢慢流血。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "紫斑在腿，不會從小流鼻血。",
+   "嘴唇是黑斑，不是紅點。",
+   "吞嚥困難、缺鐵。"
+  ]
+ },
+ {
+  "id": "gi-imag-o0",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "剛開過胃癌手術的病患，臨床疑似吻合口滲漏（leakage of operative anastomosis）時，腸胃 X 光檢查所用的顯影劑為何？",
+  "options": [
+   "Barium",
+   "Water soluble iodine contrast",
+   "Gadolinium",
+   "All the above"
+  ],
+  "answer": 1,
+  "explain": "怕漏：用**水溶性碘劑**；鋇劑漏進肚子會嚴重腹膜炎。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "會腹膜炎",
+   "",
+   "是 MRI 用",
+   "只有 B"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o5",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "病患臨床表現疑似有Toxic megacolon時，如需做大腸影像檢查，所用腸胃放射線影像檢查的顯影劑為何？",
+  "options": [
+   "Water soluble ionic contrast",
+   "Barium",
+   "Gadolinium",
+   "All the above"
+  ],
+  "answer": 0,
+  "explain": "毒性巨結腸**快破了**，用水溶性。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "漏了會腹膜炎",
+   "是 MRI 用",
+   "只有 A"
+  ]
+ },
+ {
+  "id": "gi-imag-o127",
+  "source": "歷屆考古 106",
+  "num": 7,
+  "stem": "下列何者是病人接受腸胃道鋇劑檢查（barium study）的禁忌症？",
+  "options": [
+   "Impending G-I perforation",
+   "Impaired renal function",
+   "History of anaphylactoid shock",
+   "All of above"
+  ],
+  "answer": 0,
+  "explain": "**快要破**的腸子不能喝鋇劑。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "鋇不吸收，不傷腎",
+   "是碘劑才怕",
+   "只有 A"
+  ]
+ },
+ {
+  "id": "gi-imag-o59",
+  "source": "歷屆考古",
+  "num": 87,
+  "stem": "腹腔鏡手術（Laparoscopic surgery）之氣腹充填以下列哪一種為常用氣體？",
+  "options": [
+   "O2",
+   "N2O",
+   "He",
+   "CO2",
+   "NO"
+  ],
+  "answer": 3,
+  "explain": "充 **CO₂**：不會燒、溶得快、便宜。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "會燒",
+   "會助燃",
+   "溶得慢，會栓塞",
+   "",
+   "有毒"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o69",
+  "source": "歷屆考古",
+  "num": 98,
+  "stem": "目前微創腹腔鏡手術中，腹腔氣體壓力通常維持在哪個範圍？",
+  "options": [
+   "12～15 mmHg",
+   "3～8 mmHg",
+   "22～28 mmHg",
+   "30～35 mmHg"
+  ],
+  "answer": 0,
+  "explain": "**12–15 mmHg**；太高血回不來、換不到氣。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "看不清",
+   "太高",
+   "太高"
+  ]
+ },
+ {
+  "id": "gi-imag-o60",
+  "source": "歷屆考古",
+  "num": 88,
+  "stem": "腹腔鏡手術時，麻醉後氣體充填後的生理變化，下列何者為非？",
+  "options": [
+   "Central Venous Pressure↑",
+   "End Tidal PaCO2↑",
+   "Cardiac Output↓",
+   "Venous Return↑",
+   "Systemic vascular resistance↑"
+  ],
+  "answer": 3,
+  "explain": "肚子充氣壓住下腔靜脈，**回流變少**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o139",
+  "source": "歷屆考古 106",
+  "num": 55,
+  "stem": "微創腹腔鏡手術的好處，除了下列何者？",
+  "options": [
+   "Improved cosmesis",
+   "Quicker hospital discharge",
+   "Less narcotic use",
+   "More pain at rest"
+  ],
+  "answer": 3,
+  "explain": "腹腔鏡**比較不痛**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o67",
+  "source": "歷屆考古",
+  "num": 96,
+  "stem": "腹腔鏡大腸癌手術中，病人所躺的姿勢為？",
+  "options": [
+   "Rocky-Davis（一種切口）",
+   "Right decubitus",
+   "Modified Lloyd-Davies",
+   "Prone position"
+  ],
+  "answer": 2,
+  "explain": "大腸直腸腹腔鏡：**modified Lloyd-Davies**（腳分開、頭低）。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "是切口",
+   "側躺",
+   "",
+   "趴著"
+  ]
+ },
+ {
+  "id": "gi-imag-o140",
+  "source": "歷屆考古 106",
+  "num": 56,
+  "stem": "讓腹腔鏡微創手術成為主流的手術方式的主要隨機性試驗除下列何者以外？",
+  "options": [
+   "Spanish trial（Lacy）",
+   "Washington trial",
+   "NIH trial（COST study）",
+   "UK trial（MRC CLASICC）"
+  ],
+  "answer": 1,
+  "explain": "證明腹腔鏡大腸癌**不輸開腹**：西班牙 Lacy、美國 COST、英國 CLASICC、歐洲 COLOR。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "是",
+   "",
+   "是",
+   "是"
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o143",
+  "source": "歷屆考古 107",
+  "num": 25,
+  "stem": "腹腔鏡大腸直腸手術保留男性的交感神經很重要，它是下列哪條神經？",
+  "options": [
+   "Hypoglossal nerve",
+   "Sciatic nerve",
+   "Lumbosacral nerve",
+   "Hypogastric nerve"
+  ],
+  "answer": 3,
+  "explain": "**下腹神經（hypogastric）** 是交感：傷了**射不出來**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "舌頭",
+   "腳",
+   "不是",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o150",
+  "source": "歷屆考古 107",
+  "num": 40,
+  "stem": "腹腔鏡大腸直腸手術保留男性的副交感神經很重要，它是下列哪條神經？",
+  "options": [
+   "S2-S4 pelvic splanchnic nerve",
+   "S1 nerve",
+   "Tibial nerve",
+   "Hypogastric nerve"
+  ],
+  "answer": 0,
+  "explain": "**骨盆內臟神經 S2–S4** 是副交感：傷了**不會勃起、尿不出來**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "不完整",
+   "腳",
+   "是交感"
+  ]
+ },
+ {
+  "id": "gi-imag-o62",
+  "source": "歷屆考古",
+  "num": 91,
+  "stem": "Which of the following is a difficulty of laparoscopic colorectal surgery?",
+  "options": [
+   "Working in multiple abdominal quadrants",
+   "Control of vascular structures",
+   "Creation of intestinal anastomosis",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "難在：**跨好幾個象限、處理血管、接腸子**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   ""
+  ],
+  "zh": "大腸直腸腹腔鏡手術難在哪？",
+  "ozh": [
+   "在多個腹部象限工作",
+   "控制血管",
+   "做腸吻合",
+   "以上皆是"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o63",
+  "source": "歷屆考古",
+  "num": 92,
+  "stem": "Which of the following is the indication of laparoscopic surgery for colorectal disease？",
+  "options": [
+   "Difficult Polyp or Submucosal Tumor",
+   "Colon Cancers",
+   "Rectal Prolapse",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "難切的瘜肉、大腸癌、直腸脫垂**都可以**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   ""
+  ],
+  "zh": "哪些是大腸直腸腹腔鏡手術的適應症？",
+  "ozh": [
+   "困難瘜肉或黏膜下腫瘤",
+   "大腸癌",
+   "直腸脫垂",
+   "以上皆是"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o119",
+  "source": "歷屆考古 105",
+  "num": 41,
+  "stem": "Which is not true for laparoscopic rectal cancer surgery?",
+  "options": [
+   "Steep learning curve",
+   "Total mesorectal excision is the principle of surgery",
+   "It is difficult to provide a clear and magnified view",
+   "The positive pressure of the pneumoperitoneum could open up the areolar plane"
+  ],
+  "answer": 2,
+  "explain": "腹腔鏡**看得更清楚、放大**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於腹腔鏡直腸癌手術，哪句不對？",
+  "ozh": [
+   "學習曲線很陡",
+   "原則是全直腸繫膜切除",
+   "很難提供清楚放大的視野",
+   "氣腹的壓力可以把疏鬆組織層撐開"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o61",
+  "source": "歷屆考古",
+  "num": 90,
+  "stem": "下列何者不是機器人輔助手術的優點？",
+  "options": [
+   "Enhanced Dexterity",
+   "Enable Remote Participation",
+   "Tactile Feedback",
+   "Precision",
+   "Work in Confined Spaces"
+  ],
+  "answer": 2,
+  "explain": "機器手臂**沒有觸覺**回饋。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o64",
+  "source": "歷屆考古",
+  "num": 93,
+  "stem": "Which is NOT a potential drawback of conventional multiport laparoscopy compared with single-incision laparoscopic surgery (SILS)?",
+  "options": [
+   "Increased risk of port-site bleeding",
+   "Port-site hernia",
+   "Better cosmetic outcome",
+   "All of above"
+  ],
+  "answer": 2,
+  "explain": "多孔比單孔**疤多**，不會更美。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "傳統多孔腹腔鏡和單孔相比，哪個不是缺點？",
+  "ozh": [
+   "孔洞出血較多",
+   "孔洞疝氣",
+   "外觀更好",
+   "以上皆是"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o65",
+  "source": "歷屆考古",
+  "num": 94,
+  "stem": "Which of following is wrong for single incision laparoscopic surgery (SILS)?",
+  "options": [
+   "Easy to achieve correct exposure",
+   "Loss of triangulation with straight instruments",
+   "Restricted external working space",
+   "Requirement of training and adjustment"
+  ],
+  "answer": 0,
+  "explain": "單孔**不容易看清楚**，器械都擠在一起。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於單孔腹腔鏡（SILS），哪句錯？",
+  "ozh": [
+   "容易得到好的視野",
+   "直的器械沒有三角定位",
+   "外面工作空間受限",
+   "需要訓練和適應"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o70",
+  "source": "歷屆考古",
+  "num": 99,
+  "stem": "繞自然孔道微創手術（Natural orifice minimal invasive surgery）不繞下列哪一項自然孔道？",
+  "options": [
+   "肚臍",
+   "口",
+   "陰道",
+   "直腸"
+  ],
+  "answer": 0,
+  "explain": "肚臍**不是天生的開口**；口、陰道、直腸才是（NOTES）。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-imag-o12",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "關於Skin manifestations of digestive diseases的描述，以下何者為非？",
+  "options": [
+   "文獻上有許多關於消化道疾病的皮膚表現",
+   "若發現Acanthosis nigricans，絕對可以診斷出胃癌",
+   "Necrolytic migratory erythema 可能是 glucagonoma 的皮膚表現",
+   "Inflammatory bowel disease的病人有時會表現出Necrolytic migratory erythema"
+  ],
+  "answer": 1,
+  "explain": "黑色棘皮症多半是**胖、胰島素阻抗**；突然大片長才想胃癌。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o19",
+  "source": "歷屆考古",
+  "num": 39,
+  "stem": "有關消化系疾病的全身表現，何者正確？（1）肛門周圍侵犯較常見於 Crohn’s disease　（2）Erythema nodosum 較常見於 ulcerative colitis　（3）有 acanthosis nigricans 時，應考慮消化道癌和乳癌　（4）Dermatomyositis 部分病人可發現消化道癌症",
+  "options": [
+   "（1）＋（3）＋（4）",
+   "（1）＋（2）",
+   "（3）＋（4）",
+   "（2）＋（3）＋（4）"
+  ],
+  "answer": 0,
+  "explain": "肛門周圍病變和**結節性紅斑**都比較常在**克隆氏症**；壞疽性膿皮症較多在潰瘍性大腸炎。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "2 錯",
+   "少了 1",
+   "2 錯"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o14",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "關於Digestive tract manifestations of systemic diseases，以下何者為非？",
+  "options": [
+   "自體免疫性疾病容易侵犯消化道造成蠕動異常",
+   "IgG4 related disease可能以胰臟腫瘤為初期表現",
+   "Primary Sjögren’s Syndrome可以影響腸胃、肝甚至胰臟",
+   "癌症轉移到消化道的現象非常常見"
+  ],
+  "answer": 3,
+  "explain": "癌轉移到**腸胃道其實少見**（黑色素瘤、乳癌、肺癌）。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o15",
+  "source": "歷屆考古",
+  "num": 35,
+  "stem": "關於Digestive tract manifestations of systemic diseases，以下何者為非？",
+  "options": [
+   "Polyarteritis nodosa的病人經常患有C型肝炎",
+   "Henoch-Schönlein purpura 可能以不明原因反覆腹痛就醫",
+   "Hereditary hemorrhagic telangiectasia可能以反覆流鼻血與消化道出血表現",
+   "Plummer-Vinson syndrome有吞嚥困難與缺鐵性貧血"
+  ],
+  "answer": 0,
+  "explain": "PAN 和 **B 肝**有關；C 肝是混合型冷凝球蛋白血症。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-imag-o17",
+  "source": "歷屆考古",
+  "num": 37,
+  "stem": "Which GI condition might be noted in a patient with diabetes? 1 constipation 2 diarrhea 3 abnormal liver function test 4 gastroparesis",
+  "options": [
+   "2＋3",
+   "1＋2＋3＋4",
+   "1＋2＋4",
+   "1＋3"
+  ],
+  "answer": 1,
+  "explain": "糖尿病腸胃：**胃排不空、便秘、腹瀉、脂肪肝**都會。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "少了 1、4",
+   "",
+   "少了脂肪肝",
+   "少了 2、4"
+  ],
+  "zh": "糖尿病病人可能有哪些腸胃問題？1 便秘　2 腹瀉　3 肝指數異常　4 胃輕癱",
+  "ozh": [
+   "2、3",
+   "1、2、3、4",
+   "1、2、4",
+   "1、3"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o18",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "有關全身性疾病的消化系表現，何者有誤？（1）Hereditary hemorrhagic telangiectasia 只有 6% 會反覆流鼻血　（2）SLE 約 2% 有腸繫膜血管炎，可引發腹痛　（3）上腹痛和甲狀腺疾病無關　（4）硬皮症約 90% 有食道蠕動異常",
+  "options": [
+   "（1）＋（2）＋（4）",
+   "（1）＋（3）",
+   "（2）＋（3）",
+   "（2）＋（4）"
+  ],
+  "answer": 1,
+  "explain": "HHT 多數從小就**流鼻血**；甲狀腺風暴**會肚子痛**。1 和 3 錯。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "2、4 是對的",
+   "",
+   "2 是對的",
+   "都是對的"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-imag-o149",
+  "source": "歷屆考古 107",
+  "num": 39,
+  "stem": "關於Digestive tract manifestations of systemic diseases，以下何者為是？",
+  "options": [
+   "糖尿病容易發生胃輕癱（Gastroparesis）的排空障礙",
+   "Scleroderma會有吞嚥困難情況",
+   "Hyperthyroidism可能以慢性腹瀉來求診",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "糖尿病**胃排不空**、硬皮症**吞不下**、甲狀腺亢進**拉肚子**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   ""
+  ]
+ },
+ {
+  "id": "gi-imag-p1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "請問這張是哪一種放射線影像檢查？",
+  "options": [
+   "Standing abdomen",
+   "KUB",
+   "Double contrast study of colon",
+   "IVU"
+  ],
+  "answer": 1,
+  "explain": "**KUB** 是躺著照的腹部 X 光，範圍從**腎臟、輸尿管到膀胱**。沒有顯影劑，腸子的氣散在各處，**看不到水平的氣液平面**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "站著照會有氣液平面，胃裡的氣浮在上面、水平一條線",
+   "",
+   "大腸會被鋇劑和空氣塗滿",
+   "腎盂和輸尿管會被顯影劑填白"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Kidney_stones_abdominal_X-ray.jpg",
+  "by": "Bill Rhodes",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kidney_stones_abdominal_X-ray.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "這張骨盆 X 光，恥骨上方那一大團白色的東西最可能是什麼？",
+  "options": [
+   "Urinary bladder stone（膀胱結石）",
+   "Foreign body（異物）",
+   "Normal（正常）",
+   "Gallstone（膽結石）"
+  ],
+  "answer": 0,
+  "explain": "**膀胱結石**在 KUB 上是骨盆正中、恥骨上方的白色團塊。考古是一張圖同時有腎結石和膀胱結石，看法一樣：**順著腎、輸尿管、膀胱的位置找白點**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "邊緣放射狀、正好在膀胱的位置，像結石不像器具",
+   "正常膀胱在 X 光上看不到白色團塊",
+   "膽囊在右上腹，不在骨盆"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Bladder_Stone_08783.jpg/960px-Bladder_Stone_08783.jpg",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bladder_Stone_08783.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題的答案是「Renal stone & urinary bladder stones」，這張配圖只看得到膀胱結石，所以選項改過。"
+ },
+ {
+  "id": "gi-imag-p3",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "請問這張是哪一種放射線影像檢查？（圖上標了 prostate、rectum 的位置）",
+  "options": [
+   "Double contrast barium study of LGI",
+   "CT",
+   "MRI",
+   "KUB"
+  ],
+  "answer": 2,
+  "explain": "骨盆的**軟組織分得很清楚、骨頭沒有亮白**，是 **MRI**。看直腸癌侵犯多深、有沒有碰到前列腺，MRI 比 CT 清楚。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "會看到整條塗了鋇劑的大腸",
+   "CT 的骨頭是亮白的，軟組織分得沒這麼細",
+   "",
+   "平面 X 光看不到橫切面"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Prostate_spacer.jpg",
+  "by": "Pkcemail",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prostate_spacer.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p4",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "請問這張是哪一種放射線影像檢查？",
+  "options": [
+   "Non-contrast enhanced axial CT",
+   "Contrast enhanced coronal CT",
+   "Non-contrast enhanced coronal CT",
+   "Contrast enhanced axial CT"
+  ],
+  "answer": 1,
+  "explain": "兩步：**切面**——從肝看到骨盆是**冠狀面（coronal）**；**有沒有打顯影劑**——**腎臟皮質變亮**就是有打。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "橫切面看到的是一圈身體，不會同時看到肝和骨盆",
+   "",
+   "腎臟已經被顯影劑染亮，不是沒打藥",
+   "方向不對：這張是從前面切的"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/CT_of_a_normal_abdomen_and_pelvis,_coronal_plane_72.png",
+  "by": "Mikael Häggström, M.D.",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_coronal_plane_72.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p5",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "請問這張是哪一種放射線影像檢查？",
+  "options": [
+   "KUB",
+   "Standing abdomen",
+   "Small bowel barium study",
+   "CT"
+  ],
+  "answer": 2,
+  "explain": "喝下鋇劑後，**胃、十二指腸和中間一圈一圈的小腸**都被填白，是 **small bowel barium study（小腸鋇劑攝影）**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "KUB 沒有顯影劑",
+   "站立腹部 X 光也沒有顯影劑",
+   "",
+   "CT 是切面"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Smallbowel.jpg",
+  "by": "Glitzy queen00",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Smallbowel.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p6",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "承上題同一張圖：胃出口之後、在畫面左上繞成 C 字形的那一段腸子是哪裡？",
+  "options": [
+   "Stomach",
+   "Duodenum",
+   "Jejunum",
+   "Ileum"
+  ],
+  "answer": 1,
+  "explain": "鋇劑走的順序是**胃 → 十二指腸（C 字形）→ 空腸 → 迴腸**。畫面左邊是病人的右邊，所以十二指腸在左上。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "胃是右上方那一大袋",
+   "",
+   "空腸在中間偏左上腹，皺褶細",
+   "迴腸在右下腹和骨盆"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Smallbowel.jpg",
+  "by": "Glitzy queen00",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Smallbowel.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。原題是用箭頭指十二指腸，配圖沒有箭頭，改用文字說位置。"
+ },
+ {
+  "id": "gi-imag-p7",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "Standing abdomen",
+   "KUB",
+   "Double contrast study of colon",
+   "IVU"
+  ],
+  "answer": 0,
+  "explain": "看左上腹的胃：**上面是黑的氣、下面是水，中間一條水平線**，這叫**氣液平面（air-fluid level）**，要用**水平的 X 光**照才看得到：站著，或側躺照。橫膈膜也照得到，方便找腹腔裡的游離氣體。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "KUB 是躺著照，氣不會形成水平線",
+   "沒有看到鋇劑",
+   "沒有看到被染白的腎盂"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Medical_X-Ray_imaging_HNC04_nevit.jpg/960px-Medical_X-Ray_imaging_HNC04_nevit.jpg",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_HNC04_nevit.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p8",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "Standing abdomen",
+   "Supine abdomen",
+   "Double contrast study of colon",
+   "IVU"
+  ],
+  "answer": 1,
+  "explain": "**躺著照（supine）**：腸子的氣攤平散開，**沒有氣液平面**。看腸子脹不脹用躺著的，看有沒有破（游離氣體）用站著的。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "站著照會看到氣液平面",
+   "",
+   "沒有鋇劑",
+   "沒有顯影劑進到腎盂"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Medical_X-Ray_imaging_LFJ05_nevit.jpg/960px-Medical_X-Ray_imaging_LFJ05_nevit.jpg",
+  "by": "Nevit Dilmen",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_LFJ05_nevit.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p9",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "這張腹部 CT，肝臟中間、靠近肝門的地方有黑色的氣體。影像診斷為何？",
+  "options": [
+   "Pneumobilia",
+   "Pneumatosis intestinalis",
+   "Normal",
+   "Portal air"
+  ],
+  "answer": 0,
+  "explain": "氣在**膽管**裡叫 **pneumobilia**：膽汁往肝門流，所以氣**集中在中央、靠肝門**。做過 ERCP 切開或膽道接腸子的人常見，不一定危險。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "那是氣體在腸壁裡面",
+   "正常肝臟裡不會有氣",
+   "門脈的氣會被血流帶到肝臟邊緣"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/PneumoBilia.png/960px-PneumoBilia.png",
+  "by": "James Heilman, MD",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PneumoBilia.png",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p10",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "這張腹部 CT，肝臟裡的黑色細枝一直延伸到肝的邊緣。影像診斷為何？",
+  "options": [
+   "Pneumobilia",
+   "Pneumatosis intestinalis",
+   "Normal",
+   "Portal air"
+  ],
+  "answer": 3,
+  "explain": "**門脈氣（portal venous gas）**：血往肝的**周邊**流，所以氣也跑到**離肝包膜 2 公分內**。最怕是**腸壞死**，要馬上處理。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "膽管的氣集中在中央、靠肝門",
+   "那是氣體在腸壁裡面",
+   "肝臟裡不該有氣",
+   ""
+  ],
+  "image": "assets/pic/pvg.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實影像，這張是本站畫的示意圖；原題是躺著照的腹部 X 光。"
+ },
+ {
+  "id": "gi-imag-p11",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "Esophagogram",
+   "CT",
+   "LGI",
+   "KUB"
+  ],
+  "answer": 0,
+  "explain": "吞下鋇劑、照**脖子到胸口的食道**，叫 **esophagogram（食道攝影）**。這張後面多出一個小袋子，是 **Zenker 憩室**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "CT 是切面",
+   "LGI 是從肛門灌，看大腸",
+   "KUB 不用顯影劑"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/ZenkerSchraeg.gif",
+  "by": "Bernd Brägelmann",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZenkerSchraeg.gif",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p12",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "承上題，這是哪個部位的影像檢查？",
+  "options": [
+   "Stomach",
+   "Small intestine",
+   "Ascending colon",
+   "Esophagus"
+  ],
+  "answer": 3,
+  "explain": "旁邊就是**頸椎**，鋇劑從喉嚨往下走，是**食道**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "胃在左上腹",
+   "小腸在肚子中間",
+   "升結腸在右側腹",
+   ""
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/ZenkerSchraeg.gif",
+  "by": "Bernd Brägelmann",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZenkerSchraeg.gif",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p13",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "請問此圖為何種影像檢查？",
+  "options": [
+   "KUB",
+   "Standing abdomen",
+   "LGI",
+   "Small bowel barium study"
+  ],
+  "answer": 2,
+  "explain": "**LGI（lower GI series，鋇劑灌腸）**：從肛門灌進去，**又粗、有一節一節袋狀（haustra）的大腸**圍在肚子外圈。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "沒有顯影劑才是 KUB",
+   "沒有顯影劑，而且會有氣液平面",
+   "",
+   "小腸在中間，細細的一圈一圈"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Dolichocolon_case_1_5.jpg",
+  "by": "Jmarchn",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dolichocolon_case_1_5.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "gi-imag-p14",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "這張鋇劑灌腸，箭頭指的地方突然變細、兩端像肩膀。影像診斷為何？",
+  "options": [
+   "Gastric CA",
+   "Colon CA",
+   "Ulcerative colitis",
+   "GIST"
+  ],
+  "answer": 1,
+  "explain": "腫瘤**繞腸子一圈**長，把中間吃細，兩端突出來，像**啃過的蘋果核（apple-core sign）**，就是**大腸癌**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "這是大腸不是胃",
+   "",
+   "潰瘍性大腸炎是整段變平滑、沒有袋狀，像水管",
+   "GIST 長在黏膜下，是圓圓鼓進來的"
+  ],
+  "image": "assets/pic/apple.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實影像，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "gi-imag-p15",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "這張 KUB，箭頭指的白點在第 3～4 腰椎旁、輸尿管會經過的路線上（虛線）。影像診斷可能為何？",
+  "options": [
+   "Gallstone",
+   "Foreign body",
+   "Right ureteral stone",
+   "Calcified tumor"
+  ],
+  "answer": 2,
+  "explain": "輸尿管沿著**腰椎橫突的尖端**往下走，再進骨盆。白點落在這條線上，就是**輸尿管結石**。畫面左邊是病人的**右邊**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "膽結石在右上腹，而且大多照不出來",
+   "位置剛好在輸尿管上，也沒有器具的形狀",
+   "",
+   "腫瘤鈣化多是一片不規則的點"
+  ],
+  "image": "assets/pic/ureter.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站畫的示意圖。"
+ },
+ {
+  "id": "gi-imag-p16",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "請問此圖為何種放射線影像檢查？",
+  "options": [
+   "Double contrast barium study of UGI",
+   "CT",
+   "MRI",
+   "Double contrast barium study of colon"
+  ],
+  "answer": 0,
+  "explain": "喝一點鋇劑、再吞**發泡劑產生空氣**：鋇劑塗在胃壁上是白邊，空氣是黑的，兩種對比所以叫 **double contrast**。看得出**胃的皺褶**，是 **UGI（上腸胃道攝影）**。",
+  "tags": [
+   "腹部影像、微創手術、全身性表現"
+  ],
+  "why": [
+   "",
+   "CT 是切面",
+   "MRI 也是切面",
+   "大腸是圍在外圈、一節一節的"
+  ],
+  "image": "assets/pic/ugi.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。找不到可以公開使用的真實影像，這張是本站畫的示意圖。"
+ }
+]

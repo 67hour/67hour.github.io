@@ -1,0 +1,648 @@
+[
+ {
+  "id": "mu-ston-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "關於泌尿道結石，哪一項正確？",
+  "options": [
+   "鹿角結石多是尿酸",
+   "尿酸結石在 X 光很清楚",
+   "Struvite 和分解尿素的細菌有關",
+   "要少吃含鈣食物"
+  ],
+  "answer": 2,
+  "explain": "菌把尿素變成**氨**，尿變鹼就沉澱。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "是磷酸銨鎂。",
+   "看不到。",
+   "",
+   "會更多。"
+  ]
+ },
+ {
+  "id": "mu-ston-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "4 mm 遠端輸尿管結石，止痛後不痛，沒有發燒，腎功能正常。最適合？",
+  "options": [
+   "止痛、多喝水、等它掉",
+   "馬上手術",
+   "PCNL",
+   "體外震波今天做"
+  ],
+  "answer": 0,
+  "explain": "**5 mm 以下**大多四週內掉。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "",
+   "太激烈。",
+   "那是大石頭。",
+   "先等。"
+  ]
+ },
+ {
+  "id": "mu-ston-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "70 歲女性尿液培養 E. coli 10 萬，沒有症狀，沒有要手術。怎麼做？",
+  "options": [
+   "Ciprofloxacin 7 天",
+   "住院打針",
+   "每天預防性抗生素",
+   "不用治"
+  ],
+  "answer": 3,
+  "explain": "**無症狀菌尿**在老人很常見，治了沒好處。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "養出抗藥菌。",
+   "沒必要。",
+   "更糟。",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-4",
+  "source": "期末考古改寫",
+  "num": 4,
+  "stem": "關於膀胱輸尿管逆流，哪一項錯誤？",
+  "options": [
+   "小孩反覆尿路感染要想到",
+   "第一級都要開刀",
+   "用 VCUG 診斷",
+   "可能造成腎疤"
+  ],
+  "answer": 1,
+  "explain": "**低級多半長大自己好**。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對。",
+   "對。"
+  ]
+ },
+ {
+  "id": "mu-ston-o73",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列有關 intravenous urography (IVU)，antegrade pyelography (AP)及 retrograde pyelography (RP)的敘述，哪個是正確的?",
+  "options": [
+   "AP 為侵襲性檢查",
+   "RP 發生 contrast medium allergy 機率較 IVU 高",
+   "AP 較 IVU 容易知道腎臟大致的功能狀態",
+   "以上皆對"
+  ],
+  "answer": 0,
+  "explain": "**順行性（antegrade）** 要從背後扎針進腎盂，是侵襲性的。逆行性從膀胱往上打，顯影劑不進血，比較不會過敏。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "",
+   "逆行性比較**少**過敏",
+   "看功能要靠 IVU",
+   "B、C 不對"
+  ]
+ },
+ {
+  "id": "mu-ston-o81",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "A 60-year-old female with severe infectious diseases is being treated with an aminoglycoside antibiotic. Which of the following diuretics should be avoided, if possible, for this patient, because of the risk of a serious common and additive adverse effect (ototoxicity)?",
+  "options": [
+   "Furosemide",
+   "Triamterene",
+   "Acetazolamide",
+   "Metolazone"
+  ],
+  "answer": 0,
+  "explain": "Loop 利尿劑加 aminoglycoside：**耳朵毒性**相加。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "",
+   "保鉀",
+   "眼壓",
+   "thiazide 類"
+  ],
+  "zh": "60 歲女性因嚴重感染用 aminoglycoside，哪一個利尿劑要避免（耳毒性相加）？"
+ },
+ {
+  "id": "mu-ston-o101",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "引起尿路感染最常見之細菌為？",
+  "options": [
+   "綠膿桿菌",
+   "大腸桿菌",
+   "鏈球菌",
+   "葡萄球菌"
+  ],
+  "answer": 1,
+  "explain": "**大腸桿菌**，八成左右。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "住院、插管",
+   "",
+   "少見",
+   "年輕女生的 S. saprophyticus 排第二"
+  ]
+ },
+ {
+  "id": "mu-ston-o69",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "小孩膀胱輸尿管逆流（vesicoureteral reflux）的主要原因，下列哪一項除外？",
+  "options": [
+   "Ureterocele",
+   "Trigonal weakness",
+   "Ectopic ureteral orifice",
+   "Urinary tract infection",
+   "Complete ureteral duplication"
+  ],
+  "answer": 3,
+  "explain": "感染是逆流的**結果**，不是原因。原因是膀胱三角弱、輸尿管開口位置不對、雙套輸尿管。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-ston-o70",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "如果一位三歲的小女孩，經常發生尿路感染，那麼應該考慮的診斷有那一種疾病?",
+  "options": [
+   "Renal stone",
+   "Tuberculosis of the urinary tract",
+   "Congenital abnormalities of the kidney",
+   "Glomerulonephritis",
+   "Vesicoureteral reflux"
+  ],
+  "answer": 4,
+  "explain": "小女孩**反覆尿路感染**，先想 **VUR**，做超音波和排尿膀胱尿道攝影（VCUG）。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "少見",
+   "少見",
+   "也要查，但 VUR 最多",
+   "不會反覆感染",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o71",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Contrast appears in the renal pelvis and calyces without dilation 是屬於嚴重度第幾級的膀胱-輸尿管尿液逆流(vesicoureteral reflux，VUR)?",
+  "options": [
+   "Grade I",
+   "Grade II",
+   "Grade III",
+   "Grade IV",
+   "Grade V"
+  ],
+  "answer": 1,
+  "explain": "VUR：I 只到輸尿管、**II 到腎盂沒擴張**、III 輕擴張、IV 中度、V 又彎又大。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "只到輸尿管",
+   "",
+   "開始擴張",
+   "腎盞變鈍",
+   "輸尿管彎曲"
+  ]
+ },
+ {
+  "id": "mu-ston-o72",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列有關膀胱-輸尿管尿液逆流(vesicoureteral reflux，VUR)的敘事何者錯誤?",
+  "options": [
+   "成年人的尿路感染常合併 VUR",
+   "愈小的小孩，VUR 愈可能自行痊癒",
+   "VUR 患者，當合併尿路感染時必須積極治療",
+   "在女生，若常尿路感染且 VUR 到青春期以後仍存在，最好以手術矯正",
+   "大多數 grade I~III VUR 的初步處理方式是口服抗生素預防感染"
+  ],
+  "answer": 0,
+  "explain": "**成人**尿路感染很少是 VUR；愈小的孩子、級數愈低愈會自己好。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-ston-o77",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "一位病人懷疑有 renal arteriovenous malformation，請問開立下列何種檢查，屬最適合之非侵入性檢查?",
+  "options": [
+   "Intravenous urography",
+   "Unenhanced computed tomography",
+   "Renal angiography",
+   "Renal computed tomography angiography (CTA)"
+  ],
+  "answer": 3,
+  "explain": "看血管用 **CTA**，不用插管子。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "看不到血管",
+   "沒打藥看不到",
+   "是侵入性",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o88",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "病人主訴尿液混濁來院求診，下列敘述何者正確?",
+  "options": [
+   "極有可能是蛋白尿，直接轉診腎臟内科治療。",
+   "必定是尿路結石，安排超音波及腹部 X 光檢查。",
+   "最常見的原因是磷酸尿(phosphaturia)，安排尿液常規檢查即可證實。",
+   "有可能是尿液感染，直接開立抗生素治療。",
+   "病人眼睛有問題，請病人多喝水即可。"
+  ],
+  "answer": 2,
+  "explain": "尿混濁最常是**磷酸鹽結晶**（鹼性尿），驗一次尿就知道。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "蛋白尿是泡泡",
+   "不一定",
+   "",
+   "先驗再給藥",
+   "不能不理"
+  ]
+ },
+ {
+  "id": "mu-ston-o90",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "40 多歲男性，一週前右側腰酸，昨天突然劇痛、血尿、噁心，沒有發燒。最優先考慮？",
+  "options": [
+   "攝護腺肥大",
+   "尿路結石",
+   "急性腎盂腎炎",
+   "急性尿道炎",
+   "尿路上皮細胞癌"
+  ],
+  "answer": 1,
+  "explain": "突然**腰絞痛＋血尿＋想吐**、沒發燒：結石。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "是排尿困難",
+   "",
+   "會發燒",
+   "尿道痛",
+   "多半不痛"
+  ]
+ },
+ {
+  "id": "mu-ston-o91",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "30 多歲女性，兩天前頻尿、尿急、解尿痛，今天血尿、發燒 39.5°C、寒顫、腰痛。最優先考慮？",
+  "options": [
+   "急性腎盂腎炎",
+   "急性膀胱炎",
+   "尿路上皮細胞癌",
+   "尿路結石",
+   "月經出血"
+  ],
+  "answer": 0,
+  "explain": "膀胱症狀後**高燒、發抖、腰痛**：細菌上到腎，急性腎盂腎炎。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "",
+   "不會高燒",
+   "不痛、年紀大",
+   "不會先有膀胱症狀",
+   "不會發燒"
+  ]
+ },
+ {
+  "id": "mu-ston-o98",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於尿路結石，下列何者為非？",
+  "options": [
+   "於 hyperuricosuric hypercalciuric nephrolithiasis，若代謝分析，尿液中尿酸 24 小時排泄量男性大於 750mg 則需治療",
+   "結石的組成成份主要可分為結晶（crystalloid）及有機基質（organic matrix），有機基質的組成可以以 plain abdominal film 或 CT 來從事放射診斷",
+   "Struvite stone 併發尿路感染，須合併抗生素及手術治療才能有效根治感染",
+   "以體外震波碎石來治療結石，其完全清除率受結石體積大小和位置影響",
+   "當出現磷酸鈣成份的結石或同時出現 nephrocalcinosis 和 nephrolithiasis 均可能為 hyperparathyroidism 的徵兆"
+  ],
+  "answer": 1,
+  "explain": "有機基質**在 X 光、CT 都看不清楚**；看得到的是結晶（含鈣最白、尿酸 X 光看不到）。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-ston-o100",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於 Struvite stone 下列何者為是？",
+  "options": [
+   "其組成為鎂、銨、磷酸鹽",
+   "往往伴隨尿路感染，其菌種為尿素裂解菌株（urea-splitting）",
+   "此種結石形成於尿液 pH 大於 7.19",
+   "Struvite stone 可以使用 Suby’s G solution 治療，但尿液 pH 值低於 4.0，有酸中毒危險",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "**Struvite（鎂、銨、磷酸鹽）**：會分解尿素的菌（Proteus）把尿變鹼，長成鹿角。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o102",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "45 歲男性，主訴頻尿、急尿、解尿疼痛、解尿困難，發燒畏寒及下背痠痛，其最可能診斷為",
+  "options": [
+   "尿道炎",
+   "膀胱炎",
+   "前列腺炎",
+   "腎盂炎"
+  ],
+  "answer": 2,
+  "explain": "發燒＋**解不出來**＋下背、會陰痛：急性攝護腺炎。不要用力按摩攝護腺。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "不會發燒",
+   "不會發燒",
+   "",
+   "腰痛，不會解尿困難"
+  ]
+ },
+ {
+  "id": "mu-ston-o103",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "一位 22 歲懷孕第三期之婦女，被發現右側腰痛，發燒與解尿疼痛，在收集尿液檢體後欲施以抗生素治療, 試問下列何者最適宜？",
+  "options": [
+   "Fluoroquinolone",
+   "Ampicillin",
+   "Trimethoprim/Sulfamethoxazole",
+   "Ceftriaxone"
+  ],
+  "answer": 3,
+  "explain": "懷孕腎盂腎炎用**第三代頭孢（ceftriaxone）** 打針。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "傷軟骨",
+   "大腸桿菌多半抗藥",
+   "後期會核黃疸",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o104",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於尿道炎之敘述何者為非？",
+  "options": [
+   "女性發生淋病多為無症狀帶原",
+   "目前治療淋病之抗生素以盤尼西林為首選",
+   "非淋病性尿道炎之主要病原體為披衣菌",
+   "非淋病性尿道炎可以用紅黴素治療"
+  ],
+  "answer": 1,
+  "explain": "淋病早就抗 penicillin，用 **ceftriaxone** 打一針，一起治披衣菌用 doxycycline。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-ston-o105",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "目前認為穿透攝護腺最好的抗生素為？",
+  "options": [
+   "Penicillin",
+   "Aminoglycoside",
+   "Tetracycline",
+   "Fluoroquinolone"
+  ],
+  "answer": 3,
+  "explain": "攝護腺難進去，**fluoroquinolone** 和 TMP-SMX 最好。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "進不去",
+   "進不去",
+   "可以，但不是最好",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o107",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "目前最快速實惠的影像診斷 acute renal colic 的檢查是？",
+  "options": [
+   "Non-contrast spiral CT scan",
+   "IVP（靜脈腎盂攝影）",
+   "MRI",
+   "Retrograde pyelography（逆行性腎盂攝影）",
+   "Radionuclide Imaging"
+  ],
+  "answer": 0,
+  "explain": "腎絞痛首選**不打藥的 CT**。懷孕、小孩用超音波。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "",
+   "要打藥、慢",
+   "看不太到石頭",
+   "侵入性",
+   "看不到石頭"
+  ]
+ },
+ {
+  "id": "mu-ston-o112",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "下列何者跟佛尼亞壞疽（Fournier’s gangrene）的病因無關？",
+  "options": [
+   "糖尿病",
+   "長期抽菸",
+   "外泌尿生殖器病變或手術",
+   "肛門直腸病變",
+   "會陰部創傷"
+  ],
+  "answer": 1,
+  "explain": "Fournier 壞疽：**糖尿病、肛門或尿道的傷口感染**、免疫差。抽菸不是。要馬上清創。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mu-ston-o123",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "關於泌尿道結石常見的症狀，下列敘述何者錯誤?",
+  "options": [
+   "急性發作的腎絞痛",
+   "血尿",
+   "下背酸麻合併坐骨神經痛",
+   "結石刺激引起的下泌尿道症狀，頻尿，尿急等",
+   "睪丸的轉移痛"
+  ],
+  "answer": 2,
+  "explain": "坐骨神經痛是**脊椎**的問題。結石痛會傳到睪丸、鼠蹊。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mu-ston-o133",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "關於腎臟膿瘍之敘述何者為非?",
+  "options": [
+   "多為血液感染路徑而來",
+   "糖尿病、洗腎及長期針劑患者較易罹患",
+   "有時與輸尿管逆流或輸尿管阻塞有關",
+   "最好的診斷工具為超音波"
+  ],
+  "answer": 3,
+  "explain": "腎膿瘍最好用**打藥的 CT**；超過 3–5 公分要引流。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o79",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "一位病人在子宮切除術後，懷疑有 vesico-vaginal fistula，請問開立下列何檢查，最合適?",
+  "options": [
+   "Intravenous urography",
+   "Antegrade pyelography",
+   "Retrograde pyelography",
+   "Cystography"
+  ],
+  "answer": 3,
+  "explain": "開完子宮後陰道一直漏尿，做**膀胱攝影**，看顯影劑跑到陰道。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "看上面",
+   "看上面",
+   "看輸尿管",
+   ""
+  ]
+ },
+ {
+  "id": "mu-ston-o80",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "一病人懷疑有 ureteral stone，請問開立下列何項檢查之診斷正確率最高?",
+  "options": [
+   "Intravenous urography",
+   "Antegrade pyelography",
+   "Retrograde pyelography",
+   "Unenhanced computed tomography"
+  ],
+  "answer": 3,
+  "explain": "找輸尿管石頭最準的是**不打藥的 CT**，超過 95%。",
+  "tags": [
+   "尿路結石、感染、阻塞和逆流"
+  ],
+  "why": [
+   "約七成",
+   "侵入性",
+   "侵入性",
+   ""
+  ]
+ }
+]

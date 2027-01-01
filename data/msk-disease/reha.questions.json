@@ -1,0 +1,765 @@
+[
+ {
+  "id": "mk-reha-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "新生兒檢查髖關節，把大腿往外打開時聽到「喀」一聲滑回去。這是？",
+  "options": [
+   "Barlow 陽性",
+   "Thompson 陽性",
+   "正常，不用管",
+   "Ortolani 陽性"
+  ],
+  "answer": 3,
+  "explain": "**Ortolani** 是把脫掉的推回去。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "那是往後推會滑出去。",
+   "那是阿基里斯腱。",
+   "要做超音波。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-reha-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "12 歲肥胖男孩還能走，左膝痛、腳外轉，膝蓋檢查正常。最該照？",
+  "options": [
+   "膝蓋 MRI",
+   "髖關節正面和蛙式 X 光",
+   "脊椎 X 光",
+   "骨齡"
+  ],
+  "answer": 1,
+  "explain": "**SCFE** 常以膝蓋痛出現。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "膝蓋沒問題。",
+   "",
+   "不像。",
+   "不急。"
+  ]
+ },
+ {
+  "id": "mk-reha-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "小腿外傷後露出一段 5 公分的脛骨，沒有骨膜。最適合怎麼蓋？",
+  "options": [
+   "分層植皮",
+   "全層植皮",
+   "皮瓣",
+   "每天塗消毒水等它長"
+  ],
+  "answer": 2,
+  "explain": "要自己**帶血管**的組織。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "下面沒血，活不了。",
+   "一樣活不了。",
+   "",
+   "骨頭會感染。"
+  ]
+ },
+ {
+  "id": "mk-reha-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "60 公斤成人二度和三度燙傷共 30%，兩小時前燒到。照 Parkland 公式，到燒傷後第 8 小時前要給多少？",
+  "options": [
+   "3600 mL",
+   "7200 mL",
+   "1800 mL",
+   "900 mL"
+  ],
+  "answer": 0,
+  "explain": "4 × 60 × 30 ＝ 7200，前 8 小時一半 ＝ **3600**，而且只剩 6 小時可以給。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "那是 24 小時的總量。",
+   "算少一半。",
+   "太少。"
+  ]
+ },
+ {
+  "id": "mk-reha-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "病人用右腳單腳站時，左邊骨盆掉下去。哪條神經壞了？",
+  "options": [
+   "左上臀神經",
+   "右閉孔神經",
+   "右下臀神經",
+   "右上臀神經"
+  ],
+  "answer": 3,
+  "explain": "站右腳時靠**右臀中肌**拉住骨盆。沒力，對側就掉。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "要看站著的那一邊。",
+   "內收。",
+   "臀大肌，爬樓梯沒力。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-reha-o127",
+  "source": "歷屆考古 100",
+  "num": 54,
+  "stem": "有關發展性髖關節發育不良（developmental dysplasia of the hip, DDH），下列敘述何者為非？",
+  "options": [
+   "出生時通常並非完全脫臼，大多只是「可被脫臼」，後來才發展成完全脫臼",
+   "分成典型和畸胎型（teratologic），典型的 DDH 常合併神經疾病",
+   "女嬰有較高的發生率",
+   "小於三個月的嬰兒常使用超音波檢查"
+  ],
+  "answer": 1,
+  "explain": "一般的髖發育不良**沒有**神經的病；畸胎型才有。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "note": "原本的答案寫 C（性別比例），但女嬰確實明顯較多；錯的是「典型合併神經疾病」，改成 B。"
+ },
+ {
+  "id": "mk-reha-o128",
+  "source": "歷屆考古 100",
+  "num": 55,
+  "stem": "DDH 的臨床檢查，下列哪一項最不具臨床意義？",
+  "options": [
+   "Barlow test",
+   "Ortolani test",
+   "髖關節外展受限（limited hip abduction）",
+   "大腿皮膚皺褶不對稱（asymmetric thigh skin folds）"
+  ],
+  "answer": 3,
+  "explain": "**皮膚皺褶不對稱**很多正常寶寶也有，最沒用。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-reha-o129",
+  "source": "歷屆考古 100",
+  "num": 56,
+  "stem": "有關 Legg-Calvé-Perthes disease 的敘述何者為非？",
+  "options": [
+   "女孩較常見（4~5：1），約兩成病例兩側一起發病",
+   "發育中孩童的自發性疾病，因供應股骨頭的血流受到阻斷，發生缺血性壞死",
+   "孩童會有延遲骨齡、身體不均勻生長（disproportional growth），及個子稍矮等現象",
+   "發病年齡2~12歲間（平均7歲），典型症狀為無痛跛行"
+  ],
+  "answer": 0,
+  "explain": "Perthes **男生多（4–5：1）**，4–8 歲、不太痛的跛。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-reha-o130",
+  "source": "歷屆考古 100",
+  "num": 57,
+  "stem": "有關股骨頭骨骺滑脫症（slipped capital femoral epiphysis, SCFE），下列何者正確？",
+  "options": [
+   "多發生在青春期快速長高之前",
+   "最終原因是股骨頭生長板部位血管增生",
+   "特別肥胖的青少年，如果有非外傷性膝疼痛（反射痛），一定要檢查是否有SCFE",
+   "肥胖型的小孩的是生長激素分泌不足，高瘦體型的小孩是性荷爾蒙過度"
+  ],
+  "answer": 2,
+  "explain": "**胖的青少年膝蓋痛**，一定要看髖：SCFE（股骨頭滑脫）。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "在**快速長高時**",
+   "是生長板太弱",
+   "",
+   "說法沒有根據"
+  ]
+ },
+ {
+  "id": "mk-reha-o131",
+  "source": "歷屆考古 100",
+  "num": 58,
+  "stem": "有關孩童的膝窩囊腫（popliteal cyst, Baker cyst），下列何者正確？",
+  "options": [
+   "最常見於青少年期",
+   "須磁振造影確立診斷。",
+   "滑液積聚在內側腓腸肌和半膜肌之間的滑液囊，通常在膝後內側、膝窩皮膚摺線的下方",
+   "會影響膝關節彎曲，因此需要手術切除"
+  ],
+  "answer": 2,
+  "explain": "小孩膝窩囊腫在**腓腸肌內側頭和半膜肌之間**，多半自己消。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "4–8 歲",
+   "超音波就夠",
+   "",
+   "多半會自己消，先觀察"
+  ]
+ },
+ {
+  "id": "mk-reha-o135",
+  "source": "歷屆考古 100",
+  "num": 62,
+  "stem": "小兒生長板骨折通常較易斷裂在生長板的哪一個生長區?",
+  "options": [
+   "Proliferative zone",
+   "Maturation zone",
+   "Degenerative zone",
+   "Zone of provisional calcification"
+  ],
+  "answer": 3,
+  "explain": "生長板最弱在**快鈣化的那層**（肥大區下緣）。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "還有力",
+   "較強",
+   "較弱",
+   ""
+  ]
+ },
+ {
+  "id": "mk-reha-o137",
+  "source": "歷屆考古 100",
+  "num": 64,
+  "stem": "7 歲女孩肱骨近端骨折，徒手復位後仍有 40 度角（angulation），進一步應如何處置？",
+  "options": [
+   "吊巾包裹（sling and swathe）",
+   "開刀整復以平滑 K-wire穿過生長板固定",
+   "開刀整復，穿過Thurston-Holland fragment作內固定",
+   "以olecranon pin牽引兩星期，再以spica cast固定"
+  ],
+  "answer": 0,
+  "explain": "10 歲以下肱骨近端**歪到 70 度內都會自己長直**，吊起來就好。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "不用開",
+   "不用開",
+   "不用牽引"
+  ],
+  "note": "回憶版答案寫 B；依小兒骨科的可接受角度（10 歲以下約 70 度內），改成 A。"
+ },
+ {
+  "id": "mk-reha-o144",
+  "source": "歷屆考古 100",
+  "num": 71,
+  "stem": "Which of the following injury patterns is highly suggestive of child abuse?",
+  "options": [
+   "Multiple fractures with different stages of healing",
+   "Multiple cigarette burns",
+   "Severe head injury",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "虐兒：**新舊不一的骨折、菸燙傷、嚴重頭傷**，說法對不起來。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   ""
+  ],
+  "zh": "哪些高度懷疑虐兒？",
+  "ozh": [
+   "不同癒合期的多處骨折",
+   "多處菸頭燙傷",
+   "嚴重頭部外傷",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "mk-reha-o212",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "重建階梯（reconstructive ladder）中，最複雜、放在最後的選擇是？",
+  "options": [
+   "Primary closure",
+   "Skin graft",
+   "Local flap",
+   "Pedicle flap/tissue expander",
+   "Microsurgical flap/free tissue transfer"
+  ],
+  "answer": 4,
+  "explain": "重建階梯：縫 → 植皮 → 局部皮瓣 → 帶蒂 → **顯微游離皮瓣（最後）**。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "第一個",
+   "第二",
+   "第三",
+   "第四",
+   ""
+  ]
+ },
+ {
+  "id": "mk-reha-o213",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "依 Mathes-Nahai 分類，臨床上最不適合拿來做 muscle flap 的是哪一型？",
+  "options": [
+   "Type I",
+   "Type Ⅱ",
+   "Type Ⅲ",
+   "Type IV",
+   "Type V"
+  ],
+  "answer": 3,
+  "explain": "肌皮瓣第 **IV** 型是**一節一節的小血管**，轉不遠。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "一條主要血管，好用",
+   "一條主要加小的，好用",
+   "兩條主要，好用",
+   "",
+   "一條主要加分節，好用"
+  ]
+ },
+ {
+  "id": "mk-reha-o214",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "下列哪項不應在自由皮瓣手術（free flap）後使用？",
+  "options": [
+   "Prophylactic antibiotics(預防性抗生素)",
+   "Anti-coagulant agents(抗凝血藥物)",
+   "Fluid resuscitation(足夠的水分補充)",
+   "Anti-vasospasm agents(預防血管收縮藥物)",
+   "Tobacco use (抽菸)"
+  ],
+  "answer": 4,
+  "explain": "抽菸讓血管縮，**皮瓣會死**。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-reha-o215",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "頭頸部重建常使用下列自由皮瓣（free flap），何者除外？",
+  "options": [
+   "ALT(anterolateral thigh)flap",
+   "Radial forearm flap",
+   "Toe flap",
+   "Fibula flap",
+   "Jejunum flap"
+  ],
+  "answer": 2,
+  "explain": "**腳趾皮瓣**是拿來接手指的。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-reha-o216",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "自由皮瓣術後監測可以使用的儀器，不包括何者？",
+  "options": [
+   "全身血糖機",
+   "Surface Doppler ultrasound",
+   "Implantable Doppler ultrasound",
+   "Intravenous fluorescein/dye"
+  ],
+  "answer": 0,
+  "explain": "看皮瓣：顏色、溫度、扎針看血、**都卜勒**。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-reha-o218",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "以下敘述何者錯誤？",
+  "options": [
+   "皮下縫合應縫到真皮層",
+   "皮膚縫合以達到內翻(inversion)為目的",
+   "皮膚縫合時打的結不可太緊",
+   "精細的皮膚縫合可以戴放大鏡"
+  ],
+  "answer": 1,
+  "explain": "皮膚縫合邊緣要**微微外翻（eversion）**。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-reha-o219",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "有關傷口癒合以下何者為非？",
+  "options": [
+   "癒合方式可分為primary, secondary, or delayed primary intentions三種",
+   "須靠較多收縮(contraction)及表皮細胞增生(epithelialization)的方式是secondary intention",
+   "傷口在乾燥暴露的情況下生長較好",
+   "傷口細菌數小於 10⁵／g 時可以閉合，只要沒有 dead space"
+  ],
+  "answer": 2,
+  "explain": "傷口**保持濕潤**好得快。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-reha-o217",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "以下因素何者最容易造成術後傷口感染？",
+  "options": [
+   "血瘤(hematoma)",
+   "電燒(cautery)",
+   "引流管(drain)",
+   "以上皆是"
+  ],
+  "answer": 0,
+  "explain": "**血塊**是細菌的培養皿。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "燒太多才會",
+   "放太久才會",
+   "A 最重要"
+  ]
+ },
+ {
+  "id": "mk-reha-o220",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "以下何者可減少術後感染？",
+  "options": [
+   "剃毛髮",
+   "仔細止血",
+   "術後給多日抗生素",
+   "以上皆正確"
+  ],
+  "answer": 1,
+  "explain": "**止血乾淨**最能防感染；剃毛反而刮傷。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "剃刀會刮傷，用剪的",
+   "",
+   "多給沒有用",
+   "只有 B"
+  ]
+ },
+ {
+  "id": "mk-reha-o221",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "以下有關術後傷口照顧何者正確？",
+  "options": [
+   "縫好的傷口多消毒可減少感染",
+   "縫好的傷口在拆線前不可碰水",
+   "縫好的傷口萬一感染疼痛常為最先的症狀",
+   "以上皆正確"
+  ],
+  "answer": 2,
+  "explain": "縫好的傷口感染，**最先是愈來愈痛**。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "一直擦藥水傷細胞",
+   "48 小時後可以沖水",
+   "",
+   "只有 C"
+  ]
+ },
+ {
+  "id": "mk-reha-o236",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "手背（dorsal surface of hand）燙傷的病人，副木的角度何者錯誤？",
+  "options": [
+   "腕固定在伸展0-5度",
+   "掌指(metacarpal phalanx)固定在屈曲60-70度",
+   "近端指間(proximal interphalange)完全伸展",
+   "遠端指間(distal interphalange)完全伸展"
+  ],
+  "answer": 0,
+  "explain": "手背燙傷：手腕要**伸 20–30 度**（不是 0–5），MCP 彎 60–90、手指伸直。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-reha-o222",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the following is not included in a rehabilitation team?",
+  "options": [
+   "Physiatrist and nurse",
+   "Social worker and psychologist",
+   "Physical therapist and occupation therapist",
+   "Plumber/electrician/cleaner"
+  ],
+  "answer": 3,
+  "explain": "復健團隊：醫師、護理、PT、OT、ST、社工、心理。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "復健團隊不包括？",
+  "ozh": [
+   "復健科醫師和護理師",
+   "社工師和心理師",
+   "物理和職能治療師",
+   "水電工和清潔人員"
+  ]
+ },
+ {
+  "id": "mk-reha-o223",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which one is the best definition for rehabilitation of people with disabilities?",
+  "options": [
+   "Completely normalize the impaired part of body",
+   "Maximize the capability of remaining function, through medicine, functional training, compensatory strategy or social assistance",
+   "Solve difficulties in daily living with assistive device",
+   "Making laws to help people with disabilities reintegrate to society"
+  ],
+  "answer": 1,
+  "explain": "復健是**把剩下的功能用到最好**：訓練、輔具、代償、社會支持。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "不一定做得到",
+   "",
+   "只是一部分",
+   "只是一部分"
+  ],
+  "zh": "失能者復健最好的定義？",
+  "ozh": [
+   "讓受損部位完全恢復正常",
+   "透過醫療、訓練、代償和社會支持，把剩餘功能發揮到最大",
+   "只用輔具解決日常困難",
+   "立法幫助重返社會"
+  ]
+ },
+ {
+  "id": "mk-reha-o224",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "According to the International Classification of Impairments, Disabilities, and Handicaps, which term best describes a wheelchair user who cannot arrive at his destination because the building has no elevator?",
+  "options": [
+   "Impairment",
+   "Disability",
+   "Handicap",
+   "All of the above"
+  ],
+  "answer": 2,
+  "explain": "坐輪椅到不了，是因為**環境沒電梯**：handicap（社會參與受限）。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "是器官壞掉",
+   "是不會走",
+   "",
+   "最貼切是 handicap"
+  ],
+  "zh": "坐輪椅的人因為大樓沒電梯到不了目的地，屬於？",
+  "ozh": [
+   "損傷（impairment）",
+   "失能（disability）",
+   "殘障（handicap）",
+   "以上皆是"
+  ],
+  "note": "現在 WHO 改用 ICF：身體功能、活動、參與。"
+ },
+ {
+  "id": "mk-reha-o225",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which of the following is not used in Physical Medicine?",
+  "options": [
+   "Light",
+   "Heat",
+   "Water",
+   "Electricity",
+   "Chemical agent"
+  ],
+  "answer": 4,
+  "explain": "物理治療用**光、熱、水、電**，不用化學藥。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪個不是物理醫學使用的？",
+  "ozh": [
+   "光",
+   "熱",
+   "水",
+   "電",
+   "化學藥劑"
+  ]
+ },
+ {
+  "id": "mk-reha-o234",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "腦中風併手部痙攣(spasticity)的病人，下列哪一種輔具最適合？",
+  "options": [
+   "Universal cuff",
+   "Tenodesis splint",
+   "Ball hand splint",
+   "Shoulder sling"
+  ],
+  "answer": 2,
+  "explain": "中風手**一直握緊**：用球狀手副木把手撐開。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "給沒握力的人夾湯匙",
+   "給頸髓 C6",
+   "",
+   "給肩膀半脫位"
+  ]
+ },
+ {
+  "id": "mk-reha-o229",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於人工關節置換術後的復健，何者正確？",
+  "options": [
+   "人工髖關節置換後早期要做下肢內收（adduction）運動來加強肌力",
+   "人工膝關節置換後拿手杖上樓梯時，好腳先上，患腳再跟上",
+   "人工髖關節置換後要儘量坐矮一點的椅子",
+   "人工膝關節置換後只要使用三天輔具助行"
+  ],
+  "answer": 1,
+  "explain": "上樓**好腳先**，下樓**壞腳先**。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "會脫臼，內收、內轉、彎超過 90 度都不行",
+   "",
+   "會脫臼，要坐高",
+   "要好幾週"
+  ]
+ },
+ {
+  "id": "mk-reha-o235",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何種副木最不適合手指屈肌腱損傷（flexor tendon injury）術後的病人使用？",
+  "options": [
+   "Tenodesis splint",
+   "Static splint",
+   "Static progressive splint",
+   "Dynamic motion-blocking splint"
+  ],
+  "answer": 0,
+  "explain": "屈肌腱剛縫好，**不能用力彎、也不能被動拉直**，要用擋住伸直的背側副木。**Tenodesis 副木**最常給頸髓 C6 病人抓東西。",
+  "tags": [
+   "兒童骨科、傷口重建和復健"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "note": "有些復健流程會用另一種可動手腕的 tenodesis 副木做早期運動。考試問的是給頸髓損傷用的那一種。"
+ }
+]

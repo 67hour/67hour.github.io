@@ -142,6 +142,9 @@ anti/px-anti-3	Why is once-daily gentamicin effective and less nephrotoxic?	Conc
 anti/px-anti-4	Two months into tuberculosis therapy, a patient cannot tell red from green. Which drug?	Isoniazid	Rifampin	Pyrazinamide	Ethambutol
 anti/px-anti-5	Acyclovir-resistant HSV most commonly lacks	reverse transcriptase	viral thymidine kinase	neuraminidase	human CYP450
 anti/px-anti-6	Which antiviral does NOT require phosphorylation?	Acyclovir	Ganciclovir	Foscarnet	Zidovudine
+anti/px-anti-7	An asthmatic taking theophylline is given an antibiotic. Which one is most likely to raise the theophylline level?	Ciprofloxacin	Moxifloxacin	Amoxicillin	Azithromycin
+anti/px-anti-8	Why are aminoglycosides inactive against anaerobes?	Anaerobes lack the 30S ribosome	Anaerobes have no cell wall	Anaerobes acetylate the drug	Uptake into the bacterium needs an oxygen-dependent transport system
+anti/px-anti-9	Why is imipenem given with cilastatin?	To block bacterial beta-lactamase	To block renal dehydropeptidase so the drug is not broken down	To help the drug enter the brain	To prevent allergy
 canc/px-canc-1	Which drug arrests cells in M phase because microtubules cannot depolymerize?	Paclitaxel	Vincristine	Etoposide	Methotrexate
 canc/px-canc-2	Leucovorin given 24 h after high-dose methotrexate serves to	speed drug entry into cancer cells	prevent vomiting	help renal excretion	supply reduced folate that bypasses DHFR in normal cells
 canc/px-canc-3	A testicular cancer patient on BEP develops dyspnea and bibasilar reticular shadows. Which drug?	Etoposide	Bleomycin	Cisplatin	Ondansetron
@@ -174,3 +177,13 @@ toxi/px-toxi-3	A fire victim is comatose with very high lactate despite pure oxy
 toxi/px-toxi-4	A 3-year-old swallowed iron tablets, vomited blood, then looks better. What next?	Send home	Give activated charcoal	Admit; give deferoxamine if severe	Give vitamin C
 toxi/px-toxi-5	A child in an old house has abdominal pain, irritability, anemia and basophilic stippling. Which oral drug?	Succimer	Deferoxamine	Prussian blue	Penicillamine
 toxi/px-toxi-6	In which poisoning is hemodialysis most useful?	Digoxin	Tricyclic antidepressants	Iron	Lithium
+cnsd/px-cnsd-o142	Which hypnotic is most likely to cause rebound insomnia when stopped after long-term use?
+cnsd/px-cnsd-o143	Which sedative-hypnotic has the longest elimination half-life?
+cnsd/px-cnsd-o144	Which of the following can NOT be used together with ketoconazole?
+psyc/px-psyc-o0	Which statement about CNS stimulants is WRONG?	Doxapram activates peripheral carotid chemoreceptors and is often used as a respiratory stimulant after anaesthesia	Amphetamine can treat ADHD and narcolepsy	Theophylline promotes contraction of bronchial smooth muscle	Psilocybin resembles serotonin in structure and activates 5-HT2A receptors	Cocaine overdose causes seizures and cardiac arrhythmia
+psyc/px-psyc-o1	Which mechanism of action of these psychoactive drugs is WRONG?	Lysergic acid diethylamide (LSD) is a serotonin receptor agonist	Δ9-tetrahydrocannabinol inhibits presynaptic CB1 receptors and reduces GABA release	Phencyclidine (PCP) inhibits monoamine reuptake	MDMA promotes serotonin release and inhibits its reuptake	Mescaline is a 5-HT2A partial agonist
+psyc/px-psyc-o65	Which statements about drugs for addiction are WRONG? 1. Naloxone is added to Suboxone to prevent misuse of buprenorphine. 2. Methadone treats opioid addiction because it is metabolised slowly. 3. Methadone has a much lower addiction risk than buprenorphine. 4. Varenicline is a partial agonist at opioid receptors and helps nicotine addiction. 5. Bupropion is a partial antagonist at opioid receptors and can be used to quit heroin.
+psyc/px-psyc-o66	By which mechanism was rimonabant studied for marijuana addiction?	CB1 cannabinoid receptor partial agonist	CB1 cannabinoid receptor antagonist	CB1 cannabinoid receptor full agonist	CB1 cannabinoid receptor partial antagonist
+psyc/px-psyc-o81	Which statement about amphetamine-type drugs is WRONG?	They promote monoamine release from nerve terminals	Long-term use can cause depression and schizophrenia-like side effects	They can treat ADHD and narcolepsy	They increase appetite	Atomoxetine is a non-stimulant that blocks norepinephrine reuptake and is used for ADHD
+psyc/px-psyc-o110	Which methods or drugs can treat smoking addiction?	Nicotine patch or gum	Bupropion	Varenicline	All of the above
+psyc/px-psyc-o111	Which statement about drugs of abuse is correct?	Among addictive substances, alcohol is a CNS stimulant	Benzodiazepines act on an ionotropic receptor	The cannabinoid receptor is an ion channel	In methadone replacement therapy for opioid dependence, the oral dose is usually given every two days

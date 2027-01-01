@@ -1,0 +1,1910 @@
+[
+ {
+  "id": "si-tran-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "傷口癒合時，誰是最重要的指揮，沒有它就不會好？",
+  "options": [
+   "巨噬細胞",
+   "中性球",
+   "肥大細胞",
+   "紅血球"
+  ],
+  "answer": 0,
+  "explain": "**巨噬細胞**清垃圾、放生長因子、叫纖維母細胞來。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "沒有它傷口還是會好。",
+   "不是主要。",
+   "不參與。"
+  ]
+ },
+ {
+  "id": "si-tran-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "耳洞發炎後長出一顆比原本傷口大很多的硬疤，兩年沒消。最適合？",
+  "options": [
+   "只要整個切掉就好，不必加別的治療",
+   "擦抗生素",
+   "不用理，會自己消",
+   "病灶內打類固醇，必要時切除合併放療"
+  ],
+  "answer": 3,
+  "explain": "**蟹足腫**單純切除復發率很高。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "會長更大。",
+   "不是感染。",
+   "那是肥厚疤。",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "腎臟接好血管五分鐘就變紫變軟。原因是？",
+  "options": [
+   "T 細胞攻擊",
+   "受贈者早就有抗捐贈者的抗體",
+   "血管內膜慢慢增厚",
+   "Cyclosporine 腎毒"
+  ],
+  "answer": 1,
+  "explain": "**超急性排斥**，抗體一碰到就讓血管全塞住。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "要幾天以上。",
+   "",
+   "要幾年。",
+   "還沒那麼快。"
+  ]
+ },
+ {
+  "id": "si-tran-4",
+  "source": "期末考古改寫",
+  "num": 4,
+  "stem": "關於 Meckel 憩室，哪一項錯誤？",
+  "options": [
+   "大約 2% 的人有",
+   "可能有胃黏膜",
+   "在腸繫膜側",
+   "小孩常以無痛血便表現"
+  ],
+  "answer": 2,
+  "explain": "它在**腸繫膜的對側**，是卵黃管沒退化，真性憩室。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "對。",
+   "對，會流血。",
+   "",
+   "對。"
+  ]
+ },
+ {
+  "id": "si-tran-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "出生第三天的嬰兒突然吐出綠色液體，肚子有點脹。最該馬上做？",
+  "options": [
+   "上消化道攝影，準備開刀",
+   "換水解配方奶再觀察",
+   "觀察到明天",
+   "灌腸"
+  ],
+  "answer": 0,
+  "explain": "**綠色嘔吐**先當腸扭轉。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "會害死他。",
+   "腸子會全壞死。",
+   "不是便秘。"
+  ]
+ },
+ {
+  "id": "si-tran-6",
+  "source": "期末考古改寫",
+  "num": 6,
+  "stem": "Blalock–Taussig 分流是把鎖骨下動脈接到哪裡？",
+  "options": [
+   "主動脈",
+   "上腔靜脈",
+   "肺靜脈",
+   "肺動脈"
+  ],
+  "answer": 3,
+  "explain": "讓肺多拿到血，發紺會改善，像人工的動脈導管。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "沒有幫助。",
+   "那是 Glenn 的概念。",
+   "方向不對。",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o21",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "傷口癒合的順序為何？甲 發炎期　乙 增生期　丙 重塑期　丁 凝血期",
+  "options": [
+   "乙甲丁丙",
+   "丁乙甲丙",
+   "甲丁乙丙",
+   "甲乙丁丙",
+   "丁甲乙丙"
+  ],
+  "answer": 4,
+  "explain": "傷口四期：**止血（凝血）→ 發炎 → 增生 → 重塑**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "都錯",
+   "先發炎再增生",
+   "凝血最先",
+   "凝血最先",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o42",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "In the healing process, which cell functions first on the wound?",
+  "options": [
+   "Platelet",
+   "Macrophage",
+   "Lymphocytes",
+   "Fibroblast"
+  ],
+  "answer": 0,
+  "explain": "最先到的是**血小板**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "第 2–3 天",
+   "後面",
+   "第 3–5 天"
+  ],
+  "zh": "傷口癒合時最先作用的是？",
+  "ozh": [
+   "血小板",
+   "巨噬細胞",
+   "淋巴球",
+   "纖維母細胞"
+  ]
+ },
+ {
+  "id": "si-tran-o56",
+  "source": "歷屆考古",
+  "num": 41,
+  "stem": "下列哪個細胞在正常的傷口癒合過程是不可或缺的？",
+  "options": [
+   "多型核白血球（polymorphonuclear leucocytes）",
+   "單核白血球（monocytes）",
+   "血小板（platelets）"
+  ],
+  "answer": 1,
+  "explain": "**巨噬細胞（單核球變的）**不能少，它指揮大家。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "少了也會好",
+   "",
+   "有幫忙，但關鍵是巨噬細胞"
+  ]
+ },
+ {
+  "id": "si-tran-o23",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "下列何者為抗發炎（anti-inflammatory）之細胞激素（cytokines）？",
+  "options": [
+   "IL-1",
+   "IL-2",
+   "IL-4",
+   "IL-6",
+   "IFN-γ"
+  ],
+  "answer": 2,
+  "explain": "**IL-4、IL-10、TGF-β** 叫停發炎。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "發炎",
+   "讓 T 細胞長",
+   "",
+   "發炎",
+   "發炎"
+  ]
+ },
+ {
+  "id": "si-tran-o43",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "Which one of the following is NOT a main mechanism of wound healing?",
+  "options": [
+   "Contraction",
+   "Contracture",
+   "Connective tissue deposition",
+   "Epithelialization"
+  ],
+  "answer": 1,
+  "explain": "收縮（contraction）是癒合方式；**攣縮（contracture）是收太多的壞結果**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是傷口癒合的主要機制？",
+  "ozh": [
+   "收縮",
+   "攣縮",
+   "結締組織沉積",
+   "上皮化"
+  ]
+ },
+ {
+  "id": "si-tran-o46",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "In wounds that are partial thickness, involving only the epidermis and superficial dermis. What is the predominant method by which healing occurs?",
+  "options": [
+   "Contraction",
+   "Contracture",
+   "Connective tissue deposition",
+   "Epithelialization"
+  ],
+  "answer": 3,
+  "explain": "只破表皮、淺真皮：從毛囊邊**長上皮**就好。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "全層才主要靠它",
+   "是壞結果",
+   "深的才會",
+   ""
+  ],
+  "zh": "部分厚度傷口（表皮和淺層真皮）主要靠什麼癒合？",
+  "ozh": [
+   "收縮",
+   "攣縮",
+   "結締組織沉積",
+   "上皮化"
+  ]
+ },
+ {
+  "id": "si-tran-o44",
+  "source": "歷屆考古",
+  "num": 29,
+  "stem": "Two months after suturing, the tensile strength of the scar is roughly what percentage of normal skin?",
+  "options": [
+   "30%",
+   "50%",
+   "70%",
+   "90%"
+  ],
+  "answer": 2,
+  "explain": "兩個月約 **70%**，最多也只回到 **80%**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "約 3–4 週",
+   "約 6 週",
+   "",
+   "永遠到不了"
+  ],
+  "zh": "縫合兩個月後，疤的張力約為原本皮膚的？",
+  "ozh": [
+   "30%",
+   "50%",
+   "70%",
+   "90%"
+  ]
+ },
+ {
+  "id": "si-tran-o53",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "Severe defect in epithelialization during wound healing may result from a deficiency of which of the following vitamins?",
+  "options": [
+   "A",
+   "B6",
+   "B12",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "**維生素 A** 讓上皮長好，也能抵銷類固醇的影響；維生素 C 是做膠原。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "貧血、神經",
+   "貧血、神經",
+   "骨頭",
+   "少見"
+  ],
+  "zh": "傷口癒合時上皮長不好，可能缺哪種維生素？",
+  "ozh": [
+   "A",
+   "B₆",
+   "B₁₂",
+   "D",
+   "E"
+  ],
+  "note": "考古有兩個答案（A 和 C）。維生素 C 缺乏是膠原做不好，所以這裡把 C 換成 D，只留 A。"
+ },
+ {
+  "id": "si-tran-o55",
+  "source": "歷屆考古",
+  "num": 40,
+  "stem": "開放性傷口由肉芽組織形成和表皮細胞移位而自然癒合稱為",
+  "options": [
+   "第一度癒合（First intention healing）",
+   "第二度癒合（Second intention healing）",
+   "第三度癒合（Third intention healing）",
+   "延遲性傷口初度縫合（Delayed primary closure）"
+  ],
+  "answer": 1,
+  "explain": "開著讓它長肉、長皮：**第二度癒合**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "直接縫",
+   "",
+   "先開著、後來再縫",
+   "先開著、後來再縫"
+  ]
+ },
+ {
+  "id": "si-tran-o57",
+  "source": "歷屆考古",
+  "num": 42,
+  "stem": "脊髓損傷（spinal cord injury）的傷患，下列哪項是造成褥瘡（bed sores）最主要的原因？",
+  "options": [
+   "營養（Nutrition）",
+   "受傷的神經位階",
+   "剪力（shear force）",
+   "壓力（Pressure）"
+  ],
+  "answer": 3,
+  "explain": "褥瘡最主要是**壓力**：壓 2 小時就缺血，所以要翻身。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "加重",
+   "加重",
+   "也會，但次要",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o22",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "下列何者不是蟹足腫（Keloid）特徵？",
+  "options": [
+   "與人種有關",
+   "與基因有關",
+   "不會超出原本傷口的範圍，過一兩年會自己變平",
+   "傷口範圍會較原有疤痕逐漸擴張",
+   "會癢或疼痛"
+  ],
+  "answer": 2,
+  "explain": "蟹足腫和**體質、種族**有關，會**長超過原本傷口**、不會自己消。**肥厚性疤**留在傷口範圍裡，會慢慢變平。傷口感染、好得慢，兩種都比較容易長。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 C 寫「與傷口感染及延後癒合有關」，但好得慢也會增加蟹足腫，所以換成真正分得開的特徵。"
+ },
+ {
+  "id": "si-tran-o31",
+  "source": "歷屆考古 107",
+  "num": 12,
+  "stem": "下列何者為常見之疤痕的治療方法?",
+  "options": [
+   "類固醇",
+   "放射線",
+   "壓力衣",
+   "矽膠凝膠",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "疤：**打類固醇、放療、壓力衣、矽膠**都可以。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "可以",
+   "可以",
+   "可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o34",
+  "source": "歷屆考古 107",
+  "num": 18,
+  "stem": "下列哪一種用來加速傷口癒合的製劑，曾有促進癌化的疑慮？",
+  "options": [
+   "膠原蛋白粉末",
+   "玻尿酸溶液",
+   "上皮細胞生長因子",
+   "血小板衍生生長因子"
+  ],
+  "answer": 3,
+  "explain": "**血小板衍生生長因子（becaplermin）**用太多曾有癌的疑慮。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "沒有",
+   "沒有",
+   "比較少",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o35",
+  "source": "歷屆考古 107",
+  "num": 19,
+  "stem": "目前臨床再生醫療研究最廣泛使用的幹細胞來源是？",
+  "options": [
+   "骨髓幹細胞",
+   "臍帶幹細胞",
+   "脂肪間質幹細胞",
+   "肌肉幹細胞"
+  ],
+  "answer": 2,
+  "explain": "**脂肪間質幹細胞**：好拿、量多。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "要抽骨髓",
+   "門檻高",
+   "",
+   "難拿"
+  ]
+ },
+ {
+  "id": "si-tran-o28",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "下列何者屬於 multipotent stem cell？甲 ESC　乙 iPSC　丙 MSC　丁 HSC　戊 ASC（脂肪幹細胞）",
+  "options": [
+   "甲乙",
+   "甲丙丁戊",
+   "乙丙丁戊",
+   "甲乙丙丁戊",
+   "丙丁戊"
+  ],
+  "answer": 4,
+  "explain": "**多能（multipotent）：MSC、HSC、ASC**；胚胎和 iPSC 是**萬能（pluripotent）**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是 pluripotent",
+   "甲不是",
+   "乙不是",
+   "甲乙不是",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o26",
+  "source": "歷屆考古 109",
+  "num": 7,
+  "stem": "下列有關植皮手術之敘述，何者為非？",
+  "options": [
+   "FTSG 的厚度較厚",
+   "FTSG 可用於疤痕重建",
+   "FTSG 可取得之皮膚較多",
+   "STSG 較容易疤痕攣縮"
+  ],
+  "answer": 2,
+  "explain": "全層皮（FTSG）**能拿的少**，因為取皮處要縫起來。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "si-tran-o47",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "下列何者敘述為誤？",
+  "options": [
+   "全層皮膚移植（FTSG）較部分皮膚移植（STSG）容易獲得血管重生",
+   "FTSG 比較不容易攣縮（contracture）",
+   "FTSG 比較不容易發生術後色素沉著",
+   "FTSG 比較容易得到功能的恢復"
+  ],
+  "answer": 0,
+  "explain": "**薄的（STSG）比較容易活**，因為血管容易長進去。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o48",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "關於分層皮膚移植（STSG）的敘述，下列何者最正確?",
+  "options": [
+   "沒有皮膚色素沉澱（hyperpigmentation）",
+   "不會再長神經（re-innervation）",
+   "移植在骨上易存活",
+   "會收縮原來容積的 10%~20%"
+  ],
+  "answer": 3,
+  "explain": "STSG 馬上收縮約 **10–20%**，以後還會攣縮。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "會變黑",
+   "會長回來，但較慢",
+   "骨頭上沒血管，不會活",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o51",
+  "source": "歷屆考古",
+  "num": 36,
+  "stem": "Which characteristic of a skin graft is the primary determinant of contraction at the recipient site?",
+  "options": [
+   "Donor site",
+   "Fibrin glue adherence",
+   "Neovascularization",
+   "Percentage of dermis"
+  ],
+  "answer": 3,
+  "explain": "**帶的真皮愈多，攣縮愈少**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "次要",
+   "次要",
+   "次要",
+   ""
+  ],
+  "zh": "植皮後攣縮多少，主要看？",
+  "ozh": [
+   "取皮處",
+   "纖維蛋白膠黏得好不好",
+   "血管新生",
+   "真皮的比例"
+  ]
+ },
+ {
+  "id": "si-tran-o39",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "Which one of the following is NOT helpful for the success of a skin graft?",
+  "options": [
+   "No hematoma",
+   "Mobilization",
+   "No infection",
+   "Close contact"
+  ],
+  "answer": 1,
+  "explain": "植皮要活：**不能動、沒血腫、沒感染、貼緊**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個對植皮成功不對？",
+  "ozh": [
+   "沒有血腫",
+   "一直活動",
+   "沒有感染",
+   "貼得緊"
+  ]
+ },
+ {
+  "id": "si-tran-o49",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "Skin graft 與 skin flap 之最重要區別於",
+  "options": [
+   "面積大小",
+   "皮膚之薄厚",
+   "Blood supply 之 pedicle（莖）的有無",
+   "Donor site 與 recipient 之距離"
+  ],
+  "answer": 2,
+  "explain": "皮瓣**自己帶著血管**，植皮沒有。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "不是",
+   "不是",
+   "",
+   "不是"
+  ]
+ },
+ {
+  "id": "si-tran-o50",
+  "source": "歷屆考古",
+  "num": 35,
+  "stem": "在暴露有肌腱和神經的傷口，最好採用何種組織來覆蓋？",
+  "options": [
+   "分層皮膚（STSG）",
+   "全層皮膚（FTSG）",
+   "皮瓣（Flap）",
+   "以上皆是"
+  ],
+  "answer": 2,
+  "explain": "看到肌腱、神經、骨頭：要用**皮瓣**（有自己的血）。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "不會活",
+   "不會活",
+   "",
+   "只有皮瓣"
+  ]
+ },
+ {
+  "id": "si-tran-o27",
+  "source": "歷屆考古 109",
+  "num": 8,
+  "stem": "下列有關皮瓣手術之敘述，以下何者為非？",
+  "options": [
+   "無法植皮之手術，多半建議以皮瓣手術重建",
+   "軸型皮瓣（axial flap）可以找出特定供應的血管",
+   "皮瓣手術常用於覆蓋骨骼韌帶及其餘重要器官暴露使用",
+   "Z-plasty 手術不屬於局部皮瓣手術（Local flap）"
+  ],
+  "answer": 3,
+  "explain": "**Z-plasty 就是局部皮瓣**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "note": "原題的 B 寫「所有皮瓣都找得到特定血管」。隨機型皮瓣靠皮下的小血管網，沒有特定的一條，所以改對。",
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "si-tran-o33",
+  "source": "歷屆考古 107",
+  "num": 17,
+  "stem": "有關顯微手術之敘述，以下何者為非？",
+  "options": [
+   "顯微手術的定義是利用顯微放大之器具及精細的縫合材料來完成血管神經及其他組織的吻合",
+   "顯微手術常用於斷肢重植",
+   "顯微手術可用於頭頸癌及乳癌術後重建使用",
+   "顯微手術皮瓣重建之優點不包括一次手術即可完成重建"
+  ],
+  "answer": 3,
+  "explain": "顯微皮瓣的好處就是**一次做完**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "si-tran-o124",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "在處理一個困難的傷口時，我們常以重建階梯（reconstructive ladder）之複雜性依序來關閉傷口，以下何種先後順序是正確的？",
+  "options": [
+   "Direct closure → skin graft → free flap → local flap",
+   "Direct closure → local flap → skin graft → free flap",
+   "Direct closure → local flap → free flap → skin graft",
+   "Direct closure → skin graft → local flap → free flap"
+  ],
+  "answer": 3,
+  "explain": "重建階梯：**直接縫 → 植皮 → 局部皮瓣 → 游離皮瓣**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "後兩個反了",
+   "中間反了",
+   "植皮比較簡單",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o125",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "外科醫師切除口腔原位癌後，從病人大腿取了split thickness skin graft 5x5公分，補在口腔傷口，請問病人大腿取皮處傷口處置何者正確？",
+  "options": [
+   "大腿傷口需手術縫合",
+   "大腿傷口需再植皮",
+   "大腿傷口約1星期可自行癒合（secondary intention）",
+   "大腿傷口約 2 星期可自行癒合（上皮化）"
+  ],
+  "answer": 3,
+  "explain": "取薄皮的地方**約兩週自己長好**，不用縫。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "不用縫",
+   "不用植皮",
+   "太快",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o129",
+  "source": "歷屆考古 104",
+  "num": 12,
+  "stem": "口腔癌下顎骨部分切除術後，下列何種術式最不適合下顎骨重建？",
+  "options": [
+   "腓骨骨皮瓣",
+   "肩胛骨骨皮瓣",
+   "單純胸肩峰皮瓣（不帶骨）",
+   "胸大肌肌皮瓣加骨板"
+  ],
+  "answer": 2,
+  "explain": "下顎要有**骨頭**：腓骨瓣最好；只有皮和肌肉的不行。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-tran-o40",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "Which is incorrect for the role of biologic dressings in wound care?",
+  "options": [
+   "To decrease bacterial count",
+   "To diminish pain",
+   "To protect the wounds until skin grafting",
+   "As a test to determine if wounds are ready to accept a skin graft",
+   "All of the above are correct"
+  ],
+  "answer": 4,
+  "explain": "生物敷料：**少細菌、少痛、保護、試試能不能植皮**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "zh": "生物敷料的作用，哪個錯？",
+  "ozh": [
+   "減少細菌",
+   "減少疼痛",
+   "保護到可以植皮",
+   "測試傷口能不能接受植皮",
+   "以上都對"
+  ]
+ },
+ {
+  "id": "si-tran-o87",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "器官移植的種類，依據來源有分",
+  "options": [
+   "Isograft, allograft, xenograft and autograft",
+   "Heart, lung, renal and liver transplant",
+   "Living transplant and cadaveric transplant",
+   "Immediate and delay transplant"
+  ],
+  "answer": 0,
+  "explain": "依來源：**自體、同基因（雙胞胎）、同種異體、異種**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "是依器官分",
+   "是依捐贈者分",
+   "是依時間分"
+  ]
+ },
+ {
+  "id": "si-tran-o88",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "下列關於移植名詞的敘述，何者正確？",
+  "options": [
+   "親屬間器官移植屬於 Xenograft",
+   "同卵雙胞胎之間的器官移植為 Isograft",
+   "純系小白鼠之器官移植屬於 Autograft",
+   "燒傷皮膚之移植屬於 Allograft"
+  ],
+  "answer": 1,
+  "explain": "同卵雙胞胎：**isograft**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是 allograft",
+   "",
+   "是 isograft",
+   "自己的皮是 autograft"
+  ]
+ },
+ {
+  "id": "si-tran-o90",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "培育出表現人類 HLA 的基因轉殖豬，取其腎臟移植給病人，這是？",
+  "options": [
+   "Autograft",
+   "Isograft",
+   "Allograft",
+   "Xenograft"
+  ],
+  "answer": 3,
+  "explain": "豬的腎再怎麼改**還是豬的**：xenograft。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是自己的",
+   "是雙胞胎",
+   "是別人的",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o92",
+  "source": "歷屆考古 109",
+  "num": 6,
+  "stem": "病人的腎臟腫瘤以「取出腎臟、體外切除腫瘤、再種回骨盆腔」的方式手術，這是？",
+  "options": [
+   "Autograft",
+   "Isograft",
+   "Allograft",
+   "Xenograft"
+  ],
+  "answer": 0,
+  "explain": "自己的腎拿下來切掉腫瘤再放回：**autograft**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "雙胞胎",
+   "別人",
+   "動物"
+  ]
+ },
+ {
+  "id": "si-tran-o93",
+  "source": "歷屆考古 109",
+  "num": 7,
+  "stem": "抽出自己的脂肪再填充到胸部做隆乳，這是哪一種移植？",
+  "options": [
+   "Autograft",
+   "Isograft",
+   "Allograft",
+   "Xenograft",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "自己的脂肪放自己胸部：**autograft**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "雙胞胎",
+   "別人",
+   "動物",
+   "A 就是"
+  ]
+ },
+ {
+  "id": "si-tran-o94",
+  "source": "歷屆考古 109",
+  "num": 9,
+  "stem": "病人即將進行 ABO 血型不相容的腎移植，可能遇到何種排斥？",
+  "options": [
+   "超急性排斥",
+   "急性排斥",
+   "慢性排斥",
+   "以上皆有可能",
+   "只會遇到急性和慢性排斥"
+  ],
+  "answer": 3,
+  "explain": "血型不合：**超急性、急性、慢性都可能**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "有抗體，最怕這個",
+   "會",
+   "會",
+   "",
+   "也會超急性"
+  ]
+ },
+ {
+  "id": "si-tran-o95",
+  "source": "歷屆考古 109",
+  "num": 10,
+  "stem": "腎移植前的 HLA 配對，影響預後最主要的是哪三個位點？",
+  "options": [
+   "A，B，C",
+   "DP，DQ，DR",
+   "B，C，DQ",
+   "A，B，DR",
+   "A，C，DP"
+  ],
+  "answer": 3,
+  "explain": "腎移植 HLA 看 **A、B、DR**，DR 最重要。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "少了 DR",
+   "少了 A、B",
+   "少了 A、DR",
+   "",
+   "少了 B、DR"
+  ]
+ },
+ {
+  "id": "si-tran-o96",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "關於calcineurin inhibitors的敘述，下列何者正確？",
+  "options": [
+   "Tacrolimus（FK506）和sirolimus 都屬於 calcineurin inhibitors，都作用在FK binding protein 之上",
+   "cyclosporine 會有禿頭（alopecia）和牙齦增生（gingival hypertrophy）的副作用",
+   "Tacrolimus 所引起的糖尿病，有時會在停藥之後恢復",
+   "FK-506 和 cyclosporine 都屬於腎臟移植術後用藥，不會有腎毒性的副作用"
+  ],
+  "answer": 2,
+  "explain": "Tacrolimus 會**血糖高**，減藥停藥可能會好。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "sirolimus 是 mTOR",
+   "是**多毛**",
+   "",
+   "兩個都傷腎"
+  ]
+ },
+ {
+  "id": "si-tran-o97",
+  "source": "歷屆考古 105",
+  "num": 12,
+  "stem": "下列何者不是器官移植後使用的抗排斥藥物？",
+  "options": [
+   "Basiliximab",
+   "Rabbit antithymocyte globulin",
+   "Tacrolimus",
+   "Valacyclovir"
+  ],
+  "answer": 3,
+  "explain": "Valacyclovir 是**抗病毒**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o68",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "足月新生兒口水多、嘔吐、發紺，鼻胃管無法放進胃裡，X 光見胃裡有大量空氣。最可能是哪一型食道閉鎖？",
+  "options": [
+   "Type A",
+   "Type B",
+   "Type C",
+   "Type D",
+   "Type E"
+  ],
+  "answer": 2,
+  "explain": "口水多、嗆、鼻胃管放不進，**胃裡有氣**：Type C（遠端接氣管），占 85%。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "胃裡沒有氣",
+   "胃裡沒有氣",
+   "",
+   "很少",
+   "沒有閉鎖，只有瘻管"
+  ]
+ },
+ {
+  "id": "si-tran-o69",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "3 週大男嬰餵奶後噴射狀嘔吐、越來越嚴重，吐完還是很餓。下列敘述何者不正確？",
+  "options": [
+   "可以在右上腹摸到 olive mass",
+   "超音波可以幫助診斷",
+   "Pyloroplasty 為手術方式",
+   "鋇劑攝影可以看到 string sign or shoulder sign",
+   "可能會有代謝性鹼中毒"
+  ],
+  "answer": 2,
+  "explain": "幽門狹窄是切開肌肉（**pyloromyotomy**），不是 pyloroplasty。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o75",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "有關 infantile hypertrophic pyloric stenosis，選出錯誤的：甲 絕大部分出生當天即嘔吐　乙 嘔吐造成脫水和代謝性酸中毒　丙 應先補充水分和電解質再開刀　丁 手術是 Ramstedt’s pyloromyotomy　戊 術後可提早進食",
+  "options": [
+   "甲乙",
+   "甲戊",
+   "乙戊",
+   "丙戊"
+  ],
+  "answer": 0,
+  "explain": "甲錯：**2–6 週**才開始吐；乙錯：是**低氯低鉀代謝性鹼中毒**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "戊是對的",
+   "戊是對的",
+   "丙戊都對"
+  ]
+ },
+ {
+  "id": "si-tran-o77",
+  "source": "歷屆考古 102",
+  "num": 11,
+  "stem": "Infantile hypertrophic pyloric stenosis 最佳的手術方式是？",
+  "options": [
+   "Excision of pyloric tumor with gastroduodenostomy",
+   "Total gastrectomy with gastojejunostomy",
+   "Soave’s operation",
+   "Ramstedt’s pyloromyotomy Management of Acute"
+  ],
+  "answer": 3,
+  "explain": "**Ramstedt 幽門肌切開**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "不用切掉",
+   "不用",
+   "是巨結腸的手術",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o70",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "Double bubble sign 常見於哪一種先天疾病?",
+  "options": [
+   "小腸閉鎖",
+   "食道閉鎖",
+   "十二指腸閉鎖",
+   "大腸閉鎖",
+   "肛門閉鎖"
+  ],
+  "answer": 2,
+  "explain": "**雙泡徵**：十二指腸閉鎖（唐氏症）。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "很多泡",
+   "胃沒氣或口水多",
+   "",
+   "整個肚子脹",
+   "沒有肛門"
+  ]
+ },
+ {
+  "id": "si-tran-o76",
+  "source": "歷屆考古 104",
+  "num": 10,
+  "stem": "十二指腸閉鎖（duodenal atresia）最適當的手術為何？",
+  "options": [
+   "Gastroduodenostomy",
+   "Duodenoduodenostomy",
+   "Pyloromyotomy",
+   "Gastrojejunostomy"
+  ],
+  "answer": 1,
+  "explain": "把**十二指腸接十二指腸**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "不順",
+   "",
+   "是幽門狹窄",
+   "不順"
+  ]
+ },
+ {
+  "id": "si-tran-o71",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "嬰兒出生之後開始有發紺的現象，聽診時在胸腔發現疑似腸蠕動音，X 光看到左側胸腔有腸氣，最可能診斷為何?",
+  "options": [
+   "食道裂孔疝氣",
+   "橫膈疝氣",
+   "腹股溝疝氣",
+   "以上皆非"
+  ],
+  "answer": 1,
+  "explain": "出生就喘、**胸腔聽到腸音、左胸有腸氣**：先天性橫膈疝氣。插管、放胃管，不要用面罩壓。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "大人、逆流",
+   "",
+   "鼠蹊鼓起",
+   "B 就是"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "si-tran-o73",
+  "source": "歷屆考古 107",
+  "num": 6,
+  "stem": "9 個月大嬰兒，過去一天間歇性哭鬧、越來越頻繁，合併嘔吐，解了一包類似草莓果醬的大便。最可能的診斷為何？",
+  "options": [
+   "腸旋轉不良",
+   "小腸閉鎖",
+   "赫普隆氏症（Hirschsprung disease）",
+   "腸套疊",
+   "肥厚性幽門狹窄"
+  ],
+  "answer": 3,
+  "explain": "一陣一陣哭、**草莓果醬便**：腸套疊。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "綠色嘔吐",
+   "出生就吐",
+   "胎便晚解",
+   "",
+   "噴射狀吐、沒血便"
+  ]
+ },
+ {
+  "id": "si-tran-o72",
+  "source": "歷屆考古 109",
+  "num": 5,
+  "stem": "9 個月大嬰兒間歇性哭鬧、嘔吐、草莓果醬便，接下來的處置何者不適當？",
+  "options": [
+   "這個年紀通常少有 pathologic lead point",
+   "需及時給予足夠輸液",
+   "超音波檢查是第一線的檢查",
+   "診斷可使用顯影劑、水、或是空氣灌腸",
+   "手術是最優先的診斷及治療方式"
+  ],
+  "answer": 4,
+  "explain": "先**空氣或水灌腸**推回去；破了、推不回才開刀。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o74",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "嬰幼兒發生腸阻塞，吐出大量綠色液體，應以下何種輸液補充？",
+  "options": [
+   "D5W",
+   "Lactated Ringer’s solution",
+   "Distilled water",
+   "低張維持輸液"
+  ],
+  "answer": 1,
+  "explain": "吐綠色的水（膽汁、鹼性腸液）：補 **Lactated Ringer’s**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "沒有鈉",
+   "",
+   "會溶血",
+   "鈉太少"
+  ]
+ },
+ {
+  "id": "si-tran-o139",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "下列對於孕婦急性闌尾炎的敘述何者錯誤？",
+  "options": [
+   "需要緊急手術治療，延誤會破裂形成腹膜炎，增加流產的可能",
+   "盡量避免電腦斷層和 X 光，可以考慮超音波甚至核磁共振",
+   "孕婦的闌尾炎不好診斷，因為變大的子宮會改變闌尾的位置",
+   "可以用腹腔鏡手術治療，因為氣腹並不會造成流產的機會增加",
+   "孕婦得闌尾炎的機會比一般人高"
+  ],
+  "answer": 4,
+  "explain": "孕婦得闌尾炎的機會**和一般人差不多**，但比較難看出來。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o145",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "有關 Meckel’s diverticulum 的「rule of 2」，以下描述何者錯誤？",
+  "options": [
+   "Occur in 2% of the population",
+   "2 inches long",
+   "2 feet from the ligament of Treitz",
+   "2 types of ectopic tissue",
+   "Symptoms often present by age 2"
+  ],
+  "answer": 2,
+  "explain": "梅克爾憩室 2 的規則：2%、2 吋長、**離迴盲瓣 2 呎**、2 種異位組織、2 歲前。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o103",
+  "source": "歷屆考古 107",
+  "num": 6,
+  "stem": "下列敘述何者錯誤？",
+  "options": [
+   "Kocher maneuver 是把十二指腸由後腹腔翻起來的動作",
+   "Joseph Murray 在 1990 年因器官移植獲得諾貝爾生理醫學獎",
+   "Whipple triad 是指胰臟癌的症狀",
+   "Wilhelm Röntgen 因發現 X 光，在 1901 年獲得第一屆諾貝爾物理學獎",
+   "Bassini procedure 是腹股溝疝氣自體組織修補的術式"
+  ],
+  "answer": 2,
+  "explain": "Whipple 三徵是**胰島素瘤**的低血糖，不是胰臟癌。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "si-tran-o104",
+  "source": "歷屆考古 107",
+  "num": 7,
+  "stem": "下列敘述何者錯誤?",
+  "options": [
+   "Thomas Starzl 因肝臟移植的貢獻被稱為 father of modern transplantation",
+   "Joseph Lister 因推廣消毒概念被稱為現代外科之父",
+   "Billroth 是最早成功做胃癌胃切除的外科醫師",
+   "Alfred Blalock 發展出 Blalock-Taussig shunt 來治療 PDA(Patent Ductus Arteriosus)",
+   "Dennis Slamon 發展出 Herceptin 治療 Breast cancer"
+  ],
+  "answer": 3,
+  "explain": "Blalock–Taussig 分流是給**法洛四合症**，不是 PDA。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o99",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "Theodor Kocher 是因為什麼貢獻得到諾貝爾獎？",
+  "options": [
+   "Heart-Lung machine",
+   "Organ transplantation",
+   "Physiology, pathology and surgery for the thyroid",
+   "Gastric cancer surgery",
+   "Pancreatoduodenectomy"
+  ],
+  "answer": 2,
+  "explain": "Kocher 因**甲狀腺**得 1909 年諾貝爾獎。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是 Gibbon",
+   "是 Murray",
+   "",
+   "是 Billroth",
+   "是 Whipple"
+  ]
+ },
+ {
+  "id": "si-tran-o100",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "用化學物質（carbolic acid）消毒並大力提倡消毒概念，被譽為現代外科之父的是哪一位？",
+  "options": [
+   "Thomas Starzl",
+   "Theodor Billroth",
+   "Joseph Lister",
+   "David Sabiston",
+   "Wilhelm Roentgen"
+  ],
+  "answer": 2,
+  "explain": "**Lister** 用石炭酸消毒。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "肝移植",
+   "胃切除",
+   "",
+   "寫教科書",
+   "X 光"
+  ]
+ },
+ {
+  "id": "si-tran-o98",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "外科發展的四大元素不包含？",
+  "options": [
+   "Anatomy",
+   "Hemorrhage control",
+   "Anesthesia",
+   "Antisepsis",
+   "X-ray"
+  ],
+  "answer": 4,
+  "explain": "四大基礎：**解剖、止血、麻醉、消毒**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o108",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Dr. Dennis Slamon 發現了下列何者，使乳癌治療有劃時代的進步？",
+  "options": [
+   "Estrogen receptor",
+   "Progesterone receptor",
+   "Her2/neu receptor",
+   "Vascular endothelium growth factor（VEGF）",
+   "CD-117 Pre-operative Evaluation and Peri-operative"
+  ],
+  "answer": 2,
+  "explain": "Slamon 發現 **HER2**，做出 trastuzumab。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "荷爾蒙受體",
+   "荷爾蒙受體",
+   "",
+   "是 bevacizumab",
+   "是 GIST"
+  ]
+ },
+ {
+  "id": "si-tran-o146",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "哪個基因突變的帶因者，會考慮預防性乳房切除？",
+  "options": [
+   "BRCA",
+   "HER2",
+   "PABPC1",
+   "KRAS"
+  ],
+  "answer": 0,
+  "explain": "**BRCA** 突變：乳癌、卵巢癌，可預防性切除。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "是治療標的，不是遺傳",
+   "無關",
+   "是腫瘤自己的突變，不是遺傳"
+  ],
+  "note": "原本的 D 是 TP53。帶 TP53 遺傳突變（Li–Fraumeni）的女性也會考慮預防性切除，兩個都對，所以換掉。"
+ },
+ {
+  "id": "si-tran-o147",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "下列何者不是標靶治療？",
+  "options": [
+   "Her-2 inhibitors for breast cancer",
+   "5-FU for colon cancer",
+   "Imatinib for GIST",
+   "EGFR tyrosine kinase inhibitors for non-small cell lung cancer"
+  ],
+  "answer": 1,
+  "explain": "**5-FU 是化療**，不是標靶。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o149",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "下列何者不是現今腫瘤外科的觀念？",
+  "options": [
+   "盡量保持受影響器官的功能性",
+   "大醫師，大傷口（Big surgeon, Big wound）",
+   "增進病患術後的生活品質",
+   "癌症的治療是多團隊合作"
+  ],
+  "answer": 1,
+  "explain": "「大醫師大傷口」是**舊觀念**；現在保功能、團隊合作。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o151",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "1 腫瘤大小　2 淋巴結轉移　3 腫瘤侵犯深淺　4 腹膜或網膜轉移　5 附近器官或組織侵犯　6 其他器官轉移。何者代表 TNM staging 的 T？",
+  "options": [
+   "2、4、6",
+   "1、3、5",
+   "2、3、5",
+   "3、4、5",
+   "4、5、6"
+  ],
+  "answer": 1,
+  "explain": "T 看**大小、多深、吃到旁邊**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是 N 和 M",
+   "",
+   "2 是 N",
+   "4 是 M",
+   "4、6 是 M"
+  ]
+ },
+ {
+  "id": "si-tran-o152",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "1 腫瘤大小　2 淋巴結轉移　3 腫瘤侵犯深淺　4 腹膜或網膜轉移　5 附近器官或組織侵犯　6 其他器官轉移。何者代表 TNM staging 的 M？",
+  "options": [
+   "1、3",
+   "1、5",
+   "2、3",
+   "3、5",
+   "4、6"
+  ],
+  "answer": 4,
+  "explain": "M 是**遠的地方**：腹膜、其他器官。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是 T",
+   "是 T",
+   "是 N 和 T",
+   "是 T",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o63",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "下列何種腹腔鏡手術，在操作步驟上與傳統非腹腔鏡手術完全不同？",
+  "options": [
+   "膽囊切除手術",
+   "闌尾切除手術",
+   "大腸切除手術",
+   "腹股溝疝氣修補手術"
+  ],
+  "answer": 3,
+  "explain": "疝氣：傳統從**外面**補，腹腔鏡從**裡面**（腹膜前）補，整個路不一樣。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "步驟差不多",
+   "步驟差不多",
+   "步驟差不多",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o64",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "關於單孔微創腹腔鏡手術的描述，何者為非？",
+  "options": [
+   "僅利用一個傷口，完成所有的手術步驟",
+   "手術技術性較一般腹腔鏡手術高",
+   "相較於傳統多孔腹腔鏡手術，由於只有一個手術傷口，所以可以大幅縮短病患住院天數",
+   "病患於術後有較高的滿意度"
+  ],
+  "answer": 2,
+  "explain": "單孔**沒有明顯縮短住院**，主要是疤少。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o65",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "關於自然孔洞微創手術(NOTES)，下列何者為非？",
+  "options": [
+   "操作內視鏡設備，經由口腔、陰道或是肛門，進入腹腔進行手術",
+   "目前已於臨床上廣泛使用",
+   "大部分的自然孔洞手術，仍需要一支器械穿過肚皮傷口，協助手術進行",
+   "可進行膽囊切除手術"
+  ],
+  "answer": 1,
+  "explain": "NOTES 還**沒有普遍用**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "si-tran-o66",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "以下列腹腔鏡手術與傳統非腹腔鏡手術的特性比較，何者為非?",
+  "options": [
+   "腹腔鏡手術是二維空間的視覺概念",
+   "傳統手術較可以藉由觸覺來進行",
+   "傳統手術較需要藉由重力輔助，創造更好的視野",
+   "腹腔鏡手術可以將大部分腹腔內不易看到的死角放大呈現於影視系統"
+  ],
+  "answer": 2,
+  "explain": "是**腹腔鏡**比較要靠翻身、重力讓腸子讓開。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "si-tran-o67",
+  "source": "歷屆考古 102",
+  "num": 10,
+  "stem": "下列手術，何者無法藉由微創手術執行？",
+  "options": [
+   "膽囊切除手術",
+   "部分胰臟切除手術",
+   "大腸切除手術",
+   "以上皆可藉由微創手術執行"
+  ],
+  "answer": 3,
+  "explain": "現在**都可以**用腹腔鏡。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "可以",
+   "可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "si-tran-o132",
+  "source": "歷屆考古 109",
+  "num": 1,
+  "stem": "Which of the following is right for minimal access surgery?",
+  "options": [
+   "Earlier ambulation",
+   "Less immunity depression",
+   "Shorter hospital stay",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "微創：**早下床、免疫影響小、早出院**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "zh": "微創手術的好處？",
+  "ozh": [
+   "較早下床",
+   "免疫抑制較少",
+   "住院較短",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "si-tran-o133",
+  "source": "歷屆考古 109",
+  "num": 2,
+  "stem": "Which of the following is a challenge of surgery through smaller incisions?",
+  "options": [
+   "Three-dimensional view",
+   "Longer recovery periods",
+   "Better tactile feedback",
+   "Need of communication of surgeon and assistant"
+  ],
+  "answer": 3,
+  "explain": "傷口小的難處：**要靠助手拿鏡頭、溝通**，還少了觸覺和立體感。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "傳統腔鏡是平面",
+   "恢復較快",
+   "觸覺較差",
+   ""
+  ],
+  "zh": "小切口手術的挑戰？",
+  "ozh": [
+   "立體視野",
+   "恢復較久",
+   "觸覺回饋較好",
+   "需要和助手溝通"
+  ]
+ },
+ {
+  "id": "si-tran-o134",
+  "source": "歷屆考古 109",
+  "num": 3,
+  "stem": "Which is the drawback of robotic surgery？",
+  "options": [
+   "Self-controllable camera function",
+   "Sharper and more meticulous dissection",
+   "Safety for intra corporeal suture",
+   "Surgeon has no tactile sense of the tissues"
+  ],
+  "answer": 3,
+  "explain": "機器手臂的缺點：**沒有觸覺**、貴。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是優點",
+   "是優點",
+   "是優點",
+   ""
+  ],
+  "zh": "機器人手術的缺點？",
+  "ozh": [
+   "可以自己控制鏡頭",
+   "切得更精細",
+   "體內縫合更安全",
+   "感覺不到組織"
+  ]
+ },
+ {
+  "id": "si-tran-o135",
+  "source": "歷屆考古 109",
+  "num": 4,
+  "stem": "What are the roles of simulation in surgery?",
+  "options": [
+   "Training for Minimally Invasive Surgery",
+   "Simulation for surgical planning",
+   "Measuring surgical performance",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "模擬：**練習、規劃、評量**都可以。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   ""
+  ],
+  "zh": "模擬在外科的角色？",
+  "ozh": [
+   "訓練微創手術",
+   "規劃手術",
+   "評量手術表現",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "si-tran-o136",
+  "source": "歷屆考古 109",
+  "num": 5,
+  "stem": "Which is true for single incision laparoscopy？",
+  "options": [
+   "Better cosmetic outcome",
+   "Less risk of port-site hernia",
+   "No risk of port-site bleeding",
+   "All of above"
+  ],
+  "answer": 0,
+  "explain": "單孔**比較美**，但孔大，**疝氣機會沒有比較少**。",
+  "tags": [
+   "傷口癒合、移植、小兒外科和新技術"
+  ],
+  "why": [
+   "",
+   "孔比較大，可能更多",
+   "還是會",
+   "只有 A"
+  ],
+  "zh": "關於單孔腹腔鏡，哪句對？",
+  "ozh": [
+   "外觀較好",
+   "孔洞疝氣風險較低",
+   "一定不會出血",
+   "以上皆是"
+  ]
+ }
+]

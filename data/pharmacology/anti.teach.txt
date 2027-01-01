@@ -1,7 +1,8 @@
 > 殺微生物的訣竅是找**它有、我沒有**的東西：細胞壁、70S 核糖體、自己做葉酸、麥角固醇、病毒的酵素。記藥就照這五個目標排。
+::order 1,2,3,4,5,6,9,7,8
 ::story 細菌的構造[[micro-immuno/bact]]，黴菌[[micro-immuno/fung]]。||為什麼同一種藥，換一隻菌就沒用？||抗癌藥也用同樣的想法[[canc]]。
 ::because 菌一直分裂，總有幾隻突變 > 藥把其他的殺掉，剩下抗藥的長滿 > 它們會拆藥、改目標、把藥踢出去、不讓藥進來 > 所以結核和愛滋要好幾種藥一起，讓它來不及全部突變
-依據：微免課文、110～115 年一階國考。這一章還沒有共筆，也沒有逐條對過教科書。
+依據：微免課文、110～115 年一階國考。「每一類的細節」另外參考系上藥理表格，舊的說法已改成現在的。沒有逐條對過教科書。
 ## 1. 細胞壁
 | 類 | 藥 | 對誰 | 記住 |
 |---|---|---|---|
@@ -73,3 +74,58 @@
 ::vary 考試|115 年考「有免疫調節作用、可治上呼吸道感染的天然藥物」，答案是 Echinacea（紫錐菊）。 || 現行|教科書把它列為常見草藥，但臨床試驗結果不一致，對預防或縮短感冒的效果很小，不是標準治療。 || 差在哪|記住名字和它的宣稱用途就好，不要當成有定論的療法。 || 來源|cochrane-echinacea
 ## 8. 臨床：吃完抗生素，尿路感染又回來
 ::case 25 歲女性一天尿十幾次、會痛。吃了三天別人剩下的 amoxicillin，沒好。培養是會做 β-lactamase 的大腸桿菌。 || amoxicillin 為什麼沒用？換什麼？ || 菌做的 β-lactamase 把藥的四角環切開 > 藥就黏不到做細胞壁的酵素 > 加 clavulanate 可以先把那個酵素占住，或換不同目標的藥 > TMP-SMX 走葉酸，nitrofurantoin 傷它的 DNA，都不怕這個酵素 || 單純膀胱炎用 nitrofurantoin 五天或 TMP-SMX 三天（當地抗藥不高時）。不要吃別人剩的抗生素。 || 來源|
+## 9. 每一類的細節
+系上的藥理表格會把每個藥的「個性」列出來考。先會前面六節，再回來看這裡。
+**細胞壁和細胞膜**
+| 藥 | 記住 |
+|---|---|
+| methicillin | 會**間質性腎炎**，已經不用；名字留在 MRSA |
+| **ampicillin** | **李斯特菌**首選；單核球增多症的人吃了幾乎都起疹子 |
+| piperacillin、ticarcillin | 打**綠膿**，要配 tazobactam、clavulanate |
+| **cefoxitin、cefotetan** | 2 代裡多了**厭氧菌**，用在腸道、骨盆手術 |
+| **cefotetan、cefoperazone** | 有 MTT 側鏈：**喝酒會吐**、維生素 K 被擋而**流血** |
+| ceftriaxone | **淋病**打一針；一半走**膽**，腎不好多半不用調 |
+| **imipenem** | 腎的 dehydropeptidase 會拆它，配 **cilastatin**；劑量高會**抽搐** |
+| ertapenem | 一天一次；**沒有綠膿、沒有腸球菌** |
+| **aztreonam** | 只打**好氧的陰性菌**（有綠膿）；**penicillin 過敏的人可以用** |
+| bacitracin | 擋運細胞壁原料的脂質；傷腎，**只用擦的** |
+| **polymyxin B、colistin** | 弄破陰性菌的**外膜**；傷腎、傷神經 |
+| **vancomycin** | 至少滴 **60 分鐘**，太快會全身發紅；吃的不吸收，只治腸子裡的 *C. difficile* |
+**probenecid** 擋腎小管把 penicillin 排掉，藥會留比較久。
+vancomycin 的濃度：舊考題問**谷值 10～20 mg/L**；2020 年的指引對嚴重 MRSA 改看 **AUC／MIC 400～600**。
+**蛋白質**
+| 藥 | 記住 |
+|---|---|
+| tetracycline 類 | 和**鈣、鎂、鋁、鐵**黏成一塊就不吸收；doxycycline 腎不好也能用；**minocycline 會頭暈**（前庭） |
+| **aminoglycoside** | 要有**氧氣**才進得了菌，所以厭氧菌沒用；β-lactam 先把牆弄破，它才進得去（**協同**）。**耳朵傷了不會回來，腎會** |
+| neomycin | 太毒不能打；吃的用來**清腸、肝腦病變** |
+| erythromycin、clarithromycin | **擋 CYP3A4**，也讓 digoxin 變高；erythromycin 會讓腸子一直動。**azithromycin 幾乎不擋** |
+| **linezolid** | 也是**弱的 MAO 抑制劑**，別配 SSRI、起司紅酒；抑菌，心內膜炎通常不先用 |
+**鳥型分枝桿菌（MAC）**：**clarithromycin 或 azithromycin＋ethambutol**，常再加 rifabutin（誘導 CYP 比 rifampin 弱，和 HIV 藥比較合）。
+**quinolone**
+::vs ciprofloxacin|**綠膿最強**;**擋 CYP1A2**：theophylline 會變高、抽搐;對肺炎鏈球菌弱 || levofloxacin|呼吸道、前列腺;肺炎鏈球菌有效 || moxifloxacin|多了**厭氧菌**;走**肝**，尿裡沒什麼藥，**不治尿路感染**;QT 最長
+都怕制酸劑、鐵、鋅、牛奶。小孩和孕婦避開（軟骨）。
+**磺胺和尿路**
+| 藥 | 記住 |
+|---|---|
+| **sulfasalazine** | 大腸的菌把它拆成 sulfapyridine＋**5-ASA**，治**潰瘍性大腸炎** |
+| silver sulfadiazine、mafenide | **燒傷**擦的；mafenide 會酸中毒 |
+| sulfacetamide | 眼藥 |
+| sulfadiazine＋pyrimethamine | **弓形蟲**，配 leucovorin 保護骨髓 |
+| 新生兒 | 磺胺把膽紅素從白蛋白擠下來 → **核黃疸** |
+| **nitrofurantoin** | 只到膀胱；尿變褐色、久用**肺纖維化**、G6PD 溶血 |
+| methenamine | 在酸的尿裡放出**甲醛**；**不能和磺胺一起** |
+**結核藥怎麼殺**
+::flow isoniazid|菌的 **KatG** 先把它打開 > 擋 **InhA**|做不出 **mycolic acid** > 代謝靠**乙醯化**|快或慢是**基因**決定的；慢的人容易神經炎
+**ethambutol** 擋 arabinosyl transferase（也是細胞壁）；**ethionamide** 也擋 mycolic acid；**cycloserine** 擋 D-Ala，會精神症狀、抽搐；**PAS** 搶 PABA 的位置；**streptomycin** 擋 30S。isoniazid **擋** CYP，rifampin **誘導** CYP。
+**黴菌藥**
+| 藥 | 記住 |
+|---|---|
+| amphotericin B | 低血鉀、低血鎂；**加 flucytosine** 治隱球菌腦膜炎 |
+| **fluconazole** | **進得了腦**，走腎；不怕制酸劑 |
+| **ketoconazole** | **要胃酸**才吸收；也擋人的類固醇合成 → **男性女乳** |
+| terbinafine | 吃的治頭癬、灰指甲；看肝 |
+| griseofulvin | 沉在角質，**誘導 CYP** |
+| flucytosine | **骨髓抑制**；單用很快抗藥 |
+| echinocandin | **只能打**；侵襲性念珠菌第一線；腎不好也能用 |
+::q px-anti-7,px-anti-8,px-anti-9

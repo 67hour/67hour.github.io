@@ -85,6 +85,12 @@
    "",
    "只有兩類：特異顆粒和嗜天青顆粒。",
    "約占 1–4%，0.5–1% 是嗜鹼性球。"
+  ],
+  "ozh": [
+   "嗜酸性球負責啟動過敏反應",
+   "嗜酸性球負責終止過敏反應",
+   "嗜酸性球有 3 種顆粒",
+   "嗜酸性球占白血球總數 0.5～1%"
   ]
  },
  {
@@ -107,6 +113,12 @@
    "細胞質裡有 α、δ、λ **三種**。",
    "血小板沒有核。",
    ""
+  ],
+  "ozh": [
+   "Membrane → 題目缺漏",
+   "胞器：細胞質裡有 2 種顆粒",
+   "胞器：細胞核裡有 3 種顆粒",
+   "alpha granules → platelet derived growth factor"
   ]
  },
  {
@@ -154,6 +166,12 @@
    "慢性出血缺鐵是**小**球性。",
    "",
    "再生不良是全部血球都少，MCV 多正常或略高。"
+  ],
+  "ozh": [
+   "營養不良，缺紅血球生成素",
+   "Gastrointestinal cancer",
+   "缺葉酸，也可能缺維生素 B12",
+   "Aplastic anemia"
   ]
  },
  {
@@ -352,13 +370,19 @@
    "T 細胞、漿細胞、抗體是後天。",
    "MHC class II 是後天免疫的抗原呈現。",
    "IgE 是抗體，thrombin 是凝血。"
+  ],
+  "ozh": [
+   "皮膚、自然殺手細胞、胃酸、甘露糖受體、補體替代途徑",
+   "T lymphocytes, integrins, plasma cells, immunoglobulin D",
+   "內皮的醣盞、Fc 受體、主要鹼性蛋白、MHC class II",
+   "Mast cells, immunoglobulin E receptors, thrombin, perforin"
   ]
  },
  {
   "id": "cp-10-12",
   "source": "考古（循環解剖二）",
   "num": 12,
-  "stem": "*Which of the following about erythrocytes is wrong? (105)",
+  "stem": "Which of the following about erythrocytes is wrong? (105)",
   "options": [
    "Shape is biconcave disk.",
    "Diameter is 7.8 μm also called histologic ruler.",
@@ -374,13 +398,19 @@
    "對。",
    "",
    "對，約占細胞重量三分之一。"
+  ],
+  "ozh": [
+   "形狀是雙凹圓盤",
+   "直徑 7.8 μm，又叫組織學的尺",
+   "中央厚 2.6 μm，邊緣厚 0.8 μm",
+   "紅血球裡血紅素濃度很高"
   ]
  },
  {
   "id": "cp-10-13",
   "source": "考古（循環解剖二）",
   "num": 13,
-  "stem": "*About specific granules of leukocytes, which of the following is wrong? (105)",
+  "stem": "About specific granules of leukocytes, which of the following is wrong? (105)",
   "options": [
    "In neutrophils, specific granules are smallest granules.",
    "Eosinophil-derived neurotoxin (EDN) is in crystalloid body and causes nervous system dysfunction in parasitic organisms.",
@@ -396,13 +426,19 @@
    "",
    "對，硫酸 GAG 帶負電，染得很藍。",
    "對，初級是嗜天青顆粒。"
+  ],
+  "ozh": [
+   "嗜中性球的特異顆粒是最小的顆粒",
+   "嗜酸性球衍生神經毒素（EDN）在結晶體裡，會讓寄生蟲的神經系統失常",
+   "肝素和硫酸乙醯肝素有醣胺聚醣，所以嗜鹼性球的特異顆粒強烈嗜鹼",
+   "Specific granules also called secondary granules."
   ]
  },
  {
   "id": "cp-10-15",
   "source": "考古（循環解剖二）",
   "num": 15,
-  "stem": "*During the development of erythrocytes, in which stage, the cell extrude nucleus? (105)",
+  "stem": "During the development of erythrocytes, in which stage, the cell extrude nucleus? (105)",
   "options": [
    "Proerythroblast",
    "Basophilic erythroblast",
@@ -424,7 +460,7 @@
   "id": "cp-13-2",
   "source": "考古（血球心臟血管）",
   "num": 2,
-  "stem": "*Which of the following paring is right?",
+  "stem": "Which of the following paring is right?",
   "options": [
    "Lymphocyte: specific granules",
    "Neutrophils: major basic protein",
@@ -462,6 +498,12 @@
    "對，第十三因子把它交聯變牢。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "一開始是凝血酶活化纖維蛋白原",
+   "由纖維蛋白穩定因子做交聯",
+   "之後被纖維蛋白溶酶分解",
+   "需要維生素 K 做凝血因子的轉錄後修飾"
   ]
  },
  {

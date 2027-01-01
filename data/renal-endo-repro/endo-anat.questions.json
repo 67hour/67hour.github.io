@@ -21,6 +21,13 @@
    "",
    "鼻甲在它下前方。",
    "它坐在蝶骨**體**，不是大翼。"
+  ],
+  "ozh": [
+   "在視交叉的前方",
+   "在中腦的後方",
+   "在下視丘的腹側",
+   "At the level of middle nasal concha",
+   "在蝶骨大翼裡面"
   ]
  },
  {
@@ -198,6 +205,13 @@
    "做甲狀腺、胰臟。",
    "",
    "是口腔，做垂體前葉。"
+  ],
+  "ozh": [
+   "the ectoderm",
+   "第四咽弓的腹側團塊",
+   "the endoderm",
+   "the mesoderm",
+   "the stomodeum"
   ]
  },
  {
@@ -222,6 +236,13 @@
    "做**下**副甲狀腺。",
    "",
    "做顎扁桃體。"
+  ],
+  "ozh": [
+   "第四咽囊的背側團塊",
+   "第四咽囊的腹側團塊",
+   "第三咽囊的背側團塊",
+   "第三咽囊的腹側團塊",
+   "The second pharyngeal pouch"
   ]
  },
  {
@@ -328,6 +349,12 @@
    "門脈管**前葉**，後葉靠神經。",
    "泌乳素和 GH 由**嗜酸性**細胞做。",
    ""
+  ],
+  "ozh": [
+   "Anterior lobe of pituitary gland is derived from diencephalon（間腦）.",
+   "下視丘經垂體門脈系統控制腦下垂體後葉",
+   "腦下垂體前葉的嗜鹼性細胞分泌泌乳素或生長激素",
+   "下視丘室旁核的神經元，從腦下垂體後葉釋放催產素"
   ]
  },
  {
@@ -378,7 +405,7 @@
   "id": "re-20-25",
   "source": "考古（105 年）",
   "num": 25,
-  "stem": "Erythropoietin (EPO) is secreted by cell of , and precursor of vitamin D is produced by cell of .",
+  "stem": "Erythropoietin (EPO) is secreted by cell of ____, and precursor of vitamin D is produced by cell of ____.",
   "options": [
    "Kidney / skin",
    "heart / skin",

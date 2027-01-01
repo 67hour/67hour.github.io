@@ -93,6 +93,13 @@
    "",
    "推的主要是**卵和胚胎**。",
    "兩層交界不明顯。"
+  ],
+  "ozh": [
+   "漏斗部是最長的部分",
+   "黃體素會增加有纖毛的細胞",
+   "壺腹部的黏膜皺褶最多、最複雜",
+   "纖毛運動和肌肉蠕動會幫忙移動精子",
+   "兩層肌肉的界線很清楚"
   ]
  },
  {
@@ -118,7 +125,14 @@
    "相反，小葉**內**的間質比較鬆。",
    ""
   ],
-  "note": "考古是回憶版，原本 C 的位置寫對了，會有兩個答案。已改寫。"
+  "note": "考古是回憶版，原本 C 的位置寫對了，會有兩個答案。已改寫。",
+  "ozh": [
+   "基質裡有些纖維帶叫懸韌帶，連接腺體和表皮",
+   "月經週期的分泌期，TDLU 的末端變成活動狀態",
+   "肌樣細胞在基底層外面的基質裡",
+   "小葉內組織比小葉外組織緻密",
+   "乳頭尖端輸乳管的上皮是複層鱗狀"
+  ]
  },
  {
   "id": "re-15-12",
@@ -391,6 +405,13 @@
    "Call-Exner body 在顆粒細胞之間。",
    "鈣波是**引發**它放出來，不是裝在裡面。",
    ""
+  ],
+  "ozh": [
+   "是原始濾泡卵母細胞裡特化的分泌囊泡",
+   "放出內容物，引起精子獲能",
+   "內容物嗜酸，叫 Call-Exner 小體",
+   "含有鈣，會傳播皮質反應的波",
+   "內容物放到卵周隙"
   ]
  },
  {
@@ -1031,6 +1052,13 @@
    "是卵那一側的鈣。",
    "是獲能，在這之前。",
    ""
+  ],
+  "ozh": [
+   "中段粒線體產生的能量",
+   "由 manchette 引導",
+   "Release of Ca2+ from the ooplasmic stores",
+   "精子頭表面放掉精漿的醣複合物",
+   "Ca²⁺ 突然流進精子尾部"
   ]
  },
  {
@@ -1125,6 +1153,12 @@
    "對，但不只這個。",
    "對，但不只這個。",
    ""
+  ],
+  "ozh": [
+   "Stimulates growth of corpus luteum",
+   "Stimulates the secretion of estrogen",
+   "Triggers ovulation",
+   "以上皆是"
   ]
  },
  {
@@ -1147,6 +1181,12 @@
    "對。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "來自黃體的細胞",
+   "會讓核心體溫上升",
+   "有穩定子宮的功能",
+   "Promotes the dilution of the cervical mucus"
   ]
  },
  {
@@ -1191,6 +1231,12 @@
    "對。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "在女性，E3 和 LH 有負回饋和正回饋的關係",
+   "負回饋發生在排卵前和排卵後，正回饋發生在排卵前",
+   "負回饋的目的是調節月經週期",
+   "Oral contraceptives(避孕藥)provides its effects through the positive feedback mechanism."
   ]
  },
  {
@@ -1213,6 +1259,12 @@
    "顆粒細胞缺 17α-hydroxylase，做不出雄性素。",
    "",
    "同上，做不出來。"
+  ],
+  "ozh": [
+   "FSH 刺激卵巢的 Theca 細胞合成雄性素",
+   "FSH 刺激卵巢的 Granulosa 細胞合成雄性素",
+   "LH 刺激卵巢的 Theca 細胞合成雄性素",
+   "LH 刺激卵巢的 Granulosa 細胞合成雄性素"
   ]
  },
  {
@@ -1439,7 +1491,7 @@
   "id": "re-20-12",
   "source": "考古（105 年）",
   "num": 12,
-  "stem": "The Papanicolaou stain is used to observe the cell of .",
+  "stem": "The Papanicolaou stain is used to observe the cell of ____.",
   "options": [
    "Vagina",
    "Cervix",
@@ -1764,7 +1816,7 @@
   "id": "re-23-4",
   "source": "考古（108 年內分泌）",
   "num": 4,
-  "stem": "Each ovary lies against the lateral wall of the true pelvis, at the bifurcation of the common iliac vessels and in front of the .",
+  "stem": "Each ovary lies against the lateral wall of the true pelvis, at the bifurcation of the common iliac vessels and in front of the ____.",
   "options": [
    "Ovarian ligament",
    "Uterus",
@@ -1788,7 +1840,7 @@
   "id": "re-23-9",
   "source": "考古（108 年內分泌）",
   "num": 9,
-  "stem": "During the uterine artery travels to the uterus, it passes anterior to the .",
+  "stem": "During the uterine artery travels to the uterus, it passes anterior to the ____.",
   "options": [
    "uterus",
    "rectum",
@@ -1938,7 +1990,7 @@
   "id": "re-23-10",
   "source": "考古（108 年內分泌）",
   "num": 10,
-  "stem": "The mucosal folds are most numerous and complex in the .",
+  "stem": "The mucosal folds are most numerous and complex in the ____.",
   "options": [
    "fimbriae",
    "infundibulum",

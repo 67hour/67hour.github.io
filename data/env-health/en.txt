@@ -1,0 +1,98 @@
+food/eh-food-1	Which is NOT a control technique for particulate pollutants?	Activated carbon adsorption	Bag filter	Electrostatic precipitator	Cyclone
+food/eh-food-2	A patient with open pulmonary TB should stay in	a positive-pressure room	any room with a mask	an ordinary room with a fan	a negative-pressure room
+food/eh-food-3	Which pathogen is least affected by chlorination?	Vibrio cholerae	Giardia cysts	Shigella	Salmonella Typhi
+food/eh-food-4	Which is wrong about infection-type bacterial food poisoning?	Fever is common	Incubation is longer than toxin type	Vomiting starts within one hour	Salmonella is an example
+food/eh-food-5	Perioral numbness and weakness after pufferfish. The toxin	blocks voltage-gated sodium channels	inhibits cholinesterase	inhibits cytochrome oxidase	opens chloride channels
+food/eh-food-6	Water contains 5 mg/L of a contaminant. A 10-kg child drinks 1 L daily. The daily dose (mg/kg) is	0.05	0.14	5	0.5
+food/eh-food-7	Which is climate change adaptation?	Switching to solar power	A heat-wave warning system	Carbon fees	Using public transport
+work/eh-work-1	A demolition worker of 25 years has calcified pleural plaques. The most common cancer later is	mesothelioma	laryngeal cancer	lung cancer	gastric cancer
+work/eh-work-2	A factory has strong solvent fumes. By the hierarchy of controls, first consider	substituting a less toxic solvent	rotating shifts	handing out masks	more education
+work/eh-work-3	Influenza vaccination is which level of prevention?	Health promotion	Disability limitation	Early diagnosis and treatment	Specific protection
+work/eh-work-4	In PRECEDE, a wife's complaints about smoke that push her husband to quit are	predisposing	reinforcing	enabling	genetic
+work/eh-work-5	Which theory holds that behavioral intention most directly predicts behavior?	Health belief model	Transtheoretical model	Theory of planned behavior	Social learning theory
+work/eh-work-6	By Donabedian, the staff-to-bed ratio is a measure of	structure	process	outcome	satisfaction
+work/eh-work-7	The 1974 Lalonde Report held that the largest influence on health is	biology	environment	health services	lifestyle
+food/eh-food-o0	=	Electric precipitator	Filter	Silica gel adsorption	Cyclone
+food/eh-food-o4	=	Vehicle emission	River fugitive dust	Incinerator emission	Asian dust storm
+food/eh-food-o54	Which is NOT a working principle of a bag filter?	Gravity settling	Diffusion	Adsorption	Electrostatic attraction
+food/eh-food-o56	What is the main principle by which an electrostatic precipitator removes particles?	Like charges attract	Opposite charges attract	Like charges repel	Opposite charges repel
+food/eh-food-o20	=	Vibrio cholerae	Salmonella	Shigella	Escherichia coli
+food/eh-food-o34	Which pathogen is hard to remove by chlorination?	Giardia (giardiasis)	Vibrio cholerae	Shigella
+food/eh-food-o42	Why can disinfection in traditional water treatment NOT remove Cryptosporidium?	It multiplies strongly	It passes through sand filters	It forms cysts	It is drug resistant
+food/eh-food-o35	Which membrane can NOT block SARS-CoV-2?
+food/eh-food-o43	In Taiwan's food poisoning records over the years, which agent causes the most outbreaks?	Clostridium botulinum	Staphylococcus aureus	Pathogenic Escherichia coli	Vibrio parahaemolyticus
+food/eh-food-o44	Fipronil is a:	Fertiliser	Pesticide	Leanness-enhancing agent	Plasticiser
+food/eh-food-o49	What is the definition of toxicokinetics?	The absorption, distribution, metabolism and excretion of a toxicant in the body	Using kinetic data to assess the safety of a toxicant	Measuring the blood level of a chemical at different time points	All of the above
+food/eh-food-o29	Which samples can be used for biological monitoring?	Urine	Blood	Hair	All of the above
+food/eh-food-o36	Which is NOT a sample for biological monitoring?	Blood	Drinking water	Urine	Hair
+food/eh-food-o46	Which factors strongly affect the level of a biomarker?	Half-life of the hazardous substance	How the chemical behaves in the body (absorption, distribution, metabolism, excretion)	The time of sampling	All of the above
+food/eh-food-o48	Which can be used for exposure assessment?	Questionnaire data	Environmental measurement	Biological monitoring	All of the above
+food/eh-food-o32	According to the ACGIH rules on sampling for biological monitoring, which statement is WRONG?	If the half-life is under ten hours, sample during or after a working day; the level reflects exposure at that time	If the half-life is over ten hours, sample at the end of the working week; the level reflects several days of exposure	If the half-life is very long, sample at any time; the level reflects the body burden	Ignore the half-life and sample whenever you like
+food/eh-food-o33	Which factors affect biological exposure indices?	Age	Diet	Drugs	All of the above
+food/eh-food-o50	Which statement about the carcinogenicity of environmental toxicants is WRONG?	They cause uncontrolled cell growth	Carcinogenic environmental toxicants are also called carcinogens	All environmental carcinogens cause mutation and cancer	It is the process by which exposure leads to a tumour
+food/eh-food-o51	Which statement about risk assessment is WRONG?	The accuracy of exposure assessment affects that of risk assessment	The dose must be estimated from every route and source of exposure	Risk characterisation can quantify cancer and non-cancer risk	The acceptable risk should be zero
+work/eh-work-o14	=	Influenza virus	Mycobacterium tuberculosis	Rhinovirus	Adenovirus
+work/eh-work-o13	=	Used sharps	Genotoxic waste	Infectious waste	general waste generated by health-care facilities
+work/eh-work-o53	Which is NOT part of the new definition of occupational health?	Maintaining and promoting workers' health and working capacity	Preventing hazards from arising in the workplace	Improving the work environment and work to promote safety and health	Developing work organisation and culture in a direction that supports health and safety and a positive, productive social climate
+work/eh-work-o45	In the three-level food quality control system, what is the second level?	Third-party verification	Government inspection	Consumer reports	Self-management by the industry
+work/eh-work-o38	What is the most effective way to protect children from toy injuries?	Encourage manufacturers to make safe toys	Set safety testing standards and make testing compulsory	Teach parents and carers to buy toys with a safety mark	Combine all three of the above
+work/eh-work-o134	In a Haddon matrix of an injury in a house fire, where does having a smoke detector in the house belong?	Agent, pre-event	Agent, event	Physical environment, pre-event	Physical environment, event
+work/eh-work-o142	A newspaper reports that the three-year-old son of a fraud ring leader fell from a fourth-floor balcony and had multiple fractures. The correct way to describe this is that it was a(n) ______ event.	Karma	Bad luck	Injury	Accident
+work/eh-work-o133	For injury prevention, what is most lacking in Taiwan's National Health Insurance data?	Time of surgery	Injured body part	External cause of injury	Injury severity
+work/eh-work-o135	What does the international safe community network mean by a safe community?	A community that keeps working to improve safety	A community with little crime	A community with a very safe environment	A community whose residents follow traffic rules closely
+work/eh-work-o88	A community care centre offers physical activity and memory classes for healthy older people to delay disability. Which stage of prevention is this?	Primary	Secondary	Tertiary	All of the above
+work/eh-work-o89	A health centre tests older people in the community with dementia and depression scales. Which stage of prevention is this?	Primary	Secondary	Tertiary	All of the above
+work/eh-work-o95	Which statement about health check-ups is WRONG?	They are pointless for people who feel healthy or feel nothing wrong	Their purpose is early detection and early treatment	They are initial disease screening and risk assessment for healthy people	Their purpose is to improve lifestyle
+work/eh-work-o96	Which does NOT belong to primary or secondary prevention?	Early diagnosis and prompt treatment	Specific protection	Disability limitation	Health promotion
+work/eh-work-o97	Which statement about preventive medicine is WRONG?	Its problem-solving process aims at a healthy individual	The problem that preventive medicine deals with is the epidemic	It serves the community	Its diagnosis is based on the individual, family and society
+work/eh-work-o109	What should a health check-up include?	Vital signs	Organ function	Organ structure	All of the above
+work/eh-work-o110	Which was NOT among the ten leading causes of death in Taiwan in 2019?	Accidents	Suicide	Diabetes	Hypertension
+work/eh-work-o85	Which model matches the WHO definition of health?	Compression of morbidity	The selection, optimization and compensation (SOC) model of successful aging	The three-component model of successful aging	All of the above
+work/eh-work-o86	Which is NOT one of the three pillars of active aging proposed by the WHO?	Work	Health	Participation	Security
+work/eh-work-o100	After National Health Insurance began, both years lived and medical spending increased. Which theory does this fit?	Expansion of morbidity	Compression of morbidity	Epidemiological transition	Epidemic
+work/eh-work-o101	A disabled person uses a wheelchair to get around. Which part of the selection-optimization-compensation model of successful ageing is this?	Selection	Optimization	Compensation	A disabled person cannot age successfully
+work/eh-work-o87	HIV infection must be reported. What kind of data is this?	Community screening	Surveillance	Case-control	Big data
+work/eh-work-o52	Which best describes the purpose of the International Health Regulations (2005)?	To regulate global communicable disease control	To promote global trade and travel	To promote vaccine development and manufacture	To control communicable disease globally without unnecessary interference with trade and travel
+work/eh-work-o120	Under the Communicable Disease Control Act, which is NOT done by the central authority in COVID-19?	Making control policies and plans	Setting up the vaccine injury compensation fund	Carrying out quarantine at international and designated ports	Publishing the names and addresses of confirmed cases
+work/eh-work-o113	Which concepts in the health belief model are used to analyse the threat of disease?	Susceptibility and severity	Perceived benefits and perceived barriers	Attitude and perceived behavioral control	None of the above
+work/eh-work-o111	Hsing has become aware of the health consequences of not exercising regularly. Over the past year he swam with friends occasionally, and he plans to start swimming lessons three times a week within two weeks. Which stage of the transtheoretical model is he in?	Precontemplation	Contemplation	Preparation	Action
+work/eh-work-o114	In a smoking cessation clinic, different strategies are used according to the smoker's stage of change. Which theory is this?	Theory of reasoned action	Transtheoretical model	PRECEDE Model	Health belief model
+work/eh-work-o117	Which theory states that behavioural intention is the most important determinant of whether a behaviour occurs?	Health belief model	Transtheoretical model	Theory of reasoned action	Social cognitive theory
+work/eh-work-o98	Which is NOT an element of health education?
+work/eh-work-o102	Which cognitive bias makes a person believe that negative events are less likely to happen to them than to others?	Audience segmentation	Trust	Risk perception	Optimistic bias
+work/eh-work-o103	Which is NOT a main element of the marketing mix in social marketing?	Probability	Price	Product	Place
+work/eh-work-o91	In a PRECEDE-PROCEED analysis of smoking cessation in older people, which is a reinforcing factor?	Local health centres subsidise quitting	The partner cannot stand the smoke and shows disgust	The government bans smoking in public places and enforces the ban	With age, smoking causes more coughing and discomfort, which strengthens the wish to quit
+work/eh-work-o106	In a PRECEDE-PROCEED analysis of adolescent smoking, which is a predisposing factor?	Smoking by peers reinforces smoking	Policy bans the sale of cigarettes to minors	Knowledge and attitudes about tobacco harm affect the intention to smoke	The amount of pocket money affects the chance of buying cigarettes
+work/eh-work-o93	In the PRECEDE-PROCEED model, finding the predisposing, reinforcing and enabling factors belongs to which diagnosis?	Educational diagnosis	Behavioural diagnosis	Administrative and policy diagnosis	Social diagnosis
+work/eh-work-o94	A hospital requires its staff to take training on preventing discrimination against minorities. Which level of the social ecological model is this?	Organisational level	Policy level	Interpersonal level	Community level
+work/eh-work-o107	A health promotion programme wants schools to set rules limiting high-fat, high-salt snacks in the school shop. Which level of the social ecological framework is this?	Individual level	Interpersonal level	Organisational level	Internalisation level
+work/eh-work-o116	To build good eye-care habits, a school plants greenery, sends students outdoors at break time and reminds them to rest their eyes. Which action area of the Ottawa Charter is this?	Strengthen community action	Develop personal skills	Create supportive environments	Build healthy public policy
+work/eh-work-o112	Which is NOT one of the five action areas of health promotion proposed by the WHO?	Reorient health services	Create supportive environments	Strengthen community action	Develop self-efficacy
+work/eh-work-o115	The 1974 Canadian national health report and other studies named four factors that affect health. Which carries the most weight?	Biology	Lifestyle	Environment	Medical services
+work/eh-work-o92	What does "blame the victim" mean in public health programmes?	People in disaster areas quarrel and blame each other because resources are short, as many documentaries show	Disadvantaged people lack the time and money for healthy behaviour but are seen as lazy or unwilling	Many programmes aim to improve the health of disadvantaged groups, but job and life skills must also be taught for health to last	It refers specifically to seeing people as individuals within an environment in the social ecological model
+work/eh-work-o90	Which is NOT process evaluation?	Finding out how students' knowledge changed after a drug abuse course	Finding out how satisfied students were with the course	Finding out whether the course teachers were qualified	Finding out how many dropouts could not attend the course
+work/eh-work-o108	In a health promotion programme, checking whether activities were carried out as planned is:	Impact evaluation	Outcome evaluation	Formative evaluation	Process evaluation
+work/eh-work-o104	Between two observations, people with extreme values tend to be less extreme at the post-test. Which bias is this?
+work/eh-work-o105	Which factor does this questionnaire item mainly fail to consider? "In a model of weight on height, is the coefficient of determination about 45%?"
+work/eh-work-o122	Which is NOT a criterion in the economic evaluation of health programmes?	Effectiveness	Efficiency	Equity	Urban-rural balance
+work/eh-work-o143	In Donabedian's three aspects of quality, which one does the ratio of medical staff to beds belong to?
+work/eh-work-o118	Which is NOT a patient safety goal of the Joint Commission of Taiwan?	Preventing falls and reducing injury	Improving medication safety	Creating a healthy lifestyle	Encouraging patients and families to take part in patient safety
+work/eh-work-o121	Which statement about hospitals and medical institutions is true?	By ownership, hospitals are divided into public and private institutions	The responsible physician of a clinic must have more than four years of training	The Ministry of Health and Welfare commissions the Joint Commission of Taiwan to carry out hospital accreditation	By services, hospitals are divided into general hospitals, hospitals and specialty hospitals
+work/eh-work-o74	=	Wound contraction	Migration and regrowth of the epidermis (epithelialization)	Remolding phase	Proliferative phase	Inflammatory phase
+work/eh-work-o126	Which term means the daily intake that meets the needs of 97–98% of healthy people?
+work/eh-work-o125	Which term means the intake that meets the needs of half of healthy people?
+work/eh-work-o84	Which term means the highest nutrient intake that poses no risk of harm to almost everyone?
+work/eh-work-o127	Which body sets the rules for school lunches in elementary and junior high schools?	County or city health centres and bureaus	Ministry of Education	Council of Agriculture	Legislative Yuan
+work/eh-work-o128	Which is NOT required on food packaging in Taiwan?	Product name	Price	Names of additives	Name and address of the manufacturer
+work/eh-work-o129	Which is NOT a basic unit for nutrition labelling in Taiwan?	Total amount per package	Per serving	Per 100 g or 100 ml	DV (%)
+work/eh-work-o68	=	Global budget payment system	Pay for performance	Diagnosis related groups	Pay-as-you use	Capitation payment
+work/eh-work-o123	Under National Health Insurance, with which payment method is the amount known in advance?	DRG (Diagnosis related group)	FFS (Fee for Services)	P4P (Pay for performance)	Per Diem
+work/eh-work-o130	Which statement about case payment is WRONG?	Physicians may select patients (adverse selection)	Classifying diseases is complicated	It may lead physicians to give fewer needed services	The hospital's product cannot be defined
+work/eh-work-o131	Which statement about capitation is WRONG?	It simplifies administration	It gives no profile of the physician's practice	It gives physicians a reason to lower costs	The budget is hard to set and control	It is prone to adverse selection
+work/eh-work-o119	Which is a feature of Taiwan's National Health Insurance?	Everyone may freely choose to join	It is a single-payer system	Medical costs are paid at a fixed point value	The insurer pays the physician's service fee directly
+work/eh-work-o136	Which is NOT an insured event under Taiwan's National Health Insurance?	Illness	Death	Injury	Maternity
+work/eh-work-o137	Because premiums were based only on salary, what did the second-generation National Health Insurance add?	Charging per insured person	Charging per head	Charging by total household income	Six kinds of income as the base for a supplementary premium
+work/eh-work-o138	How did the second-generation National Health Insurance change who is insured?	No change	Military personnel were added	Prisoners were added	It was simplified into occupational and regional groups
+work/eh-work-o139	When Taiwan's second-generation National Health Insurance began in 2013, what was the general premium rate?
+work/eh-work-o140	The second-generation National Health Insurance merged the supervisory and fee-negotiation committees into the National Health Insurance Committee. What is it responsible for?	Reviewing the premium rate	Reviewing the scope of benefits	Negotiating the global budget	All of the above
+work/eh-work-o141	Which takes up the largest share of National Health Insurance spending now?	Hospitals	Western medicine clinics	Dentistry	Chinese medicine

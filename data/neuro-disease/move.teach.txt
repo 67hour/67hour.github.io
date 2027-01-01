@@ -1,0 +1,60 @@
+> 動作病分**太少（帕金森）和太多（舞蹈、抖）**。失智先問**一開始壞的是記性、語言、個性，還是看到不存在的東西**。
+::story 基底核怎麼控制動作[[neuroscience/motor]]。||手抖就是帕金森嗎？||神經和肌肉[[peri]]。
+::because 黑質的多巴胺像潤滑油 > α-synuclein 堆積，黑質細胞死掉七八成才有症狀 > 沒油，動作變小變慢 > 所以補左多巴有效，但病一直往前走
+依據：系上歷年共筆和考古，用自己的話重寫；考古題放原本的題目，答案有錯的已經改對，寫在備註。診斷標準和用藥會更新，臨床以最新指引為準。這一章還沒有老師或醫師審過。
+## 1. 帕金森病
+**動作慢（一定要有）＋靜止型顫抖或僵硬**；**不對稱**；四樣 TRAP：抖（搓藥丸、**4～6 Hz**）、僵（齒輪）、慢、姿勢不穩（晚期）。
+**比動作早好幾年**的：**聞不到、便秘、快速動眼期睡眠行為障礙（RBD）、憂鬱**。
+病理：**黑質變白、Lewy 小體（α-synuclein）**。
+早期就跌倒、不能往下看、小便失禁、左多巴沒效 → **不是單純帕金森**。
+| 帕金森附加症 | 線索 |
+|---|---|
+| **PSP** | **不能往下看、一開始就往後倒**；tau |
+| **MSA** | **自主神經**：低血壓、尿；小腦；α-synuclein |
+| CBD | 一手不聽話 |
+| 藥物性 | 抗精神病藥、metoclopramide；對稱 |
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Histological_sample_of_Substantia_nigra_in_Parkinson's_disease_cropped.jpg/960px-Histological_sample_of_Substantia_nigra_in_Parkinson's_disease_cropped.jpg|960x609@Werner CJ, et al.@CC BY 2.0|黑質裡的 Lewy body|箭頭指的粉紅色小球在有棕色素的神經元裡，是堆在一起的 α-synuclein。
+::pts |Parkinson 是**僵硬（rigidity）**，不是痙攣（spasticity）。動作慢加上顫抖或僵硬，先從一側開始，吃 L-dopa 很有效。 || 動物實驗用 **MPTP、6-OHDA** 殺黑質細胞。人吃到 MPTP 也會變 Parkinson。 || 動作症狀**從一側開始**，便秘、嗅覺差、REM 睡眠行為異常反而早好幾年。 || **α-synuclein** 堆成 Lewy body。
+::q nd-move-1
+## 2. 藥和深部腦刺激
+| 藥 | 記 |
+|---|---|
+| **Levodopa＋carbidopa** | 最有效；久了 **wearing-off、異動症**；**高蛋白餐會搶吸收** |
+| 多巴胺促效劑 | 年輕先用；**賭博、買東西停不下來、突然睡著** |
+| MAO-B（rasagiline）、COMT（entacapone） | 延長 |
+| Amantadine | 治異動症 |
+| 抗膽鹼 | 抖；老人會糊塗 |
+**深部腦刺激（DBS）**：**對左多巴有反應、但起伏大或異動症**的人；年紀不太大、**沒有失智**。常打**視丘下核（STN）或 GPi**；原發性顫抖打**視丘 VIM**；肌張力不全打 GPi。它**不是第一線**、很貴、也不能停止退化。**對左多巴沒反應的動作問題，DBS 多半也沒用**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_seitl.jpg/960px-Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_seitl.jpg|960x805@Hellerhoff@CC BY-SA 3.0|深部腦刺激|兩條細電極插到深處（多半是 subthalamic nucleus），線從頭皮下拉到胸前的電池。
+::pts |深部腦刺激用在 **Parkinson、原發性顫抖、肌張力不全**，不用在 Huntington。 || 開 DBS 的條件：**L-dopa 還有效，但出現 on-off、異動**。藥完全沒效、失智、只有走不穩，都不適合。
+::q nd-move-2,nd-move-3
+## 3. 其他動作
+| | 線索 | 藥 |
+|---|---|---|
+| **原發性顫抖** | **拿東西才抖**、家族、**喝酒會好**、兩側 | **propranolol、primidone** |
+| 小腦顫抖 | 愈靠近目標愈抖 | |
+| **亨丁頓** | **CAG 重複、第 4 對、體顯**；舞蹈、個性、失智；**尾核萎縮**；一代比一代早 | tetrabenazine |
+| **Wilson** | 年輕人，先驗 ceruloplasmin | |
+| 半側投擲 | **對側視丘下核**中風 | |
+| 遲發性不自主運動 | 抗精神病藥久用；嘴巴 | valbenazine |
+| 不寧腿 | 晚上想動腿；**查鐵** | pramipexole、gabapentin |
+| 妥瑞 | 小孩動作加聲音 tic >1 年 | |
+::q nd-move-4
+## 4. 失智
+| | 一開始壞 | 病理 | 招牌 |
+|---|---|---|---|
+| **阿茲海默** | **最近的事記不住** | **Aβ 斑（外）、tau 糾結（內）**；**海馬、內側顳葉萎縮** | **APOE4**；早發 APP、PSEN |
+| **路易體** | **看到小人小動物、好好壞壞** | α-synuclein | 帕金森；**抗精神病藥會很糟** |
+| **額顳葉** | **個性變了、沒禮貌**或講不出 | tau／TDP-43 | 較年輕 |
+| **血管性** | 一階一階掉 | 多處梗塞 | 局部神經 |
+| **正常腦壓水腦** | **走路、尿、笨** | 腦室大 | 抽 30～50 mL 走路變好 → 放引流 |
+**可以治的**：**B₁₂、甲狀腺、憂鬱、藥、慢性硬膜下、NPH、梅毒**。
+生物標記先後：**Aβ → tau → 腦萎縮 → 記憶 → 生活功能**。
+::real https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG/960px-Neurofibrillary_tangles_in_the_Hippocampus_of_an_old_person_with_Alzheimer-related_pathology,_immunohistochemistry_for_tau_protein.JPG|960x640@Patho@CC BY-SA 3.0|海馬裡的神經纖維糾結|染的是 **tau**，**紫紅色**的就是，在神經元**裡面**，有的像一把火焰。Aβ 的斑塊在細胞外面，這張沒有染。
+藥：**膽鹼酯酶抑制劑**（donepezil、rivastigmine）、**memantine**（NMDA）；抗 Aβ 抗體（lecanemab、donanemab）給早期，留意 **ARIA**（腦水腫、微出血）。
+**精神行為症狀（BPSD）**：先找痛、便秘、感染，**先不用藥**；抗精神病藥會**增加死亡**。
+**譫妄**：急、起伏、注意力差；先找原因。看[老人醫學：衰弱、肌少症、跌倒、用藥](#/community-geriatrics/geri)。
+::pts |失智第一名 **Alzheimer**，第二名**血管性**。 || 可以治的失智：**慢性硬腦膜下出血、缺 B12 或葉酸、甲狀腺低下、常壓性水腦、梅毒等感染、憂鬱**。 || 路易體失智（DLB）**失智在早期**就出現（動作症狀前或一年內），還有清楚的幻視、時好時壞。 || 失智的行為問題**先找原因、改環境**，抗精神病藥最後才用（增加中風和死亡）。 || 都是 α-synuclein：**Parkinson、DLB、MSA**。都是 tau：PSP、CBD、Pick、Alzheimer（加 amyloid）。 || 早發家族型 Alzheimer：**APP、PSEN1、PSEN2**；晚發的危險基因是 APOE4。
+::q nd-move-5,nd-move-6
+## 5. 臨床：吃藥後更僵的阿公
+::case 73 歲男性一年來常說房間有小孩，有時清楚有時糊塗，走路小碎步。家人說他吵，醫師給 haloperidol，隔天全身硬、不能吞。 || 為什麼一顆藥就這麼嚴重？ || 路易體失智的多巴胺本來就少 > haloperidol 把剩下的接受器也擋掉 > 一下子變成重度帕金森，甚至惡性症候群 > 他們的乙醯膽鹼少得更多，所以膽鹼酯酶抑制劑反而有效 || 路易體失智。停 haloperidol，用 rivastigmine 或 donepezil；真的需要壓幻覺，用很低劑量 quetiapine。 || 來源|

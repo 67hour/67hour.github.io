@@ -1,0 +1,601 @@
+[
+ {
+  "id": "mu-fail-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "腎前性氮血症，哪一項錯誤？",
+  "options": [
+   "腎血流減少引起",
+   "尿鈉通常很低",
+   "BUN／肌酸酐比值大於 20",
+   "尿滲透壓很低、很稀"
+  ],
+  "answer": 3,
+  "explain": "腎還健康，會把尿**濃縮**來留水。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "mu-fail-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "用 gentamicin 八天後肌酸酐從 0.9 變 3.1，尿還是一天 1500 mL，尿沉渣有泥棕色圓柱。最可能？",
+  "options": [
+   "腎前性",
+   "急性小管壞死",
+   "腎絲球腎炎",
+   "阻塞"
+  ],
+  "answer": 1,
+  "explain": "aminoglycoside 的 ATN 常**尿量不少**。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "不會有這種圓柱。",
+   "",
+   "會有紅血球圓柱。",
+   "要超音波，但線索是藥。"
+  ]
+ },
+ {
+  "id": "mu-fail-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "台灣新洗腎病人，最常見的原因是？",
+  "options": [
+   "多囊腎",
+   "狼瘡",
+   "糖尿病",
+   "結石"
+  ],
+  "answer": 2,
+  "explain": "將近**一半**是糖尿病。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "少。",
+   "少。",
+   "",
+   "少。"
+  ]
+ },
+ {
+  "id": "mu-fail-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "開始吃 losartan 兩週，肌酸酐從 1.6 變 1.9，血鉀 4.6。怎麼做？",
+  "options": [
+   "繼續吃，追蹤",
+   "馬上停藥",
+   "換成 NSAID",
+   "加倍肌酸酐才算有效"
+  ],
+  "answer": 0,
+  "explain": "升 **<30%** 可接受，代表腎絲球壓力降了。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "",
+   "升不到 30%。",
+   "會更糟。",
+   "沒有這回事。"
+  ]
+ },
+ {
+  "id": "mu-fail-5",
+  "source": "期末考古改寫",
+  "num": 5,
+  "stem": "腹膜透析病人肚子痛、透析液混濁。哪一項錯誤？",
+  "options": [
+   "白血球 >100 且中性球 >50% 支持診斷",
+   "最常是革蘭氏陽性菌",
+   "抗生素可以加在透析液裡",
+   "一定要馬上拔掉導管"
+  ],
+  "answer": 3,
+  "explain": "多數用抗生素就好；**黴菌、一直不好、反覆**才拔。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "對。",
+   "對。",
+   "對。",
+   ""
+  ]
+ },
+ {
+  "id": "mu-fail-o54",
+  "source": "歷屆考古 105",
+  "num": 21,
+  "stem": "About the predisposing factors of disequilibrium syndrome, which one is wrong?",
+  "options": [
+   "Blood urea nitrogen＞175mg/dl",
+   "Creatinine＞12 mg/dl",
+   "Older age",
+   "Pediatric patients"
+  ],
+  "answer": 1,
+  "explain": "透析不平衡：**BUN 很高、小孩、老人、第一次洗、本來腦就有病**。和肌酸酐多高沒有直接關係。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "透析不平衡症候群的危險因子，哪一個錯？",
+  "ozh": [
+   "BUN >175",
+   "肌酸酐 >12",
+   "年紀大",
+   "小孩"
+  ]
+ },
+ {
+  "id": "mu-fail-o3",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "The principle of dialysis, which one is wrong?",
+  "options": [
+   "Diffusion",
+   "Convection",
+   "Adsorption",
+   "None of them"
+  ],
+  "answer": 3,
+  "explain": "透析三個原理：**擴散、對流、吸附**。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "關於透析的原理，哪一個錯？",
+  "ozh": [
+   "擴散",
+   "對流",
+   "吸附",
+   "以上皆非（都對）"
+  ]
+ },
+ {
+  "id": "mu-fail-o5",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "關於腎前性高氮血症（prerenal azotemia）的敘述，下列何者為非？",
+  "options": [
+   "減少腎血流灌注（renal perfusion）",
+   "血漿 Renin、aldosterone 及 Antidiuretic 賀爾蒙值會升高",
+   "尿液通常非常濃縮（concentrated）其中鈉含量很少",
+   "尿液檢查有明顯的紅血球圓柱（red blood cell cast）"
+  ],
+  "answer": 3,
+  "explain": "腎前性：尿很濃、鈉很少、**沒有細胞圓柱**。紅血球圓柱是腎絲球腎炎。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-fail-o6",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "造成 prerenal acute renal failure 的原因，下列何者除外？",
+  "options": [
+   "Aminoglycoside nephrotoxicity",
+   "Low cardiac output",
+   "Altered renal systemic vascular resistance ratio",
+   "Renal hypoperfusion with impairment of renal autoregulatory responses"
+  ],
+  "answer": 0,
+  "explain": "Aminoglycoside 直接毒**腎小管**，是腎因性（ATN）。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-fail-o7",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "要分辨 prerenal azotemia 和 acute tubular necrosis，下列哪組數據最支持 acute tubular necrosis？",
+  "options": [
+   "U/P Cr＜20, UNa＞40mEq/L, FENa＞2%",
+   "U/P Cr＞20, UNa＞40mEq/L, FENa＜1%",
+   "U/P Cr＜20, UNa＜20mEq/L, FENa＞2%",
+   "U/P Cr＜20, UNa＞40mEq/L, FENa＜1%"
+  ],
+  "answer": 0,
+  "explain": "ATN 小管壞了，濃縮和留鈉都不行：**尿鈉 >40、FENa >2%、尿不濃**。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "",
+   "互相矛盾",
+   "尿鈉低是腎前性",
+   "FENa 低是腎前性"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-fail-o8",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "下列何者不是急性腎衰竭病人接受血液透析治療的適應症？",
+  "options": [
+   "昏迷",
+   "肺水腫",
+   "心包膜積水",
+   "BUN 高但 Creatinine 不高"
+  ],
+  "answer": 3,
+  "explain": "緊急洗腎看 AEIOU：**酸、鉀、毒、水、尿毒（心包膜炎、腦病）**，不是只看 BUN 數字。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-fail-o46",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "A 34-year-old woman weighing 57 Kg is being evaluated for possible renal disease. Plasma creatinine concentration is 1.5 mg/dl, urine volume in the 24-hour urine collection is 1140 ml, and the urine creatinine concentration is 98 mg/dl.Which one of the following about the evaluation of her renal function （GFR） is NOT TRUE?",
+  "options": [
+   "The MDRD equation performed better than the CKD-EPI equation, especially at higher GFR",
+   "Her renal function calculated from the result of Cockcroft-Gault equation is lower than the results of 24 hours urine creatinine clearance",
+   "24 hours urine inulin clearance is more accurate than 24 hours urine creatinine clearance",
+   "Using MDRD equation does not need the data of body weight"
+  ],
+  "answer": 0,
+  "explain": "腎功能好的人，**CKD-EPI 比 MDRD 準**。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "34 歲女性 57 公斤，評估腎功能（GFR），哪一句不對？",
+  "ozh": [
+   "MDRD 比 CKD-EPI 好，尤其 GFR 高的時候",
+   "Cockcroft–Gault 算出來比 24 小時尿肌酸酐清除率低",
+   "菊糖清除率比肌酸酐清除率準",
+   "MDRD 不需要體重"
+  ]
+ },
+ {
+  "id": "mu-fail-o55",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "The comparison between intermittent hemodialysis（IHD）, sustained low efficiency daily dialysis（SLED）, and continuous renal replacement therapy（CRRT）, which one is wrong?",
+  "options": [
+   "Cost：CRRT＞SLED＞IHD",
+   "Volume control：CRRT＞SLED＞IHD",
+   "Outcome：CRRT＞SLED＞IHD",
+   "Hemodynamic stability：CRRT＞SLED＞IHD"
+  ],
+  "answer": 2,
+  "explain": "連續性洗腎（CRRT）血壓比較穩，但**存活率沒有比較好**。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "比較 IHD、SLED、CRRT，哪一個錯？",
+  "ozh": [
+   "費用：CRRT 最貴",
+   "水分控制：CRRT 最好",
+   "預後：CRRT 最好",
+   "血壓穩定：CRRT 最好"
+  ]
+ },
+ {
+  "id": "mu-fail-o56",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "About the kidney transplantion, which one is wrong?",
+  "options": [
+   "More susceptible to infection",
+   "Episodes of acute rejection influence long-term graft survival",
+   "The most effective treatment of advanced chronic renal failure",
+   "Patients with HIV can’t be the kidney recipients"
+  ],
+  "answer": 3,
+  "explain": "HIV 控制得好**可以**接受腎移植。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於腎移植，哪一句錯？",
+  "ozh": [
+   "比較容易感染",
+   "急性排斥會影響長期存活",
+   "是末期腎病最有效的治療",
+   "HIV 病人不能接受腎移植"
+  ]
+ },
+ {
+  "id": "mu-fail-o62",
+  "source": "歷屆考古 105",
+  "num": 44,
+  "stem": "常見造成 acute kidney injury 之藥物",
+  "options": [
+   "Radiocontrast agents",
+   "Aminoglycosides",
+   "Non-steroidal anti-inflammatory drugs",
+   "Angiotensin-converting-enzyme inhibitors 或 Angiotensin-receptor blockers",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "傷腎的藥：**顯影劑、aminoglycoside、NSAID、ACEI／ARB**、vancomycin、amphotericin。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "mu-fail-o63",
+  "source": "歷屆考古 105",
+  "num": 46,
+  "stem": "Which of the following has the highest incidence of dialysis patients in Taiwan today?",
+  "options": [
+   "A patient having diabetic retinopathy",
+   "A patient having renostenosis with serum Cr up to 9mg%",
+   "A patient having polycystic disease with BUN up to 120mg%",
+   "A patient having kidney size right 8.2cm, left 8.5cm, and abnormal renal function"
+  ],
+  "answer": 0,
+  "explain": "臺灣洗腎病人第一名原因是**糖尿病**（四成多），眼睛有病變的人腎多半也有。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "",
+   "少一點",
+   "約 3%",
+   "兩顆都縮小，是結果，看不出原因"
+  ],
+  "zh": "臺灣目前新發透析病人最多的是哪一種？",
+  "ozh": [
+   "有糖尿病視網膜病變的人",
+   "腎動脈狹窄、肌酸酐到 9",
+   "多囊腎、BUN 到 120",
+   "兩顆腎都變小、腎功能異常"
+  ]
+ },
+ {
+  "id": "mu-fail-o64",
+  "source": "歷屆考古 105",
+  "num": 47,
+  "stem": "An 80-year-old man, serum Cr 1 mg/dL (normal 0.7–1.2), body weight 36 kg. Which of the following is closest to his estimated GFR?",
+  "options": [
+   "120 ml/min",
+   "90ml/min",
+   "60ml/min",
+   "30ml/min"
+  ],
+  "answer": 3,
+  "explain": "Cockcroft–Gault：**(140−年齡)×體重÷(72×肌酸酐)**，女生再 ×0.85。(140−80)×36÷72＝30。瘦的老人肌酸酐正常也可能腎很差。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "太高",
+   "太高",
+   "太高",
+   ""
+  ],
+  "zh": "80 歲老先生，肌酸酐 1 mg／dL、體重 36 公斤，GFR 大約是多少？"
+ },
+ {
+  "id": "mu-fail-o65",
+  "source": "歷屆考古 105",
+  "num": 48,
+  "stem": "In Prof. Wen’s study about CKD prevalence in Taiwan which published in Lancet. Which of the follow is correct?",
+  "options": [
+   "The total study patient number is 10000.",
+   "The prevalence of CKD in Taiwan is about 11.9%",
+   "The highest patient number in this study is stage 1",
+   "In this study, the prevalence of CKD in female is higher than male"
+  ],
+  "answer": 1,
+  "explain": "臺灣 CKD 盛行率約 **11.9%**，但只有 3.5% 的人自己知道。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "是四十六萬多人",
+   "",
+   "不是",
+   "男女差不多，不是考點"
+  ],
+  "zh": "刊在 Lancet 的臺灣 CKD 盛行率研究，哪一個對？",
+  "ozh": [
+   "總人數 10,000",
+   "盛行率約 11.9%",
+   "第一期人數最多",
+   "女性高於男性"
+  ]
+ },
+ {
+  "id": "mu-fail-o67",
+  "source": "歷屆考古 105",
+  "num": 50,
+  "stem": "Which of the following antihypertensive agents can slow the deterioration of renal function in a CKD stage 3 patient?",
+  "options": [
+   "Diuretics",
+   "Beta blocker",
+   "ACEI",
+   "Vasodilator"
+  ],
+  "answer": 2,
+  "explain": "**ACEI 或 ARB** 降腎絲球內壓、降蛋白尿，讓腎慢一點壞。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "控制水，沒有額外保護",
+   "降血壓，沒有額外保護",
+   "",
+   "沒有額外保護"
+  ],
+  "zh": "哪一種降壓藥可以讓第三期慢性腎臟病惡化變慢？",
+  "ozh": [
+   "利尿劑",
+   "β 阻斷劑",
+   "ACEI",
+   "血管擴張劑"
+  ],
+  "note": "現在還有 SGLT2 抑制劑、finerenone 也能保護腎。"
+ },
+ {
+  "id": "mu-fail-o2",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "The treatment choices of advanced chronic renal failure is?",
+  "options": [
+   "Renal transplantation",
+   "Dialysis",
+   "Hospice care",
+   "All of them"
+  ],
+  "answer": 3,
+  "explain": "末期腎病三條路：**移植、透析（血液或腹膜）、安寧緩和**。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "末期慢性腎衰竭的治療選擇是？",
+  "ozh": [
+   "腎移植",
+   "透析",
+   "安寧照護",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "mu-fail-o48",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "Which of the following statements is NOT TRUE?",
+  "options": [
+   "The total kidney GFR is equal to the sum of the filtration rates in all of the functioning nephrons",
+   "Total GFR is an index of the functioning renal mass",
+   "Hematuria can be used to evaluated the severity and the course of renal disease",
+   "Evaluation of proteinuria is important for measuring renal disease progression and efficacy of therapies"
+  ],
+  "answer": 2,
+  "explain": "追腎病嚴重度看 **GFR 和蛋白尿**，不看血尿。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一句不對？",
+  "ozh": [
+   "總 GFR 是所有腎元過濾量的加總",
+   "總 GFR 代表還能用的腎有多少",
+   "血尿可以評估腎病的嚴重度和病程",
+   "蛋白尿可以看惡化和治療效果"
+  ]
+ },
+ {
+  "id": "mu-fail-o4",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "About the arteriovenous fistula, which one is wrong?",
+  "options": [
+   "Created by the anastomosis of an artery to a vein",
+   "Needs 2-3 weeks ready to use",
+   "High patency rate",
+   "Low infection rate"
+  ],
+  "answer": 1,
+  "explain": "自體動靜脈瘻管要 **4–8 週以上**才成熟；人工血管 2–3 週。瘻管比較耐用、少感染。",
+  "tags": [
+   "急性、慢性腎衰竭和洗腎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "關於動靜脈瘻管，哪一句錯？",
+  "ozh": [
+   "把動脈接到靜脈",
+   "2–3 週就能用",
+   "通暢率高",
+   "感染率低"
+  ]
+ }
+]

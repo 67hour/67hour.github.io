@@ -193,6 +193,12 @@
    "對。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "An aerobic Gram negative rod",
+   "是囊腫纖維化病人肺炎的主要病原",
+   "pyocyanin 是 P. aeruginosa 產生的主要毒素之一",
+   "P. aeruginosa 的 Exoenzyme S 是蛋白質合成抑制劑"
   ]
  },
  {
@@ -217,6 +223,12 @@
    "是空腸曲桿菌。",
    "",
    "驗的是 **urease**。"
+  ],
+  "ozh": [
+   "A zoonotic pathogen",
+   "是造成 Guillain-Barre 症候群的主要病原之一",
+   "空泡細胞毒素 A（VacA）是造成組織傷害的毒力因子之一",
+   "診斷 H. pylori 的非侵入性檢查，是驗細菌的 catalase"
   ]
  },
  {
@@ -339,6 +351,12 @@
    "",
    "對。",
    "對。"
+  ],
+  "ozh": [
+   "Residents of mucous membranes of warm-blooded animals",
+   "Gram-positive diplococcic",
+   "對人主要的兩種病原是 Neisseria gonorrhoeae 和 Neisseria meningitidis",
+   "致病菌種需要營養豐富的複雜培養基和 CO2"
   ]
  },
  {
@@ -363,6 +381,12 @@
    "對。",
    "",
    "對，所以出生點眼藥。"
+  ],
+  "ozh": [
+   "在環境中活不過 1–2 小時",
+   "In top 5 STDs（Sexually Transmitted Diseases）",
+   "毒力因子是線毛和 IgM 蛋白酶",
+   "感染的新生兒可能失明"
   ]
  },
  {
@@ -387,6 +411,12 @@
    "對，媽媽的抗體沒了。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "人的鼻咽是常見的宿主部位",
+   "高危險群是 6 個月到 3 歲的小孩",
+   "毒力因子是線毛、莢膜和內毒素",
+   "細菌不能進入血流"
   ]
  },
  {
@@ -411,6 +441,12 @@
    "對，藍綠和螢光。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "是革蘭氏陰性桿菌，有一條極鞭毛",
+   "很多菌株產生水溶性色素",
+   "常汙染呼吸器、靜脈輸液和麻醉設備",
+   "對肥皂、染料、四級銨消毒劑、藥物和乾燥都很敏感"
   ]
  },
  {
@@ -435,6 +471,12 @@
    "是沙門氏菌、諾羅等。",
    "",
    "urease **陽**性。"
+  ],
+  "ozh": [
+   "被認為是大腸癌的原因",
+   "是美國大部分急性食物中毒的原因",
+   "是美國約 90% 消化性潰瘍的原因",
+   "urease 陰性"
   ]
  },
  {
@@ -481,6 +523,11 @@
    "對，女性常沒感覺。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "男性感染比女性更常有症狀",
+   "在尿道分泌物的嗜中性球裡看到革蘭氏陰性、腎豆形的雙球菌，可以初步診斷",
+   "驗到對 N. gonorrhoeae 的抗體效價上升至少 4 倍，可以確診"
   ]
  },
  {
@@ -529,6 +576,12 @@
    "",
    "對。",
    "對，呼氣試驗。"
+  ],
+  "ozh": [
+   "定殖可能影響胃酸分泌的量",
+   "有十二指腸潰瘍的人，胃腺癌風險上升",
+   "Helicobacter pylori 會終身存在人體",
+   "Helicobacter pylori 可以用「吃下的尿素很快變成 CO2」來偵測"
   ]
  },
  {
@@ -540,7 +593,7 @@
    "Breath tests and stool tests can aid in diagnosis",
    "Culture can be problematic and unreliable as a diagnostic tool",
    "Histology is the “gold standard” of diagnosis",
-   "Serology should be a first-line diagnostic tool in low-prevalence areas Neisseria & (Campylobacter) & Helicobacter & Pseudomonas"
+   "Serology should be a first-line diagnostic tool in low-prevalence areas"
   ],
   "answer": 3,
   "explain": "抗體在治好後還會存在，低盛行率地區容易偽陽性，所以血清不當第一線。首選是呼氣或糞便抗原。",
@@ -553,6 +606,12 @@
    "對。",
    "對。",
    ""
+  ],
+  "ozh": [
+   "呼氣試驗和糞便檢查可以幫助診斷",
+   "培養困難，當診斷工具不可靠",
+   "組織學是診斷的黃金標準",
+   "在低盛行率地區，血清學應該當第一線診斷工具"
   ]
  },
  {

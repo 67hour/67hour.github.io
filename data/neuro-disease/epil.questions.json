@@ -1,0 +1,758 @@
+[
+ {
+  "id": "nd-epil-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "同時有癲癇和偏頭痛、又過重的病人，最適合哪個藥？",
+  "options": [
+   "Valproate",
+   "Topiramate",
+   "Levetiracetam",
+   "Carbamazepine"
+  ],
+  "answer": 1,
+  "explain": "一個藥管兩件事，還會**變瘦**。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "會變胖。",
+   "",
+   "不防偏頭痛。",
+   "不防偏頭痛。"
+  ]
+ },
+ {
+  "id": "nd-epil-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "6 歲女孩一天發呆二十次，每次五秒，過度換氣會引發。腦波最可能？",
+  "options": [
+   "Hypsarrhythmia",
+   "顳葉尖波",
+   "全腦 3 Hz 棘慢波",
+   "1.5 Hz 慢棘波"
+  ],
+  "answer": 2,
+  "explain": "**失神發作**，用 ethosuximide。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "嬰兒的 West。",
+   "局部，發呆比較久還會咂嘴。",
+   "",
+   "Lennox–Gastaut。"
+  ]
+ },
+ {
+  "id": "nd-epil-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "病人已經抽了 8 分鐘。血糖正常。第一個給的藥？",
+  "options": [
+   "Lorazepam 靜脈",
+   "Phenytoin 口服",
+   "Valproate 口服",
+   "等他自己停"
+  ],
+  "answer": 0,
+  "explain": "**苯二氮平**第一線，沒靜脈就 midazolam 肌肉注射。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "",
+   "吞不下，太慢。",
+   "太慢。",
+   "愈久愈難停。"
+  ]
+ },
+ {
+  "id": "nd-epil-4",
+  "source": "期末考古改寫",
+  "num": 4,
+  "stem": "哪一個「不是」頭痛的紅旗？",
+  "options": [
+   "突然發生、一分鐘內最痛",
+   "55 歲才第一次頭痛",
+   "二十年來每次月經前都一樣的單側跳痛",
+   "頭痛加發燒和脖子硬"
+  ],
+  "answer": 2,
+  "explain": "**型態一直沒變**的，是典型偏頭痛。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "要想 SAH。",
+   "要想腫瘤、動脈炎。",
+   "",
+   "腦膜炎。"
+  ]
+ },
+ {
+  "id": "nd-epil-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "突然天旋地轉一整天，甩頭測試正常，看左邊往左跳、看右邊往右跳。最該做？",
+  "options": [
+   "Epley 復位",
+   "聽力檢查就好",
+   "給止暈藥回家",
+   "MRI 看後顱窩"
+  ],
+  "answer": 3,
+  "explain": "甩頭**正常**＋眼震**會變方向**，是中樞的。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "那是 BPPV。",
+   "不夠。",
+   "可能漏掉中風。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-epil-o57",
+  "source": "歷屆考古 103",
+  "num": 21,
+  "stem": "Common conditions involving neuropathic pain do not include which of the following?",
+  "options": [
+   "Trigeminal neuralgia",
+   "Post-herpetic neuralgia",
+   "Diabetic polyneuropathy",
+   "Discogenic axial lower back pain"
+  ],
+  "answer": 3,
+  "explain": "**神經痛**是神經自己壞：三叉神經痛、帶狀疱疹後、糖尿病、中風後視丘痛。椎間盤的腰痛是組織痛。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是神經性疼痛？",
+  "ozh": [
+   "三叉神經痛",
+   "帶狀疱疹後神經痛",
+   "糖尿病多發性神經病變",
+   "椎間盤源性的中軸下背痛"
+  ]
+ },
+ {
+  "id": "nd-epil-o73",
+  "source": "歷屆考古 103",
+  "num": 50,
+  "stem": "Which of the following is Not the characteristic symptoms in patient with migraine？",
+  "options": [
+   "Unilateral headache",
+   "miosis",
+   "pulsating pain",
+   "photophobia and phonophobia",
+   "nausea or vomiting"
+  ],
+  "answer": 1,
+  "explain": "偏頭痛：**單側、一跳一跳、怕光怕吵、想吐**。瞳孔縮小是叢發性頭痛。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是偏頭痛的特徵？",
+  "ozh": [
+   "單側",
+   "瞳孔縮小",
+   "搏動性",
+   "怕光怕吵",
+   "噁心嘔吐"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-epil-o75",
+  "source": "歷屆考古 103",
+  "num": 52,
+  "stem": "Which of the following is NOT the typical cranial autonomic symptom seen in patients with cluster headache？",
+  "options": [
+   "Rhinorrhea",
+   "Anhidrosis",
+   "Conjunctival injection",
+   "Ptosis",
+   "Forehead/facial flushing"
+  ],
+  "answer": 1,
+  "explain": "叢發性頭痛同側流淚、鼻水、眼皮下垂、**出汗**。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "叢發性頭痛的自律神經症狀，哪一個不典型？",
+  "ozh": [
+   "流鼻水",
+   "不出汗",
+   "結膜充血",
+   "眼瞼下垂",
+   "額頭、臉潮紅"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-epil-o131",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Syncope 的描述，何者錯誤？",
+  "options": [
+   "Decrease in blood flow to the heart.",
+   "A fall in SBP of 20 or DBP 10 mmHg within 3 minutes of standing or similar orthostatic challenge",
+   "Arrythmia can cause syncope",
+   "A short loss of consciousness and muscle strength；fast onset, short duration, and spontaneous recovery."
+  ],
+  "answer": 0,
+  "explain": "昏倒是**腦**一下子沒血，不是心臟。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "nd-epil-o170",
+  "source": "歷屆考古 105",
+  "num": 54,
+  "stem": "Which is NOT true for Neuropathic pain?",
+  "options": [
+   "Often described as tingling, electric shock-like, or burning.",
+   "Usually resolves when damage tissue heals.",
+   "Responding poorly to conventional analgesics.",
+   "For example, post-stroke thalamic pain."
+  ],
+  "answer": 1,
+  "explain": "神經痛**組織好了還在痛**，一般止痛藥沒用，要用 gabapentin、TCA、duloxetine。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於神經性疼痛，哪一句不對？",
+  "ozh": [
+   "刺刺的、像電到、灼熱",
+   "受傷組織好了就會好",
+   "一般止痛藥效果差",
+   "例如中風後視丘痛"
+  ]
+ },
+ {
+  "id": "nd-epil-o2",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "下列有關於抗癲癇藥物 phenytoin 的敘述，何者不正確？",
+  "options": [
+   "阻斷 voltage-gated Na+ channel",
+   "長期使用會有眼球震顫（nystagmus），運動失調（ataxia），軟骨症（osteomalacia），多毛症 （hirsutism）以及牙齦增生（gingival hyperplasia）等副作用",
+   "用來治療 tonic-clonic seizure",
+   "具有致畸胎（teratogenicity）的特性",
+   "不會產生藥物交互作用（drug interaction）"
+  ],
+  "answer": 4,
+  "explain": "Phenytoin 會**誘導肝酵素**，讓避孕藥、warfarin 變弱；代謝會飽和，加一點就中毒。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-epil-o3",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "6 歲男孩上課時常目光呆滯、凝視，腦波反覆出現 3 Hz spike-wave。可以選哪些藥？a. Carbamazepine　b. Valproic acid　c. Phenytoin　d. Ethosuximide",
+  "options": [
+   "b, d",
+   "b, c",
+   "a, d",
+   "a, b, d",
+   "a, c, d"
+  ],
+  "answer": 0,
+  "explain": "發呆幾秒＋3 Hz 棘波是**失神發作**：ethosuximide 或 valproate。Carbamazepine、phenytoin 會更糟。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "",
+   "c 會更糟",
+   "a 會更糟",
+   "a 會更糟",
+   "a、c 會更糟"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-epil-o38",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "Which one is the “Danger signs（Red flags）” of Headache?",
+  "options": [
+   "Sudden onset, becomes severe within a few seconds or minutes, or that could be described as “the worst headache of your life”",
+   "With a fever or stiff neck",
+   "With a seizure, personality changes, conscious change",
+   "Begin quickly after exercise or minor injury",
+   "All of above"
+  ],
+  "answer": 4,
+  "explain": "頭痛紅旗：**突然最痛、發燒脖子硬、癲癇或變個人、受傷或運動後、50 歲後第一次、癌症或免疫差**。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "哪些是頭痛的危險警訊？",
+  "ozh": [
+   "突然發作、幾秒到幾分鐘最痛、一生最痛",
+   "發燒或脖子僵硬",
+   "癲癇、個性改變、意識改變",
+   "運動或小外傷後馬上開始",
+   "以上皆是"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-epil-o74",
+  "source": "歷屆考古 103",
+  "num": 51,
+  "stem": "Which drug is a first choice for migraine prevention, EXCEPT:",
+  "options": [
+   "Beta-blocker of metoprolol succinate",
+   "Antiepileptic drug（AED）of Valproic acid",
+   "Specific serotonin reuptake inhibitors（SSRI）",
+   "Beta-blocker of Propranolol",
+   "Antiepileptic drug（AED）of Topiramate"
+  ],
+  "answer": 2,
+  "explain": "預防偏頭痛：**propranolol、metoprolol、topiramate、valproate、amitriptyline**、CGRP 抗體。SSRI 沒用。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "下列都是偏頭痛預防的首選，除了？",
+  "ozh": [
+   "Metoprolol",
+   "Valproic acid",
+   "SSRI",
+   "Propranolol",
+   "Topiramate"
+  ]
+ },
+ {
+  "id": "nd-epil-o82",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "下列哪一種抗癲癇藥物對於緩解重積性癲癇(status epilepticus)的效果最好",
+  "options": [
+   "Ethosuximide",
+   "Phenytoin",
+   "Carbamazepine",
+   "Tiagabine",
+   "Diazepam"
+  ],
+  "answer": 4,
+  "explain": "癲癇重積先打 **benzodiazepine（lorazepam、diazepam）**，再接 fosphenytoin、valproate 或 levetiracetam。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "失神發作",
+   "第二步",
+   "口服，太慢",
+   "口服輔助",
+   ""
+  ]
+ },
+ {
+  "id": "nd-epil-o115",
+  "source": "歷屆考古 105",
+  "num": 55,
+  "stem": "Which is the best AED used to treat epilepsy with comorbidity of migraine?",
+  "options": [
+   "Topiramate",
+   "Levetiracetam",
+   "Phenobarbital",
+   "Carbamazepine",
+   "Gabapentin"
+  ],
+  "answer": 0,
+  "explain": "**Topiramate** 一藥兩用：癲癇、偏頭痛，還會瘦。Valproate 也可以，但會胖、不能懷孕。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "",
+   "不防偏頭痛",
+   "不防偏頭痛",
+   "不防偏頭痛",
+   "不防偏頭痛"
+  ],
+  "zh": "癲癇合併偏頭痛，最適合哪一個藥？"
+ },
+ {
+  "id": "nd-epil-o116",
+  "source": "歷屆考古 105",
+  "num": 56,
+  "stem": "3 Hz spike-and-wave complex was usually noted in …?",
+  "options": [
+   "Temporal lobe epilepsy",
+   "Juvenile myoclonic epilepsy",
+   "Frontal lobe epilepsy",
+   "Lennox-Gastaut syndrome",
+   "Childhood absence epilepsy"
+  ],
+  "answer": 4,
+  "explain": "**3 Hz 棘慢波**：兒童失神癲癇。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "前顳葉尖波",
+   "4–6 Hz 多棘慢波",
+   "額葉放電",
+   "慢的，1.5–2.5 Hz",
+   ""
+  ],
+  "zh": "3 Hz 棘慢複合波常見於哪一個？",
+  "ozh": [
+   "顳葉癲癇",
+   "青少年肌陣攣癲癇",
+   "額葉癲癇",
+   "Lennox–Gastaut",
+   "兒童失神癲癇"
+  ]
+ },
+ {
+  "id": "nd-epil-o152",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "以下何者正確?",
+  "options": [
+   "Ketogenic diet is high-carbohydrate and low fat",
+   "Juvenile myoclonic epilepsy 常合併智能障礙及多種癲癇發作，對藥物效果不好",
+   "腦波正常者，抗癲癇藥物停藥後較腦波有發現銳波者容易復發",
+   "病人發生 status epilepticus，給予靜脈注射 phenytoin，不應泡在葡萄糖水中",
+   "使用 pregabalin 很容易在亞洲人出現 Steven-Johnson syndrome"
+  ],
+  "answer": 3,
+  "explain": "**Phenytoin 遇到葡萄糖水會沉澱**，要泡生理食鹽水，打太快會心律不整。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "是**高脂低碳**",
+   "JME 智能正常、對 valproate 很好",
+   "有銳波的才容易復發",
+   "",
+   "SJS 是 **carbamazepine**（HLA-B*1502）"
+  ]
+ },
+ {
+  "id": "nd-epil-o153",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "以下何種抗癲癇藥最有可能會使體重減輕?",
+  "options": [
+   "Phenobarbital",
+   "Topiramate",
+   "Valporate",
+   "Pregabalin",
+   "Phenytoin"
+  ],
+  "answer": 1,
+  "explain": "**Topiramate** 會瘦、腎結石、想字想不出來。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "想睡",
+   "",
+   "會胖",
+   "會胖",
+   "多毛、牙齦厚"
+  ]
+ },
+ {
+  "id": "nd-epil-o165",
+  "source": "歷屆考古",
+  "num": 59,
+  "stem": "下列何種抗癲癇藥最不會有藥物交互作用?",
+  "options": [
+   "Phenytoin",
+   "Valproate",
+   "Phenobarbital",
+   "Levetiracetam",
+   "Carbamazepine"
+  ],
+  "answer": 3,
+  "explain": "**Levetiracetam** 幾乎不經肝，沒什麼交互作用；要看腎功能、注意脾氣變差。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "誘導肝酵素",
+   "抑制肝酵素",
+   "誘導肝酵素",
+   "",
+   "誘導肝酵素"
+  ]
+ },
+ {
+  "id": "nd-epil-o33",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "Which of the following lesions are usually associated with coma? I. Unilateral frontal cortex II. Bilateral pontomesencephalic reticular formation III. Bilateral occipital lesion IV. Bilateral medullary reticular formation V. Bilateral diffuse regions of cortex VI. Bilateral thalami",
+  "options": [
+   "II, III, IV",
+   "II, V, VI",
+   "II, IV, VI",
+   "IV, V, VI"
+  ],
+  "answer": 1,
+  "explain": "清醒要**腦幹網狀系統＋兩邊大腦（或兩側視丘）**。只壞一邊、只壞枕葉、只壞延髓都不會昏迷。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "枕葉是看不見",
+   "",
+   "延髓管呼吸",
+   "延髓管呼吸"
+  ],
+  "zh": "哪些病灶常造成昏迷？Ⅰ單側額葉皮質 Ⅱ兩側橋腦中腦網狀結構 Ⅲ兩側枕葉 Ⅳ兩側延髓網狀結構 Ⅴ兩側瀰漫性皮質 Ⅵ兩側視丘",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "nd-epil-o72",
+  "source": "歷屆考古 103",
+  "num": 46,
+  "stem": "猝睡症（narcolepsy）中常見的臨床症狀不包含下列何項？",
+  "options": [
+   "cataplexy",
+   "nightmare",
+   "sleep paralysis",
+   "excessive daytime sleepiness"
+  ],
+  "answer": 1,
+  "explain": "猝睡症四件：**白天猛睡、一笑就軟（cataplexy）、睡眠癱瘓、入睡幻覺**。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "nd-epil-o89",
+  "source": "歷屆考古 105",
+  "num": 16,
+  "stem": "Consciousness requires normal function of which of the following structures:",
+  "options": [
+   "Ascending Reticular Activating System",
+   "Limbic system",
+   "Cerebellar system",
+   "以上皆是"
+  ],
+  "answer": 0,
+  "explain": "清醒靠**上行網狀活化系統（ARAS）**：橋腦上部到中腦，再到視丘。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "",
+   "情緒、記憶",
+   "協調",
+   "只有 A"
+  ],
+  "zh": "意識清醒需要哪個構造正常？",
+  "ozh": [
+   "上行網狀活化系統",
+   "邊緣系統",
+   "小腦系統",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "nd-epil-o112",
+  "source": "歷屆考古 105",
+  "num": 52,
+  "stem": "Which of the following is not a typical feature of the “abnormal flexion response” in the motor score of the Glasgow Coma Scale?",
+  "options": [
+   "Stereotyped response",
+   "Forearm rotates with clenched thumb",
+   "Arm moves away from the body",
+   "Leg extension"
+  ],
+  "answer": 2,
+  "explain": "去皮質（abnormal flexion，M3）：手**往身體夾、彎起來**，腳伸直。去大腦（M2）手也伸直。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "昏迷指數的「異常屈曲」，哪一個不是典型特徵？",
+  "ozh": [
+   "刻板動作",
+   "前臂旋轉、拇指握住",
+   "手臂往外離開身體",
+   "腳伸直"
+  ]
+ },
+ {
+  "id": "nd-epil-o129",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列哪些藥物可能引起姿勢性低血壓 (orthostatic hypotension)?",
+  "options": [
+   "高血壓藥物(antihypertensives)",
+   "利尿劑(diuretics)",
+   "血管擴張劑(vasodilators)",
+   "巴金森治療藥物-左多巴(levodopa)",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "站起來暈，先看藥：**降壓藥、利尿劑、血管擴張劑、levodopa**、α 阻斷劑、抗憂鬱藥。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "nd-epil-o171",
+  "source": "歷屆考古 105",
+  "num": 57,
+  "stem": "下列何者並非第一型猝睡症（narcolepsy type 1）的診斷條件？",
+  "options": [
+   "Human leukocyte antigen (HLA) DQB1*06:02 positive.",
+   "The patient has daily periods of irrepressible need to sleep or daytime lapses into sleep occurring for at least 3 months.",
+   "Cataplexy and a mean sleep latency of ≤8 minutes and two or more sleep onset REM periods (SOREMPs) on an multiple sleep latency test (MSLT).",
+   "CSF hypocretin-1 concentration, measured by immunoreactivity, is either ≤110 pg/mL or <1/3 of mean values obtained in normal subjects with the same standardized assay."
+  ],
+  "answer": 0,
+  "explain": "第一型猝睡症看**白天猛睡 3 個月＋（cataplexy 加 MSLT 陽性）或 CSF hypocretin 低**。HLA 只是輔助。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是第一型猝睡症的診斷條件？",
+  "ozh": [
+   "HLA DQB1*06:02 陽性",
+   "每天忍不住想睡，至少 3 個月",
+   "有 cataplexy，而且 MSLT 平均入睡 ≤8 分、兩次以上 SOREMP",
+   "CSF hypocretin-1 每 mL ≤110 pg，或 <正常平均的三分之一"
+  ],
+  "note": "回憶版答案寫 C，但那是正式條件；HLA 不在條件裡，改成 A。"
+ },
+ {
+  "id": "nd-epil-o117",
+  "source": "歷屆考古 105",
+  "num": 57,
+  "stem": "Which statement is correct ?",
+  "options": [
+   "Patients with Lennox-Gastaut syndrome usually combined with mental retardation and response well to AEDs",
+   "The new classification of epilepsy in 2018 used “focal seizure” instead of “partial seizure”",
+   "Status epilepticus means: ”the occurrence of two or more seizures that are not actually provoked by other illness condition.”",
+   "Ketogenic diet is high-carbohydrate and low-fat",
+   "AED should not be used during pregnancy because of the high risk of teratogenicity"
+  ],
+  "answer": 1,
+  "explain": "新分類把 partial 改叫 **focal**。",
+  "tags": [
+   "癲癇、頭痛、頭暈和昏迷"
+  ],
+  "why": [
+   "LGS 智能差、藥**效果不好**",
+   "",
+   "那是癲癇的定義；重積是 >5 分鐘或中間沒醒",
+   "是高脂低碳",
+   "懷孕**不能自己停藥**，換 lamotrigine、levetiracetam"
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "Lennox–Gastaut 常合併智能障礙，對藥反應很好",
+   "新的分類用 focal seizure 取代 partial seizure",
+   "重積癲癇是兩次以上無誘因的發作",
+   "生酮飲食是高碳水低脂",
+   "懷孕不能用抗癲癇藥"
+  ],
+  "note": "這個分類是 ILAE 2017 年公布。"
+ }
+]

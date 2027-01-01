@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "cd-obst-1",
+  "source": "本站練習",
+  "num": 1,
+  "stem": "60 歲抽菸男性，FEV₁／FVC 0.55，吸藥後 FEV₁ 只增加 4%，DLCO 很低。最可能是？",
+  "options": [
+   "肺氣腫",
+   "氣喘",
+   "肺纖維化",
+   "肥胖"
+  ],
+  "answer": 0,
+  "explain": "阻塞、**不會回來**、肺泡面積變少：肺氣腫。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "吸藥後會明顯進步，DLCO 正常。",
+   "比值正常或高。",
+   "限制型，比值正常。"
+  ]
+ },
+ {
+  "id": "cd-obst-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "氣喘急性發作病人，哪一項最危險？",
+  "options": [
+   "哮喘聲很大",
+   "PaCO₂ 28",
+   "呼吸每分鐘 26 次",
+   "PaCO₂ 44 且聽不到哮喘聲"
+  ],
+  "answer": 3,
+  "explain": "該低的 CO₂ 變**正常**，又變**安靜**，快停了。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "還有空氣在流動。",
+   "喘得動，CO₂ 被吹掉。",
+   "要注意，但不是最危險。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-3",
+  "source": "本站練習",
+  "num": 3,
+  "stem": "剛診斷氣喘的 20 歲病人，一週發作兩次。照現在的指引，最適合的急救藥是？",
+  "options": [
+   "只用 salbutamol",
+   "低劑量 budesonide-formoterol",
+   "只用 salmeterol",
+   "口服 theophylline"
+  ],
+  "answer": 1,
+  "explain": "**ICS-formoterol** 同時撐開氣管又壓發炎。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "單用 SABA 會增加嚴重發作。",
+   "",
+   "單用 LABA 危險。",
+   "副作用多。"
+  ]
+ },
+ {
+  "id": "cd-obst-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "COPD 病人 PaO₂ 52 mmHg，已經戒菸。哪一項最能延長壽命？",
+  "options": [
+   "每天吸 LAMA",
+   "長期口服類固醇",
+   "長期氧氣每天 15 小時以上",
+   "止咳藥"
+  ],
+  "answer": 2,
+  "explain": "低血氧的人，**戒菸和長期氧氣**才降低死亡率。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "減少症狀和發作。",
+   "副作用多。",
+   "",
+   "沒有。"
+  ]
+ },
+ {
+  "id": "cd-obst-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "COPD 急性惡化，給高流量氧氣後血氧 99%，半小時後變得很想睡。最可能的原因？",
+  "options": [
+   "CO₂ 升高",
+   "氧氣中毒",
+   "低血糖",
+   "睡眠不足"
+  ],
+  "answer": 0,
+  "explain": "氧氣太多會讓通氣血流更不配、CO₂ 上升。目標 **88～92%**，必要時 BiPAP。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "要很久。",
+   "沒有線索。",
+   "危險的想法。"
+  ]
+ },
+ {
+  "id": "cd-obst-6",
+  "source": "期末考古改寫",
+  "num": 6,
+  "stem": "不抽菸、X 光正常、沒吃 ACE 抑制劑的慢性咳嗽，哪一個「不是」三大常見原因？",
+  "options": [
+   "上呼吸道咳嗽症候群",
+   "氣喘",
+   "胃食道逆流",
+   "肺癌"
+  ],
+  "answer": 3,
+  "explain": "X 光正常、不抽菸，肺癌機會很低。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "是。",
+   "是。",
+   "是。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-o0",
+  "source": "歷屆考古 1102",
+  "num": 1,
+  "stem": "What gas does the single nitrogen washout test monitor?",
+  "options": [
+   "O2",
+   "N2",
+   "O2 and N2",
+   "He"
+  ],
+  "answer": 1,
+  "explain": "吸一口純氧再吐，量吐出來的 **N₂**：看通氣平不平均、死腔、閉合容積。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "是吸進去的",
+   "",
+   "只看氮",
+   "是量 FRC 的稀釋法"
+  ],
+  "zh": "單次氮氣洗出法監測哪種氣體？",
+  "ozh": [
+   "O₂",
+   "N₂",
+   "O₂ 和 N₂",
+   "He"
+  ]
+ },
+ {
+  "id": "cd-obst-o160",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "What does the single nitrogen washout test measure?",
+  "options": [
+   "FRC",
+   "RV",
+   "Anatomic dead space",
+   "Two of the above"
+  ],
+  "answer": 2,
+  "explain": "單次氮氣洗出法量**解剖死腔**（Fowler 法）和閉合容積；量 FRC 要用**多次**洗出。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "要多次洗出",
+   "要先有 FRC",
+   "",
+   "只有死腔"
+  ],
+  "zh": "單次氮氣洗出法量的是？",
+  "ozh": [
+   "FRC",
+   "RV",
+   "解剖死腔",
+   "以上其中兩個"
+  ]
+ },
+ {
+  "id": "cd-obst-o1",
+  "source": "歷屆考古 1102",
+  "num": 2,
+  "stem": "What portion of the flow/volume curve is effort independent?",
+  "options": [
+   "Inspiration phase at high lung volume",
+   "Inspiration phase at low lung volume",
+   "Expiration phase at high lung volume",
+   "Expiration phase at low lung volume"
+  ],
+  "answer": 3,
+  "explain": "吐氣到**肺容積小**的時候，再用力也不會更快：氣道被壓扁了。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "吸氣都看力氣",
+   "吸氣都看力氣",
+   "一開始要用力",
+   ""
+  ],
+  "zh": "流量容積曲線哪一段和用力無關？",
+  "ozh": [
+   "吸氣、高肺容積",
+   "吸氣、低肺容積",
+   "吐氣、高肺容積",
+   "吐氣、低肺容積"
+  ]
+ },
+ {
+  "id": "cd-obst-o108",
+  "source": "歷屆考古 100",
+  "num": 3,
+  "stem": "最適合測量 lung diffusing capacity 的氣體是？",
+  "options": [
+   "CO2",
+   "N2O",
+   "NO2",
+   "CO"
+  ],
+  "answer": 3,
+  "explain": "量 DLCO 用 **CO**：和血紅素黏得很緊，過得去多少就是多少。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "擴散太快，不受限",
+   "是看血流",
+   "有毒",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-o113",
+  "source": "歷屆考古 100",
+  "num": 8,
+  "stem": "下列何者最適合用來檢測 obstructive pulmonary disease?",
+  "options": [
+   "FEV₁",
+   "FEV₁/FVC（%）",
+   "FEV₃",
+   "FEV₃/FVC（%）"
+  ],
+  "answer": 1,
+  "explain": "阻塞看 **FEV₁／FVC**。COPD 用吸藥後 **<0.70**；一般判讀要和同年齡的正常下限比，因為老人本來就會低一點。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "限制型也會低",
+   "",
+   "不敏感",
+   "不敏感"
+  ]
+ },
+ {
+  "id": "cd-obst-o114",
+  "source": "歷屆考古 100",
+  "num": 9,
+  "stem": "阻塞性肺病（obstructive pulmonary disease）的患者，下列何參數減少？",
+  "options": [
+   "Functional residual capacity",
+   "Residual volume",
+   "Vital capacity",
+   "以上皆非"
+  ],
+  "answer": 2,
+  "explain": "阻塞：氣出不來，**FRC、RV 變大**，能用的 **VC 變小**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "變大",
+   "變大",
+   "",
+   "C 對"
+  ]
+ },
+ {
+  "id": "cd-obst-o76",
+  "source": "歷屆考古 94",
+  "num": 48,
+  "stem": "根據美國胸腔學會之定義：支氣管擴張試驗陽性反應之標準為「吸入支氣管擴張劑後用力第一秒吐氣量（FEV1）體積（volume）至少增加」多少？",
+  "options": [
+   "100ml",
+   "120ml",
+   "150ml",
+   "200ml"
+  ],
+  "answer": 3,
+  "explain": "吸藥後 FEV₁ 增加 **≥12% 而且 ≥200 mL**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "太少",
+   "太少",
+   "太少",
+   ""
+  ],
+  "note": "2022 年 ATS/ERS 新標準改看「增加超過預測值的 10%」；考試多半還是照 12% 和 200 mL。"
+ },
+ {
+  "id": "cd-obst-o150",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "In a patient with asthma, the collapse point moves towards the ___ airways due to ___ of airway resistance.",
+  "options": [
+   "larger, decrease",
+   "larger, increase",
+   "smaller, decrease",
+   "smaller, increase"
+  ],
+  "answer": 3,
+  "explain": "氣喘**阻力變大**，吐氣時壓力掉得快，塌陷點往**小氣道**移。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "方向相反",
+   "方向相反",
+   "阻力是上升",
+   ""
+  ],
+  "zh": "氣喘病人的塌陷點往＿＿氣道移，因為氣道阻力＿＿。",
+  "ozh": [
+   "大、下降",
+   "大、上升",
+   "小、下降",
+   "小、上升"
+  ]
+ },
+ {
+  "id": "cd-obst-o159",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "In a patient with emphysema, the collapse point moves towards the _____ airways due to _____ of radial traction from surrounding parenchyma",
+  "options": [
+   "Larger, loss",
+   "Larger, gain",
+   "Smaller, loss",
+   "Smaller, gain"
+  ],
+  "answer": 2,
+  "explain": "肺氣腫**沒有東西拉住小氣道**（輻射牽引力不見），塌陷點往小氣道移。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "方向相反",
+   "都相反",
+   "",
+   "牽引力是失去"
+  ],
+  "zh": "肺氣腫病人的塌陷點往＿＿氣道移，因為周圍肺組織的牽引力＿＿。",
+  "ozh": [
+   "大、失去",
+   "大、增加",
+   "小、失去",
+   "小、增加"
+  ]
+ },
+ {
+  "id": "cd-obst-o2",
+  "source": "歷屆考古 1102",
+  "num": 1,
+  "stem": "有關氣喘病理變化以及參與氣喘免疫細胞敘述，何者為錯？",
+  "options": [
+   "急性氣喘病理會見到上皮細胞脫落與發炎細胞浸潤。",
+   "氣喘病患的呼吸道會有明顯的過度敏感（hyper-responsiveness）以及可逆性（reversibility）。",
+   "在慢性氣喘病人的呼吸道病理切片可見到嚴重的纖維化以及小呼吸道變形。",
+   "在慢性氣喘的致病機轉中，第二型輔助 T 細胞（TH2）是重要的細胞。"
+  ],
+  "answer": 2,
+  "explain": "氣喘是**基底膜變厚、平滑肌變多**；嚴重纖維化、小氣道變形是 **COPD**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o3",
+  "source": "歷屆考古 1102",
+  "num": 2,
+  "stem": "關於氣喘藥物治療的敘述，下列何者為誤？",
+  "options": [
+   "吸入型類固醇可降低氣喘病患急性發作的頻率。",
+   "併用 ICS and LABA 比 ICS 單方能降低急性發作的頻率。",
+   "IgE 單株抗體（IgE monoclonal antibody, Omalizumab）對於嚴重的氣喘病人可有效降低症狀。",
+   "白三烯素受器拮抗劑（Leukotriene receptor antagonist, ex: Montelukast）對於所有氣喘病人都可降低症狀。"
+  ],
+  "answer": 3,
+  "explain": "Montelukast **不是每個人都有效**；FDA 警告情緒和自殺念頭。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-o26",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "氣喘急性發作時，最先使用的藥物是？",
+  "options": [
+   "Ipratropium",
+   "Terbutaline",
+   "Prednisolone",
+   "Cromoglycate"
+  ],
+  "answer": 1,
+  "explain": "急性發作先吸 **SABA（terbutaline、albuterol）**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "加上去用的",
+   "",
+   "類固醇要給，但幾小時後才起效",
+   "是預防"
+  ],
+  "note": "GINA 現在建議：緩解用低劑量 ICS-formoterol，不要只單用 SABA。"
+ },
+ {
+  "id": "cd-obst-o27",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "具有抑制 Acetylcholine 引起支氣管收縮的藥物是？",
+  "options": [
+   "Cromoglycate",
+   "Norepinephrine",
+   "Antihistamine 藥物",
+   "Ipratropium"
+  ],
+  "answer": 3,
+  "explain": "**Ipratropium** 擋 M3 受體。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "安定肥大細胞",
+   "是交感",
+   "擋 H1",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-o28",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "氣喘治療藥中安定 Mast cell 的是",
+  "options": [
+   "Cromoglycate",
+   "Norepinephrine",
+   "PAF",
+   "Ipratropium"
+  ],
+  "answer": 0,
+  "explain": "**Cromoglycate（cromolyn）** 讓肥大細胞不破，只能預防。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "是交感",
+   "是發炎物質",
+   "擋 ACh"
+  ]
+ },
+ {
+  "id": "cd-obst-o31",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "下列呼吸道治療藥中，何者不是使氣管平滑肌鬆弛？",
+  "options": [
+   "Salbutamol",
+   "Ipratropium",
+   "Cromoglycate",
+   "Theophylline"
+  ],
+  "answer": 2,
+  "explain": "Cromoglycate 不會放鬆肌肉。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-obst-o32",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which beta2-adrenergic agonist is NOT effective in treating acute exacerbations of asthma?",
+  "options": [
+   "Metaproterenol",
+   "Albuterol",
+   "Terbutaline",
+   "Salmeterol"
+  ],
+  "answer": 3,
+  "explain": "**Salmeterol 起效慢**（要 20 分鐘以上），不能救急；也不能單獨用。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪個 β₂ 促效劑對急性發作沒有效？",
+  "ozh": [
+   "metaproterenol",
+   "albuterol",
+   "terbutaline",
+   "salmeterol"
+  ]
+ },
+ {
+  "id": "cd-obst-o33",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Monitoring of the serum concentration is necessary for which drug in asthmatic patients?",
+  "options": [
+   "Cromolyn sodium",
+   "Glucocorticoid",
+   "Theophylline",
+   "Ipratropium"
+  ],
+  "answer": 2,
+  "explain": "**Theophylline** 治療窗很窄：吐、心律不整、抽筋。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "很安全",
+   "看副作用",
+   "",
+   "吸入，不進血"
+  ],
+  "zh": "哪個藥要監測血中濃度？",
+  "ozh": [
+   "cromolyn",
+   "類固醇",
+   "theophylline",
+   "ipratropium"
+  ]
+ },
+ {
+  "id": "cd-obst-o37",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "下列何者經由抑制 5-lipoxygenase 的作用，用來當作治療氣喘的藥物？",
+  "options": [
+   "Montelukast",
+   "Zileuton",
+   "Nedocromil",
+   "Salmeterol"
+  ],
+  "answer": 1,
+  "explain": "**Zileuton** 擋 5-lipoxygenase；montelukast 擋**受體**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "擋受體",
+   "",
+   "安定肥大細胞",
+   "β₂"
+  ]
+ },
+ {
+  "id": "cd-obst-o38",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "A 12-year-old girl with acute asthma, her symptoms, cough, dyspnea（呼吸困難）and wheezing（氣喘聲）, became so severe that should be brought to the emergency room. Which one of the following agents is the appropriate bronchodilation agent?",
+  "options": [
+   "Inhaled cromolyn - inflammatory mediators",
+   "Inhaled albuterol - beta2 receptor agonist",
+   "Inhaled beclomethasone - regulate gene expression",
+   "Inhaled propranolol - beta blocker"
+  ],
+  "answer": 1,
+  "explain": "急性：吸 **albuterol**。β 阻斷劑會更喘。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "只能預防",
+   "",
+   "不會馬上擴張",
+   "會更嚴重"
+  ],
+  "zh": "12 歲女孩急性氣喘送急診，適合的支氣管擴張劑是？",
+  "ozh": [
+   "吸入 cromolyn",
+   "吸入 albuterol（β₂ 促效劑）",
+   "吸入 beclomethasone",
+   "吸入 propranolol（β 阻斷劑）"
+  ]
+ },
+ {
+  "id": "cd-obst-o71",
+  "source": "歷屆考古 94",
+  "num": 42,
+  "stem": "有關氣喘之治療，下列藥物何者療效最佳？",
+  "options": [
+   "吸入性類固醇（Inhaled corticosteroid）",
+   "Cromolyn sodium",
+   "抗組織胺（antihistamine）",
+   "口服抗白三烯（leukotriene）藥物"
+  ],
+  "answer": 0,
+  "explain": "控制氣喘最有效的是 **ICS**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "弱",
+   "沒用",
+   "比 ICS 差"
+  ]
+ },
+ {
+  "id": "cd-obst-o132",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "In the treatment of bronchial asthma, which of the following is the most important controller medication?",
+  "options": [
+   "Long acting Beta 2 agonist (LABA)",
+   "Theophylline",
+   "Inhaled corticosteroid",
+   "Leukotriene Antagonist"
+  ],
+  "answer": 2,
+  "explain": "控制氣喘最重要：**吸入類固醇**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "不能單獨用",
+   "治療窗窄",
+   "",
+   "較弱"
+  ],
+  "zh": "氣喘控制最重要的藥是？",
+  "ozh": [
+   "長效 β₂ 促效劑",
+   "theophylline",
+   "吸入類固醇",
+   "白三烯拮抗劑"
+  ]
+ },
+ {
+  "id": "cd-obst-o72",
+  "source": "歷屆考古 94",
+  "num": 43,
+  "stem": "氣喘的階梯式治療，何種等級以上須使用吸入型類固醇藥物？",
+  "options": [
+   "輕度間歇性",
+   "輕度持續性",
+   "中度持續性",
+   "重度持續性"
+  ],
+  "answer": 1,
+  "explain": "**輕度持續性**以上就要每天 ICS。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "需要時才用",
+   "",
+   "更早就要用",
+   "更早就要用"
+  ],
+  "note": "GINA 現在連最輕的也建議有含 ICS 的緩解藥。"
+ },
+ {
+  "id": "cd-obst-o73",
+  "source": "歷屆考古 94",
+  "num": 44,
+  "stem": "氣喘若控制不好，往往造成呼吸道不可回復性的傷害，其呼吸道病理變化不包括下列何者？",
+  "options": [
+   "平滑肌增生",
+   "血管增生",
+   "鱗狀上皮化生（metaplasia）",
+   "上皮細胞基底層變厚"
+  ],
+  "answer": 2,
+  "explain": "氣喘重塑：**平滑肌、血管、黏液腺、基底膜**都變多變厚。鱗狀化生是抽菸。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-obst-o121",
+  "source": "歷屆考古 100",
+  "num": 16,
+  "stem": "Which of the following is not found in the process of airway remodeling in asthma?",
+  "options": [
+   "Smooth muscle proliferation",
+   "Bronchial hypertrophy",
+   "Growth of mast cells",
+   "Bronchial dilation"
+  ],
+  "answer": 3,
+  "explain": "重塑會讓氣道**變窄**，不是變寬。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪個不是氣喘氣道重塑的變化？",
+  "ozh": [
+   "平滑肌增生",
+   "支氣管壁變厚",
+   "肥大細胞增加",
+   "支氣管擴張"
+  ]
+ },
+ {
+  "id": "cd-obst-o128",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "下列哪個藥物會經由抑制 cysteinyl leukotriene-1 receptor 而達到治療氣喘及過敏性鼻炎的效果?",
+  "options": [
+   "Omalizumab",
+   "Zileuton",
+   "Montelukast",
+   "Loratadine",
+   "Ipratropium bromide"
+  ],
+  "answer": 2,
+  "explain": "**Montelukast** 擋 CysLT1 受體；過敏性鼻炎也能用。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "抗 IgE",
+   "擋 5-LOX",
+   "",
+   "擋 H1",
+   "擋 M 受體"
+  ]
+ },
+ {
+  "id": "cd-obst-o133",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "The following statements concerning Bronchial Asthma are true, Except:",
+  "options": [
+   "The clinical diagnosis includes the symptoms such as episodic breathlessness, wheezing, cough, and chest tightness",
+   "Symptoms consistent with asthma, but lung function may be normal",
+   "The cells take part in asthma are activated T cells, predominantly CD8+ with the expression of IL-4, but not IL-5",
+   "The degree of reversibility in FEV1 which indicates a diagnosis of asthma is generally accepted as ≥ 12% and ≥ 200 ml from the pre-bronchodilator status"
+  ],
+  "answer": 2,
+  "explain": "是 **CD4⁺ Th2**，IL-4、**IL-5**、IL-13 都有。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於氣喘，哪句錯？",
+  "ozh": [
+   "診斷看陣發性喘、哮鳴、咳嗽、胸悶",
+   "症狀像，但肺功能可能正常",
+   "參與的 T 細胞以 CD8⁺ 為主，出 IL-4 不出 IL-5",
+   "FEV₁ 可逆性 ≥12% 且 ≥200 mL 可診斷"
+  ]
+ },
+ {
+  "id": "cd-obst-o156",
+  "source": "歷屆考古",
+  "num": 47,
+  "stem": "下列關於氣喘的治療何者為非?",
+  "options": [
+   "由於副作用發生機會過高，Theophylline 已非氣喘治療的首選用藥",
+   "為減低副作用產生，安全性高的 cysteinyl leukotriene-1 receptor antagonist 可全面用於小兒氣喘患者之預防治療",
+   "Long action β2-agonist 必須併用類固醇才能用於氣喘患者之治療",
+   "Omalizumab 會經由與 IgE 的結合來抑制過敏氣喘病症發生，但目前仍非氣喘治療的首選用藥"
+  ],
+  "answer": 1,
+  "explain": "Montelukast 有**情緒、惡夢、自殺念頭**的警告，不能說安全就全面用。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o176",
+  "source": "歷屆考古",
+  "num": 39,
+  "stem": "下列何者較不會引起 asthma 的 eosinophilic airway inflammation？",
+  "options": [
+   "IL-5",
+   "IL-13",
+   "TSLP（thymic stromal lymphopoietin）",
+   "IL-17"
+  ],
+  "answer": 3,
+  "explain": "嗜酸性：**TSLP → IL-4、IL-5、IL-13**。IL-17 帶來嗜中性球。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "養大嗜酸性球",
+   "黏液、IgE",
+   "上皮發出的警報",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-o101",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "職業性氣喘是一個重要，卻很難診斷的疾病；在醫院當中也存在著能夠引起氣喘的物質。以下何者為非？",
+  "options": [
+   "甲醛",
+   "乳膠手套",
+   "戊二醛",
+   "二甲苯。"
+  ],
+  "answer": 3,
+  "explain": "醫院裡會引起氣喘：**甲醛、戊二醛、乳膠**。二甲苯主要傷神經。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "cd-obst-o4",
+  "source": "歷屆考古 1102",
+  "num": 3,
+  "stem": "目前有關慢性阻塞性肺病（COPD）的病生理機轉，下列何者為誤？",
+  "options": [
+   "COPD 病患的呼吸道切片可見到明顯的呼吸道狹窄，發炎細胞浸潤及纖維化。",
+   "COPD 病患的呼吸道切片可見到明顯的呼吸道平滑肌增生。",
+   "COPD 病患運動時的呼吸困難可能部分原因由動態性充氣過度（Dynamic hyperinflation）造成的",
+   "COPD 病患造成呼吸道慢性發炎與誘導其他細胞至呼吸道的主要細胞是巨噬細胞（Macrophage）。"
+  ],
+  "answer": 1,
+  "explain": "平滑肌增生是**氣喘**；COPD 是發炎、纖維化、肺泡壁壞掉。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o5",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "有關慢性阻塞性肺病（COPD）的治療，下列何者為誤？",
+  "options": [
+   "目前主要的症狀治療藥物為支氣管擴張劑，尤其以吸入型類固醇的藥物為主。",
+   "抗毒蕈劑（Anti-muscarinic agent, ex: Tiotropium）可有效降低急性發作頻率與減低症狀。",
+   "較嚴重的 COPD 病患，可考慮加上長效型乙二型交感神經刺激劑（LABA）以及吸入性類固醇 （ICS）。",
+   "嚴重的 COPD 患者甚至需要使用居家型氧氣。"
+  ],
+  "answer": 0,
+  "explain": "類固醇**不是**支氣管擴張劑；COPD 主角是 LAMA、LABA。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o118",
+  "source": "歷屆考古 100",
+  "num": 13,
+  "stem": "In the smoking-related emphysema, functional α1-antitrypsin deficiency is mediated by",
+  "options": [
+   "Free radical",
+   "Elastase",
+   "Metalloprotease",
+   "Stem cell factor"
+  ],
+  "answer": 0,
+  "explain": "菸裡的**自由基把 α₁-antitrypsin 氧化掉**，elastase 沒人管。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "是它該管的東西",
+   "也會拆肺，但不是原因",
+   "無關"
+  ],
+  "zh": "抽菸造成的肺氣腫，α₁-antitrypsin 失去功能是因為？",
+  "ozh": [
+   "自由基",
+   "彈性蛋白酶",
+   "金屬蛋白酶",
+   "幹細胞因子"
+  ]
+ },
+ {
+  "id": "cd-obst-o117",
+  "source": "歷屆考古 100",
+  "num": 12,
+  "stem": "The lung disease with uniform enlargement of acini and destruction of alveolar septum is most likely to associate with?",
+  "options": [
+   "α1-antitrypsin deficiency",
+   "Reciprocal imbalance of TH1 cells and TH2 cells",
+   "ADAM-33 gene overexpression",
+   "EGFR gene mutation"
+  ],
+  "answer": 0,
+  "explain": "**整個小葉均勻**變大＝panacinar：**α₁-antitrypsin 缺乏**，肺底部。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "氣喘",
+   "氣喘",
+   "肺腺癌"
+  ],
+  "zh": "整個 acinus 均勻變大、肺泡壁破壞，最可能和什麼有關？",
+  "ozh": [
+   "α₁-antitrypsin 缺乏",
+   "TH1 和 TH2 失衡",
+   "ADAM-33 過度表現",
+   "EGFR 突變"
+  ]
+ },
+ {
+  "id": "cd-obst-o120",
+  "source": "歷屆考古 100",
+  "num": 15,
+  "stem": "In the microscopic findings of chronic bronchitis, increases Reid index indicates",
+  "options": [
+   "Smooth muscle hypertrophy",
+   "Mucus gland hypertrophy",
+   "Fibrosis in bronchial wall",
+   "Damage of bronchial epithelium"
+  ],
+  "answer": 1,
+  "explain": "**Reid index＝黏液腺厚度 ÷ 壁厚**，慢性支氣管炎 >0.4。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "是氣喘",
+   "",
+   "不是它量的",
+   "不是它量的"
+  ],
+  "zh": "慢性支氣管炎 Reid index 上升代表？",
+  "ozh": [
+   "平滑肌肥大",
+   "黏液腺肥大",
+   "支氣管壁纖維化",
+   "支氣管上皮受損"
+  ]
+ },
+ {
+  "id": "cd-obst-o119",
+  "source": "歷屆考古 100",
+  "num": 14,
+  "stem": "Cor pulmonale and right sided heart failure will develop in the patients with following pulmonary diseases, EXCEPT",
+  "options": [
+   "Idiopathic pulmonary fibrosis",
+   "Chronic bronchitis",
+   "Silicosis",
+   "Bronchopneumonia"
+  ],
+  "answer": 3,
+  "explain": "肺心症來自**長期**缺氧或血管被毀：COPD、肺纖維化、塵肺。肺炎是急性的。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "下列肺病會變成肺心症，除了？",
+  "ozh": [
+   "特發性肺纖維化",
+   "慢性支氣管炎",
+   "矽肺症",
+   "支氣管肺炎"
+  ]
+ },
+ {
+  "id": "cd-obst-o74",
+  "source": "歷屆考古 94",
+  "num": 45,
+  "stem": "關於肺心症（Cor pulmonale）的致病機轉，下列何者錯誤？",
+  "options": [
+   "左心室肥大造成肺高血壓",
+   "動脈血氧下降造成肺高血壓",
+   "紅血球增生症，導致血液黏稠度增加",
+   "慢性阻塞性肺病是常見的病因"
+  ],
+  "answer": 0,
+  "explain": "肺心症是**右心**因肺病變大，跟左心室無關。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o129",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "Which pathological change is the most important cause of airway flow limitation in COPD, which is also a silent zone in spirometry?",
+  "options": [
+   "Chronic bronchitis",
+   "Small airway obstruction",
+   "Emphysema",
+   "Pneumonitis"
+  ],
+  "answer": 1,
+  "explain": "**小氣道（<2 mm）** 是「沉默區」：壞很多，肺功能才看得出來。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "主要是痰",
+   "",
+   "讓彈性變差",
+   "不是"
+  ],
+  "zh": "哪個病理變化是 COPD 氣流受限最重要的原因，也是肺功能的沉默區？",
+  "ozh": [
+   "慢性支氣管炎",
+   "小氣道阻塞",
+   "肺氣腫",
+   "肺炎"
+  ]
+ },
+ {
+  "id": "cd-obst-o130",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "Which is not the major immune inflammatory cell involved in the pathogenesis of COPD?",
+  "options": [
+   "Th2 lymphocyte",
+   "Macrophage",
+   "CD8+ T cell",
+   "Neutrophil"
+  ],
+  "answer": 0,
+  "explain": "COPD：**巨噬細胞、CD8⁺、嗜中性球**。Th2 是氣喘。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是 COPD 主要的發炎細胞？",
+  "ozh": [
+   "Th2 淋巴球",
+   "巨噬細胞",
+   "CD8⁺ T 細胞",
+   "嗜中性球"
+  ]
+ },
+ {
+  "id": "cd-obst-o131",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "Which factor is not predictive for risk of acute exacerbation of COPD",
+  "options": [
+   "Previous history of ≥ 2 exacerbations per year",
+   "Previous history of ≥ 1 with hospitalizations per year",
+   "GOLD 3-4 (severe to very severe airflow limitation, post-bronchodilator FEV< 50% predicted value)",
+   "High white blood count"
+  ],
+  "answer": 3,
+  "explain": "會再惡化：**去年 ≥2 次、或住院 ≥1 次、FEV₁ <50%**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪個不能預測 COPD 急性惡化的風險？",
+  "ozh": [
+   "過去每年 ≥2 次惡化",
+   "過去每年 ≥1 次住院",
+   "GOLD 3–4",
+   "白血球高"
+  ]
+ },
+ {
+  "id": "cd-obst-o75",
+  "source": "歷屆考古 94",
+  "num": 47,
+  "stem": "根據 GOLD guideline 對 COPD 的分級，病人吸藥後 FEV₁/FVC 為 65%，FEV₁ 介於預測值的 50% 至 80% 之間，屬於？",
+  "options": [
+   "Mild COPD",
+   "Moderate COPD",
+   "Severe COPD",
+   "Very severe COPD"
+  ],
+  "answer": 1,
+  "explain": "FEV₁：≥80% 輕、**50–79% 中（GOLD 2）**、30–49% 重、<30% 很重。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "≥80%",
+   "",
+   "30–49%",
+   "<30%"
+  ]
+ },
+ {
+  "id": "cd-obst-o141",
+  "source": "歷屆考古",
+  "num": 40,
+  "stem": "在進行最大強度運動測試時，其生理變化敘述何者有誤?",
+  "options": [
+   "一般正常人進到最高運動強度時，在此運動強度下，每分鐘通氣量會小於肺功能測試時的最大每分鐘自發通氣量(Maximal voluntary ventilation)。",
+   "當一段時間未運動後、剛開始運動初期，可能會因 ergoreflex 太興奮而會有喘的感覺。",
+   "運動時，當呼吸速率增快時，常需做功吐氣。",
+   "COPD 患者在進行最大強度運動測試時，達到最高呼吸強度時，此時的心跳一般會相當接近生理最高心跳的限制。",
+   "增加運動強度時到達某一程度時，呼吸通氣量會因需額外平衡血中酸，而出現明顯上升，此一強度稱為換氣閥值(ventilation threshold)。"
+  ],
+  "answer": 3,
+  "explain": "COPD 是**喘到不行先停**，心跳還沒到極限。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o143",
+  "source": "歷屆考古",
+  "num": 44,
+  "stem": "關於 COPD 患者的胸腔復健，何者有誤?",
+  "options": [
+   "橫隔式呼吸可以減少無效率式呼吸，也可以減少患者的焦慮恐懼。",
+   "6 分鐘行走測試結果可以做為功能及預後的參考。",
+   "肺功能測試在經過完整胸腔復健後，會有明顯的進步。",
+   "圓唇吐氣可以產生呼吸道正壓，避免吐氣時小呼吸道塌陷",
+   "心肺耐力訓練(有氧運動)及上肢肌力訓練可以改善運動耐力及日常生活功能，但一般至少需六周才能看出效果。"
+  ],
+  "answer": 2,
+  "explain": "復健讓人**走得更遠、比較不喘**，但肺功能數字不變。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o157",
+  "source": "歷屆考古",
+  "num": 48,
+  "stem": "下列關於 chronic obstructive pulmonary diseases（COPD）病患的治療何者為非?",
+  "options": [
+   "Ipratropium/ albuterol 的複合式劑型常使用在 COPD 病患",
+   "NF-kappa B 的表現較低為 COPD 病患 “corticosteroid resistant”的主因",
+   "Theophylline 對 COPD 可能具有一定的治療效果",
+   "病情惡化之 COPD 病患可給予 ICS 進行治療",
+   "嚴重之 COPD 病患可能需要進行開刀治療"
+  ],
+  "answer": 1,
+  "explain": "COPD 對類固醇沒反應，是因為 **HDAC2 變少**，NF-κB 反而一直開著。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o106",
+  "source": "歷屆考古",
+  "num": 53,
+  "stem": "下列關於支氣管擴張症(bronchiectasis)之各項敘述，何者為錯？",
+  "options": [
+   "可能引起 bronchiectasis 之 idiopathic inflammatory disorder 中，以 Sarcoidosis 為最常見原因",
+   "近年來研究發現一些非結核性分枝桿菌類感染(nontuberculosis mycobacterial infection)可能誘發 bronchiectasis",
+   "化痰藥物及抗生素使用是最常用且有效治療藥物",
+   "近年來大量咳血病患常利用緊急大肺葉手術切除術有效治療咳血症狀",
+   "引起 bronchiectasis 之病理機轉中，大多數是源自於慢性感染所造成之呼吸道結構破壞；一些先天性肺病，如游離肺(sequestration)也是少見之致病因。"
+  ],
+  "answer": 3,
+  "explain": "大量咳血先做**支氣管動脈栓塞**，不是先開刀。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-obst-o77",
+  "source": "歷屆考古 94",
+  "num": 49,
+  "stem": "有關 Chronic cough 之常見原因，下列何者正確？ (1) post-nasal dripping (2) bronchial asthma (3) pneumothorax (4) gastroesophageal reflux disease (5) pulmonary embolism",
+  "options": [
+   "1+2+3",
+   "2+3+4",
+   "3+4+5",
+   "1+3+5",
+   "1+2+4"
+  ],
+  "answer": 4,
+  "explain": "慢性咳嗽前三名：**鼻涕倒流、氣喘、胃食道逆流**。先看有沒有吃 ACEI。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "氣胸是急性",
+   "氣胸是急性",
+   "都是急性",
+   "都是急性",
+   ""
+  ]
+ },
+ {
+  "id": "cd-obst-p1",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "一位 54 歲男性有抽菸史，長期咳嗽且多黃痰已有多年，肺部電腦斷層如圖。最可能的診斷為何？",
+  "options": [
+   "慢性支氣管炎",
+   "肺膿瘍",
+   "支氣管擴張症",
+   "肺氣腫"
+  ],
+  "answer": 2,
+  "explain": "一串串像葡萄的洞，**每個洞都有壁，旁邊跟著一顆白點（動脈）**，像戒指，叫 **signet ring sign**，是**支氣管擴張症（bronchiectasis）**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "CT 上支氣管不會擴成這樣",
+   "膿瘍是一個厚壁的洞，裡面有氣液平面",
+   "",
+   "肺氣腫是黑色的破洞，沒有明顯的壁"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Massive_Bronchiektasen_-_CT_LF_axial_001.jpg/960px-Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+  "by": "Hellerhoff",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+  "sub": 1,
+  "note": "圖是後來配的，不是考卷原圖。"
+ },
+ {
+  "id": "cd-obst-p2",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "下圖中 A 為正常的 flow-volume curve，下列敘述何者正確？",
+  "options": [
+   "B 是 obstructive ventilatory defect，C 是 restrictive ventilatory defect",
+   "B 是 restrictive ventilatory defect，C 是 obstructive ventilatory defect，D 是 intrathoracic upper airway obstruction，E 是 extrathoracic upper airway obstruction",
+   "D 是 extrathoracic upper airway obstruction，E 是 intrathoracic upper airway obstruction",
+   "B 和 C 都是 upper airway obstruction"
+  ],
+  "answer": 1,
+  "explain": "**B 變窄、往右移**＝限制型；**C 呼氣下降後凹進去**＝阻塞型；**D 呼氣被切平**＝胸腔**內**的大氣道阻塞；**E 吸氣被切平**＝胸腔**外**。記法：吸氣時脖子的氣道會被吸扁，所以**外面堵，吸氣有事**。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "反了：又瘦又靠右的是限制型",
+   "",
+   "反了：呼氣被切平的是胸腔內",
+   "上呼吸道阻塞的樣子是「被切平」"
+  ],
+  "image": "assets/pic/fv.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖已經找不到，這張是本站照原題的答案重新畫的。選項拆短了。"
+ },
+ {
+  "id": "cd-obst-p3",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何種疾病，細支氣管會發生右圖（病人）形式的病變？",
+  "options": [
+   "asthma",
+   "chronic bronchitis",
+   "emphysema",
+   "lung fibrosis"
+  ],
+  "answer": 2,
+  "explain": "細支氣管沒有軟骨，靠**旁邊的肺泡壁拉著**才撐得開。**肺氣腫**把肺泡壁吃掉，沒人拉，**吐氣時就塌下去**，所以氣吐不乾淨。",
+  "tags": [
+   "氣喘、COPD 和肺功能"
+  ],
+  "why": [
+   "氣喘是管壁的肌肉變厚、黏液塞住",
+   "慢性支氣管炎是黏液腺變大、痰多",
+   "",
+   "纖維化會把氣道往外拉開，不會塌"
+  ],
+  "image": "assets/pic/airw.svg",
+  "own": 1,
+  "sub": 1,
+  "note": "圖是後來畫的，不是考卷原圖。原圖沒有留下，這張是本站照解析畫的示意圖。"
+ }
+]

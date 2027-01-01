@@ -1,0 +1,432 @@
+[
+ {
+  "id": "pd-newb-1",
+  "source": "期末考古改寫",
+  "num": 1,
+  "stem": "剛出生寶寶手腳紫紫的、嘴唇粉紅、心跳 150、哭很大聲。原因是？",
+  "options": [
+   "周邊循環還沒調好",
+   "先天性心臟病",
+   "缺氧",
+   "神經有問題"
+  ],
+  "answer": 0,
+  "explain": "**肢端發紺**，保暖就好。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "",
+   "嘴唇會紫。",
+   "嘴唇不會粉紅。",
+   "不是。"
+  ]
+ },
+ {
+  "id": "pd-newb-2",
+  "source": "本站練習",
+  "num": 2,
+  "stem": "38 週剖腹產寶寶，出生 1 小時呼吸 75 次，X 光肋膜縫有水，用少量氧氣，第二天好了。診斷？",
+  "options": [
+   "呼吸窘迫症候群",
+   "橫膈疝氣",
+   "胎便吸入",
+   "新生兒短暫性呼吸急促"
+  ],
+  "answer": 3,
+  "explain": "肺裡的水**還沒吸乾**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "早產多，毛玻璃。",
+   "肚子凹。",
+   "過期、有胎便。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-newb-3",
+  "source": "期末考古改寫",
+  "num": 3,
+  "stem": "關於新生兒黃疸，哪一項錯誤？",
+  "options": [
+   "出生 24 小時內出現就是病理性",
+   "餵母乳造成的黃疸一定不是問題，不必追蹤",
+   "兩週後還黃要驗直接膽紅素",
+   "直接膽紅素高的，照光可能變成青銅寶寶"
+  ],
+  "answer": 1,
+  "explain": "還是要排除**奶量不夠、溶血、膽道閉鎖**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "對。",
+   "",
+   "對。",
+   "對，但需要時還是照。"
+  ]
+ },
+ {
+  "id": "pd-newb-4",
+  "source": "本站練習",
+  "num": 4,
+  "stem": "O 型媽媽、A 型寶寶，出生 16 小時就黃，膽紅素 13，Coombs 弱陽性。最可能？",
+  "options": [
+   "生理性",
+   "膽道閉鎖",
+   "ABO 不合溶血",
+   "母乳性"
+  ],
+  "answer": 2,
+  "explain": "O 型媽媽有 **IgG 抗 A**，會過胎盤；第一胎就可能。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "太早。",
+   "晚、直接型。",
+   "",
+   "一週後。"
+  ]
+ },
+ {
+  "id": "pd-newb-5",
+  "source": "本站練習",
+  "num": 5,
+  "stem": "18 天寶寶發燒 38.3 度，看起來還好、喝奶稍微少。最適合？",
+  "options": [
+   "血、尿、腦脊髓液培養，住院打抗生素",
+   "給退燒藥回家，兩天後沒退再回來",
+   "只驗尿",
+   "明天再來"
+  ],
+  "answer": 0,
+  "explain": "28 天內**看起來好也可能有嚴重細菌感染**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "",
+   "危險。",
+   "不夠。",
+   "太晚。"
+  ]
+ },
+ {
+  "id": "pd-newb-o27",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "有關針對肝膽疾病病童以實驗室診斷數據評估肝功能，下列何者為非？",
+  "options": [
+   "檢查 AST、ALT，若明顯升高要小心猛暴性肝炎，必要時住院觀察",
+   "檢查 Alkalinephosphatase（ALP）評估膽汁鬱積（cholestasis），要比 γ-glutamyl transpeptidase （γ-GT）來得準確敏感。",
+   "Prothrombin time（PT）的半衰期僅數小時，對評估肝功能最為敏感，如果有不正常的凝血時間延長，最好留院觀察。",
+   "對於有昏睡或意識障礙的肝病病童，必須檢查 ammonia 以釐清有無肝腦病變（hepatic encephalopathy）。"
+  ],
+  "answer": 1,
+  "explain": "膽汁鬱積時小孩的 **ALP 會因為長骨頭本來就高**，要看 **γ-GT**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-newb-o133",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which statement is wrong?",
+  "options": [
+   "Acanthosis nigricans is frequently detected in obese adolescents.",
+   "Infants of diabetic mothers have hyperglycemia soon after birth due to mothers’ hyperglycemia.",
+   "Growth hormone therapy can promote the growth of an 18-year-old boy who has growth hormone deficiency and a bone age of 12.75 years.",
+   "An infant with an activating mutation of KCNJ11 has neonatal diabetes."
+  ],
+  "answer": 1,
+  "explain": "糖尿病媽媽的寶寶生下來是**低**血糖：媽媽的糖斷了，寶寶的胰島素還很多。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "肥胖青少年常有黑色棘皮",
+   "糖尿病母親的嬰兒出生後因母親高血糖而高血糖",
+   "生長激素缺乏、骨齡 12.75 歲的 18 歲男生，生長激素還有效",
+   "KCNJ11 活化突變會新生兒糖尿病"
+  ]
+ },
+ {
+  "id": "pd-newb-o24",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "一個月大餵哺母奶的男嬰因為延遲性黃疸被媽媽帶來門診，請問下列何者正確？",
+  "options": [
+   "可能是餵哺母奶造成的的黃疸，只需要跟媽媽說明讓她安心觀察即可。",
+   "請問媽媽寶寶大便顏色是否有灰白或淡黃色，如果沒有的話觀察即可。",
+   "採取腳跟血檢測總膽紅素值（Total bilirubin），若未達照光治療的標準，觀察即可。",
+   "採取腳跟血檢測總膽紅素和直接膽紅素（direct bilirubin），直接膽紅素沒有超過 1 mg/dL，再繼續觀察。"
+  ],
+  "answer": 3,
+  "explain": "母奶寶寶滿月還黃，一定要驗**直接膽紅素**：**超過 1 mg／dL** 就不正常，不能只看比例。膽汁排不出要在 **60 天內**找膽道閉鎖。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "不能只當母奶性",
+   "要看大便卡，還要抽血",
+   "要分直接和間接",
+   ""
+  ],
+  "note": "原題的 D 寫「直接占總量未超過 20% 就觀察」。那是舊標準；總量 10、直接 1.5 只占 15%，還是要查，所以改成現在的寫法。"
+ },
+ {
+  "id": "pd-newb-o76",
+  "source": "歷屆考古 104",
+  "num": 29,
+  "stem": "Which one causes conjugated hyperbilirubinemia of infancy?",
+  "options": [
+   "Hemolytic disease",
+   "Hypothyroidism",
+   "Biliary atresia",
+   "Gilbert syndrome"
+  ],
+  "answer": 2,
+  "explain": "**直接（conjugated）** 高：膽道閉鎖、新生兒肝炎。其他都是間接高。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "間接高",
+   "間接高",
+   "",
+   "間接高"
+  ],
+  "zh": "哪一個造成嬰兒直接型高膽紅素？",
+  "ozh": [
+   "溶血",
+   "甲狀腺低下",
+   "膽道閉鎖",
+   "Gilbert 症候群"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-newb-o25",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "有關膽道閉鎖（biliary atresia）與嬰兒肝炎症候群（hepatitis syndrome in infancy），下列何者為非？",
+  "options": [
+   "前者的發生率為 1/15,000 活產兒，後者的發生率為 1/4,800-9,000 活產兒。",
+   "前者的肝臟穿刺之病理切片檢查（liver biopsy）可見小膽管增生，後者則無此病理發現。",
+   "前者的核醫 DISIDA scan 可見膽汁無法排到小腸，後者的核醫 DISIDA scan 可見膽汁排到小腸。",
+   "前者要開刀，後者不需開刀。"
+  ],
+  "answer": 2,
+  "explain": "嬰兒肝炎很嚴重時，核醫也可能**看不到膽汁到小腸**，所以只看核醫會誤判；要切片、術中膽道攝影。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-newb-o75",
+  "source": "歷屆考古 104",
+  "num": 28,
+  "stem": "About Cow’s milk protein allergy, which is not correct?",
+  "options": [
+   "Incidence 0.2 to 7.5%",
+   "High colostral IgA in mothers is a predisposing factor",
+   "Early antigen exposure during postnatal period is a predisposing factor",
+   "30 to 50% of infants with severe cow’s milk allergy have secondary soy allergy"
+  ],
+  "answer": 1,
+  "explain": "牛奶蛋白過敏：媽媽初乳 **IgA 低**才容易；三到五成的嚴重者對豆奶也過敏，要換**水解奶**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於牛奶蛋白過敏，哪一句不對？",
+  "ozh": [
+   "發生率 0.2–7.5%",
+   "母親初乳 IgA 高是誘發因子",
+   "出生後很早接觸抗原是誘發因子",
+   "嚴重者 30–50% 對大豆也過敏"
+  ]
+ },
+ {
+  "id": "pd-newb-o114",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "一位懷孕 39 週女性，分娩男嬰一名，男嬰剛娩出時呼吸微弱不規則，沒有心跳，全身與四肢膚色藍紫色，試問依 Apgar score，此男嬰於膚色之分項下得分為何？",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "explain": "Apgar 膚色：**全身藍 0 分、手腳藍 1 分、全身粉紅 2 分**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "",
+   "身體粉紅、手腳藍",
+   "全身粉紅",
+   "最高只有 2 分"
+  ]
+ },
+ {
+  "id": "pd-newb-o166",
+  "source": "歷屆考古 102",
+  "num": 18,
+  "stem": "剛出生一分鐘的新生兒：心跳每分鐘 90、周邊手腳發紺、呼吸淺快不規則、對刺激無反應、肌肉稍微彎曲。Apgar score 是幾分？",
+  "options": [
+   "2 分",
+   "4 分",
+   "6 分",
+   "8 分"
+  ],
+  "answer": 1,
+  "explain": "Apgar：心跳 <100（1）＋手腳紫（1）＋呼吸不規則（1）＋沒反應（0）＋有點彎（1）＝ **4**。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "太少",
+   "",
+   "太多",
+   "太多"
+  ]
+ },
+ {
+  "id": "pd-newb-o115",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "以下那一項是足月新生兒異常的發現？",
+  "options": [
+   "HR96 次/min",
+   "呼吸 44/min",
+   "體溫度為 37.2°C",
+   "前囟門平坦"
+  ],
+  "answer": 0,
+  "explain": "新生兒正常**心跳 120–160**、呼吸 40–60。心跳 <100 先給**正壓呼吸**；有效通氣（胸口有起伏）至少 30 秒後還是 **<60**，才開始壓胸。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "",
+   "正常",
+   "正常",
+   "正常"
+  ]
+ },
+ {
+  "id": "pd-newb-o117",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "新生兒 Acrocyanosis 肢端發紺是因為？",
+  "options": [
+   "缺氧",
+   "神經功能缺損",
+   "體溫過熱",
+   "循環系統未成熟"
+  ],
+  "answer": 3,
+  "explain": "手腳藍（acrocyanosis）是**循環還沒適應**，保暖就好；嘴唇、舌頭藍才是缺氧。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "要看嘴唇",
+   "無關",
+   "反而是冷",
+   ""
+  ]
+ },
+ {
+  "id": "pd-newb-o201",
+  "source": "歷屆考古 102",
+  "num": 34,
+  "stem": "The most common cause of neonatal hydronephrosis is:",
+  "options": [
+   "Posterior urethral valves",
+   "Transient (physiological) hydronephrosis",
+   "Ureteropelvic junction obstruction",
+   "Vesicoureteral reflux"
+  ],
+  "answer": 1,
+  "explain": "新生兒腎水腫最常是**暫時性（生理性）**；要手術的最常見是 UPJ 狹窄；男嬰兩側要想後尿道瓣膜。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "男嬰、兩側",
+   "",
+   "病理性裡最多",
+   "少一點"
+  ],
+  "zh": "新生兒腎水腫最常見的原因是？",
+  "ozh": [
+   "後尿道瓣膜",
+   "暫時性（生理性）",
+   "腎盂輸尿管交界阻塞",
+   "膀胱輸尿管逆流"
+  ]
+ },
+ {
+  "id": "pd-newb-o180",
+  "source": "歷屆考古 102",
+  "num": 50,
+  "stem": "Which statement is wrong?",
+  "options": [
+   "Metformin is an FDA-approved oral medicine for the treatment of type 2 diabetes in children",
+   "A female infant had a TSH of 15 uIU/ml by newborn screen and a followed-up TSH of 50 (reference 0.5-4 uIU/ml) and a Free T4 of 0.8 (0.8-2.0 ng/dl) at 7 days of age, another follow-up thyroid test is enough without therapy since her free T4 is still normal.",
+   "A neonate with ecchymosis in inguinal, scrotal and perineal areas may have adrenal hemorrhage.",
+   "Pseudohypoparathyroidism causes short stature."
+  ],
+  "answer": 1,
+  "explain": "新生兒 TSH 50 是**先天甲狀腺低下**，T4 還在下限也要**馬上吃藥**，兩週內治才不會影響智力。",
+  "tags": [
+   "新生兒：第一分鐘、呼吸、黃疸、感染"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "Metformin 是核准給兒童第二型糖尿病的口服藥",
+   "TSH 從 15 升到 50、free T4 0.8，因為 T4 還正常，再追蹤就好不用治",
+   "新生兒鼠蹊、陰囊瘀青可能有腎上腺出血",
+   "假性副甲狀腺低下會矮"
+  ]
+ }
+]

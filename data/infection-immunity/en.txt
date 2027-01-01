@@ -1,0 +1,48 @@
+auto/ii-auto-1	Which is correct about lupus?	Anti-dsDNA correlates with nephritis activity	Lupus nephritis is type II hypersensitivity	Anti-Sm titers follow disease activity	A positive ANA confirms the diagnosis
+auto/ii-auto-2	After six months of procainamide a man has arthralgia, fever and positive ANA. Which antibody is most likely?	Anti-Ro	Anti-dsDNA	Anti-Scl-70	Anti-histone
+auto/ii-auto-3	A woman with Sjögren syndrome has rapid hard enlargement of one parotid. The main concern is	a stone	B-cell lymphoma	mumps	scleroderma
+auto/ii-auto-4	Which is NOT commonly found in systemic sclerosis?	Raynaud phenomenon	Reflux esophagitis	Glomerulonephritis	Skin fibrosis
+auto/ii-auto-5	Chronic sinusitis, hemoptysis, hematuria and PR3-ANCA suggest	GPA	EGPA	polyarteritis nodosa	Goodpasture syndrome
+auto/ii-auto-6	A 72-year-old woman with new headache and jaw claudication loses vision in one eye. First step?	Wait for temporal artery biopsy	Do brain MRI first	Give antibiotics	Give high-dose corticosteroids now
+hivo/ii-hivo-1	Two weeks after exposure a patient has fever, rash and adenopathy with a negative antibody screen. Next test?	Repeat in three years	HIV RNA	CD4 count alone	Western blot
+hivo/ii-hivo-2	An HIV patient has a CD4 count of 150 without infection. Prophylaxis?	Lifelong fluconazole	Ganciclovir	TMP-SMX	Isoniazid for everyone
+hivo/ii-hivo-3	CNS lymphoma in AIDS is most often associated with	EBV	CMV	Helicobacter pylori	JC virus
+hivo/ii-hivo-4	An AIDS patient has two weeks of headache; CSF shows round organisms with thick capsules staining red with mucicarmine. This is	Toxoplasma	Candida	Mycobacterium tuberculosis	Cryptococcus
+hivo/ii-hivo-5	An AIDS patient with seizures has five ring-enhancing lesions and positive Toxoplasma IgG. Best next step?	Immediate neurosurgical biopsy	Two-week trial of pyrimethamine, sulfadiazine and leucovorin	Chemotherapy	Antiseizure drug only, rescan in two months
+hivo/ii-hivo-6	Which HIV drug class most often causes dyslipidemia and hyperglycemia?	Integrase inhibitors	Fusion inhibitors	Protease inhibitors	CCR5 antagonists
+hivo/ii-hivo-7	A boy has had recurrent encapsulated bacterial infections since 6 months and no B cells. The diagnosis is	Bruton agammaglobulinemia	DiGeorge syndrome	chronic granulomatous disease	C8 deficiency
+rash/ii-rash-1	A 1-year-old has three days of 39.5°C fever; as it resolves, a pink rash appears. This is	measles	fifth disease	scarlet fever	roseola
+rash/ii-rash-2	A child with sickle cell disease and red cheeks drops Hb to 4 with low reticulocytes. The cause is	Sudden worsening of splenic hemolysis	parvovirus B19 infection of erythroid precursors	Iron deficiency from chronic hemolysis	splenic sequestration
+rash/ii-rash-3	Which statement about infectious mononucleosis is wrong?	EBV is the main cause	CMV can cause a similar picture	Atypical lymphocytes are mainly B cells	The virus infects pharyngeal epithelium and B cells
+rash/ii-rash-4	Pelvic inflammatory disease and tubo-ovarian abscess are usually initiated by	gonorrhea	herpes simplex	syphilis	tuberculosis
+rash/ii-rash-5	Which statement about syphilis is wrong?	Gummas are granulomatous	Obliterative endarteritis causes tissue damage	Secondary syphilis causes generalized rash	Aortitis mainly involves the abdominal aorta
+rash/ii-rash-6	Six hours after penicillin for secondary syphilis, a patient has fever, chills and headache. This is	penicillin allergy	Jarisch-Herxheimer reaction	Penicillin failure needing a change	bacterial sepsis
+rash/ii-rash-7	The E7 protein of high-risk HPV mainly inactivates	p53	APC	RB	BRCA1
+bact/ii-bact-1	After 30 mL/kg of crystalloid, MAP is still 52 in septic shock. First-line vasopressor?	Norepinephrine	Dopamine	Phenylephrine	Epinephrine
+bact/ii-bact-2	A cirrhotic develops hemorrhagic bullae and shock a day after raw oysters. The organism is	Streptococcus pyogenes	Clostridium perfringens	Pseudomonas aeruginosa	Vibrio vulnificus
+bact/ii-bact-3	An arm infection has pain out of proportion, spreads despite antibiotics, and blood pressure falls. The key next step is	oral antibiotics	surgical debridement	warm compress	await culture
+bact/ii-bact-4	Four days after a leg wound a farmer has muscle spasms with clear mind. The toxin	blocks ACh release	damages cell membranes	blocks release of GABA and glycine	raises cAMP
+bact/ii-bact-5	Two months into TB therapy a patient cannot distinguish red and green. The culprit is	ethambutol	rifampin	pyrazinamide	isoniazid
+bact/ii-bact-6	For latent TB screening in a BCG-vaccinated nurse, the best test is	tuberculin skin test	spirometry	sputum smear	IGRA
+bact/ii-bact-7	After caring for a C. difficile patient, hand hygiene should be	alcohol rub only	soap and water	none if gloves were worn	iodine wipe
+abxs/ii-abxs-1	Why add ampicillin for a 70-year-old with bacterial meningitis?	For meningococcus	For tuberculosis	For Listeria	To prevent allergy
+abxs/ii-abxs-2	Which antibiotic should be avoided in a patient with arrhythmia and a long QT?	Erythromycin	Vancomycin	Cefazolin	Ampicillin
+abxs/ii-abxs-3	Best drug for cystitis at 20 weeks of pregnancy?	Ciprofloxacin	Doxycycline	Gentamicin	Fosfomycin
+abxs/ii-abxs-4	A patient in DKA has black nasal necrosis with broad nonseptate right-angle hyphae. Treat with	voriconazole	amphotericin B plus debridement	fluconazole	antibiotics alone
+abxs/ii-abxs-5	Which drug specifically inhibits IL-2-induced mTOR activation?	Tacrolimus	Basiliximab	Sirolimus	Prednisone
+abxs/ii-abxs-6	Etanercept treats rheumatoid arthritis by	acting as a decoy receptor for TNF	inhibiting COX-2	killing B cells	blocking the IL-6 receptor
+auto/ii-auto-o19	In type I hypersensitivity, which cells mainly secrete the cytokines that make B cells produce IgE, promote mast cell growth and recruit eosinophils?
+hivo/ii-hivo-o1	Autoimmune diseases are associated with failure of immunologic tolerance. A young patient has cutaneous candidiasis, hypoparathyroidism and adrenal cortex insufficiency. The doctor suspects failure of central tolerance. Which gene is most likely mutated?
+hivo/ii-hivo-o20	A patient with HIV on several antiviral drugs first had an undetectable viral load, which has now risen to 5120. Which molecule most likely has a gene mutation?
+rash/ii-rash-o24	A 30-year-old woman has had a painful ulcerated vesicle on the vulva for 3 days. Biopsy shows abnormal squamous epithelial cells with large glassy nuclei. What is the most likely diagnosis?
+rash/ii-rash-o23	Which statement about syphilis is WRONG?	The gumma of tertiary syphilis is a granulomatous inflammatory reaction	Syphilitic aortitis mainly affects the abdominal aorta	Secondary syphilis causes a generalised rash	In tertiary syphilis, obliterative endarteritis destroys the aortic wall
+rash/ii-rash-o21	Which statement about infectious mononucleosis is WRONG?	Cytomegalovirus can cause a similar picture	The virus infects upper airway epithelial cells and B lymphocytes	Many atypical lymphocytes are found in the blood, mainly infected B lymphocytes	It is mainly caused by Epstein-Barr virus
+rash/ii-rash-o38	An adult has fever, runny nose, sneezing and cough that go away in a few days. Which pathogen most likely entered cells by binding ICAM-1?
+rash/ii-rash-o39	A 15-year-old boy is bitten by a tick. Days later he has a haemorrhagic rash on the trunk, limbs, palms and soles, with small areas of necrosis on the fingers and toes. What is the most likely pathogen?
+bact/ii-bact-o40	A 40-year-old woman has high fever and a red, swollen, hot and painful right arm for 3 days, cured by antibiotics. What is the most likely pathogen?
+bact/ii-bact-o42	Over 6 years a 40-year-old man's left leg has slowly swollen into elephantiasis, with inguinal lymphadenopathy and hydrocele. What is the most likely pathogen?
+bact/ii-bact-o41	Four days after a cut, a farmer has continuous spasms of the face and limb muscles. How does the toxin act?
+bact/ii-bact-o43	A 32-year-old man has been breathless for 24 hours with large bilateral pleural effusions. The fluid is slightly cloudy and yellow with many neutrophils. What mainly causes the fluid to collect?
+bact/ii-bact-o22	A 60-year-old man has a 3 cm nodule in the right middle lobe found on a health-check chest X-ray, and it is resected. It is well defined with a soft white centre, and culture grows Mycobacterium tuberculosis. Which pathological change is most likely in the nodule?	Caseous necrosis	Coagulative necrosis	Fat necrosis	Liquefactive necrosis
+abxs/ii-abxs-o97	Which antibiotic is the drug of choice for prophylaxis and treatment of anthrax?
+abxs/ii-abxs-o98	Which of the following is the drug of choice for legionellosis?
