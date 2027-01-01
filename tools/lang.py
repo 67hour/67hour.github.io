@@ -24,7 +24,7 @@ def glossary():
         for q in l:
             for a,b in zip(q.get("options") or [],q.get("ozh") or []):
                 if b and term(a):put(str(b),str(a))
-    for f in list(R.glob("data/*/*.notes.txt"))+list(R.glob("data/*/*.teach.txt")):
+    for f in sorted(R.glob("data/*/*.notes.txt"))+sorted(R.glob("data/*/*.teach.txt")):  # 排好順序，不同電腦的結果才一樣
         t=f.read_text(encoding="utf-8")
         for z,e in re.findall(r"([\u4e00-\u9fff]{2,10})\s*[（(]\s*([A-Za-z][A-Za-z0-9 '\-]{2,40})\s*[)）]",t):
             for n in range(2,min(8,len(z))+1):put(z[-n:],e)
@@ -33,12 +33,12 @@ def glossary():
 def build():
     G=glossary();zs=sorted(G,key=len,reverse=True);out=collections.defaultdict(dict);C=collections.Counter()
     hand={}
-    for f in R.glob("data/*/en.txt"):
+    for f in sorted(R.glob("data/*/en.txt")):
         for i,l in enumerate(f.read_text(encoding="utf-8").splitlines()):
             if l.strip() and not l.startswith("#"):p=l.split("\t");hand[(f.parent.name,p[0])]=p[1:]
     COMMON=set('cell cells muscle muscles bone bones nerve nerves blood heart brain drug drugs patient patients disease diseases infection infections acid normal increase decrease none all left right male female age time bacteria virus viruses protein proteins gene genes treatment diagnosis function structure water skin liver lung kidney stomach joint tissue child children'.split());NOT={('控制','control'),('持續','continuous'),('重複感染','superinfection'),('第五病','parvovirus'),('玫瑰疹','hhv-6')}  # 括號裡是補充，不是同一個詞
     mh={}
-    for f in R.glob('data/*/mx.txt'):
+    for f in sorted(R.glob("data/*/mx.txt")):
         for l in f.read_text(encoding='utf-8').splitlines():
             if l.strip() and not l.startswith('#'):a=l.split('\t');mh[(f.parent.name,a[0])]=a[1:]
     def fix(zh,src):
