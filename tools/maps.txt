@@ -170,7 +170,7 @@
 壞掉|pathology/rena#1|小孩最多是微小病變（足突融合）；大人常見膜性和 FSGS。
 壞掉|pathology/hemo#1|白蛋白太少，血管抓不住水，水留在組織就是水腫。
 表現|renal-endo-repro/renal-histo#8|早上眼皮腫、尿有很多泡。
-檢查|male-uro-disease/glom#2|大人一天漏超過 3.5 公克蛋白（小孩用尿蛋白／肌酸酐比值 ≥ 2）、白蛋白低、血脂高。
+檢查|male-uro-disease/glom#2|大人一天漏超過 3.5 公克蛋白（小孩用尿蛋白／肌酸酐比值 ≥ 2 mg/mg）、白蛋白低、血脂高。
 治療|pediatrics/gast#4|典型的小孩先給類固醇，大多會好，沒反應再切片。一開始就有肉眼血尿、C3 低、腎功能變差、血壓一直高，要先考慮切片。
 = gn,dm,pe
 ## gn|腎絲球腎炎|Glomerulonephritis|泌尿|(?<!盂)(?<!間質性)(?<!腎盂腎)腎炎|glomerulonephritis|nephritic|IgA (腎|neph)|Goodpasture|新月體|crescent
@@ -179,7 +179,7 @@
 壞掉|pathology/rena#2|IgA 腎病在感冒後 1～3 天內；鏈球菌後腎炎在 1～3 週後，C3 會低。
 表現|male-uro-disease/glom#6|可樂色的尿、血壓高、輕微水腫。
 檢查|male-uro-disease/glom#3|尿裡有紅血球圓柱，就是腎絲球在流血。再看 C3、ANCA、抗基底膜抗體。
-治療|male-uro-disease/glom#3|幾週內快速變壞、切片有新月體，要趕快找原因：ANCA 或抗基底膜抗體的用高劑量類固醇加免疫抑制劑；感染後的先治感染和支持，多半不用免疫抑制。
+治療|male-uro-disease/glom#3|幾週內快速變壞、切片有新月體，要趕快找原因：ANCA、抗基底膜抗體、嚴重狼瘡腎炎等，用高劑量類固醇加免疫抑制劑；感染後的先治感染和支持，多半不用免疫抑制。
 = ns,sle
 ## acid|代謝性酸中毒|Metabolic acidosis|泌尿|代謝性酸中毒|metabolic acidosis|陰離子間隙|anion gap|酮酸中毒|ketoacidosis|腎小管酸中毒
 > 先看 pH，再看是誰造成的，最後看另一邊補償得夠不夠。酸中毒再算陰離子間隙，就能猜原因
