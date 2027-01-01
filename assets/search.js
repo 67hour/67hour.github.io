@@ -1,6 +1,6 @@
 /* 搜尋：任何頁面按 Ctrl K 或 / 打開。左邊是結果，右邊直接看內容；題目先看題、再看答案 */
 const Find=(()=>{
-  const GROUP=["章節","重點","圖解","考古題","練習題","國考題"],MAX={章節:4,重點:8,圖解:4,考古題:10,練習題:6,國考題:6};
+  const GROUP=["章節","地圖","重點","圖解","考古題","練習題","國考題"],MAX={章節:4,地圖:3,重點:8,圖解:4,考古題:10,練習題:6,國考題:6};
   let items=[],load=null,ready=false,step=[0,0],want="",dlg,onload=()=>{};
   const plain=t=>t.replace(/==|\*\*|`/g,"").replace(/^#{1,6}\s+|^[-*]\s+|^\d+\.\s+|^>\s*/,"").replace(/【[^】]{1,6}】/g,"").replace(/^\||\|$/g,"").replace(/\|/g,"，").replace(/<[^>]+>/g,"").replace(/\s+/g," ").trim();
   const squash=t=>t.replace(/[\s，|]/g,"").toLowerCase();
@@ -20,6 +20,7 @@ const Find=(()=>{
     return load||=(async()=>{
       const all=IX.subjects.flatMap(s=>chapters(s).filter(c=>c.ready&&!c.nat).map(c=>({s,c}))),t=S.term||IX.now;
       const lots=[all.filter(x=>x.s.term===t&&x.s.id!=="nat-1"),all.filter(x=>x.s.term!==t&&x.s.id!=="nat-1"),all.filter(x=>x.s.id==="nat-1")];step=[0,all.length];
+      Maps.load().then(D=>{for(const m of D.maps)items.push({g:"地圖",b:1,t:"知識地圖："+m.t,sub:m.en+" · "+m.sys,k:m.n.map(x=>plain(x[3])).join(" "),u:"#/maps/"+m.id,map:m});onload()}).catch(()=>{});
       for(const lot of lots){const d=await Promise.all(lot.map(({s,c})=>chapter(s.id,c.id).catch(()=>null)));lot.forEach(({s,c},i)=>d[i]&&addChapter(s,c,d[i]));step[0]+=lot.length;onload()}
       ready=true;onload();
     })().catch(e=>{load=null;throw e});
@@ -59,6 +60,7 @@ const Find=(()=>{
     }
     const link=t=>el("a",{class:"btn pri",href:x.u,onclick:()=>go(x)},t,kbd("Enter"));
     if(x.flow)return el("div",{class:"pv"},el("h3",{},x.t),el("ol",{},x.flow.nodes.map(n=>el("li",{},el("b",{},...lit(n.t,v)),n.d?el("span",{class:"mut"},"："+n.d):null))),link("打開圖解"));
+    if(x.map)return el("div",{class:"pv"},el("h3",{},x.map.t),el("p",{class:"mut"},x.sub),el("ol",{},x.map.story.split(/\s*→\s*/).map(t=>el("li",{},...lit(t,v)))),link("打開知識地圖"));
     if(x.g==="章節")return el("div",{class:"pv"},el("h3",{},x.t),el("p",{class:"mut"},x.sub),link("打開這一章"));
     /* 重點：連同前後幾行一起看，表格要帶表頭 */
     let a=x.line,b=x.line+1;const L=x.lines,tb=/^\s*\|/.test(L[a]);

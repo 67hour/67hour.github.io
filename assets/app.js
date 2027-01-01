@@ -295,7 +295,8 @@ function pastq(x){
    所以做到一半換語言，題目、選項順序和作答都不會變。沒有的版本顯示原題並註明 */
 const QL={both:"中英對照",en:"全英文",mix:"中文為主，名詞用英文"},QS={both:"中英對照",en:"英文",mix:"中文"};
 /* 國考照原卷出，只有原題和詳解，不分語言版本 */
-const natQ=q=>/^nat-/.test(q.key||""),hasQL=(q,l)=>natQ(q)?true:l==="en"?q.lk==="en"||!!q.en:l==="mix"?q.lk==="mx"||!!q.mx||!!q.zh:q.lk==="en"?!!q.zh:!!q.en;
+/* 國考和自己匯入的題目只出原文，不換語言、不加括號 */
+const isMine=q=>/\/my-/.test(q.key||""),natQ=q=>/^nat-/.test(q.key||"")||isMine(q),hasQL=(q,l)=>natQ(q)?true:l==="en"?q.lk==="en"||!!q.en:l==="mix"?q.lk==="mx"||!!q.mx||!!q.zh:q.lk==="en"?!!q.zh:!!q.en;
 const ql=()=>QL[S.ql]?S.ql:S.ql=S.nozh?"en":"both";
 /* 原文已經寫了同樣的英文（例如「流感病毒（influenza virus）」）就不再重複一行 */
 const plainEq=t=>t.toLowerCase().replace(/[^a-z0-9α-ω\u4e00-\u9fff]/g,""),said=(o,e)=>{const x=plainEq(e);return x.length>3&&plainEq(o).includes(x)};
@@ -317,14 +318,14 @@ const langPick=(pool,draw)=>{const l=ql(),n=pool.filter(q=>hasQL(q,l)).length;re
   l!=="both"&&n<pool.length?el("p",{class:"mut"},`這個範圍 ${pool.length} 題裡，${n} 題有這個版本。`,el("button",{type:"button",class:"lnk",onclick(){S.qlall=!S.qlall;save();draw()}},S.qlall?"只出有這個版本的":`另外 ${pool.length-n} 題也要出，顯示原題`)):null)};
 /* 粗體先自己換：marked 遇到「）**字」會認不出結尾，把星號留在畫面上 */
 const inl=(tag,t)=>{const e=el(tag,{});e.innerHTML=html(marked.parseInline(String(t).replace(/\*\*(?!\s)(.+?)\*\*/g,"<strong>$1</strong>")));return e};
-const extra=x=>[x.note?el("p",{},el("b",{},"校對備註　"),inl("span",x.note)):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null,x.by?el("p",{class:"mut"},Guide.credit(x.by,x.lic,x.page)):null,Trust.q(x)];
+const extra=x=>[x.note?el("p",{},el("b",{},isMine(x)?"出處　":"校對備註　"),inl("span",x.note)):null,x.rep?.length?el("p",{class:"rep2"},"也出現在："+x.rep.join("、")):null,x.source?el("p",{class:"mut"},`${x.source}${x.num?` 第 ${x.num} 題`:""}`):null,x.by?el("p",{class:"mut"},Guide.credit(x.by,x.lic,x.page)):null,Trust.q(x)];
 const whys=(x,sel)=>x.why?el("ul",{class:"whys"},x.why.map((t,i)=>t?el("li",{class:x.ans.includes(i)?"ok":sel?.includes(i)?"no":null},el("span",{class:"ltr"},"ABCDEFGH"[i]),inl("span",Terms.fix(t,x.key))):null)):null;
 /* 答完題回到教材的那一節；國考題是用文字比對找的，所以說「可能相關」 */
 const backto=(x,ok,more)=>el("div",{class:"backto"},x.r?el("a",{href:"#/"+x.r[0]},el("small",{},x.r[2]?"這題考的在這一節":x.key.startsWith("nat-1/")?"可能相關的上課內容":ok?"上課在這一節":"回去讀這一節"),el("b",{},x.r[1])):null,ok&&!more?null:el("p",{class:"mut"},(ok?"":"已放進錯題本。")+(more||"")));
 /* 順序固定：對錯和正解、為什麼、每個選項、回教材、出處 */
 const explain=(x,ok,plain,sel,here,more)=>(x.occ&&occOpen(x.key),el("div",{class:"ex"},plain?inl("p","正解 "+letters(x)):el("p",{class:"verdict "+(ok?"ok":"no")},el("b",{},ok?"答對了":"答錯了"),ok?null:el("span",{},"正解 "+letters(x))),x.any?el("p",{},isNat(x)?"官方公告這些答案都給分。":"這幾個答案都算對。"):null,x.explain?inl("p","**為什麼**　"+Terms.fix(x.explain,x.key)):isNat(x)?el("p",{class:"mut"},"這題還沒有詳解"+(x.r?"，先看下面這一節。":"。")):null,whys(x,sel),plain||here?null:backto(x,ok,more),...extra(x)));
 const letters=x=>x.ans.map(i=>"ABCDEFGH"[i]).join(x.any?" 或 ":"、");
-const report=x=>window.Crew?Crew.tools(x):"";
+const report=x=>window.Crew&&!isMine(x)?Crew.tools(x):"";
 /* 收藏和不熟程度放在同一個值：1＝只收藏，2、3、4＝不熟程度 1、2、3。舊的收藏都是 1，不用轉換 */
 const LV={1:"有點不熟",2:"不太熟",3:"完全不會"},lvOf=k=>Math.max(0,(S.fav[k]||0)-1);
 const setFav=(k,v)=>{v?S.fav[k]=v:delete S.fav[k];last1("fav",k,v);save();dispatchEvent(new CustomEvent("fav",{detail:k}))};
@@ -990,7 +991,7 @@ const V={
     const {t,rows}=await today1();
     return [el("div",{class:"tochd one"},el("h1",{},"學習"),terms(t)),
       el("ul",{class:"toc"},rows.map(([s,all,ready,done,nat])=>el("li",{class:ready||nat?null:"empty",style:`--sub:${Art.color(s.id)}`},el("a",{href:"#/"+s.id},Art.sub(s.id)||el("span",{class:"sart"}),el("b",{},s.title),el("span",{},ready?(done?`讀完 ${done} / ${ready} 章`:`${ready} 章，${Object.keys(S.step).some(k=>k.startsWith(s.id+"/")&&Object.keys(S.step[k]).length)?"讀到一半":"還沒開始"}`):nat?"國考題庫":"待加教材"),ready&&done?el("i",{class:"track pg","aria-hidden":"true"},el("i",{style:`width:${done/ready*100}%`})):null)))),
-      weakCh()];
+      weakCh(),acts([["#/maps","知識地圖","一個病，從解剖串到治療"],["#/mine","我的講義","匯入 PDF，對到章節、抓出題目"]])];
   },
   async resume(){const R=lastRun();if(!R)return [el("h1",{},"沒有做到一半的練習"),el("a",{class:"btn",href:"#/practice"},"去練習")];history.replaceState(history.state,"","#/run/"+R.id);return V.run(R.id)},
   async run(id){
@@ -1178,7 +1179,7 @@ const V={
       const w=el("p",{class:"cta"});if(d.flow)await lib("assets/flow.js");w.append(el("button",{class:"pri",onclick(){mark(k,"teach");w.replaceChildren(nx("teach"));const q=window.Cell?.quip("read",{sid:s.id});if(q)w.after(q)}},S.step[k]?.teach?"再讀完一次了":"這章讀懂了"));
       Guide.sid=s.id;Guide.cid=c.id;Guide.occ=d.occ;await Learn.load();const t=Guide.teach(d.teach,g,d.flow,d.qs,d.nat),z0=Learn.zero(k),R=lastRun()||runs().filter(x=>!x.done&&x.cur).sort((a,b)=>b.t-a.t)[0];
       Learn.mark(t,k);if(z0)t.querySelector(".route")?.before(z0);
-      body=reader(t,s,c,[w,beside(s,c),Learn.more(k),el("p",{class:"mut src"},"教材來源："+(/^依據/m.test(d.teach)?"見這一頁開頭的「依據」":"課程講義、上課內容、共筆和歷屆考題")+"。"+(d.upd?`最後更新 ${d.upd}。`:"")+"內容由 AI 協助整理，還沒有老師校對，和老師說的不同時以老師為準。"),Trust.foot(s,c)]);
+      body=reader(t,s,c,[w,beside(s,c),await Maps.foot(k),Learn.more(k),el("p",{class:"mut src"},"教材來源："+(/^依據/m.test(d.teach)?"見這一頁開頭的「依據」":"課程講義、上課內容、共筆和歷屆考題")+"。"+(d.upd?`最後更新 ${d.upd}。`:"")+"內容由 AI 協助整理，還沒有老師校對，和老師說的不同時以老師為準。"),Trust.foot(s,c)]);
       if(sec){const ret=S.ret&&Date.now()-S.ret.t<36e5?S.ret.h:R?.cur?"#/run/"+R.id:null;if(ret)body.push(el("div",{class:"retbar"},el("a",{class:"btn pri",href:ret},ret==="#/go"?"回到這回合":ret==="#/power"?"回到實力":"回到剛才那一題")));
         if(BACKY==null)setTimeout(()=>{const h=t.querySelector(`:scope>h2[data-n="${sec}"]`);if(h){h.classList.add("aim");h.scrollIntoView({block:"start"})}},120)}
     }
@@ -1249,13 +1250,13 @@ const V={
     const msg=el("p",{class:"msg","aria-live":"polite"});
     const say=(t,e)=>{msg.className="msg"+(e?" err":"");msg.textContent=t};
     const fresh=async t=>{await loadPacks();for(const k in cache)delete cache[k];Find.reset();await route();$(".msg").textContent=t};
-    return [el("h1",{},"教材與備份"),el("p",{},"講義、共筆和考古做成教材包（.json）後從這裡匯入。檔案只存在這台裝置的瀏覽器，不會上傳，也不會出現在公開網站上。"),
+    return [el("h1",{},"教材與備份"),el("h2",{},"匯入 PDF"),el("p",{},"講義、共筆、考古的 PDF 直接匯入，網站會對到章節、抓出選擇題。"),el("p",{},el("a",{class:"btn pri",href:"#/mine"},"我的講義")),el("h2",{},"教材包"),el("p",{},"整理好的教材包（.json）從這裡匯入。檔案只存在這台裝置的瀏覽器，不會上傳，也不會出現在公開網站上。"),
       el("h2",{},el("label",{for:"pk"},"匯入教材包（可一次選多個）")),el("input",{type:"file",id:"pk",accept:".json",multiple:true,async onchange(){
         const ok=[];for(const f of this.files){let p;try{p=JSON.parse(await f.text())}catch{say(`「${f.name}」不是有效的 JSON 檔案。`,1);return}
           const e=checkPack(p);if(e){say(`無法匯入「${f.name}」：${e}`,1);return}ok.push(p)}
         try{for(const p of ok)await tx("readwrite",s=>s.put(p));navigator.storage?.persist?.();await fresh("已匯入："+ok.map(p=>p.name).join("、"))}catch{say("瀏覽器無法儲存教材，可能是空間不足或無痕模式。",1)}}}),msg,
       packs.length?el("ul",{class:"rows"},packs.map(p=>el("li",{},el("div",{class:"stick",style:"position:static;border:0"},el("b",{},p.name),el("span",{class:"mut"},[p.chapters.length?`${p.chapters.length} 章，${p.chapters.reduce((n,c)=>n+(c.questions||[]).length,0)} 題`:"",(p.sources||[]).length?`${p.sources.length} 個雲端連結`:""].filter(Boolean).join("，")),el("button",{async onclick(){await tx("readwrite",s=>s.delete(p.name));await fresh(`已移除「${p.name}」`)}},"移除"))))):el("p",{class:"mut"},"目前沒有匯入的教材。"),
-      el("h2",{},"完整備份"),el("p",{},"備份包含學習紀錄、匯入的教材和歌單。換裝置、換瀏覽器或清除瀏覽器資料前，先下載一份放到自己的雲端硬碟。",S.saved?` 上次備份：${new Date(S.saved).toLocaleDateString("zh-TW")}。`:""),
+      el("h2",{},"完整備份"),el("p",{},"備份包含學習紀錄、匯入的教材包和歌單，不含 PDF 原檔。換裝置、換瀏覽器或清除瀏覽器資料前，先下載一份放到自己的雲端硬碟。",S.saved?` 上次備份：${new Date(S.saved).toLocaleDateString("zh-TW")}。`:""),
       el("button",{onclick(){S.saved=Date.now();save();const a=el("a",{href:URL.createObjectURL(new Blob([JSON.stringify({kind:"block-study-backup",v:1,state:S,packs})],{type:"application/json"})),download:`block-study-${new Date().toISOString().slice(0,10)}.json`});a.click();say("已下載備份。")}},"下載備份"),
       el("h3",{},el("label",{for:"pr"},"還原備份")),el("p",{class:"mut"},"會取代這台裝置目前的學習紀錄。"),el("input",{type:"file",id:"pr",accept:".json",async onchange(){
         try{const p=JSON.parse(await this.files[0].text());if(p.kind!=="block-study-backup"||!p.state.cards||!p.state.q||!Array.isArray(p.packs))throw 0;
@@ -1307,7 +1308,7 @@ function navOf(a,b){
   if(sp)return ["practice","exam","power","hot"].includes(a)?"#/"+a:null;
   if(["wrong","win","review","taste"].includes(a))return "#/review";
   if(a==="exam"||a==="power"||a==="practice")return "#/"+a;
-  return subject(a)||["set","sec","guide","aim","point","cases","compare","analysis","topic","sheet"].includes(a)?"#/learn":null;
+  return subject(a)||["set","sec","guide","aim","point","cases","compare","analysis","topic","sheet","maps","mine"].includes(a)?"#/learn":null;
 }
 let turn=0;
 async function route(){
@@ -1318,7 +1319,7 @@ async function route(){
   if(a!=="go")delete document.documentElement.dataset.focus;
   const wait=setTimeout(()=>me===turn&&D.add("busy"),120);
   if(a==="cram"&&S.mode!=="sprint")mode("sprint");
-  try{v=await(!a?V.home():["set","mix","weak","sheet","analysis","topic","guide","aim","point","sec","occ","doubt","cases"].includes(a)&&b?(subject(b)?V[a](b,t,t2):V.none()):["practice","exam","find","power","review","doubt","trust","compare","papers","fav"].includes(a)?V[a](b,t):["cram","learn","quick","start","surprise","win","taste","resume","search","data","hot","roots","account","crew","station"].includes(a)?V[a]():a==="wrong"?V.wrong(b):a==="run"?V.run(b):a==="go"?Sprint.go():a==="exams"?Sprint.exams(b):a==="cell"?Cell.page():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
+  try{v=await(!a?V.home():["set","mix","weak","sheet","analysis","topic","guide","aim","point","sec","occ","doubt","cases"].includes(a)&&b?(subject(b)?V[a](b,t,t2):V.none()):["practice","exam","find","power","review","doubt","trust","compare","papers","fav"].includes(a)?V[a](b,t):["cram","learn","quick","start","surprise","win","taste","resume","search","data","hot","roots","account","crew","station"].includes(a)?V[a]():a==="wrong"?V.wrong(b):a==="run"?V.run(b):a==="go"?Sprint.go():a==="exams"?Sprint.exams(b):a==="cell"?Cell.page():a==="maps"?(b?Maps.page(b):Maps.list()):a==="mine"?(b?Mine.page(b,t,t2):Mine.list()):!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
   catch(e){v=[el("h1",{},"這一頁載入失敗"),el("p",{},e.message+"。請確認網路後重新整理。")]}
   clearTimeout(wait);if(me!==turn)return;D.remove("busy");
   const sj=subject(a)?a:["sec","analysis","mix","weak","guide","aim","set","practice","topic","occ","compare","papers","cases"].includes(a)&&subject(b)?b:null;sj?main.style.setProperty("--sub",Art.color(sj)):main.style.removeProperty("--sub");main.classList.toggle("sj",!!sj);
@@ -1331,7 +1332,7 @@ const stamp=()=>{const i=history.state?.i;if(i!=null){HI=i;return POS[i]??0}HI=M
 let HOLD=false;addEventListener("scroll",()=>{if(!HOLD)POS[HI]=Math.round(scrollY)},{passive:true});
 addEventListener("pagehide",()=>{LEAVE?.();try{sessionStorage.setItem("pos",JSON.stringify(POS))}catch{}});
 async function visit(){const p=SPOT?.h===location.hash?SPOT:null;SPOT=null;LEAVE?.();LEAVE=null;GOTO=null;HOLD=true;BACKY=stamp();if(p)BACKY=p.y;await route();HERE=location.hash;const y=GOTO??BACKY??0;scrollTo(0,y);if(p)land(p);requestAnimationFrame(()=>{p?land(p):scrollTo(0,y);HOLD=false;POS[HI]=Math.round(scrollY)});GOTO=null}
-addEventListener("hashchange",()=>{visit().then(()=>{main.focus({preventScroll:true});Find.land()})});
+addEventListener("hashchange",()=>{if(!window.IXr)return;/* 章節表還沒載入，開機完會自己畫 */visit().then(()=>{main.focus({preventScroll:true});Find.land()})});
 /* 板塊跟著游標傾斜，越寬的板塊角度越小 */
 {const Q=".tiles a,.sc,.hello,.todo>div,.flash,form.start";let cur=null;const off=()=>{if(cur){cur.classList.remove("on");cur=null}};
 if(matchMedia("(hover:hover)").matches){addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const c=e.target.closest?.(Q);if(c!==cur){off();if(!c)return;cur=c;c.classList.add("lift");void c.offsetWidth;c.classList.add("on");cur.box=c.getBoundingClientRect()}if(!c)return;

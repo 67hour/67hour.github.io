@@ -54,6 +54,7 @@ RA 外：肺纖維化、結節、**Felty**（脾大＋中性球低）、心血�
 | Teriparatide、romosozumab | 造骨；romosozumab 避開近期心梗、中風 |
 | Raloxifene | 脊椎；血栓 |
 鈣、維生素 D、負重運動、防跌。
+T 值 ≤ −2.5 這條用在**停經後女性、50 歲以上男性**。更年輕的看 Z 值，不能只靠骨密度診斷。
 ::svg osteop|540x316|骨小樑變細又斷掉|數量變少、接不起來，一點力就垮。
 ::real https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Compression_Fracture_Healing,_X-ray_&_Life_Expectancy_-_Natomy.jpg/960px-Compression_Fracture_Healing,_X-ray_&_Life_Expectancy_-_Natomy.jpg|960x1280@Natomy@CC BY-SA 4.0|椎體壓迫性骨折|左邊正常，右邊前緣被壓扁，側面看像楔形。身高變矮、駝背就要想到它。
 ::pts |T 值是**和年輕人平均差幾個標準差**，不是密度本身。 || 骨鬆是**全身**的病。 || 髖骨骨折一年後，**不到一半**能像以前那樣走，約兩成會死。 || 骨鬆治療後大約**兩年**照一次 DXA。 || FRAX **主要骨折 ≥20% 或髖部 ≥3%**：治療。 || **Teriparatide 每天打一點點** PTH：刺激造骨多過破骨。 || **Denosumab 也會**下顎骨壞死、非典型股骨骨折。 || DXA 是「面積」密度：**g／cm²**。 || FRAX 高就**可以治療**，不一定要 T ≤ −2.5。 || 口服雙磷酸鹽要空腹、喝水、坐 30 分鐘，**很多人吃不久**。 || **太瘦**才是骨鬆的危險。 || Strontium **兩邊都有**：幫造骨、擋破骨。（因心血管風險多已停用）

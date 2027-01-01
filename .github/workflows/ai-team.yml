@@ -1,13 +1,17 @@
-# 三個 AI 的合作：PR 一開，先跑程式檢查，再請 Gemini 看資料。GPT 由 Codex 自己的 GitHub 功能審。
+# 三個 AI 的合作：PR 一開，先跑程式檢查，再請 Gemini 看改過的題目、課文和知識地圖。GPT 由 Codex 自己的 GitHub 功能審。
 # 只有這個 repo 自己的分支會執行；別人 fork 的 PR 拿不到金鑰。AI 沒有寫入檔案的權限。
 name: AI team
 on:
   pull_request:
     branches: [main]
+  # 手動：請 Gemini 看一整科，結果放在這次執行的摘要
+  workflow_dispatch:
+    inputs:
+      path: { description: "data/科目、data/科目/章 或 tools/maps.txt", required: true, type: string }
 permissions:
   contents: read
 concurrency:
-  group: ai-${{ github.event.pull_request.number }}
+  group: ai-${{ github.event.pull_request.number || inputs.path }}
   cancel-in-progress: true
 jobs:
   check:
@@ -17,6 +21,26 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, persist-credentials: false }  # 課文的更新日期要看完整的修改紀錄
       - run: python3 tools/check.py
+  sweep:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_MAX: 2000
+          GEMINI_MAX_TEXT: 400
+          GEMINI_MINUTES: 110
+          WHERE: ${{ inputs.path }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "還沒有設定 GEMINI_API_KEY"; exit 1; fi
+          python3 tools/ai/gemini_check.py --all "$WHERE" report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: { name: report, path: report.md }
   gemini:
     if: github.event.pull_request.head.repo.full_name == github.repository
     needs: check
@@ -36,6 +60,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with: { name: report, path: report.md }
   comment:
+    if: github.event_name == 'pull_request'
     needs: gemini
     runs-on: ubuntu-latest
     permissions:
