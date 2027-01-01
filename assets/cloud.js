@@ -27,7 +27,9 @@ const Cloud=(()=>{
   const mix=(a,b)=>{let h=Math.imul(a^(b>>>15)^b,2246822507);h^=h>>>13;h=Math.imul(h,3266489909);return(h^(h>>>16))>>>0};
   const print=v=>{if(v===null||v===undefined||typeof v==="number"&&!isFinite(v))return 7;if(v.toJSON)v=v.toJSON();if(typeof v!=="object")return txt(typeof v+v);
     if(Array.isArray(v)){let h=11;for(const x of v)h=mix(h,print(x));return h}let h=13,n=0;for(const k in v)if(v[k]!==undefined){h=(h+mix(txt(k),print(v[k])))>>>0;n++}return mix(h,n)};
-  const ROW="/rest/v1/progress",now=()=>new Date().toISOString();
+  const ROW="/rest/v1/progress",
+    /* 雲端版本：一定比上一版晚，後面再加三位亂數。裝置時鐘不準或兩台同一毫秒也不會撞號 */
+    now=v=>new Date(Math.max(Date.now(),(v&&Date.parse(v)||0)+1)).toISOString().replace("Z",String(Math.random()*1e3|0).padStart(3,0)+"Z");
   /* 兩台會合併的欄位；其他的（外觀、排序、讀到哪）各裝置自己的，不一樣也不用為它上傳 */
   const DATA=["q","cards","step","day","fav","exam","guess","conf","att","rgd","tg","tour","exams","pass","log","exh"],
     data=(s,on=1)=>Object.fromEntries(Object.entries(s).filter(([k])=>DATA.includes(k)===!!on)),has=v=>v!==undefined&&v!==null&&(typeof v!=="object"||Object.keys(v).length>0),
@@ -42,7 +44,7 @@ const Cloud=(()=>{
       const e=ep,s=get(),v=s._sv&&s._sv[0]===id?s._sv:null,up=strip(s),h=print(up);
       if(v){
         if(h===v[2]){const r=await call(mine+"&select=updated_at");if(r[0]?.updated_at===v[1])return}
-        else{const r=await call(mine+"&updated_at=eq."+encodeURIComponent(v[1])+"&select=updated_at",{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify({state:up,updated_at:now()})});if(r?.[0]){if(e!==ep)continue;mark([id,r[0].updated_at,h]);return}}
+        else{const r=await call(mine+"&updated_at=eq."+encodeURIComponent(v[1])+"&select=updated_at",{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify({state:up,updated_at:now(v[1])})});if(r?.[0]){if(e!==ep)continue;mark([id,r[0].updated_at,h]);return}}
       }
       const r=await call(mine+"&select=state,updated_at");
       if(r[0]){const a=get(),b=strip(r[0].state),c=a._sv,clean=c&&c[0]===id&&print(strip(a))===c[2];
