@@ -33,6 +33,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_MAX: 2000
           GEMINI_MAX_TEXT: 400
+          GEMINI_MINUTES: 110
           WHERE: ${{ inputs.path }}
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then echo "還沒有設定 GEMINI_API_KEY"; exit 1; fi

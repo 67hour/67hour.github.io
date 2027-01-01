@@ -2,7 +2,10 @@
 用法：GEMINI_API_KEY=… python3 tools/ai/gemini_check.py <比較的起點> <輸出.md>      這個 PR 改過的
       GEMINI_API_KEY=… python3 tools/ai/gemini_check.py --all <路徑> <輸出.md>     整個檔案或資料夾，例如 data/nat-1/path、data/endo、tools/maps.txt"""
 import glob,json,os,re,subprocess,sys,time,urllib.error,urllib.request
-MODEL=os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
+# 免費額度用完（每天幾次）就換下一個；較小的那個額度多，但比較會看錯
+MODELS=(os.environ.get("GEMINI_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest").split(",")
+END=time.time()+60*float(os.environ.get("GEMINI_MINUTES") or 24)  # 時間到就停，把看完的交出來
+GAP=float(os.environ.get("GEMINI_GAP") or 13); USED,LAST={},[0]    # 免費版一分鐘只能問幾次，中間要隔開
 URL=os.environ.get("GEMINI_URL") or "https://generativelanguage.googleapis.com/v1beta/models/"
 SIZE,CAP=20,int(os.environ.get("GEMINI_MAX") or 200)      # 題目：一次送幾題、最多幾題
 SIZE2,CAP2=8,int(os.environ.get("GEMINI_MAX_TEXT") or 80)  # 課文：一次送幾節、最多幾節
@@ -50,25 +53,41 @@ def lessons(fs,base=None):
         o=before(base,f); old=set(parts(f,o).values()) if o else set()
         out+=[{"id":k,"text":v[:6000]} for k,v in parts(f,open(f,encoding="utf-8").read()).items() if v not in old]
     return out
+def why(e):
+    """錯誤的代號和原因；金鑰就算出現在裡面也拿掉"""
+    try: d=json.loads(e.read().decode("utf-8","replace")).get("error",{})
+    except Exception: d={}
+    t=json.dumps(d,ensure_ascii=False); m=re.search(r'"retryDelay": ?"(\d+)',t)
+    return f"HTTP {e.code} {d.get('status','')}：{clean(d.get('message'),160)}".replace(os.environ["GEMINI_API_KEY"],"***"),int(m[1]) if m else 0,"PerDay" in t
 def ask(qs,rule=RULE):
-    body=json.dumps({"contents":[{"parts":[{"text":rule+"\n\n"+json.dumps(qs,ensure_ascii=False)}]}],"generationConfig":{"responseMimeType":"application/json"}}).encode()
-    for n in range(4):
-        try:
-            r=urllib.request.Request(f"{URL}{MODEL}:generateContent",body,{"Content-Type":"application/json","x-goog-api-key":os.environ["GEMINI_API_KEY"]})
-            d=json.load(urllib.request.urlopen(r,timeout=180))
-            v=json.loads("".join(p.get("text","") for p in d["candidates"][0]["content"]["parts"]))
-            if isinstance(v,list): return v
-        except urllib.error.HTTPError as e:
-            if e.code not in (429,500,503): return f"HTTP {e.code}"
-        except Exception as e: err=type(e).__name__
-        time.sleep(float(os.environ.get("GEMINI_WAIT") or 20)*(n+1))
-    return "試了四次都沒有拿到結果"
+    body=json.dumps({"contents":[{"parts":[{"text":rule+"\n\n"+json.dumps(qs,ensure_ascii=False)}]}],"generationConfig":{"responseMimeType":"application/json"}}).encode(); err=""; W=float(os.environ.get("GEMINI_WAIT") or 20)
+    while MODELS:
+        m,full=MODELS[0],False
+        for n in range(3):
+            if time.time()>END: return err or "時間到了"
+            time.sleep(max(0,LAST[0]+GAP-time.time())); LAST[0]=t0=time.time(); wait=W*(n+1)
+            try:
+                r=urllib.request.Request(f"{URL}{m}:generateContent",body,{"Content-Type":"application/json","x-goog-api-key":os.environ["GEMINI_API_KEY"]})
+                d=json.load(urllib.request.urlopen(r,timeout=max(30,min(240,END-t0))))
+                v=json.loads("".join(p.get("text","") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought")))
+                if isinstance(v,list): USED[m]=USED.get(m,0)+len(qs); print(f"  {m}：{len(qs)} 筆，{time.time()-t0:.0f} 秒，回報 {len(v)} 個",flush=True); return v
+                err="回傳的不是清單"
+            except urllib.error.HTTPError as e:
+                err,d,day=why(e); print(f"  {m}：{err}",flush=True)
+                if e.code not in (404,429,500,502,503,504): return err
+                if e.code==404 or day or (e.code==429 and n): full=True; break
+                wait=max(wait,d+2)
+            except Exception as e: err=type(e).__name__; print(f"  {m}：{err}，{time.time()-t0:.0f} 秒",flush=True)
+            if n<2: time.sleep(max(0,min(wait,END-time.time())))
+        if not full: return err
+        MODELS.pop(0)
+    return err or "每個模型的額度都用完了"
 # 留言會公開：拿掉 HTML、連結和 @，免得被夾帶東西或通知到別人
 def clean(s,n=400): return re.sub(r"\s+"," ",re.sub(r"https?://\S+","（連結已移除）",re.sub(r"[<>|`\[\]]"," ",str(s or "")))).replace("@","＠").strip()[:n]
 def run(l,size,rule,unit,bad):
     hit=[]
     for i in range(0,len(l),size):
-        g=l[i:i+size]; ids={q["id"] for q in g}; r=ask(g,rule)
+        g=l[i:i+size]; ids={q["id"] for q in g}; print(f"{unit} {i+1}～{i+len(g)} / {len(l)}",flush=True); r=ask(g,rule)
         if isinstance(r,str): bad.append(f"第 {i+1}～{i+len(g)} {unit}沒有檢查：{r}"); continue
         hit+=[x for x in r if isinstance(x,dict) and x.get("id") in ids and x.get("problem")]
     return hit
@@ -85,6 +104,7 @@ def main(*a):
     L=["<!-- gemini-data -->","## Gemini 資料檢查",(f"範圍 {path}：" if not base else "這個 PR 改過的：")+f"題目 {len(qs)} 題，送出 {len(use)} 題；課文和知識地圖 {len(ts)} 節，送出 {len(us2)} 節。回報 {len(hit)} 個可能的問題。"]
     if len(qs)>CAP: L.append(f"還有 {len(qs)-CAP} 題超過一次的上限，這次沒有看。")
     if len(ts)>CAP2: L.append(f"還有 {len(ts)-CAP2} 節課文超過一次的上限，這次沒有看。")
+    if USED: L.append("用的模型："+"、".join(f"{k}（{n} 筆）" for k,n in USED.items())+"。")
     pic=[q["id"] for q in qs if q.get("has_image")]
     if pic: L.append(f"⚠️ 其中 {len(pic)} 題要看圖，圖和答案對不對**沒有檢查**，要由人或 Claude 打開看："+"、".join(pic[:30])+("…" if len(pic)>30 else ""))
     L+=["- "+b for b in bad]
