@@ -123,7 +123,7 @@
 
 ## 改完資料要打包
 
-網站只讀 `data/<科目>/all.json`。改過 `data/` 裡的小檔案後，跑 `python3 tools/bundle.py`，再跑 `python3 tools/check.py`。換版時把 `index.html` 的 `?v=` 和 `sw.js` 的 `N` 一起加一，兩個要一樣。
+網站只讀 `data/<科目>/all.json`。改過 `data/` 裡的小檔案後，跑 `python3 tools/bundle.py`，最後跑 `python3 tools/files.py` 和 `python3 tools/check.py`（改過任何檔案或版本號都要跑 `files.py`，它記下每個檔案的內容指紋，大家換版時才只抓有改的）。換版時把 `index.html` 的 `?v=` 和 `sw.js` 的 `N` 一起加一，兩個要一樣。
 
 ## 雲端同步（選用）
 

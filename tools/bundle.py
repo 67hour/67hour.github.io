@@ -1,5 +1,5 @@
 """把每科的小檔案包成一個 data/<科目>/all.json，網站只抓這一個。改過 data/ 就要重跑：python3 tools/bundle.py"""
-import datetime, functools, json, pathlib, subprocess, sys
+import datetime, functools, json, pathlib, re, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import ref, lang
 R = pathlib.Path(__file__).resolve().parent.parent / "data"
@@ -40,7 +40,30 @@ def build(d):
     out["~upd"] = {f.name.split(".")[0]: updated(f) for f in sorted(d.glob("*.teach.txt"))}
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 
+def brief():
+    """首頁、學習頁、「接著讀」只要知道每章有哪些步驟、幾節、多長，不用抓整包。
+    {科/章:{st:[步驟],q:題數,tl:課文字數,lead:開頭那一句,s:[[節名,字數],…]}}，算法要和 assets/app.js 的 stepsOf、assets/keep.js 的 secs 一樣（.redesign/tests/brief.py 會逐章比對）"""
+    u16 = lambda t: len(t.encode("utf-16-le")) // 2
+    plain = lambda t: re.sub(r"\*\*|==", "", t)
+    out = {}
+    for s in json.loads((R / "index.json").read_text(encoding="utf-8"))["subjects"]:
+        for c in s["chapters"]:
+            if not c.get("ready") or c.get("nat"): continue
+            d, i = R / s["id"], c["id"]; rd = lambda n: (d / f"{i}.{n}").read_text(encoding="utf-8")
+            t = rd("teach.txt") if c.get("teach") else ""; n = rd("notes.txt") if c.get("notes") is not False else ""
+            qs = [q for q in json.loads(rd("questions.json")) if not q.get("void") and not q.get("fig")]
+            has = dict(teach=t, read=n, flow=c.get("flow"), cards=any(re.search(r"【[^】]+】", l) and re.search(r"==.+?==", l) for l in n.split("\n")), fig=c.get("figures"), pics=any(q.get("photo") for q in qs), quiz=qs)
+            o = {"st": [k for k, v in has.items() if v], "q": len(qs)}
+            if t:
+                m = re.search(r"^> (.+)$", t, re.M); o["tl"] = u16(t)
+                if m: o["lead"] = plain(m[1])
+                o["s"] = [[plain(re.sub(r"^\d+\. ", "", b.split("\n")[0])), u16(re.sub(r"[#*|:\s-]", "", re.sub(r"^::(real|img|svg|q|draw|fig|pic) .*$", "", b, flags=re.M)))] for b in re.split(r"^## ", t, flags=re.M)[1:]]
+            out[f'{s["id"]}/{i}'] = o
+    return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
+
 if __name__ == "__main__":
     for d in sorted(p for p in R.iterdir() if p.is_dir()):
         (d / "all.json").write_text(build(d), encoding="utf-8")
         print(d.name, (d / "all.json").stat().st_size // 1024, "KB")
+    (R / "brief.json").write_text(brief(), encoding="utf-8")
+    print("brief", (R / "brief.json").stat().st_size // 1024, "KB")

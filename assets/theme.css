@@ -635,3 +635,34 @@ html[data-theme]{
 }
 @keyframes hlland{0%,60%{background:var(--hl2)}}
 @media print{html[data-theme] .hltip,html[data-theme] .ntb,html[data-theme] .resume{display:none!important}html[data-theme] mark.hl{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* ---------- v83：手機做題，題目和選項盡量放在同一個畫面 ---------- */
+html[data-mode][data-theme]{& .qends{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;margin:8px 0 0}& .qends>*{margin:0}& .qends .qnote:has(p){flex:1 0 100%;margin:8px 0 0}& .qends .crowd{flex:1 0 100%;margin:8px 0 6px}& .qends .qtool:has(form,input,textarea,p){flex:1 0 100%}& .qends .crowd0{font-size:15px}}
+@media(max-width:640px) and (orientation:portrait){html[data-mode][data-theme]{
+  & main:has(>.drill .meter){padding-top:10px}
+  & main:has(>.drill .meter)>p.mut:first-child{float:left;max-width:46%;margin:0 12px 0 0;min-height:36px;display:flex;align-items:center}& main:has(>.drill .meter)>p.mut:first-child a{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}& main:has(>.drill .meter)>p.mut:first-child a::before{content:"‹";margin-right:5px;font-weight:600}
+  & main:has(>.drill .meter)>.runh{font:600 15px/36px var(--f-body);margin:0;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}& main:has(>.drill .meter)>.runh+p.mut{clear:both;margin:0 0 4px;font-size:14px}
+  & .drill{clear:both}& .drill .meter{margin:0 0 10px}& .drill .meter .segs{margin-top:4px}
+  & .qcard:has(>.ans){padding:8px 16px 18px}
+  /* 標籤、語言、收藏排成一行；標籤太長就截掉 */
+  & .qcard:has(>.ans)>.meta{flex-wrap:nowrap;gap:6px;margin:0 0 4px}& .qcard:has(>.ans)>.meta>span:not(.qlseg){flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-inline:9px}& .qcard:has(>.ans)>.meta>span.tagp:not(.qlseg){flex:none}
+  & .meta .qlseg{flex:none;order:0;margin-left:auto}& .meta .qlseg{border:0}& main .meta .qlseg button,& main .meta .qlseg button[aria-pressed]{flex:none;min-width:36px;padding:4px 5px;background:none;color:var(--mut);font-weight:400}& main .meta .qlseg button[aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}& .meta .lg{display:none}& main .meta .fav{flex:none;order:9;font-size:14.5px}& main .meta .fav:has(.lg){margin:0 -8px 0 0;min-width:44px;font-size:21px;padding:0;text-align:center}
+  & .qcard .stem{margin-block:6px 12px}
+  & .runh .lg{display:none}
+}}
+/* 矮的手機（iPhone SE 這類）：選項再收一點，按的範圍還是有 44px */
+@media(max-width:640px) and (max-height:740px) and (orientation:portrait){html[data-mode][data-theme]{& main .qcard>.ans{padding-block:7px;margin-block:0 6px;min-height:46px}& .qcard .stem{margin-block:4px 8px;font-size:18px}}}
+/* 手機課文開頭收緊，早一點看到正文；「接著讀」排成一行 */
+@media(max-width:640px) and (orientation:portrait){html[data-mode][data-theme]{
+  & .chhead p.mut{margin-block:6px 6px}& .chhead h1{margin-bottom:8px}& .chmeta{margin:0 0 2px;font-size:14.5px}& .chmeta .lg{display:none}& .chnav{margin:0 0 10px}& main .chnav .tabs.chtabs{margin-top:4px}
+  & .resume{flex-wrap:nowrap;gap:12px;margin:0 0 8px;padding:4px 0 8px}& .resume span{min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.45}& .resume .btn{flex:none}
+}}
+/* 模擬考：手機的「下一題」放大，固定在底部選單上面，長題目也不用往下找 */
+@media(max-width:640px) and (orientation:portrait){html[data-mode][data-theme]{
+  & .exnav{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px;position:sticky;bottom:calc(62px + env(safe-area-inset-bottom));z-index:3;padding:10px 0;background:var(--bg);border-top:1px solid var(--line)}& main .tabs.exnav{margin:0;padding:10px 0}& main .exnav button{width:100%;min-height:46px;margin:0;justify-content:center;text-align:center}& .exam .qcard{margin-bottom:12px}
+}}
+/* 背卡、翻卡：手機的按鈕排滿一整排，拇指好按 */
+@media(max-width:640px) and (orientation:portrait){html[data-mode][data-theme]{
+  & main .drill>.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;margin:14px 0 0}& main .drill>.tabs button{width:100%;min-height:52px;margin:0;justify-content:center;text-align:center;font-size:17px}& .drill>.tabs kbd{display:none}
+  & main .meta:not(:has(.qlseg)) .fav:has(.lg){margin-left:auto}
+  & .qcard:has(>.flat)>.meta .qlseg{margin-left:auto}
+}}

@@ -12,7 +12,7 @@
 6. **寫**：用自己的話寫補充檔，跑 `python3 tools/teach.py 補充檔 科目`。舊的必背卡一行都不改，只加新的。和舊課文說法不同時，照 CONTENT_STANDARDS 用 `::vary` 並列。
 7. **考題**：來源照實寫；已經有的題不重複收。學校考古是回憶版，抓考點和問法，題目有錯直接改對並在 `note` 說明；國考照抄不改。
 8. **沒學過也看得懂**：新名詞補進 `tools/gloss.txt`，新章補 `tools/zero.txt` 和 `tools/open.txt`。
-9. **檢查**：`learn.py → terms.py → lang.py → ref.py → bundle.py → font.py → check.py`，再打開改過的每一章，手機和電腦寬度各看一次。
+9. **檢查**：`learn.py → terms.py → lang.py → ref.py → bundle.py → font.py → files.py → check.py`，再打開改過的每一章，手機和電腦寬度各看一次。
 10. **記帳**：`python3 tools/intake.py done 科目/章 檔案`。Drive 上的檔案另外記一筆 `檔案ID@修改日期`，之後有更新版才會再出現。
 11. **問過擁有者才發布。**
 

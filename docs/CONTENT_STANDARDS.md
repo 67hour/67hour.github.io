@@ -85,5 +85,5 @@
 ```
 python3 tools/errata.py 修正檔.fix
 python3 tools/audit.py --write && python3 tools/report.py
-python3 tools/lang.py && python3 tools/ref.py && python3 tools/bundle.py && python3 tools/font.py && python3 tools/check.py
+python3 tools/lang.py && python3 tools/ref.py && python3 tools/bundle.py && python3 tools/font.py && python3 tools/files.py && python3 tools/check.py
 ```
