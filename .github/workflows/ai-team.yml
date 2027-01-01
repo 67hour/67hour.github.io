@@ -1,5 +1,6 @@
 # 三個 AI 的合作：PR 一開，先跑程式檢查，再請 Gemini 看改過的題目、課文和知識地圖。GPT 由 Codex 自己的 GitHub 功能審。
 # 只有這個 repo 自己的分支會執行；別人 fork 的 PR 拿不到金鑰。AI 沒有寫入檔案的權限。
+# 看結果要看「Gemini 驗收」：它綠了才代表該查的都查完。「Gemini 執行」只代表程式跑完。
 name: AI team
 on:
   pull_request:
@@ -24,45 +25,63 @@ jobs:
   sweep:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
-      - env:
+      - id: run
+        timeout-minutes: 120
+        continue-on-error: true
+        env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_MAX: 2000
           GEMINI_MAX_TEXT: 400
           GEMINI_MINUTES: 110
+          HEAD_SHA: ${{ github.sha }}
           WHERE: ${{ inputs.path }}
-        run: |
-          if [ -z "$GEMINI_API_KEY" ]; then echo "還沒有設定 GEMINI_API_KEY"; exit 1; fi
-          python3 tools/ai/gemini_check.py --all "$WHERE" report.md
-          cat report.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with: { name: report, path: report.md }
+        run: python3 tools/ai/gemini_check.py --all "$WHERE" report.md
+      - if: ${{ !cancelled() && hashFiles('report.md') != '' }}
+        run: cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - if: ${{ !cancelled() && hashFiles('report.md') != '' }}
+        uses: actions/upload-artifact@v4
+        with: { name: "gemini-${{ github.run_id }}-${{ github.run_attempt }}", path: report.md }
+      - if: ${{ !cancelled() && steps.run.outcome != 'success' }}
+        run: echo "沒有查完，或抽考沒過。看上面的報告。"; exit 1
+  # 有金鑰，但不能留言
   gemini:
+    name: Gemini 執行
     if: github.event.pull_request.head.repo.full_name == github.repository
     needs: check
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
+    outputs:
+      result: ${{ steps.run.outcome }}
+      report: ${{ steps.up.outcome }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, persist-credentials: false }
-      - env:
+      - id: run
+        timeout-minutes: 28
+        continue-on-error: true  # 沒查完也要先把報告交出去，過不過由下面的「Gemini 驗收」決定
+        env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           BASE: ${{ github.event.pull_request.base.sha }}
-        run: |
-          if [ -z "$GEMINI_API_KEY" ]; then echo "還沒有設定 GEMINI_API_KEY，跳過"; exit 0; fi
-          python3 tools/ai/gemini_check.py "$(git merge-base "$BASE" HEAD)" report.md
-      - if: hashFiles('report.md') != ''
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 tools/ai/gemini_check.py "$(git merge-base "$BASE" HEAD)" report.md
+      - id: up
+        if: ${{ !cancelled() && hashFiles('report.md') != '' }}
         uses: actions/upload-artifact@v4
-        with: { name: report, path: report.md }
+        with: { name: "gemini-${{ github.run_id }}-${{ github.run_attempt }}", path: report.md }
+  # 能留言，但沒有金鑰
   comment:
-    if: github.event_name == 'pull_request'
+    name: Gemini 留言
+    if: ${{ !cancelled() && github.event_name == 'pull_request' && needs.gemini.result != 'skipped' }}
     needs: gemini
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       actions: read
       pull-requests: write
@@ -70,9 +89,28 @@ jobs:
       - id: get
         continue-on-error: true
         uses: actions/download-artifact@v4
-        with: { name: report }
-      - if: steps.get.outcome == 'success'
-        env:
+        with: { name: "gemini-${{ github.run_id }}-${{ github.run_attempt }}" }
+      - env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number }}
-        run: gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body-file report.md
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ ! -s report.md ]; then
+            printf '<!-- gemini-data -->\n## Gemini 資料檢查\n結果：**沒有拿到報告，不能算通過**。\n提交 %s、執行 %s 第 %s 次。\n' "${HEAD_SHA:0:7}" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > report.md
+          fi
+          gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body-file report.md
+  verdict:
+    name: Gemini 驗收
+    if: ${{ !cancelled() && github.event_name == 'pull_request' && needs.gemini.result != 'skipped' }}
+    needs: [gemini, comment]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - env:
+          RESULT: ${{ needs.gemini.outputs.result }}
+          REPORT: ${{ needs.gemini.outputs.report }}
+          COMMENT: ${{ needs.comment.result }}
+        run: |
+          echo "檢查：$RESULT，報告上傳：$REPORT，留言：$COMMENT"
+          [ "$RESULT" = success ] && [ "$REPORT" = success ] && [ "$COMMENT" = success ] || { echo "沒有查完、抽考沒過，或報告沒有交出來。看 PR 裡的 Gemini 留言。"; exit 1; }

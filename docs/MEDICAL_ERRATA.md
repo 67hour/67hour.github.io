@@ -1,6 +1,6 @@
 # 醫學內容勘誤紀錄
 
-共 85 筆，已全部修正。55 筆附上打開對照過的來源，30 筆來源待補。沒有任何一筆經過老師或真人確認。
+共 88 筆，已全部修正。58 筆附上打開對照過的來源，30 筆來源待補。沒有任何一筆經過老師或真人確認。
 
 由 `python3 tools/report.py` 從 `data/errata.json` 產生。網站上在「教材查核 → 勘誤紀錄」可以搜尋。
 
@@ -971,3 +971,36 @@
 
 - 為什麼：原本只寫「黏力消失」。肺塌陷還牽涉到負壓消失和肺本身的彈性回縮，也和呼吸生理那一章的說法一致。
 - 根據：[OpenStax《Anatomy and Physiology 2e》22.2 The Lungs](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs)；[StatPearls《Pneumothorax（空氣進入後壓力差消失、肺塌陷）》](https://www.ncbi.nlm.nih.gov/books/NBK441885/)；[StatPearls《Anatomy, Thorax, Lung Pleura And Mediastinum（說明正常只有極少量漿液、空氣進入即為氣胸）》](https://www.ncbi.nlm.nih.gov/books/NBK519048/)
+
+## E086　男性泌尿生殖系統疾病・尿路結石、感染、阻塞和逆流
+
+2027-01-02　過度簡化　狀態：已修正
+
+| 原本 | 改成 |
+|---|---|
+| ／ 無症狀菌尿 ／ 只有孕婦和泌尿手術前要治 ／ ／ | ／ 無症狀菌尿 ／ 只有孕婦，和要做會傷到黏膜的泌尿道內視鏡手術（例如 TURP、輸尿管鏡）的人要治 ／ 老人、糖尿病、長期放尿管、單純看一下的膀胱鏡都不用 ／ |
+
+- 為什麼：「泌尿手術」範圍太大。指引只限會傷到黏膜的內視鏡處置；診斷性膀胱鏡、糖尿病、長期尿管都不建議治。GPT 審 v82 時提出，打開來源對過。
+- 根據：[American Academy of Family Physicians《Asymptomatic Bacteriuria（Am Fam Physician 2020;102:99，整理 IDSA 2019 指引）》](https://www.aafp.org/afp/2020/0715/p99.html)
+
+## E087　病理學・生殖與乳房病理
+
+2027-01-02　過度簡化　狀態：已修正
+
+| 原本 | 改成 |
+|---|---|
+| 先看有沒有肌上皮細胞：有這一層，就是還沒鑽出去（原位癌、良性）；沒有，就是侵襲。 | 先看管子外圍有沒有肌上皮細胞：有這一層，就是還沒鑽出去（原位癌、良性）；沒有，多半是侵襲。例外是包囊性乳突癌（encapsulated papillary carcinoma）：外圍也沒有肌上皮，但沒有侵襲、不是高惡性度的，分期仍當原位癌。 |
+
+- 為什麼：原本沒說是看管子外圍那一層，會和下一行「乳突狀原位癌的乳突中軸沒有肌上皮」互相打架，也漏了包囊性乳突癌這個例外。GPT 審 v82 時提出，打開來源對過。
+- 根據：[PathologyOutlines《Encapsulated papillary carcinoma》](https://pathologyoutlines.com/topic/breastmalignantencapsulatedpapillary.html)；[Pal 等《Papillary Carcinoma of the Breast: An Overview（Breast Cancer Res Treat 2010;122:637）》](https://pmc.ncbi.nlm.nih.gov/articles/PMC3244819)
+
+## E088　消化系統疾病・腸子：腹瀉、發炎性腸病、大腸癌
+
+2027-01-02　過度簡化　狀態：已修正
+
+| 原本 | 改成 |
+|---|---|
+| UC 得 8 年以上，要定期做大腸鏡看有沒有分化不良。 | UC 得 8 年以上，要定期做大腸鏡看有沒有分化不良。合併 PSC 的不能等 8 年，兩個病都確定後就開始，每年做。只有直腸發炎的，不用照這個排程。 |
+
+- 為什麼：漏了重要例外：合併原發性硬化性膽管炎（PSC）的人大腸癌風險高，不能等 8 年。起算點各指引不同，有的從診斷 PSC、有的從診斷腸炎。GPT 審 v82 時提出，打開來源對過。
+- 根據：[Crohn's and Colitis Canada《Colonic dysplasia and cancer surveillance in IBD（2025）》](https://crohnsandcolitis.ca/Crohns_and_Colitis/documents/Support/Clinical_Care_Pathways/2025-06-23_Colon-dysplasia_ENG_Final.pdf)

@@ -23,9 +23,12 @@ const Maps=(()=>{
   }
   async function page(id){
     await load();const m=D.maps.find(x=>x.id===id);if(!m)return V.none();
-    const nat=m.q.filter(k=>k.startsWith("nat-1/")).length,box=el("ol",{class:"mpath"},STAGE.map(([t,d],i)=>{const l=m.n.filter(x=>x[0]===i);return l.length?el("li",{},el("div",{class:"mst"},el("b",{},t),el("span",{},d)),el("ul",{},l.map(([,k,n,x,h])=>{const [s,c]=ch(k),say=el("p",{},Guide.inl(x)),see=el("button",{type:"button",class:"msee",onclick(){li.classList.add("up");say.tabIndex=-1;say.focus({preventScroll:true})}},"想好了，掀開"),
+    const nat=m.q.filter(k=>k.startsWith("nat-1/")).length,box=el("ol",{class:"mpath"},STAGE.map(([t,d],i)=>{const l=m.n.filter(x=>x[0]===i);return l.length?el("li",{},el("div",{class:"mst"},el("b",{},t),el("span",{},d)),el("ul",{},l.map(([,k,n,x,h])=>{const [s,c]=ch(k),say=el("p",{},Guide.inl(x)),see=el("button",{type:"button",class:"msee",onclick(){li.classList.add("up");say.tabIndex=-1;say.focus({preventScroll:true});keep()}},"想好了，掀開"),
       li=el("li",{style:`--sub:${Art.color(s.id)}`},say,see,el("a",{href:`#/${k}/s${n}`},el("small",{},s.title),el("span",{},`${c.title}：${h}`),read(k)?el("i",{},"讀過了"):null));return li}))):null}));
-    const hide=el("button",{type:"button","aria-pressed":"false",onclick(){const on=box.classList.toggle("hid");box.querySelectorAll(".up").forEach(x=>x.classList.remove("up"));this.setAttribute("aria-pressed",String(on));this.textContent=on?"全部打開":"遮住，自己說一遍"}},"遮住，自己說一遍");
+    const hide=el("button",{type:"button","aria-pressed":"false",onclick(){const on=box.classList.toggle("hid");box.querySelectorAll(".up").forEach(x=>x.classList.remove("up"));this.setAttribute("aria-pressed",String(on));this.textContent=on?"全部打開":"遮住，自己說一遍";keep()}},"遮住，自己說一遍");
+    /* 遮住和掀開了哪幾句，記在這一筆瀏覽紀錄上：點去課文再按上一頁還在，另外打開的地圖重新開始 */
+    const all=()=>[...box.querySelectorAll("li li")],keep=()=>{const up=all().flatMap((x,i)=>x.classList.contains("up")?[i]:[]);history.replaceState({...history.state,map:box.classList.contains("hid")?[id,up]:null},"")},was=history.state?.map;
+    if(was?.[0]===id){box.classList.add("hid");hide.setAttribute("aria-pressed","true");hide.textContent="全部打開";all().forEach((x,i)=>was[1].includes(i)&&x.classList.add("up"))}
     const go=n=>el("button",{type:"button",class:n===10?"pri":null,onclick(){quiz(m,n,this)}},`練 ${n} 題`),N=m.q.length,rel=m.rel.map(x=>D.maps.find(y=>y.id===x)).filter(Boolean);
     return [el("p",{class:"mut"},el("a",{href:"#/maps"},"知識地圖"),"・"+m.sys),el("h1",{},m.t),el("p",{class:"mut mpen"},m.en),el("p",{class:"mstory"},m.story),el("div",{class:"tabs"},hide),box,
       el("h2",{},"考這個主題"),el("p",{},`從各科找到 ${N} 題`+(nat?`，其中國考 ${nat} 題`:"")+"。題目是用關鍵字找的，少數可能只是提到。"),el("div",{class:"tabs"},go(Math.min(10,N)),N>=20?go(20):null),

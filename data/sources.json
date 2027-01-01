@@ -87,5 +87,9 @@
 "sp-retro":{"type": "NCBI Bookshelf", "title": "Anatomy, Abdomen and Pelvis, Retroperitoneum", "publisher": "StatPearls", "url": "https://www.ncbi.nlm.nih.gov/books/NBK549857/"},
 "ucb-fert":{"type": "大學教材", "title": "Stages 3 & 4 of fertilization", "publisher": "UC Berkeley MCB 135E", "url": "https://mcb.berkeley.edu/courses/mcb135e/fertppt/HTML2/tsld008.htm"},
 "yang-hc":{"type": "論文", "title": "Hypertrophic chondrocytes can become osteoblasts and osteocytes in endochondral bone formation（PNAS 2014;111:12097）", "publisher": "Yang 等", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4143064/"},
-"zhang-vein":{"type": "論文", "title": "Ophthalmic and facial veins are not valveless（Clin Exp Ophthalmol 2010;38:502）", "publisher": "Zhang、Stringer", "url": "https://doi.org/10.1111/j.1442-9071.2010.02325.x"}
+"zhang-vein":{"type": "論文", "title": "Ophthalmic and facial veins are not valveless（Clin Exp Ophthalmol 2010;38:502）", "publisher": "Zhang、Stringer", "url": "https://doi.org/10.1111/j.1442-9071.2010.02325.x"},
+"aafp-asb":{"type": "期刊", "title": "Asymptomatic Bacteriuria（Am Fam Physician 2020;102:99，整理 IDSA 2019 指引）", "publisher": "American Academy of Family Physicians", "url": "https://www.aafp.org/afp/2020/0715/p99.html"},
+"ccc-crc":{"type": "指引", "title": "Colonic dysplasia and cancer surveillance in IBD（2025）", "publisher": "Crohn's and Colitis Canada", "url": "https://crohnsandcolitis.ca/Crohns_and_Colitis/documents/Support/Clinical_Care_Pathways/2025-06-23_Colon-dysplasia_ENG_Final.pdf"},
+"po-epc":{"type": "病理參考", "title": "Encapsulated papillary carcinoma", "publisher": "PathologyOutlines", "url": "https://pathologyoutlines.com/topic/breastmalignantencapsulatedpapillary.html"},
+"pmc-papdcis":{"type": "論文", "title": "Papillary Carcinoma of the Breast: An Overview（Breast Cancer Res Treat 2010;122:637）", "publisher": "Pal 等", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3244819"}
 }

@@ -29,7 +29,7 @@
 | 手術 | 全大腸切除可以**根治** | 只切有問題的，**會再發** |
 | 其他 | PSC | 膽石、草酸鈣腎石、缺 B₁₂ |
 治療一階一階上：輕中度 UC 用 **5-ASA（mesalazine）**；急性發作類固醇（**不能拿來長期維持**）；azathioprine；**抗 TNF（infliximab）**、vedolizumab、ustekinumab、JAK 抑制劑。打抗 TNF 前先驗**結核和 B 肝**。
-UC 得 8 年以上，要定期做大腸鏡看有沒有分化不良。
+UC 得 8 年以上，要定期做大腸鏡看有沒有分化不良。**合併 PSC 的不能等 8 年**，兩個病都確定後就開始，每年做。只有直腸發炎的，不用照這個排程。
 ::vs 腸結核|**環狀（橫的）潰瘍**、迴盲瓣張開、**乾酪性**肉芽腫 || 克隆氏症|**縱走**潰瘍、鵝卵石、非乾酪性肉芽腫
 在台灣，用免疫抑制劑前一定要先分清楚這兩個。
 ::real https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Crohn%27s_disease_-_colon_-_high_mag.jpg/960px-Crohn%27s_disease_-_colon_-_high_mag.jpg|960x640@Nephron@CC BY-SA 3.0|克隆氏症的肉芽腫|左邊下面圓圓的一大團是**非乾酪性肉芽腫**，右邊一根一根直的是正常的腸腺。看到肉芽腫就偏向克隆氏症，潰瘍性結腸炎沒有。
