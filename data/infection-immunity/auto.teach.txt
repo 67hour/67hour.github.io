@@ -22,7 +22,7 @@
 | **anti-histone** | **藥物引起**：hydralazine、procainamide、isoniazid；停藥就好、很少傷腎 |
 病情活動時 **C3、C4 低**。發燒時 CRP 不太高，太高要想感染。
 ::vs 狼瘡腎炎|**第 IV 型（瀰漫增生）**最常見也最嚴重；**wire loop**、免疫螢光「全都亮」 || 皮膚|基底層空泡化，免疫球蛋白沿著表皮真皮交界排成一條帶
-治療：**每個人都用 hydroxychloroquine**（要追蹤眼底）；腎炎用類固醇加 **mycophenolate 或 cyclophosphamide**；新藥 belimumab（擋 BAFF）、anifrolumab。
+治療：沒有禁忌的話，**每個人都用 hydroxychloroquine**（要追蹤眼底）；腎炎用類固醇加 **mycophenolate 或 cyclophosphamide**；新藥 belimumab（擋 BAFF）、anifrolumab。
 Libman–Sacks 心內膜炎：瓣膜**兩面**都有小疣，沒有菌。
 ::pts |**anti-Smith、anti-dsDNA** 對 SLE 最專一；anti-Ro 是乾燥症也會有，anti-CCP 是類風濕。 || SLE 反覆**血栓和流產**：抗磷脂抗體（aPTT 反而延長、VDRL 偽陽性）。 || SLE 皮膚：基底層空泡、血管和毛囊旁淋巴球、黏液素。**沒有類澱粉**。 || SLE 發作時補體被用掉，**C3、C4 下降**。
 ::q ii-auto-1,ii-auto-2
