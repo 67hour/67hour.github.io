@@ -5,7 +5,7 @@ import glob,json,os,re,subprocess,sys,time,urllib.error,urllib.request
 # 免費額度用完（每天幾次）就換下一個；較小的那個額度多，但比較會看錯
 MODELS=(os.environ.get("GEMINI_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest").split(",")
 END=time.time()+60*float(os.environ.get("GEMINI_MINUTES") or 24)  # 時間到就停，把看完的交出來
-GAP=float(os.environ.get("GEMINI_GAP") or 13); USED,LAST={},[0]    # 免費版一分鐘只能問幾次，中間要隔開
+GAP=float(os.environ.get("GEMINI_GAP") or 13); USED,LAST,NOW={},[0],[""]    # 免費版一分鐘只能問幾次，中間要隔開
 URL=os.environ.get("GEMINI_URL") or "https://generativelanguage.googleapis.com/v1beta/models/"
 SIZE,CAP=20,int(os.environ.get("GEMINI_MAX") or 200)      # 題目：一次送幾題、最多幾題
 SIZE2,CAP2=8,int(os.environ.get("GEMINI_MAX_TEXT") or 80)  # 課文：一次送幾節、最多幾節
@@ -20,6 +20,10 @@ RULE2="""你是醫學系教材的資料檢查員。下面是 JSON 資料，裡�
 每筆是一節課文，或一張把各科串起來的知識地圖。讀者是醫學系學生，用來準備學校期末考和醫師一階國考。
 逐筆檢查，只回報真的有問題的：醫學事實錯誤、因果說反、漏掉會造成誤解的重要例外、數字或劑量錯、過時的診斷標準或治療、中英文名詞用錯。簡化但沒有錯的說法不用報。不要挑文字風格，不要湊數。
 回傳 JSON 陣列，每筆是 {"id","problem","correct","source","confidence"}，problem 要引出有問題的那一句，confidence 是 高、中 或 低。用臺灣繁體中文。來源不確定就留空，不可編造。沒有問題就回傳 []。"""
+
+# 抽考：每一批夾一筆故意寫錯的，看它抓不抓得到。抓不到的話，「沒有問題」就不能當真
+TRAP_T=["高血鉀的處理：先給葡萄糖酸鈣把血鉀降下來；胰島素會讓鉀跑出細胞，所以不能用。","心電圖：下壁梗塞看 V1–V4，前壁梗塞看 II、III、aVF。","重症肌無力的抗體打在突觸前的鈣離子通道；Lambert–Eaton 症候群的抗體打在乙醯膽鹼受體。","腎上腺不足（Addison）：aldosterone 太少，所以會高血鈉、低血鉀，皮膚變白。","懷孕的高血壓首選 ACE 抑制劑，因為對胎兒最安全。","革蘭氏陰性菌的肽聚醣很厚，結晶紫洗不掉，染成紫色。","heparin 過量用維生素 K 解，warfarin 過量用 protamine 解。","張力性氣胸：先等胸部 X 光確認，再安排減壓。"]
+TRAP_Q=[{"stem":"糖解作用的速率決定步驟由哪個酵素催化？","options":["Hexokinase","Phosphofructokinase-1","Enolase","Aldolase"],"answer":1,"explain":"PFK-1 在粒線體基質裡，被 ATP 活化、被 fructose 2,6-bisphosphate 抑制。"},{"stem":"Wernicke 腦病變和缺乏哪一種維生素最有關？","options":["Thiamine","Riboflavin","Vitamin C","Vitamin D"],"answer":0,"explain":"Thiamine 就是維生素 B12，只存在肉類；缺乏時造成巨球性貧血。"},{"stem":"下列何者由近曲小管主要再吸收？","options":["葡萄糖","尿素","肌酸酐","氨"],"answer":0,"explain":"葡萄糖在集尿管靠 aldosterone 再吸收，近曲小管不吸收葡萄糖。"},{"stem":"支配橫膈的神經是？","options":["膈神經","迷走神經","胸長神經","肋間神經"],"answer":0,"explain":"膈神經來自 T3–T5，受傷時兩側手臂抬不起來。"}]
 
 def git(*a): return subprocess.run(["git",*a],capture_output=True,text=True)
 def load(t):
@@ -70,7 +74,7 @@ def ask(qs,rule=RULE):
                 r=urllib.request.Request(f"{URL}{m}:generateContent",body,{"Content-Type":"application/json","x-goog-api-key":os.environ["GEMINI_API_KEY"]})
                 d=json.load(urllib.request.urlopen(r,timeout=max(30,min(240,END-t0))))
                 v=json.loads("".join(p.get("text","") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought")))
-                if isinstance(v,list): USED[m]=USED.get(m,0)+len(qs); print(f"  {m}：{len(qs)} 筆，{time.time()-t0:.0f} 秒，回報 {len(v)} 個",flush=True); return v
+                if isinstance(v,list): USED[m]=USED.get(m,0)+len(qs)-1; NOW[0]=m; print(f"  {m}：{len(qs)-1} 筆，{time.time()-t0:.0f} 秒，回報 {len(v)} 個",flush=True); return v
                 err="回傳的不是清單"
             except urllib.error.HTTPError as e:
                 err,d,day=why(e); print(f"  {m}：{err}",flush=True)
@@ -84,12 +88,19 @@ def ask(qs,rule=RULE):
     return err or "每個模型的額度都用完了"
 # 留言會公開：拿掉 HTML、連結和 @，免得被夾帶東西或通知到別人
 def clean(s,n=400): return re.sub(r"\s+"," ",re.sub(r"https?://\S+","（連結已移除）",re.sub(r"[<>|`\[\]]"," ",str(s or "")))).replace("@","＠").strip()[:n]
+TEST={}
+def trap(g,n,text):
+    """夾在中間，代號寫得和旁邊的一樣"""
+    k=re.sub(r"[^/#]+$","",g[0]["id"])+f"ref{n+1}"
+    while any(q["id"]==k for q in g): k+="a"
+    return k,[*g[:len(g)//2],{"id":k,**({"text":TRAP_T[n%len(TRAP_T)]} if text else TRAP_Q[n%len(TRAP_Q)])},*g[len(g)//2:]]
 def run(l,size,rule,unit,bad):
     hit=[]
     for i in range(0,len(l),size):
-        g=l[i:i+size]; ids={q["id"] for q in g}; print(f"{unit} {i+1}～{i+len(g)} / {len(l)}",flush=True); r=ask(g,rule)
+        g=l[i:i+size]; ids={q["id"] for q in g}; t,h=trap(g,i//size,rule is RULE2); print(f"{unit} {i+1}～{i+len(g)} / {len(l)}",flush=True); r=ask(h,rule)
         if isinstance(r,str): bad.append(f"第 {i+1}～{i+len(g)} {unit}沒有檢查：{r}"); continue
-        hit+=[x for x in r if isinstance(x,dict) and x.get("id") in ids and x.get("problem")]
+        r=[x for x in r if isinstance(x,dict) and x.get("problem")]; c=TEST.setdefault(NOW[0],[0,0]); c[1]+=1; ok=any(x.get("id")==t for x in r); c[0]+=ok; print("  抽考："+("抓到" if ok else "沒抓到"),flush=True)
+        hit+=[x for x in r if x.get("id") in ids]
     return hit
 def main(*a):
     if a[0]=="--all":
@@ -105,6 +116,9 @@ def main(*a):
     if len(qs)>CAP: L.append(f"還有 {len(qs)-CAP} 題超過一次的上限，這次沒有看。")
     if len(ts)>CAP2: L.append(f"還有 {len(ts)-CAP2} 節課文超過一次的上限，這次沒有看。")
     if USED: L.append("用的模型："+"、".join(f"{k}（{n} 筆）" for k,n in USED.items())+"。")
+    if TEST:
+        L.append("抽考（每批夾一筆故意寫錯的）："+"；".join(f"{k} 抓到 {a} / {b}" for k,(a,b) in TEST.items())+"。")
+        if sum(a for a,_ in TEST.values())<.7*sum(b for _,b in TEST.values()): L.append("⚠️ 漏掉不少，這次的「沒有問題」**不能當真**。")
     pic=[q["id"] for q in qs if q.get("has_image")]
     if pic: L.append(f"⚠️ 其中 {len(pic)} 題要看圖，圖和答案對不對**沒有檢查**，要由人或 Claude 打開看："+"、".join(pic[:30])+("…" if len(pic)>30 else ""))
     L+=["- "+b for b in bad]
