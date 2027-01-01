@@ -113,5 +113,1916 @@
    "捏了腳會動。",
    "慢慢腫。"
   ]
+ },
+ {
+  "id": "mk-limb-o10",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "肩關節活動範圍，以下何者以大拇指摸到的脊椎高度來表達？",
+  "options": [
+   "Abduction",
+   "Abduction-External Rotation",
+   "Internal rotation",
+   "Extension & Flexion"
+  ],
+  "answer": 2,
+  "explain": "**內轉**看大拇指能往背上摸到第幾節。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "用角度",
+   "用角度",
+   "",
+   "用角度"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-limb-o56",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Type II displaced distal clavicle fracture的較合適的治療方式為何？",
+  "options": [
+   "Figure of 8 bandage",
+   "Brace",
+   "Open reduction and internal fixation",
+   "Distal clavicle resection"
+  ],
+  "answer": 2,
+  "explain": "遠端鎖骨第二型：韌帶斷了往上翹，**開刀固定**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "給中段的",
+   "不夠穩",
+   "",
+   "是關節炎才切"
+  ]
+ },
+ {
+  "id": "mk-limb-o58",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "關於Mid-shaft clavicle fracture的敘述，何者為非？",
+  "options": [
+   "大部分的病人需要手術治療",
+   "保守治療以八字繃帶（Figure of 8）為主要的固定方式",
+   "手術治療中鋼板或骨髓內釘均可以使用",
+   "骨折癒合期為4～8星期"
+  ],
+  "answer": 0,
+  "explain": "鎖骨中段**大多不用開刀**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o53",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "以下何者不是mid shaft clavicle fracture手術的indication？",
+  "options": [
+   "Far-displaced with skin tenting",
+   "Comminuted fracture",
+   "Mid shaft clavicle fracture with scapular neck fracture",
+   "Open fracture"
+  ],
+  "answer": 1,
+  "explain": "單純粉碎不一定要開；**皮膚快頂破、開放性、合併肩胛頸**才要。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-limb-o59",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "AC dislocation（Acromioclavicular dislocation）的敘述，何者為非？",
+  "options": [
+   "Type I, II皆不需手術",
+   "Type III皆需手術治療",
+   "手術固定可做Coracoclavicular Fixation",
+   "Type V定義為100%～300%的移位"
+  ],
+  "answer": 1,
+  "explain": "AC 第三型**多半先不開**；第四到六型才開。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o181",
+  "source": "歷屆考古 100",
+  "num": 69,
+  "stem": "下列有關肩鎖關節脫臼的描述，何者錯誤？",
+  "options": [
+   "肩鎖關節脫臼是用Rockwood classification",
+   "因為是關節脫臼，所以每一種分類都需要開刀",
+   "肩鎖關節脫臼主要是因為coracoclavicular ligament受損",
+   "肩鎖關節脫臼的受傷機制為直接接觸撞擊"
+  ],
+  "answer": 1,
+  "explain": "AC 脫臼第一、二型**不開刀**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o177",
+  "source": "歷屆考古 100",
+  "num": 65,
+  "stem": "下列哪一個部分不屬於 superior shoulder suspensory complex？",
+  "options": [
+   "Scapular body",
+   "Coracoclavicular ligament",
+   "Distal clavicle",
+   "Acromial process"
+  ],
+  "answer": 0,
+  "explain": "上肩懸吊複合體是一個環：**遠端鎖骨、肩峰、喙突、關節盂、CC 和 AC 韌帶**，不含肩胛骨體。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-limb-o178",
+  "source": "歷屆考古 100",
+  "num": 66,
+  "stem": "利用鋼板手術治療鎖骨骨折常導致術後前胸的麻木感，主要原因是傷到哪一條表皮神經？",
+  "options": [
+   "Axillary nerve",
+   "Suprascapular nerve",
+   "Supraclavicular nerve",
+   "Intercostobrachial nerve"
+  ],
+  "answer": 2,
+  "explain": "鎖骨開刀後胸口麻：**鎖骨上神經**被切到。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "肩外側",
+   "肩胛上",
+   "",
+   "手臂內側"
+  ]
+ },
+ {
+  "id": "mk-limb-o179",
+  "source": "歷屆考古 100",
+  "num": 67,
+  "stem": "下列關於肩關節的描述，何者正確？",
+  "options": [
+   "肩關節脫臼多是後脫臼（posterior dislocation）",
+   "肩胛下肌（subscapularis）附著在肱骨上的大結節（great tuberosity）",
+   "近端肱骨骨折分類主要是使用Neer’s classification",
+   "老年人粉碎性近端肱骨骨折，現今治療方式主要以內固定為主，人工半肩關節置換術則沒有治療角色"
+  ],
+  "answer": 2,
+  "explain": "肱骨近端用 **Neer 分類**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "多是**前**脫臼",
+   "在**小**結節",
+   "",
+   "人工肩關節常用"
+  ]
+ },
+ {
+  "id": "mk-limb-o49",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Neer classification of proximal humeral fracture定義的移位標準，下列何者正確？",
+  "options": [
+   "1 cm 或 25 度",
+   "1 cm 或 45 度",
+   "1 mm 或 45 度",
+   "1 mm 或 25 度"
+  ],
+  "answer": 1,
+  "explain": "Neer：**移開 >1 公分或歪 >45 度**才算一個「部分」。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "角度要 45 度",
+   "",
+   "距離是 1 公分，不是 1 公釐",
+   "距離和角度都不對"
+  ]
+ },
+ {
+  "id": "mk-limb-o180",
+  "source": "歷屆考古 100",
+  "num": 68,
+  "stem": "肱骨骨幹骨折常合併哪一條神經受傷?",
+  "options": [
+   "Ulnar nerve",
+   "Radial nerve",
+   "Median nerve",
+   "Musculocutaneous nerve"
+  ],
+  "answer": 1,
+  "explain": "肱骨幹骨折傷**橈神經**：手腕垂下。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "肘內側",
+   "",
+   "肘前面",
+   "少"
+  ]
+ },
+ {
+  "id": "mk-limb-o57",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "以下何者不是Humeral shaft fracture手術的indication？",
+  "options": [
+   "Open fracture",
+   "合併橈神經受傷",
+   "> 30 degree angulation",
+   "合併需repair的vascular injury"
+  ],
+  "answer": 1,
+  "explain": "肱骨幹合併橈神經麻痺，**大多先觀察**（八成多會好）。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o115",
+  "source": "歷屆考古 100",
+  "num": 36,
+  "stem": "維持肩關節穩定性之構造，以下何者為非？",
+  "options": [
+   "肩旋轉袖肌及肩胛肌",
+   "肩盂唇構造",
+   "關節內正壓",
+   "肩關節韌帶"
+  ],
+  "answer": 2,
+  "explain": "關節裡是**負壓**在吸住，不是正壓。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-limb-o116",
+  "source": "歷屆考古 100",
+  "num": 37,
+  "stem": "肩旋轉袖肌（rotator cuff）不包括下列哪一條？",
+  "options": [
+   "棘下肌（infraspinatus muscle）",
+   "棘上肌（supraspinatus muscle）",
+   "肩胛下肌（subscapularis muscle）",
+   "大圓肌（teres major）"
+  ],
+  "answer": 3,
+  "explain": "旋轉袖四條：**棘上、棘下、小圓、肩胛下**（SITS）。大圓肌不是。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o117",
+  "source": "歷屆考古 100",
+  "num": 38,
+  "stem": "盂唇前後病變（superior labrum anterior and posterior, SLAP lesion）主要是哪條肌腱附著處受傷？",
+  "options": [
+   "肱長二頭肌",
+   "肱短二頭肌",
+   "棘上肌",
+   "肩胛下肌"
+  ],
+  "answer": 0,
+  "explain": "SLAP：盂唇上面，**二頭肌長頭**接的地方。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "接在喙突",
+   "接大結節",
+   "接小結節"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o118",
+  "source": "歷屆考古 100",
+  "num": 39,
+  "stem": "班卡氏病變（Bankart’s lesion）是下列哪一傷害所造成？",
+  "options": [
+   "旋轉袖肌斷裂",
+   "肩關節向前不穩定",
+   "肩關節向後不穩定",
+   "肩峰鎖骨關節脫臼"
+  ],
+  "answer": 1,
+  "explain": "Bankart：前下盂唇撕掉，**往前脫臼**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "會無力",
+   "",
+   "是反 Bankart",
+   "是撞到肩頂"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o119",
+  "source": "歷屆考古 100",
+  "num": 40,
+  "stem": "旋轉袖肌斷裂（Rotator cuff tear）主要會造成下列哪種問題？",
+  "options": [
+   "肩關節僵硬無法動彈",
+   "無法從側邊抬起手臂",
+   "肩關節反覆性脫臼",
+   "肩部嚴重疼痛"
+  ],
+  "answer": 1,
+  "explain": "旋轉袖斷：**手側舉不起來**、晚上痛。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "是冰凍肩",
+   "",
+   "是不穩定",
+   "會痛，但主要是舉不起來"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o120",
+  "source": "歷屆考古 100",
+  "num": 41,
+  "stem": "有關肩夾擊症候群（Shoulder impingement），以下何者為是？",
+  "options": [
+   "以肩盂下夾擊最常見",
+   "主要原因為肩峰鎖骨關節骨刺",
+   "嚴重時會合併旋轉肌袖破裂",
+   "可反覆施打類固醇來解決"
+  ],
+  "answer": 2,
+  "explain": "夾擊久了會把**旋轉袖磨破**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "是肩峰**下**",
+   "是肩峰前緣骨刺",
+   "",
+   "打太多會讓肌腱變脆"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o196",
+  "source": "歷屆考古 100",
+  "num": 92,
+  "stem": "有關冰凍肩（Adhesive capsulitis），以下何者為非？",
+  "options": [
+   "發生原因大多是idiopathic。",
+   "次發性原因常是postsurgical或是posttraumatic。",
+   "女性有糖尿病患者很少發生。",
+   "大多採保守復健治療即可。"
+  ],
+  "answer": 2,
+  "explain": "冰凍肩**糖尿病女性很常見**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o197",
+  "source": "歷屆考古 100",
+  "num": 94,
+  "stem": "關於旋轉肌腱損傷（rotator cuff tear）的敘述，以下何者為是？",
+  "options": [
+   "外因性常來自於肌腱本身退化所致。",
+   "不會有夜痛症狀。",
+   "雙排縫合（double-row）的生物力學強度比單排（single-row）強。",
+   "合併二頭肌腱損傷必須做二頭肌肌腱固定術。"
+  ],
+  "answer": 2,
+  "explain": "雙排縫合**比較牢**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "退化是**內因**",
+   "晚上很痛",
+   "",
+   "不一定"
+  ]
+ },
+ {
+  "id": "mk-limb-o195",
+  "source": "歷屆考古 100",
+  "num": 91,
+  "stem": "有關胸大肌斷裂，以下何者為非？",
+  "options": [
+   "以重量訓練最為常見，尤其是臥推（bench press）動作。",
+   "在急性發生斷裂時，患者往往是在運動時聽見「啪」一聲後，伴隨劇痛以及無力。",
+   "類固醇的使用會使得胸大肌肌腱強度上升，減少斷裂的可能性。",
+   "若肌腱斷裂回縮至乳頭內側可能需要異體肌腱移植。"
+  ],
+  "answer": 2,
+  "explain": "類固醇讓肌腱**變脆**，胸大肌更容易斷。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o77",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "What is the most common cause of poor outcomes in patients who undergo total shoulder arthroplasty?",
+  "options": [
+   "Loosening of the humeral component",
+   "Loosening of the glenoid component",
+   "Infection",
+   "Brachial plexus injury",
+   "Rotator cuff tear"
+  ],
+  "answer": 1,
+  "explain": "人工肩失敗最多是**關節盂那邊鬆掉**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "較少",
+   "",
+   "較少",
+   "少",
+   "也有"
+  ],
+  "zh": "全人工肩關節預後不好最常見的原因？",
+  "ozh": [
+   "肱骨側鬆脫",
+   "關節盂側鬆脫",
+   "感染",
+   "臂神經叢損傷",
+   "旋轉袖撕裂"
+  ]
+ },
+ {
+  "id": "mk-limb-o113",
+  "source": "歷屆考古 100",
+  "num": 34,
+  "stem": "投手的肘部受傷最常發生在以下那些構造？",
+  "options": [
+   "外側側韌帶斷裂",
+   "內側側韌帶斷裂",
+   "肘關節脫臼",
+   "前臂伸展肌鍵纖維斷裂"
+  ],
+  "answer": 1,
+  "explain": "投手肘：**內側（尺側）副韌帶**，要 Tommy John 手術。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "少",
+   "",
+   "少",
+   "是網球肘"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o122",
+  "source": "歷屆考古 100",
+  "num": 43,
+  "stem": "小聯盟手肘（Little league elbow）主要的問題在：",
+  "options": [
+   "肱骨內髁生長板受力過大",
+   "肘關節內側韌帶斷裂",
+   "肘關節脫臼不穩定",
+   "肱骨外髁壓力性骨折"
+  ],
+  "answer": 0,
+  "explain": "小聯盟肘：小孩**內上髁的生長板**被拉。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "大人才斷韌帶",
+   "少",
+   "在內側"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o121",
+  "source": "歷屆考古 100",
+  "num": 42,
+  "stem": "網球肘（tennis elbow）主要是什麼問題造成？",
+  "options": [
+   "前臂伸展肌鍵群附著處發炎",
+   "錢幣尺骨神經壓迫",
+   "肘關節韌帶發炎",
+   "肱骨外髁破裂"
+  ],
+  "answer": 0,
+  "explain": "網球肘在**外側**（伸腕肌起點 ECRB）；高爾夫肘在內側。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "是肘隧道",
+   "不是",
+   "不是骨折"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o231",
+  "source": "歷屆考古 102",
+  "num": 9,
+  "stem": "板機指(Trigger finger)主要是什麽問題?",
+  "options": [
+   "掌部屈曲肌腱狹窄性腱鞘炎",
+   "掌指關節韌帶拉傷",
+   "掌部屈曲肌腱攣縮",
+   "指間關節變形僵硬"
+  ],
+  "answer": 0,
+  "explain": "板機指：**A1 滑車變窄**，屈肌腱卡住。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "是扭傷",
+   "肌腱沒有攣縮；掌腱膜攣縮才是 Dupuytren",
+   "是關節炎"
+  ]
+ },
+ {
+  "id": "mk-limb-o112",
+  "source": "歷屆考古 100",
+  "num": 33,
+  "stem": "腕隧道症候群carpal tunnel syndrome主要壓迫哪一條神經？",
+  "options": [
+   "橈神經",
+   "尺神經",
+   "正中神經",
+   "肌皮神經"
+  ],
+  "answer": 2,
+  "explain": "腕隧道壓**正中神經**：大拇指到無名指一半麻，晚上醒來甩手。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "手腕垂",
+   "小指麻",
+   "",
+   "前臂外側"
+  ]
+ },
+ {
+  "id": "mk-limb-o114",
+  "source": "歷屆考古 100",
+  "num": 35,
+  "stem": "肘關節脫臼（elbow dislocation）復位後穩定，固定在什麼姿勢？",
+  "options": [
+   "肘伸直固定6週後開始活動",
+   "肘彎曲90度固定3周即可開始活動",
+   "打石膏在肘彎曲下固定8週",
+   "不必限制肘關節動作"
+  ],
+  "answer": 1,
+  "explain": "肘脫臼復位後彎 **90 度、別超過 3 週**，不然會僵。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "伸直容易再脫",
+   "",
+   "太久會僵",
+   "一開始要保護"
+  ]
+ },
+ {
+  "id": "mk-limb-o52",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "最常見的elbow dislocation方向為何？",
+  "options": [
+   "Anterior",
+   "Posterior",
+   "Medial",
+   "Lateral"
+  ],
+  "answer": 1,
+  "explain": "肘多往**後**脫臼。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "前脫位少見",
+   "",
+   "少見",
+   "少見"
+  ]
+ },
+ {
+  "id": "mk-limb-o185",
+  "source": "歷屆考古 100",
+  "num": 73,
+  "stem": "下列關於肘關節的敘述，何者正確？",
+  "options": [
+   "肘關節脫臼多是外脫（lateral dislocation）",
+   "肘關節非常不容易僵硬，可以用石膏固定四周以上幫助癒合",
+   "從背側手術進入肘關節時，須小心不要傷到正中神經（median nerve）",
+   "尺骨鷹嘴突（olecranon）是肱三頭肌的附著點"
+  ],
+  "answer": 3,
+  "explain": "肱三頭肌接在**鷹嘴**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "多是**後**脫臼",
+   "非常容易僵硬",
+   "背側要小心**尺神經**",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o50",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "橈骨骨折合併遠端橈尺關節脫臼（distal radioulnar dislocation）為下列何種骨折？",
+  "options": [
+   "Galleazi fracture",
+   "Monteggia fracture",
+   "Barton’s fracture",
+   "Boxer’s fracture"
+  ],
+  "answer": 0,
+  "explain": "**Galeazzi**：橈骨斷＋遠端橈尺脫；**Monteggia**：尺骨斷＋橈骨頭脫。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "尺骨斷",
+   "橈骨關節面邊緣",
+   "第五掌骨頸"
+  ]
+ },
+ {
+  "id": "mk-limb-o183",
+  "source": "歷屆考古 100",
+  "num": 71,
+  "stem": "下列敘述何者錯誤？",
+  "options": [
+   "橈骨比尺骨較容易有開放性骨折",
+   "現今橈骨骨幹骨折治療仍以鋼板固定為主流",
+   "Galeazzi fracture是指遠端橈骨骨折合併遠端橈尺關節（Distal radioulnar joint）脫臼",
+   "Monteggia fracture是指近端尺骨骨折合併肘關節脫臼"
+  ],
+  "answer": 0,
+  "explain": "尺骨就在皮下，**尺骨較容易開放性**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o51",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "關於Mason type II displaced radial head fracture較合適的治療方式為何？",
+  "options": [
+   "以石膏做保守治療",
+   "Radial head excision",
+   "Open reduction and internal fixation",
+   "Bone graft surgery"
+  ],
+  "answer": 2,
+  "explain": "橈骨頭骨折 Mason II：移位明顯、卡住轉動就**開刀固定**；移位很小、轉得動可以先用吊帶、早點動。I 早點動，III 換人工或切除。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "是第一型",
+   "是第三型",
+   "",
+   "不是"
+  ]
+ },
+ {
+  "id": "mk-limb-o184",
+  "source": "歷屆考古 100",
+  "num": 72,
+  "stem": "下列何者關於橈骨頭（radius head）骨折敘述，何者正確？",
+  "options": [
+   "常用的分類是Mayo classification",
+   "橈骨頸附近有前骨間神經（anterior interosseous nerve）通過，手術中須小心避免傷到",
+   "以鋼板固定橈骨頭骨折，術中須將鋼板放置在safe zone避免造成腕部旋前旋後功能影響",
+   "現今骨科界還沒有可以置換橈骨頭的人工關節"
+  ],
+  "answer": 2,
+  "explain": "鋼板要放在**安全區**，才不會卡住前臂旋轉。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "用 Mason",
+   "是**後**骨間神經",
+   "",
+   "有人工橈骨頭"
+  ]
+ },
+ {
+  "id": "mk-limb-o186",
+  "source": "歷屆考古 100",
+  "num": 74,
+  "stem": "25 歲男性車禍，X 光見右橈骨頭粉碎性骨折及右遠端橈尺關節脫臼。最可能的診斷為何？",
+  "options": [
+   "Holstein-Lewis Fractures",
+   "Chuffeur fracture",
+   "Terrible triad of elbow",
+   "Essex-Lopresti injury"
+  ],
+  "answer": 3,
+  "explain": "**Essex-Lopresti**：橈骨頭碎＋骨間膜裂＋遠端橈尺脫。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "肱骨遠端＋橈神經",
+   "橈骨莖突",
+   "肘脫臼＋橈骨頭＋冠狀突",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o54",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Colles’ fracture為何種形式的骨折？",
+  "options": [
+   "Extra-articular distal radial fracture with dorsal displacement",
+   "Extra-articular distal radial fracture with volar displacement",
+   "Intra-articular distal radial fracture with dorsal displacement",
+   "Intra-articular distal radial fracture with volar displacement"
+  ],
+  "answer": 0,
+  "explain": "**Colles**：手掌撐地，遠端往**背側**翹、關節外。往掌側是 Smith。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "是 Smith",
+   "關節外",
+   "是 Barton"
+  ]
+ },
+ {
+  "id": "mk-limb-o55",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "有關遠端橈骨與橈尺關節的正常解剖標準，何者為非？",
+  "options": [
+   "Radial height 11-12 mm",
+   "Radial inclination 23 degree",
+   "Volar tilting 11-12 degree",
+   "Ulnar height 5-10mm"
+  ],
+  "answer": 3,
+  "explain": "正常橈骨比尺骨高：高 11–12 mm、斜 23°、往掌側 11–12°；**尺骨差約 0**，不是 5–10 mm。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o182",
+  "source": "歷屆考古 100",
+  "num": 70,
+  "stem": "下面有關於遠端肱骨骨折的治療，何者錯誤？",
+  "options": [
+   "鋼板架設方式有Orthogonal和Parallel兩種",
+   "所有手術都必須做鷹嘴突截骨術（olecranon osteotomy）來幫助處理骨折",
+   "靠近遠端關節面骨折處，盡量架設最多的鋼釘，可以增加關節面處的穩定度",
+   "如果術前X-ray無法清楚呈現遠端肱骨骨折型態，可以安排電腦斷層（Computed Tomography）協助診斷治療"
+  ],
+  "answer": 1,
+  "explain": "不是每個都要**截鷹嘴**，看骨折有沒有進關節。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o198",
+  "source": "歷屆考古 100",
+  "num": 100,
+  "stem": "關於Baseball finger（Mallet finger）的敘述，以下何者為非?",
+  "options": [
+   "末端伸肌腱（terminal extensor tendon）在末端指骨（distal phalanx）的扯離。",
+   "受傷的型式常是當指頭伸直時，突然大力的彎曲動作而造成。",
+   "造成末端指尖關節（DIP）的過度伸直。",
+   "伸直支架固定（extensor splinting）常可以有效治療。"
+  ],
+  "answer": 2,
+  "explain": "槌狀指是**伸不直**（垂下來），不是過度伸直。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o70",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "About injury mechanism over hand, which is wrong?",
+  "options": [
+   "A bite to the hand conveys a high risk of developing infection.",
+   "A history of a missed tackle (‘grabbing a jumper’) may cause a flexor tendon injury.",
+   "Blunt trauma causes quite different injuries to penetrating trauma",
+   "A history of dislocation and reduction before presentation is not important, as this may be detected on examination easily."
+  ],
+  "answer": 3,
+  "explain": "有沒有**脫臼過再推回去**很重要，X 光可能看起來正常。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "手部受傷機轉，哪句錯？",
+  "ozh": [
+   "被咬傷容易感染",
+   "抓球衣沒抓好可能傷屈肌腱",
+   "鈍傷和穿刺傷很不同",
+   "就診前脫臼又復位的病史不重要，檢查就看得出來"
+  ]
+ },
+ {
+  "id": "mk-limb-o66",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The position of immobilization of hand is important. Which is wrong?",
+  "options": [
+   "The ‘safe’ position of the hand is designed to prevent joint contractures.",
+   "The ‘safe’ position of the hand keeps the MCP joint collateral ligaments on stretch and prevents volar plate contraction.",
+   "The duration of full immobilization of hand is much more than for other area fractures usually.",
+   "Early movement of the hand is promoted through exercise and dynamic splints."
+  ],
+  "answer": 2,
+  "explain": "手**固定越短越好**，不然會僵。安全姿勢：手腕伸 20–30°、MCP 彎 70–90°、手指伸直。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "手的固定姿勢，哪句錯？",
+  "ozh": [
+   "安全姿勢是為了防攣縮",
+   "安全姿勢讓 MCP 側韌帶維持拉長",
+   "手完全固定的時間通常比其他部位長很多",
+   "用運動和動態副木促進早期活動"
+  ]
+ },
+ {
+  "id": "mk-limb-o67",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which is true about physical examination for hand?",
+  "options": [
+   "Sensation and circulation",
+   "Range of motion",
+   "Resisted movement",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "手要看**感覺、血流、活動、力量**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "要",
+   "要",
+   "要",
+   ""
+  ],
+  "zh": "手部理學檢查要做什麼？",
+  "ozh": [
+   "感覺和循環",
+   "活動範圍",
+   "抗阻力動作",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "mk-limb-o80",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "An opposable thumb separates human from other animals. The ‘basal joint’ serves as a stabilizer of the thumb, and arthritis is therefore common. Which carpal bone is affected in basal joint arthritis?",
+  "options": [
+   "Scaphoid",
+   "Trapezium",
+   "Trapezoid",
+   "Triquetrum",
+   "Lunate"
+  ],
+  "answer": 1,
+  "explain": "大拇指基部關節炎在**大多角骨（trapezium）**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "骨折最多",
+   "",
+   "在旁邊",
+   "在小指側",
+   "會壞死"
+  ],
+  "zh": "大拇指基底關節炎影響哪一塊腕骨？",
+  "ozh": [
+   "舟狀骨",
+   "大多角骨",
+   "小多角骨",
+   "三角骨",
+   "月狀骨"
+  ]
+ },
+ {
+  "id": "mk-limb-o136",
+  "source": "歷屆考古 100",
+  "num": 63,
+  "stem": "肘關節的骨化中心，發育上下列哪一個會第一個出現？",
+  "options": [
+   "Olecranon",
+   "Radial head",
+   "Capitellum",
+   "Lateral epicondyle"
+  ],
+  "answer": 2,
+  "explain": "手肘骨化順序 CRITOE：**Capitellum（1 歲）**、橈骨頭、內上髁、滑車、鷹嘴、外上髁。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "第五",
+   "第二",
+   "",
+   "最後"
+  ]
+ },
+ {
+  "id": "mk-limb-o42",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "股骨頸骨折（femoral neck fracture）所造成的併發症中，下列何者最為罕見？",
+  "options": [
+   "腳長不等（leg length discrepancy）",
+   "骨折不癒合（nonunion）",
+   "坐骨神經（sciatic nerve）損傷",
+   "股骨頭之缺血性壞死（avascular necrosis of femoral head）"
+  ],
+  "answer": 2,
+  "explain": "股骨頸骨折：**壞死、不癒合、腳短**常見；坐骨神經很少（是髖後脫臼）。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o43",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "70 歲男性跌倒，移位性股骨頸骨折 Garden 第三型。最適當的治療為何？",
+  "options": [
+   "牽引6週",
+   "開刀鋼釘固定",
+   "人工髖關節置換",
+   "包覆人形石膏"
+  ],
+  "answer": 2,
+  "explain": "老人、移位的（Garden III、IV）：**換人工髖關節**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "躺著會肺炎、褥瘡",
+   "壞死率高，給年輕人",
+   "",
+   "不用這個"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-limb-o171",
+  "source": "歷屆考古 100",
+  "num": 42,
+  "stem": "下列有關股骨轉子間骨折的描述，何者錯誤？",
+  "options": [
+   "只要病人內科情況穩定時，即應進行手術內固定治療",
+   "容易有不癒合及股骨頭缺血性壞死的併發症",
+   "較常發生於年紀大者",
+   "可能同時伴有遠端橈骨骨折及近端肱骨骨折"
+  ],
+  "answer": 1,
+  "explain": "轉子間**血流好**，很少壞死；股骨頸才會。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o174",
+  "source": "歷屆考古 100",
+  "num": 45,
+  "stem": "下列有關轉子間骨折（intertrochanteric fracture）之敘述，何者最正確？",
+  "options": [
+   "此類骨折屬於關節囊內骨折（intracapsular fracture）",
+   "reverse oblique 形式之骨折屬於不穩定骨折",
+   "穩定之骨折以非手術治療為原則",
+   "不穩定且移位之骨折以人工半髖關節置換術（hemiarthroplasty）為治療原則"
+  ],
+  "answer": 1,
+  "explain": "**反斜（reverse oblique）** 不穩定，用長髓內釘。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "是關節囊**外**",
+   "",
+   "也要開刀，早點下床",
+   "用內固定，不是換關節"
+  ]
+ },
+ {
+  "id": "mk-limb-o170",
+  "source": "歷屆考古 100",
+  "num": 41,
+  "stem": "下列關於股骨幹骨折（femoral shaft fracture）的敘述何者為是？",
+  "options": [
+   "Femoral shaft 定義為 lesser trochanter 以下 2 cm 到 adductor tubercle 之間",
+   "Femoral shaft fracture 的病人會增加life threatening injury的risk，例如pulmonary complication, ARDS and mortality",
+   "同側合併 femoral neck fracture 一般小於 1%",
+   "幾乎不會合併膝韌帶損傷"
+  ],
+  "answer": 1,
+  "explain": "股骨幹斷會流 1–1.5 公升血，還會**脂肪栓塞、ARDS**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "是小轉子下 5 公分",
+   "",
+   "約 2–9%，常漏診",
+   "常合併"
+  ]
+ },
+ {
+  "id": "mk-limb-o168",
+  "source": "歷屆考古 100",
+  "num": 35,
+  "stem": "下列有關骨盆骨折的敘述，何者錯誤？",
+  "options": [
+   "恥骨聯合（Pubic Symphysis）的位移達到2.5公分才需要手術固定",
+   "骨盆骨折屬於重大撞擊傷，常合併腹腔及泌尿道傷害，與其他科聯合治療非常重要",
+   "嚴重的骨盆骨折會大量失血，因此必須緊急進行開放性復位及內固定",
+   "髖臼骨折會傷到關節面，容易造成創傷性關節炎"
+  ],
+  "answer": 2,
+  "explain": "骨盆流血先**骨盆帶、外固定、栓塞**，不是馬上打開固定。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o169",
+  "source": "歷屆考古 100",
+  "num": 39,
+  "stem": "哪一組骨折部位和分類是錯誤的？",
+  "options": [
+   "Distal femoral fracture：Judet and Letournel",
+   "Femoral neck fracture：Garden",
+   "Ankle fracture：Lauge-Hansen",
+   "Pelvic fracture：Young-Burgess"
+  ],
+  "answer": 0,
+  "explain": "**Judet–Letournel 是髖臼**，不是股骨遠端。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o11",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "人體下肢從股骨頭經過膝中心到踝中心的力學軸心線稱為Mechanical axis，若此軸心線通過膝關節的外側而非中央稱膝關節為：",
+  "options": [
+   "正常",
+   "外翻膝",
+   "內翻膝（O 型腿）",
+   "後曲膝"
+  ],
+  "answer": 1,
+  "explain": "力線從膝的**外側**過：膝往內靠，**外翻膝（X 型腿）**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "從中間過",
+   "",
+   "力線在內側",
+   "看側面"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-limb-o73",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "What ligament is the primary restraint to applied valgus loading of the knee?",
+  "options": [
+   "Medial meniscus",
+   "Posterior cruciate ligament (PCL)",
+   "Superficial medial collateral ligament (MCL)",
+   "Popliteal tendon",
+   "Posteromedial capsule"
+  ],
+  "answer": 2,
+  "explain": "擋住膝往外掰（外翻）的是**淺層內側副韌帶**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "第二",
+   "擋脛骨後移",
+   "",
+   "外側",
+   "第二"
+  ],
+  "zh": "限制膝外翻的主要韌帶？",
+  "ozh": [
+   "內側半月板",
+   "後十字韌帶",
+   "淺層內側副韌帶",
+   "膕肌腱",
+   "後內側關節囊"
+  ]
+ },
+ {
+  "id": "mk-limb-o97",
+  "source": "歷屆考古 100",
+  "num": 11,
+  "stem": "關於內側副韌帶損傷（MCL injury），下列敘述何者為非？",
+  "options": [
+   "第一度的損傷可以在忍受範圍內的承受身體重量",
+   "第二度的損傷建議採取膝關節護具治療",
+   "關於第三度內側副韌帶單獨損傷可採非手術治療",
+   "內側副韌帶是不會癒合的韌帶損傷，須儘快採取手術治療"
+  ],
+  "answer": 3,
+  "explain": "MCL **自己會好**，用護具；很少單獨開。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o98",
+  "source": "歷屆考古 100",
+  "num": 12,
+  "stem": "關於前十字韌帶斷裂（ACL tear）的手術治療條件（surgical indication），下列敘述何者為非？",
+  "options": [
+   "多數人需要手術來維持足夠膝關節功能及減少不穩定",
+   "持續膝關節不穩定",
+   "合併有半月板損傷時，僅修復半月板即可",
+   "無法藉由其他方式來改善活動時"
+  ],
+  "answer": 2,
+  "explain": "ACL 斷又修半月板，**ACL 也要重建**，不然會再破。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o99",
+  "source": "歷屆考古 100",
+  "num": 13,
+  "stem": "下列何者不是前十字韌帶斷裂（ACL tear）的理學檢查？",
+  "options": [
+   "Lachman test",
+   "Valgus stress test",
+   "Pivot-shift test",
+   "Anterior drawer test"
+  ],
+  "answer": 1,
+  "explain": "Valgus test 是看 **MCL**。ACL：**Lachman（最準）、pivot-shift、前抽屜**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o193",
+  "source": "歷屆考古 100",
+  "num": 83,
+  "stem": "關於前十字韌帶損傷的敘述，下列何者為非？",
+  "options": [
+   "有30-50%的機率可聽到「啪」聲。",
+   "前十字韌帶主要為限制脛骨後移。",
+   "女性運動員在非接觸性傷害中有較高比例多於男性運動員。",
+   "理學檢查是Lachman test及Pivot-shift test。"
+  ],
+  "answer": 1,
+  "explain": "ACL 是擋脛骨往**前**；PCL 擋往後。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-limb-o100",
+  "source": "歷屆考古 100",
+  "num": 14,
+  "stem": "前十字韌帶重建手術的韌帶選擇，下列何者為非？",
+  "options": [
+   "髕骨肌腱韌帶（Bone-patellar tendon bone graft）",
+   "膕肌腱韌帶（Hamstring tendon graft）",
+   "股四頭肌腱韌帶（Quadriceps tendon graft）",
+   "掌長肌腱（Palmaris longus tendon graft）"
+  ],
+  "answer": 3,
+  "explain": "ACL 用**髕腱、膕旁肌腱、股四頭肌腱**；掌長肌太細。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o101",
+  "source": "歷屆考古 100",
+  "num": 15,
+  "stem": "後十字韌帶斷裂（PCL tear）的機轉，下列何者為真？",
+  "options": [
+   "膝屈曲、足蹠屈時跌倒",
+   "膝關節過度伸張",
+   "車禍時儀表板撞擊",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "PCL：**儀表板撞、跪著跌、過度伸直**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "會",
+   "會",
+   "會",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o102",
+  "source": "歷屆考古 100",
+  "num": 16,
+  "stem": "關於盤狀半月軟骨（discoid meniscus），下列何者敘述為真？",
+  "options": [
+   "大多發生於西方人，約佔 15%",
+   "內側比較常見",
+   "雙側發生約佔 25%",
+   "Watanabe type II 是 complete type"
+  ],
+  "answer": 2,
+  "explain": "盤狀半月板：**外側、亞洲人多**，兩側都有約兩成五。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "亞洲人多",
+   "在**外**側",
+   "",
+   "第一型才是完整型"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o103",
+  "source": "歷屆考古 100",
+  "num": 17,
+  "stem": "於 6 至 12 歲小朋友膝關節出現很明顯的響聲（popping sound），最有可能的原因為何？",
+  "options": [
+   "前十字韌帶斷裂 ACL tear",
+   "後十字韌帶斷裂 PCL tear",
+   "內側副韌帶損傷 MCL tear",
+   "盤狀半月軟骨 Discoid meniscus"
+  ],
+  "answer": 3,
+  "explain": "小孩膝蓋**喀一聲、沒受傷**：盤狀半月板。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "小孩少",
+   "少",
+   "少",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o104",
+  "source": "歷屆考古 100",
+  "num": 18,
+  "stem": "何為腸脛束症候群（Iliotibial band syndrome），下列何者敘述為非？",
+  "options": [
+   "腸脛束於外側股骨踝間過度摩擦",
+   "膝彎曲及伸直時在外側處疼痛",
+   "大多數須手術治療",
+   "常見於跑步及自行車運動"
+  ],
+  "answer": 2,
+  "explain": "髂脛束症候群**多半休息、拉筋**就好；跑者、騎車。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o194",
+  "source": "歷屆考古 100",
+  "num": 87,
+  "stem": "關於半月軟骨後角破裂的敘述，下列敘述何者為非？",
+  "options": [
+   "常發生在於半月軟骨的退化。",
+   "MRI在sagittal plane呈現Ghost shadow sign。",
+   "內翻變形小於3度，建議縫合治療。",
+   "若合併膝關節股骨髁壞死，建議縫合治療。"
+  ],
+  "answer": 3,
+  "explain": "已經**骨頭壞死**就不縫半月板了，要考慮換關節。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o233",
+  "source": "歷屆考古 102",
+  "num": 12,
+  "stem": "半月板（meniscus）的功能，下列何者為非？",
+  "options": [
+   "分散壓力吸震，減少關節接觸壓力",
+   "主動性穩定關節",
+   "增加關節的接合度與接觸面積",
+   "限制肢體的屈曲與伸直"
+  ],
+  "answer": 1,
+  "explain": "半月板是**被動**穩定；主動是肌肉。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-limb-o167",
+  "source": "歷屆考古 100",
+  "num": 34,
+  "stem": "下列有關脛骨平台骨折（tibial plateau fracture）的敘述，何者錯誤？",
+  "options": [
+   "常合併韌帶或半月板損傷",
+   "要注意是否有腓總神經和膕動脈損傷",
+   "電腦斷層可以幫助評估關節面",
+   "關節面下陷一公分以內，都可以用石膏保守治療"
+  ],
+  "answer": 3,
+  "explain": "脛骨平台骨折要不要開，看**膝蓋穩不穩、關節面掉多少、力線歪不歪**。掉 2–3 mm 以上就要認真考慮開刀，**一公分不能只打石膏**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "考古原本問「何者為真」但四個選項都有爭議，這裡依同樣考點改寫成問「何者錯」。"
+ },
+ {
+  "id": "mk-limb-o105",
+  "source": "歷屆考古 100",
+  "num": 19,
+  "stem": "運動造成的壓力性骨折（stress fracture）好發部位，下列何者為非？",
+  "options": [
+   "手腕舟狀骨（scaphoid）",
+   "脛骨中段（Tibia，M/3）",
+   "腓骨（fibula）",
+   "蹠骨（metatarsal）"
+  ],
+  "answer": 0,
+  "explain": "壓力性骨折在**脛骨、蹠骨、腓骨、足舟狀骨**；手的 scaphoid 不是。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o106",
+  "source": "歷屆考古 100",
+  "num": 20,
+  "stem": "關於足底筋膜炎（plantar fasciitis）的原因，下列何者為非？",
+  "options": [
+   "不尋常的高足弓變形，腳筋膜過度緊繃，加上受力不平均而發炎",
+   "運動量突然增加，超過足弓能承受的壓力而造成筋膜發炎",
+   "後脛神經跟骨分支神經嵌制（posterior tibial nerve entrapment）所致",
+   "足部過度承重，通常是因為肥胖或懷孕或長時間站立工作"
+  ],
+  "answer": 2,
+  "explain": "足底筋膜炎：**早上第一步最痛**，久站、胖、高足弓。神經夾住是跗隧道症候群。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o107",
+  "source": "歷屆考古 100",
+  "num": 21,
+  "stem": "關於Sever’s disease，下列何者敘述為非？",
+  "options": [
+   "是Achilles apophysitis",
+   "好發於8-15歲活動性強的小朋友",
+   "大多採取保守治療",
+   "若保守治療無效，可給予類固醇注射或手術治療"
+  ],
+  "answer": 3,
+  "explain": "Sever 病（跟骨骨突炎）休息就好，**不打類固醇、不開刀**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "mk-limb-o187",
+  "source": "歷屆考古 100",
+  "num": 75,
+  "stem": "下列關於踝關節骨折（ankle fracture）的敘述，何者正確？",
+  "options": [
+   "四條Syndesmotic ligament中，anterior inferior tibiofibular ligament（AITFL）比posterior inferior tibiofibular ligament（PITFL）更為強壯",
+   "Deltoid ligament的組成中，superficial portion 為內側韌帶主要的結構穩定韌帶",
+   "外側的fibular collateral ligament，anterior talofibular ligament為最強的韌帶",
+   "肥胖為ankle fracture的risk factor"
+  ],
+  "answer": 3,
+  "explain": "**胖**是踝骨折的危險。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "**後**下脛腓韌帶較強",
+   "是**深**層",
+   "它**最弱**，最常扭到",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o189",
+  "source": "歷屆考古 100",
+  "num": 77,
+  "stem": "下列關於rotational ankle fracture的敘述，何者正確？",
+  "options": [
+   "Lauge-Hansen classification是根據 fibular fracture的level來決定。",
+   "Lauge-Hansen classification中最常見的為Supination–External Rotation （SER）。",
+   "Danis-Weber classification中，disruption of the syndesmosis屬於type B。",
+   "若ankle fracture術後發生感染造成鋼板外露，因避免骨折發生移位，所以鋼板不用取出。"
+  ],
+  "answer": 1,
+  "explain": "Lauge–Hansen 最多是 **SER（旋後外轉）**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "那是 Danis–Weber",
+   "",
+   "type **C** 幾乎都斷，type B 有時也會斷，不能只靠這個分",
+   "感染就要處理，骨頭好了就拿掉"
+  ]
+ },
+ {
+  "id": "mk-limb-o188",
+  "source": "歷屆考古 100",
+  "num": 76,
+  "stem": "下列哪個檢查或影像出現時，要懷疑有 syndesmotic injury？",
+  "options": [
+   "X 光 tibiofibular overlap >10 mm",
+   "X 光 tibiofibular clear space <5 mm",
+   "Squeeze test呈陽性反應",
+   "X光上Talar tilt<2mm"
+  ],
+  "answer": 2,
+  "explain": "擠小腿**下面會痛（squeeze test）**：脛腓韌帶傷。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "正常",
+   "正常，>5–6 mm 才異常",
+   "",
+   "正常"
+  ]
+ },
+ {
+  "id": "mk-limb-o190",
+  "source": "歷屆考古 100",
+  "num": 78,
+  "stem": "下列關於Plafond（Pilon）fractures的敘述，何者正確？",
+  "options": [
+   "發生Pilon fractures大多為high-energy mechanisms，也經常合併其他部位受傷。",
+   "以受傷機轉區分，rotation比axial load更會造成soft tissue的受傷。",
+   "因Pilon fracture多半很嚴重，所以在骨折後應立即手術固定，不能有片刻的等待。",
+   "Ruedi and Allgower classification是根據關節面粉碎及移位程度來區分，其中又以type III的預後最好。"
+  ],
+  "answer": 0,
+  "explain": "Pilon：從高處掉下來的**大力量**，先外固定**等消腫**再開。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "軸向壓力傷得更兇",
+   "要等一兩週消腫",
+   "第三型最差"
+  ]
+ },
+ {
+  "id": "mk-limb-o191",
+  "source": "歷屆考古 100",
+  "num": 79,
+  "stem": "下列關於talus and calcaneus fractures的敘述，何者錯誤？",
+  "options": [
+   "Talus fracture為最常見的tarsal bone fractures。",
+   "根據 Hawkins classification，talus neck fracture 中，type IV 的 osteonecrosis 機率最高",
+   "calcaneus fractures分類中，Essex-lopresti classification是以 X-ray為基礎。",
+   "calcaneus fractures中，Böhler angle 正常範圍為20到40度。"
+  ],
+  "answer": 0,
+  "explain": "跗骨骨折最多是**跟骨**。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 B 寫「第四型 100% 會骨壞死」，那是舊課本的說法；新的統合分析約五成，所以改成「機率最高」。"
+ },
+ {
+  "id": "mk-limb-o79",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "According to the classification of joints, the ankle joint is a",
+  "options": [
+   "Hinge joint",
+   "Saddle joint",
+   "Gliding joint",
+   "Pivot joint",
+   "Condyloid joint"
+  ],
+  "answer": 0,
+  "explain": "踝是**鉸鏈**關節：主要上下動。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "",
+   "大拇指根",
+   "腕骨間",
+   "頸椎一二節",
+   "手腕"
+  ],
+  "zh": "踝關節屬於哪一種關節？",
+  "ozh": [
+   "鉸鏈關節",
+   "鞍狀關節",
+   "滑動關節",
+   "樞軸關節",
+   "髁狀關節"
+  ]
+ },
+ {
+  "id": "mk-limb-o81",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which description is true about Charcot joint?",
+  "options": [
+   "A type of secondary OA as a complication of syphilis",
+   "May occur in chronic diabetes patients with neuropathy",
+   "A semi-constrained knee prosthesis may be used because of instability",
+   "‘Neurotraumatic’ and ‘neurovascular’ may both play a role in its development",
+   "All of the above"
+  ],
+  "answer": 4,
+  "explain": "Charcot 關節：**沒感覺的關節被自己踩壞**，現在最多是糖尿病的腳，以前是梅毒。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "zh": "關於 Charcot 關節，哪句對？",
+  "ozh": [
+   "是梅毒併發的次發性關節炎",
+   "可見於慢性糖尿病神經病變",
+   "因為不穩，可用半限制型人工膝關節",
+   "神經創傷和神經血管兩種機制都可能",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "mk-limb-o228",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "急性運動傷害之處理包含下列哪些？",
+  "options": [
+   "冰敷（ice）",
+   "抬高（elevation）",
+   "壓迫（compression）",
+   "休息（rest）",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "急性受傷 **RICE**：休息、冰、壓、抬高。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   "是",
+   ""
+  ]
+ },
+ {
+  "id": "mk-limb-o230",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "有關運動傷害之處理原則，何者錯誤？",
+  "options": [
+   "早日消除症狀",
+   "預防併發症",
+   "只要不痛就要開始劇烈運動",
+   "重建運動功能",
+   "預防再度受傷"
+  ],
+  "answer": 2,
+  "explain": "不痛**也要慢慢加**，先有力氣和活動度。",
+  "tags": [
+   "上肢、下肢的傷和運動傷害"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
  }
 ]

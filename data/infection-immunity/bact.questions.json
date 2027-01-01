@@ -159,5 +159,345 @@
    "脫手套也會沾到。",
    "不是標準做法。"
   ]
+ },
+ {
+  "id": "ii-bact-o93",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which of the following clinical situations is least likely to require prophylactic antimicrobial therapy?",
+  "options": [
+   "patients with artificial heart valves undergo dental extractions",
+   "patient who complains of frequent respiratory illness",
+   "among individuals who are in close contact with tuberculosis",
+   "treatment prior to most surgical procedures"
+  ],
+  "answer": 1,
+  "explain": "常感冒**不用**預防性抗生素。人工瓣膜拔牙、大多數手術要。結核接觸者**先排除發病**，驗出潛伏感染、或是幼兒和免疫差的人，才吃預防藥。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一種情況最不需要預防性抗生素？",
+  "ozh": [
+   "人工心臟瓣膜者拔牙",
+   "常常呼吸道不舒服的人",
+   "和結核病人密切接觸者",
+   "大多數手術前"
+  ]
+ },
+ {
+  "id": "ii-bact-o40",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "40 歲女性高燒，右臂紅腫熱痛 3 天，抗生素後痊癒。最可能的病原是？",
+  "options": [
+   "Escherichia coli",
+   "Neisseria gonorrhoeae",
+   "Staphylococcus epidermidis",
+   "Streptococcus pyogenes",
+   "Clostridium tetani"
+  ],
+  "answer": 3,
+  "explain": "皮膚**紅腫熱痛＋高燒**，擴散快：化膿性鏈球菌（蜂窩性組織炎、丹毒）。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "腸道、泌尿",
+   "性病、關節",
+   "導管感染",
+   "",
+   "是痙攣"
+  ],
+  "zh": "40 歲女性高燒，右臂紅腫熱痛 3 天，抗生素後痊癒。最可能的病原是？",
+  "ozh": [
+   "大腸桿菌",
+   "淋病雙球菌",
+   "表皮葡萄球菌",
+   "化膿性鏈球菌",
+   "破傷風桿菌"
+  ],
+  "note": "回憶版 E 寫 Streptococcal erysipelas（是病名不是菌，和 D 重疊），所以換掉。"
+ },
+ {
+  "id": "ii-bact-o57",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "Which of the following infectious diseases is not caused by group A β-hemolytic streptococcus?",
+  "options": [
+   "Scarlet fever",
+   "Erysipelas",
+   "Pneumococcal pneumonia",
+   "Rheumatic fever"
+  ],
+  "answer": 2,
+  "explain": "肺炎鏈球菌是 **α 溶血**，不是 A 群。A 群：猩紅熱、丹毒、風濕熱、咽炎。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是 A 群 β 溶血鏈球菌造成？",
+  "ozh": [
+   "猩紅熱",
+   "丹毒",
+   "肺炎鏈球菌肺炎",
+   "風濕熱"
+  ]
+ },
+ {
+  "id": "ii-bact-o44",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "In the patients with streptococcal infection, pharyngitis complicated with peritonsillar abscess is called",
+  "options": [
+   "Ecthyma gangrenosum",
+   "Erysipelas",
+   "Impetigo",
+   "Quinsy sore throat"
+  ],
+  "answer": 3,
+  "explain": "鏈球菌咽炎＋**扁桃腺旁膿瘍**＝quinsy。聲音像含滷蛋、嘴巴張不開。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "綠膿桿菌",
+   "皮膚丹毒",
+   "膿痂疹",
+   ""
+  ],
+  "zh": "鏈球菌咽炎併扁桃腺旁膿瘍叫什麼？",
+  "ozh": [
+   "壞疽性膿瘡",
+   "丹毒",
+   "膿痂疹",
+   "扁桃腺周圍膿瘍（quinsy）"
+  ]
+ },
+ {
+  "id": "ii-bact-o42",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "40 歲男性左腿 6 年來逐漸腫大成象皮病，合併腹股溝淋巴結腫和陰囊水腫。最可能的病原是？",
+  "options": [
+   "Schistosoma mansoni",
+   "Echinococcus granulosus",
+   "Trichinella spiralis",
+   "Leishmania tropica",
+   "Wuchereria bancrofti"
+  ],
+  "answer": 4,
+  "explain": "腳慢慢腫成象腿、陰囊水腫：**班氏絲蟲**塞住淋巴。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "肝、門脈高壓",
+   "肝、肺水泡",
+   "肌肉痛、眼皮腫",
+   "皮膚潰瘍",
+   ""
+  ],
+  "zh": "40 歲男性左腿 6 年來逐漸腫大成象皮病，合併腹股溝淋巴結腫和陰囊水腫。最可能的病原是？",
+  "ozh": [
+   "曼氏血吸蟲",
+   "細粒棘球絛蟲",
+   "旋毛蟲",
+   "熱帶利什曼原蟲",
+   "班氏絲蟲"
+  ]
+ },
+ {
+  "id": "ii-bact-o41",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "農夫割傷 4 天後，臉和四肢肌肉持續痙攣。造成症狀的毒素作用是？",
+  "options": [
+   "Degradation of muscle cell membranes by phospholipase C",
+   "Inhibition of acetylcholine release at neuromuscular junctions",
+   "Stimulation of adenylate cyclase production",
+   "Cleavage of synaptobrevin in synaptic vesicles of neurons",
+   "Release of cytokine by T lymphocytes"
+  ],
+  "answer": 3,
+  "explain": "破傷風毒素**切斷 synaptobrevin**，抑制性神經放不出 GABA、glycine → 一直抽。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "是氣性壞疽",
+   "是肉毒",
+   "是霍亂",
+   "",
+   "是超級抗原"
+  ],
+  "zh": "農夫割傷 4 天後，臉和四肢肌肉持續痙攣。造成症狀的毒素作用是？",
+  "ozh": [
+   "磷脂酶 C 破壞肌細胞膜",
+   "抑制神經肌肉接合處放乙醯膽鹼",
+   "刺激 adenylate cyclase",
+   "切斷神經元突觸小泡的 synaptobrevin",
+   "T 細胞放出細胞激素"
+  ]
+ },
+ {
+  "id": "ii-bact-o43",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "32 歲男性喘 24 小時，兩側大量肋膜積液，微濁黃色，有很多嗜中性球。液體累積主要因為？",
+  "options": [
+   "Arteriolar vasoconstriction",
+   "Endothelial contraction",
+   "Neutrophil release of lysosomes",
+   "Inhibition of platelet adherence",
+   "Lymphatic obstruction"
+  ],
+  "answer": 1,
+  "explain": "發炎時小靜脈**內皮細胞縮起來、出現縫**，水和嗜中性球漏出來（滲出液）。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "會減少滲出",
+   "",
+   "會加重傷害，但不是主因",
+   "無關",
+   "會是乳糜，淋巴球多"
+  ],
+  "zh": "32 歲男性喘 24 小時，兩側大量肋膜積液，微濁黃色，有很多嗜中性球。液體累積主要因為？",
+  "ozh": [
+   "小動脈收縮",
+   "內皮細胞收縮",
+   "嗜中性球放出溶酶體",
+   "抑制血小板黏附",
+   "淋巴阻塞"
+  ]
+ },
+ {
+  "id": "ii-bact-o54",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "About the necrotizing enterocolitis, which of the following statement is wrong?",
+  "options": [
+   "The symptoms appear after enteral feeding",
+   "Platelet activating factor (PAF) could increase mucosa permeability in this disease",
+   "There are foci of mucosa or transmural coagulation necrosis, ulceration, bacterial colonization within the intestine wall",
+   "Gas within intestinal wall is usually noted at left colon, including the sigmoid colon and rectum"
+  ],
+  "answer": 3,
+  "explain": "壞死性腸炎最常在**迴腸末端、盲腸、右側大腸**。早產、開始喝奶後。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於壞死性腸炎，哪一句錯？",
+  "ozh": [
+   "開始喝奶後出現症狀",
+   "PAF 會讓黏膜通透性增加",
+   "有黏膜或全層凝固性壞死、潰瘍、細菌",
+   "腸壁氣體多在左側大腸（乙狀結腸、直腸）"
+  ]
+ },
+ {
+  "id": "ii-bact-o22",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "劉先生今年 60 歲，健康檢查時胸部 X 光片發現有一個 3 公分的結節在右肺中葉，他接受結節切除手術。檢查發現此結節有明顯界限及白色而軟的中心區。此結節細菌培養結果長出 Mycobacterium tuberculosis。下列何種病理變化最可能出現在此結節？",
+  "options": [
+   "乾酪性壞死（caseous necrosis）",
+   "凝固性壞死（coagulative necrosis）",
+   "脂肪壞死（fat necrosis）",
+   "液化性壞死（liquefactive necrosis）"
+  ],
+  "answer": 0,
+  "explain": "結核：中間**乾酪樣壞死**，外面肉芽腫。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "",
+   "是梗塞",
+   "是胰臟炎、乳房撞到",
+   "是腦、膿瘍"
+  ]
+ },
+ {
+  "id": "ii-bact-o28",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Endobronchial spreading of infectious agents causing upper respiratory tract and gastrointestinal tract infection is most likely to occur in the patients with which of the following?",
+  "options": [
+   "Miliary tuberculosis",
+   "Cavitary fibrocaseous tuberculosis",
+   "Cryptococcosis",
+   "Clostridial infection"
+  ],
+  "answer": 1,
+  "explain": "**有空洞**的結核，菌從支氣管咳出來、吞下去 → 喉、氣管、腸結核。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "是從血液散",
+   "",
+   "不是",
+   "不是"
+  ],
+  "zh": "病原經支氣管擴散，造成上呼吸道和腸胃道感染，最可能發生在？",
+  "ozh": [
+   "粟粒性結核",
+   "有空洞的纖維乾酪性結核",
+   "隱球菌病",
+   "梭菌感染"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ii-bact-o106",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "The action mechanism of rifampin involves the inhibition of",
+  "options": [
+   "Dihydrofolate reductase",
+   "Dihydropteroate synthetase",
+   "DNA-dependent RNA polymerase",
+   "D-alanine racemase"
+  ],
+  "answer": 2,
+  "explain": "**Rifampin** 擋細菌 **RNA polymerase**；尿和眼淚變橘、CYP 誘導。",
+  "tags": [
+   "細菌感染：敗血症、皮膚、毒素、結核"
+  ],
+  "why": [
+   "是 trimethoprim",
+   "是 sulfonamide",
+   "",
+   "是 cycloserine"
+  ],
+  "zh": "Rifampin 的機轉是抑制？",
+  "ozh": [
+   "二氫葉酸還原酶",
+   "二氫葉酸合成酶",
+   "DNA 依賴的 RNA 聚合酶",
+   "D-alanine racemase"
+  ],
+  "note": "回憶版其他選項的酵素名稱打錯，照藥理名稱改正。"
  }
 ]

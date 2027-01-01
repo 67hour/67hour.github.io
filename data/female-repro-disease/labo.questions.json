@@ -113,5 +113,276 @@
    "太早。",
    "無關。"
   ]
+ },
+ {
+  "id": "fr-labo-o4",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "The second stage of labor starts from ＿＿ to ＿＿?",
+  "options": [
+   "Braxton Hicks contraction, effective uterine contraction",
+   "Effective uterine contraction, full cervical dilatation",
+   "Full cervical dilatation, fetal expulsion",
+   "Fetal expulsion, placental delivery"
+  ],
+  "answer": 2,
+  "explain": "第一產程到**子宮頸全開**；第二到寶寶出來；第三到胎盤出來。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "還沒開始",
+   "是第一產程",
+   "",
+   "是第三產程"
+  ],
+  "zh": "第二產程從什麼時候到什麼時候？",
+  "ozh": [
+   "假性收縮到有效收縮",
+   "有效收縮到子宮頸全開",
+   "子宮頸全開到胎兒娩出",
+   "胎兒娩出到胎盤娩出"
+  ]
+ },
+ {
+  "id": "fr-labo-o54",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "A pregnant woman, G1P0, developed a first episode of genital herpes about 2 weeks before her due date and was treated. There is no lesion now. What is the appropriate way of delivery?",
+  "options": [
+   "vaginal delivery",
+   "cesarean section",
+   "depending on obstetric situation",
+   "give anti-virus agent, such as acyclovir",
+   "none of the above"
+  ],
+  "answer": 1,
+  "explain": "生產前 **6 週內第一次**得生殖器疱疹，媽媽還沒有抗體給寶寶，剖腹產。復發型沒有病灶可以自然產。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "寶寶會被感染",
+   "",
+   "要剖腹",
+   "要給，但還是剖腹",
+   "B 才對"
+  ],
+  "zh": "初產婦在預產期前約兩週第一次得到生殖器疱疹，治療後沒有病灶。適合怎麼生？",
+  "ozh": [
+   "自然產",
+   "剖腹產",
+   "看產科情況",
+   "給抗病毒藥",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "fr-labo-o89",
+  "source": "歷屆考古 103",
+  "num": 54,
+  "stem": "關於產後大出血的敘述何者正確？",
+  "options": [
+   "可給予肌肉注射 oxytocin 預防產後大出血",
+   "大部分的產後大出血和胎盤殘留有關",
+   "患者產後大出血不需考量產道裂傷的可能",
+   "罹患子癲前症的產婦產後如果有宮縮不良造成的大出血，應立即給予 methergin 靜脈注射，加強子宮收縮",
+   "剖腹產出血量大於 500 毫升時定義為產後大出血"
+  ],
+  "answer": 0,
+  "explain": "預防產後大出血：寶寶一出來就打 **oxytocin**。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "",
+   "大部分是**子宮收縮不良**",
+   "四個 T：收縮、裂傷、殘留、凝血",
+   "高血壓**不能用 methergine**",
+   "剖腹是 >1,000 毫升"
+  ],
+  "note": "新定義：不管怎麼生，失血 ≥1,000 毫升或有低血容症狀就算。"
+ },
+ {
+  "id": "fr-labo-o3",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Cardinal movements of labor and delivery include engagement , descent, ＿＿, ＿＿, ＿＿, ＿＿, delivery of anterior shoulder, delivery of posterior shoulder?",
+  "options": [
+   "Flexion, external rotation, extension, internal rotation",
+   "Flexion, internal rotation, extension, external rotation",
+   "Extension, internal rotation, flexion, external rotation",
+   "Extension, external rotation, flexion, internal rotation"
+  ],
+  "answer": 1,
+  "explain": "胎頭的動作：下來 → **屈 → 內轉 → 伸 → 外轉** → 肩膀。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "內轉在前",
+   "",
+   "先屈後伸",
+   "先屈後伸"
+  ],
+  "zh": "分娩的主要動作：進入骨盆、下降，接著依序是？",
+  "ozh": [
+   "屈、外轉、伸、內轉",
+   "屈、內轉、伸、外轉",
+   "伸、內轉、屈、外轉",
+   "伸、外轉、屈、內轉"
+  ]
+ },
+ {
+  "id": "fr-labo-o11",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Variable deceleration is caused by:",
+  "options": [
+   "Fetal head compression",
+   "Uteroplacental insufficiency",
+   "Cord compression",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "**V 型減速（variable）＝臍帶被壓**。早期＝壓頭；晚期＝胎盤沒氧。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "是早期減速",
+   "是晚期減速",
+   "",
+   "C 對"
+  ],
+  "zh": "變異性減速的原因是？",
+  "ozh": [
+   "胎頭受壓",
+   "子宮胎盤功能不足",
+   "臍帶受壓",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "fr-labo-o68",
+  "source": "歷屆考古 103",
+  "num": 26,
+  "stem": "Which of the following is incorrect for active management of third stage of labor?",
+  "options": [
+   "Give uterotonic shortly after delivery of infant",
+   "Controlled cord traction",
+   "Uterine massage before delivery of the placenta",
+   "Prevent postpartum hemorrhage"
+  ],
+  "answer": 2,
+  "explain": "第三產程主動處理：**給藥、輕拉臍帶**；子宮按摩是胎盤**出來後**才做。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於第三產程的積極處理，哪一個錯？",
+  "ozh": [
+   "胎兒出來後馬上給子宮收縮劑",
+   "控制性牽拉臍帶",
+   "胎盤出來前按摩子宮",
+   "預防產後大出血"
+  ]
+ },
+ {
+  "id": "fr-labo-o59",
+  "source": "歷屆考古 103",
+  "num": 12,
+  "stem": "Which type of forceps must be prepared for a vaginal breech delivery?",
+  "options": [
+   "Simpson",
+   "Kielland",
+   "DeLee",
+   "Piper",
+   "Tucker-McLane forceps"
+  ],
+  "answer": 3,
+  "explain": "臀位最後出來的頭用 **Piper** 產鉗。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "頭位，一般用",
+   "頭位，要轉的",
+   "頭位",
+   "",
+   "頭位"
+  ],
+  "zh": "臀位自然產要準備哪一種產鉗？"
+ },
+ {
+  "id": "fr-labo-o60",
+  "source": "歷屆考古 103",
+  "num": 13,
+  "stem": "The most common method of cesarean section is",
+  "options": [
+   "Classical",
+   "Low segment transverse",
+   "Low segment vertical",
+   "Extraperitoneal",
+   "latzko C/S"
+  ],
+  "answer": 1,
+  "explain": "剖腹產最常用**子宮下段橫切**：流血少、下次比較不會破。**古典式直切**（切到子宮上段）下次不能試自然產。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "下次會破，少用",
+   "",
+   "少用",
+   "很少用",
+   "很少用"
+  ],
+  "zh": "最常用的剖腹產方式是？",
+  "ozh": [
+   "古典式直切",
+   "下段橫切",
+   "下段直切",
+   "腹膜外",
+   "Latzko"
+  ]
+ },
+ {
+  "id": "fr-labo-o61",
+  "source": "歷屆考古 103",
+  "num": 14,
+  "stem": "Which statement about vacuum extraction is incorrect?",
+  "options": [
+   "Cervix full dilation",
+   "Bladder full",
+   "Halt traction when contraction is over",
+   "Halt the procedure if it is not progressing normally",
+   "Extractor and resuscitation equipment ready"
+  ],
+  "answer": 1,
+  "explain": "用真空吸引前要**先把膀胱導空**，子宮頸全開、頭夠低。",
+  "tags": [
+   "生產、胎兒心跳和產後出血"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "真空吸引分娩，哪一句不對？",
+  "ozh": [
+   "子宮頸全開",
+   "膀胱要脹滿",
+   "宮縮停就停止牽引",
+   "沒有進展就停止",
+   "準備好吸引器和新生兒急救設備"
+  ]
  }
 ]

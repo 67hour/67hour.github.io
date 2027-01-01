@@ -1,7 +1,7 @@
 > 選抗生素先猜**菌在哪、多半是誰**，再看**這個人能不能用**。免疫抑制劑看**擋在 T 細胞的哪一步**。
 ::story 每一種藥怎麼殺菌[[pharmacology/anti]]、免疫藥的機制[[pharmacology/immu]]。||臨床上到底先開哪一個？||下一科：胸腔和心臟[[cardiopulm-disease/hear]]。
 ::because 感染還不知道菌時，先用「猜的」藥（經驗性） > 培養和敏感試驗出來，換成最窄的（降階） > 太廣太久，好菌死光、抗藥菌長出來 > 所以剛好就好，不是愈強愈好
-依據：系上歷年共筆和考古，用自己的話重寫；考古的回憶題有錯的地方直接改對。診斷標準和用藥會更新，臨床以最新指引為準。這一章還沒有老師或醫師審過。
+依據：系上歷年共筆和考古，用自己的話重寫；考古題放原本的題目，答案有錯的已經改對，寫在備註。診斷標準和用藥會更新，臨床以最新指引為準。這一章還沒有老師或醫師審過。
 ## 1. 先猜菌
 | 感染 | 多半是 | 先用 |
 |---|---|---|
@@ -14,6 +14,7 @@
 | 腹腔內 | 腸菌＋厭氧 | 第三代頭孢素＋metronidazole |
 | 中性球低下發燒 | 綠膿桿菌 | **cefepime、piperacillin-tazobactam** |
 | 手術預防 | 金葡 | **cefazolin**，**切開前 60 分鐘內** |
+::pts |**Tigecycline** 躲得開**一般四環素**常見的兩種抗藥（專門排四環素的幫浦、保護核糖體的蛋白）。 || **Daptomycin 是讓**細菌膜去極化、漏鉀。肺炎不能用（被表面活性劑抓走）。 || **SMX＋TMP**：葉酸同一條路擋兩步，加乘。
 ::q ii-abxs-1
 ## 2. 遇到這隻菌，用這個
 | 菌 | 藥 |
@@ -27,6 +28,7 @@
 | 非典型 | macrolide、doxycycline、quinolone |
 | ***C. difficile*** | **口服** vancomycin（不吸收，留在腸子） |
 | 孕婦披衣菌 | azithromycin |
+::pts |Aminoglycoside **要氧氣才進得去**，對厭氧菌沒用；好氧 G(−) 桿菌才用。 || 炭疽：**ciprofloxacin**（doxycycline 也可以）。 || 退伍軍人菌躲在細胞裡：**azithromycin**（或 levofloxacin）。 || **Imipenem** 會被腎的 dehydropeptidase 分解，加 **cilastatin** 擋住。 || **Vancomycin 口服不吸收**，留在腸子裡殺難治梭菌。打針就到不了腸。 || 痲瘋：**dapsone、rifampin、clofazimine**；thalidomide 治痲瘋的結節性紅斑。 || 難治梭菌：口服 **vancomycin、fidaxomicin**；teicoplanin 口服也可以。 || VRE（VanA）連 **teicoplanin** 也沒用。用 linezolid、daptomycin、tigecycline。 || 綠膿桿菌：**抗綠膿的 penicillin**（carbenicillin、ticarcillin、piperacillin）、ceftazidime、cefepime、**imipenem、meropenem**。**Ertapenem 沒有綠膿**。 || 手術預防：**cefazolin**，劃刀前 1 小時內打。
 ## 3. 這個人能不能用
 | 狀況 | 避開 |
 |---|---|
@@ -39,12 +41,14 @@
 | 主動脈瘤、肌腱 | quinolone |
 **青黴素過敏**：和頭孢素真正交叉的不到 2%，看**側鏈像不像**；嚴重過敏的人要用 aztreonam（只和 ceftazidime 側鏈像）。
 ::vs 時間依賴|β-lactam：看**濃度超過 MIC 多久**，分多次或慢慢滴 || 濃度依賴|aminoglycoside、daptomycin：看**衝多高**，一天一次大劑量
+::pts |傷第八對腦神經的是 **aminoglycoside**；chloramphenicol 是**灰嬰症**。 || **Telithromycin**：QT 延長，心律不整不要用；重症肌無力也禁用。 || **Clindamycin** 最有名：殺光腸道厭氧菌，難治梭菌長起來。
 ::q ii-abxs-2,ii-abxs-3
 ## 4. 抗黴菌、抗病毒
 - 念珠菌菌血症：**echinocandin**（caspofungin，擋 β-(1,3)-glucan），拔中心導管、看眼底。
 - **侵襲性麴菌**：**voriconazole**（看到光會怪怪的）；halo sign。
 - 白黴（毛黴，糖尿病酮酸的鼻腦）：**amphotericin B＋清創**，voriconazole 沒用。
 - 流感 oseltamivir；HSV、VZV acyclovir；CMV ganciclovir（骨髓抑制）。
+::pts |**-buvir → NS5B**（聚合酶）；-previr → NS3/4A；-asvir → NS5A。 || **-fungin** 擋 β-(1,3)-葡聚糖合成：黴菌的細胞壁。 || **Ketoconazole** 擋人的類固醇合成：男性女乳、性慾低、腎上腺不足。
 ::q ii-abxs-4
 ## 5. 免疫抑制劑：擋哪一步
 ::flow 共刺激（訊號 2；訊號 1 是 T 細胞認出抗原）|**abatacept、belatacept**（蓋住 CD80／86，CD28 接不到） > calcineurin|**cyclosporine、tacrolimus** → 不能做 IL-2 > IL-2 接受器|**basiliximab**（擋 CD25） > mTOR|**sirolimus、everolimus** → 收到 IL-2 也不分裂 > DNA|**azathioprine、mycophenolate（擋 IMPDH）**
@@ -56,11 +60,13 @@
 | Mycophenolate | 腹瀉、血球低；致畸 |
 | Azathioprine | 骨髓；**和 allopurinol 一起會太強**；先驗 **TPMT、NUDT15** |
 | 類固醇 | 骨鬆、糖尿病、感染、股骨頭壞死 |
+::pts |**Mycophenolate**：擋 **IMP dehydrogenase**，淋巴球做不出 guanine。 || **Leflunomide**：擋 dihydroorotate dehydrogenase，做不出**嘧啶**。 || **Sirolimus** 接 FKBP12 → 擋 **mTOR**，IL-2 叫不動。Tacrolimus 也接 FKBP12，但擋 calcineurin。 || **Cyclophosphamide** 的代謝物 acrolein 傷膀胱 → 出血性膀胱炎；喝水、**mesna**。Allopurinol 會加重毒性。 || **Alemtuzumab** 抗 **CD52**：T、B 都有，全清掉。 || **類固醇**進細胞核，關掉發炎基因（NF-κB、細胞激素）。 || **CTLA4-Fc**（abatacept、belatacept）接走 B7，T 細胞少了第二個訊號 → 沒反應（anergy）。 || **Mycophenolic acid** 變成葡萄糖醛酸 → 膽汁 → 腸裡又拆開吸回來，作用變長。 || 類固醇是**變胖**（月亮臉、水牛肩），不是變瘦。 || **Cyclosporine** 擋 **calcineurin** → 做不出 IL-2。傷腎、高血壓、多毛、牙齦增生。 || 嚴重急性排斥：用**清 T 細胞的抗體**（課本寫 muromonab，現在用 ATG）。 || **Fingolimod**：擋 **S1P 受體**，淋巴球關在淋巴結出不來。 || MS 用 teriflunomide、fingolimod、glatiramer、interferon；**tofacitinib（JAK）是類風濕**。 || **Pembrolizumab** 擋 **PD-1**；atezolizumab 擋 PD-**L1**。 || **Basiliximab** 接 **IL-2 受體（CD25）**，換器官前先打。
 ::q ii-abxs-5
 ## 6. 類風濕用的生物製劑
 - 抗 TNF：**etanercept**（假的 TNF 受體，當誘餌）、infliximab、adalimumab。先驗結核、B 肝。
 - **tocilizumab** 擋 IL-6；**rituximab** 殺 CD20 B 細胞；JAK 抑制劑（tofacitinib）吃的，留意血栓、帶狀疱疹。
 - **leflunomide** 擋 dihydroorotate dehydrogenase（嘧啶），走腸肝循環所以很久；想快排掉用 cholestyramine。
+::pts |**Adalimumab**：抗 TNF-α 抗體。用前先查結核、B 肝。 || **Anakinra**：IL-1 受體拮抗劑。 || **Etanercept**：假的 TNF 受體，把 TNF-α 抓走。
 ::q ii-abxs-6
 ## 7. 臨床：老先生發燒又脖子硬
 ::case 70 歲男性發燒、頭痛、脖子硬一天，意識變差。腦脊髓液：白血球 3200（中性球 90%）、糖 20、蛋白 280。 || 為什麼要三種藥再加類固醇？順序呢？ || 中性球多、糖低，是細菌 > 大人最常是肺炎鏈球菌，有些對 ceftriaxone 抗藥，所以加 vancomycin > 超過 50 歲要防李斯特菌，頭孢素殺不到，所以加 ampicillin > 菌一死會放出碎片，腦更腫，先給 dexamethasone 壓住 || ceftriaxone＋vancomycin＋ampicillin，dexamethasone 在第一劑抗生素**前或同時**給。懷疑時不要為了等 CT 或腰椎穿刺拖延抗生素。 || 來源|

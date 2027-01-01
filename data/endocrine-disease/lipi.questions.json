@@ -113,5 +113,805 @@
    "是。",
    ""
   ]
+ },
+ {
+  "id": "en-lipi-o121",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "What is the sole protein to mediate LDL uptake by binding to LDL receptors?",
+  "options": [
+   "Apo AI",
+   "Apo AII",
+   "Apo B48",
+   "Apo B100",
+   "Apo C"
+  ],
+  "answer": 3,
+  "explain": "**Apo B100** 是 LDL 的車牌，LDL 受體認它。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "是 HDL 的",
+   "是 HDL 的",
+   "是乳糜微粒的",
+   "",
+   "C-II 是開 LPL 的"
+  ],
+  "zh": "LDL 靠哪一個蛋白和 LDL 受體結合？"
+ },
+ {
+  "id": "en-lipi-o96",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列敘述何者不正確？甲、11β-HSD2 可以在肝臟活化 glucocorticoid 前驅藥。乙、有活性的 glucocorticoid 可局部用在氣喘。丙、cortisone 是有活性的藥，可用在肝功能不好的病人。丁、prednisone 是沒活性的前驅藥，懷孕用比較安全。戊、dexamethasone 的抗發炎比 hydrocortisone 強。",
+  "options": [
+   "甲丙戊",
+   "乙丙丁",
+   "甲丙",
+   "甲戊丁",
+   "甲丙丁"
+  ],
+  "answer": 2,
+  "explain": "肝裡把 cortisone 變活的是 **11β-HSD1**；HSD2 在腎，是把它關掉。Cortisone、prednisone 都是要肝活化的前驅藥。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "戊是對的",
+   "乙是對的",
+   "",
+   "戊、丁是對的",
+   "丁是對的"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o97",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何者不是 glucocorticoid 的臨床運用？",
+  "options": [
+   "Immunosuppression in patients with systemic lupus erythematosus (SLE).",
+   "Prevent immunological rejection in organ transplantation.",
+   "Dexamethasone for promoting lung maturation in preterm infant.",
+   "Cortisol for the treatment and prevention of osteoporosis in menopausal women",
+   "B + D"
+  ],
+  "answer": 3,
+  "explain": "類固醇**造成**骨鬆，不能拿來治骨鬆。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o99",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列哪個藥物為 gonadotropin-releasing hormone(GnRH) agonist 而可用於治療 sex hormone-dependent tumor？",
+  "options": [
+   "Cetrorelix",
+   "Letrozole",
+   "Mifepristone",
+   "Leuprolide",
+   "B+D"
+  ],
+  "answer": 3,
+  "explain": "**Leuprolide**：一直給，GnRH 受體會累掉，性荷爾蒙就降；用在攝護腺癌、乳癌。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "是 GnRH **拮抗**劑",
+   "擋 aromatase",
+   "擋 progesterone 受體",
+   "",
+   "B 不是"
+  ]
+ },
+ {
+  "id": "en-lipi-o93",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "The major causes of secondary hypertriglyceridemia are listed in the following, EXCEPT?",
+  "options": [
+   "Obesity",
+   "Diabetes",
+   "Chronic renal failure",
+   "Hyperthyroidism",
+   "Alcoholism"
+  ],
+  "answer": 3,
+  "explain": "次發性高三酸甘油酯：胖、糖尿病、腎病、酒、**甲狀腺低下**（不是亢進）、estrogen。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "次發性高三酸甘油酯的主要原因，除了？",
+  "ozh": [
+   "肥胖",
+   "糖尿病",
+   "慢性腎衰竭",
+   "甲狀腺亢進",
+   "酗酒"
+  ]
+ },
+ {
+  "id": "en-lipi-o100",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者為 anastrozole 抑制 breast cancer 的藥理機制？",
+  "options": [
+   "As an antagonist that inhibits estrogen receptors directly",
+   "As an antagonist for GnRH receptors that suppress the gonadotrophic activity",
+   "As an aromatase inhibitor that inhibits estrogen production",
+   "As a 5α-reductase inhibitor that reduces the activity of estrogen",
+   "A+C"
+  ],
+  "answer": 2,
+  "explain": "**Anastrozole、letrozole** 擋 aromatase，停經後的雌激素就沒了。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "tamoxifen",
+   "GnRH 拮抗劑",
+   "",
+   "finasteride",
+   "A 不對"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o126",
+  "source": "歷屆考古 105",
+  "num": 39,
+  "stem": "Which statin may be a proper choice for diabetic patients?",
+  "options": [
+   "Rosuvastatin",
+   "Pitavastatin",
+   "Simvastatin",
+   "Lovastatin",
+   "Fluvastatin"
+  ],
+  "answer": 1,
+  "explain": "**Pitavastatin** 比較不會讓血糖升高。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "高強度，血糖略升",
+   "",
+   "血糖略升",
+   "血糖略升",
+   "影響小，但降 LDL 比較弱"
+  ],
+  "zh": "糖尿病人選哪一個 statin 比較適合？",
+  "note": "差別很小。該用高強度 statin 的糖尿病人，還是照心血管風險選。"
+ },
+ {
+  "id": "en-lipi-o16",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列關於 oxytocin 的敘述何者正確?",
+  "options": [
+   "屬於腦下垂體前葉之荷爾蒙（anterior pituitary hormone）",
+   "屬於脂溶性（lipid-soluble）荷爾蒙",
+   "下視丘可經由荷爾蒙調控其分泌（hormonal control）",
+   "情緒壓力（emotional stress）會抑制其釋放",
+   "可增加子宮平滑肌內鈉離子增加而促進肌肉收縮"
+  ],
+  "answer": 3,
+  "explain": "緊張會讓 **oxytocin** 放不出來，產程和餵奶都變慢。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "是**後葉**",
+   "是水溶性胜肽",
+   "靠神經反射（吸奶、子宮頸撐開）",
+   "",
+   "增加的是**鈣**"
+  ]
+ },
+ {
+  "id": "en-lipi-o39",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "下列何種藥品，臨床上可以當作墮胎藥來使用？",
+  "options": [
+   "ritodrine",
+   "progesterone",
+   "mifepristone",
+   "oxytocin",
+   "atosiban"
+  ],
+  "answer": 2,
+  "explain": "**Mifepristone** 擋 progesterone 受體，再加 misoprostol。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "安胎",
+   "安胎",
+   "",
+   "催生",
+   "安胎"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-lipi-o78",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列關於血脂肪控制的敘述，何者正確？",
+  "options": [
+   "首要目標是要降低三酸甘油酯(triglyceride)",
+   "首要目標是要減少低密度膽固醇(LDL-cholesterol)",
+   "首要目標是要提升高密度度膽固醇(HDL-cholesterol)",
+   "使用降血脂藥物，fibrate 類藥物為首選",
+   "血糖控制的情況與血脂肪的高低並無關聯"
+  ],
+  "answer": 1,
+  "explain": "降血脂第一目標是 **LDL**，首選 **statin**。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "TG >500 才先降（怕胰臟炎）",
+   "",
+   "沒有證據拉高 HDL 有用",
+   "首選是 statin",
+   "血糖差 TG 就高"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o84",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者不是 Roux-en-Y gastric bypass 胃繞道減重手術後可能出現的後遺症？",
+  "options": [
+   "Marginal ulcer of gastrojejunostomy",
+   "Osteoporosis",
+   "Iron deficiency anemia",
+   "Bile reflux esophagitis",
+   "Wernicke’s encephalopathy"
+  ],
+  "answer": 3,
+  "explain": "胃繞道把膽汁**接到很下面**，不會逆流到食道，反而治逆流。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "會：接口潰瘍",
+   "會：鈣和維生素 D 吸不好",
+   "會：鐵在十二指腸吸收",
+   "",
+   "會：吐太多缺 B1"
+  ]
+ },
+ {
+  "id": "en-lipi-o85",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何種減重手術，是針對病態性肥胖的糖尿病患藉由改變 incretin（GLP-1 增加），而使得糖尿病改善或治療的比率高於其他類型的手術？",
+  "options": [
+   "Vertical gastroplasty",
+   "Roux-en-Y gastric bypass",
+   "Sleeve gastrectomy",
+   "Adjustable gastric banding",
+   "Intragastric balloon"
+  ],
+  "answer": 1,
+  "explain": "**胃繞道（RYGB）**：食物快到迴腸，GLP-1 大增，糖尿病改善最多。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "只縮小胃",
+   "",
+   "GLP-1 也會增加，但糖尿病緩解率比繞道略低",
+   "只勒住胃",
+   "暫時的"
+  ]
+ },
+ {
+  "id": "en-lipi-o86",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何種術式並非針對病態性肥胖患者施行的減重手術？",
+  "options": [
+   "Roux-en-Y gastric bypass",
+   "Nissen fundoplication",
+   "Biliopancreatic diversion",
+   "Sleeve gastrectomy",
+   "A+C"
+  ],
+  "answer": 1,
+  "explain": "**Nissan fundoplication** 是治胃食道逆流。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "是減重手術",
+   "",
+   "是減重手術",
+   "是減重手術",
+   "B 才不是"
+  ]
+ },
+ {
+  "id": "en-lipi-o87",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "根據世界肥胖外科醫學會的準則，下列何者是建議手術的正確標準？",
+  "options": [
+   "BMI>20 且有肥胖相關合併症，或 BMI>25",
+   "BMI>25 且有肥胖相關合併症，或 BMI>30",
+   "BMI>30 且有肥胖相關合併症，或 BMI>35",
+   "BMI>35 且有肥胖相關合併症，或 BMI>40",
+   "BMI>40 且有肥胖相關合併症，或 BMI>45"
+  ],
+  "answer": 3,
+  "explain": "傳統標準：**BMI ≥40，或 ≥35 加合併症**。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "太低",
+   "太低",
+   "太低",
+   "",
+   "太高"
+  ],
+  "note": "2022 年 IFSO/ASMBS 改成 BMI ≥35 就可以，≥30 有代謝疾病也考慮；亞洲人再低 2.5。考古照舊標準。",
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o88",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which mechanism is involved in the HDL-raising effects of Niacin?",
+  "options": [
+   "Suppressing adipocyte adenylyl cyclase in adipose tissue",
+   "Regulating peroxisome-activated receptors(PPARs) gene expression",
+   "Inhibiting the transport protein NPC1L1",
+   "Decreasing the fractional clearance of apoA-1",
+   "Enhancement of the synthesis of HDL"
+  ],
+  "answer": 3,
+  "explain": "**Niacin** 讓 apoA-1 比較慢被清掉，HDL 就升。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "是它降 TG 的機轉（少放脂肪酸）",
+   "fibrate",
+   "ezetimibe",
+   "",
+   "不是多做"
+  ],
+  "zh": "Niacin 升高 HDL 是靠哪一個機轉？",
+  "ozh": [
+   "壓住脂肪細胞的 adenylyl cyclase",
+   "調控 PPAR 基因",
+   "擋 NPC1L1",
+   "減少 apoA-1 的清除",
+   "增加 HDL 合成"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o89",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which of the following statins is not necessary to be taken in the evening?",
+  "options": [
+   "Rosuvastatin",
+   "Simvastatin",
+   "Lovastatin",
+   "Fluvastatin",
+   "Pravastatin"
+  ],
+  "answer": 0,
+  "explain": "肝晚上做膽固醇最多，**短效的 statin 要晚上吃**；rosuvastatin、atorvastatin 半衰期長，隨時都行。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "",
+   "短效，晚上吃",
+   "短效，晚上吃",
+   "短效，晚上吃",
+   "短效，晚上吃"
+  ],
+  "zh": "哪一個 statin 不一定要晚上吃？"
+ },
+ {
+  "id": "en-lipi-o90",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following descriptions of statins is not correct?",
+  "options": [
+   "Statins are the most effective and best-tolerated agents for treating dyslipidemia.",
+   "Statin drugs are competitive inhibitors of HMG-CoA, which catalyzes an early, rate-limiting step in cholesterol biosynthesis.",
+   "Statins reduce the susceptibility of lipoproteins to oxidation both in vitro and ex vivo.",
+   "Statin therapy lowers TG through the inhibition of CETP activity.",
+   "Statins inhibit platelet aggregation and reduce the deposition of platelet thrombi."
+  ],
+  "answer": 3,
+  "explain": "Statin 降 TG 靠**少做 VLDL、多清 VLDL**，和 CETP 無關。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 statin，哪一句不對？",
+  "ozh": [
+   "治血脂異常最有效、最好耐受",
+   "競爭性抑制 HMG-CoA reductase，膽固醇合成的速率決定步驟",
+   "讓脂蛋白比較不會氧化",
+   "靠抑制 CETP 降 TG",
+   "抑制血小板聚集和血栓"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o91",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which drug should be taken separately from other medicines?",
+  "options": [
+   "Atrovastatin",
+   "Cholestyramine",
+   "Ezetimibe",
+   "Niacin",
+   "Fenofibrate"
+  ],
+  "answer": 1,
+  "explain": "**Cholestyramine** 會把別的藥也黏住，要隔開：別的藥提早 1 小時或晚 4 小時。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "不用",
+   "",
+   "不用",
+   "不用",
+   "不用"
+  ],
+  "zh": "哪一個藥要和其他藥分開吃？"
+ },
+ {
+  "id": "en-lipi-o92",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "The primary biochemical defect of familial hypercholesterolemia is?",
+  "options": [
+   "Deficiency of apoprotein AI",
+   "Deficiency of LDL receptor",
+   "Deficiency of lipoprotein lipase",
+   "Deficiency of apoprotein CII",
+   "Abnormal apoprotein E"
+  ],
+  "answer": 1,
+  "explain": "家族性高膽固醇：**LDL 受體**壞，LDL 收不回來；肌腱長黃色瘤。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "HDL 很低",
+   "",
+   "乳糜微粒堆積，TG 高",
+   "乳糜微粒堆積",
+   "第三型"
+  ],
+  "zh": "家族性高膽固醇血症的主要缺陷是？",
+  "ozh": [
+   "缺 apo A-I",
+   "缺 LDL 受體",
+   "缺 lipoprotein lipase",
+   "缺 apo C-II",
+   "apo E 異常"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-lipi-o94",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which apoprotein can activate the function of lipoprotein lipase to induce the catabolism of chylomicrons or VLDL particles?",
+  "options": [
+   "Apo AI",
+   "Apo B100",
+   "Apo CII",
+   "Apo CIII",
+   "Apo E"
+  ],
+  "answer": 2,
+  "explain": "**Apo C-II** 開 LPL；C-III 關它。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "開 LCAT",
+   "認 LDL 受體",
+   "",
+   "抑制 LPL",
+   "讓肝收殘粒"
+  ],
+  "zh": "哪一個 apoprotein 能活化 lipoprotein lipase，分解乳糜微粒和 VLDL？"
+ },
+ {
+  "id": "en-lipi-o104",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者為代謝症候群患者？",
+  "options": [
+   "30 歲女性，腰圍 75 公分，血壓 128/80mmHg，空腹血糖 98mg/dL，三酸甘油脂（Triglyceride） 245mg/Dl，高密度脂蛋白（HDL）42mg/dL。",
+   "62 歲男性，腰圍 95 公分，血壓 146/96mmHg，空腹血糖 105mg/dL，三酸甘油脂 （Triglyceride）368mg/Dl，高密度脂蛋白（HDL）34mg/dL。",
+   "80 歲女性，腰圍 82 公分，血壓 136/78mmHg，空腹血糖 88mg/dL，三酸甘油脂（Triglyceride） 133mg/Dl，高密度脂蛋白（HDL）55mg/dL。",
+   "76 歲男性，腰圍 88 公分，血壓 128/84mmHg，空腹血糖 128mg/dL，三酸甘油脂 （Triglyceride）166mg/Dl，高密度脂蛋白（HDL）46mg/dL。",
+   "36 歲男性，腰圍 118 公分，血壓 124/76mmHg，空腹血糖 99mg/dL，三酸甘油脂 （Triglyceride）142mg/Dl，高密度脂蛋白（HDL）32mg/dL。"
+  ],
+  "answer": 1,
+  "explain": "五項有三項：**腰圍（男 90、女 80）、血壓 130/85、空腹 100、TG 150、HDL（男 40、女 50）**。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "只有 TG、HDL 兩項",
+   "",
+   "只有腰圍、血壓兩項",
+   "只有血糖、TG 兩項",
+   "只有腰圍、HDL 兩項"
+  ]
+ },
+ {
+  "id": "en-lipi-o105",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "代謝症候群的治療原則，何者錯誤？",
+  "options": [
+   "戒菸",
+   "使用藥物控制 CVD 等危險因素",
+   "增加身體活動量，最好每日從事 30 分鐘的中度運動",
+   "適度限制熱量攝取，一年內至少降低體重 30%",
+   "多吃蔬菜"
+  ],
+  "answer": 3,
+  "explain": "一年減 **7–10%** 就很有效，30% 太多。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-lipi-o106",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "代謝症候群病人可能因脂肪細胞分泌各種 adipocytokines 及發炎物質導致動脈硬化，以下何者非代謝症候群引起動脈硬化可能之因子？",
+  "options": [
+   "Leptin 上升",
+   "Adiponectin 上升",
+   "Highly sensitive CRP 上升",
+   "TNF-α 上升",
+   "Angiotensinogen 上升"
+  ],
+  "answer": 1,
+  "explain": "**Adiponectin** 是好的，胖了反而**下降**。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-lipi-o107",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列何者非導致代謝症候群及心血管疾病之危險因子？",
+  "options": [
+   "皮下脂肪增加",
+   "血糖上升",
+   "血壓升高",
+   "血中三酸甘油脂濃度增加",
+   "高密度脂蛋白降低"
+  ],
+  "answer": 0,
+  "explain": "壞的是**內臟脂肪**，皮下脂肪影響小。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-lipi-o123",
+  "source": "歷屆考古 105",
+  "num": 28,
+  "stem": "*Which one of the following is NOT major lipid abnormality in type2 DM patients?",
+  "options": [
+   "Elevated triglyceride level",
+   "Elevated HDL-C",
+   "Elevated small, dense LDL-C",
+   "Total cholesterol level may not be elevated",
+   "Elevated VLDL level"
+  ],
+  "answer": 1,
+  "explain": "糖尿病的血脂：**TG 高、HDL 低、LDL 變小顆又密**，總膽固醇可能不高。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "第二型糖尿病的血脂異常，哪一個不是？",
+  "ozh": [
+   "TG 高",
+   "HDL 高",
+   "小而密的 LDL 多",
+   "總膽固醇可能不高",
+   "VLDL 高"
+  ]
+ },
+ {
+  "id": "en-lipi-o125",
+  "source": "歷屆考古 105",
+  "num": 35,
+  "stem": "下列針對 SERM 和相關藥物的敘述，哪些不正確？甲、estrogen 不會刺激 endometrium 增生。乙、內生 estrogen 會促進骨形成。丙、fulvestrant 抑制乳房的 estrogen receptor，適用於乳癌。丁、tamoxifen 同時拮抗乳房和 endometrium 的 estrogen receptor。戊、raloxifene 抑制骨頭的 estrogen receptor，適用於骨鬆。",
+  "options": [
+   "甲丁",
+   "丙丁",
+   "甲乙丙丁",
+   "甲丁戊",
+   "甲乙戊"
+  ],
+  "answer": 3,
+  "explain": "Tamoxifen：乳房擋、**子宮內膜和骨頭開**（子宮內膜癌風險）。Raloxifene：乳房和子宮擋、**骨頭開**。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "少了戊",
+   "丙是對的",
+   "乙、丙是對的",
+   "",
+   "乙是對的、丁是錯的"
+  ]
+ },
+ {
+  "id": "en-lipi-o127",
+  "source": "歷屆考古 105",
+  "num": 40,
+  "stem": "Which of the following drugs should NOT be used for the patients with gallstone?",
+  "options": [
+   "Ezetimibe",
+   "Colestipol",
+   "Gemfibrozil",
+   "Lovastatin",
+   "Niacin"
+  ],
+  "answer": 2,
+  "explain": "**Fibrate（gemfibrozil）** 讓膽汁裡膽固醇變多，更容易結石。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "可以用",
+   "便秘、脹氣",
+   "",
+   "可以用",
+   "潮紅、血糖高、痛風"
+  ],
+  "zh": "有膽結石的病人不該用哪一個？"
+ },
+ {
+  "id": "en-lipi-o128",
+  "source": "歷屆考古 105",
+  "num": 41,
+  "stem": "下列何種術式不是用來治療病態性肥胖的手術？",
+  "options": [
+   "Adjustable gastric banding",
+   "Gastric bypass",
+   "Highly selective vagotomy",
+   "Sleeve gastrectomy",
+   "Vertical Banded gastroplasty"
+  ],
+  "answer": 2,
+  "explain": "**高選擇性迷走神經切斷**是治消化性潰瘍。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-lipi-o130",
+  "source": "歷屆考古 105",
+  "num": 44,
+  "stem": "病態型肥胖病患接受袖狀胃切除手術（Sleeve gastrectomy）後，下列何種激素會因為胃底部切除後，而在術後明顯下降進而降低食慾？",
+  "options": [
+   "Ghrelin",
+   "Adiponectin",
+   "Leptin",
+   "PeptideYY",
+   "Gastrin"
+  ],
+  "answer": 0,
+  "explain": "胃底做 **ghrelin**（餓的荷爾蒙），袖狀切除把胃底拿掉就不餓。",
+  "tags": [
+   "血脂、代謝症候群、肥胖和藥"
+  ],
+  "why": [
+   "",
+   "脂肪做的",
+   "脂肪做的，跟著體重慢慢降",
+   "反而上升",
+   "胃竇做的"
+  ]
  }
 ]

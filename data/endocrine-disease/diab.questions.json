@@ -136,5 +136,675 @@
    "那是腎病症候群的量。",
    ""
   ]
+ },
+ {
+  "id": "en-diab-o67",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列哪種內分泌異常與糖尿病無關？",
+  "options": [
+   "甲狀腺機能亢進症",
+   "副甲狀腺機能亢進症",
+   "嗜鉻細胞瘤",
+   "醛固酮腫瘤",
+   "肢端肥大症"
+  ],
+  "answer": 1,
+  "explain": "會讓血糖高的荷爾蒙：甲狀腺素、腎上腺素、GH、皮質醇、**低血鉀**（醛固酮）讓胰島素放不出來。**副甲狀腺**比較沒關係。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-diab-o110",
+  "source": "歷屆考古 105",
+  "num": 12,
+  "stem": "下列何者不是 DM neuropathy 的臨床表現？",
+  "options": [
+   "Neurogenic bladder",
+   "Orthostatic hypotension",
+   "Resting tremor",
+   "Resting tachycardia",
+   "Erectile dysfunction"
+  ],
+  "answer": 2,
+  "explain": "自律神經病變：姿勢性低血壓、**休息心跳快**、膀胱無力、勃起困難。靜止顫抖是 Parkinson。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "en-diab-o68",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列敘述何者正確？ (1) Impaired glucose tolerance是指OGTT檢查2小時的血糖值為140-199mg/dL (2) 正常人的血糖定義為：空腹血糖<110 mg/dL (3) 診斷糖尿病的標準為 HbA1c ≥ 6.5% (4) Gestational DM 意指女性糖尿病患懷孕 (5) 第 2 型糖尿病患常合併有 DKA",
+  "options": [
+   "1",
+   "1+3",
+   "1+3+5",
+   "2+4",
+   "1+2+3+4+5"
+  ],
+  "answer": 1,
+  "explain": "數字：**OGTT 140–199 是 IGT、空腹 100–125 是 IFG、HbA1c ≥6.5% 是糖尿病**。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "少了 3",
+   "",
+   "5 是第一型的特徵",
+   "空腹正常要 <100；GDM 是懷孕**才發現**的",
+   "只有 1、3 對"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o69",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何者並非二型糖尿病之危險因子？",
+  "options": [
+   "高血壓",
+   "肥胖症",
+   "家族史",
+   "LDL-Cholesterol>130mg/dL",
+   "多發性囊泡卵巢症症候群"
+  ],
+  "answer": 3,
+  "explain": "第二型的危險因子：家族史、胖、高血壓、PCOS、**TG >250、HDL <35**。LDL 不在裡面。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o71",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "糖尿病之診斷標準之一為空腹血糖 ≥ 126 mg/dl，此處空腹之定義為：",
+  "options": [
+   "沒有攝取熱量達六小時",
+   "沒有攝取熱量達八小時",
+   "沒有攝取熱量達十二小時",
+   "沒有攝取熱量達十六小時",
+   "只要沒吃早餐即可"
+  ],
+  "answer": 1,
+  "explain": "**8 小時**沒有熱量，喝白開水可以。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "太短",
+   "",
+   "抽血脂的習慣，不是定義",
+   "太長",
+   "要看幾小時"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o72",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the following abnormality is selected for defining microalbuminuria in diabetic nephropathy?",
+  "options": [
+   "24-h urine protein > 300 mg/24h",
+   "Spot urine protein 20-199 μg/ml",
+   "Spot urine Albumin/Cr 30-299 μg/mg",
+   "24-h urine protein 20-199 mg/dl",
+   "Spot urine protein > 30 mg/d"
+  ],
+  "answer": 2,
+  "explain": "尿白蛋白和肌酸酐比（UACR）**30–299 mg/g** 是微量，≥300 是大量。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "是大量",
+   "要看**白蛋白**，不是總蛋白",
+   "",
+   "單位和項目不對",
+   "項目不對"
+  ],
+  "zh": "糖尿病腎病變的微量白蛋白尿，用哪一個定義？",
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o74",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following is not routinely involved in the management of DKA",
+  "options": [
+   "NaHCO3 infusion to correct acidosis.",
+   "Insulin dripping to lower down hyperglycemia.",
+   "Fluid therapy to improve dehydration.",
+   "Electrolytes supplement to replace electrolyte depletion.",
+   "Prevent recurrence by proper monitoring, education, and psychological support"
+  ],
+  "answer": 0,
+  "explain": "DKA：先補水、**驗血鉀**，鉀 <3.5 要**先補鉀再給胰島素**，不然心律會亂。**碳酸氫鈉只在 pH <7.0** 才考慮。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是 DKA 的常規處理？",
+  "ozh": [
+   "用碳酸氫鈉矯正酸",
+   "滴注胰島素",
+   "輸液",
+   "補電解質",
+   "衛教預防再發"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o75",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於糖尿病慢性併發症，下列敘述何者正確？",
+  "options": [
+   "糖尿病人若視力正常，就不必接受視網膜檢查",
+   "只要糖尿病病人血中肌酐酸(creatinine)濃度或是肌酐酸清除濾(creatinine clearance)正常，即可排除糖尿病腎病變",
+   "積極控制血糖與血壓，可以延緩糖尿病視網膜病變與腎病變的進展",
+   "病人抽菸與否，與其糖尿病腎臟病變沒有影響",
+   "新診斷的第一型糖尿病，應立即接受視網膜檢查"
+  ],
+  "answer": 2,
+  "explain": "血糖和血壓一起控制，**眼睛和腎都延後壞**。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "視力好也可能已有病變",
+   "先出現的是白蛋白尿，肌酸酐後來才高",
+   "",
+   "抽菸會更快壞",
+   "第一型是**5 年後**開始查；第二型一診斷就查"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o76",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列關於血壓控制的敘述，何者正確？",
+  "options": [
+   "若糖尿病人沒有任何不舒服的症狀，即使血壓高於140/90mmHg 可以再觀察，無須服用降血壓藥。",
+   "控制血壓可以減少心血管疾病的發生，卻不能減少糖尿病腎病變的惡化。",
+   "大多數糖尿病人合併高血壓，需要二種以上降血壓藥物，才能把血壓控制穩定。",
+   "利尿劑為糖尿病病人降血壓的首選用藥。",
+   "生活作息與血壓的控制並沒有直接的關係。"
+  ],
+  "answer": 2,
+  "explain": "糖尿病合併高血壓**多半要兩種以上的藥**；有白蛋白尿先選 ACEI 或 ARB。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "沒症狀也要治",
+   "腎也會受益",
+   "",
+   "有白蛋白尿首選 ACEI、ARB",
+   "減鹽、減重、運動都有用"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o77",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列關於糖尿病人的血糖控制，何者正確？",
+  "options": [
+   "積極的降低血糖，可以減少小血管病變的發生，卻不能減少心肌梗塞的發生",
+   "越積極控制血糖，越不會出現低血糖",
+   "病人只要規則服用藥物，一定可以把血糖控制理想",
+   "血糖控制的目標因病人不同而異，不是每個病人都要以 HbA1c 小於 7%為目標",
+   "臨床上的糖尿病患，主要多是第一型糖尿病"
+  ],
+  "answer": 3,
+  "explain": "血糖目標**因人而異**：年輕、剛得病可以 <7%；老人、常低血糖放寬到 <8%。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "早期嚴格控制，長期也少心肌梗塞",
+   "愈嚴愈容易低血糖",
+   "還要飲食、運動",
+   "",
+   "九成以上是第二型"
+  ]
+ },
+ {
+  "id": "en-diab-o79",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者是基礎型胰島素類似物？",
+  "options": [
+   "Insulin Lispro",
+   "Insulin Aspart",
+   "Lente",
+   "Insulin Glulisine",
+   "Insulin Glargine"
+  ],
+  "answer": 4,
+  "explain": "**Glargine、detemir、degludec** 是基礎型。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "速效，飯前",
+   "速效，飯前",
+   "中效，現在沒有賣",
+   "速效，飯前",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o81",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列哪些藥物不會導致低血糖？ （1） Gliclazide （2） Acarbose （3） Metformin （4） Repaglinide （5） Rosiglitazone",
+  "options": [
+   "（1）+（2）+（3）",
+   "（2）+（3）+（4）",
+   "（3）+（4）+（5）",
+   "（2）+（3）+（5）",
+   "（1）+（3）+（4）"
+  ],
+  "answer": 3,
+  "explain": "不會自己造成低血糖：**metformin、acarbose、TZD**、DPP-4、GLP-1、SGLT2。會的是磺醯脲、glinide、胰島素。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "1 會",
+   "4 會",
+   "4 會",
+   "",
+   "1、4 會"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-diab-o82",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列降血糖藥何者最容易引起體重增加？",
+  "options": [
+   "Liraglutide",
+   "Metformin",
+   "Glimepiride",
+   "Canagliflozin",
+   "Acarbose"
+  ],
+  "answer": 2,
+  "explain": "**磺醯脲（glimepiride）、TZD、胰島素**會胖；GLP-1、SGLT2 會瘦。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "會瘦",
+   "持平或瘦一點",
+   "",
+   "會瘦",
+   "持平"
+  ]
+ },
+ {
+  "id": "en-diab-o83",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列降血糖藥中，何者有泌尿生殖道感染的風險？",
+  "options": [
+   "Repaglinide",
+   "Pioglitazone",
+   "Canagliflozin",
+   "Liraglutide",
+   "Saxagliptin"
+  ],
+  "answer": 2,
+  "explain": "**SGLT2 抑制劑**讓糖跑到尿裡，黴菌和細菌有得吃。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "低血糖",
+   "水腫、骨折",
+   "",
+   "噁心",
+   "鼻咽炎，少見胰臟炎"
+  ]
+ },
+ {
+  "id": "en-diab-o112",
+  "source": "歷屆考古 105",
+  "num": 15,
+  "stem": "下列關於糖尿病人低血糖的敘述，何者不適當？",
+  "options": [
+   "治療糖尿病人時，若處方的藥物有可能導致低血糖，一定要給予低血糖衛教",
+   "若病人血糖值為 50 mg/dl，只要病人沒有任何不舒服，也沒有低血糖症狀，則不予理會",
+   "若發現病人有低血糖不自覺（hypoglycemia unawareness），要立刻放寬血糖控制目標，並避免病人再度發生低血糖",
+   "糖尿病人即使血糖值為 100 mg/dl，也有可能出現低血糖症狀",
+   "若病人已經意識不清，不應該再給予口服糖糖類類進食，應立即送醫"
+  ],
+  "answer": 1,
+  "explain": "血糖 **<70 就要處理**，沒症狀更危險，代表身體不警告了。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "en-diab-o113",
+  "source": "歷屆考古 105",
+  "num": 16,
+  "stem": "28 歲女性清晨意識不清，血糖 30 mg/dL、insulin 20 µU/mL、C-peptide 10 ng/mL，矯正後清醒。最恰當的處置是？",
+  "options": [
+   "詢問病人用藥史，並檢測其血液中有無 sulfonylurea 藥物反應。",
+   "立刻安排腹部電腦斷層（CT）檢查。",
+   "立刻安排腹部核磁共振（MRI）檢查。",
+   "立刻安排腹部超音波檢查。",
+   "因為有時 insulinoma 在手術前的影像學檢查不易定位，故可直接請外科醫師進行剖腹探查。"
+  ],
+  "answer": 0,
+  "explain": "低血糖時胰島素**和 C-peptide 都高**：身體自己放的，先驗 **sulfonylurea**，再找 insulinoma。打胰島素的人 C-peptide 低。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "",
+   "先排除吃藥再照",
+   "先排除吃藥再照",
+   "先排除吃藥再照",
+   "太急"
+  ]
+ },
+ {
+  "id": "en-diab-o114",
+  "source": "歷屆考古 105",
+  "num": 17,
+  "stem": "下列降血糖藥中，何者最容易引起低血糖副作用？",
+  "options": [
+   "Ciglitazone",
+   "Nateglinide",
+   "Tolazamide",
+   "Dapagliflozin",
+   "Acarbose"
+  ],
+  "answer": 2,
+  "explain": "**磺醯脲（tolazamide）** 不管血糖高低都叫胰島素出來，最容易低血糖。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "不會",
+   "會，但短、比較少",
+   "",
+   "很少",
+   "不會"
+  ],
+  "note": "考古的 A 和 E 一樣，E 改成 acarbose。"
+ },
+ {
+  "id": "en-diab-o115",
+  "source": "歷屆考古 105",
+  "num": 18,
+  "stem": "下列何者對於降餐後血糖比降空腹血糖的效果好？",
+  "options": [
+   "Metformin",
+   "Ciglitazone",
+   "Nateglinide",
+   "Insulin glargine",
+   "Glipizide"
+  ],
+  "answer": 2,
+  "explain": "**Glinide（nateglinide）** 快又短，專壓飯後。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "壓空腹（肝）",
+   "壓胰島素阻抗",
+   "",
+   "基礎型，壓空腹",
+   "長一點，空腹為主"
+  ]
+ },
+ {
+  "id": "en-diab-o116",
+  "source": "歷屆考古 105",
+  "num": 19,
+  "stem": "下列降血糖藥中，何者會延遲進食後碳水化合物的吸收？",
+  "options": [
+   "Miglitol",
+   "Sitagliptin",
+   "Canagliflozin",
+   "Ciglitazone",
+   "Tolazamide"
+  ],
+  "answer": 0,
+  "explain": "**Miglitol、acarbose** 擋小腸的 α-glucosidase，糖慢慢吸收；會脹氣。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "",
+   "DPP-4",
+   "SGLT2",
+   "TZD",
+   "磺醯脲"
+  ]
+ },
+ {
+  "id": "en-diab-o118",
+  "source": "歷屆考古 105",
+  "num": 21,
+  "stem": "下列胰島素製劑中，何者可經由靜脈注射方式給藥？",
+  "options": [
+   "Insulin NPH",
+   "Insulin degludec",
+   "Lente",
+   "Insulin regular",
+   "Insulin glargine"
+  ],
+  "answer": 3,
+  "explain": "急的時候打靜脈用 **regular insulin**，因為是清的溶液。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "混濁，不能打靜脈",
+   "長效，皮下",
+   "混濁",
+   "",
+   "酸性，打進去會沉澱"
+  ]
+ },
+ {
+  "id": "en-diab-o119",
+  "source": "歷屆考古 105",
+  "num": 22,
+  "stem": "Insulin glargine 是人類胰島素經過",
+  "options": [
+   "改變胰島素肽鏈上某些部位的氨基酸組合，不形成六聚體而能迅速反應",
+   "以 phenol 當溶劑",
+   "改變等電點",
+   "利用鈷離子替代鋅離子",
+   "在分子增加脂肪酸鏈，加大與白蛋白的結合力度而製成"
+  ],
+  "answer": 2,
+  "explain": "Glargine 把**等電點調到中性**，皮下 pH 7.4 就沉澱，慢慢放。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "那是速效的（lispro、aspart）",
+   "只是防腐",
+   "",
+   "是鋅",
+   "那是 detemir、degludec"
+  ]
+ },
+ {
+  "id": "en-diab-o120",
+  "source": "歷屆考古 105",
+  "num": 23,
+  "stem": "下列何者的 Effective Duration 最短？",
+  "options": [
+   "Insulin detemir",
+   "Insulin regular",
+   "Technosphere inhaled insulin",
+   "NPH（Isophane）",
+   "Insulin glargine"
+  ],
+  "answer": 2,
+  "explain": "**吸入型**最短，約 2–3 小時。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "約 12–20 小時",
+   "5–8 小時",
+   "",
+   "12–18 小時",
+   "約 24 小時"
+  ]
+ },
+ {
+  "id": "en-diab-o109",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "Which difference in diagnostic criteria or laboratory findings between DKA and HHS is correct?",
+  "options": [
+   "The pH in arterial gas analysis is usually >7.30 in DKA",
+   "The effective serum osmolarity in HHS is usually >320 mOsm/kg",
+   "2(Na+K)+(Glucose/18)+(BUN/2.8) is the formula for calculating effective osmolarity",
+   "Serum bicarbonate is usually <10 mEq/L in HHS",
+   "The urine or serum ketone body is usually presented weakly in DKA"
+  ],
+  "answer": 1,
+  "explain": "HHS：血糖 >600、滲透壓 **>320**、酮很少、不太酸。DKA：pH <7.3、HCO₃ 低、酮很多。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "DKA 是 <7.30",
+   "",
+   "有效滲透壓不算 BUN，也不算鉀：2×Na＋血糖÷18",
+   "HHS 是 >15–18",
+   "DKA 酮很多"
+  ],
+  "zh": "DKA 和 HHS 的診斷或檢驗差別，哪一個對？",
+  "ozh": [
+   "DKA 的動脈血 pH 常 >7.30",
+   "HHS 的有效滲透壓常 >320",
+   "有效滲透壓＝2(Na+K)＋血糖÷18＋BUN÷2.8",
+   "HHS 的 HCO₃ 常 <10",
+   "DKA 的酮體很弱"
+  ]
+ },
+ {
+  "id": "en-diab-o111",
+  "source": "歷屆考古 105",
+  "num": 13,
+  "stem": "*當體內血糖值逐漸降低時，體內哪個荷爾蒙的變化最早發生?",
+  "options": [
+   "Cortisol 分泌增加",
+   "Insulin 分泌減少",
+   "Epinephrine 分泌增加",
+   "Glucagon 分泌增加",
+   "Thyroid hormone 分泌增加"
+  ],
+  "answer": 1,
+  "explain": "血糖掉的順序：**胰島素先停（約 80）**→ glucagon、epinephrine（約 65–70）→ GH、cortisol → 症狀（約 55）。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "很後面",
+   "",
+   "第二步",
+   "第二步",
+   "不是主角"
+  ]
+ },
+ {
+  "id": "en-diab-o117",
+  "source": "歷屆考古 105",
+  "num": 20,
+  "stem": "下列何者是 Dulaglutide 接上胰臟 β-cell 的受體後，第一個增加的第二傳訊物質？",
+  "options": [
+   "c-AMP 增加",
+   "c-AMP 減少",
+   "open K+ channel",
+   "close K+ channel",
+   "細胞內鈣離子增加"
+  ],
+  "answer": 0,
+  "explain": "**GLP-1 作用劑（dulaglutide）** 開 Gs，**cAMP 增加**，有糖才放胰島素。",
+  "tags": [
+   "糖尿病：診斷、急症、併發症、用藥"
+  ],
+  "why": [
+   "",
+   "是 Gi",
+   "不是",
+   "是磺醯脲",
+   "會增加，但那是 cAMP 上升之後的事"
+  ]
  }
 ]

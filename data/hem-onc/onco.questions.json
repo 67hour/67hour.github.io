@@ -113,5 +113,1265 @@
    "效果有限。",
    ""
   ]
+ },
+ {
+  "id": "ho-onco-o175",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "How does the low starting dose of a study agent determined in phase I clinical trials?",
+  "options": [
+   "The dose without any lethal toxicity in primates",
+   "The dose with minimal biological effects in mice",
+   "1/10th the lethal dose (LD10) in the most sensitive species tested",
+   "The dose with minimal clinical efficacy in mice"
+  ],
+  "answer": 2,
+  "explain": "第一期試驗：從**最敏感動物 LD10 的十分之一**開始，再慢慢加。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "不是用「沒死」來定",
+   "不看小鼠最小效果",
+   "",
+   "第一期看安全，不看療效"
+  ],
+  "zh": "第一期臨床試驗的起始劑量怎麼定？",
+  "ozh": [
+   "在靈長類沒有致死毒性的劑量",
+   "在小鼠有最小生物效果的劑量",
+   "最敏感物種 LD10 的十分之一",
+   "在小鼠有最小療效的劑量"
+  ]
+ },
+ {
+  "id": "ho-onco-o176",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "Which does escalation scheme is usually used for a clinical trial?",
+  "options": [
+   "Modified Gauss dose escalation scheme",
+   "Modified Fibonacci dose escalation scheme",
+   "Modified Galois dose escalation scheme",
+   "Modified Perrin dose escalation scheme"
+  ],
+  "answer": 1,
+  "explain": "**改良 Fibonacci**：加量的幅度愈來愈小，後面不會突然太毒。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "沒有這種",
+   "",
+   "沒有這種",
+   "沒有這種"
+  ],
+  "zh": "第一期試驗常用哪一種劑量爬升法？"
+ },
+ {
+  "id": "ho-onco-o184",
+  "source": "歷屆考古 105",
+  "num": 33,
+  "stem": "下列有關引起疼痛症狀的因素何者為是？",
+  "options": [
+   "主要是身體疾病引起",
+   "主要是身體和心理因素引起",
+   "主要是身體、心理、社會、文化及靈性因素引起",
+   "主要是身體、心理及靈性因素引起"
+  ],
+  "answer": 2,
+  "explain": "**總體疼痛（total pain）**：身、心、社會、靈性都有份。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "太少",
+   "太少",
+   "",
+   "少了社會"
+  ]
+ },
+ {
+  "id": "ho-onco-o147",
+  "source": "歷屆考古 105",
+  "num": 12,
+  "stem": "Operation indication for intracranial metastasis tumor were?",
+  "options": [
+   "IICP",
+   "Intractable seizure",
+   "Acute hydrocephalus",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "腦轉移要開刀：**腦壓高、癲癇壓不住、急性水腦**，還有單一顆、拿得到的。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "是，但不只這個",
+   "是，但不只這個",
+   "是，但不只這個",
+   ""
+  ],
+  "zh": "顱內轉移腫瘤的手術適應症是？",
+  "ozh": [
+   "腦壓高",
+   "難治的癲癇",
+   "急性水腦",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "ho-onco-o154",
+  "source": "歷屆考古 105",
+  "num": 22,
+  "stem": "For lung cancer, which immunohistochemistry marker is specific for lung adenocarcinoma?",
+  "options": [
+   "Cytokeratin 20",
+   "TTF-1(thyroid transcriptase factor-1)",
+   "Synaptophysin",
+   "Chromogranin"
+  ],
+  "answer": 1,
+  "explain": "**TTF-1** 陽性：肺腺癌（或甲狀腺癌）。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "大腸癌",
+   "",
+   "神經內分泌，小細胞癌",
+   "神經內分泌，小細胞癌"
+  ],
+  "zh": "哪一個免疫染色對肺腺癌比較專一？"
+ },
+ {
+  "id": "ho-onco-o155",
+  "source": "歷屆考古 105",
+  "num": 23,
+  "stem": "Which one is a paraneoplastic syndrome of lung cancers?",
+  "options": [
+   "Hypercalcemia",
+   "Horner syndrome",
+   "Pancoast syndrome",
+   "Superior vena cava syndrome"
+  ],
+  "answer": 0,
+  "explain": "副腫瘤症候群是**癌分泌東西**造成。高血鈣（PTHrP）是鱗狀細胞癌。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "腫瘤壓到交感神經",
+   "肺尖腫瘤壓到臂叢",
+   "腫瘤壓到上腔靜脈"
+  ],
+  "zh": "哪一個是肺癌的副腫瘤症候群？",
+  "ozh": [
+   "高血鈣",
+   "Horner 症候群",
+   "Pancoast 症候群",
+   "上腔靜脈症候群"
+  ]
+ },
+ {
+  "id": "ho-onco-o157",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "Which risk factor has the highest relative risk for developing lung cancer?",
+  "options": [
+   "Asbestos",
+   "Radon",
+   "Cigarette smoking",
+   "Family history of lung cancer"
+  ],
+  "answer": 2,
+  "explain": "**抽菸**大約 10–20 倍，其他多半不到 5 倍。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "約 5 倍，但和抽菸相乘",
+   "比較低",
+   "",
+   "約 2 倍"
+  ],
+  "zh": "哪一個得肺癌的相對風險最高？",
+  "ozh": [
+   "石綿",
+   "氡氣",
+   "抽菸",
+   "家族史"
+  ]
+ },
+ {
+  "id": "ho-onco-o136",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "以下哪一類化療藥物最容易造成基因突變，導致 secondary malignancy？",
+  "options": [
+   "Alkylating agents",
+   "Anti-folates",
+   "Anti-PD1",
+   "Anti-mitotics"
+  ],
+  "answer": 0,
+  "explain": "**烷化劑**直接改 DNA，5–10 年後可能變 MDS、AML。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "擋做 DNA 的材料，很少",
+   "免疫針，不傷 DNA",
+   "擋紡錘體"
+  ]
+ },
+ {
+  "id": "ho-onco-o149",
+  "source": "歷屆考古 105",
+  "num": 16,
+  "stem": "對於 type I 與 type II 的 uterine cancer 的比較下列敘述何者錯誤?",
+  "options": [
+   "Type I uterine cancer 的疾病診斷比 type II 年輕",
+   "Type I uterine cancer 的發生與 estrogen 相關",
+   "Type I uterine cancer 的預後比 type II 差",
+   "Type II uterine cancer 的發生與肥胖、糖尿病無關"
+  ],
+  "answer": 2,
+  "explain": "第一型（雌激素、肥胖）**預後比較好**；第二型（漿液性、p53）老一點、兇。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o150",
+  "source": "歷屆考古 105",
+  "num": 18,
+  "stem": "影星 Angelina Jolie 公開說自己帶有哪個基因突變，而做了預防性乳房切除？",
+  "options": [
+   "BRCA1",
+   "HER2",
+   "PABPC1",
+   "TP53"
+  ],
+  "answer": 0,
+  "explain": "**BRCA1**：乳癌一生風險約 55–72%，卵巢癌約 39–44%。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "是乳癌的標靶，不是遺傳原因",
+   "少見",
+   "Li–Fraumeni，也會乳癌，但不是這一位"
+  ]
+ },
+ {
+  "id": "ho-onco-o156",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "Which one is the most common mechanism of acquired resistance for patients with lung adenocarcinoma bearing activating EGFR mutation after receiving first generation of EGFR-tyrosine kinase inhibitors (TKIs)?",
+  "options": [
+   "EGFR T790M mutation",
+   "MET amplification",
+   "EMT",
+   "Small cell transformation"
+  ],
+  "answer": 0,
+  "explain": "**T790M** 占一半以上，換 osimertinib。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "約 5–10%",
+   "少見",
+   "約 5%"
+  ],
+  "zh": "EGFR 突變的肺腺癌吃第一代標靶藥後，最常見的抗藥原因是？",
+  "ozh": [
+   "EGFR T790M",
+   "MET 放大",
+   "上皮變間質",
+   "變成小細胞癌"
+  ],
+  "note": "現在第一線常直接用 osimertinib，抗藥原因就不同（MET 放大、C797S）。"
+ },
+ {
+  "id": "ho-onco-o179",
+  "source": "歷屆考古 105",
+  "num": 28,
+  "stem": "關於放射生物學的 4 個 R，下列敘述何者正確？",
+  "options": [
+   "Repopulation 有助於腫瘤之治療",
+   "Repair 有助於正常與癌細胞之差別效應",
+   "Redistribution 指細胞經照射後均進入 G2 期",
+   "Reoxygenation 對於腫瘤治癒有負面效果"
+  ],
+  "answer": 1,
+  "explain": "**正常細胞修得比癌細胞好**，分次照，差距就拉開。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "癌細胞又長回來，不利",
+   "",
+   "是讓細胞換到比較怕照的時期，不是都停在 G2",
+   "有氧才容易被殺，是**有利**"
+  ]
+ },
+ {
+  "id": "ho-onco-o125",
+  "source": "歷屆考古 105",
+  "num": 13,
+  "stem": "關於 sarcoma 的敘述，何者為非？",
+  "options": [
+   "Sarcoma 是一種由中胚層間葉細胞癌化所產生的各種少見，臨床與病理特性互異的惡性腫瘤",
+   "大致分兩類：軟組織（脂肪、肌肉、神經及神經鞘、血管、纖維結締組織）和骨骼",
+   "惡性肉瘤常見於中年人，約佔成人癌症的 15%。罹病的危險因子常提到的是曾接受放射治療。",
+   "軟組織肉瘤常是沒有症狀的腫塊，最易轉移到肺，腹腔裡的則常轉移到肝"
+  ],
+  "answer": 2,
+  "explain": "肉瘤很少見，占成人癌症約 **1%**，不是 15%。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o129",
+  "source": "歷屆考古 105",
+  "num": 17,
+  "stem": "下列關於胃癌的敘述，何者為非？",
+  "options": [
+   "胃癌早期通常沒有症狀",
+   "早期胃癌不會有淋巴轉移",
+   "手術治療是最根本的治療方式",
+   "如果胃癌病灶長在賁門處一般做全胃切除"
+  ],
+  "answer": 1,
+  "explain": "早期胃癌的定義只看**深度**（黏膜、黏膜下層），**不管有沒有淋巴轉移**。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ho-onco-o166",
+  "source": "歷屆考古 105",
+  "num": 14,
+  "stem": "35 歲男性嚼檳榔、喝酒 20 年，左頸有一顆不痛的硬塊兩個月，左頰有 2 公分潰瘍。切片應該先做哪裡？",
+  "options": [
+   "左頰潰瘍處",
+   "左頸部硬塊",
+   "左頰潰瘍處與左頸部硬塊同時切片",
+   "左頰潰瘍處與左頸部硬塊都可"
+  ],
+  "answer": 0,
+  "explain": "先切**原發處**。直接切開脖子的淋巴結，會讓癌細胞散開，之後難開刀。脖子用細針抽就好。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "開放切片會影響後面的手術",
+   "沒有必要",
+   "不一樣，順序很重要"
+  ]
+ },
+ {
+  "id": "ho-onco-o1",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "A 37-year-old man is diagnosed with Hodgkin lymphoma after presenting with fever and lymphadenopathy. The patient is treated with a combination of doxorubicin, bleomycin, vinblastine, and dacarbazine. After 3 days of treatment, the patient complains of mouth pain and diarrhea. His physical examination shows erythematous buccal mucosa. Which of the followings is the most likely pathogenesis of these complications?",
+  "options": [
+   "Progression of his lymphoma",
+   "Vitamin B12 deficiency",
+   "Clostridium difficile colitis",
+   "A side effect of the chemotherapy"
+  ],
+  "answer": 3,
+  "explain": "嘴巴和腸的黏膜**分裂快**，化療先傷它們，5–14 天最明顯。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "三天不會",
+   "慢慢來，舌頭光滑",
+   "要先有抗生素，不會有口腔炎",
+   ""
+  ],
+  "zh": "37 歲何杰金淋巴瘤病人打 ABVD，三天後嘴痛、腹瀉，口腔黏膜紅。最可能的原因是？",
+  "ozh": [
+   "淋巴瘤惡化",
+   "缺維生素 B12",
+   "困難梭菌腸炎",
+   "化療的副作用"
+  ],
+  "note": "原題寫 vincristine。ABVD 的 V 是 **vinblastine**，已改正。"
+ },
+ {
+  "id": "ho-onco-o62",
+  "source": "歷屆考古 104",
+  "num": 14,
+  "stem": "下列描述何者為錯？",
+  "options": [
+   "Chimeric Antigen Receptor (CAR)-T Cell Therapy 中仍需要 MHC system 協助辨識腫瘤細胞",
+   "CAR-T 治療對 acute leukemia 傳統治療失敗的病人帶來希望",
+   "HPV 疫苗對於子宮頸癌的發生有預防的效果",
+   "使用 PD-1/PD-L1 或 CTLA-4 抗體治療的病人，是運用阻斷「免疫細胞被抑制」的機轉 （block coinhibitory signal）"
+  ],
+  "answer": 0,
+  "explain": "CAR-T 用抗體的頭直接抓表面抗原，**不需要 MHC**。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o100",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "放射線游離幅射（ionizing radiation）造成細胞的傷害，主要為何種效應？",
+  "options": [
+   "Direct ionizing",
+   "Indirect ionizing",
+   "Partial ionizing",
+   "Total ionizing"
+  ],
+  "answer": 1,
+  "explain": "體內大多是水，光子先打水，做出自由基，再打斷 DNA：**間接效應**約三分之二。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "重粒子、質子以外的重粒子才以直接為主",
+   "",
+   "沒有這個說法",
+   "沒有這個說法"
+  ]
+ },
+ {
+  "id": "ho-onco-o101",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "下列有關放射線治療之敘述何者為非？",
+  "options": [
+   "放射線效應（radiation effect）是透過 ionization 的物理效應產生 free radical 後，造成 DNA bonds 的斷裂後，而發生生物效應",
+   "放射線進入組織內會透過水分子及氧產生出 free radicals",
+   "Indirect ionizing 是指經由 free radicals 來破壞 DNA 的鍵結，進而產生細胞傷害",
+   "放射線能量經由激化（excitation）會比游離化（ionization）產生較大的能量釋放"
+  ],
+  "answer": 3,
+  "explain": "**游離化**的能量比激化大，才打得斷鍵。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o102",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "下列有關放射線選擇效應，何者為非？",
+  "options": [
+   "腫瘤細胞比正常細胞有較好的修復能力",
+   "腫瘤細胞比正常細胞有較高的放射線敏感性",
+   "選擇放射線治療是取決於治療控制率和後遺症的比值",
+   "正常組織與器官經放射線傷害後，可透過纖維組織修復"
+  ],
+  "answer": 0,
+  "explain": "腫瘤細胞的修復能力**比較差**。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ho-onco-o106",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "下列影響放射線治療成效的因子，何者為非？",
+  "options": [
+   "缺氧性腫瘤對放射治療之反應較差",
+   "明顯貧血病人，放射治療反應差",
+   "加高壓氧可提高組織對放射線的敏感性",
+   "分次放射治療會降低組織對放射線的敏感性"
+  ],
+  "answer": 3,
+  "explain": "分次讓缺氧的細胞重新有氧，癌細胞**更**怕照。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o107",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "有關鼻咽癌（nasopharyngeal carcinoma）之敘述，下列何者錯誤？",
+  "options": [
+   "沒有腦神經症狀的病人即不屬 T4",
+   "病人血清中 EBV-DNA titer 可以作為疾病治療成效的指標",
+   "最常侵犯的腦神經是第五及第六對",
+   "決定放射治療的範圍，MRI 優於 CT"
+  ],
+  "answer": 0,
+  "explain": "長進顱內、眼眶、下咽、腮腺都是 **T4**，不一定要有腦神經症狀。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "note": "回憶版答案寫 C，但鼻咽癌往上走海綿竇，最常傷的就是第五、第六對，C 是對的。照現行分期改成 A。"
+ },
+ {
+  "id": "ho-onco-o109",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "對於扁桃腺癌（carcinoma of tonsil）之敘述，下列何者為誤？",
+  "options": [
+   "扁桃腺癌（carcinoma of tonsil）放射治療的療效較口腔癌（cancers of oral cavity）差",
+   "男性病人較多",
+   "通常扁桃腺癌（carcinoma of tonsil）病人發病之年齡較扁桃腺淋巴瘤（tonsillar lymphoma）者為大",
+   "第三、四期的病人，常需要同步放化療（concurrent chemoradiotherapy）"
+  ],
+  "answer": 0,
+  "explain": "扁桃腺癌（尤其 HPV 陽性）對放射線**很有反應**，比口腔癌好。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 D 寫「第二期以上」。早期（例如 T2N0）單獨放療或手術就可以，所以改成第三、四期。"
+ },
+ {
+  "id": "ho-onco-o110",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "有關下咽癌（cancers of hypopharynx）之敘述，下列何者為誤？",
+  "options": [
+   "煙草（tobacco）、酒精（alcohol）為發病之重要的輔因子（cofactor）",
+   "下方的下咽癌（cancers of the lower hypopharynx）發生可能與缺乏鐵（iron）及維生素 C 有關",
+   "最早出現的徵狀（sign）是喉嚨異物感",
+   "晚期病人不考慮同步放化療（concurrent chemoradiotherapy）"
+  ],
+  "answer": 3,
+  "explain": "下咽癌晚期**可以**同步放化療，想保住喉嚨時常用；腫瘤太大、吞嚥已經壞掉的人，也可以先手術（拿掉喉和咽）再放療。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o111",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "有關喉癌（cancers of larynx）之敘述，下列何者為誤？",
+  "options": [
+   "第一期的聲門癌（glottic carcinoma）可以採用單獨放射治療（radiotherapy alone）治療病人",
+   "上聲門癌（supraglottic carcinoma）最早出現的徵狀是頸部腫塊",
+   "上聲門癌（supraglottic carcinoma）最常出現淋巴轉移之部位是下頷處（submandibular area）",
+   "有時會出現耳朵之牽涉痛（referred pain）"
+  ],
+  "answer": 2,
+  "explain": "上聲門癌先跑**上、中頸（II、III 區）**，不是下頷。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o112",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "有關鼻咽癌（nasopharyngeal carcinoma）的治療，下列敘述何者為誤？",
+  "options": [
+   "對第二期以上的病患，同步放化療（concurrent chemoradiotherapy）會獲得較好的治療成果",
+   "第四期的病人不考慮使用前導式化學治療（induction chemotherapy）",
+   "第一次診斷為鼻咽癌（nasopharyngeal carcinoma）的病人不會考慮手術治療",
+   "第一期的病人採用單獨放射治療（radiotherapy alone）即可"
+  ],
+  "answer": 1,
+  "explain": "第四期反而常**先打一輪化療**（induction）再同步放化療。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o118",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "下列何者不是神經內分泌腫瘤？",
+  "options": [
+   "Islet cell tumor",
+   "Pheochromocytoma",
+   "Adenocarcinoma of lung",
+   "Medullary carcinoma of thyroid"
+  ],
+  "answer": 2,
+  "explain": "肺**腺癌**不是神經內分泌；小細胞癌、類癌才是。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o119",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "下列有關神經內分泌腫瘤的檢驗，何者為非？",
+  "options": [
+   "Carcinoid tumor 檢查 24 小時尿液 5-HIAA",
+   "Insulinoma 在低血糖發作或禁食測試時，同時驗 glucose、insulin、C-peptide",
+   "結合放射線同位素 In-111 與 somatostatin receptor 作為全身腫瘤檢查。",
+   "Gastrinoma 檢查血液中 Glucagon level。"
+  ],
+  "answer": 3,
+  "explain": "胃泌素瘤驗的是 **gastrin**，不是 glucagon。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "原題的 B 寫「空腹 insulin／glucose 比例」。這個比例不準，現在看低血糖當下的 insulin 和 C-peptide，所以改掉。"
+ },
+ {
+  "id": "ho-onco-o121",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "與子宮頸腺癌相關性最強的人類乳突病毒是？",
+  "options": [
+   "HPV16",
+   "HPV18",
+   "HPV31",
+   "HPV33"
+  ],
+  "answer": 1,
+  "explain": "**HPV 18** 偏腺癌；16 偏鱗狀細胞癌。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "第一名，但偏鱗狀",
+   "",
+   "比較少",
+   "比較少"
+  ]
+ },
+ {
+  "id": "ho-onco-o122",
+  "source": "歷屆考古 105",
+  "num": 10,
+  "stem": "對於卵巢癌的治療，下列敘述何者錯誤？",
+  "options": [
+   "針對育齡婦女早期卵巢癌，為保留生育能力，可考慮僅作單邊卵巢摘除。",
+   "施行 primary cytoreduction 應盡量切除可見腫瘤，因殘餘腫瘤大小會影響病患存活。",
+   "對於 advanced stage 的卵巢癌可考慮術前化療降低卵巢腫瘤體積。",
+   "術後分期除第 I 期的病患外，其餘 II~IV 皆須接受術後輔助性化療。"
+  ],
+  "answer": 3,
+  "explain": "第一期如果是**高惡性度或 IC**，也要化療；反過來，不是所有的都不用。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o123",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "對於子宮內膜癌，下列敘述何者錯誤？",
+  "options": [
+   "FIGO stage 在 endometrial cancer 為術前臨床分期。",
+   "主要治療方式為手術，應包含 TAH+BSO 並視情況考慮施行淋巴廓清手術。",
+   "子宮內膜癌術後，根據病理報告可考慮觀察、放射治療或同步放化療。",
+   "子宮內膜癌術後併發症包括發燒、出血、傷口癒合不良或形成廔管。"
+  ],
+  "answer": 0,
+  "explain": "子宮內膜癌是**手術後**才分期；用臨床分期的是子宮頸癌。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o128",
+  "source": "歷屆考古 105",
+  "num": 16,
+  "stem": "關於 sarcoma 的切片手術，何者為是？",
+  "options": [
+   "盡可能切除範圍大，把腫瘤切乾淨",
+   "最好盡快安排手術後確定診斷，然轉診給骨腫瘤外科醫師",
+   "切片手術的方式與後續截肢率、復發率相關",
+   "以上均正確"
+  ],
+  "answer": 2,
+  "explain": "切片的路要在**以後要切掉的範圍裡**，切錯地方，復發和截肢都會變多。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "切片不是要切乾淨",
+   "要由**開刀的那位**來切",
+   "",
+   "前兩句不對"
+  ]
+ },
+ {
+  "id": "ho-onco-o131",
+  "source": "歷屆考古 105",
+  "num": 19,
+  "stem": "下列關於胰臟癌的敘述，何者為非？",
+  "options": [
+   "Whipple operation 是治療長在胰臟尾端的腫瘤",
+   "胰臟癌症狀包括腹痛、體重減輕、黃疸等",
+   "診斷工具有 CT、ERCP、MRCP 或 EUS 等",
+   "手術治療是最根本的方式"
+  ],
+  "answer": 0,
+  "explain": "Whipple 拿的是**胰臟頭**；尾端做遠端胰切除。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o132",
+  "source": "歷屆考古 105",
+  "num": 20,
+  "stem": "以下哪一種癌症先做同步放化療再手術，局部復發率較低？",
+  "options": [
+   "胃癌",
+   "肝癌",
+   "胰臟癌",
+   "直腸癌"
+  ],
+  "answer": 3,
+  "explain": "**直腸癌**先放化療再開刀，局部比較不會復發。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "多半先手術或先化療",
+   "手術、燒灼、栓塞",
+   "先手術或先化療",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o135",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "哪一種化療藥是紅色、俗稱「小紅莓」，有累積性心臟毒性，總劑量最好不要超過 550 mg/m²？",
+  "options": [
+   "Docetaxel",
+   "Cisplatin",
+   "Doxorubicin",
+   "Etoposide"
+  ],
+  "answer": 2,
+  "explain": "**Doxorubicin** 紅色，累積超過 550 mg/m² 心衰竭明顯增加。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "周邊神經、水腫",
+   "腎、耳朵、想吐",
+   "",
+   "骨髓、第二次白血病"
+  ]
+ },
+ {
+  "id": "ho-onco-o137",
+  "source": "歷屆考古 105",
+  "num": 26,
+  "stem": "CAR-T 用來治療小孩和年輕人復發的 B 細胞 ALL，CAR 抓的是哪一個抗原？",
+  "options": [
+   "CD5",
+   "CD19",
+   "PD-L1",
+   "CD30"
+  ],
+  "answer": 1,
+  "explain": "B 細胞從小到大都有 **CD19**，所以拿它當靶。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "T 細胞",
+   "",
+   "免疫檢查點",
+   "何杰金"
+  ]
+ },
+ {
+  "id": "ho-onco-o138",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "化學治療的病人，特別是接受過 taxanes（紫杉醇）、platinum（鉑製劑）、或 vinca alkaloids（植物鹼） 常見的副作用中，哪一個即使兩三年沒再治療，常常仍不易消失，甚至帶給病人生活上的極大困擾？",
+  "options": [
+   "心臟衰竭",
+   "手腳末端麻木感（神經毒性）",
+   "掉髮",
+   "噁心嘔吐"
+  ],
+  "answer": 1,
+  "explain": "**周邊神經**一傷很久，三類藥都會。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "是 anthracycline",
+   "",
+   "停藥就長回來",
+   "幾天就好"
+  ]
+ },
+ {
+  "id": "ho-onco-o139",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "施行 neoadjuvant chemotherapy 的目的，何者錯誤？",
+  "options": [
+   "縮小腫瘤，以方便後續手術的進行",
+   "Downstage tumor，讓 unresectable tumor 變成 resectable",
+   "保留器官（或功能），例如喉癌、直腸癌",
+   "取代手術，例如 HER2 陽性乳癌，經 neoadjuvant chemotherapy 和雙標靶藥物後，約一半的人達 pathologic complete response（pCR），病理找不到癌細胞了，這些人化療後就不用再接受乳房切除手術。"
+  ],
+  "answer": 3,
+  "explain": "病理完全消失的人**還是要開刀**，因為影像看不準。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o141",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "Which one is wrong regarding chemotherapy drug and their toxicity?",
+  "options": [
+   "Anthracyclines: Cardiotoxicities",
+   "Vincristine: Neuropathy",
+   "Cisplatin: Hemorrhagic cystitis",
+   "Bleomycin: Interstitial pneumonitis"
+  ],
+  "answer": 2,
+  "explain": "**出血性膀胱炎**是 cyclophosphamide、ifosfamide（用 mesna 預防）。Cisplatin 傷腎、耳朵。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "化療藥和毒性，哪一個配錯？",
+  "ozh": [
+   "Anthracycline：心臟",
+   "Vincristine：神經",
+   "Cisplatin：出血性膀胱炎",
+   "Bleomycin：間質性肺炎"
+  ]
+ },
+ {
+  "id": "ho-onco-o142",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "下列喉癌的敘述何者正確？",
+  "options": [
+   "約 95%為腺癌（Adenocarcinoma）",
+   "聲門上（Supraglottic type）比聲門部（glottic type）稍多",
+   "T1 之聲門癌診斷時約有 15%之病例有頸部轉移",
+   "聲門癌不易轉移但若出現轉移則傾向雙側頸部淋巴結轉移"
+  ],
+  "answer": 3,
+  "explain": "聲門沒什麼淋巴管，**不易轉移**；一旦長過中線就兩側都有。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "95% 是**鱗狀**細胞癌",
+   "聲門型最多",
+   "T1 轉移不到 5%",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o143",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "對於頭頸癌治療下列敘述何者錯誤？",
+  "options": [
+   "第一期鼻咽癌主要治療為放射治療",
+   "口腔癌主要治療方式為手術，術後應視病理報告情況施行化學治療與放射治療",
+   "下咽癌與喉癌為保留器官功能可考慮施行前導式化療加同步化放療，不需實行手術",
+   "化學治療無法加強放射治療效果，故不論同步放射治療或分開化放療效果皆相當"
+  ],
+  "answer": 3,
+  "explain": "化療會讓放射線**更有效**，同步比分開好。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-onco-o144",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "當鼻咽癌病人有第九、十、十一對顱神經的侵犯時，表示下列哪一個部位受到侵犯？",
+  "options": [
+   "Oval foramen",
+   "Jugular foramen",
+   "Cavernous sinus",
+   "Floor of sphenoid sinus"
+  ],
+  "answer": 1,
+  "explain": "**頸靜脈孔（jugular foramen）**：IX、X、XI。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "V3 走這裡",
+   "",
+   "III、IV、V1、V2、VI",
+   "上面是腦下垂體"
+  ]
+ },
+ {
+  "id": "ho-onco-o146",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "Which of the following description is incorrect for the metastasis brain tumor?",
+  "options": [
+   "Surgery to totally remove the tumor was the only way to treat metastasis tumor.",
+   "Not always but usually come with multifocal nodules.",
+   "Corticosteroid is effective for brain edema control.",
+   "Most common originated from breast or lung cancer."
+  ],
+  "answer": 0,
+  "explain": "還有**放射手術、全腦放療、標靶藥**。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於腦轉移瘤，哪一句錯？",
+  "ozh": [
+   "只能靠手術全切",
+   "常常不只一顆",
+   "類固醇能消腦水腫",
+   "最常來自乳癌、肺癌"
+  ]
+ },
+ {
+  "id": "ho-onco-o151",
+  "source": "歷屆考古 105",
+  "num": 19,
+  "stem": "下列敘述何者錯誤?",
+  "options": [
+   "乳癌手術方法只有一種，就是乳房全部切除",
+   "乳癌手術範圍包含腋下淋巴部分",
+   "男性也會得乳癌",
+   "乳癌手術切除乳房後可以重建乳房"
+  ],
+  "answer": 0,
+  "explain": "還有**乳房保留手術**加放療。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o159",
+  "source": "歷屆考古 105",
+  "num": 31,
+  "stem": "下列關於食道癌的敘述何者為非？",
+  "options": [
+   "發生原因跟喝酒抽菸有關",
+   "食道鱗狀細胞癌侵犯到黏膜下層 300μm，可以單純用內視鏡切除",
+   "病人的症狀有吞嚥困難、食慾不振、體重減輕",
+   "手術治療是最根本的治療方式"
+  ],
+  "answer": 1,
+  "explain": "食道癌能只用內視鏡切的是**黏膜層（T1a）**；到黏膜下層就容易跑淋巴。**鱗癌**超過 200 μm 就太深；**腺癌**分化好、沒進血管時可以放寬到 500 μm。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 B 沒寫是哪一種癌。鱗癌和腺癌的標準不同，所以限定成鱗癌。"
+ },
+ {
+  "id": "ho-onco-o160",
+  "source": "歷屆考古 105",
+  "num": 33,
+  "stem": "下列關於肝癌(HCC)的敘述何者為非？",
+  "options": [
+   "HCC 的血液：主要來自於肝門靜脈",
+   "HCC 的治療方式包括手術、RFA、酒精注射、肝臟移植等",
+   "肝癌早期通常沒有症狀",
+   "化學治療和放射線治療對於肝癌治療通常效果不好"
+  ],
+  "answer": 0,
+  "explain": "肝癌吃**肝動脈**的血，所以栓塞肝動脈有用、顯影劑動脈期會亮。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ho-onco-o165",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "Which of the following statements about tumor microenvironment is correct:",
+  "options": [
+   "Presence of cancer cells in a lymph node demonstrates active antitumor immunity and is frequently associated with better prognosis.",
+   "Presence of lymphocytes in a tumor demonstrates active antitumor immunity and is frequently associated with better prognosis.",
+   "Inhibiting tumor angiogenesis is not yet a clinically relevant strategy in the treatment of cancer.",
+   "Low interstitial pressure is an important physical feature of tumor microenvironment."
+  ],
+  "answer": 1,
+  "explain": "腫瘤裡有**淋巴球（TIL）**，代表免疫有在打，預後比較好。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "是轉移，預後差",
+   "",
+   "抗血管新生藥早就在用",
+   "壓力是**高**的，藥進不去"
+  ],
+  "zh": "關於腫瘤微環境，哪一句對？",
+  "ozh": [
+   "淋巴結裡有癌細胞代表免疫有效、預後好",
+   "腫瘤裡有淋巴球代表免疫有效、預後常比較好",
+   "擋血管新生還不能用在臨床",
+   "組織間壓低是特徵"
+  ]
+ },
+ {
+  "id": "ho-onco-o117",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "In regards to neuroendocrine tumor, which of the following is incorrect?",
+  "options": [
+   "神經內分泌腫瘤細胞接收自神經傳來的訊息後會釋放出內分泌 hormones。",
+   "以往神經內分泌腫瘤被稱為類癌(carcinoid tumor)。",
+   "神經內分泌腫瘤大多為惡性。",
+   "大多數神經內分泌腫瘤生長速度都很緩慢。"
+  ],
+  "answer": 0,
+  "explain": "神經內分泌細胞不是等神經叫才放激素；很多**沒有功能**，也沒有症狀。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於神經內分泌腫瘤，哪一句不正確？"
+ },
+ {
+  "id": "ho-onco-o126",
+  "source": "歷屆考古 105",
+  "num": 14,
+  "stem": "關於 osteosarcoma 的臨床表現和治療，何者最正確？",
+  "options": [
+   "是低度惡性的 sarcoma",
+   "病患被診斷時常見肝臟轉移",
+   "若不接受治療病患平均存活不到兩年",
+   "手術治療以 Limb Salvage Surgery 為主"
+  ],
+  "answer": 3,
+  "explain": "骨肉瘤先化療再做**保肢手術**，八到九成保得住。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "一般的骨肉瘤是高度惡性",
+   "最常轉移到**肺**",
+   "多半一年內",
+   ""
+  ],
+  "note": "考古的 A 寫「高度惡性」也對，會有兩個答案，所以改成「低度惡性」。"
+ },
+ {
+  "id": "ho-onco-o174",
+  "source": "歷屆考古 105",
+  "num": 23,
+  "stem": "Which phase of clinical trials has the major role to evaluate toxicity and determine the appropriate dose for further evaluation?",
+  "options": [
+   "Phase I",
+   "Phase II",
+   "Phase III",
+   "Phase IV"
+  ],
+  "answer": 0,
+  "explain": "**第一期**：看毒性、找劑量。第二期看有沒有效，第三期和標準治療比，第四期上市後追蹤。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "看有沒有效",
+   "和標準治療比",
+   "上市後看罕見副作用"
+  ],
+  "zh": "哪一期臨床試驗主要看毒性、決定之後用的劑量？",
+  "ozh": [
+   "第一期",
+   "第二期",
+   "第三期",
+   "第四期"
+  ]
+ },
+ {
+  "id": "ho-onco-o178",
+  "source": "歷屆考古 105",
+  "num": 27,
+  "stem": "In a single-center, investigator sponsored phase II trial, patients who have different cancer type (lung, bladder, colon cancer, etc.) bearing HER2 amplification were enrolled to test the efficacy of ado-trastuzumab emtansine. What clinical trial is called for such type of clinical trials?",
+  "options": [
+   "Basket trial",
+   "Umbrella trial",
+   "Extension trial",
+   "Cross-over trial"
+  ],
+  "answer": 0,
+  "explain": "**籃子試驗（basket）**：不同的癌、同一個突變，裝同一個籃子。雨傘試驗（umbrella）是同一種癌、分不同突變給不同藥。",
+  "tags": [
+   "腫瘤內科：化療、放療、免疫治療和安寧"
+  ],
+  "why": [
+   "",
+   "一種癌、多種突變",
+   "試驗結束後繼續用藥",
+   "同一個人先後用兩種藥"
+  ],
+  "zh": "不同癌症（肺、膀胱、大腸）但都有 HER2 放大的病人，一起測 T-DM1 的療效，這種設計叫？",
+  "ozh": [
+   "籃子試驗",
+   "雨傘試驗",
+   "延伸試驗",
+   "交叉試驗"
+  ]
  }
 ]

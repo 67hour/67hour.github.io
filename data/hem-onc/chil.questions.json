@@ -90,5 +90,35 @@
    "沒照到。",
    ""
   ]
+ },
+ {
+  "id": "ho-chil-o34",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "A 20-year-old man complained bone pain and tenderness of left upper arm. A solitary osteolytic lesion in left humerus by X-ray was found. Biopsy of the bone lesion showed tumor cells exhibiting CDla and langerin. Which of the followings is the most likely diagnosis?",
+  "options": [
+   "Eosinophilic granuloma",
+   "Plasmacytoma",
+   "Acute myelogenous leukemia",
+   "Adult T-cell leukemia/lymphoma"
+  ],
+  "answer": 0,
+  "explain": "**CD1a＋langerin** 就是 Langerhans cell histiocytosis；只有一處骨頭叫嗜酸性肉芽腫。",
+  "tags": [
+   "兒童癌症和罕見的血液問題"
+  ],
+  "why": [
+   "",
+   "看 CD138",
+   "看 CD33、MPO",
+   "看 CD4、HTLV-1"
+  ],
+  "zh": "20 歲男生左上臂骨頭痛，X 光看到一個溶骨病灶，細胞有 CD1a、langerin。最可能是？",
+  "ozh": [
+   "嗜酸性肉芽腫",
+   "漿細胞瘤",
+   "急性骨髓性白血病",
+   "成人 T 細胞白血病"
+  ]
  }
 ]

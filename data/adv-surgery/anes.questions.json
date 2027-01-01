@@ -113,5 +113,1530 @@
    "太慢。",
    "先試簡單的。"
   ]
+ },
+ {
+  "id": "as-anes-o0",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "吸入性麻醉氣體由肺泡吸收，其移除的最主要途徑為？",
+  "options": [
+   "肺泡呼出(Exhalation)",
+   "肝臟代謝(Biotransformation)",
+   "腎臟排泄(Renal Excretion)",
+   "皮膚蒸散(Transcutaneous Evaporation)",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "吸入麻醉藥**從肺進、也從肺出**；愈不溶在血裡，醒得愈快。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "只有一點點",
+   "很少",
+   "幾乎沒有",
+   "A 對"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者不能加快吸入性麻醉的誘導？",
+  "options": [
+   "增加再呼吸的比例(Rebreathing)",
+   "增加麻醉機中新鮮氣體(Fresh Gas)的比例",
+   "減少麻醉機中死腔(Dead Space)的容積",
+   "減少麻醉機對麻醉氣體的吸收(Absorption)",
+   "選用溶解度(Solubility)較小的麻醉氣體"
+  ],
+  "answer": 0,
+  "explain": "要快睡：**給高濃度、新鮮氣體開大、管路短、選不溶血的氣體**。再呼吸會把濃度沖淡。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "MAC 是讓 50% 病人對標準刺激沒有反應的麻醉氣體濃度。下列何者不會影響 MAC？",
+  "options": [
+   "病患體溫(Temperature)",
+   "病患年齡(Age)",
+   "體內鈉離子濃度[Na+]",
+   "體內負離子濃度(Anions)",
+   "長期酗酒或酒精中毒"
+  ],
+  "answer": 3,
+  "explain": "MAC 變低（藥可以少用）：**老、冷、懷孕、低血鈉、急性喝醉、鴉片**；變高：小孩、發燒、高血鈉、長期酗酒。陰離子不影響。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "會影響",
+   "會影響",
+   "會影響",
+   "",
+   "會影響"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o4",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列有關吸入性麻醉氣體之作用的敘述何者錯誤？",
+  "options": [
+   "會造成腦部血管舒張",
+   "會抑制二氧化碳過高時的換氣反應",
+   "會造成全身血管擴張及抑制心肌收縮，造成血壓下降",
+   "對於腎臟系統影響較大，會造成明顯的 blood urea nitrogen 與 serum creatinine 值上升"
+  ],
+  "answer": 3,
+  "explain": "吸入麻醉藥讓腦血管擴張、血壓掉、對 CO₂ 不敏感；**不會明顯傷腎**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o5",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Flumazenil 是下列何種靜脈麻醉劑(Intravenous Anesthetics)的拮抗劑(Antagonists)?",
+  "options": [
+   "Etomidate",
+   "Propofol",
+   "Thiopental",
+   "Midazolam"
+  ],
+  "answer": 3,
+  "explain": "**Flumazenil** 解 benzodiazepine；naloxone 解鴉片；sugammadex 解 rocuronium。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "沒有解藥",
+   "沒有解藥",
+   "沒有解藥",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o6",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "正常人使用靜脈麻醉劑 Propofol 作麻醉誘導(Anesthesia induction)時，生命徵象何者為錯?",
+  "options": [
+   "血壓下降",
+   "呼吸速率上升",
+   "呼吸潮氣容量(Tidal volume)下降",
+   "周邊血管阻力(Systemic vascular resistance)下降"
+  ],
+  "answer": 1,
+  "explain": "Propofol 讓**血壓掉、呼吸變淺變慢甚至停**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o7",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列藥物何者屬於去極化肌肉鬆弛劑(Depolarizing neuromuscular blocking agents)？",
+  "options": [
+   "Cis-Atracurium",
+   "Rocuronium",
+   "Pancuronium",
+   "Succinylcholine"
+  ],
+  "answer": 3,
+  "explain": "唯一去極化的是 **succinylcholine**：最快、最短，會高血鉀、惡性高熱。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "非去極化，自己分解，肝腎差可用",
+   "非去極化，可用 sugammadex 解",
+   "非去極化，長效",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o8",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列何者不是鎮靜(Sedation)、止痛(Analgesia)的常用藥物？",
+  "options": [
+   "Midazolam",
+   "Propofol",
+   "Fentanyl",
+   "Cis-Atracurium"
+  ],
+  "answer": 3,
+  "explain": "**Cis-atracurium 只讓肌肉不動**，不會睡也不止痛。一定要另外給鎮靜止痛。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o9",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Sugammadex 藥物是下列何種肌肉鬆弛劑的拮抗劑(Antagonists)?",
+  "options": [
+   "Cis-Atracurium",
+   "Rocuronium",
+   "Succinylcholine",
+   "Pancuronium"
+  ],
+  "answer": 1,
+  "explain": "**Sugammadex** 把 rocuronium、vecuronium 包起來。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "靠自己分解或 neostigmine",
+   "",
+   "沒有解藥，等它代謝",
+   "效果差"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o10",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of these clinically used local anesthetics is an ester?",
+  "options": [
+   "Levobupivacaine",
+   "Tetracaine",
+   "Lidocaine",
+   "Bupivacaine",
+   "Ropivacaine"
+  ],
+  "answer": 1,
+  "explain": "酯類名字只有一個 i（tetracaine、procaine、cocaine）；**醯胺類有兩個 i**（lidocaine）。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "醯胺",
+   "",
+   "醯胺",
+   "醯胺",
+   "醯胺"
+  ],
+  "zh": "哪一個是酯類局部麻醉藥？"
+ },
+ {
+  "id": "as-anes-o11",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which description of the pharmacological properties of local anesthetics is INCORRECT?",
+  "options": [
+   "Most of the local anesthetics are weak base, therefore the amine group of local anesthetic is positively charged under normal physiological conditions.",
+   "Local anesthetics usually consist a lipophilic aromatic ring and a hydrophilic tertiary amine.",
+   "Local anesthetics bind to the intracellular α-subunit of voltage-gated Na channel on the cell membrane of neuron, and inhibit the influx of extracellular sodium.",
+   "In general, increased lipophilicity and molecular weight of local anesthetics are usually more potent and longer duration of action.",
+   "One should consider to reduce the therapeutic dose of tetracaine in patients with moderately impaired liver function, since the drug metabolism is reduced in these patients."
+  ],
+  "answer": 4,
+  "explain": "酯類靠**血漿的 pseudocholinesterase** 分解，肝不好影響不大；醯胺類才靠肝。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於局部麻醉藥，哪一句不正確？",
+  "ozh": [
+   "多是弱鹼，正常 pH 下胺基帶正電",
+   "由親脂的芳香環和親水的三級胺組成",
+   "結合鈉通道 α 次單元的細胞內側，擋住鈉進來",
+   "愈親脂、分子愈大，愈強、愈久",
+   "肝功能中度不好的人用 tetracaine 要減量"
+  ]
+ },
+ {
+  "id": "as-anes-o13",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "新的局部麻醉藥 taicaine：分子量 345、pKa 8.4、分配係數 214、蛋白結合 92%；lidocaine 分別是 234、7.7、43、64%。下列敘述何者正確？",
+  "options": [
+   "Taicaine 的 onset 比 lidocaine 慢",
+   "達到相同阻斷效果，taicaine 需要的劑量較少",
+   "Taicaine 的作用時間比 lidocaine 長",
+   "以上皆正確"
+  ],
+  "answer": 3,
+  "explain": "三個口訣：**pKa 愈高愈慢、愈親脂愈強、蛋白結合愈高愈久**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o12",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "A 65-year-old patient (60 kg) with necrotizing fasciitis of the forearm undergoes incision and debridement under local anesthesia. Which statement is CORRECT?",
+  "options": [
+   "With the combination use of epinephrine, the maximal injection dose of 2% (w/v) lidocaine should NOT exceed 12 ml",
+   "The anesthetic onset time of lidocaine injection is expected to accelerate on the inflamed tissue.",
+   "Combined administration with sodium bicarbonate may alkalify lidocaine and modify its pKa value closer to the tissue pH, thereby enhancing the onset time of lidocaine.",
+   "Compared with other more lipophilic local anesthetics, lidocaine is more frequently associated with local anesthesia-induced neurotoxicity.",
+   "Gas formation in the inflamed tissue may impair the diffusion of lidocaine and prolong its duration of action."
+  ],
+  "answer": 3,
+  "explain": "Lidocaine 打脊椎比較容易**短暫神經症狀**。加 epinephrine 最多 7 mg／kg；發炎的地方酸，**比較慢、比較沒效**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "60 公斤最多約 420 mg，2% 是 21 mL",
+   "發炎會**變慢**",
+   "重碳酸是讓**不帶電的比例變多**，pKa 不會變",
+   "",
+   "氣體會讓藥散不開、效果差"
+  ],
+  "zh": "65 歲、60 公斤，前臂壞死性筋膜炎，局部麻醉下清創。哪一句對？",
+  "ozh": [
+   "加 epinephrine 時 2% lidocaine 最多 12 mL",
+   "發炎組織上起效會比較快",
+   "加重碳酸氫鈉會改變 pKa，讓起效加快",
+   "和更親脂的藥比，lidocaine 較常有神經毒性",
+   "組織產氣會讓藥擴散不好、作用變長"
+  ]
+ },
+ {
+  "id": "as-anes-o14",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which condition(s) are not the absolute contraindicationsfor regional anesthesia：",
+  "options": [
+   "Patient refusal",
+   "Coagulopathy",
+   "Severe aortic regurgitation",
+   "Signs of increased intracranial pressure",
+   "Severe hypovolemia"
+  ],
+  "answer": 2,
+  "explain": "半身麻醉絕對不行：**病人不要、凝血差、打針處感染、腦壓高、大失血**。主動脈瓣**閉鎖不全**反而可以（狹窄才怕）。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是區域麻醉的絕對禁忌？",
+  "ozh": [
+   "病人拒絕",
+   "凝血異常",
+   "嚴重主動脈瓣閉鎖不全",
+   "腦壓高徵象",
+   "嚴重低血容"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o39",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "下列何者不是 spinal anesthesia 的絕對禁忌？",
+  "options": [
+   "Infection at the site of injection",
+   "Coagulopathy",
+   "Prior back surgery at the site of injection",
+   "Increased intracranial pressure"
+  ],
+  "answer": 2,
+  "explain": "**以前背開過刀不是絕對禁忌**，只是比較難打。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "是",
+   "是",
+   "",
+   "是"
+  ]
+ },
+ {
+  "id": "as-anes-o54",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "Which is not an absolute contraindication to neuraxial anesthesia?",
+  "options": [
+   "Patient refusal",
+   "Bleeding diathesis",
+   "Severe hypovolemia",
+   "Complicated surgery"
+  ],
+  "answer": 3,
+  "explain": "手術複雜**不是**半身麻醉的禁忌。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是脊椎麻醉的絕對禁忌？",
+  "ozh": [
+   "病人拒絕",
+   "出血傾向",
+   "嚴重低血容",
+   "手術複雜"
+  ]
+ },
+ {
+  "id": "as-anes-o20",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "關於門診手術的描述，下列何者為非？",
+  "options": [
+   "Low morbidity and mortality",
+   "Low incidence of infection",
+   "Lower overall procedural costs",
+   "More preoperative testing and postoperative medication"
+  ],
+  "answer": 3,
+  "explain": "門診手術檢查和用藥都**比較少**：便宜、感染少、併發症少。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於門診手術，哪一句不對？",
+  "ozh": [
+   "併發症和死亡率低",
+   "感染率低",
+   "總費用較低",
+   "術前檢查和術後用藥較多"
+  ]
+ },
+ {
+  "id": "as-anes-o21",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "下列何者較不適合門診手術？",
+  "options": [
+   "有高血壓的病史",
+   "肥胖的病人",
+   "年齡大於 60 歲",
+   "早產兒，經後年齡（PMA，懷孕週數＋出生後週數）小於 60 週"
+  ],
+  "answer": 3,
+  "explain": "早產兒 **PMA <60 週**（懷孕週數＋出生後週數，不是從預產期算的校正年齡）麻醉後容易忘記呼吸，多半要住院看一晚；貧血、以前會呼吸暫停的更要小心。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "控制好就可以",
+   "可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o22",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "門診手術麻醉，靜脈麻醉藥的首選是？",
+  "options": [
+   "Ketamine",
+   "Etomidate",
+   "Barbiturate",
+   "Propofol"
+  ],
+  "answer": 3,
+  "explain": "門診用 **propofol**：醒得快、比較不吐。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "會看到怪東西",
+   "抑制腎上腺、想吐",
+   "殘留想睡",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o23",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "有氣喘病史的人做門診手術，哪一種吸入性麻醉氣體較適合？",
+  "options": [
+   "Isoflurane",
+   "Halothane",
+   "Desflurane",
+   "Sevoflurane"
+  ],
+  "answer": 3,
+  "explain": "氣喘的人用 **sevoflurane**：不刺激、還會放鬆支氣管。Desflurane 會嗆。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "有刺激味",
+   "也放鬆，但傷肝、少用",
+   "很刺激",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o24",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "門診手術用區域麻醉，下列何者錯誤？",
+  "options": [
+   "可能降低術後噁心嘔吐的機率",
+   "可能縮短住院天數",
+   "Spinal anesthesia 可能造成術後有頭痛的併發症",
+   "Epidural anesthesia 麻醉作用時間最快"
+  ],
+  "answer": 3,
+  "explain": "**脊椎（spinal）最快**，幾分鐘；硬膜外（epidural）要 15–20 分鐘。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o25",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "Morphine 的副作用有 nausea、vomiting、pruritus，主要和哪個受體有關？",
+  "options": [
+   "µ-receptor",
+   "κ-receptor",
+   "δ-receptor",
+   "Σ-receptor"
+  ],
+  "answer": 0,
+  "explain": "鴉片的噁心、癢、便秘、呼吸變慢都來自 **μ 受體**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "脊髓止痛、想睡",
+   "輔助止痛",
+   "現在不算鴉片受體"
+  ]
+ },
+ {
+  "id": "as-anes-o26",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "疼痛引起的生理作用，下列何者錯誤？",
+  "options": [
+   "Tachycardia",
+   "Decreased systemic vascular resistance",
+   "Atelectasis",
+   "Oliguria"
+  ],
+  "answer": 1,
+  "explain": "痛會讓交感神經亢奮：心跳快、**血管阻力升高**、不敢深呼吸（肺塌）、尿少。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-anes-o27",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "關於 NSAID 的敘述，何者錯誤？",
+  "options": [
+   "主要作用為抑制 cyclooxygenase",
+   "副作用為 gastric bleeding 及 renal dysfunction",
+   "COX-1 抑制劑可用來止痛，並減少副作用",
+   "COX-2 抑制劑可用來止痛，並減少副作用"
+  ],
+  "answer": 2,
+  "explain": "止痛又少傷胃的是 **COX-2** 選擇性抑制劑；COX-1 是保護胃的。COX-2 藥要小心心臟。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-anes-o29",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "下列神經纖維，哪一種和痛覺傳遞有關？",
+  "options": [
+   "A-α fiber",
+   "A-β fiber",
+   "B fiber",
+   "C fiber （以下我看不出來自何方）"
+  ],
+  "answer": 3,
+  "explain": "痛走 **Aδ（快、刺）和 C（慢、悶）** 纖維。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "運動、本體覺",
+   "觸覺、壓覺",
+   "自主神經節前",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o30",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "下列何種溶液屬於 colloid solution?",
+  "options": [
+   "Lactated Ringer’s solution",
+   "Fresh frozen plasma",
+   "5% dextrose in water",
+   "Plasma-Lyte"
+  ],
+  "answer": 1,
+  "explain": "**Colloid** 有大分子：白蛋白、血漿、HES。其他是 crystalloid。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "是 crystalloid",
+   "",
+   "是 crystalloid",
+   "是 crystalloid"
+  ]
+ },
+ {
+  "id": "as-anes-o31",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "成年男性的平均血量為?",
+  "options": [
+   "95ml/kg",
+   "85ml/kg",
+   "75ml/kg",
+   "65ml/kg"
+  ],
+  "answer": 2,
+  "explain": "血量：成年男 **75**、女 65、足月新生兒 85、早產 95 mL／kg。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "是早產兒",
+   "是新生兒",
+   "",
+   "是成年女性"
+  ]
+ },
+ {
+  "id": "as-anes-o32",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "下列何者不是 fresh frozen plasma 的適應症？",
+  "options": [
+   "Urgent reversal of anticoagulation",
+   "Known coagulation factor deficiencies",
+   "Microvascular bleeding after massive blood transfusion",
+   "Prothrombin time data 為正常值的 1.15 倍"
+  ],
+  "answer": 3,
+  "explain": "FFP 用在 **PT／aPTT >1.5 倍**又在流血；1.15 倍不用。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o33",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "下列何者不是 massive blood transfusion 常見的併發症？",
+  "options": [
+   "Coagulopathy",
+   "Hypernatremia",
+   "Hypothermia",
+   "Citrate toxicity"
+  ],
+  "answer": 1,
+  "explain": "大量輸血會：**低鈣（citrate）、高鉀、冷、凝血差、酸**。高血鈉不是典型。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-anes-o34",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "Thiopental 作用時間短的主要因素是?",
+  "options": [
+   "代謝(metabolism)",
+   "排泄(excretion)",
+   "再分配(redistribution)",
+   "生物轉化(biotransformation)"
+  ],
+  "answer": 2,
+  "explain": "打一劑很快醒，是藥從腦**跑到肌肉、脂肪（再分配）**，不是代謝掉。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "慢",
+   "慢",
+   "",
+   "就是代謝，慢"
+  ]
+ },
+ {
+  "id": "as-anes-o36",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "下列有關 naloxone 的敘述，何者錯誤？",
+  "options": [
+   "Naloxone 是 Opioids 的拮抗劑",
+   "Naloxone 作用時間為 30~40 分鐘",
+   "Naloxone 最典型的反應是心跳速率下降(Bradycardia)和想睡",
+   "Naloxone 可能會導致肺水腫(Pulmonary Edema)"
+  ],
+  "answer": 2,
+  "explain": "Naloxone 讓交感突然醒來：**心跳快、血壓高、肺水腫**，不是慢。作用只有 30–60 分鐘，會再睡回去。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "note": "原題的 C 寫「可能會導致心跳變慢」。說明書有少數這種紀錄，不能說絕對不會，所以改成「最典型的反應」。"
+ },
+ {
+  "id": "as-anes-o37",
+  "source": "歷屆考古",
+  "num": 29,
+  "stem": "下列有關 opioids 的敘述，何者為錯？",
+  "options": [
+   "Opioids 會導致心率下降(Bradycardia)",
+   "Opioids 會抑制呼吸",
+   "Opioids 會抑制噁心嘔吐",
+   "Opioids 在高劑量有鎮靜(sedation)的作用"
+  ],
+  "answer": 2,
+  "explain": "鴉片**會**讓人想吐。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-anes-o38",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "Propofol 在開瓶後必須多久使用完？",
+  "options": [
+   "六分鐘",
+   "六小時",
+   "六日",
+   "六週"
+  ],
+  "answer": 1,
+  "explain": "Propofol 是脂肪乳劑，細菌愛長，開封後**6 小時（抽進針筒）**內用完，超過就丟。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "太短",
+   "",
+   "會長菌",
+   "會長菌"
+  ]
+ },
+ {
+  "id": "as-anes-o40",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "上肢進行的各種 Brachial Plexus Block 中，哪一種比較麻不到 musculocutaneous nerve？",
+  "options": [
+   "Axillary block",
+   "Infraclavicular block",
+   "Supraclavicular block",
+   "Interscalene block"
+  ],
+  "answer": 0,
+  "explain": "**腋下**阻斷常漏掉 musculocutaneous 神經，因為它在上面就分出去了，要另外補。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "麻得到",
+   "麻得到",
+   "麻得到，但漏 ulnar"
+  ]
+ },
+ {
+  "id": "as-anes-o41",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "無痛分娩時，第一產程的產痛主要來自？",
+  "options": [
+   "S2-3-4",
+   "L2-3-4",
+   "T10-11-12",
+   "T6-7-8"
+  ],
+  "answer": 2,
+  "explain": "第一產程（子宮收縮）痛走 **T10–L1**；第二產程（會陰）走 **S2–4**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "第二產程",
+   "不是",
+   "",
+   "太高"
+  ]
+ },
+ {
+  "id": "as-anes-o42",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "66 歲男性要開疝氣，有高血壓、糖尿病，近來胸悶、爬兩樓就喘。ASA 分級是？",
+  "options": [
+   "PS-1",
+   "PS-2",
+   "PS-3",
+   "PS-4"
+  ],
+  "answer": 2,
+  "explain": "ASA：1 健康、2 輕病控制好、**3 病影響生活**、4 隨時有生命危險、5 不開刀會死、6 腦死捐贈。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "沒有病",
+   "控制好、不影響生活",
+   "",
+   "隨時有生命危險"
+  ]
+ },
+ {
+  "id": "as-anes-o43",
+  "source": "歷屆考古",
+  "num": 35,
+  "stem": "36 歲女性車禍，ICH、SDH 合併腦壓高，緊急開刀。ASA 分級是？",
+  "options": [
+   "PS-1",
+   "PS-2",
+   "PS-3",
+   "PS-4"
+  ],
+  "answer": 3,
+  "explain": "腦出血、腦壓高要緊急開刀：**ASA 4（E）**，隨時有生命危險。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "健康",
+   "輕病",
+   "還沒有立即生命危險",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o44",
+  "source": "歷屆考古",
+  "num": 36,
+  "stem": "有關喉頭痙攣(Laryngospasm)與支氣管痙攣(Bronchospasm)的比較，下列何者為非？",
+  "options": [
+   "均可能有過加深麻醉深度而緩解",
+   "前者是平滑肌收縮，後者是橫紋肌收縮",
+   "前者是體神經支配，後者是自主神經支配",
+   "前者是上呼吸道阻塞，後者是下呼吸道阻塞"
+  ],
+  "answer": 1,
+  "explain": "喉痙攣是**骨骼肌（橫紋肌）**，吸氣咻、可以打 succinylcholine；支氣管痙攣是**平滑肌**，吐氣咻、用 β2。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-anes-o45",
+  "source": "歷屆考古",
+  "num": 37,
+  "stem": "手術前兩天停止抽菸，可以改善何種生理變化？",
+  "options": [
+   "Cilia movement",
+   "Airway hypersensitivity",
+   "Percentage of carboxy-hemoglobin",
+   "Hypertrophy of secretion glands"
+  ],
+  "answer": 2,
+  "explain": "停菸 1–2 天，**一氧化碳血紅素**就降、帶氧變好；纖毛和痰要 **4–8 週**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "要幾週",
+   "要幾週",
+   "",
+   "要幾個月"
+  ]
+ },
+ {
+  "id": "as-anes-o46",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "Thyroid storm 與 malignant hyperthermia 的差別比較，下列何者不正確？",
+  "options": [
+   "體溫均會上升",
+   "前者 creatine kinase 上升",
+   "後者血液中二氧化碳分壓增加",
+   "後者會肌肉僵硬"
+  ],
+  "answer": 1,
+  "explain": "**CK 飆高、肌肉僵**是惡性高熱；甲狀腺風暴沒有。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "as-anes-o47",
+  "source": "歷屆考古",
+  "num": 39,
+  "stem": "有關 myasthenia gravis 的敘述，下列何者為非？",
+  "options": [
+   "治療藥物為 Cholinesterase",
+   "致病機轉與 Thymoma 相關",
+   "Neuromuscular junction 處 acetylcholine receptor 數量減少",
+   "對非去極性肌肉鬆弛劑敏感度增加"
+  ],
+  "answer": 0,
+  "explain": "重症肌無力用**膽鹼酯酶「抑制劑」**（pyridostigmine）；對非去極化鬆弛劑很敏感、對 succinylcholine 比較抗。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-anes-o48",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "下列哪一種靜脈麻醉藥會使心跳增加、血壓上升？",
+  "options": [
+   "Ketamine",
+   "Propofol",
+   "Midazolam (Benzodiazepine 類)",
+   "Thiopental (Barbiturates 類)"
+  ],
+  "answer": 0,
+  "explain": "**Ketamine** 讓心跳快、血壓高、支氣管鬆，適合氣喘和一般休克。但休克很久、交感神經的庫存用光的人，血壓**反而會掉**，要減量。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "血壓掉",
+   "變化小，稍低",
+   "血壓掉"
+  ]
+ },
+ {
+  "id": "as-anes-o49",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "重度鎮靜止痛的定義下列何者為錯？",
+  "options": [
+   "需反覆呼叫或疼痛刺激才有反應",
+   "可能需呼吸道處置",
+   "自發性呼吸不受影響",
+   "心血管功能通常可維持"
+  ],
+  "answer": 2,
+  "explain": "深度鎮靜要痛才有反應，**呼吸可能不夠**，要有人會顧呼吸道。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o51",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which description of the biotransformation of local anesthetics is true?",
+  "options": [
+   "Ester local anesthetics are predominantly metabolized by P-450 enzymes in the liver.",
+   "Amide local anesthetics are metabolized by pseudocholinesterase.",
+   "p-Aminobenzoic acid is one of the metabolites of amide type compounds that can induce allergic type reactions.",
+   "All of the above descriptions are wrong."
+  ],
+  "answer": 3,
+  "explain": "酯類 → **血漿酯酶** → PABA（會過敏）；醯胺類 → **肝**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "是血漿酯酶",
+   "是肝",
+   "是酯類的",
+   ""
+  ],
+  "zh": "局部麻醉藥的代謝，哪一句對？",
+  "ozh": [
+   "酯類主要由肝臟 P-450 代謝",
+   "醯胺類由 pseudocholinesterase 代謝",
+   "PABA 是醯胺類的代謝物，會過敏",
+   "以上皆錯"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o52",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which description of systemic reactions to local anesthetics is wrong?",
+  "options": [
+   "Potent, highly lipid-soluble local anesthetics produce seizures at lower blood concentrations than less potent agents.",
+   "Local anesthetics did not induce heart block, depression of ventricular contractility, and hypotension even at increased blood concentrations.",
+   "Lidocaine depresses hypoxic drive.",
+   "Ester local anesthetics are more likely to induce allergic reaction."
+  ],
+  "answer": 1,
+  "explain": "局麻藥太多會**先耳鳴、嘴麻、抽筋，再心律不整、休克**；用 20% 脂肪乳劑救。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "局部麻醉藥的全身反應，哪一句錯？",
+  "ozh": [
+   "愈強愈親脂，愈低濃度就會抽筋",
+   "濃度再高也不會心臟傳導阻滯、收縮變差、低血壓",
+   "Lidocaine 會壓低缺氧的呼吸驅動",
+   "酯類比較容易過敏"
+  ]
+ },
+ {
+  "id": "as-anes-o53",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which of the following descriptions of neuraxial block is true?",
+  "options": [
+   "Performing a lumbar (subarachnoid) spinal puncture below L1 in a child usually avoids potential needle trauma to the cord.",
+   "Neuraxial blocks will not produce decreases in blood pressure.",
+   "Alterations in pulmonary physiology are usually profound with neuraxial blocks (for example, tidal volume is significantly decreased).",
+   "All of the above descriptions are wrong."
+  ],
+  "answer": 3,
+  "explain": "小孩脊髓到 **L3**，要打更低；半身麻醉**會低血壓**；對潮氣量影響很小。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "小孩脊髓比較低，到 L3",
+   "會，因為交感被擋",
+   "變化很小",
+   ""
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "小孩在 L1 以下做脊椎穿刺就能避開脊髓",
+   "神經軸阻斷不會降血壓",
+   "神經軸阻斷會大幅降低潮氣容積",
+   "以上皆錯"
+  ]
+ },
+ {
+  "id": "as-anes-o55",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "有關 brain autoregulation 曲線，下列何者為非？",
+  "options": [
+   "長期高血壓可導致曲線右移",
+   "曲線右移是可逆變化",
+   "指在某範圍內的二氧化碳分壓變化，腦血流量不受影響",
+   "超過恆定範圍，腦血流量與血壓高低成正比"
+  ],
+  "answer": 2,
+  "explain": "腦自動調節是**血壓 60–160 內**血流不變。對 **CO₂ 很敏感**，不在調節裡。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "as-anes-o56",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "有關高血壓的敘述，下列何者正確？",
+  "options": [
+   "手術當天早上所有類別之抗高血壓藥物，均應繼續服用",
+   "手術前一周開始治療，即可有效降低心血管風險",
+   "任意停止藥物治療，可能導致 hypertensive crisis",
+   "血壓超過 180/110mmHg 時，暫停常規手術並無實質意義"
+  ],
+  "answer": 2,
+  "explain": "降壓藥突然停會**反彈**（β 阻斷劑、clonidine）；手術當天早上 **ACEI、ARB、利尿劑**常先停。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "ACEI、ARB、利尿劑常停",
+   "一週太短",
+   "",
+   "≥180／110 要考慮延後"
+  ]
+ },
+ {
+  "id": "as-anes-o62",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "手術病患在恢復室(Postanesthesia Care Unit, PACU)最常見的併發症為何？",
+  "options": [
+   "Upper airway obstruction",
+   "Nausea",
+   "Hypotension",
+   "Dysrhythmia"
+  ],
+  "answer": 1,
+  "explain": "恢復室最常見是**噁心嘔吐**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "也常見，要先看",
+   "",
+   "比較少",
+   "比較少"
+  ]
+ },
+ {
+  "id": "as-anes-o63",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "在恢復室(Postanesthesia Care Unit, PACU)中，造成病患上呼吸道阻塞(Upper airway obstruction)最常見的原因為何？",
+  "options": [
+   "Loss of pharyngeal muscle tone",
+   "Obstructive sleep apnea",
+   "Airway edema",
+   "Laryngospasm"
+  ],
+  "answer": 0,
+  "explain": "恢復室呼吸道塞住，最常是**咽部肌肉還沒力、舌頭往後掉**。抬下巴、放側躺。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "是危險因子",
+   "比較少",
+   "比較少"
+  ]
+ },
+ {
+  "id": "as-anes-o65",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "關於心肌缺血(Myocardial ischemia)及心肌梗塞(Myocardial infarction)的敘述，下列何者錯誤？",
+  "options": [
+   "Serum troponin T 會上升",
+   "心電圖可能會出現 ST elevation",
+   "心電圖可能會出現 T wave inversion",
+   "在麻醉期間及恢復室當中，常合併使用心電圖的 lead I 及 V1 導極來監測"
+  ],
+  "answer": 3,
+  "explain": "看缺血用 **II 和 V5**：II 看心律和下壁，V5 看側壁。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o66",
+  "source": "歷屆考古",
+  "num": 35,
+  "stem": "臨床研究指出，對於基本條件相似，使用 Volatile anesthetic and air 全身麻醉的病人，使用下列哪一種治療措施，病患手術後噁心嘔吐的發生率最低?",
+  "options": [
+   "Ondansetron",
+   "Dexamethasone + Droperidol",
+   "Ondansetron + Droperidol",
+   "Ondansetron + Dexamethasone + Droperidol"
+  ],
+  "answer": 3,
+  "explain": "預防嘔吐**藥一起用**最好，每加一種再少約四分之一。危險因子：女、不抽菸、會暈車、用鴉片。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "只有一種",
+   "兩種",
+   "兩種",
+   ""
+  ]
+ },
+ {
+  "id": "as-anes-o64",
+  "source": "歷屆考古",
+  "num": 33,
+  "stem": "在手術期間(Perioperative period)造成病患產生過敏反應(Anaphylactic reaction)的藥物為？",
+  "options": [
+   "Opioids",
+   "Colloids",
+   "Muscle relaxants",
+   "Hypnotics"
+  ],
+  "answer": 2,
+  "explain": "麻醉中過敏最常見是**肌肉鬆弛劑**，再來抗生素、乳膠。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "少",
+   "少",
+   "",
+   "少"
+  ]
+ },
+ {
+  "id": "as-anes-o150",
+  "source": "歷屆考古 105",
+  "num": 10,
+  "stem": "關於 succinylcholine，下列敘述何者正確？",
+  "options": [
+   "作用快(rapid onset)30~60 秒",
+   "作用時間短(short during)3~5 分",
+   "副作用為高血鉀(hyperkalemia)",
+   "以上皆對"
+  ],
+  "answer": 3,
+  "explain": "Succinylcholine：**30–60 秒起效、3–5 分鐘結束、會高血鉀**。**燒傷超過一兩天、癱瘓、肌肉病、本來血鉀就高**的人不能用；腎衰竭但血鉀正常的人還是可以用。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "note": "原題寫「神經肌肉阻斷劑」，但三句只符合 succinylcholine，已改清楚。"
+ },
+ {
+  "id": "as-anes-o151",
+  "source": "歷屆考古 105",
+  "num": 13,
+  "stem": "Which of the following local anesthetics has the highest lipid solubility?",
+  "options": [
+   "Lidocaine",
+   "Bupivacaine",
+   "Cocaine",
+   "Procaine"
+  ],
+  "answer": 1,
+  "explain": "**Bupivacaine** 最親脂：強又久，也最傷心臟。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "中等",
+   "",
+   "比較低",
+   "最低"
+  ],
+  "zh": "哪一個局部麻醉藥脂溶性比較高？"
+ },
+ {
+  "id": "as-anes-o152",
+  "source": "歷屆考古 105",
+  "num": 15,
+  "stem": "Which factors affect dermatomal spread of spinal anesthesia?",
+  "options": [
+   "Baricity of anesthetic solution",
+   "Drug dosage",
+   "Position of the patient during injection and immediately after injection",
+   "All of the above factors"
+  ],
+  "answer": 3,
+  "explain": "脊椎麻醉高到哪一節，看**藥比脊髓液重或輕、劑量、病人姿勢**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "哪些因素影響脊椎麻醉的範圍？",
+  "ozh": [
+   "藥液比重",
+   "劑量",
+   "注射時和注射後姿勢",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "as-anes-o50",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "Which type of ion channel is blocked by local anesthetics, interrupting nerve impulses in axons?",
+  "options": [
+   "Voltage-gated sodium channels",
+   "Voltage-gated potassium channels",
+   "Ligand-gated calcium channels",
+   "Voltage-gated calcium channels"
+  ],
+  "answer": 0,
+  "explain": "局麻藥從細胞**裡面**堵住**電壓型鈉通道**。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "",
+   "不是主要",
+   "不是",
+   "不是主要"
+  ],
+  "zh": "局部麻醉藥擋住哪一種離子通道？",
+  "ozh": [
+   "電壓型鈉通道",
+   "電壓型鉀通道",
+   "配體型鈣通道",
+   "電壓型鈣通道"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "as-anes-o58",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "Which is not an acute effect of postoperative pain?",
+  "options": [
+   "Stress response",
+   "Sympathetic activation",
+   "Impaired respiratory function (especially upper abdominal surgery and thoracic surgery)",
+   "Immune activation"
+  ],
+  "answer": 3,
+  "explain": "術後痛讓交感亢奮、呼吸淺、免疫**變差**，不是活化。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是術後疼痛的急性影響？",
+  "ozh": [
+   "壓力反應",
+   "交感活化",
+   "呼吸功能差（上腹、胸腔手術）",
+   "免疫活化"
+  ]
+ },
+ {
+  "id": "as-anes-o59",
+  "source": "歷屆考古",
+  "num": 28,
+  "stem": "Which does not characterize chronic postsurgical pain?",
+  "options": [
+   "A largely unrecognized problem",
+   "Poorly controlled acute postoperative pain is an important predictor",
+   "Occurs in less than 1% of patient",
+   "Central sensitization contributes to chronic pain"
+  ],
+  "answer": 2,
+  "explain": "慢性術後痛**很常見（一到五成）**，急性期沒控制好更容易。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一句不符合慢性術後疼痛？",
+  "ozh": [
+   "很多人沒注意到",
+   "急性疼痛沒控制好是預測因子",
+   "不到 1% 的病人會有",
+   "中樞敏感化有份"
+  ]
+ },
+ {
+  "id": "as-anes-o153",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which is wrong about adding ketamine as an adjuvant to opioids?",
+  "options": [
+   "Ketamine reduces central sensitization and opioid tolerance",
+   "Amnesia and cognitive impairment occur frequently in analgesic doses",
+   "Ketamine reduces 24 hour PCA morphine consumption and the rate of postoperative nausea and vomiting",
+   "All of the above are wrong"
+  ],
+  "answer": 1,
+  "explain": "止痛劑量的 ketamine 很低，**很少**失憶、混亂。",
+  "tags": [
+   "麻醉：評估、插管、藥、術後"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "鴉片加 ketamine 輔助，哪一句錯？",
+  "ozh": [
+   "減少中樞敏感化和鴉片耐受",
+   "止痛劑量常見失憶和認知障礙",
+   "減少 24 小時嗎啡用量和噁心嘔吐",
+   "以上皆錯"
+  ]
  }
 ]

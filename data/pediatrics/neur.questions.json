@@ -113,5 +113,1229 @@
    "血糖已低。",
    "會死。"
   ]
+ },
+ {
+  "id": "pd-neur-o78",
+  "source": "歷屆考古 104",
+  "num": 34,
+  "stem": "Which statement about mitochondrial DNA is wrong?",
+  "options": [
+   "The only noncoding region in mtDNA is the displacement loop (D-loop) containing 1000 base pairs and being the site of origin for replication of the heavy strand and the promotor regions for both light and heavy strand transcription.",
+   "The mtDNA genes code for 13 messenger RNAs, and all 13 gene products are located in the respiratory chain.",
+   "The mitochondrial genome contains 37 genes. 24 genes encode structural proteins in the respiratory chain.",
+   "Each mitochondrion contains 2 to 10 copies of the mtDNA genome. More than 10,000 copies of mtDNA may exist in each cell."
+  ],
+  "answer": 2,
+  "explain": "粒線體 37 個基因：**13 個做呼吸鏈蛋白、22 tRNA、2 rRNA**，不是 24 個做蛋白。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於粒線體 DNA，哪一句錯？",
+  "ozh": [
+   "唯一不編碼的區域是 D-loop，約 1000 bp，是複製和轉錄的起點",
+   "有 13 個 mRNA，產物都在呼吸鏈",
+   "有 37 個基因，其中 24 個做呼吸鏈蛋白",
+   "每個粒線體有 2–10 份，一個細胞可有上萬份"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-neur-o119",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which of the following is the first stage of human brain development?",
+  "options": [
+   "Proliferation",
+   "Induction",
+   "Myelination",
+   "Migration"
+  ],
+  "answer": 1,
+  "explain": "腦的發育：**誘導（神經管，3–4 週）→ 增生 → 遷移 → 突觸 → 髓鞘**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "第二步",
+   "",
+   "最後",
+   "第三步"
+  ],
+  "zh": "人腦發育的第一步是？",
+  "ozh": [
+   "增生",
+   "誘導",
+   "髓鞘化",
+   "遷移"
+  ]
+ },
+ {
+  "id": "pd-neur-o134",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "A 12 year old girl presents to your clinic complaining of short stature webbed neck, and no puberty. You should search for the following signs or do the following tests except",
+  "options": [
+   "Hypoplastic nails (sign)",
+   "Cubitus valgus (sign)",
+   "CT (computed tomography) of the neck (test)",
+   "Karyotype(test)"
+  ],
+  "answer": 2,
+  "explain": "**Turner**：矮、蹼頸、手肘外翻、指甲小、沒青春期。驗**染色體**，不用照脖子 CT。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "12 歲女生矮、蹼頸、沒有青春期。下列檢查或徵象都該找，除了？",
+  "ozh": [
+   "指甲發育不良",
+   "手肘外翻",
+   "頸部 CT",
+   "染色體"
+  ]
+ },
+ {
+  "id": "pd-neur-o156",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which manifestation is least frequently seen in obese boys?",
+  "options": [
+   "Acanthosis nigricans",
+   "Gynecomastia",
+   "Whitish discoloration of the skin of the neck",
+   "Striae"
+  ],
+  "answer": 2,
+  "explain": "肥胖孩子：**黑色棘皮、男性女乳、紋路**。脖子變白不是。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "肥胖男孩最少見到哪一個？",
+  "ozh": [
+   "黑色棘皮症",
+   "男性女乳",
+   "脖子皮膚變白",
+   "紋路"
+  ]
+ },
+ {
+  "id": "pd-neur-o197",
+  "source": "歷屆考古 102",
+  "num": 28,
+  "stem": "Tumors arising in the sellar or suprasellar region commonly present with the following, except:",
+  "options": [
+   "Parinaud syndrome",
+   "Vision loss",
+   "Short stature",
+   "Diabetes insipidus"
+  ],
+  "answer": 0,
+  "explain": "**Parinaud（眼睛往上看不了）是松果體**腫瘤。鞍上腫瘤：視力、矮、尿崩。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "鞍上或垂體後葉腫瘤的症狀，除了？",
+  "ozh": [
+   "Parinaud 症候群",
+   "視力喪失",
+   "身材矮小",
+   "尿崩症"
+  ]
+ },
+ {
+  "id": "pd-neur-o43",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "關於癲癇病童使用 anticonvulsant 之原則，下列何者錯誤?",
+  "options": [
+   "一旦確定要服藥，則一定要長期且規律服用",
+   "對於難控制之癲癇病例，可以同時多種藥物使用",
+   "藥物控制失敗最常見的原因是使用藥物劑量不夠",
+   "斷然停藥可能會導致 status epilepticus"
+  ],
+  "answer": 2,
+  "explain": "癲癇控制不好最常見的原因是**沒按時吃藥**。突然停藥會重積。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-neur-o50",
+  "source": "歷屆考古 102",
+  "num": 10,
+  "stem": "Which description of Tourette syndrome is not correct?",
+  "options": [
+   "It is a hereditary disease.",
+   "The development of mentality is always decreased by this disease.",
+   "The symptom includes abnormal voice and mood expression.",
+   "Anti-psychotic medication may be needed by some patients."
+  ],
+  "answer": 1,
+  "explain": "Tourette **智力正常**；動作和聲音 tic 超過一年。常合併 ADHD、強迫症。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 Tourette 症候群，哪一句不對？",
+  "ozh": [
+   "有遺傳傾向",
+   "智力一定會下降",
+   "有怪聲和情緒表現",
+   "有些人需要抗精神病藥"
+  ]
+ },
+ {
+  "id": "pd-neur-o157",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which one of the following is the most common type of primary brain tumors in children?",
+  "options": [
+   "Ependymal tumor",
+   "Embryonal tumor",
+   "Astrocyte tumor",
+   "Craniopharyngioma"
+  ],
+  "answer": 2,
+  "explain": "小孩最多的是**星狀細胞瘤**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "少一點",
+   "惡性裡最多（髓母細胞瘤）",
+   "",
+   "鞍上"
+  ],
+  "zh": "小孩原發腦瘤最常見的是？",
+  "ozh": [
+   "室管膜瘤",
+   "胚胎瘤",
+   "星狀細胞瘤",
+   "顱咽管瘤"
+  ]
+ },
+ {
+  "id": "pd-neur-o159",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which one of the following primary brain tumors in children belongs to high grade astrocytic tumor?",
+  "options": [
+   "Germ cell tumor of the central nervous system",
+   "Pilocytic astrocytoma",
+   "Anaplastic astrocytoma",
+   "Choroid plexus papilloma"
+  ],
+  "answer": 2,
+  "explain": "**Anaplastic astrocytoma 是第三級**；毛狀（pilocytic）是第一級，切掉就好。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "不是星狀",
+   "第一級",
+   "",
+   "不是星狀"
+  ],
+  "zh": "哪一個是高惡性度星狀細胞瘤？",
+  "ozh": [
+   "中樞生殖細胞瘤",
+   "毛狀星狀細胞瘤",
+   "退行性星狀細胞瘤",
+   "脈絡叢乳突瘤"
+  ]
+ },
+ {
+  "id": "pd-neur-o158",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "The following are genetically defined subgroups of medulloblastoma, except:",
+  "options": [
+   "Medulloblastoma, large cell/anaplastic",
+   "Medulloblastoma, WNT-activated",
+   "Medulloblastoma, Group 3",
+   "Medulloblastoma, SHH-activated",
+   "Medulloblastoma, Group 4"
+  ],
+  "answer": 0,
+  "explain": "髓母細胞瘤基因分四群：**WNT（最好）、SHH、第 3 群（最差）、第 4 群**。大細胞是看長相的分類。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "髓母細胞瘤的基因分群，除了？",
+  "ozh": [
+   "大細胞、退行性",
+   "WNT 活化",
+   "第 3 群",
+   "SHH 活化",
+   "第 4 群"
+  ]
+ },
+ {
+  "id": "pd-neur-o160",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which one of the following is the most common type of hydrocephalus in pediatric brain tumors at diagnosis?",
+  "options": [
+   "Obstructive hydrocephalus",
+   "Communicating hydrocephalus",
+   "Hydrocephalus due to over production of cerebral spinal fluid (CSF)",
+   "Subdural effusion"
+  ],
+  "answer": 0,
+  "explain": "小孩腦瘤多在後顱窩，塞住第四腦室：**阻塞性**水腦。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "少見",
+   "脈絡叢乳突瘤才會",
+   "不是水腦"
+  ],
+  "zh": "小兒腦瘤診斷時最常見的水腦是？",
+  "ozh": [
+   "阻塞性",
+   "交通性",
+   "腦脊髓液做太多",
+   "硬膜下積液"
+  ]
+ },
+ {
+  "id": "pd-neur-o198",
+  "source": "歷屆考古 102",
+  "num": 29,
+  "stem": "Which neurocutaneous syndrome is associated with hypomelanotic macules, facial angiofibroma, retinal phakoma, subependymal giant cell astrocytoma (SEGA) and subependymal nodules?",
+  "options": [
+   "Tuberous sclerosis complex",
+   "Neurofibromatosis type 2",
+   "Neurofibromatosis type 1",
+   "Von Hippel-Lindau Disease"
+  ],
+  "answer": 0,
+  "explain": "**結節性硬化**：白斑、臉血管纖維瘤、癲癇、SEGA、腎血管肌肉脂肪瘤、心臟橫紋肌瘤。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "聽神經瘤、腦膜瘤",
+   "咖啡牛奶斑、Lisch 結節",
+   "視網膜和小腦血管瘤、腎癌"
+  ],
+  "zh": "有低色素斑、臉部血管纖維瘤、視網膜錯構瘤、SEGA 的神經皮膚症候群是？",
+  "ozh": [
+   "結節性硬化症",
+   "第二型神經纖維瘤病",
+   "第一型神經纖維瘤病",
+   "von Hippel–Lindau"
+  ]
+ },
+ {
+  "id": "pd-neur-o38",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "Which of the following is a feature of a myopathic disorder?",
+  "options": [
+   "distal muscular atrophy",
+   "muscle fasciculation",
+   "high amplitude at EMG",
+   "grouping atrophy",
+   "rounded fiber"
+  ],
+  "answer": 4,
+  "explain": "肌肉病的切片：**肌纖維變圓、大小不一**。遠端萎縮、肌束顫動、高振幅、成群萎縮都是神經病。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "神經病",
+   "神經病",
+   "神經病",
+   "神經病",
+   ""
+  ],
+  "zh": "哪一個是肌肉病的特徵？",
+  "ozh": [
+   "遠端萎縮",
+   "肌束顫動",
+   "肌電圖高振幅",
+   "成群萎縮",
+   "肌纖維變圓"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-neur-o86",
+  "source": "歷屆考古 104",
+  "num": 50,
+  "stem": "嬰幼兒看到舌頭肌束顫動（fasciculation），可能是哪方面的疾病？",
+  "options": [
+   "肌肉疾病",
+   "神經肌肉交接處病變",
+   "運動神經元疾病",
+   "急性廣泛性腦炎"
+  ],
+  "answer": 2,
+  "explain": "舌頭在抖（fasciculation）：**脊髓前角**，想 **SMA**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "不會抖",
+   "不會抖",
+   "",
+   "不會"
+  ]
+ },
+ {
+  "id": "pd-neur-o60",
+  "source": "歷屆考古 102",
+  "num": 20,
+  "stem": "Which of the following is not a common feature of SMA type I?",
+  "options": [
+   "Tongue fasciculation",
+   "Frog position (floppy infant)",
+   "Increased muscle tone",
+   "Arthrogryposis"
+  ],
+  "answer": 2,
+  "explain": "SMA 第一型是**軟趴趴（青蛙腿）**，張力是低的；聰明、眼睛靈活、反射不見。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是第一型 SMA 的特徵？",
+  "ozh": [
+   "舌頭顫動",
+   "青蛙腿（軟嬰兒）",
+   "張力增加",
+   "關節攣縮"
+  ]
+ },
+ {
+  "id": "pd-neur-o103",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "脊髓肌肉萎縮症侯群(Spinal muscular atrophy)之遺傳模式為：",
+  "options": [
+   "體隱性遺傳",
+   "體顯性遺傳",
+   "性聯隱性遺傳",
+   "性聯顯性遺傳"
+  ],
+  "answer": 0,
+  "explain": "SMA：**體隱性**，SMN1 基因缺失；SMN2 愈多份愈輕。現在有三種藥，新生兒篩檢愈早治愈好。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "不是",
+   "是 Duchenne",
+   "不是"
+  ]
+ },
+ {
+  "id": "pd-neur-o36",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "Which of the following does not describe Duchenne muscular dystrophy?",
+  "options": [
+   "X-linked",
+   "Defect of dystrophin protein",
+   "Increased CPK level",
+   "Webbed neck"
+  ],
+  "answer": 3,
+  "explain": "Duchenne：X 性聯、**沒有 dystrophin**、CK 很高、小腿假性肥大、Gowers。蹼頸是 Turner。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是 Duchenne 肌肉失養症的特徵？",
+  "ozh": [
+   "X 性聯",
+   "dystrophin 缺陷",
+   "CPK 升高",
+   "蹼頸"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-neur-o85",
+  "source": "歷屆考古 104",
+  "num": 49,
+  "stem": "以一個五歲男童，運動發展逐漸退化，肌腱反射及本體感覺逐漸消失，你（妳）的診斷為：",
+  "options": [
+   "裘馨氏肌肉失養症",
+   "Guillain-Barre 症候群",
+   "僵直性脊椎炎",
+   "遺傳型運動感覺神經病變"
+  ],
+  "answer": 3,
+  "explain": "動作慢慢退步、**反射和本體覺都掉**：遺傳性運動感覺神經病變（CMT）。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "感覺正常、CK 高",
+   "急性，幾天到幾週",
+   "不是小孩",
+   ""
+  ]
+ },
+ {
+  "id": "pd-neur-o48",
+  "source": "歷屆考古 102",
+  "num": 8,
+  "stem": "Which description of a typical (simple) febrile convulsion is not correct?",
+  "options": [
+   "The chance become epilepsy in the future for children with febrile convulsion is similar to that of normal population.",
+   "The development of child is always normal before and after convulsion episode.",
+   "The duration of convulsion is often over 15 minutes.",
+   "It always happens within 24 hours after fever is onset."
+  ],
+  "answer": 2,
+  "explain": "單純熱性痙攣**<15 分鐘、全身、24 小時內一次**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於典型熱性痙攣，哪一句不對？",
+  "ozh": [
+   "以後變癲癇的機會和一般人差不多",
+   "發作前後發展正常",
+   "常超過 15 分鐘",
+   "發燒後 24 小時內發生"
+  ]
+ },
+ {
+  "id": "pd-neur-o44",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "下列何者是熱性痙攣（febrile seizure）演變成無誘發性發作（unprovoked seizures）的危險因子？",
+  "options": [
+   "家族有熱性痙攣之病史",
+   "兒童發展正常",
+   "發作時間約 15 分鐘以上",
+   "約四個月大一次發作",
+   "全身性大發作"
+  ],
+  "answer": 2,
+  "explain": "變癲癇的危險：**超過 15 分鐘、局部、一天多次（複雜型）、發展異常、家族癲癇**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "只增加再熱痙攣",
+   "正常比較好",
+   "",
+   "愈小愈容易再熱痙攣",
+   "局部的才危險"
+  ]
+ },
+ {
+  "id": "pd-neur-o45",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "有關熱性痙攣之敘述，何者有誤?",
+  "options": [
+   "大部分發生於 14-18 個月大的小孩",
+   "發生率約為 0.3 -0.4%",
+   "典型的痙攣為雙眼上吊，四肢強直，陣攣性抽搐，大約維持數分鐘，接著會有發作後的倦睡反應",
+   "有癲癇家族史的小孩，則較易發展成癲癇",
+   "第一次熱性痙攣發生年紀小於 9 個月及大於 5 歲，也較易發展成癲癇"
+  ],
+  "answer": 1,
+  "explain": "熱性痙攣**很常見：2–5%** 的孩子。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-neur-o79",
+  "source": "歷屆考古 104",
+  "num": 36,
+  "stem": "About febrile seizure, which statement is NOT correct?",
+  "options": [
+   "Febrile seizure is an event in infancy or children that occurs between 6 months and 6 years of age, associated with fever but without evidence of intracranial infection or defined causes.",
+   "Febrile seizure needs to differentiate with CNS infection, so frequently needs to perform lumbar puncture especially in young infants.",
+   "When a child is diagnosed with simple febrile seizure, long-term antiepileptic medication is mandatory for prevention future seizure attacks.",
+   "Febrile seizure is multifactorial, genetic inheritance is a part of etiology."
+  ],
+  "answer": 2,
+  "explain": "單純熱性痙攣**不用長期吃抗癲癇藥**，退燒藥也不能預防。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於熱性痙攣，哪一句不對？",
+  "ozh": [
+   "6 個月到 6 歲，有發燒、沒有中樞感染",
+   "要和中樞感染鑑別，小嬰兒常要做腰椎穿刺",
+   "單純型一定要長期吃抗癲癇藥",
+   "多因素，有遺傳"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-neur-o42",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "6 歲男孩發燒 39°C 後意識喪失、四肢抽搐約三分鐘，醒後神經正常，沒有病史。對父母的解釋，哪一項錯誤？",
+  "options": [
+   "需要進行腦波檢查",
+   "有可能不是單純型熱痙攣",
+   "有必要馬上進行腦部影像檢查",
+   "未來有可能再次無預警發生類似發作"
+  ],
+  "answer": 2,
+  "explain": "醒了、神經正常，**不用馬上照腦**。6 歲第一次比較晚，可以排腦波追蹤。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-neur-o106",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "剛滿七歲女孩，耳溫 38.5°C，右半身抽搐、眼睛偏右、意識不清約兩分鐘，到院已清醒、沒有頸部僵硬。兩歲時有過兩次熱性痙攣。最適當的判斷是？",
+  "options": [
+   "simple type febrile seizure",
+   "雖然無頸部僵硬，但因兒童腦膜炎徵象會較不明顯，應 follow 美國小兒科醫學會建議，進行腰椎穿刺檢查，排除腦膜炎之可能",
+   "Complex type febrile seizure",
+   "陳小妹妹年齡已滿七歲，已經超出 febrile seizure 好發的年紀，應考慮是否為癲癇"
+  ],
+  "answer": 3,
+  "explain": "7 歲、只有右半身抽、眼睛偏一邊：**超過熱痙攣年紀，又是局部發作**，要想癲癇，做腦波。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "不是單純型",
+   "脖子軟、精神好，先不用",
+   "年紀已經超過",
+   ""
+  ]
+ },
+ {
+  "id": "pd-neur-o59",
+  "source": "歷屆考古 102",
+  "num": 19,
+  "stem": "An epileptic seizure is caused by：",
+  "options": [
+   "A sudden change of blood flow velocity in the brain",
+   "A transient change of oxygen flow in blood vessels of the brain",
+   "A transient sign or symptom due to abnormal excessive neuronal activity in the brain",
+   "Hyperactivity of dopaminergic pathway and resulting from a disturbance of striatal-thalamic-cortical (mesolimbic) spinal system"
+  ],
+  "answer": 2,
+  "explain": "癲癇發作是腦細胞**不正常地一起放電**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "不是",
+   "是昏倒",
+   "",
+   "是動作障礙"
+  ],
+  "zh": "癲癇發作是因為？",
+  "ozh": [
+   "腦血流突然改變",
+   "腦血管的氧短暫改變",
+   "腦神經元不正常、過度放電造成的短暫症狀",
+   "多巴胺路徑過度活化"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-neur-o41",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "下列癲癇，何者不是 generalized seizure？",
+  "options": [
+   "Simple (no conscious loss)",
+   "Absence seizure",
+   "Generalized tonic seizure",
+   "Atonic seizure"
+  ],
+  "answer": 0,
+  "explain": "「simple」是**局部發作而意識清楚**；失神、強直、失張力都是全身型。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "pd-neur-o47",
+  "source": "歷屆考古 102",
+  "num": 7,
+  "stem": "Which of the following is not correct for absence seizure?",
+  "options": [
+   "Most of patients have generalized 3 Hz spike and wave activity on EEG during seizure attack.",
+   "The drug of choice is ethosuximide or valproic acid.",
+   "The seizure attack frequently during day time with temporal loss of consciousness and activity.",
+   "Treatment is not always necessary if it did not influence the learning activity."
+  ],
+  "answer": 3,
+  "explain": "失神癲癇一天發作很多次，**會影響學習，要治**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於失神發作，哪一句不對？",
+  "ozh": [
+   "發作時多有 3 Hz 棘慢波",
+   "首選 ethosuximide 或 valproate",
+   "白天常發作，短暫失去意識",
+   "不影響學習就不一定要治"
+  ]
+ },
+ {
+  "id": "pd-neur-o81",
+  "source": "歷屆考古 104",
+  "num": 38,
+  "stem": "A 6-year-old boy has frequent eye staring without responses while calling his name by teacher. The teacher commented that this boy is attention deficit and often daydreaming. He was sent to a hospital and EEG showed 3Hz generalized spike waves. Which of following statement in this child is NOT correct?",
+  "options": [
+   "Childhood absence seizure is most likely the diagnosis",
+   "Childhood absence seizure is a focal onset seizure",
+   "Hyperventilation can induce absence seizure attack",
+   "Childhood absence seizure is possible to have a genetic predisposition"
+  ],
+  "answer": 1,
+  "explain": "失神發作是**全身型**，不是局部；過度換氣會引出來。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "6 歲男孩常發呆叫不應，腦波有全面性 3 Hz 棘波。哪一句不對？",
+  "ozh": [
+   "最可能是兒童失神癲癇",
+   "失神癲癇是局部起始",
+   "過度換氣可以誘發",
+   "可能有遺傳傾向"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-neur-o51",
+  "source": "歷屆考古 102",
+  "num": 11,
+  "stem": "6 歲男童兩側顳葉搏動性疼痛約 2 小時，偶爾噁心，活力變差、走路更痛，沒有先看到亮光。最可能是？",
+  "options": [
+   "詐病",
+   "緊縮型頭痛",
+   "常見型偏頭痛",
+   "腦膜炎",
+   "腦內出血"
+  ],
+  "answer": 2,
+  "explain": "小孩偏頭痛可以**兩側、只痛 1–2 小時**，動了更痛、想吐。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "沒有根據",
+   "不會想吐、活動不會更痛",
+   "",
+   "會發燒",
+   "突然很痛"
+  ]
+ },
+ {
+  "id": "pd-neur-o62",
+  "source": "歷屆考古 102",
+  "num": 22,
+  "stem": "七歲女孩半年來多在下午頭痛，每次近 2 小時，回家休息就好，沒有嘔吐、畏光，神經學檢查正常。應做何種檢查或診斷？",
+  "options": [
+   "電腦斷層",
+   "腦部 X 光檢查",
+   "胸部 X 光檢查",
+   "可能為緊縮型頭痛",
+   "抽血檢測"
+  ],
+  "answer": 3,
+  "explain": "下午才痛、休息就好、不吐、神經正常：**緊縮型頭痛**。要照腦的：早上痛醒、會吐、愈來愈重、神經異常。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "沒有警訊不用照",
+   "沒有用",
+   "沒有用",
+   "",
+   "沒有用"
+  ]
+ },
+ {
+  "id": "pd-neur-o28",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "Which statement about genomic imprinting is wrong?",
+  "options": [
+   "Genomic Imprinting is an epigenetic modification.",
+   "Soon after egg and sperm meet, most of the epigenetic tags that activate and silence genes are not stripped from the DNA.",
+   "In mammals, imprinted genes keep their epigenetic tags.",
+   "Each chromosome in an egg cell has a maternal imprint and each chromosome in a sperm cell has a paternal imprint."
+  ],
+  "answer": 1,
+  "explain": "受精後**大多數標記會被擦掉**，只有印記基因留著。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於基因印記的定義，哪一句錯？",
+  "ozh": [
+   "是表觀遺傳修飾",
+   "受精後大多數標記不會被去除",
+   "哺乳類的印記基因會保留標記",
+   "卵的染色體帶母方印記、精子帶父方印記"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-neur-o29",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "Which statement about the inheritance of imprinted genes is wrong?",
+  "options": [
+   "For most genes, we inherit two working copies, one from mom and one from dad.",
+   "With imprinted genes, we inherit two working copies genes.",
+   "Imprinting is required for normal development.",
+   "Improper imprinting can result in an individual having two active copies or two inactive copies."
+  ],
+  "answer": 1,
+  "explain": "印記基因只有**一份**在工作（只有爸爸的或只有媽媽的）。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於基因印記的遺傳，哪一句錯？",
+  "ozh": [
+   "多數基因有兩份能用，一份來自媽、一份來自爸",
+   "印記基因有兩份能用",
+   "正常發育需要印記",
+   "印記出錯會變成兩份都開或都關"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-neur-o30",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "Which statement about the genetic causes of Prader–Willi syndrome is wrong?",
+  "options": [
+   "All PWS have a deletion of the PWS/AS region on their paternal chromosome 15.",
+   "25% PWS have maternal uniparental disomy for chromosome 15 (the individual inherited both chromosomes from the mother, and none from the father).",
+   "5% PWS have a mutation in the gene that controls imprinting.",
+   "< 1% PWS have a chromosome abnormality including the PWS/AS region."
+  ],
+  "answer": 0,
+  "explain": "Prader–Willi 不是都缺失：**約 70% 父方缺失、25% 兩條都來自媽媽、少數印記中心壞**。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 Prader–Willi 的原因，哪一句錯？",
+  "ozh": [
+   "全部都是父方第 15 對染色體缺失",
+   "25% 是母源單親二體",
+   "5% 是印記控制基因突變",
+   "<1% 是染色體異常"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-neur-o31",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "以下何種疾病與 genomic imprinting 無關？",
+  "options": [
+   "Prader-Willi Syndrome (PWS)",
+   "Kearns-Sayre Syndrome",
+   "Beckwith-Wiedemann Syndrome",
+   "Angelman Syndrome (AS)"
+  ],
+  "answer": 1,
+  "explain": "**Kearns–Sayre 是粒線體**的病。印記：Prader–Willi、Angelman、Beckwith–Wiedemann。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "有關",
+   "",
+   "有關",
+   "有關"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "pd-neur-o39",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "下列有關 Mitochondrial genome 與 Nuclear genome，何者為真？",
+  "options": [
+   "Mitochondrial DNA contains 3 x 109 bp/haploid genome, and Nuclear DNA 1.6 x 104 bp/genome",
+   "Mitochondrial DNA is polyploidy in somatic cells, and Nuclear DNA is diploid in somatic cells",
+   "Mitochondrial DNA has 50,000 to 100,000 genes, and Nuclear DNA 37 genes (rRNAs, tRNAs, mRNAs)",
+   "Mitochondrial DNA has exon/intron gene organization, and Nuclear DNA has no intron in any gene"
+  ],
+  "answer": 1,
+  "explain": "粒線體 DNA 一個細胞**有很多份**、環狀、沒有 intron、只從媽媽來。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "大小寫反了",
+   "",
+   "基因數寫反了",
+   "粒線體沒有 intron"
+  ],
+  "zh": "比較粒線體和細胞核的基因體，哪一句對？",
+  "ozh": [
+   "粒線體 3×10⁹ bp、核 1.6×10⁴ bp",
+   "粒線體在體細胞有很多套、核是兩套",
+   "粒線體有 5–10 萬個基因、核 37 個",
+   "粒線體有 exon、intron，核沒有 intron"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-neur-o40",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "下列有關 mitochondrial respiratory chain 的組成與基因控制，何者為真？",
+  "options": [
+   "Complex II (succinate-CoQ reductase) 有 4–5 個次單元，沒有 mtDNA 編碼的",
+   "Complex III 有 42 個次單元（8 個 iron-sulfur proteins、FMN）",
+   "Complex IV 有 12–14 個次單元（adenine）",
+   "ATP synthase（complex V）有 13 個次單元（cyt a、cyt a3）"
+  ],
+  "answer": 0,
+  "explain": "呼吸鏈只有**第二複合體全靠細胞核**的基因；其他都有粒線體做的零件。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "42–45 個是第一複合體（FMN）",
+   "12–14 個是第四複合體，但含 heme、Cu",
+   "cyt a、a3 是第四複合體"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-neur-o132",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "Which statement is wrong?",
+  "options": [
+   "A 2-hr plasma glucose level of≥ 200 mg/dl in an oral glucose tolerance test is one of the diagnostic criterial for diabetes mellitus.",
+   "A fasting plasma glucose level of≥ 126 mg/dl is one of the diagnostic criteria for diabetes mellitus.",
+   "An HbA1c level of≥ 6.5% is one of the diagnostic criteria for diabetes mellitus.",
+   "A man has polyuria, polydipsia, weight loss, and a random plasma glucose level of 199 mg/dl, then he has diabetes mellitus."
+  ],
+  "answer": 3,
+  "explain": "有症狀時**隨機血糖要 ≥200** 才算；199 還不到，再驗空腹或 A1c。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "OGTT 兩小時 ≥200 是診斷標準之一",
+   "空腹 ≥126 是標準之一",
+   "HbA1c ≥6.5% 是標準之一",
+   "有多尿、口渴、變瘦，隨機血糖 199，就是糖尿病"
+  ]
+ },
+ {
+  "id": "pd-neur-o135",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "Which statement is wrong?",
+  "options": [
+   "A 14-year-old girl with a goiter, free T4 0.4 (reference 0.8-2.0ng/dl) and TSH 30 (reference 0.25-4.00 µIU/ml) may have Graves’ disease.",
+   "A patient with congenital adrenal hyperplasia due to 21-hydroxylase deficiency has elevated levels of 17-OH progesterone and ACTH.",
+   "Cerebral glucopenia may manifest as headache, confusion, personality change or lethargy.",
+   "In Taiwan, newborn screening for congenital hypothyroidism is by measuring TSH."
+  ],
+  "answer": 0,
+  "explain": "T4 低、TSH 高是**橋本氏（低下）**，不是 Graves。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "14 歲女生甲狀腺腫、free T4 低、TSH 30，可能是 Graves",
+   "21-hydroxylase 缺乏的 CAH，17-OH progesterone 和 ACTH 高",
+   "腦缺糖會頭痛、混亂、個性改變、嗜睡",
+   "臺灣新生兒甲狀腺篩檢驗 TSH"
+  ]
+ },
+ {
+  "id": "pd-neur-o177",
+  "source": "歷屆考古 102",
+  "num": 46,
+  "stem": "A 4-year-old girl is febrile and receiving an infusion of intravenous fluid with 10% of glucose. Her plasma glucose level is 200 (reference 80-120 mg/dl). Her urination and drinking are within normal limits. Which is the least proper for you to do?",
+  "options": [
+   "To monitor her plasma (or blood) glucose level",
+   "To check her blood glucose and maybe do oral glucose tolerance test when she is free of her current disease",
+   "To check her HbA1c level",
+   "To tell her family she has diabetes mellitus"
+  ],
+  "answer": 3,
+  "explain": "生病又打 10% 葡萄糖，血糖高多半是**暫時的**，不能就說是糖尿病。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "4 歲女孩發燒、打含 10% 葡萄糖點滴，血糖 200，喝水、排尿正常。哪一個最不恰當？",
+  "ozh": [
+   "繼續監測血糖",
+   "病好後再驗血糖或 OGTT",
+   "驗 HbA1c",
+   "告訴家屬她有糖尿病"
+  ]
+ },
+ {
+  "id": "pd-neur-o178",
+  "source": "歷屆考古 102",
+  "num": 47,
+  "stem": "Which statement is wrong?",
+  "options": [
+   "Infants of diabetic mothers are prone to hyperglycemia hours after birth.",
+   "Cushing syndrome causes short stature in children.",
+   "GADA (glutamic acid decarboxylase antibody) is frequently detected in patients with type 1A diabetes.",
+   "An infant with an activating mutation of KCNJI1 is hyperglycemic."
+  ],
+  "answer": 0,
+  "explain": "糖尿病媽媽的寶寶是**低**血糖。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "糖尿病母親的嬰兒出生後幾小時容易高血糖",
+   "庫欣會讓小孩長不高",
+   "第 1A 型糖尿病常有 GAD 抗體",
+   "KCNJ11 活化突變的嬰兒會高血糖"
+  ]
+ },
+ {
+  "id": "pd-neur-o202",
+  "source": "歷屆考古 102",
+  "num": 35,
+  "stem": "Which statement is wrong?",
+  "options": [
+   "A boy complaining of palpitation, cold sweating, headache, and personality change may have hyperglycemia.",
+   "A glucose level of 200 mg/dl is equivalent to 11.1 mmol/L.",
+   "A 3-day-old baby with ambiguous genitalia, a serum cortisol of 5 (reference 10-15 μg/dl),17-OH progesterone 300 (Reference 7-77 ng/dl) and ACTH 300 (reference 5-77 pg/ml) may have congenital adrenal hyperplasia due to 21-hydroxylase deficiency.",
+   "A 14-year-old with a goiter, free T4 0.5 and TSH 100 may have Hashimoto thyroiditis"
+  ],
+  "answer": 0,
+  "explain": "心悸、冒冷汗、頭痛、個性變，是**低**血糖。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "男孩心悸、冷汗、頭痛、個性改變，可能是高血糖",
+   "200 mg／dL 等於 11.1 mmol／L",
+   "3 天大外生殖器不明、cortisol 低、17-OHP 和 ACTH 高，可能是 21-hydroxylase 缺乏",
+   "14 歲甲狀腺腫、T4 低、TSH 100，可能是橋本"
+  ]
+ },
+ {
+  "id": "pd-neur-o205",
+  "source": "歷屆考古 102",
+  "num": 38,
+  "stem": "A 3-year-old girl has abdominal pain and vomits once. She has lost 1 kg in a week. Her oral mucosa is dry, heart rate 120/min. Her plasma glucose level is 300 (reference 80-120 mg/dl), urine glucose 4+ and ketones 3+. She most likely has ____.",
+  "options": [
+   "Graves disease",
+   "Type 1 diabete",
+   "Type 2 diabetes",
+   "Acute gastritis"
+  ],
+  "answer": 1,
+  "explain": "肚子痛、吐、瘦、口乾＋**高血糖＋酮**：第一型糖尿病的 DKA，不是腸胃炎。",
+  "tags": [
+   "小兒神經、肌肉、遺傳和代謝"
+  ],
+  "why": [
+   "血糖不會這麼高",
+   "",
+   "不會這麼小",
+   "血糖不會高"
+  ],
+  "zh": "3 歲女孩腹痛、吐一次，一週瘦 1 公斤，口乾、心跳 120，血糖 300、尿糖 4+、酮 3+。最可能是？",
+  "ozh": [
+   "Graves 病",
+   "第一型糖尿病",
+   "第二型糖尿病",
+   "急性胃炎"
+  ]
  }
 ]

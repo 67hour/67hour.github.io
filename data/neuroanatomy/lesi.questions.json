@@ -136,5 +136,744 @@
    "",
    "手比較嚴重。"
   ]
+ },
+ {
+  "id": "na-lesi-o5",
+  "source": "歷屆考古 106",
+  "num": 8,
+  "stem": "連結 Broca’s area 與 Wernicke area 的神經纖維束，主要是：",
+  "options": [
+   "弓狀束（arcuate fasciculus）",
+   "鉤狀束（uncinate fasciculus）",
+   "扣帶束（cingulum）",
+   "下縱束（inf. longitudinal fasciculus） &"
+  ],
+  "answer": 0,
+  "explain": "**弓狀束**接 Broca 和 Wernicke；壞了聽得懂、會講，但**不會複述**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "額葉和顳葉前端",
+   "邊緣系統",
+   "枕葉和顳葉"
+  ]
+ },
+ {
+  "id": "na-lesi-o16",
+  "source": "歷屆考古 106",
+  "num": 26,
+  "stem": "下列何者不參與角膜反射（corneal reflex）？",
+  "options": [
+   "三叉神經感覺核（spinal trigeminal nucleus）",
+   "面神經運動核（facial motor nucleus）",
+   "上丘（superior colliculus）",
+   "三叉神經視枝（ophthalmic division of trigeminal nerve） &"
+  ],
+  "answer": 2,
+  "explain": "角膜反射：**三叉（V1）進、顏面神經出**。上丘是看東西轉頭。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "na-lesi-o32",
+  "source": "歷屆考古 106",
+  "num": 11,
+  "stem": "以下哪一條血管，在正常情形下，鮮少支配腦部血流？",
+  "options": [
+   "内頸動脈（Internal carotid artery）",
+   "外頸動脈（External carotid artery）",
+   "脊椎動脈（Vertebral artery）"
+  ],
+  "answer": 1,
+  "explain": "外頸動脈管**臉和頭皮**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "會，前循環",
+   "",
+   "會，後循環"
+  ]
+ },
+ {
+  "id": "na-lesi-o33",
+  "source": "歷屆考古 106",
+  "num": 12,
+  "stem": "在正常情形下，以下哪一條血管不屬於腦部前循環？",
+  "options": [
+   "前大腦動脈（Anterior cerebral artery）",
+   "中大腦動脈（Middle cerebral artery）",
+   "後大腦動脈（Posterior cerebral artery）",
+   "內頸動脈（Internal carotid artery）"
+  ],
+  "answer": 2,
+  "explain": "前循環：**內頸、前大腦、中大腦**；**後大腦**來自基底動脈。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "na-lesi-o34",
+  "source": "歷屆考古 106",
+  "num": 13,
+  "stem": "以下哪一條血管不是構成威利氏環（circle of Willis）的血管？",
+  "options": [
+   "後交通動脈（Posterior communicating artery）",
+   "前交通動脈（Anterior communicating artery）",
+   "後大腦動脈（Posterior cerebral artery）",
+   "中大腦動脈（Middle cerebral artery）"
+  ],
+  "answer": 3,
+  "explain": "Willis 環**沒有中大腦動脈**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o50",
+  "source": "歷屆考古 106",
+  "num": 7,
+  "stem": "Which statement about diabetic neuropathy is true?",
+  "options": [
+   "All diabetic neuropathy is symmetric",
+   "The change is limited to the nodal area of axon.",
+   "Autonomic involvement is seldom seen in diabetic neuropathy",
+   "Vascular insufficiency might be a pathogenic factor for diabetic neuropathy"
+  ],
+  "answer": 3,
+  "explain": "糖尿病神經病變：**小血管缺血**是原因之一；也會單條神經、自主神經。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "也有不對稱的",
+   "整條軸突都會",
+   "很常見：姿勢性低血壓、胃輕癱",
+   ""
+  ],
+  "zh": "關於糖尿病多發神經病變，哪句對？",
+  "ozh": [
+   "全部都對稱",
+   "只在軸突的結節處改變",
+   "很少侵犯自主神經",
+   "血管供應不足可能是致病因子"
+  ]
+ },
+ {
+  "id": "na-lesi-o51",
+  "source": "歷屆考古 106",
+  "num": 8,
+  "stem": "A 51-year-old woman had diarrhea one week ago. Then she could not wear slippers properly and gradually could not hold things. Which statement is incorrect?",
+  "options": [
+   "This patient most likely has cervical radiculopathy.",
+   "The sensory defect might have a glove-and-stocking distribution.",
+   "Post-infection polyneuropathy should be suspected.",
+   "The intercostal muscle power should be monitored to prevent respiratory failure."
+  ],
+  "answer": 0,
+  "explain": "拉肚子後**手腳末端慢慢沒力**：GBS，不是頸椎壓到神經。要看呼吸。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "51 歲女性一週前腹瀉，之後拖鞋穿不住、手拿不住東西。哪句不對？",
+  "ozh": [
+   "可能是頸椎神經根病變",
+   "感覺異常可能呈手套襪子分布",
+   "要懷疑感染後多發神經病變",
+   "要監測肋間肌力，防呼吸衰竭"
+  ]
+ },
+ {
+  "id": "na-lesi-o62",
+  "source": "歷屆考古 106",
+  "num": 32,
+  "stem": "About inflammatory neuropathy, which statement is not true?",
+  "options": [
+   "The prodrome of GBS includes upper respiratory infection but seldom gastrointestinal problems",
+   "Guillain-Barré syndrome may progress over 2–4 weeks",
+   "GBS usually shows a symmetric distribution in the limbs",
+   "GBS does not respond to steroid therapy"
+  ],
+  "answer": 0,
+  "explain": "GBS 前常有**腹瀉（Campylobacter）**，不只感冒。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於發炎性神經病變，哪句不對？",
+  "ozh": [
+   "GBS 前驅症狀有上呼吸道感染，很少腸胃問題",
+   "GBS 會進展 2–4 週",
+   "肢體多為對稱",
+   "類固醇對 GBS 沒有效"
+  ]
+ },
+ {
+  "id": "na-lesi-o53",
+  "source": "歷屆考古 106",
+  "num": 16,
+  "stem": "Which statement about autonomic function is not true?",
+  "options": [
+   "The vagus nerve innervates gastrointestinal motility.",
+   "Light reflex is controlled by optic nerve and oculomotor nerve.",
+   "Secretion of the parotid gland is innervated by the glossopharyngeal nerve.",
+   "The sublingual and parotid glands are innervated by the facial nerve only."
+  ],
+  "answer": 3,
+  "explain": "腮腺是**舌咽神經（IX）**；舌下腺、頜下腺才是顏面神經。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於自主神經，哪句不對？",
+  "ozh": [
+   "迷走神經管腸胃蠕動",
+   "光反射由視神經和動眼神經控制",
+   "腮腺分泌由舌咽神經支配",
+   "舌下腺和腮腺只由顏面神經支配"
+  ]
+ },
+ {
+  "id": "na-lesi-o55",
+  "source": "歷屆考古 106",
+  "num": 21,
+  "stem": "Which lesion will result in homonymous hemianopia?",
+  "options": [
+   "Optic chiasma",
+   "Upper part of optic radiation",
+   "Occipital lobe",
+   "Optic nerve"
+  ],
+  "answer": 2,
+  "explain": "**枕葉或視徑**壞：兩眼都少同一邊（同側偏盲）。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "兩眼外側（雙顳側）",
+   "只少下面四分之一",
+   "",
+   "一眼全瞎"
+  ],
+  "zh": "哪個病灶造成同側偏盲（homonymous hemianopia）？",
+  "ozh": [
+   "視交叉",
+   "視放射上半部",
+   "枕葉",
+   "視神經"
+  ]
+ },
+ {
+  "id": "na-lesi-o56",
+  "source": "歷屆考古 106",
+  "num": 22,
+  "stem": "Which statement about the median nerve is correct?",
+  "options": [
+   "Wrist extension is controlled by the median nerve",
+   "The median nerve comes from C4–C6 roots only",
+   "The sensory distribution of median nerve is the whole hand",
+   "The abductor pollicis brevis will atrophy with chronic compression of the median nerve"
+  ],
+  "answer": 3,
+  "explain": "正中神經壓迫：**大拇指根部（外展拇短肌）變扁**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "是橈神經",
+   "是 C5–T1",
+   "只有大拇指到無名指一半",
+   ""
+  ],
+  "zh": "關於正中神經，哪句對？",
+  "ozh": [
+   "控制手腕伸直",
+   "來自 C4、5、6",
+   "管整隻手的感覺",
+   "壓迫時外展拇短肌萎縮"
+  ]
+ },
+ {
+  "id": "na-lesi-o58",
+  "source": "歷屆考古 106",
+  "num": 24,
+  "stem": "About the myotome, which statement is incorrect?",
+  "options": [
+   "C5 innervates arm elevation",
+   "C6 innervates the elbow flexion",
+   "L2 innervates the hip extension",
+   "L5 innervates the foot dorsiflexion"
+  ],
+  "answer": 2,
+  "explain": "L2 是**髖屈曲**（抬大腿）；伸髖是 L5、S1。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於肌節，哪句錯？",
+  "ozh": [
+   "C5 管抬手臂",
+   "C6 管彎手肘",
+   "L2 管伸髖",
+   "L5 管腳背往上"
+  ]
+ },
+ {
+  "id": "na-lesi-o61",
+  "source": "歷屆考古 106",
+  "num": 30,
+  "stem": "Which of the following statements about the dermatome is correct?",
+  "options": [
+   "The nipple area belongs to T4",
+   "The umbilicus belongs to L1",
+   "The big toe belongs to L4",
+   "The little finger of the hand belongs to C6"
+  ],
+  "answer": 0,
+  "explain": "皮節：**乳頭 T4、肚臍 T10、大腳趾 L5、小指 C8**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "是 T10",
+   "是 L5",
+   "是 C8"
+  ],
+  "zh": "關於皮節，哪句對？",
+  "ozh": [
+   "乳頭是 T4",
+   "肚臍是 L1",
+   "大腳趾是 L4",
+   "手小指是 C6"
+  ]
+ },
+ {
+  "id": "na-lesi-o60",
+  "source": "歷屆考古 106",
+  "num": 26,
+  "stem": "Which of the following descriptions is inappropriate?",
+  "options": [
+   "Both the circle of Willis and cortical (leptomeningeal) arteries act as important collateral sources",
+   "Arterial variation is common in the cerebral circulation and is regarded as normal",
+   "Collateral circulation is always robust in ischemic stroke"
+  ],
+  "answer": 2,
+  "explain": "側支循環**每個人不一樣**，不一定夠用。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪句不恰當？",
+  "ozh": [
+   "威利氏環和皮質動脈都是重要的側支來源",
+   "腦血管變異很常見，算正常",
+   "缺血性中風時側支循環一定很好"
+  ]
+ },
+ {
+  "id": "na-lesi-o75",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "病患胸段脊髓右半邊受傷（hemisection），下列描述何者正確？",
+  "options": [
+   "兩側精細觸覺都喪失",
+   "同側痛覺喪失",
+   "對側精細觸覺喪失",
+   "對側痛覺喪失"
+  ],
+  "answer": 3,
+  "explain": "半切（Brown-Séquard）：**同側**沒力、振動沒了；**對側**痛溫沒了。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "只有同側",
+   "是對側",
+   "是同側",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o2",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "判斷大腦中央溝（central sulcus）的位置，下列何者是用 inferior frontal gyrus（包含 Broca’s area）的形狀來判斷？",
+  "options": [
+   "Upper T sign",
+   "L sign",
+   "Lower T sign",
+   "M sign"
+  ],
+  "answer": 3,
+  "explain": "Broca 那一回像 **M**：額下迴的水平枝和上行枝。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "額上溝和中央前溝",
+   "額上迴外側",
+   "額下溝和中央前溝",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o3",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "大腦皮質負責控制臉部運動的區域損傷，最可能是哪一條血管？",
+  "options": [
+   "前大腦動脈（ant. cerebral artery）",
+   "中大腦動脈（middle cerebral artery）",
+   "後大腦動脈（post. cerebral artery）",
+   "基底動脈（basilar artery） &"
+  ],
+  "answer": 1,
+  "explain": "臉和手是**中大腦動脈**；腳是前大腦動脈。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "腳",
+   "",
+   "視覺",
+   "腦幹"
+  ]
+ },
+ {
+  "id": "na-lesi-o4",
+  "source": "歷屆考古 106",
+  "num": 7,
+  "stem": "胼胝體（Corpus callosum）之血流供應，主要來自下列何者？",
+  "options": [
+   "前大腦動脈（ant. cerebral artery）",
+   "中大腦動脈（middle cerebral artery）",
+   "基底動脈（basilar artery）",
+   "前脈絡叢動脈（anterior choroidal artery）"
+  ],
+  "answer": 0,
+  "explain": "胼胝體主要是**前大腦動脈**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "外側皮質",
+   "腦幹",
+   "內囊後肢、視徑"
+  ]
+ },
+ {
+  "id": "na-lesi-o15",
+  "source": "歷屆考古 106",
+  "num": 24,
+  "stem": "右側眼睛照光造成左側瞳孔縮小，下列何者不參與其傳導？",
+  "options": [
+   "視徑（optic tract）",
+   "睫狀神經節（ciliary ganglion）",
+   "內縱束（medial longitudinal fasciculus）",
+   "動眼神經（oculomotor nerve）"
+  ],
+  "answer": 2,
+  "explain": "光反射：**視神經 → 頂蓋前區 → 兩邊 EW 核 → 動眼神經 → 睫狀神經節**。MLF 是眼球一起動。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-lesi-o18",
+  "source": "歷屆考古 106",
+  "num": 31,
+  "stem": "小腦、內耳、腦幹三個構造中，何者受損可能造成眩暈（vertigo）？",
+  "options": [
+   "僅小腦和內耳",
+   "僅內耳和腦幹",
+   "僅內耳",
+   "三者皆可"
+  ],
+  "answer": 3,
+  "explain": "**內耳、腦幹、小腦**都會暈眩。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "少了腦幹",
+   "少了小腦",
+   "少了兩個",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o19",
+  "source": "歷屆考古 106",
+  "num": 34,
+  "stem": "供應耳蝸與半規管的迷路動脈（labyrinthine artery），一般情況大多是何者分支？（這學期沒教）",
+  "options": [
+   "椎動脈（vertebral artery）",
+   "基底動脈（basilar artery）",
+   "前下小腦動脈（AICA）",
+   "後下小腦動脈（PICA）"
+  ],
+  "answer": 2,
+  "explain": "內耳的血來自 **AICA** 的迷路動脈：突然**暈＋聾**要想它。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "上游",
+   "有些人直接從這裡",
+   "",
+   "延腦外側"
+  ]
+ },
+ {
+  "id": "na-lesi-o20",
+  "source": "歷屆考古 106",
+  "num": 36,
+  "stem": "運動系統中，肌腱器主要參與下列哪一種肌肉作用？",
+  "options": [
+   "伸張反射（stretch reflex）",
+   "屈肌反射（flexor reflex）",
+   "相互抑制（reciprocal inhibition）",
+   "自體抑制（autogenic inhibition）"
+  ],
+  "answer": 3,
+  "explain": "肌腱器（Ib）：**拉太用力就放鬆**，自體抑制。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "是肌梭（Ia）",
+   "是痛覺",
+   "是肌梭（Ia）讓同一側的拮抗肌放鬆",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o22",
+  "source": "歷屆考古 106",
+  "num": 38,
+  "stem": "下列有關大腦運動皮質的敘述，何者錯誤？",
+  "options": [
+   "初級運動皮質可發出皮質脊髓徑支配下運動神經元",
+   "Premotor area 與 supplementary motor area 參與複雜動作之計畫",
+   "所有下運動神經元皆只由對側大腦支配",
+   "大腦皮質運動區接受視丘之訊息"
+  ],
+  "answer": 2,
+  "explain": "很多腦神經核是**兩邊大腦都管**（咀嚼、吞嚥、上半臉）。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-lesi-o23",
+  "source": "歷屆考古 106",
+  "num": 40,
+  "stem": "關於面神經（facial nerve）敘述，下列何者錯誤？ D",
+  "options": [
+   "面神經核（facial nucleus）位於橋腦",
+   "右側面神經核損傷，可導致右側顏面表情肌全部麻痺",
+   "面神經核之神經元屬於下運動神經元",
+   "面神經可傳遞咀嚼肌之本體感覺"
+  ],
+  "answer": 3,
+  "explain": "咀嚼肌的本體覺是**三叉神經**。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o43",
+  "source": "歷屆考古 106",
+  "num": 29,
+  "stem": "41 歲男性彎腰搬重物後突然下背痛，延伸至右側後大腿、小腿及腳大拇指，麻但沒有明顯無力。最可能是？",
+  "options": [
+   "Right L5-S1 radiculopathy",
+   "Right sciatic neuropathy",
+   "Right Femoral neuropathy",
+   "Right peroneal neuropathy"
+  ],
+  "answer": 0,
+  "explain": "彎腰搬重後痛到**大腿後、小腿、腳大拇指**：L5（和 S1）神經根。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "不會有背痛",
+   "大腿前面",
+   "只有小腿外側、腳背"
+  ]
+ },
+ {
+  "id": "na-lesi-o44",
+  "source": "歷屆考古 106",
+  "num": 30,
+  "stem": "下列何者正確？",
+  "options": [
+   "Claw hand 常見於 median neuropathy",
+   "手背麻木、垂腕及三頭肌無力常見於 posterior interosseous syndrome",
+   "Tarsal tunnel syndrome 為 peroneal nerve 受壓迫",
+   "手掌小指內收無力導致小指外展（Wartenberg’s sign）常見於 ulnar neuropathy 109"
+  ],
+  "answer": 3,
+  "explain": "Wartenberg 徵：**小指自己張開**，尺神經。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "是尺神經",
+   "PIN 沒有感覺症狀，也不會影響三頭肌",
+   "是**脛**神經",
+   ""
+  ]
+ },
+ {
+  "id": "na-lesi-o48",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "About the lumbosacral plexus, which one is not true?",
+  "options": [
+   "The anterior part of the lumbar plexus joins to form the sciatic nerve",
+   "The plexus supplies the lower limb",
+   "Peroneal nerve injury causes foot dorsiflexion weakness (foot drop)",
+   "Tarsal tunnel syndrome causes numbness or pain of the medial and plantar foot"
+  ],
+  "answer": 0,
+  "explain": "坐骨神經是 **L4–S3（腰薦叢）**；腰叢前面的是股神經和閉孔神經。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於腰薦神經叢，哪句不對？",
+  "ozh": [
+   "腰叢前部會合成坐骨神經",
+   "腰薦叢支配下肢",
+   "腓神經損傷會腳背抬不起來",
+   "跗隧道症候群會腳內側麻或痛"
+  ]
+ },
+ {
+  "id": "na-lesi-o54",
+  "source": "歷屆考古 106",
+  "num": 18,
+  "stem": "Which of the following arteries is least likely to supply the brainstem?",
+  "options": [
+   "Posterior inferior cerebellar artery",
+   "Basilar artery",
+   "Anterior cerebral artery",
+   "Superior cerebellar artery"
+  ],
+  "answer": 2,
+  "explain": "腦幹靠**基底、小腦的三條（PICA、AICA、SCA）**；前大腦不會。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "延腦",
+   "橋腦",
+   "",
+   "中腦下段"
+  ],
+  "zh": "哪條血管比較不會供應腦幹？",
+  "ozh": [
+   "後下小腦動脈",
+   "基底動脈",
+   "前大腦動脈",
+   "上小腦動脈"
+  ]
+ },
+ {
+  "id": "na-lesi-o69",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "頸段脊髓哪個血管阻斷會造成手腳無力？",
+  "options": [
+   "Central branch of Anterior spinal artery",
+   "Arterial vasocorona",
+   "Posterior spinal artery",
+   "後根動脈（posterior radicular artery）"
+  ],
+  "answer": 0,
+  "explain": "**前脊髓動脈的中央枝**供應前角和皮質脊髓徑：手腳沒力。",
+  "tags": [
+   "病灶定位：看症狀猜哪裡壞"
+  ],
+  "why": [
+   "",
+   "外圈",
+   "背柱感覺",
+   "背柱感覺"
+  ]
  }
 ]

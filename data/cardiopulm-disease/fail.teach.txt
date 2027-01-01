@@ -1,7 +1,7 @@
 > 心衰竭問兩件事：**濕不濕（有沒有水）？冷不冷（有沒有血到末梢）？** 治療分「讓他舒服」和「讓他活久」兩種藥。
 ::story 心臟一圈的壓力[[cardiopulmonary/cardiac-cycle]]、利尿劑和 RAAS[[pharmacology/diur]]。||為什麼擋掉身體的代償反而活更久？||瓣膜[[valv]]。
 ::because 心臟推不出去 > 腎臟以為缺水，開 RAAS 和交感神經 > 留水、縮血管，短期血壓有了 > 長期心臟更累、變大變薄（重塑） > 所以救命藥都是在關這些
-依據：系上歷年共筆和考古，用自己的話重寫；考古的回憶題有錯的地方直接改對。診斷標準和用藥會更新，臨床以最新指引為準。這一章還沒有老師或醫師審過。
+依據：系上歷年共筆和考古，用自己的話重寫；考古題放原本的題目，答案有錯的已經改對，寫在備註。診斷標準和用藥會更新，臨床以最新指引為準。這一章還沒有老師或醫師審過。
 ## 1. 分類
 | | HFrEF | HFpEF |
 |---|---|---|
@@ -13,6 +13,7 @@
 左心：喘、**躺下喘、半夜喘醒**、肺囉音。右心：**頸靜脈鼓、肝腫、腳腫**；最常見原因是左心衰竭。
 **BNP** 低就幾乎不是心衰竭（胖的人會偏低）。X 光：心臟大、Kerley B 線、血管往上肺跑、蝴蝶狀肺水腫。
 ::real https://upload.wikimedia.org/wikipedia/commons/f/f9/CHF2016.png|991x758@James Heilman, MD@CC BY-SA 4.0|心衰竭的胸部 X 光|照順序找四個：**心臟變大**、上面的血管變粗、邊緣短短的橫線（Kerley B）、兩邊**肋膈角變鈍**（有水）。
+::pts |NYHA：I 沒事、II 一般活動喘、III 一點點就喘、**IV 休息也喘**。 || 臺灣心衰竭最常見原因是**冠狀動脈疾病**。 || **Stage B**：心臟構造已經變了，但沒有症狀。
 ::q cd-fail-1
 ## 2. HFrEF 的四大金剛
 ::flow **ARNI**（sacubitril-valsartan）或 ACEI／ARB > **β 阻斷劑**（carvedilol、bisoprolol、metoprolol succinate） > **MRA**（spironolactone） > **SGLT2 抑制劑**（dapagliflozin、empagliflozin）
@@ -21,6 +22,7 @@ ARNI 和 ACEI **不能一起**，要隔 **36 小時**（血管性水腫）。急
 EF ≤35% 經過三個月藥物還是低：**ICD**；QRS ≥150 且 LBBB：**CRT**。
 HFpEF：**SGLT2 抑制劑**、控制血壓、利尿。
 **避開**：NSAID、diltiazem／verapamil、thiazolidinedione。
+::pts |毛地黃最怕**低血鉀**：furosemide 會流失鉀。低鎂、高鈣也會加重。 || **先 ACEI（或 ARNI）或 β 阻斷劑都可以**，但 β 阻斷劑要在水排乾、穩定後才加。
 ::q cd-fail-2,cd-fail-3
 ## 3. 急性心衰竭
 | | 乾 | 濕 |
@@ -29,6 +31,7 @@ HFpEF：**SGLT2 抑制劑**、控制血壓、利尿。
 | **冷** | 小心補水 | **強心劑（dobutamine、milrinone）**、升壓、機械輔助 |
 肺水腫很喘：坐起來、**BiPAP**、NTG、furosemide。
 **心因性休克**：血壓低、四肢冷、**CI <2.2、楔壓 >15～18**。
+::pts |**Eplerenone**（醛固酮拮抗劑）是慢性用，救不了急。
 ::q cd-fail-4
 ## 4. 心肌病
 | | 擴張型 DCM | 肥厚型 HCM | 限制型 RCM |

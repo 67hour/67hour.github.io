@@ -136,5 +136,74 @@
    "",
    "要。"
   ]
+ },
+ {
+  "id": "px-anti-7",
+  "source": "本站練習",
+  "num": 7,
+  "stem": "正在吃 theophylline 的氣喘病人，用哪個抗生素最容易讓 theophylline 濃度變高？",
+  "options": [
+   "Ciprofloxacin",
+   "Moxifloxacin",
+   "Amoxicillin",
+   "Azithromycin"
+  ],
+  "answer": 0,
+  "explain": "**Ciprofloxacin 擋 CYP1A2**，theophylline 排不掉，會抽搐、心律不整。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "",
+   "幾乎不擋 CYP1A2。",
+   "不影響 CYP。",
+   "幾乎不擋 CYP。"
+  ]
+ },
+ {
+  "id": "px-anti-8",
+  "source": "本站練習",
+  "num": 8,
+  "stem": "Aminoglycoside 為什麼對厭氧菌沒用？",
+  "options": [
+   "厭氧菌沒有 30S 核糖體",
+   "厭氧菌沒有細胞壁",
+   "厭氧菌會把它乙醯化",
+   "藥要靠需要氧氣的運送才能進到菌裡"
+  ],
+  "answer": 3,
+  "explain": "Aminoglycoside **要靠氧氣給的能量才進得了菌**。沒有氧氣，藥進不去。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "細菌都有 30S。",
+   "多數厭氧菌有細胞壁。",
+   "這是好氧陰性菌常見的抗藥方法，不是主因。",
+   ""
+  ]
+ },
+ {
+  "id": "px-anti-9",
+  "source": "本站練習",
+  "num": 9,
+  "stem": "Imipenem 為什麼要和 cilastatin 一起給？",
+  "options": [
+   "擋住細菌的 β-lactamase",
+   "擋住腎臟的 dehydropeptidase，藥才不會被拆掉",
+   "讓藥進得了腦",
+   "預防過敏"
+  ],
+  "answer": 1,
+  "explain": "腎小管的 **dehydropeptidase** 會把 imipenem 拆掉，**cilastatin** 擋住它。Meropenem 不怕這個酵素。",
+  "tags": [
+   "抗菌、抗黴菌、抗病毒、抗瘧"
+  ],
+  "why": [
+   "那是 clavulanate、tazobactam 做的事。",
+   "",
+   "不是為了這個。",
+   "cilastatin 不能預防過敏。"
+  ]
  }
 ]

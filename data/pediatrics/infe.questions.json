@@ -113,5 +113,480 @@
    "",
    "不正常。"
   ]
+ },
+ {
+  "id": "pd-infe-o7",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "有關水痘的敘述，下列何者為非？",
+  "options": [
+   "若孕婦在生產前 5 天到產後 2 天出現水痘，新生兒應該給 VZIG 及 acyclovir",
+   "兒童在感染水痘後，不可使用 Acetaminophen，因為容易併發 Reye’s syndrome",
+   "為接觸病灶或飛沫傳染",
+   "第一次感染為水痘的表現，後來進入 latent infection，當病人免疫力差時，會表現 herpes zoster 感染"
+  ],
+  "answer": 1,
+  "explain": "水痘不能吃 **aspirin**（Reye 症候群），退燒用 acetaminophen 可以。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-infe-o58",
+  "source": "歷屆考古 102",
+  "num": 18,
+  "stem": "Which of the following is not necessarily present in neonatal meningitis?",
+  "options": [
+   "Bulging of anterior fontanel",
+   "High-pitched crying",
+   "Nuchal rigidity",
+   "Poor feeding"
+  ],
+  "answer": 2,
+  "explain": "新生兒腦膜炎**脖子不一定硬**：看囟門凸、尖叫、不吃、嗜睡、體溫不穩。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "新生兒腦膜炎不一定會有哪一個？",
+  "ozh": [
+   "前囟門凸出",
+   "尖銳的哭聲",
+   "頸部僵硬",
+   "吃不好"
+  ],
+  "note": "回憶版答案寫 B，但新生兒最不可靠的是頸部僵硬，改成 C。"
+ },
+ {
+  "id": "pd-infe-o57",
+  "source": "歷屆考古 102",
+  "num": 17,
+  "stem": "Within disease of CNS infection, which of the following disease is less likely to have hypoglycorrhachia (low CSF glucose level)?",
+  "options": [
+   "Aseptic meningitis",
+   "Bacterial meningitis",
+   "Tuberculosis meningitis",
+   "Fungal meningitis"
+  ],
+  "answer": 0,
+  "explain": "病毒性（無菌性）腦膜炎**糖正常**；細菌、結核、黴菌糖都低。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "",
+   "細菌會吃糖，糖低",
+   "糖低",
+   "糖低"
+  ],
+  "zh": "哪一種中樞感染比較不會有腦脊髓液糖低？",
+  "ozh": [
+   "無菌性腦膜炎",
+   "細菌性",
+   "結核性",
+   "黴菌性"
+  ]
+ },
+ {
+  "id": "pd-infe-o80",
+  "source": "歷屆考古 104",
+  "num": 37,
+  "stem": "A 1-year-old boy arrived ER with upper and lower limb twitching and eyeball upward gazing. His temperature was 39.5 degrees. His consciousness continued drowsy after seizure stopped. A lumbar puncture was performed and showed CSF sugar 70 mg/dl and blood sugar 107 mg/dl at the same time. Which of the following impression is less likely?",
+  "options": [
+   "Viral encephalitis",
+   "Bacterial meningitis",
+   "Febrile seizure",
+   "Seizure disorder"
+  ],
+  "answer": 1,
+  "explain": "CSF 糖 70、血糖 107，比值 **0.65，正常（>0.6）**，不像細菌性。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "會發燒、抽搐、想睡，糖正常",
+   "",
+   "一歲、高燒抽搐，很像",
+   "也要考慮"
+  ],
+  "zh": "1 歲男孩發燒 39.5°C、抽搐後嗜睡，CSF 糖 70、血糖 107。哪一個比較不可能？",
+  "ozh": [
+   "病毒性腦炎",
+   "細菌性腦膜炎",
+   "熱性痙攣",
+   "癲癇"
+  ]
+ },
+ {
+  "id": "pd-infe-o3",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "有關小兒腦膜炎的敘述，下列何者為非？",
+  "options": [
+   "CSF（腦脊髓液）中的 Neutrophil 增加，則可能為細菌性腦膜炎",
+   "CSF（腦脊髓液）中的 glucose 增加，則可能為細菌性腦膜炎",
+   "新生兒腦膜炎的致病菌以 group B streptococci 及 E.coli 居多",
+   "CSF（腦脊髓液）中的 protein 增加，則可能為細菌性腦膜炎"
+  ],
+  "answer": 1,
+  "explain": "細菌會把糖吃掉，CSF 糖是**低**。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-infe-o54",
+  "source": "歷屆考古 102",
+  "num": 14,
+  "stem": "67 天大的嬰兒發燒合併抽筋，懷疑腦膜炎。使用抗生素時最需要涵蓋哪一類菌？",
+  "options": [
+   "Group B Streptococci",
+   "L. Monocytogenes",
+   "S. Pneumoniae",
+   "N. meningitidis"
+  ],
+  "answer": 2,
+  "explain": "2 個月以上的腦膜炎多是**肺炎鏈球菌、腦膜炎球菌**；新生兒是 GBS、大腸桿菌、Listeria。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "新生兒",
+   "新生兒",
+   "",
+   "也可能，臺灣很少"
+  ]
+ },
+ {
+  "id": "pd-infe-o90",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "下列疾病多以支持療法為主，哪一個有特定的抗病毒藥物？",
+  "options": [
+   "Roseola Infantum",
+   "Infectious mononucleosis",
+   "Varicella",
+   "Rotaviral enterocolitis"
+  ],
+  "answer": 2,
+  "explain": "水痘有 **acyclovir**。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "自己會好",
+   "不用，用 ampicillin 會起疹子",
+   "",
+   "補水"
+  ]
+ },
+ {
+  "id": "pd-infe-o91",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "有關 Infectious mononucleosis 臨床表現與實驗室數據的敘述，下列何者為非？",
+  "options": [
+   "Thrombocytosis",
+   "Fever",
+   "Atypical lymphocytes more than10%",
+   "Lymphadenopathy"
+  ],
+  "answer": 0,
+  "explain": "傳染性單核球增多症血小板多半**低**。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "pd-infe-o165",
+  "source": "歷屆考古 102",
+  "num": 9,
+  "stem": "關於孩童出疹，下列敘述何者有誤？",
+  "options": [
+   "同時合併有發燒,身上發疹及眼結膜變紅即可診斷為川崎症疾病",
+   "發疹時沒發燒,應是血液疾病",
+   "大片疹子並有發癢,要考慮與過敏性疾病有關",
+   "若有體重減輕則應考慮惡性疾病"
+  ],
+  "answer": 0,
+  "explain": "川崎要**發燒 5 天以上＋五項有四項**（眼、嘴、手腳、疹、淋巴），不是有疹加紅眼就算。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-infe-o0",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "急性中耳炎最常見的致病菌，除了 Haemophilus influenzae、Moraxella catarrhalis 以外，還有？",
+  "options": [
+   "Staphylococcus aureus",
+   "Group A Streptococcus",
+   "Streptococcus pneumoniae",
+   "Viridans streptococci"
+  ],
+  "answer": 2,
+  "explain": "急性中耳炎三大菌：**肺炎鏈球菌、流感桿菌、Moraxella**。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "少見",
+   "少見",
+   "",
+   "不會"
+  ]
+ },
+ {
+  "id": "pd-infe-o66",
+  "source": "歷屆考古 104",
+  "num": 5,
+  "stem": "2 歲男童兩側急性中耳炎，amoxicillin 40 mg/kg/day 三天仍發燒，改 90 mg/kg/day 後退燒。最符合哪一種菌？",
+  "options": [
+   "Staphylococcus aureus",
+   "Streptococcus pneumoniae",
+   "Haemophilus influenzae",
+   "Moraxella catarrhalis"
+  ],
+  "answer": 1,
+  "explain": "劑量加倍就有效，是**肺炎鏈球菌**：它的抗藥是 PBP 變形，濃度高還是壓得住。另外兩個靠 β-lactamase，加量沒用，要加 clavulanate。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "不常見",
+   "",
+   "加量沒用",
+   "加量沒用"
+  ]
+ },
+ {
+  "id": "pd-infe-o1",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "治療 A 群鏈球菌扁桃腺炎時，病人對 penicillin 嚴重過敏，應開立何種抗生素？",
+  "options": [
+   "Macrolides",
+   "Amoxicillin",
+   "First generation Cephalosporin",
+   "Tetracycline"
+  ],
+  "answer": 0,
+  "explain": "A 群鏈球菌對 penicillin 嚴重過敏，用 **macrolide（azithromycin）**；不嚴重的可用第一代頭孢。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "",
+   "也是 penicillin 類",
+   "嚴重過敏不行",
+   "<8 歲牙齒變色，也抗藥"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-infe-o128",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "喉痛的病童是需要審慎評估的，以下敘述何者有誤？",
+  "options": [
+   "喉痛合併咳嗽鼻塞等呼吸道症狀者，可以不作喉部細菌檢查。",
+   "嚴重喉痛病患者會出現口齒不清（muffled voice）的現象。",
+   "合併發燒、頭痛或腹痛的喉痛必須進一步做喉部細菌檢查。",
+   "鏈球菌咽喉炎或猩紅熱通常表現在發燒、咳嗽及發紅疹病人身上。"
+  ],
+  "answer": 3,
+  "explain": "鏈球菌喉炎**通常不咳嗽**、不流鼻水；發燒、扁桃化膿、頸淋巴腫，還會頭痛、肚子痛。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "回憶版答案寫 C，但 C 是對的（這種表現要快篩）；猩紅熱不以咳嗽為主，改成 D。"
+ },
+ {
+  "id": "pd-infe-o2",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "有關黴漿菌肺炎（Mycoplasma pneumoniae）的敘述，下列何者為非？",
+  "options": [
+   "首選治療抗生素為第一代 cephalosporins 類（如 cephalexin）",
+   "其感染病人，部份會出現 cold agglutination antibody",
+   "其臨床症狀多較其他細菌性肺炎緩和",
+   "其又稱為非典型肺炎"
+  ],
+  "answer": 0,
+  "explain": "黴漿菌**沒有細胞壁**，頭孢沒用；用 macrolide，抗藥時 doxycycline。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-infe-o4",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "有關肺炎鏈球菌（Streptococcus pneumoniae）的敘述，下列何者為非？",
+  "options": [
+   "會造成嚴重而致死的疾病，如敗血症、骨髓炎、腦膜炎等疾病。",
+   "在正常健康人中，不會有此菌的帶原（carrier）狀況",
+   "公費疫苗是 13 價的 protein-conjugated vaccine",
+   "此菌如果會對於 Penicillin 產生抗藥性，是因為其細胞壁上的 penicillin-binding protein 改變。"
+  ],
+  "answer": 1,
+  "explain": "健康的孩子鼻咽**常帶有**肺炎鏈球菌，托兒所更多。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-infe-o87",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "有關 scarlet fever 的敘述，下列何者為非？",
+  "options": [
+   "症狀為 sore throat, fever, headache, neck lymphadenopathy, skin rash",
+   "治療為抗生素 10 天",
+   "Pastia’s line, sandpaper skin 為其特徵",
+   "Pathogen 為 Streptococcus pneumoniae"
+  ],
+  "answer": 3,
+  "explain": "猩紅熱是 **A 群鏈球菌（S. pyogenes）**，砂紙疹、草莓舌、Pastia 線。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-infe-o92",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "最常引起腸病毒神經重症的 type 為何？",
+  "options": [
+   "克沙奇病毒 B1 型",
+   "腸病毒 71 型",
+   "克沙奇病毒 A24 型",
+   "伊科病毒 1 型"
+  ],
+  "answer": 1,
+  "explain": "腸病毒重症最怕 **EV-A71**（還有 D68）。嗜睡、肌躍型抽搐、一直吐、心跳快要馬上送醫。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "不是",
+   "",
+   "多是結膜炎",
+   "不是"
+  ]
+ },
+ {
+  "id": "pd-infe-o194",
+  "source": "歷屆考古 102",
+  "num": 24,
+  "stem": "病毒感染引發的口腔潰瘍，何種感染最常見？",
+  "options": [
+   "鏈球菌感染",
+   "腸病毒感染",
+   "EB 病毒感染",
+   "腺病毒感染"
+  ],
+  "answer": 1,
+  "explain": "口腔潰瘍最常是**腸病毒**（疱疹性咽峽炎、手足口）。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "是細菌",
+   "",
+   "扁桃腺一層白膜",
+   "咽結膜熱"
+  ]
+ },
+ {
+  "id": "pd-infe-o161",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "有關不明熱及持續發燒,以下敘述何者有誤?",
+  "options": [
+   "不明熱是指發燒超過 14 天",
+   "完整的全身各系統病史及症狀的回顧必須過程",
+   "病史詢問中若無上呼吸道症狀出現應可排除呼吸道感染",
+   "若合併有食慾減退甚至於明顯體重減輕則應考慮惡性疾病"
+  ],
+  "answer": 2,
+  "explain": "沒流鼻水也可能是**肺炎**，不能只靠問診排除。",
+  "tags": [
+   "小兒感染：發燒、疹子、腸病毒、腦膜炎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
  }
 ]

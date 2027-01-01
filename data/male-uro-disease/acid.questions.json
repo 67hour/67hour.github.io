@@ -113,5 +113,616 @@
    "尿氯高。",
    "尿氯高。"
   ]
+ },
+ {
+  "id": "mu-acid-o18",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "下列何者在治療嚴重高血鉀時，藥物最快在體內達到作用？",
+  "options": [
+   "Sodium bicarbonate",
+   "Calcium gluconate",
+   "Diuretics",
+   "Cation exchange resin（kayexalate）"
+  ],
+  "answer": 1,
+  "explain": "高血鉀第一針 **calcium gluconate**：1–3 分鐘穩住心臟，但鉀沒有降。接著 insulin 加糖把鉀推進細胞。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "要一段時間，酸中毒才用",
+   "",
+   "要有尿才有用",
+   "幾小時到一天"
+  ]
+ },
+ {
+  "id": "mu-acid-o22",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "以下何者不是造成 SIADH 的原因?",
+  "options": [
+   "Liver cirrhosis",
+   "Pulmonary TB",
+   "Stroke",
+   "Lung cancer"
+  ],
+  "answer": 0,
+  "explain": "肝硬化的低血鈉是**水腫型**，血管裡的有效血量少，不是 SIADH。SIADH：肺病、腦病、小細胞癌、藥。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-acid-o51",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "Which of the following factors shift K+ into cells?",
+  "options": [
+   "acidosis",
+   "beta-blockers",
+   "thyrotoxicosis",
+   "digoxin"
+  ],
+  "answer": 2,
+  "explain": "把鉀推進細胞：**胰島素、β2 作用劑、鹼、甲狀腺亢進**（週期性麻痺）。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "把鉀推出來",
+   "推出來",
+   "",
+   "擋鈉鉀幫浦，推出來"
+  ],
+  "zh": "哪一個會讓鉀跑進細胞？",
+  "ozh": [
+   "酸中毒",
+   "β 阻斷劑",
+   "甲狀腺毒症",
+   "Digoxin"
+  ]
+ },
+ {
+  "id": "mu-acid-o53",
+  "source": "歷屆考古 105",
+  "num": 20,
+  "stem": "Tolvaptan（Samsca）作用機轉為何？",
+  "options": [
+   "V1a selective vasopressin antagonist",
+   "V1b selective vasopressin antagonist",
+   "V2 selective vasopressin antagonist",
+   "V3 selective vasopressin antagonist",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "**Tolvaptan** 擋 V2：只排水、不排鈉。用在 SIADH、ADPKD，要看肝功能。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "是血管",
+   "是腦下垂體",
+   "",
+   "沒有這個",
+   "C 對"
+  ]
+ },
+ {
+  "id": "mu-acid-o17",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "下列何種降血壓藥物不會引起高血鉀？",
+  "options": [
+   "Angiotensin II receptor blocker",
+   "Beta-blocker",
+   "Calcium Channel Blocker",
+   "Angiotensin converting enzyme inhibitor"
+  ],
+  "answer": 2,
+  "explain": "會高血鉀的降壓藥：**ACEI、ARB、β 阻斷劑、保鉀利尿劑**。鈣離子阻斷劑不會。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "會",
+   "會",
+   "",
+   "會"
+  ]
+ },
+ {
+  "id": "mu-acid-o19",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "52 歲男性最近一個月意識不清。血壓 136／84、沒有姿勢性低血壓、沒有水腫。Na 120、K 4.2、uric acid 3.2、pH 7.39、HCO₃⁻ 23。最可能的診斷是？",
+  "options": [
+   "liver cirrhosis",
+   "sodium-losing nephropathy",
+   "diabetes insipidus",
+   "SIADH （syndrome of inappropriate anti-diuretic hormone secretion）",
+   "chronic kidney disease or uremic encephalopathy"
+  ],
+  "answer": 3,
+  "explain": "不乾也不腫、**尿酸低**、低血鈉：SIADH。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "會有腹水、水腫",
+   "會脫水",
+   "血鈉會**高**",
+   "",
+   "酸鹼和鉀會不正常"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-acid-o20",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "一位五十歲體重六十公斤的先生因意識不清送來急診，血清生化檢查顯示鈉離子 106mEq/L, 醫師給予每小時 50ml 的 3% saline 靜脈注射，四小時後他的鈉離子應為：",
+  "options": [
+   "109 mmol/l",
+   "111 mmol/l",
+   "113 mmol/l",
+   "115 mmol/l"
+  ],
+  "answer": 0,
+  "explain": "3% 鹽水每公升有鈉 513。每公升會讓鈉升 **(513−Na)÷(體內水＋1)**：(513−106)÷37≈11，給了 0.2 公升，約升 2–3。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "",
+   "太多",
+   "太多",
+   "太多"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-acid-o44",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "A 40-year-old man with electrolyte disorders, polyuria, nocturia and renal calcification. Which one of the following syndrome in nephrology would you consider first?",
+  "options": [
+   "Acute nephritis",
+   "Nephrotic syndrome",
+   "Nephrolithiasis",
+   "Renal tubular defects"
+  ],
+  "answer": 3,
+  "explain": "電解質亂、尿多、腎鈣化：**小管**的問題（例如遠端 RTA）。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "血尿、高血壓",
+   "蛋白尿、水腫",
+   "痛、血尿",
+   ""
+  ],
+  "zh": "40 歲男性電解質異常、多尿、夜尿、腎鈣化。最先想哪一類？",
+  "ozh": [
+   "急性腎炎",
+   "腎病症候群",
+   "腎結石",
+   "腎小管缺陷"
+  ]
+ },
+ {
+  "id": "mu-acid-o52",
+  "source": "歷屆考古 105",
+  "num": 12,
+  "stem": "Which of the following renal tubular segments is the major site of renal K+ regulation?",
+  "options": [
+   "Proximal convoluted tubule",
+   "Thick ascending limb of loop of Henle",
+   "Distal convoluted tubule",
+   "Cortical connecting tubule and collecting duct"
+  ],
+  "answer": 3,
+  "explain": "決定排多少鉀的是**皮質的連接小管和集尿管**，聽醛固酮的。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "吸收三分之二，不調整",
+   "吸收四分之一",
+   "管鈣和鈉",
+   ""
+  ],
+  "zh": "腎臟調節鉀最主要在哪一段？",
+  "ozh": [
+   "近曲小管",
+   "亨利氏環厚上升支",
+   "遠曲小管",
+   "皮質連接小管和集尿管"
+  ]
+ },
+ {
+  "id": "mu-acid-o15",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "病人血鉀 2.0 mmol/L、血壓 120／90、尿鉀 10 mmol/day，代謝性酸中毒（HCO₃⁻ 15）。最可能的診斷是？",
+  "options": [
+   "Lower GI loss",
+   "Renin-secreting tumor",
+   "Renal tubular acidosis",
+   "Proximal renal tubular acidosis"
+  ],
+  "answer": 0,
+  "explain": "低血鉀但**尿鉀很少（<20）**，又是代謝性酸中毒：從腸子掉的，拉肚子。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "",
+   "尿鉀會高、鹼中毒",
+   "尿鉀會高",
+   "尿鉀會高"
+  ]
+ },
+ {
+  "id": "mu-acid-o21",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "一病人出現多尿、繁渴，但無糖尿病，經 dehydration test 後，尿之 osmolality 只有稍微上升，在給予 vasopressin 注射後，osmolality 明顯上升，最可能的診斷為：",
+  "options": [
+   "Psychogenic polydipsia",
+   "Nephrogenic diabetes insipidus",
+   "Central diabetes insipidus",
+   "Lithium induced diabetes insipidus"
+  ],
+  "answer": 2,
+  "explain": "斷水尿還是稀，**打 vasopressin 才變濃**：中樞型尿崩。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "斷水自己就會濃",
+   "打了沒反應",
+   "",
+   "也是腎因型，打了沒反應"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "mu-acid-o23",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "下列何者是住院病人最常見的電解質異常?",
+  "options": [
+   "Hyponatremia",
+   "Hypernatremia",
+   "Hypokalemia",
+   "Hyperkalemia"
+  ],
+  "answer": 0,
+  "explain": "住院病人最常見的是**低血鈉**。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "",
+   "少一點",
+   "也多，但排後面",
+   "少一點"
+  ]
+ },
+ {
+  "id": "mu-acid-o40",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which acid-base disorder will appear after persistent vomiting or prolonged nasogastric tube drainage?",
+  "options": [
+   "Metabolic acidosis",
+   "Metabolic alkalosis",
+   "Respiratory acidosis",
+   "Respiratory alkalosis"
+  ],
+  "answer": 1,
+  "explain": "一直吐，掉的是**胃酸（HCl）**：代謝性鹼中毒、低氯、低鉀。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "拉肚子才是",
+   "",
+   "是換氣少",
+   "是換氣多"
+  ],
+  "zh": "一直吐或鼻胃管抽很久，會變成哪一種酸鹼異常？",
+  "ozh": [
+   "代謝性酸中毒",
+   "代謝性鹼中毒",
+   "呼吸性酸中毒",
+   "呼吸性鹼中毒"
+  ]
+ },
+ {
+  "id": "mu-acid-o41",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "The Bartter’s syndrome, which is characterized with hypokalemia and metabolic alkalosis, appears in an inherit defect of?",
+  "options": [
+   "Proximal convoluted tubule along the nephron",
+   "Thick ascending limb of loop of Henle along the nephron",
+   "Distal convoluted tubule along the nephron",
+   "Collecting tubule along the nephron"
+  ],
+  "answer": 1,
+  "explain": "**Bartter 像吃 loop 利尿劑**（厚上升支，尿鈣高）；**Gitelman 像吃 thiazide**（遠曲小管，尿鈣低、鎂低）。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "Fanconi",
+   "",
+   "Gitelman",
+   "Liddle（反而高血壓）"
+  ],
+  "zh": "Bartter 症候群的缺陷在腎元哪一段？",
+  "ozh": [
+   "近曲小管",
+   "厚上升支",
+   "遠曲小管",
+   "集尿管"
+  ]
+ },
+ {
+  "id": "mu-acid-o42",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "The patient was in shock condition and poor perfusion in many major organs. Which acid-base disturbance is most likely to appear?",
+  "options": [
+   "Metabolic acidosis",
+   "Metabolic alkalosis",
+   "Respiratory acidosis",
+   "Respiratory alkalosis"
+  ],
+  "answer": 0,
+  "explain": "休克沒氧，做出**乳酸**：高陰離子間隙的代謝性酸中毒。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "",
+   "吐才會",
+   "換氣少",
+   "早期會有，但主要是代謝性酸"
+  ],
+  "zh": "休克、器官灌流差，最可能的酸鹼異常是？",
+  "ozh": [
+   "代謝性酸中毒",
+   "代謝性鹼中毒",
+   "呼吸性酸中毒",
+   "呼吸性鹼中毒"
+  ]
+ },
+ {
+  "id": "mu-acid-o43",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "Which of the following clinical acid-base disturbance has high anion gap?",
+  "options": [
+   "Renal tubular acidosis",
+   "Diarrhea",
+   "Vomiting",
+   "Lactic acidosis"
+  ],
+  "answer": 3,
+  "explain": "高陰離子間隙：**乳酸、酮、尿毒、甲醇、乙二醇、水楊酸**。正常間隙：拉肚子、RTA。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "正常間隙",
+   "正常間隙",
+   "是鹼中毒",
+   ""
+  ],
+  "zh": "哪一個是高陰離子間隙？",
+  "ozh": [
+   "腎小管酸中毒",
+   "腹瀉",
+   "嘔吐",
+   "乳酸中毒"
+  ]
+ },
+ {
+  "id": "mu-acid-o82",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Potential adverse effects of the thiazide diuretics include:",
+  "options": [
+   "Hypokalemia, ototoxicity, hyperuricemia",
+   "Hypokalemia, hyperglycemia, hyperlipidemia",
+   "Hypokalemia, hypocalcemia, hypouricemia",
+   "Increase in blood urea nitrogen, hyperkalemia, metabolic acidosis"
+  ],
+  "answer": 1,
+  "explain": "Thiazide：**低鉀、低鈉、糖高、脂高、尿酸高、鈣高**。耳毒性是 loop。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "耳毒性是 loop",
+   "",
+   "剛好相反：鈣高、尿酸高",
+   "是保鉀利尿劑"
+  ],
+  "zh": "Thiazide 可能的副作用？",
+  "ozh": [
+   "低血鉀、耳毒性、高尿酸",
+   "低血鉀、高血糖、高血脂",
+   "低血鉀、低血鈣、低尿酸",
+   "BUN 高、高血鉀、代謝性酸中毒"
+  ],
+  "note": "原題的 C 是「低血鉀、鹼中毒、噁心嘔吐」，thiazide 也真的會，兩個都對，所以換掉。"
+ },
+ {
+  "id": "mu-acid-o84",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Amiloride is a useful drug for managing hypokalemia caused by other drugs. Which of the following statements best describes its mechanism?",
+  "options": [
+   "Blocks the agonist effects of aldosterone with its renal tubular receptors",
+   "Hastens metabolic inactivation of aldosterone",
+   "Stimulates a proximal tubular Na+, K+-ATPase",
+   "Blocks distal tubular sodium channels"
+  ],
+  "answer": 3,
+  "explain": "**Amiloride、triamterene** 堵集尿管的 ENaC；spironolactone 擋醛固酮受體。兩種都保鉀。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "是 spironolactone",
+   "沒有這種",
+   "沒有這種",
+   ""
+  ],
+  "zh": "Amiloride 用來處理其他藥造成的低血鉀，機轉是？",
+  "ozh": [
+   "擋住醛固酮受體",
+   "加速醛固酮代謝",
+   "刺激近端小管的鈉鉀幫浦",
+   "堵遠端小管的鈉通道"
+  ]
+ },
+ {
+  "id": "mu-acid-o118",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which one of the following statements is correct?",
+  "options": [
+   "Metabolic alkalosis is a Cl containing compound deficit disorder",
+   "Metabolic alkalosis is a HCO3 - containing compound deficit disorder",
+   "Metabolic acidosis is a Cl containing compound deficit disorder",
+   "Metabolic acidosis is a HCO3 - containing compound deficit disorder"
+  ],
+  "answer": 3,
+  "explain": "代謝性酸中毒，就是**少了 HCO₃⁻**（被用掉或漏掉）。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "是 HCO₃⁻ 太多",
+   "是太多，不是缺",
+   "是缺 HCO₃⁻",
+   ""
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "代謝性鹼中毒是缺含氯化合物",
+   "代謝性鹼中毒是缺 HCO₃⁻",
+   "代謝性酸中毒是缺含氯化合物",
+   "代謝性酸中毒是缺 HCO₃⁻"
+  ]
+ },
+ {
+  "id": "mu-acid-o119",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "We check urinary Na and Cl to evaluate a patient with metabolic alkalosis. The patient has high urinary Na excretion and low urinary Cl excretion. Which one of the following clinical conditions is most likely for this patient?",
+  "options": [
+   "Recent diuretics",
+   "Gitelman’s syndrome",
+   "Recent vomiting",
+   "Remote diuretics"
+  ],
+  "answer": 2,
+  "explain": "剛吐完：HCO₃⁻ 帶著**鈉**一起尿出去（尿鈉高），但**尿氯低**，因為氯在胃酸裡吐掉了。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "尿氯會高",
+   "尿氯會高",
+   "",
+   "鈉和氯都低"
+  ],
+  "zh": "代謝性鹼中毒，尿鈉高、尿氯低。最可能是？",
+  "ozh": [
+   "最近用利尿劑",
+   "Gitelman",
+   "最近在吐",
+   "以前用過利尿劑"
+  ]
+ },
+ {
+  "id": "mu-acid-o134",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "A 22-year-old man presents with chronic open-angle glaucoma. Which renal drug might be prescribed as an adjunct to lower intraocular pressure?",
+  "options": [
+   "Furosemide",
+   "Amiloride",
+   "Acetazolamide",
+   "Spironolactone"
+  ],
+  "answer": 2,
+  "explain": "**Acetazolamide** 擋碳酸酐酶：眼睛房水變少、近端 HCO₃⁻ 漏掉（近端 RTA）、可治高山症。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "沒有這個用途",
+   "沒有這個用途",
+   "",
+   "沒有這個用途"
+  ],
+  "zh": "22 歲男性慢性開角型青光眼，哪一個利尿劑可以輔助降眼壓？"
+ },
+ {
+  "id": "mu-acid-o83",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "The main mechanism of ethacrynic acid involves inhibition of Na+, K+, 2Cl- cotransporter. In which part of the nephron is this cotransporter located?",
+  "options": [
+   "Collecting duct",
+   "Thick ascending limb, loop of Henle",
+   "Descending limb, loop of Henle",
+   "Distal convoluted tubule",
+   "Proximal tubule"
+  ],
+  "answer": 1,
+  "explain": "Loop 利尿劑擋**厚上升支**的 Na–K–2Cl。",
+  "tags": [
+   "鈉、鉀、酸鹼：一步一步拆"
+  ],
+  "why": [
+   "這裡是 ENaC 和水通道",
+   "",
+   "這裡只讓水出去",
+   "這裡是 Na⁺–Cl⁻，thiazide 擋的",
+   "這裡是 Na⁺–H⁺ 交換"
+  ],
+  "zh": "Ethacrynic acid 擋 Na⁺–K⁺–2Cl⁻ 共同運輸，它在哪一段？",
+  "ozh": [
+   "集尿管",
+   "亨利氏環上升支",
+   "下降支",
+   "遠曲小管",
+   "近端小管"
+  ]
  }
 ]

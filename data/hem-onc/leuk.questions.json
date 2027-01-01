@@ -136,5 +136,558 @@
    "",
    "年輕比較好。"
   ]
+ },
+ {
+  "id": "ho-leuk-o29",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Polycythemia would not be found in patients with which of the following?",
+  "options": [
+   "Prolonged vomiting and diarrhea with dehydration",
+   "Polycythemia vera",
+   "Cyanotic heart disease",
+   "G6PD deficiency"
+  ],
+  "answer": 3,
+  "explain": "G6PD 缺乏會**溶血**，紅血球變少。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "脫水，血變濃",
+   "骨髓自己亂做",
+   "缺氧，EPO 升高",
+   ""
+  ],
+  "zh": "哪一種病人不會有紅血球過多？",
+  "ozh": [
+   "吐瀉太久脫水",
+   "真性多血症",
+   "發紺型心臟病",
+   "G6PD 缺乏"
+  ]
+ },
+ {
+  "id": "ho-leuk-o61",
+  "source": "歷屆考古 103",
+  "num": 28,
+  "stem": "Which one is not the aim of immunosuppression in HSCT?",
+  "options": [
+   "GVHD prevention",
+   "rejection prevention",
+   "infection prevention",
+   "engraftment"
+  ],
+  "answer": 2,
+  "explain": "免疫抑制會讓感染**變多**，不是預防感染。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "移植時做免疫抑制，哪一個不是目的？",
+  "ozh": [
+   "預防 GVHD",
+   "預防排斥",
+   "預防感染",
+   "幫助植入"
+  ]
+ },
+ {
+  "id": "ho-leuk-o30",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which of the followings is the most important cause of clinically significant neutropenia?",
+  "options": [
+   "Congenital immunodeficiency",
+   "Usage of drugs",
+   "Diffuse metastatic carcinoma in bone marrow",
+   "Severe viral infection"
+  ],
+  "answer": 1,
+  "explain": "最常見的原因是**藥**：化療、抗甲狀腺藥、clozapine。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "很少見",
+   "",
+   "會，但比較少",
+   "多半輕、會好"
+  ],
+  "zh": "臨床上重要的嗜中性球低下，最重要的原因是？",
+  "ozh": [
+   "先天免疫缺陷",
+   "用藥",
+   "癌細胞廣泛轉移到骨髓",
+   "嚴重病毒感染"
+  ],
+  "note": "回憶版答案寫 C（骨髓轉移）。教科書（Robbins）寫最常見是藥物，改成 B。"
+ },
+ {
+  "id": "ho-leuk-o31",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Leukemoid reaction is a condition when presence of immature granulocytes in peripheral blood. The condition has to differentiate from chronic myelogenous leukemia (CML). Which of the followings is not present in leukemoid reaction?",
+  "options": [
+   "Immature granulocytes in peripheral blood",
+   "Ph chromosome",
+   "High LAP score",
+   "Toxic granules in granulocytes in peripheral blood"
+  ],
+  "answer": 1,
+  "explain": "類白血病反應是**感染**逼出來的，沒有費城染色體，LAP 高。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "類白血病反應不會有哪一個？",
+  "ozh": [
+   "周邊血有不成熟的顆粒球",
+   "費城染色體",
+   "LAP 分數高",
+   "顆粒球有毒性顆粒"
+  ]
+ },
+ {
+  "id": "ho-leuk-o40",
+  "source": "歷屆考古 102",
+  "num": 13,
+  "stem": "The bcr-abl fusion gene from the reciprocal translocation t(9;22) (q34;q11) results in increased cytogenic change is mostly characteristic for which of the following diseases?",
+  "options": [
+   "Polycythemia vera",
+   "Acute lymphoblastic leukemia",
+   "Chronic myelogenous leukemia",
+   "Burkitt lymphoma"
+  ],
+  "answer": 2,
+  "explain": "t(9;22) → **BCR-ABL** → CML。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "JAK2",
+   "少數成人 ALL 也有，但最有代表性的是 CML",
+   "",
+   "t(8;14)"
+  ],
+  "zh": "t(9;22) 做出的 bcr-abl 融合基因最具代表性的病是？",
+  "ozh": [
+   "真性多血症",
+   "急性淋巴性白血病",
+   "慢性骨髓性白血病",
+   "Burkitt 淋巴瘤"
+  ]
+ },
+ {
+  "id": "ho-leuk-o55",
+  "source": "歷屆考古 103",
+  "num": 21,
+  "stem": "Which type of transplantation has longest engraftment time?",
+  "options": [
+   "autotransplantation",
+   "allogeneic bone marrow transplantation",
+   "cord blood transplantation",
+   "allogeneic peripheral stem cell transplantation"
+  ],
+  "answer": 2,
+  "explain": "**臍帶血**幹細胞少，長得最慢（約 3–4 週）。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "約 10–12 天",
+   "約 2–3 週",
+   "",
+   "約 2 週"
+  ],
+  "zh": "哪一種移植要最久才植入？",
+  "ozh": [
+   "自體",
+   "異體骨髓",
+   "臍帶血",
+   "異體周邊血"
+  ]
+ },
+ {
+  "id": "ho-leuk-o56",
+  "source": "歷屆考古 103",
+  "num": 22,
+  "stem": "Which type of donor has strongest graft versus leukemia effect?",
+  "options": [
+   "haploidentical family donor",
+   "fully matched sibling",
+   "cord blood",
+   "fully matched unrelated donor"
+  ],
+  "answer": 3,
+  "explain": "差愈多，捐贈者的 T 細胞愈會打癌細胞。選項裡**非親屬**的次要抗原差最多。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "移植後用 cyclophosphamide 壓過，效果有爭議",
+   "HLA 和次要抗原都像，最弱",
+   "比較弱",
+   ""
+  ],
+  "zh": "哪一種捐贈者的移植物抗白血病效果最強？",
+  "ozh": [
+   "半相合家人",
+   "全相合手足",
+   "臍帶血",
+   "全相合非親屬"
+  ],
+  "note": "半相合的效果各研究不同，考試照原答案 D。"
+ },
+ {
+  "id": "ho-leuk-o57",
+  "source": "歷屆考古 103",
+  "num": 23,
+  "stem": "Which one is not an aim of conditioning?",
+  "options": [
+   "Engraftment",
+   "Immunosuppression",
+   "tumor ablation",
+   "GVHD prevention"
+  ],
+  "answer": 3,
+  "explain": "前處理（conditioning）是**清空骨髓、殺癌、壓免疫**；預防 GVHD 靠移植後的 cyclosporine 類藥。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是移植前處理的目的？",
+  "ozh": [
+   "讓幹細胞植入",
+   "免疫抑制",
+   "殺腫瘤",
+   "預防 GVHD"
+  ]
+ },
+ {
+  "id": "ho-leuk-o58",
+  "source": "歷屆考古 103",
+  "num": 25,
+  "stem": "Which cell type is the last constitution cell after allogeneic HSCT?",
+  "options": [
+   "Neutrophil",
+   "B cell",
+   "NK cell",
+   "T cell"
+  ],
+  "answer": 3,
+  "explain": "順序：嗜中性球 → NK → B → **T 最後**，T 要靠胸腺，成人很慢。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "最早，2–4 週",
+   "幾個月到一年",
+   "很早，1–2 個月",
+   ""
+  ],
+  "zh": "異體移植後最後恢復的是哪一種細胞？",
+  "note": "CD4 T 細胞和 B 細胞都很慢，要一年以上；考試選 T。"
+ },
+ {
+  "id": "ho-leuk-o59",
+  "source": "歷屆考古 103",
+  "num": 26,
+  "stem": "Which one is not a clinical manifestation of acute GVHD?",
+  "options": [
+   "oral ulcer",
+   "loss of appetite",
+   "skin rash",
+   "joint contracture"
+  ],
+  "answer": 3,
+  "explain": "急性 GVHD：**皮膚、腸、肝**。關節攣縮是慢性的，像硬皮症。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是急性 GVHD 的表現？",
+  "ozh": [
+   "口腔潰瘍",
+   "沒胃口",
+   "皮膚疹",
+   "關節攣縮"
+  ]
+ },
+ {
+  "id": "ho-leuk-o60",
+  "source": "歷屆考古 103",
+  "num": 27,
+  "stem": "What is the most important factor for the outcome of allogeneic HSCT?",
+  "options": [
+   "patient gender",
+   "donor age",
+   "HLA",
+   "blood type"
+  ],
+  "answer": 2,
+  "explain": "**HLA** 不合，GVHD 和排斥都多。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "有一點影響",
+   "年輕比較好，但排第二",
+   "",
+   "不同也能做"
+  ],
+  "zh": "異體移植結果最重要的因素是？",
+  "ozh": [
+   "病人性別",
+   "捐贈者年紀",
+   "HLA",
+   "血型"
+  ]
+ },
+ {
+  "id": "ho-leuk-o68",
+  "source": "歷屆考古 104",
+  "num": 21,
+  "stem": "下列描述何者為對？",
+  "options": [
+   "直接收集「骨髓」幹細胞需要注射 G-CSF",
+   "選擇（Haploidentical hematopoietic cell transplantation）“半吻合親屬間造血幹細胞”優於“非親屬間吻合 8/8”的造血幹細胞",
+   "自體幹細胞移植（autoSCT）不會有 GVL 的效果（graft vs leukemia effect）",
+   "異體幹細胞移植（alloSCT）不會有 GVHD 的副作用（graft vs host disease）"
+  ],
+  "answer": 2,
+  "explain": "自體的細胞就是自己，不會打自己的癌，所以**沒有 GVL**。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "收**周邊血**才要打 G-CSF",
+   "全相合的比較優先",
+   "",
+   "異體**才會**有 GVHD"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-leuk-o76",
+  "source": "歷屆考古 105",
+  "num": 16,
+  "stem": "如何辨別異體移植的幹細胞有成功植入病人的造血系統中，下列描述何者為錯？",
+  "options": [
+   "可測 Short Tandem Repeat（STR），看看病人是否轉變為捐贈者",
+   "追蹤病人 STR，發現沒有轉變成捐贈者時，可能會疾病復發",
+   "若捐贈者和受贈者性別不同時，可用 FISH 檢測 XY 的改變來區別",
+   "雙胞之間可用 STR 來做判別"
+  ],
+  "answer": 3,
+  "explain": "同卵雙胞胎的 STR **一模一樣**，分不出來。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-leuk-o80",
+  "source": "歷屆考古 105",
+  "num": 20,
+  "stem": "Gilteritinib is a recently approved therapy of acute myeloid leukemia. What is the drug target？",
+  "options": [
+   "PML/RARalpha",
+   "FLT3",
+   "IDH2",
+   "BTK（Burton tyrosine kinase）"
+  ],
+  "answer": 1,
+  "explain": "Gilteritinib 擋 **FLT3**，用在復發的 AML。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "是 ATRA",
+   "",
+   "是 enasidenib",
+   "是 ibrutinib"
+  ],
+  "zh": "Gilteritinib 是急性骨髓性白血病的藥，標靶是？"
+ },
+ {
+  "id": "ho-leuk-o81",
+  "source": "歷屆考古 105",
+  "num": 22,
+  "stem": "What is the most common chromosomal changes seen in acute promyelocytic leukemia?",
+  "options": [
+   "t(15;17) PML-RARalpha chromosomal translocation",
+   "t(9;22) BCR-ABL chromosomal translocation",
+   "inv(16) CBFB-MYH11 inversion",
+   "t(9;11) MLL (KMT2A) chromosomal translocation"
+  ],
+  "answer": 0,
+  "explain": "APL 是 **t(15;17) PML-RARA**，用 ATRA 加 arsenic。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "",
+   "CML",
+   "AML，預後好",
+   "AML，單核球型"
+  ],
+  "zh": "急性前骨髓球白血病最常見的染色體變化是？"
+ },
+ {
+  "id": "ho-leuk-o82",
+  "source": "歷屆考古 105",
+  "num": 23,
+  "stem": "Imbruvica (ibrutinib) is reimbursed by Taiwan National Health Insurance for chronic lymphocytic leukemia. What is the target of this agent?",
+  "options": [
+   "FLT3",
+   "BCL2",
+   "BTK (Burton tyrosine kinase)",
+   "BCR/ABL"
+  ],
+  "answer": 2,
+  "explain": "Imbruvica 就是 ibrutinib，擋 **BTK**，B 細胞收不到訊號。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "gilteritinib",
+   "venetoclax",
+   "",
+   "imatinib"
+  ],
+  "zh": "Ibrutinib 用在慢性淋巴性白血病，標靶是？"
+ },
+ {
+  "id": "ho-leuk-o91",
+  "source": "歷屆考古 105",
+  "num": 48,
+  "stem": "大部分骨髓增生不良症候群（Myelodysplastic syndrome, MDS）的病人都被發現有基因突變。其中 refractory anemia with ring sideroblasts 與哪一種突變特別有關？",
+  "options": [
+   "KIT",
+   "JAK2",
+   "SF3B1",
+   "DNMT3A",
+   "MYC"
+  ],
+  "answer": 2,
+  "explain": "環狀鐵芽球就想 **SF3B1**，這型 MDS 預後比較好。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "mast cell、AML",
+   "骨髓增生",
+   "",
+   "很多種 MDS 都有",
+   "Burkitt"
+  ]
+ },
+ {
+  "id": "ho-leuk-o92",
+  "source": "歷屆考古 105",
+  "num": 49,
+  "stem": "一位 63 男性在健康檢查時偶然發現血小板數為 732000/µL，血紅素及白血球無異常；身體檢查 （PE）無特殊發現，基因檢測未發現有 JAK2 突變。下列何種檢查結果對原發性血小板增生症的診斷最有幫助？",
+  "options": [
+   "骨髓鐵染色可看到 ring sideroblasts",
+   "費城染色體陽性",
+   "PDGFRA 基因突變",
+   "EGFR 基因突變",
+   "CALR 基因突變"
+  ],
+  "answer": 4,
+  "explain": "沒有 JAK2，就查 **CALR**，再來 MPL。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "那是 MDS",
+   "那是 CML",
+   "嗜酸性球增多",
+   "肺癌",
+   ""
+  ]
+ },
+ {
+  "id": "ho-leuk-o93",
+  "source": "歷屆考古 105",
+  "num": 50,
+  "stem": "下列與原發性多血症（polycythemia vera）病人相關的敘述何者為非？",
+  "options": [
+   "多有 JAK2 基因突變",
+   "血中 erythropoietin 濃度下降",
+   "常伴隨血小板及白血球數目增加",
+   "發生栓塞的機會比一般人高",
+   "LAP 數值常下降"
+  ],
+  "answer": 4,
+  "explain": "真性多血症的 LAP（白血球鹼性磷酸酶）是**升高**，會低的是 CML。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-leuk-o113",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "Which one is the most important CNS-directed therapy of acute lymphoblastic leukemia in Taiwan?",
+  "options": [
+   "Intrathecal chemotherapy",
+   "Anthracycline",
+   "6-MP",
+   "radiotherapy"
+  ],
+  "answer": 0,
+  "explain": "化療藥過不了血腦屏障，所以要**打進脊髓腔**（MTX、Ara-C）。",
+  "tags": [
+   "白血病、骨髓增生和移植"
+  ],
+  "why": [
+   "",
+   "幾乎進不了腦",
+   "維持治療用，不靠它",
+   "以前會照腦，怕傷認知，現在少用"
+  ],
+  "zh": "臺灣治療急性淋巴性白血病，預防中樞神經復發最重要的是？",
+  "ozh": [
+   "脊髓腔內化療",
+   "Anthracycline",
+   "6-MP",
+   "放射線"
+  ]
  }
 ]

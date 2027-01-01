@@ -159,5 +159,464 @@
    "會。",
    "會。"
   ]
+ },
+ {
+  "id": "gi-bili-o89",
+  "source": "歷屆考古 103",
+  "num": 37,
+  "stem": "下列敘述何者為非？",
+  "options": [
+   "Gallstones可分為cholesterol stones及pigment stones兩大類",
+   "Cholesterol stones主要在bile duct形成，原因與infection有關",
+   "Black pigment stones主要在Gallbladder形成，原因與hemolysis有關",
+   "Brown pigment stones 主要在 bile duct 出現，可以經由 ERCP 和 endoscopic papillotomy 治療"
+  ],
+  "answer": 1,
+  "explain": "膽固醇石在**膽囊**；**棕色**色素石在膽管，和感染有關；**黑色**是溶血。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-bili-o123",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "和感染有關之膽結石為下列何者？",
+  "options": [
+   "Cholesterol stone",
+   "Bilirubin stone",
+   "Brown stone",
+   "以上皆非"
+  ],
+  "answer": 2,
+  "explain": "**棕色石**：細菌的酵素把膽紅素拆開。臺灣膽管石多這種。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "和胖、女性、雌激素有關",
+   "黑色是溶血",
+   "",
+   "C 對"
+  ]
+ },
+ {
+  "id": "gi-bili-o90",
+  "source": "歷屆考古 103",
+  "num": 38,
+  "stem": "關於cholecystitis，下列敘述何者為非？",
+  "options": [
+   "Acute calculous cholecystitis佔90%",
+   "Acute acalculous cholecystitis佔10%",
+   "Physical examination有Murphy’s sign陽性",
+   "所有gallbladder stones患者，應該預防性將膽囊切除（Preventive cholecystectomy）"
+  ],
+  "answer": 3,
+  "explain": "沒症狀的膽結石**不用切**。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "gi-bili-o37",
+  "source": "歷屆考古",
+  "num": 61,
+  "stem": "下列有關膽道疾病（Biliary disease）之敘述何者有誤？",
+  "options": [
+   "Acute cholecystitis有radiation to back之症狀。",
+   "Gallbladder cancer 和瓷器樣膽囊（porcelain gallbladder）有關",
+   "腹部超音波診斷acute cholecystitis最主要之依據為gallbladder wall thickening。",
+   "Gallbladder polyp大於0.5 cm是膽囊切除之indication。"
+  ],
+  "answer": 3,
+  "explain": "膽囊瘜肉 **≥1 公分**建議切；**6～9 毫米**要看有沒有危險因子（超過 60 歲、亞洲人、原發性硬化性膽管炎、底很寬）。不是超過 0.5 公分就都要切。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "gi-bili-o38",
+  "source": "歷屆考古",
+  "num": 62,
+  "stem": "58 歲女性有膽囊結石，急性上腹痛兩天，發燒 39.5 度、發冷、茶色尿，total bilirubin 7.8、direct 6.2 mg/dL。最可能之診斷為？",
+  "options": [
+   "Acute cholecystitis",
+   "Cystic duct stone with GB spasm",
+   "Acute cholangitis",
+   "Acute pancreatitis"
+  ],
+  "answer": 2,
+  "explain": "**黃＋燒＋右上腹痛**＝Charcot 三徵：急性膽管炎。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "不太會這麼黃",
+   "不會黃",
+   "",
+   "會痛到背，看脂肪酶"
+  ]
+ },
+ {
+  "id": "gi-bili-o134",
+  "source": "歷屆考古 106",
+  "num": 27,
+  "stem": "下列哪一個不屬於膽管炎的 Charcot’s triad？",
+  "options": [
+   "Shock",
+   "Right upper quadrant pain",
+   "Jaundice",
+   "Fever"
+  ],
+  "answer": 0,
+  "explain": "休克是 **Reynolds 五徵**（再加意識不清）。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-bili-o40",
+  "source": "歷屆考古",
+  "num": 65,
+  "stem": "5歲女性，因上腹痛兩個月來門診求診，尿液有茶色症狀，腹部觸診右上腹部腫塊及疼痛，最可能之診斷為？",
+  "options": [
+   "Gallbladder stone with chronic cholecystitis",
+   "Pancreatic cancer",
+   "Gallbladder cancer",
+   "Choledochal cyst"
+  ],
+  "answer": 3,
+  "explain": "小孩**黃疸＋右上腹有東西＋痛**：總膽管囊腫，要切掉（會變癌）。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "小孩少見",
+   "小孩少見",
+   "老人",
+   ""
+  ]
+ },
+ {
+  "id": "gi-bili-o109",
+  "source": "歷屆考古 105",
+  "num": 23,
+  "stem": "下列哪一種 periampullary tumor 的預後最好？",
+  "options": [
+   "Duodenal cancer",
+   "Distal common bile duct cancer",
+   "Pancreatic ductal carcinoma",
+   "Distal bile duct cancer with nodal metastasis"
+  ],
+  "answer": 0,
+  "explain": "壺腹周圍癌：**十二指腸和壺腹**較好，**胰臟最差**。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "",
+   "中等",
+   "最差",
+   "更差"
+  ],
+  "note": "考古 D 是 ampulla of Vater cancer；十二指腸癌和壺腹癌的存活率在不同研究互有高低，為避免爭議把 D 換掉。"
+ },
+ {
+  "id": "gi-bili-o91",
+  "source": "歷屆考古 103",
+  "num": 39,
+  "stem": "下列敘述何者為非？",
+  "options": [
+   "Acute pancreatitis常見的原因為alcohol and gallstone",
+   "Pancreatic cancer的outcome比Ampulla Vater cancer好",
+   "Bile duct cancer好發於上端1/3（upper third）",
+   "Acute pancreatitis的併發症（complication）有pancreatic abscess"
+  ],
+  "answer": 1,
+  "explain": "胰臟癌**比壺腹癌差很多**。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "gi-bili-o92",
+  "source": "歷屆考古 103",
+  "num": 40,
+  "stem": "下列有關胰臟疾病的敘述，何者為非？",
+  "options": [
+   "Acute hemorrhagic pancreatitis的預後比Acute edematous pancreatitis差",
+   "Periampullary cancer包括pancreatic head cancer、distal CBD cancer、duodenal cancer",
+   "CA19-9上升不一定是pancreatic cancer",
+   "鈉離子的變化可當作Acute pancreatitis的嚴重度（Ranson criteria）"
+  ],
+  "answer": 3,
+  "explain": "Ranson 看的是**鈣**，不是鈉。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-bili-o110",
+  "source": "歷屆考古 105",
+  "num": 24,
+  "stem": "下列何者不包含在急性胰臟炎的 Ranson criteria？",
+  "options": [
+   "BUN rise > 5 mg/dL within 48 hours",
+   "Serum LDH > 350 units/L on admission",
+   "Age > 60 years old on admission",
+   "WBC > 16,000/mm³ on admission",
+   "Base deficit > 4 mmol/L within 48 hours"
+  ],
+  "answer": 2,
+  "explain": "Ranson 入院：**年齡 >55**、WBC >16,000、血糖 >200、LDH >350、AST >250。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-bili-o133",
+  "source": "歷屆考古 106",
+  "num": 26,
+  "stem": "下列對於 Ranson’s criteria 的敘述何者錯誤？",
+  "options": [
+   "Ranson’s criteria是用來評估急性胰臟炎的嚴重程度",
+   "Ranson’s criteria分數越高，死亡率越高",
+   "Ranson’s criteria要在Admission時和Within 24 hours",
+   "Ranson’s criteria若為7～8分時，死亡率接近100%",
+   "Admission時需評估包含Age、WBC count、GOT、Blood glucose和Serum LDH"
+  ],
+  "answer": 2,
+  "explain": "入院時和 **48 小時內**，不是 24 小時。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-bili-o112",
+  "source": "歷屆考古 105",
+  "num": 26,
+  "stem": "下列對於 pancreatic tumor 的敘述何者錯誤？",
+  "options": [
+   "Serous cystic neoplasm 較常發生在 60～70 歲婦女，大多為良性",
+   "IPMN 有惡性的可能，且 side-branch type 比 main-duct type 更容易惡性變化",
+   "Mucinous cystic neoplasm 較常出現在胰臟體尾部，有惡性的可能",
+   "Pancreatic neuroendocrine tumor 的預後通常比胰管腺癌好"
+  ],
+  "answer": 1,
+  "explain": "IPMN **主胰管型**才容易變癌，側枝型較低。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "gi-bili-o142",
+  "source": "歷屆考古 107",
+  "num": 13,
+  "stem": "下列哪一種胰臟囊狀病灶的惡性度最低？",
+  "options": [
+   "Mucinous cystic neoplasm（MCN）",
+   "Pancreatic adenocarcinoma",
+   "Side-branch type intraductal papillary mucinous neoplasm（Branch type IPMN）",
+   "Serous cystic neoplasm（SCN）",
+   "Main-duct type intraductal papillary mucinous neoplasm（Main-duct type IPMN）"
+  ],
+  "answer": 3,
+  "explain": "**漿液性囊腫（SCN）**幾乎都是良性，蜂窩狀、中央有疤。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "會變癌",
+   "就是癌",
+   "中低",
+   "",
+   "高"
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-bili-o35",
+  "source": "歷屆考古",
+  "num": 59,
+  "stem": "下列有關 Whipple procedure 之敘述，何者為非？",
+  "options": [
+   "適應症包括胰臟頭部、總膽管、十二指腸及壺腹周圍（Periampullary）之腫瘤。",
+   "切除範圍包括胃竇（antrum）、十二指腸、總膽管、膽囊及部分肝臟。",
+   "Pylorus-preserving pancreaticoduodenectomy相對於Whipple procedure保留了胃幽門（pylori）。",
+   "重建順序為「腸胰」吻合，接著為「腸膽道」吻合，最後為「腸胃」吻合。"
+  ],
+  "answer": 1,
+  "explain": "Whipple 不切**肝**。切胃竇、十二指腸、胰頭、膽囊、總膽管。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-bili-o39",
+  "source": "歷屆考古",
+  "num": 64,
+  "stem": "下列有關胰臟及脾臟手術之敘述，何者為非？",
+  "options": [
+   "脾臟切除術後，會引起overwhelming postsplenectomy infection，最常見之感染為Escherichia coli，其次為Pneumococcus。",
+   "Chronic pancreatitis引起之囊腫（pancreatic cyst），可依其位置施行「囊腫消化道」吻合手術，不必切除囊腫。",
+   "Whipple procedure切除範圍包括胃竇（antrum）、十二指腸、總膽管、膽囊。",
+   "Whipple procedure之重建順序為「腸胰」吻合，接著為「腸膽道」吻合，最後為「腸胃」吻合。"
+  ],
+  "answer": 0,
+  "explain": "切脾後最怕的是**肺炎鏈球菌**，不是大腸桿菌。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-bili-o36",
+  "source": "歷屆考古",
+  "num": 60,
+  "stem": "脾臟切除後會有 overwhelming post-splenectomy infection 的風險，下列何者不是它的特徵？",
+  "options": [
+   "最常見之感染為Escherichia coli，其次為pneumococcus。",
+   "死亡率高達40%。",
+   "可以vaccination加以預防。",
+   "小孩可以penicillin加以預防及治療。"
+  ],
+  "answer": 0,
+  "explain": "有莢膜的三種：**肺炎鏈球菌（最多）、腦膜炎球菌、流感嗜血桿菌**，切脾前兩週打疫苗。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-bili-o144",
+  "source": "歷屆考古 107",
+  "num": 26,
+  "stem": "Whipple triad 是敘述下列何種疾病？",
+  "options": [
+   "Gastrinoma",
+   "Somatostatinoma",
+   "Glucagonoma",
+   "VIPoma",
+   "Insulinoma"
+  ],
+  "answer": 4,
+  "explain": "Whipple 三徵：**低血糖症狀、血糖低、吃糖就好** → 胰島素瘤。",
+  "tags": [
+   "膽道和胰臟疾病"
+  ],
+  "why": [
+   "多發潰瘍",
+   "糖尿病、膽結石",
+   "壞死性遊走性紅斑",
+   "水瀉、低血鉀",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
  }
 ]

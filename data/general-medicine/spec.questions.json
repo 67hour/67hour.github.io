@@ -136,5 +136,1550 @@
    "",
    "最多。"
   ]
+ },
+ {
+  "id": "gm-spec-o24",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "The statements about lipid profiles, which one is wrong?",
+  "options": [
+   "The treatment goals for hyperlipidemia should not be tailored according to each patient’s cardiovascular risk factors",
+   "Low high-density lipoprotein (HDL) is a risk factor for cardiovascular disease",
+   "According to meta-analyses of statin trials, each 1 mmol/L (about 39 mg/dL) reduction of low-density lipoprotein (LDL) lowers the relative risk of major cardiovascular events by about 22%",
+   "Cigarette smoking and hypertension are risk factors for cardiovascular disease"
+  ],
+  "answer": 0,
+  "explain": "血脂目標**要看**個人的心血管風險。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於血脂，哪句錯？",
+  "ozh": [
+   "治療目標不需要依個人心血管風險調整",
+   "HDL 低是危險因子",
+   "LDL 每降 1 mmol／L（約 39 mg／dL），重大心血管事件的相對風險約少 22%",
+   "抽菸和高血壓是危險因子"
+  ],
+  "note": "原題的 C 寫「每降 30 mg／dL 少 30% 事件」，和大型統合分析（CTT）的數字不合，所以改掉。"
+ },
+ {
+  "id": "gm-spec-o50",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "A 36-year-old woman complains of a missed menstrual period for 10 days. What is the first examination you should perform?",
+  "options": [
+   "Serum FSH, LH, E2",
+   "Urine β-Hcg",
+   "Serum Prolactin",
+   "Anti-Müllerian hormone"
+  ],
+  "answer": 1,
+  "explain": "月經晚來，**先驗孕**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "後面",
+   "",
+   "後面",
+   "看卵巢庫存"
+  ],
+  "zh": "36 歲女性月經晚 10 天，先做？",
+  "ozh": [
+   "FSH、LH、E2",
+   "尿液 β-hCG",
+   "泌乳激素",
+   "AMH"
+  ]
+ },
+ {
+  "id": "gm-spec-o51",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "A 36-year-old woman was diagnosed with premature ovarian failure. Which serum result is most likely?",
+  "options": [
+   "FSH 105 mIU/mL, Estradiol < 20 mIU/mL, AMH=0",
+   "FSH 4.5 mIU/mL, Estradiol 220 mIU/mL, AMH=0",
+   "FSH 4.5 mIU/mL, Estradiol < 20 mIU/mL, AMH 3.2 ng/mL",
+   "FSH 55 mIU/mL, Estradiol 200 mIU/mL, AMH 3.2 ng/mL"
+  ],
+  "answer": 0,
+  "explain": "卵巢早衰：**FSH 很高、雌激素低、AMH 0**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "FSH 不高",
+   "是下視丘問題",
+   "有庫存"
+  ],
+  "zh": "36 歲女性診斷卵巢早衰，最可能的抽血？",
+  "ozh": [
+   "FSH 105、E2 <20、AMH 0",
+   "FSH 4.5、E2 220、AMH 0",
+   "FSH 4.5、E2 <20、AMH 3.2",
+   "FSH 55、E2 200、AMH 3.2"
+  ]
+ },
+ {
+  "id": "gm-spec-o47",
+  "source": "歷屆考古 97",
+  "num": 1,
+  "stem": "The term of massive vaginal bleeding during menstruation is:",
+  "options": [
+   "Polymenorrhea",
+   "Hypermenorrhea",
+   "Metrorrhagia",
+   "Oligomenorrhea"
+  ],
+  "answer": 1,
+  "explain": "經血量很多：**hypermenorrhea（menorrhagia）**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "週期 <21 天",
+   "",
+   "不在月經時",
+   "週期 >35 天"
+  ],
+  "zh": "月經時大量出血叫做？",
+  "ozh": [
+   "月經太頻繁",
+   "經血過多",
+   "不規則出血",
+   "月經稀少"
+  ]
+ },
+ {
+  "id": "gm-spec-o48",
+  "source": "歷屆考古 97",
+  "num": 3,
+  "stem": "A swelling at the inferolateral vaginal orifice is most likely",
+  "options": [
+   "Folliculitis",
+   "Bartholin duct cyst",
+   "Skene duct cyst",
+   "Sebaceous cyst"
+  ],
+  "answer": 1,
+  "explain": "陰道口**4 點、8 點方向**腫：巴氏腺囊腫。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "有毛的地方",
+   "",
+   "在尿道旁",
+   "在皮膚"
+  ],
+  "zh": "陰道口下外側腫起，最可能是？",
+  "ozh": [
+   "毛囊炎",
+   "巴氏腺囊腫",
+   "Skene 腺囊腫",
+   "皮脂囊腫"
+  ]
+ },
+ {
+  "id": "gm-spec-o49",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which of the following conditions is NOT a typical finding for women with Trichomonas vaginalis?",
+  "options": [
+   "Wet smear with Trichomoniasis",
+   "pH < 5 of vaginal discharge",
+   "Whiff test (+)",
+   "Strawberry cervix (25%)"
+  ],
+  "answer": 1,
+  "explain": "陰道滴蟲：pH **>4.5–5**、黃綠泡泡、草莓樣子宮頸。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是陰道滴蟲的典型表現？",
+  "ozh": [
+   "濕抹片看到滴蟲",
+   "分泌物 pH <5",
+   "whiff 試驗陽性",
+   "草莓樣子宮頸"
+  ]
+ },
+ {
+  "id": "gm-spec-o52",
+  "source": "歷屆考古 102",
+  "num": 7,
+  "stem": "Which of the following is the most useful serum biomarker to evaluate women with endometriosis?",
+  "options": [
+   "Serum FSH, LH, E2",
+   "CA-125",
+   "Serum Prolactin",
+   "Anti-Müllerian hormone"
+  ],
+  "answer": 1,
+  "explain": "內膜異位可看 **CA-125**（不專一）。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "看卵巢功能",
+   "",
+   "看腦下腺",
+   "看卵巢庫存"
+  ],
+  "zh": "評估子宮內膜異位最有用的血清標記？",
+  "ozh": [
+   "FSH、LH、E2",
+   "CA-125",
+   "泌乳激素",
+   "AMH"
+  ]
+ },
+ {
+  "id": "gm-spec-o46",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "目前作為攝護腺癌篩檢的腫瘤標記為下列何者？",
+  "options": [
+   "甲型胎兒球蛋白（alpha-fetoprotein，AFP）",
+   "濾泡刺激素（follicle stimulating hormone，FSH）",
+   "攝護腺特定抗原（prostate specific antigen，PSA）",
+   "睪固酮（testosterone）"
+  ],
+  "answer": 2,
+  "explain": "攝護腺：**PSA**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "肝癌",
+   "荷爾蒙",
+   "",
+   "荷爾蒙"
+  ]
+ },
+ {
+  "id": "gm-spec-o7",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "The position of gynecological examination is？",
+  "options": [
+   "Sim’s position",
+   "Prone position",
+   "Lithotomy position",
+   "Lateral position"
+  ],
+  "answer": 2,
+  "explain": "婦科檢查：**截石位（lithotomy）**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "看肛門",
+   "不行",
+   "",
+   "不方便"
+  ],
+  "zh": "婦科檢查的姿勢？",
+  "ozh": [
+   "Sims 側臥",
+   "俯臥",
+   "截石位",
+   "側臥"
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o40",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the following is a bulla?",
+  "options": [
+   "Diffuse thickening of the epidermis, with resulting accentuation of skin lines.",
+   "Fluid-filled blister greater than 1 cm",
+   "Permanently dilated blood vessels",
+   "Non-blanchable punctate foci of hemorrhage"
+  ],
+  "answer": 1,
+  "explain": "**大水泡 >1 公分**：bulla；小的是 vesicle。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "是苔癬化",
+   "",
+   "是毛細血管擴張",
+   "是紫斑、瘀點"
+  ],
+  "zh": "哪個是大皰（bulla）？",
+  "ozh": [
+   "表皮變厚、紋路變深",
+   "大於 1 公分、裝水的水泡",
+   "永久擴張的血管",
+   "壓不白的點狀出血"
+  ]
+ },
+ {
+  "id": "gm-spec-o41",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Direct immunofluorescence study is indicated in which of the following conditions?",
+  "options": [
+   "Psoriasis（乾癬）",
+   "Bullous pemphigoid（類天皰瘡）",
+   "Dermatophytosis（皮癬菌感染）",
+   "Basal cell carcinoma（基底細胞癌）"
+  ],
+  "answer": 1,
+  "explain": "直接免疫螢光看**皮膚裡的抗體**：類天疱瘡、天疱瘡、狼瘡。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "看外觀、切片",
+   "",
+   "KOH",
+   "皮膚鏡、切片"
+  ],
+  "zh": "直接免疫螢光檢查用在哪個病？",
+  "ozh": [
+   "乾癬",
+   "類天疱瘡",
+   "皮癬菌",
+   "基底細胞癌"
+  ]
+ },
+ {
+  "id": "gm-spec-o42",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following is wrong?",
+  "options": [
+   "Target lesions are found in erythema multiforme（多型性紅斑）",
+   "Nummular lesions are coin-shaped",
+   "Lesions of herpes zoster are often bilateral",
+   "KOH examination can be used to diagnose tinea pedis"
+  ],
+  "answer": 2,
+  "explain": "帶狀疱疹**只長一邊**，沿著皮節。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪句錯？",
+  "ozh": [
+   "多形性紅斑有靶心樣病灶",
+   "錢幣狀病灶像硬幣",
+   "帶狀疱疹常是兩側",
+   "KOH 可診斷足癬"
+  ]
+ },
+ {
+  "id": "gm-spec-o43",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the following tests is usually NOT used in the examination of hair loss disorders?",
+  "options": [
+   "Diascopy",
+   "Dermoscopy (Trichoscopy)",
+   "Biopsy",
+   "Pull test"
+  ],
+  "answer": 0,
+  "explain": "玻片壓診是看**紅色會不會褪**，不是看掉髮。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "掉髮檢查通常不用哪個？",
+  "ozh": [
+   "玻片壓診",
+   "皮膚鏡（毛髮鏡）",
+   "切片",
+   "拉髮試驗"
+  ]
+ },
+ {
+  "id": "gm-spec-o113",
+  "source": "歷屆考古 104",
+  "num": 4,
+  "stem": "以下哪些可用來診斷落髮？",
+  "options": [
+   "皮膚切片",
+   "皮膚鏡",
+   "拉髮試驗（hair pull test）",
+   "伍氏燈檢查",
+   "以上皆可用來診斷不同的落髮"
+  ],
+  "answer": 4,
+  "explain": "掉髮：**切片、毛髮鏡、拉髮、伍氏燈（頭癬）**都用得到。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "可以",
+   "可以",
+   "可以",
+   "可以",
+   ""
+  ]
+ },
+ {
+  "id": "gm-spec-o110",
+  "source": "歷屆考古 104",
+  "num": 1,
+  "stem": "以下哪個檢查有助於診斷蕁麻疹？",
+  "options": [
+   "劃紋症（dermographism）",
+   "伍氏燈檢查",
+   "皮膚鏡檢查",
+   "玻片壓診法"
+  ],
+  "answer": 0,
+  "explain": "蕁麻疹：用東西**劃一下會浮起來**（劃紋症）。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "看黴菌、白斑",
+   "看色素",
+   "看紅色褪不褪"
+  ]
+ },
+ {
+  "id": "gm-spec-o111",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "Tzanck smear 無法用來診斷何種疾病？",
+  "options": [
+   "單純疱疹",
+   "水痘",
+   "手足口病",
+   "帶狀疱疹"
+  ],
+  "answer": 2,
+  "explain": "Tzanck 抹片看**疱疹家族**的多核巨細胞；手足口是腸病毒。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-spec-o112",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "以下何者不是確診類天疱瘡的方法？",
+  "options": [
+   "直接免疫螢光染色檢查",
+   "間接免疫螢光染色檢查",
+   "Tzank smear檢查",
+   "酵素結合免疫吸附分析法（ELISA）"
+  ],
+  "answer": 2,
+  "explain": "類天疱瘡靠**免疫螢光、ELISA**；Tzanck 不行。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-spec-o100",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which order of visual acuity is correct, from better to worse vision?",
+  "options": [
+   "0.2, hand motion (HM), counting finger (CF), light perception (LP)",
+   "0.2, counting finger (CF), hand motion (HM), light perception (LP)",
+   "Counting finger (CF), 0.2, light perception (LP), hand motion (HM)",
+   "Hand motion (HM), light perception (LP), counting finger (CF), 0.2"
+  ],
+  "answer": 1,
+  "explain": "視力好到壞：**0.2 → 數手指 → 手動 → 光感 → 沒有光感**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "反了",
+   "",
+   "亂了",
+   "反了"
+  ],
+  "zh": "視力由好到壞？",
+  "ozh": [
+   "0.2、手動、數手指、光感",
+   "0.2、數手指、手動、光感",
+   "數手指、0.2、光感、手動",
+   "手動、光感、數手指、0.2"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o101",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "The following are all methods for visual field examination, EXCEPT",
+  "options": [
+   "Confrontation test",
+   "Tangent screen",
+   "Pneumatic tonometer",
+   "Goldmann perimetry"
+  ],
+  "answer": 2,
+  "explain": "噴氣的是**眼壓計**，不是看視野。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "下列都是視野檢查，除了？",
+  "ozh": [
+   "對坐法",
+   "正切螢幕",
+   "氣動式眼壓計",
+   "Goldmann 視野計"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-spec-o102",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following examinations can show the cross section of the retina?",
+  "options": [
+   "Optical coherence tomography (OCT)",
+   "Fluorescein angiography (FA)",
+   "Direct ophthalmoscope",
+   "Indirect ophthalmoscope"
+  ],
+  "answer": 0,
+  "explain": "**OCT** 看視網膜的切面。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "看血管",
+   "看表面",
+   "看表面"
+  ],
+  "zh": "哪個能看視網膜的橫切面？",
+  "ozh": [
+   "光學同調斷層掃描（OCT）",
+   "螢光血管攝影",
+   "直接眼底鏡",
+   "間接眼底鏡"
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o114",
+  "source": "歷屆考古 104",
+  "num": 7,
+  "stem": "When parallel light from infinity enters an eye and is focused in front of the retina, this eye is said to have",
+  "options": [
+   "Emmetropia",
+   "Myopia",
+   "Hyperopia",
+   "Astigmatism"
+  ],
+  "answer": 1,
+  "explain": "光聚在視網膜**前面**：近視。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "剛好在上面",
+   "",
+   "在後面",
+   "不同方向不同點"
+  ],
+  "zh": "平行光進到眼睛，聚焦在視網膜前面，叫做？",
+  "ozh": [
+   "正視",
+   "近視",
+   "遠視",
+   "散光"
+  ]
+ },
+ {
+  "id": "gm-spec-o115",
+  "source": "歷屆考古 104",
+  "num": 8,
+  "stem": "Which of the following structures cannot be examined by slit lamp directly?",
+  "options": [
+   "Cornea",
+   "Lens",
+   "Iris",
+   "Retina"
+  ],
+  "answer": 3,
+  "explain": "裂隙燈直接看**到水晶體**和前面一點玻璃體，視網膜要加鏡片。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "裂隙燈直接看得到",
+   "裂隙燈直接看得到",
+   "裂隙燈直接看得到",
+   ""
+  ],
+  "zh": "哪個構造不能用裂隙燈直接看到？",
+  "ozh": [
+   "角膜",
+   "水晶體",
+   "虹膜",
+   "視網膜"
+  ]
+ },
+ {
+  "id": "gm-spec-o163",
+  "source": "歷屆考古 97",
+  "num": 16,
+  "stem": "Slit lamp 在不加其他輔助工具的情形下，能看到最後面的構造是？",
+  "options": [
+   "Cornea",
+   "Iris",
+   "Lens",
+   "Anterior vitreous"
+  ],
+  "answer": 3,
+  "explain": "不加鏡片最後面看到**前段玻璃體**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "最前面",
+   "中間",
+   "再後面一點",
+   ""
+  ]
+ },
+ {
+  "id": "gm-spec-o148",
+  "source": "歷屆考古 104",
+  "num": 54,
+  "stem": "*“Marcus-Gunn pupil” may suggest the diagnosis of",
+  "options": [
+   "Adie’s Syndrome",
+   "Optic neuritis",
+   "Optic chiasmal lesion",
+   "Oculomotor palsy"
+  ],
+  "answer": 1,
+  "explain": "**Marcus Gunn 瞳孔（RAPD）**：視神經壞，光照過去反而放大。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "瞳孔大、反應慢",
+   "",
+   "雙顳側偏盲",
+   "瞳孔大、眼皮掉"
+  ],
+  "zh": "Marcus Gunn 瞳孔代表？",
+  "ozh": [
+   "Adie 症候群",
+   "視神經炎",
+   "視交叉病灶",
+   "動眼神經麻痺"
+  ]
+ },
+ {
+  "id": "gm-spec-o155",
+  "source": "歷屆考古 97",
+  "num": 2,
+  "stem": "下列有關 relative afferent pupillary defect（RAPD）之敘述何者為錯誤？",
+  "options": [
+   "叫做’’Marcus Gunn pupil’’",
+   "檢查方式使用 swinging flashlight test",
+   "可見於單側之optic nerve disease",
+   "可見於單側之中等程度cataract"
+  ],
+  "answer": 3,
+  "explain": "白內障**不會** RAPD，因為光還是進得去。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "gm-spec-o156",
+  "source": "歷屆考古 97",
+  "num": 4,
+  "stem": "下列有關 direct ophthalmoscope 及 indirect ophthalmoscope 之比較，何者錯誤？",
+  "options": [
+   "Indirect ophthalmoscope一次可見的範圍較小",
+   "Indirect ophthalmoscope可以看到peripheral retina",
+   "Direct ophthalmoscope沒有立體感",
+   "Direct ophthalmoscope放大倍率較大"
+  ],
+  "answer": 0,
+  "explain": "間接式**看得廣**、有立體感、倒像；直接式放大多、看得窄。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gm-spec-o150",
+  "source": "歷屆考古 104",
+  "num": 56,
+  "stem": "A 58-year-old man has headache and difficulty seeing objects on the right side, both superiorly and inferiorly. Closing either eye makes no difference. What is the most likely diagnosis?",
+  "options": [
+   "Pituitary tumor",
+   "Right parietal tumor",
+   "Left occipital tumor",
+   "Multiple sclerosis"
+  ],
+  "answer": 2,
+  "explain": "兩隻眼睛都看不到**右邊**：左邊枕葉（右側同側偏盲）。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "看不到兩邊外側",
+   "少的是左邊",
+   "",
+   "多是一眼"
+  ],
+  "zh": "58 歲男性頭痛，看不到右上和右下的東西，閉右眼、閉左眼都一樣。最可能？",
+  "ozh": [
+   "腦下腺腫瘤",
+   "右頂葉腫瘤",
+   "左枕葉腫瘤",
+   "多發性硬化"
+  ]
+ },
+ {
+  "id": "gm-spec-o104",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "檢查聲帶時，我們通常叫病人發什麼音？",
+  "options": [
+   "ㄟ一",
+   "哼",
+   "吸一",
+   "喔"
+  ],
+  "answer": 0,
+  "explain": "看聲帶叫他發**「ㄟ——」或「一——」**，會厭會抬起來。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "看不到",
+   "是看張開",
+   "看不到"
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o106",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "附著在耳膜上之聽小骨是？",
+  "options": [
+   "槌骨",
+   "砧骨",
+   "鐙骨",
+   "枕骨"
+  ],
+  "answer": 0,
+  "explain": "貼著耳膜的是**槌骨**，再來砧骨、鐙骨（接卵圓窗）。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "中間",
+   "最裡面",
+   "是頭骨"
+  ]
+ },
+ {
+  "id": "gm-spec-o107",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "以鼻窺器將鼻孔撐開，最先看到的是？",
+  "options": [
+   "上鼻甲",
+   "中鼻甲",
+   "下鼻甲",
+   "鼻咽部"
+  ],
+  "answer": 2,
+  "explain": "前鼻鏡先看到**下鼻甲**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "看不到",
+   "後面一點",
+   "",
+   "要內視鏡"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-spec-o129",
+  "source": "歷屆考古 104",
+  "num": 24,
+  "stem": "口腔潰瘍多久未癒，需考慮為舌癌",
+  "options": [
+   "2天",
+   "6天",
+   "8天",
+   "2週"
+  ],
+  "answer": 3,
+  "explain": "口腔潰瘍**兩週沒好**：切片，怕癌。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "太早",
+   "太早",
+   "太早",
+   ""
+  ]
+ },
+ {
+  "id": "gm-spec-o159",
+  "source": "歷屆考古 97",
+  "num": 8,
+  "stem": "檢查咽喉使用反射鏡時，為何要先在熱風口上烤一下？",
+  "options": [
+   "怕太涼凍到病人",
+   "防止面鏡起霧",
+   "消毒上的需要",
+   "以上皆非"
+  ],
+  "answer": 1,
+  "explain": "喉鏡先烤一下，才**不會起霧**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "反而怕燙",
+   "",
+   "不是消毒",
+   "B 就是"
+  ]
+ },
+ {
+  "id": "gm-spec-o126",
+  "source": "歷屆考古 104",
+  "num": 20,
+  "stem": "Which characteristics of a lymph node favor malignancy?",
+  "options": [
+   "The lymph node is 0.5cm in size and soft in consistency.",
+   "The lymph node is 2.5cm in size fixed within the underlying structures.",
+   "The lymph node is 3cm in size and hard in consistency.",
+   "The lymph node is tender on palpation with warmth sensation.",
+   "B and C"
+  ],
+  "answer": 4,
+  "explain": "壞的淋巴結：**硬、固定、大、不痛**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "正常",
+   "是，但還有",
+   "是，但還有",
+   "是發炎",
+   ""
+  ],
+  "zh": "哪種淋巴結比較像惡性？",
+  "ozh": [
+   "0.5 公分、軟",
+   "2.5 公分、黏在底下",
+   "3 公分、硬",
+   "摸了痛、熱",
+   "B 和 C"
+  ]
+ },
+ {
+  "id": "gm-spec-o88",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Heberden’s Node是指？",
+  "options": [
+   "手部的類風濕結節（rheumatoid nodule）",
+   "手部的的痛風性結節（Tophi）",
+   "發生於手部之PIP關節",
+   "發生於手部之DIP關節"
+  ],
+  "answer": 3,
+  "explain": "**Heberden 在最遠端（DIP）**；Bouchard 在中間（PIP）。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "類風濕在 MCP、PIP",
+   "是痛風石",
+   "是 Bouchard",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o90",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "有關痛風（gout）發作，下列何者正確？",
+  "options": [
+   "少見於足部大姆指及足踝（Big toe and ankle）",
+   "不是代謝疾病（Metabolic disease）",
+   "與高尿酸症有關（Hyperuricemia）",
+   "可多吃高普林食物（High purine diet）"
+  ],
+  "answer": 2,
+  "explain": "痛風：**尿酸高**、大腳趾、少吃高普林。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "最常在大腳趾",
+   "是代謝疾病",
+   "",
+   "要少吃"
+  ]
+ },
+ {
+  "id": "gm-spec-o92",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "第五腰椎第一薦椎間盤突出症（HIVD L5/S1）是指？",
+  "options": [
+   "S1神經根壓迫結果",
+   "老人比年輕人多",
+   "於僵直性關節炎（Ankylosing spondylitis）常好發",
+   "感覺神經症狀常在小腿外側和腳背"
+  ],
+  "answer": 0,
+  "explain": "L5／S1 椎間盤壓到 **S1**：腳底、小腿後麻，踝反射沒了。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "年輕人比較多",
+   "無關",
+   "那是 L5"
+  ]
+ },
+ {
+  "id": "gm-spec-o161",
+  "source": "歷屆考古 97",
+  "num": 13,
+  "stem": "第四第五腰椎間盤突出症（HIVD L4-L5）是指：",
+  "options": [
+   "L5神經根壓迫的結果",
+   "老年人比青年人多",
+   "於僵直性關節炎常發生",
+   "感覺神經症狀，常於小腿後側麻木"
+  ],
+  "answer": 0,
+  "explain": "L4／L5 椎間盤壓到 **L5**：小腿外側、大腳趾麻，大腳趾翹不起來。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "年輕人比較多",
+   "無關",
+   "那是 S1"
+  ]
+ },
+ {
+  "id": "gm-spec-o93",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "McMurray test 是用來檢查？",
+  "options": [
+   "前十字韌帶損傷",
+   "半月軟骨損傷（meniscus tear）",
+   "膝外側韌帶損傷",
+   "膝窩腫瘤"
+  ],
+  "answer": 1,
+  "explain": "McMurray：**彎膝轉小腿，有喀聲**：半月板。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "是 Lachman",
+   "",
+   "是 varus test",
+   "用摸的、超音波"
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o122",
+  "source": "歷屆考古 104",
+  "num": 15,
+  "stem": "關於前十字韌帶斷裂的檢查或表現，下列何者為非？",
+  "options": [
+   "關節血腫",
+   "Lachman test",
+   "Posterior drawer test",
+   "Pivot shift test"
+  ],
+  "answer": 2,
+  "explain": "後抽屜是看 **PCL**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-spec-o123",
+  "source": "歷屆考古 104",
+  "num": 16,
+  "stem": "檢查阿基里斯腱斷裂，要做下列何者？",
+  "options": [
+   "Finkelstein test",
+   "Thompson test",
+   "Phalen test",
+   "Grind test"
+  ],
+  "answer": 1,
+  "explain": "**Thompson**：捏小腿，腳不動＝阿基里斯腱斷。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "是 de Quervain",
+   "",
+   "是腕隧道",
+   "是大拇指基部關節炎"
+  ]
+ },
+ {
+  "id": "gm-spec-o118",
+  "source": "歷屆考古 104",
+  "num": 11,
+  "stem": "關於骨折時簡單的神經檢查，下列何者為非？",
+  "options": [
+   "骨折之患者一定要檢查斷肢之神經血管狀況是否正常",
+   "若大腳趾可上下活動，表示脛神經及腓總神經未斷",
+   "大拇指可以比出「讚」的姿勢，表示尺神經正常",
+   "可握掌表示正中神經未斷"
+  ],
+  "answer": 2,
+  "explain": "比「讚」是**橈神經**；手指張開才是尺神經；圓圈 OK 是正中神經。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-spec-o117",
+  "source": "歷屆考古 104",
+  "num": 10,
+  "stem": "關於外傷之敘述，下列何者為非？",
+  "options": [
+   "局部瘀血壓痛，腫脹，擦傷",
+   "骨折時會出現 false motion，即非關節部份的骨幹出現可動現象，此時應照 X 光便可了解",
+   "兒童骨幹靠近關節處有生長板，在 X 光上不可誤為骨折，若有懷疑也不需要照健側比較",
+   "病人疼痛無法動作，應照 X 光加以確認",
+   "對於開放性骨折，即骨折處與外界相通，有感染細菌的可能，應於八小時內立即處理"
+  ],
+  "answer": 2,
+  "explain": "看不懂小孩的骨折，**要照另一邊來比**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gm-spec-o94",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Colles’ fracture 是指？",
+  "options": [
+   "Smith’s fracture的一種",
+   "Wrist Joint之fracture line有過關節面",
+   "跌倒時掌心朝下（Volar side）之骨折",
+   "只有小朋友會產生的骨折"
+  ],
+  "answer": 2,
+  "explain": "Colles：**手掌撐地跌倒**，斷在關節外。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "方向相反",
+   "沒進關節面",
+   "",
+   "老人最多"
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-spec-o95",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "手腕的橈骨關節面骨折是指？",
+  "options": [
+   "Barton’s fracture",
+   "Colles’ fracture",
+   "Jones fracture",
+   "Smith’s fracture"
+  ],
+  "answer": 0,
+  "explain": "Barton：斷到**橈骨關節面邊緣**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "關節外",
+   "第五蹠骨",
+   "關節外，往掌側"
+  ]
+ },
+ {
+  "id": "gm-spec-o89",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於脊椎側彎（scoliosis）之描述，何者為錯誤？",
+  "options": [
+   "好發於青春期",
+   "常見兩肩高不一致",
+   "病人彎曲腰部從背部可見Rib hump",
+   "常見呼吸困難症狀"
+  ],
+  "answer": 3,
+  "explain": "側彎很嚴重才會喘；多半**沒有症狀**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "gm-spec-o121",
+  "source": "歷屆考古 104",
+  "num": 14,
+  "stem": "關於胸大肌斷裂之敘述，下列何者為非？",
+  "options": [
+   "多數的胸大肌斷裂都與運動傷害無關",
+   "其中又以重量訓練最為常見，尤其是臥推（bench press）動作。",
+   "而關於斷裂的位置，位於胸骨及鎖骨的起點處因為接觸面積大，較少發生斷裂情形，斷裂大都發生於與肱骨連接處的肌腱部分。",
+   "一般來說，根據病人陳述受傷機轉及身體檢查即可發現病灶，進一步可利用超音波或核磁共振檢查來確定診斷"
+  ],
+  "answer": 0,
+  "explain": "胸大肌斷多半是**運動（重訓）**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gm-spec-o116",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "診斷骨科之疾病與傷害，會使用哪些工具？",
+  "options": [
+   "病史",
+   "理學檢查",
+   "放射學檢查",
+   "核子醫學檢查",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "骨科：**問、摸、照 X 光、骨掃描**都用。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "要",
+   "要",
+   "要",
+   "要",
+   ""
+  ]
+ },
+ {
+  "id": "gm-spec-o147",
+  "source": "歷屆考古 104",
+  "num": 53,
+  "stem": "The upper motor neuron signs do NOT include",
+  "options": [
+   "Spastic paralysis",
+   "Positive Babinski sign",
+   "fasciculation",
+   "an increased deep tendon reflex"
+  ],
+  "answer": 2,
+  "explain": "肌肉跳動（fasciculation）是**下**運動神經元。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "上運動神經元徵象不包括？",
+  "ozh": [
+   "痙攣性麻痺",
+   "Babinski 陽性",
+   "肌束顫動",
+   "深部肌腱反射增強"
+  ]
+ },
+ {
+  "id": "gm-spec-o149",
+  "source": "歷屆考古 104",
+  "num": 55,
+  "stem": "A 28-year-old female has an asymmetric smile and drooling from the left mouth angle. She cannot fully close her left eye or wrinkle her left forehead. What is the diagnosis?",
+  "options": [
+   "Right central 7th palsy",
+   "Left central 7th palsy",
+   "Right peripheral 7th palsy",
+   "Left peripheral 7th palsy"
+  ],
+  "answer": 3,
+  "explain": "**額頭也皺不起來**＝周邊型，同一邊：左側貝爾麻痺。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "額頭會皺",
+   "額頭會皺",
+   "是左邊",
+   ""
+  ],
+  "zh": "28 歲女性笑起來不對稱、左嘴角流口水，左眼閉不緊、左額頭皺不起來。診斷？",
+  "ozh": [
+   "右中樞型",
+   "左中樞型",
+   "右周邊型",
+   "左周邊型顏面神經麻痺"
+  ]
+ },
+ {
+  "id": "gm-spec-o151",
+  "source": "歷屆考古 104",
+  "num": 57,
+  "stem": "Brown-Séquard syndrome results in",
+  "options": [
+   "Ipsilateral loss of pain and contralateral loss of proprioception",
+   "Contralateral loss of pain and ipsilateral loss of motor function",
+   "Ipsilateral loss of pain and contralateral loss of motor function",
+   "Contralateral loss of motor function and ipsilateral loss of proprioception"
+  ],
+  "answer": 1,
+  "explain": "半切脊髓：**同側沒力、對側不知道痛**。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "相反",
+   "",
+   "相反",
+   "運動是同側"
+  ],
+  "zh": "Brown-Séquard 症候群會？",
+  "ozh": [
+   "同側痛覺喪失、對側本體覺喪失",
+   "對側痛覺喪失、同側運動喪失",
+   "同側痛覺和對側運動喪失",
+   "對側運動喪失、同側本體覺喪失"
+  ]
+ },
+ {
+  "id": "gm-spec-o152",
+  "source": "歷屆考古 104",
+  "num": 58,
+  "stem": "A 65-year-old man has pain and ptosis of the left eye and diplopia when looking to the right. His pupils are equal and reactive to light. What is the most likely diagnosis?",
+  "options": [
+   "Diabetic oculomotor nerve palsy",
+   "Horner’s syndrome",
+   "Rupture of posterior communicating artery aneurysm",
+   "Neurosyphilis"
+  ],
+  "answer": 0,
+  "explain": "第三對**完全麻痺但瞳孔正常**，最像**糖尿病**（小血管缺血）；瞳孔**放大**要怕動脈瘤壓到。只麻痺一部分的人，瞳孔正常也**不能排除動脈瘤**，還是要照血管。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "瞳孔小、不會複視",
+   "瞳孔會大",
+   "瞳孔小、不規則"
+  ],
+  "zh": "65 歲男性左眼痛、眼皮下垂，往右看複視，瞳孔等大、有反應。最可能？",
+  "ozh": [
+   "糖尿病動眼神經麻痺",
+   "Horner 症候群",
+   "後交通動脈瘤破裂",
+   "神經梅毒"
+  ]
+ },
+ {
+  "id": "gm-spec-o153",
+  "source": "歷屆考古 104",
+  "num": 59,
+  "stem": "A 65-year-old man walks stiffly with circumduction of the leg, as if the foot is being dragged. Which gait pattern is most likely?",
+  "options": [
+   "Spastic gait",
+   "Parkinsonian gait",
+   "Steppage gait",
+   "Ataxic gait"
+  ],
+  "answer": 0,
+  "explain": "腳**僵硬、往外畫圈**（circumduction）：痙攣性步態（中風後）。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "小碎步、往前衝",
+   "腳抬很高",
+   "腳開開、搖晃"
+  ],
+  "zh": "65 歲男性走路僵硬、腳垂、往外畫圈拖著走。哪種步態？",
+  "ozh": [
+   "痙攣性",
+   "帕金森",
+   "跨閾步態",
+   "共濟失調"
+  ],
+  "note": "原本的答案寫 C，但跨閾步態是把腳抬高，不會僵硬畫圈；改成 A。"
+ },
+ {
+  "id": "gm-spec-o154",
+  "source": "歷屆考古 104",
+  "num": 60,
+  "stem": "A 32-year-old man has horizontal double vision when looking to the right. Pupils are normal, but adduction of the left eye is incomplete. Which lesion is responsible?",
+  "options": [
+   "Left medial longitudinal fasciculus",
+   "Left oculomotor nerve",
+   "Right abducens nerve",
+   "Right trochlear nerve"
+  ],
+  "answer": 0,
+  "explain": "往右看時**左眼進不來**：左側**內側縱束（MLF）**，核間性眼肌麻痺。年輕人想多發性硬化。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "還會眼皮掉",
+   "是右眼出不去",
+   "是往下看複視"
+  ],
+  "zh": "32 歲男性往右看有水平複視，瞳孔正常，左眼內收不完全。病灶在？",
+  "ozh": [
+   "左內側縱束",
+   "左動眼神經",
+   "右外旋神經",
+   "右滑車神經"
+  ]
+ },
+ {
+  "id": "gm-spec-o96",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列有關乳癌篩檢的敘述，何者為錯？",
+  "options": [
+   "有乳癌家族史之女性應以乳房核磁共振取代乳房攝影進行癌篩",
+   "20-40歲女性，每2-3年至乳房外科門診接受臨床檢查",
+   "美國U.S. Preventive Services Task Force（USPSTF）發表的臨床指引，不建議婦女每月自我乳房檢查",
+   "台灣國民健康署補助 40～74 歲女性，每兩年一次乳房攝影檢查"
+  ],
+  "answer": 0,
+  "explain": "MRI 是**加上去**，不能取代乳房攝影。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "臺灣公費乳房攝影 2025 年起擴大到 40–74 歲，D 依現況改寫（考古原寫 45 歲以上）。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-spec-o97",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "與乳癌發生率有關之危險因子，下列何者除外?",
+  "options": [
+   "初經早，停經晚",
+   "未曾哺乳者",
+   "頭胎生產年齡大於30歲",
+   "多產婦"
+  ],
+  "answer": 3,
+  "explain": "**生很多**反而少得乳癌。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-spec-o98",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "乳房影像的 BI-RADS 分類，下列何者為錯？",
+  "options": [
+   "Category 0：影像無法判斷，需接受額外檢查",
+   "Category 2：良性發現，按臨床指引接受年度篩檢",
+   "Category 3：可能為良性，需經切片檢查以確認",
+   "Category 5：高度懷疑惡性，需接受切片檢查"
+  ],
+  "answer": 2,
+  "explain": "BI-RADS **3 是 6 個月後再照**，4、5 才切片。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-spec-o99",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "乳癌可依分子生物學分成四型，下列敘述何者為錯？",
+  "options": [
+   "Luminal A：ER/PR +++，HER2 -，low ki67",
+   "Luminal B：ER/PR +，HER2 +/-，high ki67",
+   "HER 2：ER/PR -，HER2 +，high ki67",
+   "Basal-like：ER/PR +，HER2 +++，high ki67"
+  ],
+  "answer": 3,
+  "explain": "Basal-like 是**三陰性**：ER−、PR−、HER2−。",
+  "tags": [
+   "理學檢查：皮膚、眼、耳鼻喉、骨骼、神經、乳房"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
  }
 ]

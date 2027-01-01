@@ -182,5 +182,617 @@
    "不像腸胃炎。",
    "腸子會壞死。"
   ]
+ },
+ {
+  "id": "gi-colo-o126",
+  "source": "歷屆考古 106",
+  "num": 6,
+  "stem": "有關腹瀉之原因下列何者為真？",
+  "options": [
+   "急性腹瀉大多由細菌引起",
+   "Partial obstruction of intestine可因hydrostatic pressure上升而腹瀉",
+   "潰瘍性大腸炎是osmotic diarrhea",
+   "Secretory diarrhea 可用禁食改善症狀"
+  ],
+  "answer": 1,
+  "explain": "腸子部分堵住，上面壓力大，**稀的從旁邊擠過去**，會拉肚子。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "多半是**病毒**",
+   "",
+   "是發炎性",
+   "禁食也不會停"
+  ]
+ },
+ {
+  "id": "gi-colo-o16",
+  "source": "歷屆考古",
+  "num": 36,
+  "stem": "A 40-year-old woman has had abdominal pain and chronic diarrhea for 3 months with a 3 kg weight loss. UGI endoscopy and abdominal sonogram are normal. Which diagnoses should be considered? 1 hypothyroidism 2 diabetes mellitus 3 drugs 4 SLE",
+  "options": [
+   "3＋4",
+   "1＋4",
+   "2＋3＋4",
+   "2＋3"
+  ],
+  "answer": 2,
+  "explain": "慢性腹瀉、變瘦、檢查正常：想**糖尿病、藥物、SLE、甲狀腺亢進**（不是低下，低下會便秘）。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "少了糖尿病",
+   "甲狀腺低下是便秘",
+   "",
+   "少了 SLE"
+  ],
+  "zh": "40 歲女性腹痛、慢性腹瀉 3 個月，瘦 3 公斤，胃鏡和超音波正常。要考慮哪些？1 甲狀腺低下　2 糖尿病　3 藥物　4 SLE",
+  "ozh": [
+   "3、4",
+   "1、4",
+   "2、3、4",
+   "2、3"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-colo-o53",
+  "source": "歷屆考古",
+  "num": 80,
+  "stem": "Which of the following is true for inflammatory bowel disease?",
+  "options": [
+   "Surgery is palliative for Crohn’s disease.",
+   "Patients with ulcerative colitis carry higher risk for colon cancer.",
+   "Medical treatment is first choice of management for inflammatory bowel disease.",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "克隆氏症手術**不能根治**、潰瘍性大腸炎**癌的風險高**、先吃藥。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "zh": "關於發炎性腸病，哪句對？",
+  "ozh": [
+   "手術對克隆氏症是緩解",
+   "潰瘍性大腸炎大腸癌風險較高",
+   "首選是藥物",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "gi-colo-o148",
+  "source": "歷屆考古 107",
+  "num": 37,
+  "stem": "以下敘述何者為非？",
+  "options": [
+   "難治性偽膜性大腸炎（Refractory pseudomembranous colitis）目前可考慮糞便移植法治療",
+   "克隆氏症（Crohn’s disease）之患者，大腸鏡下可見到縱走行潰瘍",
+   "TB colitis大腸鏡下可見到環行潰瘍",
+   "潰瘍性大腸炎（Ulcerative colitis）常見侵犯全層大腸粘膜，並形成瘻管（Fistula）"
+  ],
+  "answer": 3,
+  "explain": "潰瘍性大腸炎只在**黏膜**；穿全層、長瘻管是**克隆氏症**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "gi-colo-o129",
+  "source": "歷屆考古 106",
+  "num": 17,
+  "stem": "下列何種製劑可以在末端迴腸（terminal ileum）釋放較高濃度的 5-aminosalicylic acid（5-ASA）？",
+  "options": [
+   "Asacol",
+   "Canasa",
+   "Rowasa",
+   "Sulfasalazine"
+  ],
+  "answer": 0,
+  "explain": "**Asacol** 要 pH ≥7 才溶，在迴腸末端和大腸放藥。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "",
+   "是塞劑，只到直腸",
+   "是灌腸，到左側大腸",
+   "靠大腸的菌拆開"
+  ]
+ },
+ {
+  "id": "gi-colo-o58",
+  "source": "歷屆考古",
+  "num": 86,
+  "stem": "以下有關大腸炎的敘述何者為非？",
+  "options": [
+   "放射性大腸炎（radiation colitis）目前可用糞便移植法治療",
+   "克隆氏症（Crohn’s disease）之患者，大腸鏡下可見到縱走型潰瘍（vertical ulcer）",
+   "TB colitis大腸鏡下可見到環型潰瘍（ring ulcer）",
+   "潰瘍性大腸炎（ulcerative colitis）常見於侵犯直腸黏膜，並且常以血便（bloody stools）表現"
+  ],
+  "answer": 0,
+  "explain": "糞便移植是給**反覆的難治梭菌**，不是放射性腸炎。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-colo-o56",
+  "source": "歷屆考古",
+  "num": 84,
+  "stem": "關於大腸炎（colitis），以下敘述何者為非？",
+  "options": [
+   "放射性大腸炎（radiation colitis）常見於子宮頸癌（cervical cancer）患者接受放射線治療後（radiotherapy）",
+   "偽膜性大腸炎（pseudomembranous colitis）常見於使用非類固醇消炎藥（Nonsteroid antiinflammatory drugs）之後",
+   "缺血性大腸炎（ischemic colitis）常發生在脾彎（splenic flexure）之處",
+   "阿米巴大腸炎（amebic colitis）可見於 AIDS 患者"
+  ],
+  "answer": 1,
+  "explain": "偽膜性大腸炎是**抗生素**之後，不是 NSAID。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-colo-o55",
+  "source": "歷屆考古",
+  "num": 83,
+  "stem": "有關糞便潛血檢查，以下敘述何者為非？",
+  "options": [
+   "可用於大腸癌（colon cancer）的篩檢（screen）",
+   "免疫法（immune method）以抗原抗體（antigen-antibody）檢測人類紅血球（red blood cell）存在與否，來看糞便中是否有血液",
+   "化學法（chemical method）是利用血紅素的類過氧化酶活性產生氧化還原反應，改變試劑顏色來判別",
+   "免疫法（immune method）之缺點是易有偽陽性（false positive）反應"
+  ],
+  "answer": 3,
+  "explain": "免疫法只認**人的血紅素**，不受吃肉影響，**偽陽性低**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "gi-colo-o57",
+  "source": "歷屆考古",
+  "num": 85,
+  "stem": "以下什麼人需要做大腸鏡（endoscopy）？",
+  "options": [
+   "潰瘍性大腸炎（ulcerative colitis），克隆氏症（Crohn’s disease）患者",
+   "家族史有大腸癌（colon cancer），遺傳性多發性腺瘤（hereditary polyposis coli），遺傳性非多發性腺瘤及大腸直腸癌（hereditary nonpolyposis colorectal cancer）",
+   "年紀大於五十歲，大便潛血反應陽性（positive）者",
+   "曾經罹患大腸腺瘤、大腸癌、卵巢癌或子宮內膜癌之患者",
+   "以上皆是（all of the above）"
+  ],
+  "answer": 4,
+  "explain": "**發炎性腸病、家族史、潛血陽性、以前有腺瘤或相關癌**都要照。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "要",
+   "要",
+   "要",
+   "要",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "gi-colo-o54",
+  "source": "歷屆考古",
+  "num": 82,
+  "stem": "Which of the following is the benefit of neoadjuvant chemo-radiation therapy for rectal cancer？",
+  "options": [
+   "Improve local control",
+   "Increase the probability of tumor resectability.",
+   "Improve sphincter preservation rates.",
+   "All of above"
+  ],
+  "answer": 3,
+  "explain": "直腸癌先化放療：**縮小、好切、保住肛門、局部少復發**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "zh": "直腸癌術前化放療的好處？",
+  "ozh": [
+   "局部控制較好",
+   "較容易切除",
+   "較能保留括約肌",
+   "以上皆是"
+  ],
+  "note": "考古 A 還寫「改善整體存活」，但大型試驗沒有看到存活差別，所以只留局部控制。"
+ },
+ {
+  "id": "gi-colo-o96",
+  "source": "歷屆考古 103",
+  "num": 44,
+  "stem": "Locally advanced rectal cancer目前最適當的治療方式為？",
+  "options": [
+   "Targeting therapy",
+   "Preoperative chemoradiation therapy",
+   "Radiation alone",
+   "Surgical resection alone"
+  ],
+  "answer": 1,
+  "explain": "局部晚期直腸癌：**先化放療再開刀**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "給轉移的",
+   "",
+   "不夠",
+   "局部會復發"
+  ]
+ },
+ {
+  "id": "gi-colo-o120",
+  "source": "歷屆考古 105",
+  "num": 42,
+  "stem": "Which of the following is not criteria for trans-anal excision of the rectal cancer?",
+  "options": [
+   "> 30% of circumference of bowel",
+   "< 3 cm in size",
+   "Mobile, non-fixed",
+   "No lympho-vascular invasion"
+  ],
+  "answer": 0,
+  "explain": "經肛門切除：**<3 公分、<30% 圈、會動、T1、沒有侵犯血管淋巴**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是直腸癌經肛門切除的條件？",
+  "ozh": [
+   "佔腸管圓周 >30%",
+   "小於 3 公分",
+   "會動、沒固定",
+   "沒有淋巴血管侵犯"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-colo-o162",
+  "source": "歷屆考古 108",
+  "num": 43,
+  "stem": "下列敘述何者為真？",
+  "options": [
+   "Mikulicz-Paul procedure 是史上切除大腸腫瘤的首例",
+   "Complete mesocolic excision（CME）已是大腸癌手術公認的唯一標準",
+   "腹腔鏡 TME 已沒有任何爭議，完全取代開腹手術",
+   "TME 已經是直腸癌切除手術的 gold standard"
+  ],
+  "answer": 3,
+  "explain": "直腸癌標準手術是 **TME（全直腸繫膜切除）**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "之前就有人切過",
+   "還在討論",
+   "有些試驗沒有證明不輸",
+   ""
+  ]
+ },
+ {
+  "id": "gi-colo-o141",
+  "source": "歷屆考古 106",
+  "num": 57,
+  "stem": "直腸癌手術的基本原則是依循下列哪種方式？",
+  "options": [
+   "Complete mesocolic excision",
+   "Total mesorectal excision",
+   "Right hemicolectomy",
+   "Left hemicolectomy"
+  ],
+  "answer": 1,
+  "explain": "直腸癌：**全直腸繫膜切除（TME）**，把包著淋巴的脂肪整包拿下來。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "是大腸癌",
+   "",
+   "是右側大腸癌",
+   "是左側大腸癌"
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-colo-o95",
+  "source": "歷屆考古 103",
+  "num": 43,
+  "stem": "Colon cancer 最常見的轉移途徑是？",
+  "options": [
+   "Lymphatic",
+   "Direct contact",
+   "Gravitational",
+   "Hematogenous"
+  ],
+  "answer": 0,
+  "explain": "大腸癌先走**淋巴**，血行最常到**肝**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "",
+   "第二常見",
+   "少",
+   "也常見，到肝"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-colo-o160",
+  "source": "歷屆考古 108",
+  "num": 41,
+  "stem": "根據大腸直腸癌好發部位由高至低排序，下列何者為真？",
+  "options": [
+   "直腸＞乙狀結腸＞降結腸＞橫結腸＞升結腸＋盲腸",
+   "升結腸＋盲腸＞乙狀結腸＞直腸＞降結腸＞橫結腸",
+   "乙狀結腸＞直腸＞升結腸＋盲腸＞橫結腸＞降結腸",
+   "直腸＞乙狀結腸＞升結腸＋盲腸＞橫結腸＞降結腸"
+  ],
+  "answer": 3,
+  "explain": "臺灣：**直腸 > 乙狀 > 右側 > 橫 > 降**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "右側比降結腸多",
+   "直腸最多",
+   "直腸最多",
+   ""
+  ]
+ },
+ {
+  "id": "gi-colo-o168",
+  "source": "歷屆考古 110",
+  "num": 6,
+  "stem": "直腸癌(rectal cancer)跟大腸癌(colon cancer)的差別，何者正確?",
+  "options": [
+   "大腸癌手術難度較高",
+   "大腸癌局部復發率較高",
+   "直腸癌手術後吻合口滲漏（leakage）的機率較高"
+  ],
+  "answer": 2,
+  "explain": "直腸在骨盆深處，**吻合口容易漏**，局部也容易復發。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "直腸比較難",
+   "直腸比較高",
+   ""
+  ]
+ },
+ {
+  "id": "gi-colo-o52",
+  "source": "歷屆考古",
+  "num": 79,
+  "stem": "About managements of diverticular bleeding, which of the following is not true?",
+  "options": [
+   "Resuscitation and maintenance of vital sign is important.",
+   "Colon double contrast X-ray is initial examination of choice for diagnosis and treatment.",
+   "Angiography is 100 percent specific, but sensitivity varies with the pattern of bleeding.",
+   "All of above."
+  ],
+  "answer": 1,
+  "explain": "憩室出血先**大腸鏡**，不是鋇劑（會擋住視線）。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "憩室出血的處理，哪句不對？",
+  "ozh": [
+   "穩定生命徵象很重要",
+   "雙重對比大腸攝影是診斷和治療首選",
+   "血管攝影專一性高，敏感度看出血型態",
+   "以上皆不對"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "gi-colo-o94",
+  "source": "歷屆考古 103",
+  "num": 42,
+  "stem": "下列何者不是colon diverticulum的併發症？",
+  "options": [
+   "Colon perforation",
+   "Low GI bleeding",
+   "Colon cancer",
+   "Diverticulitis"
+  ],
+  "answer": 2,
+  "explain": "憩室**不會變癌**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-colo-o161",
+  "source": "歷屆考古 108",
+  "num": 42,
+  "stem": "下列何者檢查是大腸憩室炎（colon diverticulitis）診斷的黃金標準（Gold standard）？",
+  "options": [
+   "理學檢查",
+   "大腸鋇劑攝影（Barium enema）",
+   "大腸鏡",
+   "電腦斷層掃描"
+  ],
+  "answer": 3,
+  "explain": "憩室炎看 **CT**；急性期**不能**做大腸鏡和鋇劑（會破）。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "不夠",
+   "可能會破",
+   "急性期會破，6–8 週後再做",
+   ""
+  ]
+ },
+ {
+  "id": "gi-colo-o114",
+  "source": "歷屆考古 105",
+  "num": 30,
+  "stem": "Which is wrong for volvulus?",
+  "options": [
+   "Volvulus is caused by rotation of a segment of bowel along its mesenteric axis",
+   "Cecum is the most common location for volvulus",
+   "Colonoscopy can be used to reduce sigmoid volvulus",
+   "Sigmoid volvulus is more common in elderly, constipated patients"
+  ],
+  "answer": 1,
+  "explain": "扭轉最多在**乙狀結腸**（咖啡豆）；沒壞死先用大腸鏡解開。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於腸扭轉，哪句錯？",
+  "ozh": [
+   "腸段繞著腸繫膜軸轉",
+   "盲腸是最常見的位置",
+   "大腸鏡可以解開乙狀結腸扭轉",
+   "乙狀結腸扭轉常見於便秘老人"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-colo-o113",
+  "source": "歷屆考古 105",
+  "num": 28,
+  "stem": "About Goodsall’s rule, which of the followings is true?",
+  "options": [
+   "It’s a rule for identifying the internal opening",
+   "When the external opening is in the anterior half, the tract usually curves to the midline",
+   "If an anterior external opening is within 3 cm of the anus, the tract curves to the posterior midline",
+   "An external opening in the posterior half usually has a straight tract"
+  ],
+  "answer": 0,
+  "explain": "Goodsall：外口在**前**，瘻管**直直**進去；在**後**，**彎到後正中**。用來猜**內口**。",
+  "tags": [
+   "腸子：腹瀉、發炎性腸病、大腸癌"
+  ],
+  "why": [
+   "",
+   "前面是直的",
+   "超過 3 公分才彎",
+   "後面是彎的"
+  ],
+  "zh": "關於 Goodsall 規則，哪句對？",
+  "ozh": [
+   "是用來找內口",
+   "外口在前半，瘻管通常彎向正中",
+   "前方外口離肛門 3 公分內，瘻管彎到後正中",
+   "外口在後半，通常是直的"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
  }
 ]

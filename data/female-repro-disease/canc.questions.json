@@ -113,5 +113,881 @@
    "",
    "不是第一線。"
   ]
+ },
+ {
+  "id": "fr-canc-o180",
+  "source": "歷屆考古 104",
+  "num": 44,
+  "stem": "有關 Doxorubicin 這個化療藥物的相關描述，何者為非？",
+  "options": [
+   "有 dose accumulated cardiomyopathy",
+   "容易有 hand-foot syndrome",
+   "若藥物外滲至血管外（extravasation），會有嚴重血管炎甚至組織壞死",
+   "屬於 S-phase specific antitumor antibiotic agent",
+   "會有骨髓抑制（bone marrow suppresion）及掉髮（alopecia）"
+  ],
+  "answer": 3,
+  "explain": "Doxorubicin **不分細胞週期**都有效，所以打一次大劑量；傷心臟、漏出血管會爛。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "fr-canc-o149",
+  "source": "歷屆考古 104",
+  "num": 6,
+  "stem": "Which statement about ultrasound evaluation of ovarian cysts is incorrect?",
+  "options": [
+   "Cysts with homogenous low level internal echoes are likely to be endometrioma",
+   "Cysts that have thick septations, nodules with blood flow, or focal areas of wall thickening have a substantial likelihood of malignancy",
+   "Dermoids are typical slow in growth, and small potential for associated malignancy",
+   "Yearly sonographic follow-up on cysts>5cm in premenopausal women is not needed"
+  ],
+  "answer": 3,
+  "explain": "停經前單純囊腫 **>5 公分要每年追**超音波，>7 公分考慮 MRI 或手術。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "超音波評估卵巢囊腫，哪一句不對？",
+  "ozh": [
+   "均勻低回音多半是巧克力囊腫",
+   "厚隔、有血流的結節、局部壁厚要懷疑惡性",
+   "皮樣囊腫長得慢、很少惡性",
+   "停經前 >5 公分的囊腫不用每年追蹤"
+  ]
+ },
+ {
+  "id": "fr-canc-o113",
+  "source": "歷屆考古 104",
+  "num": 1,
+  "stem": "惡性卵巢上皮癌的治療原則何者不正確？",
+  "options": [
+   "以手術為主要治療方式",
+   "術後若需進一步治療，以放射治療為主",
+   "癌症的期別與手術是否達成完全腫瘤切除，是預後的重要因素",
+   "上皮癌的組織型態不同治療原則並沒太大差異",
+   "必要時，可以先做化療再手術"
+  ],
+  "answer": 1,
+  "explain": "上皮性卵巢癌：**手術＋化療（carboplatin＋paclitaxel）**，不靠放療。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-canc-o114",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "新的 FIGO 2014 的卵巢癌分期,以下何者敘述錯誤？",
+  "options": [
+   "手術當中腫瘤破裂，在 IC 期中，歸為第 IC1，手術前已破裂歸為 IC2",
+   "單只有骨盆淋巴結轉移，歸類為 IIIC 期",
+   "腹腔內有大於 2 公分的腫瘤，但後腹腔淋巴結沒有轉移，歸為 IIIC 期",
+   "遠端轉移肋膜積水有惡性細胞，屬第 IVA 期"
+  ],
+  "answer": 1,
+  "explain": "FIGO 2014：只有後腹腔淋巴結是 **IIIA1**；腹腔 >2 公分是 IIIC；肋膜積水有癌細胞是 IVA。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-canc-o115",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "有關卵巢腫瘤之敘述,何者不正確？",
+  "options": [
+   "生殖細胞癌，多為早期診斷，治療預後通常不錯，若有生育考慮，可以做單側卵巢切除即可",
+   "Type II serous tumor 的 p53 是 mutation 的，基因體比較不穩定",
+   "Sex-cord stromal tumor 可能會有 AFP 或 HCG 升高",
+   "Mature cystic teratoma 多為良性，若有不成熟的神經組織，則可歸類為 immature cystic teratoma，屬惡性之腫瘤",
+   "生殖細胞癌好發於年輕女性"
+  ],
+  "answer": 2,
+  "explain": "性索間質腫瘤看 **inhibin、雌激素、雄性素**；AFP、hCG 是**生殖細胞瘤**。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-canc-o119",
+  "source": "歷屆考古 104",
+  "num": 1,
+  "stem": "下列標記非屬卵巢癌的應用標記？",
+  "options": [
+   "HE4",
+   "SCC-antigen",
+   "CA199",
+   "AFP 和 hCG"
+  ],
+  "answer": 1,
+  "explain": "**SCC 抗原**是子宮頸鱗狀癌的。卵巢：CA-125、HE4、CA19-9（黏液型）、AFP 和 hCG（生殖細胞）。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-canc-o120",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "有關 GTD 的敘述,何者為真？",
+  "options": [
+   "葡萄胎有 50%的機會轉化為惡性 GTN。",
+   "部份葡萄胎（partial mole），有部份會轉變為完全葡萄胎。",
+   "惡性 GTN 要做手術才能分出期別。",
+   "惡性 GTN 有多個肺轉移病灶時，約 20%會治好。",
+   "高危險的 GTN，開始化學治療不能單用 methotrexate"
+  ],
+  "answer": 4,
+  "explain": "高危險 GTN（分數 ≥7）要**多種化療（EMA-CO）**；低危險單用 methotrexate 就好。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "完全型約 15–20%，部分型 <5%",
+   "不會互變",
+   "不用手術，看 hCG 和影像",
+   "肺轉移大多**治得好**",
+   ""
+  ]
+ },
+ {
+  "id": "fr-canc-o121",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "有關 choriocarcinoma 的正確敘述是？",
+  "options": [
+   "choriocarcinoma 的病理診斷是開始治療的必要依據",
+   "choriocarcinoma 90%是由葡萄胎惡性轉換而來。",
+   "choriocarcinoma 和 PSTT（placental site trophoblastic tumor）臨床治療的方式及效果很類似",
+   "choriocarcinoma 轉移到肺是經血液路徑而成",
+   "EMA-CO 代表兩種化學藥物的共同使用。"
+  ],
+  "answer": 3,
+  "explain": "絨毛膜癌走**血液**，最先到肺。不用切片，看 hCG 就治。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "切片會大出血",
+   "約一半來自葡萄胎",
+   "PSTT 對化療差，要切子宮",
+   "",
+   "是**五種**藥"
+  ]
+ },
+ {
+  "id": "fr-canc-o132",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Your 20-year-old neighbor noted a movable painful tumor in her right breast for 2 days. What kind of image study will you recommend?",
+  "options": [
+   "3T breast MRI",
+   "mammography",
+   "ultrasonography",
+   "PET scan",
+   "Chest X-ray"
+  ],
+  "answer": 2,
+  "explain": "年輕人乳房密，先做**超音波**。40 歲以上才先做乳房攝影。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "不是第一線",
+   "太密看不清",
+   "",
+   "不需要",
+   "看不到"
+  ],
+  "zh": "20 歲女生右乳有會動、會痛的腫塊兩天，建議什麼影像？",
+  "ozh": [
+   "3T MRI",
+   "乳房攝影",
+   "超音波",
+   "正子",
+   "胸部 X 光"
+  ]
+ },
+ {
+  "id": "fr-canc-o134",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which of the following is NOT the benign breast tumor?",
+  "options": [
+   "Fibroadenoma",
+   "Cyst",
+   "Ductal carcinoma in situ",
+   "Papilloma",
+   "Papillomatosis"
+  ],
+  "answer": 2,
+  "explain": "**DCIS 是原位癌**，不是良性。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "良性",
+   "良性",
+   "",
+   "良性",
+   "良性"
+  ],
+  "zh": "哪一個不是良性乳房腫瘤？",
+  "ozh": [
+   "纖維腺瘤",
+   "囊腫",
+   "乳管原位癌",
+   "乳突瘤",
+   "乳突瘤病"
+  ],
+  "note": "回憶版答案寫 E，但乳突瘤病是良性增生；原位癌才不是良性，改成 C。"
+ },
+ {
+  "id": "fr-canc-o137",
+  "source": "歷屆考古 102",
+  "num": 9,
+  "stem": "Which ovarian cyst found on ultrasound should be strongly considered for surgical evaluation?",
+  "options": [
+   "Tubular shaped cystic mass",
+   "Cysts with thick(>3mm)irregular septations",
+   "Cysts with reticular pattern of internal echoes",
+   "Cysts with homogenous low lever internal echoes",
+   "Peritoneal inclusion cyst"
+  ],
+  "answer": 1,
+  "explain": "惡性的樣子：**厚隔（>3 mm）、實心乳突、有血流、腹水**。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "是輸卵管水腫",
+   "",
+   "出血性囊腫",
+   "巧克力囊腫",
+   "沾黏積液"
+  ],
+  "zh": "哪一種卵巢囊腫的超音波表現，要馬上考慮手術評估？",
+  "ozh": [
+   "管狀的囊",
+   "厚（>3 mm）又不規則的隔",
+   "網狀內回音",
+   "均勻低回音",
+   "腹膜包涵囊腫"
+  ]
+ },
+ {
+  "id": "fr-canc-o139",
+  "source": "歷屆考古 102",
+  "num": 11,
+  "stem": "Invasive cancer of the cervix is considered a preventable disease because",
+  "options": [
+   "It has a long preinvasive state",
+   "Effective cervical screening programs are currently not available",
+   "The treatment of preinvasive lesions is less effective",
+   "Therapeutic vaccine for HPV is now available",
+   "All of above"
+  ],
+  "answer": 0,
+  "explain": "子宮頸癌可以預防，因為**癌前期很長（10 年以上）**、抹片和 HPV 檢查有效、早期好治、有**預防**疫苗。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "",
+   "有有效的篩檢",
+   "癌前治療效果很好",
+   "疫苗是**預防**，不是治療",
+   "只有 A"
+  ],
+  "zh": "子宮頸癌被認為可以預防，是因為？",
+  "ozh": [
+   "癌前期很長",
+   "目前沒有有效篩檢",
+   "癌前病變治療效果差",
+   "已有治療性疫苗",
+   "以上皆是"
+  ],
+  "note": "回憶版答案寫 E，但 B、C 和事實相反，改成 A。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-canc-o140",
+  "source": "歷屆考古 102",
+  "num": 12,
+  "stem": "Which of the following statement is incorrect?",
+  "options": [
+   "Cervical cancer is clinically staged.",
+   "Early stage disease(stage I to IIA) can be treated with either radical surgery or radiation",
+   "Modern radiographic modalities such as computed tomography, magnetic resonance imaging, ultrasound, or positron emission tomography may be beneficial only for post-treatment follow up.",
+   "Advanced stage disease(stages IIB to IV)is best treated with chemoradiation."
+  ],
+  "answer": 2,
+  "explain": "影像在**治療前**就很有用，看多大、有沒有淋巴結。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於子宮頸癌，哪一句不對？",
+  "ozh": [
+   "用臨床分期",
+   "早期（I–IIA）可手術或放療",
+   "CT、MRI、超音波、正子只對治療後追蹤有用",
+   "晚期（IIB–IV）最好同步放化療"
+  ],
+  "note": "2018 年 FIGO 起，影像和病理結果可以用來分期，淋巴結轉移算 IIIC。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-canc-o142",
+  "source": "歷屆考古 102",
+  "num": 25,
+  "stem": "Which of the following description about tumor marker is correct?",
+  "options": [
+   "Bearing germ line BRCA mutation has higher life-time chance to get ovarian cancer than breast cancer",
+   "Inhibin is the marker for mucinous ovarian cancer",
+   "Immunohistochemical staining of CK20 in the pelvic cancer of unknown origin indicates strongly the colon origin",
+   "HE-4 is the best tumor marker for ovarian germ cell cancer",
+   "Type I ovarian cancer tissue has high percentage of mutated P53"
+  ],
+  "answer": 2,
+  "explain": "**CK20＋、CK7−** 想大腸來的；卵巢是 CK7＋。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "乳癌 60–70%，卵巢 20–45%，乳癌**比較高**",
+   "inhibin 是顆粒細胞瘤",
+   "",
+   "HE4 是上皮癌",
+   "p53 是第**二**型"
+  ],
+  "zh": "關於腫瘤標記，哪一句對？",
+  "ozh": [
+   "BRCA 突變的人得卵巢癌機會比乳癌高",
+   "Inhibin 是黏液性卵巢癌的標記",
+   "CK20 陽性強烈提示來自大腸",
+   "HE4 是生殖細胞瘤最好的標記",
+   "第一型卵巢癌多有 p53 突變"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-canc-o143",
+  "source": "歷屆考古 102",
+  "num": 26,
+  "stem": "The most appropriate therapy for gestational trophoblastic neoplasia (GTN) is?",
+  "options": [
+   "Sectional curettage",
+   "Radiotherapy",
+   "Chemotherapy",
+   "Surgery",
+   "Hormonal therapy"
+  ],
+  "answer": 2,
+  "explain": "GTN 靠**化療**，治癒率很高；葡萄胎才是吸出來。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "是葡萄胎的第一步",
+   "只給腦轉移",
+   "",
+   "難治或 PSTT 才切",
+   "沒有用"
+  ],
+  "zh": "妊娠滋養層腫瘤（GTN）最適合的治療是？",
+  "ozh": [
+   "刮除",
+   "放射線",
+   "化學治療",
+   "手術",
+   "荷爾蒙"
+  ],
+  "note": "回憶版答案寫 A，那是**葡萄胎**的處理；惡性的 GTN 要化療，改成 C。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-canc-o144",
+  "source": "歷屆考古 102",
+  "num": 27,
+  "stem": "Which is the correct description about gestational trophoblastic neoplasia (GTN)?",
+  "options": [
+   "GTN indicates hydatidiform mole",
+   "Complete mole has higher chance to get malignant sequela than partial mole",
+   "The most frequent chromosome analysis of partial mole tissues is 46XX.",
+   "Pathological type is necessary for treatment of GTN.",
+   "Lung metastasis in GTN indicates stage IV and incurable"
+  ],
+  "answer": 1,
+  "explain": "**完全葡萄胎**（46,XX，全是爸爸的）比部分型（三倍體 69）容易變惡性。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "GTN 是**惡性**的那群",
+   "",
+   "部分型是**三倍體**",
+   "看 hCG，不用病理",
+   "肺轉移是第 **III** 期，治得好"
+  ],
+  "zh": "關於 GTN，哪一句對？",
+  "ozh": [
+   "就是葡萄胎",
+   "完全葡萄胎比部分葡萄胎容易惡化",
+   "部分葡萄胎多半 46XX",
+   "治療一定要病理",
+   "肺轉移是第 IV 期、治不好"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-canc-o151",
+  "source": "歷屆考古 104",
+  "num": 16,
+  "stem": "陰道鏡檢查時，用來去除黏液、讓病灶顯現的溶劑是？",
+  "options": [
+   "果酸",
+   "檸檬酸",
+   "醋酸",
+   "碳酸",
+   "胺基酸"
+  ],
+  "answer": 2,
+  "explain": "陰道鏡塗 **3–5% 醋酸**：去黏液，異常的地方變**白**。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "陰道鏡不用",
+   "陰道鏡不用",
+   "",
+   "陰道鏡不用",
+   "陰道鏡不用"
+  ]
+ },
+ {
+  "id": "fr-canc-o153",
+  "source": "歷屆考古 104",
+  "num": 18,
+  "stem": "陰道鏡下的發現，下列何者可以不用切片？",
+  "options": [
+   "White Epithelium",
+   "Cervical Erosion",
+   "Punctation Pattern",
+   "Mosaic Pattern",
+   "Atypical Vessels"
+  ],
+  "answer": 1,
+  "explain": "糜爛（外翻）是**正常**的；白、點狀、馬賽克、怪血管要切片。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-canc-o154",
+  "source": "歷屆考古 104",
+  "num": 37,
+  "stem": "In the GOG LAP2 study, what was the main reason for converting laparoscopic staging of endometrial cancer to laparotomy?",
+  "options": [
+   "Poor exposure (poor technique)",
+   "It requires Laparotomy for cancer resection",
+   "Excessive bleeding",
+   "Equipment failure",
+   "All of the above"
+  ],
+  "answer": 0,
+  "explain": "內膜癌可以用腹腔鏡分期；中途改開腹**最多是看不清楚（肥胖）**。存活一樣。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "",
+   "少一點",
+   "少一點",
+   "少見",
+   "不是"
+  ],
+  "zh": "GOG LAP2 研究裡，內膜癌腹腔鏡分期改成開腹的主要原因是？",
+  "ozh": [
+   "視野不好",
+   "癌症切除需要",
+   "大出血",
+   "設備故障",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-canc-o159",
+  "source": "歷屆考古 104",
+  "num": 42,
+  "stem": "GOG (ECOG) performance score 2 means?",
+  "options": [
+   "Complete disable and no self-care",
+   "Limited self-care, or confined to bed or chair 50% of waking hours, need special assistance.",
+   "Ambulatory, but capable of self-care. Unable to work. Out of bed greater than 50% of waking hours.",
+   "Ambulatory, but restricted in strenuous activity."
+  ],
+  "answer": 2,
+  "explain": "體能 **2 分：能自理、不能工作、一半以上時間不在床上**。3 分是一半以上時間在床；4 分完全臥床。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "是 4 分",
+   "是 3 分",
+   "",
+   "是 1 分"
+  ],
+  "zh": "GOG（ECOG）體能狀態 2 分是？",
+  "ozh": [
+   "完全失能",
+   "只能部分自理，一半以上時間臥床",
+   "能走、能自理但不能工作，一半以上時間在活動",
+   "能走但不能劇烈活動"
+  ]
+ },
+ {
+  "id": "fr-canc-o166",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "According to the simple ultrasound rules, which feature does not suggest a malignant ovarian tumor?",
+  "options": [
+   "Irregular solid tumor",
+   "Presence of acoustic shadowing",
+   "Presence of ascites",
+   "High color content on color Doppler examination",
+   "Multiple papillary structures"
+  ],
+  "answer": 1,
+  "explain": "**聲影（shadow）是良性**的特徵（皮樣囊腫、纖維瘤）。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "依簡單超音波準則，哪一個不是惡性卵巢腫瘤的特徵？",
+  "ozh": [
+   "不規則實心",
+   "有聲影",
+   "腹水",
+   "彩色血流豐富",
+   "多個乳突"
+  ]
+ },
+ {
+  "id": "fr-canc-o169",
+  "source": "歷屆考古 104",
+  "num": 16,
+  "stem": "Which colposcopic biopsy result does not require a LEEP procedure or further treatment?",
+  "options": [
+   "Microinvasive cervical cancer",
+   "CIN1",
+   "CIN2",
+   "CIN3",
+   "Invasive cervical cancer"
+  ],
+  "answer": 1,
+  "explain": "**CIN1** 多半自己會好，追蹤就好；CIN2、3 做 LEEP。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "要",
+   "",
+   "要（想生育可追蹤）",
+   "要",
+   "要"
+  ],
+  "zh": "哪一個切片結果不用做 LEEP 或進一步治療？",
+  "ozh": [
+   "微侵犯癌",
+   "CIN1",
+   "CIN2",
+   "CIN3",
+   "侵犯癌"
+  ]
+ },
+ {
+  "id": "fr-canc-o171",
+  "source": "歷屆考古 104",
+  "num": 18,
+  "stem": "Which of the following is not an indication for colposcopy?",
+  "options": [
+   "History of endometritis",
+   "Unexplained genital tract bleeding",
+   "Grossly visible genital tract lesions",
+   "Abnormal cervical cytology",
+   "History of in utero diethylstilbestrol exposure"
+  ],
+  "answer": 0,
+  "explain": "子宮內膜炎不用做陰道鏡。要做的：**抹片異常、看得到病灶、不明出血、胎兒期吃到 DES**。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是陰道鏡的適應症？",
+  "ozh": [
+   "子宮內膜炎病史",
+   "不明原因生殖道出血",
+   "肉眼看得到的病灶",
+   "抹片異常",
+   "胎兒時期暴露 DES"
+  ]
+ },
+ {
+  "id": "fr-canc-o172",
+  "source": "歷屆考古 104",
+  "num": 28,
+  "stem": "48 歲婦女，做子宮頸抹片檢查，報告為 high-grade squamous intraepithelial lesion（HSIL），下一步處置何者最適當？",
+  "options": [
+   "半年抹片追蹤一次",
+   "考慮 HPV 檢查並施打 HPV 疫苗",
+   "建議陰道鏡下子宮頸切片檢查及 HPV 檢查",
+   "安排 fractional D＆C 檢查",
+   "安排子宮頸圓錐切除手術"
+  ],
+  "answer": 2,
+  "explain": "抹片 **HSIL** → **陰道鏡切片**，不要等。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "等太久",
+   "不能只打疫苗",
+   "",
+   "是查內膜",
+   "多半先切片；25 歲以上、沒懷孕、風險很高（例如 HPV 16 陽性）的人可以直接切"
+  ]
+ },
+ {
+  "id": "fr-canc-o173",
+  "source": "歷屆考古 104",
+  "num": 29,
+  "stem": "下列何者不適合接受人類乳突病毒疫苗？",
+  "options": [
+   "25 歲曾有 5 個性伴侶上班族",
+   "12 歲未曾有性經驗的國小女生",
+   "46 歲子宮頸癌患者",
+   "23 歲抹片曾有輕度子宮頸上皮內贅瘤（CIN1）研究生",
+   "16 歲男高中生"
+  ],
+  "answer": 2,
+  "explain": "疫苗是**預防**，已經得癌的人打了沒有治療效果。有過性行為、CIN1、男生都可以打。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-canc-o174",
+  "source": "歷屆考古 104",
+  "num": 30,
+  "stem": "40 歲未婚婦女，被診斷為子宮頸癌（鱗狀上皮癌），內診檢查病灶約有 2.5 公分大，雙側子宮頸旁組織有侵犯（parametrial induration），核磁共振影像檢查發現基質侵犯約為 2/3 深度，單側的骨盆淋巴結轉移，此婦女疾病之建議治療方式應為？",
+  "options": [
+   "子宮頸圓錐切除手術及淋巴結摘除手術",
+   "根治性子宮頸切除及淋巴結摘除手術",
+   "根治性子宮切除及淋巴結摘除手術",
+   "放射治療",
+   "同步化學放射治療"
+  ],
+  "answer": 4,
+  "explain": "侵犯到**子宮頸旁（IIB）或淋巴結**：不開刀，**同步放化療**（cisplatin）。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "只給很早期",
+   "想生育的早期",
+   "IB–IIA 才開",
+   "要加化療",
+   ""
+  ],
+  "note": "回憶版答案寫 C，但有子宮頸旁侵犯和淋巴結轉移就不做根除手術，改成 E。"
+ },
+ {
+  "id": "fr-canc-o175",
+  "source": "歷屆考古 104",
+  "num": 33,
+  "stem": "關於卵巢癌治療方式的敘述何者不正確？",
+  "options": [
+   "PARP inhibitor 對 DNA 修復能力有缺陷（如 BRCA1 mutation）的病人，可延長無病存活期（progression-free survival）",
+   "Angiogenesis inhibitor（bevacizumab）可減少腹水的產生",
+   "手術治療與化學治療後，可考慮維持性化療（maintenance chemotherapy），來延緩復發",
+   "單獨使用免疫節點抑制劑（check point inhibitor）如 anti-PDL1 在卵巢癌有很好的療效"
+  ],
+  "answer": 3,
+  "explain": "卵巢癌單用免疫藥**效果很差**（約一成）。有用：PARP 抑制劑（BRCA）、bevacizumab。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "fr-canc-o177",
+  "source": "歷屆考古 104",
+  "num": 41,
+  "stem": "子宮內膜癌的哪一種組織類型預後最差？",
+  "options": [
+   "Clear cell carcinoma",
+   "Papillary serous carcinoma",
+   "Endometrioid adenocarcinoma",
+   "carcinosarcoma",
+   "Mucinous adenocarcinoma"
+  ],
+  "answer": 3,
+  "explain": "內膜癌最差是**癌肉瘤（carcinosarcoma）**，漿液性、透明細胞也很差；最好是類內膜型。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "差，但不是最差",
+   "差，但不是最差",
+   "最好",
+   "",
+   "還不錯"
+  ]
+ },
+ {
+  "id": "fr-canc-o178",
+  "source": "歷屆考古 104",
+  "num": 42,
+  "stem": "關於第一型子宮內膜癌的特性，下列何者為非？",
+  "options": [
+   "Mucinous adenocarcinoma",
+   "明顯雌激素或黃體素賀爾蒙接受體表現（hyperexpression of estrogen or progesterone receptor）",
+   "進展緩慢且預後較佳",
+   "主要是類子宮模樣腺癌（Endometrioid adenocarcinoma）",
+   "在分子基因分類上，常見 PTEN, K-ras mutation 或 Her2/ neu upregulation 或 high order aneuploidy"
+  ],
+  "answer": 4,
+  "explain": "第一型看 **PTEN、KRAS**、雌激素；HER2 和染色體很亂是**第二型**。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "fr-canc-o181",
+  "source": "歷屆考古 104",
+  "num": 45,
+  "stem": "化學治療的使用原則，何者為真？1) 確認原發部位的惡性病理。2) 依年齡、體能、營養、共病、分期來規劃。3) 多種藥一定優於單一種。4) 不同機轉的藥合併可以加成或減少抗藥性。5) 種類、劑量、時間、間隔、次序都應依臨床試驗結果。6) 有肝或腎疾病，一定要減量或停用。",
+  "options": [
+   "1+2+5",
+   "1+2+4+5",
+   "2+4+5+6",
+   "1+2+4+5+6",
+   "1+2+3+4+5+6"
+  ],
+  "answer": 1,
+  "explain": "化療原則：先有病理、看體能、**不同機轉的藥一起用**、照試驗的劑量和時間。不是愈多種愈好，肝腎差也不一定都要停。",
+  "tags": [
+   "婦癌：子宮頸、內膜、卵巢、葡萄胎"
+  ],
+  "why": [
+   "4 也對",
+   "",
+   "6 太絕對",
+   "6 太絕對",
+   "3、6 太絕對"
+  ]
  }
 ]

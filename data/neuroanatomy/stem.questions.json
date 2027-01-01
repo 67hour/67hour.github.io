@@ -136,5 +136,1081 @@
    "蚓部才會影響軀幹兩側。",
    ""
   ]
+ },
+ {
+  "id": "na-stem-o6",
+  "source": "歷屆考古 106",
+  "num": 9,
+  "stem": "控制臉部運動的 corticobulbar fibers 主要通過內囊（internal capsule）的哪一部位？",
+  "options": [
+   "前肢（anterior limb）",
+   "後肢（posterior limb）",
+   "膝部（genu）",
+   "豆核下部（sublenticular part）"
+  ],
+  "answer": 2,
+  "explain": "臉的皮質延髓束走內囊**膝部（genu）**；手腳走後肢。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "額葉和視丘",
+   "手腳的運動和感覺",
+   "",
+   "聽覺放射"
+  ]
+ },
+ {
+  "id": "na-stem-o7",
+  "source": "歷屆考古 106",
+  "num": 10,
+  "stem": "腦室系統中，何者是將腦脊髓液（CSF）直接導引進入靜脈系統的重要構造？",
+  "options": [
+   "室間孔（interventricular foramen）",
+   "蜘蛛膜絨毛（arachnoid villi）",
+   "正中裂孔（median aperture）",
+   "側裂孔（lateral aperture）"
+  ],
+  "answer": 1,
+  "explain": "腦脊髓液從**蜘蛛膜絨毛**回到上矢狀竇（靜脈）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "側腦室到第三腦室",
+   "",
+   "第四腦室到蜘蛛膜下腔",
+   "第四腦室到蜘蛛膜下腔"
+  ]
+ },
+ {
+  "id": "na-stem-o8",
+  "source": "歷屆考古 106",
+  "num": 12,
+  "stem": "海馬（hippocampus）最主要的傳出纖維形成下列何種構造？",
+  "options": [
+   "穹隆（fornix）",
+   "胼胝體（corpus callosum）",
+   "終紋（stria terminalis）",
+   "丘腦髓紋（stria medullaris thalami）"
+  ],
+  "answer": 0,
+  "explain": "海馬出去走**穹隆（fornix）** → 乳頭體。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "左右大腦",
+   "是杏仁核出去的",
+   "到韁核"
+  ]
+ },
+ {
+  "id": "na-stem-o9",
+  "source": "歷屆考古 106",
+  "num": 13,
+  "stem": "海馬最主要的傳入纖維來自何處？",
+  "options": [
+   "內嗅皮質（entorhinal cortex）",
+   "扣帶迴（cingulate gyrus）",
+   "杏仁核（amygdala）",
+   "韁核（habenular nucleus）"
+  ],
+  "answer": 0,
+  "explain": "進海馬的大門是**內嗅皮質（entorhinal cortex）**，Alzheimer 最早壞這裡。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "經過內嗅皮質才進去",
+   "情緒",
+   "不是"
+  ]
+ },
+ {
+  "id": "na-stem-o10",
+  "source": "歷屆考古 106",
+  "num": 14,
+  "stem": "下列何者不屬於功能性的邊緣系統（limbic system）？",
+  "options": [
+   "杏仁核（amygdala）",
+   "小腦齒狀核（dentate nucleus of cerebellum）",
+   "海馬迴（hippocampus）",
+   "下視丘（hypothalamus）"
+  ],
+  "answer": 1,
+  "explain": "齒狀核是**小腦**的。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-stem-o11",
+  "source": "歷屆考古 106",
+  "num": 15,
+  "stem": "下列哪一個特殊感覺系統，有神經纖維直接連結至邊緣系統（limbic system）？",
+  "options": [
+   "嗅覺",
+   "視覺",
+   "聽覺",
+   "味覺"
+  ],
+  "answer": 0,
+  "explain": "**嗅覺**不經過視丘，直接進邊緣系統，所以味道最勾回憶。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "經外膝狀體",
+   "經內膝狀體",
+   "經視丘 VPM"
+  ]
+ },
+ {
+  "id": "na-stem-o12",
+  "source": "歷屆考古 106",
+  "num": 16,
+  "stem": "與短期記憶產生有關的「Papez circuit」，下列何者沒有參與？",
+  "options": [
+   "杏仁體（amygdala body）",
+   "海馬迴（hippocampus）",
+   "乳頭體（mammillary body）",
+   "海馬旁迴（parahippocampal gyrus）"
+  ],
+  "answer": 0,
+  "explain": "Papez：**海馬 → 穹隆 → 乳頭體 → 視丘前核 → 扣帶迴 → 海馬旁迴**。杏仁核管情緒。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-stem-o13",
+  "source": "歷屆考古 106",
+  "num": 17,
+  "stem": "獎勵迴路（reward circuit），主要跟腦部的哪一系統最為相關？",
+  "options": [
+   "錐體系統（pyramidal system）",
+   "體感覺系統（somatosensory system）",
+   "錐體外系統（extrapyramidal system）",
+   "邊缘系統（limbic system） &"
+  ],
+  "answer": 3,
+  "explain": "獎賞迴路：**VTA → 伏隔核**，屬邊緣系統，靠多巴胺。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "自主動作",
+   "感覺",
+   "動作調節",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o14",
+  "source": "歷屆考古 106",
+  "num": 21,
+  "stem": "關於背側脊髓小腦徑（dorsal spinocerebellar tract）之敘述，下列何者錯誤？",
+  "options": [
+   "主要經由下小腦腳（inferior cerebellar peduncle）進入小腦",
+   "可將訊息傳入脊髓小腦（spinocerebellum）",
+   "位於脊髓之背側索（dorsal funiculus）",
+   "主要將訊息傳入同側小腦"
+  ],
+  "answer": 2,
+  "explain": "背側脊髓小腦徑走**外側索**，同側、從下小腦腳進。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-stem-o88",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "下列哪一條徑路從上小腦腳（superior cerebellar peduncle）進入小腦？",
+  "options": [
+   "Anterior spinocerebellar tract",
+   "Posterior spinocerebellar tract",
+   "Cuneocerebellar tract"
+  ],
+  "answer": 0,
+  "explain": "前脊髓小腦徑從**上小腦腳**進；後面的從下小腦腳。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "下小腦腳",
+   "下小腦腳"
+  ]
+ },
+ {
+  "id": "na-stem-o17",
+  "source": "歷屆考古 106",
+  "num": 30,
+  "stem": "聽覺傳導路徑（auditory pathway）之敘述，下列何者錯誤？",
+  "options": [
+   "初級聽覺皮質位於顳葉",
+   "上橄欖核（superior olivary nucleus）參與聽覺之傳導",
+   "右邊內耳之聽覺訊息可傳入左右兩邊之內側膝狀體",
+   "左邊內側膝狀體之聽覺訊息，會傳入左右兩邊之初級聽覺皮質"
+  ],
+  "answer": 3,
+  "explain": "內膝狀體只到**同側**聽覺皮質；交叉在更下面就做完了。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o24",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "下列何者不涉及軸突反射（axonal reflex）的機制？",
+  "options": [
+   "背根神經節（dorsal root ganglion）",
+   "聯會／突觸（synapse）",
+   "神經傳遞物質分泌",
+   "感覺神經元側枝（collateral branch）"
+  ],
+  "answer": 1,
+  "explain": "軸突反射（皮膚紅腫）**不經過突觸**，在同一條神經的分枝轉彎。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-stem-o25",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "下列何者不屬於突觸後背柱系統（postsynaptic dorsal column system）的結構？",
+  "options": [
+   "隔邊緣束（septomarginal fasciculus）",
+   "背外側束（dorsolateral funiculus）",
+   "外側頸核（lateral cervical nu.）",
+   "薄核（gracile nucleus）"
+  ],
+  "answer": 2,
+  "explain": "外側頸核是**脊髓頸核丘腦徑**的。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "na-stem-o28",
+  "source": "歷屆考古 106",
+  "num": 6,
+  "stem": "下列何種傳遞路徑，從接收到傳送至大腦皮質需三個神經元？",
+  "options": [
+   "傳遞下肢精密觸覺的背柱–內側蹄系",
+   "傳遞下肢有意識本體覺（經背核和 Z 核）的路徑",
+   "突觸後背柱系統（postsynaptic dorsal column system）",
+   "脊髓頸核丘腦徑（spinocervicothalamic pathway）"
+  ],
+  "answer": 0,
+  "explain": "內側蹄系三棒：**背根神經節 → 薄核 → 視丘 VPL → 皮質**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "多一兩個",
+   "多一個",
+   "多一個"
+  ]
+ },
+ {
+  "id": "na-stem-o29",
+  "source": "歷屆考古 106",
+  "num": 8,
+  "stem": "止痛的閘門控制理論（gate control theory）機制發生在哪？",
+  "options": [
+   "脊髓",
+   "腦幹",
+   "丘腦",
+   "邊緣系統"
+  ],
+  "answer": 0,
+  "explain": "閘門在**脊髓背角**：摸一摸（Aβ）就把痛關小。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "是下行止痛",
+   "是轉接站",
+   "是情緒"
+  ]
+ },
+ {
+  "id": "na-stem-o30",
+  "source": "歷屆考古 106",
+  "num": 9,
+  "stem": "下列何者跟下行痛覺控制（descending pain control）較無關係？",
+  "options": [
+   "導水管旁灰質",
+   "藍斑（locus ceruleus）",
+   "大縫核（nucleus raphe magnus）",
+   "孤立束核（nucleus solitarius）"
+  ],
+  "answer": 3,
+  "explain": "下行止痛：**導水管旁灰質 → 大縫核（血清素）、藍斑（正腎上腺素）→ 脊髓**。孤立核管味覺、內臟。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "中腦的起點，叫醒下面兩站",
+   "放正腎上腺素，壓痛",
+   "放血清素，壓痛",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o31",
+  "source": "歷屆考古 106",
+  "num": 10,
+  "stem": "手指被夾到，兩天後仍隱隱作痛，這和下列何種神經纖維較有關係？",
+  "options": [
+   "C",
+   "Aα",
+   "Aβ",
+   "Aδ"
+  ],
+  "answer": 0,
+  "explain": "刺痛快：Aδ；**悶痛、隱隱作痛：C 纖維**（沒髓鞘、慢）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "運動、本體覺",
+   "觸覺、振動",
+   "第一下的刺痛"
+  ]
+ },
+ {
+  "id": "na-stem-o37",
+  "source": "歷屆考古 106",
+  "num": 16,
+  "stem": "下視丘（hypothalamus）調控內分泌與自主神經系統，下視丘主要受到下列何者的調控？",
+  "options": [
+   "腦下腺（pituitary gland）",
+   "視丘（thalamus）",
+   "基底核（basal nucleus）",
+   "邊緣系統（limbic system）"
+  ],
+  "answer": 3,
+  "explain": "下視丘聽**邊緣系統**的話（情緒 → 心跳、荷爾蒙）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "是它管腦下腺",
+   "轉接站",
+   "管動作",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o38",
+  "source": "歷屆考古 106",
+  "num": 17,
+  "stem": "下視丘的哪一個神經核，是催產激素（oxytocin）最主要的來源？",
+  "options": [
+   "室旁核（PVN）",
+   "視上核（SON）",
+   "視叉上核（SCN）",
+   "弓狀核（arcuate nucleus）"
+  ],
+  "answer": 0,
+  "explain": "催產素主要來自**室旁核（PVN）**；ADH 主要來自視上核（SON）。其實兩個核**兩種都會做**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "也會做一些，但主要做 ADH",
+   "生理時鐘",
+   "食慾、GHRH"
+  ]
+ },
+ {
+  "id": "na-stem-o40",
+  "source": "歷屆考古 106",
+  "num": 20,
+  "stem": "下列何者沒有參與「Papez circuit」（短期記憶形成迴路）？",
+  "options": [
+   "乳頭體（mammillary body）",
+   "海馬回（hippocampal formation）",
+   "隔區（septal area）",
+   "丘腦前核（anterior thalamic nucleus）"
+  ],
+  "answer": 2,
+  "explain": "Papez 沒有**隔區**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "na-stem-o41",
+  "source": "歷屆考古 106",
+  "num": 21,
+  "stem": "下列哪一運動神經路徑，主要負責調控脊髓的 gamma motor neuron？",
+  "options": [
+   "前庭脊髓徑（vestibulo-spinal tract）",
+   "網狀脊髓徑（reticulo-spinal tract）",
+   "紅核脊髓徑（rubrospinal tract）",
+   "皮質脊髓徑（cortico-spinal tract）"
+  ],
+  "answer": 1,
+  "explain": "**網狀脊髓徑**調 γ 運動神經元，也就是肌肉張力。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "主要是伸肌的 α",
+   "",
+   "上肢屈肌",
+   "手指精細動作"
+  ]
+ },
+ {
+  "id": "na-stem-o45",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "下列何者負責頭部（咀嚼肌）的本體覺（proprioception）？",
+  "options": [
+   "三叉神經主要感覺核（main sensory nucleus）",
+   "三叉神經脊髓核極間部（pars interpolaris）",
+   "三叉神經脊髓核尾部（pars caudalis）",
+   "三叉神經中腦核（mesencephalic nucleus）"
+  ],
+  "answer": 3,
+  "explain": "臉的本體覺在**中腦核**（唯一細胞體在中樞裡的感覺神經）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "臉的觸覺",
+   "牙齒痛",
+   "臉的痛溫覺",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o47",
+  "source": "歷屆考古 106",
+  "num": 22,
+  "stem": "有關運動系統（motor system）之敘述，下列何者錯誤？",
+  "options": [
+   "大腦額葉（frontal lobe）與頂葉（parietal lobe）皆可發出神經纖維形成皮質脊髓徑 （corticospinal tract）",
+   "前庭脊髓徑（vestibulospinal tract）主要興奮屈肌群（flexor muscle）",
+   "網狀系統（reticular formation）可參與運動的調控",
+   "支配右側咀嚼肌之上運動神經元（upper motor neuron）來自兩側大腦半球"
+  ],
+  "answer": 1,
+  "explain": "前庭脊髓徑興奮**伸肌**，讓你站得住。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "na-stem-o63",
+  "source": "歷屆考古 106",
+  "num": 36,
+  "stem": "有關中樞神經系統內下行徑路的敘述，下列何者錯誤？",
+  "options": [
+   "網狀系統接受多方面傳入之訊息且發出網狀脊髓徑（reticulospinal tract）調控運動系統",
+   "前庭脊髓徑（vestibulospinal tract）主要支配軀幹與肢體之伸肌群（extensor muscle）",
+   "腹側大腦皮質脊髓徑（ventral corticospinal tract）主要支配軀幹之肌群",
+   "在人體，紅核脊髓徑（rubrospinal tract）主要支配上肢與下肢之屈肌群"
+  ],
+  "answer": 3,
+  "explain": "人的紅核脊髓徑只到**上肢**屈肌，下肢沒有。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o59",
+  "source": "歷屆考古 106",
+  "num": 25,
+  "stem": "海馬（hippocampal formation）主要藉由哪一條神經路徑，連結到下視丘？",
+  "options": [
+   "終紋（stria terminalis）",
+   "內側前腦束（medial forebrain bundle）",
+   "丘腦髓紋（stria medullaris thalami）",
+   "穹隆（fornix）"
+  ],
+  "answer": 3,
+  "explain": "海馬到下視丘走**穹隆**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "杏仁核的",
+   "多巴胺的路",
+   "到韁核",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o64",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列何者不是 general somatic afferent（GSA）感測的感覺？",
+  "options": [
+   "本體覺（proprioceptive）",
+   "化學刺激引起的痛（chemical stimuli）",
+   "精細觸覺（discriminative touch）",
+   "內臟感覺（interoceptive）"
+  ],
+  "answer": 3,
+  "explain": "GSA 是**身體表面、肌肉、關節**；內臟的是 GVA。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o65",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "痛覺與溫度感覺受器的訊息可經由下列那⼀條神經路徑傳遞至體感覺皮質？",
+  "options": [
+   "dorsal column system",
+   "Lateral spinothalamic",
+   "corticospinal system",
+   "corticobulbar system"
+  ],
+  "answer": 1,
+  "explain": "痛、溫走**外側脊髓丘腦徑**，一進脊髓就交叉。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "精細觸覺、振動",
+   "",
+   "運動",
+   "臉的運動"
+  ]
+ },
+ {
+  "id": "na-stem-o68",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Clarke’s dorsal nucleus 主要在脊髓的哪一段？",
+  "options": [
+   "Cervical",
+   "Thoracic",
+   "Lumbar",
+   "Sacrum"
+  ],
+  "answer": 1,
+  "explain": "Clarke 核在 **T1–L2**（胸段為主），給下肢的小腦訊息。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "頸段用楔狀外核",
+   "",
+   "只到 L2",
+   "沒有"
+  ]
+ },
+ {
+  "id": "na-stem-o70",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "脊髓的白質在以下哪個層次最少？",
+  "options": [
+   "Cervical",
+   "Thoracic",
+   "Lumbar",
+   "Sacral"
+  ],
+  "answer": 3,
+  "explain": "愈往下**白質愈少**，薦段最少。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "最多",
+   "多",
+   "較少",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o71",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "在哪個脊髓節段以下，背柱只有 gracile fasciculus？",
+  "options": [
+   "T6",
+   "C6",
+   "L2",
+   "L5"
+  ],
+  "answer": 0,
+  "explain": "**T6 以下只有薄束**（腳的）；以上再加楔狀束（手的）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "還有楔狀束",
+   "已經很下面",
+   "已經很下面"
+  ]
+ },
+ {
+  "id": "na-stem-o73",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "下列何者不是 visceromotor neuron 所支配的？",
+  "options": [
+   "Smooth muscle",
+   "Cardiac muscle",
+   "Glandular epithelium",
+   "Skeletal muscle"
+  ],
+  "answer": 3,
+  "explain": "骨骼肌是**體運動神經**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "na-stem-o79",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "下列哪個 Rexed lamina 的位置最靠背側（posterior）？",
+  "options": [
+   "Substantia gelatinosa",
+   "Nucleus proprius",
+   "Clarke’s column",
+   "Lamina VIII"
+  ],
+  "answer": 0,
+  "explain": "最背面的是**膠狀質（第 II 層）**，收痛覺。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "III、IV 層",
+   "VII 層",
+   "在前角旁"
+  ]
+ },
+ {
+  "id": "na-stem-o81",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "外側膝狀體（lateral geniculate body, LGB）與下列哪個功能有關？",
+  "options": [
+   "視覺",
+   "痛覺",
+   "聽覺",
+   "運動"
+  ],
+  "answer": 0,
+  "explain": "**外膝狀體（LGB）看**；內膝狀體（MGB）聽。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "VPL、VPM",
+   "是 MGB",
+   "VA、VL"
+  ]
+ },
+ {
+  "id": "na-stem-o82",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "視丘的 VA 和 VL 與下列哪個功能有關？",
+  "options": [
+   "運動",
+   "痛覺",
+   "聽覺",
+   "視覺"
+  ],
+  "answer": 0,
+  "explain": "**VA、VL**：小腦、基底核 → 運動皮質。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "VPL、VPM",
+   "MGB",
+   "LGB"
+  ]
+ },
+ {
+  "id": "na-stem-o83",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "視丘的 VPM 與下列哪個功能有關？",
+  "options": [
+   "聽覺",
+   "身體的感覺",
+   "臉部的感覺",
+   "運動"
+  ],
+  "answer": 2,
+  "explain": "**VPM 臉（M＝mouth）**；VPL 手腳（L＝limbs）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "MGB",
+   "VPL",
+   "",
+   "VA、VL"
+  ]
+ },
+ {
+  "id": "na-stem-o85",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "哪個核區位於視丘的外側，貼著 external medullary lamina？",
+  "options": [
+   "Parafascicular nuclei",
+   "Midline nuclei",
+   "Thalamic reticular nucleus",
+   "Centromedian nuclei"
+  ],
+  "answer": 2,
+  "explain": "包在外面的是**視丘網狀核**（GABA）。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "板內核",
+   "中線",
+   "",
+   "板內核"
+  ]
+ },
+ {
+  "id": "na-stem-o21",
+  "source": "歷屆考古 106",
+  "num": 37,
+  "stem": "運動系統中，何種神經纖維主要興奮屈肌的運動神經元（flexor alpha motor neuron）？",
+  "options": [
+   "前庭脊髓纖維（vestibulospinal fiber）",
+   "紅核脊髓纖維（rubrospinal fiber）",
+   "内側網狀脊髓纖維（medial reticulospinal fiber）",
+   "外側網狀脊髓纖維（lateral reticulospinal fiber） &"
+  ],
+  "answer": 1,
+  "explain": "**紅核脊髓**興奮**屈肌**；前庭脊髓興奮伸肌。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "伸肌",
+   "",
+   "伸肌",
+   "抑制伸肌"
+  ]
+ },
+ {
+  "id": "na-stem-o39",
+  "source": "歷屆考古 106",
+  "num": 19,
+  "stem": "邊緣系統的構造中，何者具有「情緒中樞」或是「恐懼中樞」之稱？",
+  "options": [
+   "杏仁核（amygdala）",
+   "海馬回（hippocampal formation）",
+   "扣帶回（cingulate gyrus）",
+   "隔區（septal area）"
+  ],
+  "answer": 0,
+  "explain": "**杏仁核**：害怕、情緒。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "記憶",
+   "情緒和注意",
+   "酬賞"
+  ]
+ },
+ {
+  "id": "na-stem-o42",
+  "source": "歷屆考古 106",
+  "num": 25,
+  "stem": "下列哪兩種構造會透過視丘（thalamus）調控大腦的運動皮質？",
+  "options": [
+   "杏仁核與小腦",
+   "杏仁核與基底核",
+   "基底核（basal nuclei）與小腦（cerebellum）",
+   "杏仁核與海馬回"
+  ],
+  "answer": 2,
+  "explain": "**小腦和基底核**都不直接管肌肉，要經視丘告訴皮質。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "杏仁核不是",
+   "杏仁核不是",
+   "",
+   "都不是"
+  ]
+ },
+ {
+  "id": "na-stem-o66",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Anencephaly 是因為發育過程中哪個結構沒有關閉？",
+  "options": [
+   "前神經孔（anterior neuropore）",
+   "後神經孔（posterior neuropore）",
+   "腦室",
+   "神經嵴"
+  ],
+  "answer": 0,
+  "explain": "無腦兒：**前神經孔**沒關；脊柱裂：後神經孔。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "脊柱裂",
+   "無關",
+   "不是關閉的問題"
+  ]
+ },
+ {
+  "id": "na-stem-o67",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "背柱（posterior funiculus）位於？",
+  "options": [
+   "後正中溝與後外側溝之間",
+   "後外側溝與前外側溝之間",
+   "前正中裂與前外側溝之間",
+   "中央管周圍"
+  ],
+  "answer": 0,
+  "explain": "背柱在**後正中溝和後外側溝之間**。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "是外側索",
+   "是前索",
+   "是灰質"
+  ]
+ },
+ {
+  "id": "na-stem-o74",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "Preganglionic sympathetic neuron 位在下列哪個節段？",
+  "options": [
+   "T2",
+   "C1",
+   "L4",
+   "S2"
+  ],
+  "answer": 0,
+  "explain": "交感節前神經在 **T1–L2** 的外側角。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "太高",
+   "太低",
+   "是副交感"
+  ]
+ },
+ {
+  "id": "na-stem-o76",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "脊髓前角（anterior gray column）可分成三群，哪一群支配中軸（軀幹）肌肉？",
+  "options": [
+   "Medial",
+   "Lateral",
+   "Central"
+  ],
+  "answer": 0,
+  "explain": "前角**內側群管軀幹**，外側群管手腳。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "手腳",
+   "橫膈等"
+  ]
+ },
+ {
+  "id": "na-stem-o77",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "脊髓前角中央群的哪個節段形成膈神經（phrenic nerve）？",
+  "options": [
+   "C3-5",
+   "C1-5",
+   "L2-S1"
+  ],
+  "answer": 0,
+  "explain": "**C3、4、5** 膈神經讓你活著。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "太高",
+   "是下肢"
+  ]
+ },
+ {
+  "id": "na-stem-o26",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "「脊髓背柱 → 背核 → 背外側束 → Z 核 → 內側蹄系」這條傳遞下肢有意識本體覺的路，沒有經過下列何處？",
+  "options": [
+   "薄束（gracile fasciculus）",
+   "薄核",
+   "背外側束",
+   "背核（nucleus dorsalis, Clarke’s column）"
+  ],
+  "answer": 1,
+  "explain": "腳的「知道自己在哪」有一條路是在胸段的**背核換一次**，再到 Z 核；薄核主要傳摸得很細的觸覺，也幫忙傳一部分本體覺。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "有，就是背柱",
+   "",
+   "有經過",
+   "有經過"
+  ],
+  "note": "這題照授課內容。較早的課本和新的研究都說薄核也有參與下肢的本體覺，所以題目限定在這一條路。"
+ },
+ {
+  "id": "na-stem-o46",
+  "source": "歷屆考古 106",
+  "num": 7,
+  "stem": "以中腦橫切面觀，傳遞肛門（薦段）痛覺的神經纖維會分布在脊髓丘腦徑的",
+  "options": [
+   "最腹側",
+   "最背側",
+   "最內側",
+   "最外側"
+  ],
+  "answer": 1,
+  "explain": "中腦的脊髓丘腦徑：**薦段在最背側**，頸段在腹側。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "是頸段",
+   "",
+   "不是",
+   "在脊髓時才是最外側"
+  ]
+ },
+ {
+  "id": "na-stem-o49",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "下列何者與腦部的獎賞迴路（reward circuitry）最不相關？",
+  "options": [
+   "隔區（septal area）",
+   "伏隔核（nucleus accumbens）",
+   "杏仁核（amygdala）",
+   "腹側被蓋區（ventral tegmental area）"
+  ],
+  "answer": 0,
+  "explain": "獎賞核心：**VTA、伏隔核、杏仁核**；隔區只是旁邊幫忙。",
+  "tags": [
+   "腦幹和脊髓橫切：先認地標"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
  }
 ]

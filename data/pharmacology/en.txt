@@ -142,6 +142,9 @@ anti/px-anti-3	Why is once-daily gentamicin effective and less nephrotoxic?	Conc
 anti/px-anti-4	Two months into tuberculosis therapy, a patient cannot tell red from green. Which drug?	Isoniazid	Rifampin	Pyrazinamide	Ethambutol
 anti/px-anti-5	Acyclovir-resistant HSV most commonly lacks	reverse transcriptase	viral thymidine kinase	neuraminidase	human CYP450
 anti/px-anti-6	Which antiviral does NOT require phosphorylation?	Acyclovir	Ganciclovir	Foscarnet	Zidovudine
+anti/px-anti-7	An asthmatic taking theophylline is given an antibiotic. Which one is most likely to raise the theophylline level?	Ciprofloxacin	Moxifloxacin	Amoxicillin	Azithromycin
+anti/px-anti-8	Why are aminoglycosides inactive against anaerobes?	Anaerobes lack the 30S ribosome	Anaerobes have no cell wall	Anaerobes acetylate the drug	Uptake into the bacterium needs an oxygen-dependent transport system
+anti/px-anti-9	Why is imipenem given with cilastatin?	To block bacterial beta-lactamase	To block renal dehydropeptidase so the drug is not broken down	To help the drug enter the brain	To prevent allergy
 canc/px-canc-1	Which drug arrests cells in M phase because microtubules cannot depolymerize?	Paclitaxel	Vincristine	Etoposide	Methotrexate
 canc/px-canc-2	Leucovorin given 24 h after high-dose methotrexate serves to	speed drug entry into cancer cells	prevent vomiting	help renal excretion	supply reduced folate that bypasses DHFR in normal cells
 canc/px-canc-3	A testicular cancer patient on BEP develops dyspnea and bibasilar reticular shadows. Which drug?	Etoposide	Bleomycin	Cisplatin	Ondansetron

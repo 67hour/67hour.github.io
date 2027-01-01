@@ -136,5 +136,614 @@
    "不對。",
    "不夠。"
   ]
+ },
+ {
+  "id": "mk-rheu-o239",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列有關骨關節炎之組織病變，何者最早發生？",
+  "options": [
+   "軟骨基質流失(Loss of cartilage matrix)",
+   "軟骨下硬骨(Alterations to underlying bone of the cartilage)",
+   "軟骨表層剝離(Release of debris of cartilage)",
+   "骨贅形成(Development of osteophyte)"
+  ],
+  "answer": 0,
+  "explain": "退化性關節炎最早是**軟骨基質流失**。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "",
+   "後來才硬化",
+   "後來才剝落",
+   "更後來"
+  ]
+ },
+ {
+  "id": "mk-rheu-o240",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "依 ACR 膝骨關節炎的臨床與實驗室診斷標準，下列何者不是其中的項目？",
+  "options": [
+   "Age > 50 years",
+   "Crepitus",
+   "Rheumatoid factor < 1:40",
+   "ESR（Westergren）> 100 mm/hr"
+  ],
+  "answer": 3,
+  "explain": "OA 的 **ESR 要 <40**，太高要想發炎性。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-rheu-o241",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "依 Kellgren-Lawrence 分級，「minute osteophytes of doubtful clinical significance」屬於哪一級？",
+  "options": [
+   "Grade 1",
+   "Grade 2",
+   "Grade 3",
+   "Grade 4"
+  ],
+  "answer": 0,
+  "explain": "Kellgren–Lawrence：**1 可疑骨刺**、2 確定骨刺、3 間隙變窄、4 幾乎沒間隙。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "",
+   "確定骨刺",
+   "中度，間隙窄",
+   "嚴重"
+  ]
+ },
+ {
+  "id": "mk-rheu-o242",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "60 歲男性，163 公分、110 公斤，雙膝退化性關節炎。下列何種處置較不適當？",
+  "options": [
+   "給予膝護具保護膝關節",
+   "鼓勵病患爬樓梯，以訓練其股四頭肌力量",
+   "建議病患減輕體重",
+   "必要時給予非類固醇止痛藥，以減輕發炎與疼痛"
+  ],
+  "answer": 1,
+  "explain": "爬樓梯**膝蓋壓力是體重 3 倍**；改游泳、騎車、直腿抬高。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-rheu-o146",
+  "source": "歷屆考古 100",
+  "num": 73,
+  "stem": "Which of the following is the first radiographic sign for rheumatoid arthritis?",
+  "options": [
+   "Erosion of the metatarsophalangeal joint of the big toe",
+   "Joint space narrowing of the terminal interphalangeal joints.",
+   "Periarticular osteoporosis of carpal bone",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "類風濕 X 光最早：**關節旁骨質變淡**、軟組織腫；侵蝕是後來。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "後來才有",
+   "是退化性",
+   "",
+   "C 就是"
+  ],
+  "zh": "類風濕性關節炎最早的 X 光表現？",
+  "ozh": [
+   "大拇趾蹠趾關節侵蝕",
+   "末端指間關節間隙變窄",
+   "腕骨關節旁骨質疏鬆",
+   "以上皆非"
+  ],
+  "note": "原本的答案寫 D，但關節旁骨質疏鬆是公認最早的表現，改成 C。"
+ },
+ {
+  "id": "mk-rheu-o30",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Etanercept 可以產生抗風濕的效應，是因為：",
+  "options": [
+   "可抑制白血球之cAMP phosphodiesterase",
+   "可選擇性的抑制COX-2",
+   "可加強leukotriene的合成",
+   "可減低循環中活性TNF-alpha的濃度"
+  ],
+  "answer": 3,
+  "explain": "**Etanercept** 把 TNF-α 抓走。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "不是",
+   "是 celecoxib",
+   "不是",
+   ""
+  ]
+ },
+ {
+  "id": "mk-rheu-o126",
+  "source": "歷屆考古 100",
+  "num": 53,
+  "stem": "下列治療類風濕性關節炎的藥，何者可以口服？",
+  "options": [
+   "Tocilizumab",
+   "Certolizumab",
+   "Tofacitinib",
+   "Etanercept"
+  ],
+  "answer": 2,
+  "explain": "**Tofacitinib** 是小分子，可以吃（擋 JAK）；抗體類都要打針。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "打針，抗 IL-6 受體",
+   "打針，抗 TNF",
+   "",
+   "打針，抓 TNF"
+  ]
+ },
+ {
+  "id": "mk-rheu-o165",
+  "source": "歷屆考古 100",
+  "num": 31,
+  "stem": "下列何者是抗 IL-6 receptor 的單株抗體，可用於治療類風濕性關節炎？",
+  "options": [
+   "Rilonacept",
+   "Anakinra",
+   "Etanercept",
+   "Tocilizumab"
+  ],
+  "answer": 3,
+  "explain": "**Tocilizumab** 擋 IL-6 受體。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "抓 IL-1",
+   "擋 IL-1 受體",
+   "抓 TNF",
+   ""
+  ]
+ },
+ {
+  "id": "mk-rheu-o166",
+  "source": "歷屆考古 100",
+  "num": 32,
+  "stem": "下列何者是 IL-17A 抑制劑，可用來治療 psoriasis、ankylosing spondylitis？",
+  "options": [
+   "Infliximab",
+   "Secukinumab",
+   "Tocilizumab",
+   "Canakinumab"
+  ],
+  "answer": 1,
+  "explain": "**Secukinumab** 抗 **IL-17A**：乾癬、僵直性脊椎炎。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "抗 TNF",
+   "",
+   "抗 IL-6 受體",
+   "抗 IL-1β"
+  ]
+ },
+ {
+  "id": "mk-rheu-o145",
+  "source": "歷屆考古 100",
+  "num": 72,
+  "stem": "Which of the following is the most frequent site of involvement in gouty arthritis?",
+  "options": [
+   "Metatarsophalangeal joint of the big toe",
+   "Terminal interphalangeal joints",
+   "Styloid process of ulna",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "痛風最愛**大腳趾根（第一蹠趾關節）**。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "",
+   "是退化性、乾癬",
+   "是類風濕",
+   "A 就是"
+  ],
+  "zh": "痛風性關節炎最常侵犯？",
+  "ozh": [
+   "大拇趾蹠趾關節",
+   "末端指間關節",
+   "尺骨莖突",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "mk-rheu-o125",
+  "source": "歷屆考古 100",
+  "num": 52,
+  "stem": "Febuxostat治療痛風的作用機轉為何？",
+  "options": [
+   "促進uric acid被白血球吞噬",
+   "抑制hypoxanthine-guanine phosphoribosyltransferase",
+   "抑制xanthine oxidase",
+   "抑制uric acid在腎小管的再回收"
+  ],
+  "answer": 2,
+  "explain": "**Febuxostat、allopurinol** 擋 **xanthine oxidase**，少做尿酸。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "不是",
+   "不是",
+   "",
+   "是 probenecid"
+  ]
+ },
+ {
+  "id": "mk-rheu-o163",
+  "source": "歷屆考古 100",
+  "num": 28,
+  "stem": "下列何者具有促進尿酸排泄的作用？",
+  "options": [
+   "止痛劑量的 Aspirin",
+   "解熱劑量的 Aspirin",
+   "Allopurinol",
+   "Sulfinpyrazone"
+  ],
+  "answer": 3,
+  "explain": "**Sulfinpyrazone、probenecid** 幫忙排尿酸；低劑量 aspirin 反而留住。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "會留住尿酸",
+   "會留住尿酸",
+   "是少做尿酸",
+   ""
+  ]
+ },
+ {
+  "id": "mk-rheu-o164",
+  "source": "歷屆考古 100",
+  "num": 29,
+  "stem": "下列何種藥物最容易引起史蒂芬斯－強森症候群（Stevens-Johnson Syndrome）？",
+  "options": [
+   "Probenecid",
+   "Colchicine",
+   "Allopurinol",
+   "Febuxostat"
+  ],
+  "answer": 2,
+  "explain": "**Allopurinol**：HLA-B*5801 的人會 **SJS**，臺灣人用前先驗。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "少",
+   "拉肚子",
+   "",
+   "少，但心血管要小心"
+  ]
+ },
+ {
+  "id": "mk-rheu-o158",
+  "source": "歷屆考古 100",
+  "num": 9,
+  "stem": "有關骨質疏鬆的骨質密度檢查，何者錯誤？",
+  "options": [
+   "T 值 −1.0 以上表示正常",
+   "T 值 ≤−2.5 表示骨質疏鬆",
+   "T 值就是骨質密度的絕對值（g/cm²）",
+   "T 值的單位是標準差"
+  ],
+  "answer": 2,
+  "explain": "T 值是**和年輕人平均差幾個標準差**，不是密度本身。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-rheu-o148",
+  "source": "歷屆考古 100",
+  "num": 81,
+  "stem": "以下何者敘述錯誤？",
+  "options": [
+   "停經後婦女，由於體內雌激素急劇減少，osteoclast活性增強導致骨質加速流失，屬於Type I骨質疏鬆症",
+   "70歲以上女性或80歲以上男性，因osteoblast功能減退，鈣與維生素攝取不足，導致骨合成減少，屬於Type II骨質疏鬆症",
+   "類固醇藥物所引起的骨質疏鬆症屬於Type III骨質疏鬆症",
+   "骨質疏鬆症屬於局部的骨頭問題，因為骨質減少，骨組織的顯微結構變差，造成骨頭強度變差"
+  ],
+  "answer": 3,
+  "explain": "骨鬆是**全身**的病。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-rheu-o149",
+  "source": "歷屆考古 100",
+  "num": 82,
+  "stem": "有關骨質疏鬆症，以下何者敘述正確？",
+  "options": [
+   "疼痛是骨質疏鬆症的主要症狀",
+   "九成以上的台灣婦女一生中會發生一次脊柱體、髖部或腕部骨折",
+   "髖部骨折後的病人，一年後只有四到五成回復原本的行走能力",
+   "發生過骨鬆性骨折的病人，再次骨折的風險和一般人相同"
+  ],
+  "answer": 2,
+  "explain": "髖骨骨折一年後，**不到一半**能像以前那樣走，約兩成會死。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "沒斷不會痛",
+   "約三分之一",
+   "",
+   "高出好幾倍"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-rheu-o150",
+  "source": "歷屆考古 100",
+  "num": 83,
+  "stem": "有關骨密度檢查，以下何者敘述正確？",
+  "options": [
+   "雙能量X光吸收儀（DEXA）&骨骼代謝指標都是量測BMD的方法，也是診斷骨質疏鬆的方法",
+   "DEXA主要是量測axial bone，也就是spine & hip，其餘部位的測量值都不能採用",
+   "DEXA是用兩種不同能量的X光為射源來掃描受測部位，所以輻射暴露劑量比CXR還高",
+   "在接受骨鬆治療後的病人建議每兩年追蹤一次DEXA"
+  ],
+  "answer": 3,
+  "explain": "治療後大約**兩年**照一次 DXA。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "骨代謝指標不是密度",
+   "前臂也可以",
+   "輻射比胸部 X 光**低**",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-rheu-o151",
+  "source": "歷屆考古 100",
+  "num": 84,
+  "stem": "有關骨折風險評估，以下何者敘述正確？",
+  "options": [
+   "當FRAX資料顯示10年骨折風險在全身骨折機率高於20%以上或是髖部骨折機率達3%以上則是高風險群，應該積極介入治療",
+   "DEXA是測量單位面積內骨的量（g/cm2），T-score=（骨密度測量值-同年齡的人骨密度平均值）/標準差",
+   "Z-score=（骨密度測量值-年輕人的骨密度平均值）/標準差",
+   "T-score < −2.5 就是 severe osteoporosis"
+  ],
+  "answer": 0,
+  "explain": "FRAX **主要骨折 ≥20% 或髖部 ≥3%**：治療。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "",
+   "T 是和**年輕人**比",
+   "Z 是和**同年齡**比",
+   "還要加上骨折才叫嚴重"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-rheu-o152",
+  "source": "歷屆考古 100",
+  "num": 85,
+  "stem": "有關骨鬆治療，以下何者敘述正確？",
+  "options": [
+   "骨鬆的病人只要使用藥物治療就會有很好的療效",
+   "治療骨鬆的第一線用藥是anabolic藥物",
+   "Teriparatide是合成的人體副甲狀腺素片段（rhPTH 1-34），以一週一次方式給予",
+   "Teriparatide對osteoblast的刺激作用比osteoclast大進而達到骨質增生的目的"
+  ],
+  "answer": 3,
+  "explain": "**Teriparatide 每天打一點點** PTH：刺激造骨多過破骨。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "還要鈣、維 D、運動、防跌",
+   "多先用抗破骨的",
+   "是**每天**打",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-rheu-o153",
+  "source": "歷屆考古 100",
+  "num": 86,
+  "stem": "有關骨鬆用藥，以下何者敘述錯誤？",
+  "options": [
+   "Osteonecrosis of jaw和atypical femoral fracture是使用Bisphosphonate才會發生的不良反應",
+   "Denosumab是一種人類單株抗體，是RANKL inhibitor。因阻止RANKL活化而抑制osteoclast活化，所以可降低骨骼流失和增加骨密度",
+   "Raloxifene是選擇性雌激素受體調節劑（SERM），可預防及治療骨鬆，也不會增加breast cancer風險",
+   "腎功能很差（eGFR <30–35）的病人多半不用 Bisphosphonate；Denosumab 不靠腎排，可以考慮，但要先矯正低血鈣並追蹤"
+  ],
+  "answer": 0,
+  "explain": "**Denosumab 也會**下顎骨壞死、非典型股骨骨折。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 D 沒寫條件。Denosumab 在洗腎或末期腎病的人會造成**嚴重低血鈣**（美國 FDA 有黑框警語），所以補清楚。",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-rheu-o204",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列有關骨密度檢查的敘述何者不正確？",
+  "options": [
+   "BMD 之測定以 DXA 為黃金標準，且應測量 L-spine 或 hip；定量超音波 QUS 只宜當作初步篩檢",
+   "若T-score< -2.5 且合併有fragility fracture，可診斷為severe osteoporosis。Fragility fracture代表的是低能量創傷就導致骨折。",
+   "BMD 的單位是 g/cm³",
+   "停經前婦女或小孩之骨密度報告採用Z-score"
+  ],
+  "answer": 2,
+  "explain": "DXA 是「面積」密度：**g／cm²**。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mk-rheu-o205",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "使用FRAX來預測十年骨折風險，下列敘述何者不正確？",
+  "options": [
+   "世界衛生組織(WHO)依據台灣提供的流行病學統計數據，已為台灣人民量身打造一套骨折風險表估計算公式FRAX TAIWAN。",
+   "FRAX十年骨折風險預測採用了12項危險因子，包括年齡、性別、體重、身高、過去有否骨折、父母有否髖骨骨折等。",
+   "輸入資料後，電腦可運算出兩項機率數據：十年內髖骨骨折機率及十年內其他主要骨鬆性骨折機率。",
+   "若十年內骨折風險機率大於參考值，須再做骨密度檢查確認T-score< -2.5以確認需要治療。"
+  ],
+  "answer": 3,
+  "explain": "FRAX 高就**可以治療**，不一定要 T ≤ −2.5。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-rheu-o206",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列有關雙磷酸鹽（bisphosphonate）類藥物的敘述何者不正確？",
+  "options": [
+   "可抑制破骨細胞(osteoclast)的作用，通常做為第一線用藥，但須注意下顎骨缺血性壞死(osteonecrosis of jaw)、非典型骨折(atypical fracture)、及腎毒性等風險。",
+   "用於治療GIOP(類固醇引起的骨質疏鬆症)。",
+   "所謂的 drug holiday 是指使用數年後，評估風險較低時暫停藥物一段時間，以減少副作用",
+   "福善美Fosamax(Alendronate)為口服Bisphosphonate，每周吃一次，患者服藥順從性及持續性極佳。"
+  ],
+  "answer": 3,
+  "explain": "口服雙磷酸鹽要空腹、喝水、坐 30 分鐘，**很多人吃不久**。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-rheu-o207",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列有關肌少症和骨質疏鬆症的敘述，何者不正確？",
+  "options": [
+   "Sarcopenia和osteoporosis常常併行發生，有共同存在的危險因子",
+   "BMI>30是骨質疏鬆症的危險因子之一",
+   "維持血中Vit.D3濃度是一個可以預防sarcopenia的方式",
+   "骨質疏鬆症好發的骨折為脊椎壓迫性骨折、髖骨骨折及手腕骨折"
+  ],
+  "answer": 1,
+  "explain": "**太瘦**才是骨鬆的危險。",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-rheu-o208",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列有關骨質疏鬆的敘述，何者不正確？",
+  "options": [
+   "甲狀腺亢進或副甲狀腺亢進、類風濕性關節炎、長時間使用類固醇及活動減少，都可能造成繼發性骨質疏鬆",
+   "Forteo(Teriparatide)是人工合成的副甲狀腺素，可刺激osteoblast",
+   "Protos(Strontium ranelate)是鍶鹽，可刺激osteoblast，但無osteoclast抑制作用",
+   "Prolia(Denosumab)是一種RANKLinhibitor，可抑制osteoclast"
+  ],
+  "answer": 2,
+  "explain": "Strontium **兩邊都有**：幫造骨、擋破骨。（因心血管風險多已停用）",
+  "tags": [
+   "關節炎、痛風和骨質疏鬆"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
  }
 ]

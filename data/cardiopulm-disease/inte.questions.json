@@ -136,5 +136,1289 @@
    "",
    "不是主因。"
   ]
+ },
+ {
+  "id": "cd-inte-o12",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "關於間質性肺部疾病（interstitial lung disease）的敘述，下列何者正確?",
+  "options": [
+   "間質性肺部疾病為肺部間質（interstitium）發生病變的一群疾病，約包含 150 種不同疾病。",
+   "需要依據病史、影像學檢查、支氣管刷液（Bronchoalveolar lavage, BAL）分析或病理組織來幫助鑑別診斷。",
+   "疾病病因可分為 connective tissue disease、treatment (or drug) induced disease、primary disease、 occupational and environmental disease、idiopathic fibrotic disorders 有關。",
+   "有時需要臨床醫師、病理科醫師及影像診斷科醫師共同合作診斷",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "ILD：看**病史、HRCT、洗肺、切片**，三科一起討論。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "note": "回憶版答案寫 D，但前四句都對，改成 E。",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "cd-inte-o46",
+  "source": "歷屆考古 94",
+  "num": 8,
+  "stem": "Patients with interstitial lung disease do not have",
+  "options": [
+   "Reduced TLC",
+   "Reduced FEV1/FVC",
+   "Reduced FRC",
+   "Reduced RV"
+  ],
+  "answer": 1,
+  "explain": "ILD 是**限制型**：全部變小，但 FEV₁／FVC **正常或更高**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "間質性肺病病人不會有？",
+  "ozh": [
+   "TLC 下降",
+   "FEV₁／FVC 下降",
+   "FRC 下降",
+   "RV 下降"
+  ]
+ },
+ {
+  "id": "cd-inte-o112",
+  "source": "歷屆考古 100",
+  "num": 7,
+  "stem": "間質性肺病（interstitial lung disease）將導致？",
+  "options": [
+   "Decrease in lung compliance, decrease in diffusing capacity",
+   "Increase in lung compliance, decrease in diffusing capacity",
+   "Decrease in lung compliance, increase in diffusing capacity",
+   "Increase in lung compliance, Increase in diffusing capacity"
+  ],
+  "answer": 0,
+  "explain": "肺變硬：**順應性下降、擴散變差**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "肺氣腫",
+   "擴散不會變好",
+   "都相反"
+  ],
+  "zh": "間質性肺病會造成？",
+  "ozh": [
+   "肺順應性下降、擴散能力下降",
+   "順應性上升、擴散下降",
+   "順應性下降、擴散上升",
+   "兩者都上升"
+  ]
+ },
+ {
+  "id": "cd-inte-o47",
+  "source": "歷屆考古 94",
+  "num": 10,
+  "stem": "Patients with interstitial lung disease should not receive",
+  "options": [
+   "Steroid",
+   "O2 therapy",
+   "Lung transplantation",
+   "Radiotherapy"
+  ],
+  "answer": 3,
+  "explain": "放射線會**讓肺更纖維化**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "間質性肺病病人不應該接受？",
+  "ozh": [
+   "類固醇",
+   "氧氣",
+   "肺移植",
+   "放射治療"
+  ]
+ },
+ {
+  "id": "cd-inte-o57",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "Which one is not a character of hypersensitivity pneumonitis (HP)?",
+  "options": [
+   "Lymphocytic alveolitis with CD4 T cell predominance",
+   "Granulomatous pneumonitis",
+   "Chronic exposure of antigens will lead to progressive interstitial fibrosis",
+   "Complete recovery if antigen exposure ceases",
+   "Etiologies including microbial agent, animal proteins and chemicals"
+  ],
+  "answer": 0,
+  "explain": "過敏性肺炎洗出來是 **CD8⁺** 多（CD4：CD8 低）；類肉瘤才是 CD4⁺ 多。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪個不是過敏性肺炎的特徵？",
+  "ozh": [
+   "CD4⁺ 為主的淋巴球肺泡炎",
+   "肉芽腫性肺炎",
+   "長期接觸會進行性纖維化",
+   "不再接觸可以完全好",
+   "病因有微生物、動物蛋白、化學物"
+  ]
+ },
+ {
+  "id": "cd-inte-o122",
+  "source": "歷屆考古 100",
+  "num": 17,
+  "stem": "Honeycomb will develop in the following patients with pulmonary diseases, EXCEPT",
+  "options": [
+   "Coal workers’ pneumoconiosis",
+   "Aspiration pneumonia",
+   "Idiopathic pulmonary fibrosis",
+   "Asbestosis"
+  ],
+  "answer": 1,
+  "explain": "蜂窩肺是**長期纖維化**的最後；吸入性肺炎是急性。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不會變成蜂窩肺？",
+  "ozh": [
+   "煤礦工人塵肺",
+   "吸入性肺炎",
+   "特發性肺纖維化",
+   "石棉肺"
+  ]
+ },
+ {
+  "id": "cd-inte-o100",
+  "source": "歷屆考古",
+  "num": 37,
+  "stem": "矽肺症的肺部 X 光特徵為以下何者？",
+  "options": [
+   "雙中上肺野線狀陰影",
+   "雙中下肺野線狀陰影",
+   "雙中上肺野圓形陰影",
+   "雙中下肺野圓形陰影。"
+  ],
+  "answer": 2,
+  "explain": "矽肺：**圓的、在上面**；石棉：線狀、在下面。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "矽肺是圓的小結節，不是線",
+   "下肺野的線狀陰影是石棉肺",
+   "",
+   "矽肺在中上肺野"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "cd-inte-o56",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "Which one is not a clinical manifestation of asbestos-related diseases?",
+  "options": [
+   "Lung cancer",
+   "Pleural plaque",
+   "Pleural effusion",
+   "progressive massive fibrosis (PMF)",
+   "mesothelioma"
+  ],
+  "answer": 3,
+  "explain": "進行性大片纖維化（PMF）是**矽肺、煤礦**。石棉：肋膜斑、間皮瘤、肺癌。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是石棉相關疾病的表現？",
+  "ozh": [
+   "肺癌",
+   "肋膜斑",
+   "肋膜積液",
+   "進行性大片纖維化",
+   "間皮瘤"
+  ]
+ },
+ {
+  "id": "cd-inte-o102",
+  "source": "歷屆考古",
+  "num": 39,
+  "stem": "石棉除了塵肺症之外，也可能導致癌症。以下何種癌症與石棉有相關性？",
+  "options": [
+   "肺癌",
+   "間皮瘤",
+   "喉癌",
+   "以上皆是。"
+  ],
+  "answer": 3,
+  "explain": "石棉：**肺癌（最多）、間皮瘤、喉癌**。抽菸加乘。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "最多",
+   "最專一",
+   "也會",
+   ""
+  ]
+ },
+ {
+  "id": "cd-inte-o124",
+  "source": "歷屆考古 100",
+  "num": 19,
+  "stem": "The microscopic feature of golden brown, beaded rod with a translucent center engulfed by multinucleated giant cells can be observed in the lung lesion of",
+  "options": [
+   "Asbestosis",
+   "Sarcoidosis",
+   "Asthma",
+   "Atypical pneumonia"
+  ],
+  "answer": 0,
+  "explain": "金棕色、串珠狀、中間透明的桿子：**石棉小體**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "非乾酪肉芽腫",
+   "Charcot-Leyden 晶體",
+   "間質發炎"
+  ],
+  "zh": "金棕色、串珠狀、中央透明的桿狀物被多核巨細胞吞噬，見於？",
+  "ozh": [
+   "石棉肺",
+   "類肉瘤",
+   "氣喘",
+   "非典型肺炎"
+  ]
+ },
+ {
+  "id": "cd-inte-o123",
+  "source": "歷屆考古 100",
+  "num": 18,
+  "stem": "Concentric hyalinized collagen scar surrounded by eggshell calcification is a characteristic pathologic change in the patients with",
+  "options": [
+   "Sarcoidosis",
+   "Lung abscess",
+   "Silicosis",
+   "Organizing pneumonia"
+  ],
+  "answer": 2,
+  "explain": "同心圓洋蔥樣玻璃化疤、**蛋殼樣鈣化**：矽肺。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "偶爾蛋殼鈣化，但沒有這種疤",
+   "空洞有水位",
+   "",
+   "氣道裡長肉芽"
+  ],
+  "zh": "同心圓玻璃化膠原疤，外圍蛋殼樣鈣化，是哪個病？",
+  "ozh": [
+   "類肉瘤",
+   "肺膿瘍",
+   "矽肺症",
+   "機化性肺炎"
+  ]
+ },
+ {
+  "id": "cd-inte-o145",
+  "source": "歷屆考古",
+  "num": 48,
+  "stem": "有關間質性肺部疾病(interstitial lung disease)的診斷工具，下列何者敘述不正確?",
+  "options": [
+   "釐清病人病史有助於鑑別診斷，如抽菸好發特發性肺纖維化(Idiopathic pulmonary fibrosis)。",
+   "血清學檢驗有助於診斷病患是否為 connective tissue disease 所造成的間質性肺部疾病。",
+   "High-resolution computed tomographic(HRCT) imaging 為影像診斷間質性肺病的 golden standard。",
+   "支氣管刷液(Bronchoalveolar lavage, BAL)可見 positive periodic acid-Schiff staining of the sediment 和 alveolar macrophage，且 HRCT 符合肺蛋白質沉澱質(Pulmonary alveolar proteinosis)診斷，但仍一定需要病理組織證實才可以確診。",
+   "若已符合 Idiopathic pulmonary fibrosis 臨床診斷標準，則不一定需要病理組織證實確診。"
+  ],
+  "answer": 3,
+  "explain": "肺蛋白沉積症**洗肺像牛奶、PAS 陽性**加上 CT（鋪路石樣）就能診斷，不一定要切片。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o146",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "有關放射性肺炎(Radiation pneumonitis)之間質性肺部疾病，下列何者敘述正確?",
+  "options": [
+   "肺部纖維化位置和放射部位(radiation port)相符。",
+   "則肺部傷害程度和放射劑量成正比。",
+   "可為急性或慢性表現",
+   "急性期多在放射治療結束後 1 到 6 個月內；慢性的纖維化多在 6 個月之後",
+   "以上皆是。"
+  ],
+  "answer": 4,
+  "explain": "放射性肺炎：**照哪裡壞哪裡**，劑量愈高愈嚴重。**1～6 個月**是急性發炎（咳、喘、低燒，類固醇有效），**6 個月後**是慢性纖維化。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   "對",
+   ""
+  ],
+  "note": "原題的 D 寫「慢性較常見，在 6 週到 6 個月內」。那個時間是急性期，所以改對，答案才會是「以上皆是」。"
+ },
+ {
+  "id": "cd-inte-o168",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "關於 diffuse parenchymal lung disease，下列何者不屬於有已知原因（with known causes）？",
+  "options": [
+   "Radiotherapy associated pneumonia",
+   "Lymphangitic carcinomatosis",
+   "Acute interstitial pneumonia",
+   "Bird fancier’s disease",
+   "SLE associated non-specific interstitial pneumonia"
+  ],
+  "answer": 2,
+  "explain": "**AIP（急性間質性肺炎）** 找不到原因；放療、養鳥、SLE 都有原因。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "瀰漫性肺實質病中，哪個不屬於已知原因？",
+  "ozh": [
+   "放療相關肺炎",
+   "淋巴管癌擴散",
+   "急性間質性肺炎",
+   "養鳥人的病",
+   "SLE 相關 NSIP"
+  ]
+ },
+ {
+  "id": "cd-inte-o169",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "關於 Idiopathic pulmonary fibrosis 下列說明何者不正確?",
+  "options": [
+   "不建議使用類固醇等抗發炎藥物",
+   "Nintedanib 是一種 tyrosine kinase inhibitor 可以減少急性發作與惡化",
+   "診斷年齡多大於 50 歲以上",
+   "Pirfenidone 抑制 TGF-beta，可以減緩肺功能的下降",
+   "以上皆正確"
+  ],
+  "answer": 4,
+  "explain": "IPF：**不用類固醇**；**nintedanib、pirfenidone** 讓它變慢。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   "對",
+   ""
+  ]
+ },
+ {
+  "id": "cd-inte-o170",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "下列的高解析度電腦斷層表現，不屬於 Idiopathic pulmonary fibrosis（usual interstitial pneumonia） 的典型特徵？",
+  "options": [
+   "Subpleural reticular infiltration",
+   "Honey combing with or without traction bronchiectasis",
+   "Profuse micronodules",
+   "Bibasilar predominance",
+   "以上皆正確"
+  ],
+  "answer": 2,
+  "explain": "UIP：**肋膜下、肺底、網狀、蜂窩、牽引性支擴**。很多小結節要想過敏性肺炎、類肉瘤。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "cd-inte-o43",
+  "source": "歷屆考古 94",
+  "num": 5,
+  "stem": "Which one is not correct about granulomatosis with polyangiitis (GPA, Wegener's granulomatosis)?",
+  "options": [
+   "C-ANCA: more than 80% Wegener’s granulomatosis",
+   "P-ANCA: fewer than 10% Wegener’s granulomatosis",
+   "Necrotizing granulomatous vasculitis of large vessels without associated infection",
+   "Inflammatory infiltrate with neutrophils, lymphocytes and giant cells"
+  ],
+  "answer": 2,
+  "explain": "GPA 打的是**小到中血管**，不是大血管；c-ANCA（PR3）。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於肉芽腫性多血管炎（GPA），哪句不對？",
+  "ozh": [
+   "超過 80% 有 c-ANCA",
+   "少於 10% 有 p-ANCA",
+   "大血管的壞死性肉芽腫血管炎，沒有感染",
+   "有發炎細胞浸潤"
+  ]
+ },
+ {
+  "id": "cd-inte-o45",
+  "source": "歷屆考古 94",
+  "num": 7,
+  "stem": "Which is not correct about diffuse alveolar hemorrhage in granulomatosis with polyangiitis (GPA)?",
+  "options": [
+   "Progressive dyspnea and anemia",
+   "Hemoptysis：absent in about 1/3 of patients",
+   "Deteriorate rapidly and respiratory failure",
+   "Mortality rate of 5%"
+  ],
+  "answer": 3,
+  "explain": "瀰漫性肺泡出血很兇，死亡率**遠高於 5%**；三分之一不咳血。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "GPA 的瀰漫性肺泡出血，哪句不對？",
+  "ozh": [
+   "越來越喘、貧血",
+   "約三分之一沒有咳血",
+   "很快惡化到呼吸衰竭",
+   "死亡率 5%"
+  ]
+ },
+ {
+  "id": "cd-inte-o93",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "The following subtypes of pulmonary hypertension are associated with hypoxemic lung disease, except?",
+  "options": [
+   "interstitial lung disease",
+   "sleep-disordered breathing",
+   "collagen vascular disease",
+   "chronic exposure to high altitude",
+   "chronic obstructive lung disease."
+  ],
+  "answer": 2,
+  "explain": "膠原血管病（硬皮症）是**第一類**（動脈本身）；其他是缺氧造成的第三類。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "下列肺高壓都和缺氧性肺病有關，除了？",
+  "ozh": [
+   "間質性肺病",
+   "睡眠呼吸障礙",
+   "膠原血管疾病",
+   "長期高海拔",
+   "COPD"
+  ]
+ },
+ {
+  "id": "cd-inte-o139",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "Which of the following description about pulmonary hypertension is incorrect?",
+  "options": [
+   "Diagnosed by angiography in exercise PAP > 30mm Hg with normal mean PCWP and LVEDP <15mm Hg.",
+   "Include pulmonary arterial hypertension, pulmonary venous hypertension, or associated with hypoxemic lung disease, or due to chromic thromboembolic disease.",
+   "When disease progression, increased pulmonary arterial pressure and pulmonary venous resistance with decline in cardiac output.",
+   "Pulmonary arterial obstruction by vascular endothelial proliferation and vascular remodeling.",
+   "Characteristic pathological finding including plexiform lesion formation."
+  ],
+  "answer": 0,
+  "explain": "診斷要做**右心導管**，看**休息時**的平均肺動脈壓，不看運動、也不是血管攝影。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於肺高壓，哪句不對？",
+  "ozh": [
+   "以血管攝影看運動時肺動脈壓 >30 診斷",
+   "包含動脈型、靜脈型、缺氧性、慢性血栓",
+   "惡化時肺動脈壓和阻力上升、心輸出量下降",
+   "血管內皮增生和重塑造成阻塞",
+   "特徵病理有叢狀病灶"
+  ],
+  "note": "現在的定義是休息時平均肺動脈壓 **>20 mmHg**（以前是 ≥25）。"
+ },
+ {
+  "id": "cd-inte-o17",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "What is the most common chest X-ray finding in patients with pulmonary embolism (PE)?",
+  "options": [
+   "Nonspecific",
+   "Westermark’s sign",
+   "Palla's sign",
+   "Hampton's hump",
+   "Fleischner sign"
+  ],
+  "answer": 0,
+  "explain": "PE 的 X 光**多半正常或沒有特異性**；Westermark、Hampton 都少見。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "少見，血管變少",
+   "少見，肺動脈變大",
+   "少見，楔形梗塞",
+   "少見，肺動脈變粗"
+  ],
+  "zh": "肺栓塞病人胸部 X 光最常見的是？",
+  "ozh": [
+   "沒有特異性",
+   "Westermark 徵",
+   "Palla 徵",
+   "Hampton 駝峰",
+   "Fleischner 徵"
+  ],
+  "note": "回憶版答案寫 B，但 Westermark 徵只有少數人有，改成 A。"
+ },
+ {
+  "id": "cd-inte-o41",
+  "source": "歷屆考古 94",
+  "num": 3,
+  "stem": "Which one is not the Pathophysiology (Virchow’s triad) of pulmonary embolism?",
+  "options": [
+   "Decreased pulmonary capillary permeability",
+   "Venous stasis",
+   "Vascular wall injury",
+   "Alterations in coagulation"
+  ],
+  "answer": 0,
+  "explain": "Virchow 三個：**血流慢、血管傷、容易凝血**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是肺栓塞的 Virchow 三要素？",
+  "ozh": [
+   "肺微血管通透性下降",
+   "靜脈血流慢",
+   "血管壁受傷",
+   "凝血改變"
+  ]
+ },
+ {
+  "id": "cd-inte-o42",
+  "source": "歷屆考古 94",
+  "num": 4,
+  "stem": "Which one is the criterion standard test for PE?",
+  "options": [
+   "Radiocontrast venography",
+   "CT",
+   "MRI",
+   "Pulmonary angiography"
+  ],
+  "answer": 3,
+  "explain": "最準的標準是**肺血管攝影**，但要插管；**臨床上先做 CT 血管攝影（CTPA）**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "是看腳",
+   "現在的第一線，但不是傳統黃金標準",
+   "較慢",
+   ""
+  ],
+  "zh": "肺栓塞的標準（criterion standard）檢查是？",
+  "ozh": [
+   "靜脈攝影",
+   "CT",
+   "MRI",
+   "肺血管攝影"
+  ],
+  "note": "回憶版答案寫 B（CT）；依課本，黃金標準是肺血管攝影，臨床首選是 CTPA。看題目問的是「標準」還是「先做什麼」。"
+ },
+ {
+  "id": "cd-inte-o137",
+  "source": "歷屆考古",
+  "num": 36,
+  "stem": "Which of the following descriptions about pulmonary embolism (PIOPED II study) is incorrect?",
+  "options": [
+   "Recommend stratification of all patients with suspected pulmonary embolism according to an objective clinical probability assessment and a D-dimer should be measured by ELISA.",
+   "Combination of a negative D-dimer with a low or moderate clinical probability can safely exclude a pulmonary embolism in many patients.",
+   "In patients with discordant findings of clinical assessment and CT angiogram/CT venogram, further evaluation may be necessary.",
+   "Patient lacks the classic signs and symptoms, the probability is very low",
+   "Simplified Algorithm: Pretest probability, D-Dimer, +/- CT angiography"
+  ],
+  "answer": 3,
+  "explain": "沒有典型症狀**不代表機率低**，要用 Wells 算。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於肺栓塞的 PIOPED II 建議，哪句不對？",
+  "ozh": [
+   "先評估臨床機率，用 ELISA 測 D-dimer",
+   "D-dimer 陰性＋低或中機率可安全排除",
+   "臨床和 CT 不一致時要再檢查",
+   "沒有典型症狀，機率就很低",
+   "簡化流程：檢查前機率、D-dimer、CT"
+  ]
+ },
+ {
+  "id": "cd-inte-o138",
+  "source": "歷屆考古",
+  "num": 37,
+  "stem": "Which of the following description about pulmonary thromboembolism is incorrect?",
+  "options": [
+   "Risk factor included obesity",
+   "Most frequently origin from deep venous thrombosis of uterine and prostatic veins",
+   "Symptoms may mimicking pneumonia, heart failure, or asthma",
+   "Dyspnea is the most frequent symptom",
+   "Pretest probability should be assessed (Wells score or Geneva score)"
+  ],
+  "answer": 1,
+  "explain": "血塊最多從**腳的深層靜脈**（膝蓋以上）來。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於肺栓塞，哪句不對？",
+  "ozh": [
+   "肥胖是危險因子",
+   "最常來自子宮和攝護腺靜脈",
+   "症狀可像肺炎、心衰竭、氣喘",
+   "最常見症狀是喘",
+   "檢查前機率要看風險因子"
+  ]
+ },
+ {
+  "id": "cd-inte-o147",
+  "source": "歷屆考古 103",
+  "num": 4,
+  "stem": "Which of the following statements about the serum D-dimer test for pulmonary embolism (PE) is incorrect?",
+  "options": [
+   "Not specific for PE",
+   "High positive predictive value",
+   "Elevated in more than 90% of patients with PE",
+   "Reflects breakdown of fibrin by plasmin and endogenous thrombolysis",
+   "Inadequate for hospitalized patients with sepsis"
+  ],
+  "answer": 1,
+  "explain": "D-dimer 好在**陰性可以排除**（陰性預測值高），陽性沒什麼用。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 D-dimer，哪句不對？",
+  "ozh": [
+   "對 PE 不專一",
+   "陽性預測值很高",
+   "超過 90% 的 PE 會上升",
+   "反映 plasmin 分解纖維蛋白",
+   "敗血症住院病人不適合用"
+  ]
+ },
+ {
+  "id": "cd-inte-o225",
+  "source": "歷屆考古 103",
+  "num": 21,
+  "stem": "關於下肢靜脈血栓合併肺栓塞，何者正確？",
+  "options": [
+   "經過適當藥物治療，約有75 %患者可恢復正常肺部血流，不需再長期吃藥",
+   "肺部 X 光可早期偵測肺栓塞",
+   "肺栓塞的特異性心電圖變化 S1Q3T3，一旦出現即可確診肺栓塞",
+   "右心室功能缺損（RV failure），為肺栓塞很重要的預後指標，一旦出現，患者預後不良"
+  ],
+  "answer": 3,
+  "explain": "PE 預後看**右心撐不撐得住**（血壓、troponin、超音波）。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "至少抗凝三個月",
+   "多半正常",
+   "少見，也不專一",
+   ""
+  ]
+ },
+ {
+  "id": "cd-inte-o39",
+  "source": "歷屆考古 94",
+  "num": 1,
+  "stem": "Which one is not among the criteria for acute lung injury and ARDS?",
+  "options": [
+   "Acute onset of respiratory dysfunction",
+   "Bilateral diffuse pulmonary infiltrates on chest x-ray",
+   "Pulmonary artery occlusion pressure lower than 18mm Hg or absence of clinical signs of left ventricular failure",
+   "PaO2/FiO2 ratio lower than 200 (acute lung injury) or lower than 300 (ARDS) torr"
+  ],
+  "answer": 3,
+  "explain": "ARDS：PaO₂／FiO₂ **≤300**；≤200 中度、≤100 重度。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪個不是 ALI 和 ARDS 的標準？",
+  "ozh": [
+   "急性呼吸功能異常",
+   "兩側瀰漫浸潤",
+   "肺動脈楔壓 <18 或沒有左心衰竭",
+   "P／F <200 是 ALI、<300 是 ARDS"
+  ],
+  "note": "2012 年 Berlin 定義已經沒有 ALI 這個名稱，改分輕中重度。"
+ },
+ {
+  "id": "cd-inte-o40",
+  "source": "歷屆考古 94",
+  "num": 2,
+  "stem": "Which one is not the pathophysiology of ARDS？",
+  "options": [
+   "Increased pulmonary capillary permeability",
+   "Increased lung compliance",
+   "Large right-to-left shunt (typically 25% to 50%)",
+   "Pulmonary hypertension"
+  ],
+  "answer": 1,
+  "explain": "ARDS 肺變**硬**：順應性**下降**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是 ARDS 的病生理？",
+  "ozh": [
+   "肺微血管通透性上升",
+   "肺順應性上升",
+   "大量右到左分流（25–50%）",
+   "肺高壓"
+  ]
+ },
+ {
+  "id": "cd-inte-o115",
+  "source": "歷屆考古 100",
+  "num": 10,
+  "stem": "Which of the following microscopic findings is usually to be found in acute alveolar injury?",
+  "options": [
+   "Noncaseating granuloma",
+   "Type II pneumocyte hyperplasia",
+   "Mucus gland hypertrophy",
+   "Bronchial smooth muscle hypertrophy"
+  ],
+  "answer": 1,
+  "explain": "急性肺泡傷害後，**第二型肺泡細胞增生**來補。早期是玻璃膜。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "類肉瘤",
+   "",
+   "慢性支氣管炎",
+   "氣喘"
+  ],
+  "zh": "急性肺泡傷害常見哪種顯微鏡變化？",
+  "ozh": [
+   "非乾酪肉芽腫",
+   "第二型肺泡細胞增生",
+   "黏液腺肥大",
+   "支氣管平滑肌肥大"
+  ]
+ },
+ {
+  "id": "cd-inte-o116",
+  "source": "歷屆考古 100",
+  "num": 11,
+  "stem": "Which of the following is not one of the etiologies to develop acute respiratory distress syndrome?",
+  "options": [
+   "Diffuse pulmonary infection",
+   "Pulmonary contusion",
+   "Asbestosis",
+   "Paraquat intoxication"
+  ],
+  "answer": 2,
+  "explain": "石棉肺是**慢慢**纖維化，不會急性 ARDS。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個不是 ARDS 的病因？",
+  "ozh": [
+   "瀰漫性肺部感染",
+   "肺挫傷",
+   "石棉肺",
+   "巴拉刈中毒"
+  ]
+ },
+ {
+  "id": "cd-inte-o89",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "關於 ARDS(Acute Respiratory Distress Syndrome)的臨床表現，下列何者錯誤？",
+  "options": [
+   "病情變化迅速，病患常呈現呼吸困難，心跳急速與盜汗的現象",
+   "根據肺部組織病理上的變化，可分成三個時期：Exudative phase, Proliferative phase and Fibrotic phase",
+   "病患動脈血液氣體檢查，在疾病早期主要的變化是二氧化碳上升(Hypercapnia)，呈現急性呼吸性酸血症(Acute respiratory acidosis)的現象",
+   "病患也可能出現其他全身性異常，例如低血壓、彌漫性血管內凝血反應等(Disseminated intravascular coagulation, DIC)。"
+  ],
+  "answer": 2,
+  "explain": "早期是**低血氧＋過度換氣**：CO₂ **低**、呼吸性鹼中毒。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o90",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "關於 ARDS(Acute Respiratory Distress Syndrome)的發生原因與預後變化，下列何者錯誤？",
+  "options": [
+   "ARDS 在肺部病理組織上的變化可分成三個時期(Exudative, Proliferative and Fibrotic phases)。當病患進入第三個時期 Fibrotic phase，表示病情緩解，進入完全復原的階段",
+   "除了嚴重肺炎造成直接的組織傷害會導致 ARDS，肺部以外的問題例如大量輸血、胰臟炎等也可能形成肺部損傷，造成如 ARDS 的併發症",
+   "嚴重敗血症(Sepsis)常是導致 ARDS 的原因之一，其中如果病患同時有酗酒(Alcoholism)的情形，發生 ARDS 的機率更高",
+   "ARDS 會致死，多半由於其發生的潛在原因(Underlying cause)或持續產生的併發症如敗血症 Sepsis 等）所致，較少單純因為呼吸衰竭(Respiratory failure)本而身造成死亡。"
+  ],
+  "answer": 0,
+  "explain": "纖維化期是**壞消息**：肺硬掉、要用呼吸器很久。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o91",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "關於 ARDS (Acute Respiratory Distress Syndrome)的治療，下列何者錯誤？",
+  "options": [
+   "最重要的原則是及早確定並治療其潛在病因（如敗血症、大量輸血、嚴重創傷等等）",
+   "治療 ARDS 同時也必須儘量預防各種併發症的出現，如靜脈栓塞(Venous thromboembolism)、腸胃道出血(Gastrointestinal bleeding)等等",
+   "在機械性通氣(Mechanical ventilation)即呼吸器的使用上，因為病患嚴重的肺部損傷，因此比一般呼吸衰竭的情況需要採用更高的潮氣換氣量(high tidal volume ventilation)",
+   "在維持足夠的血壓與重要器官的灌流量下(Perfusion of critical organs)，應避免過多的水分攝取，有助於減輕肺水腫的程度。"
+  ],
+  "answer": 2,
+  "explain": "ARDS 要**小潮氣量：每公斤 6 mL，公斤數用身高算的預測體重**，不是實際體重；平台壓 ≤30 cmH₂O。大的會把肺撐破。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o110",
+  "source": "歷屆考古 100",
+  "num": 5,
+  "stem": "下列何者的增加，將導致 non-cardiogenic pulmonary edema？",
+  "options": [
+   "Filtration coefficient",
+   "Capillary hydrostatic pressure",
+   "Capillary osmotic pressure",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "非心因性水腫是**血管漏**：過濾係數變大。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "",
+   "是心因性",
+   "會把水拉住",
+   "A 對"
+  ]
+ },
+ {
+  "id": "cd-inte-o172",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "關於 Non-cardiogenic pulmonary edema 的敘述，下列何者錯誤？",
+  "options": [
+   "測量病患的 pulmonary capillary wedge pressure，不常呈現偏高的數值（<18 mmHg）",
+   "有時候會合併 cardiogenic pulmonary edema",
+   "嚴重胰臟炎（pancreatitis）時也可能引起 Non-cardiogenic pulmonary edema",
+   "當血液中白蛋白偏低時（hypoalbuminemia），幾乎都會造成肺水腫"
+  ],
+  "answer": 3,
+  "explain": "白蛋白低**單獨很少**造成肺水腫。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-inte-o173",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "關於 ARDS 的敘述，下列何者錯誤",
+  "options": [
+   "採用 Permissive Hypercapnia 的時機，需注意是否存在禁忌症，例如腦水腫（cerebral edema）時應避免",
+   "最重要的原則是及早確定病治療其潛在病因（如敗血症、大量出血、嚴重創傷等等），以及避免各種併發症的發生",
+   "根據西元 2012 年對於 ARDS 的定義（2012, The Berlin Definition of ARDS），只 PaO2/FiO2 的比值少於 300 就可以確定為 mild ARDS，因此肺癌造成的肺部塌陷所引起的血氧低下，亦可認定為 ARDS",
+   "ARDS 會導致死亡，多半由於其發生的潛在原因（Underlying cause）或後續所產生的併發症 （如敗血症 Sepsis 等）所致，較少單純因為呼吸衰竭（Respiratory failure）本身而造成死亡"
+  ],
+  "answer": 2,
+  "explain": "還要**兩側浸潤、一週內、不是心臟、PEEP ≥5**。肺塌掉不算。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o166",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "如果一個化學物質的水溶差，較可能造成以下何種病變?",
+  "options": [
+   "上呼吸道刺激，如氣管炎",
+   "上呼吸道刺激，如肺水腫",
+   "下呼吸道刺激，如氣管炎",
+   "下呼吸道刺激，如肺水腫",
+   "全呼吸道刺激，如肺炎"
+  ],
+  "answer": 3,
+  "explain": "**不溶於水**的氣體（光氣、NO₂）會跑到底，幾小時後肺水腫。溶於水的（氨、SO₂）刺激眼鼻喉。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "是水溶性高的",
+   "上呼吸道不會肺水腫",
+   "氣管炎多在上面",
+   "",
+   "不是全部"
+  ]
+ },
+ {
+  "id": "cd-inte-o59",
+  "source": "歷屆考古",
+  "num": 27,
+  "stem": "50 歲男性車禍大量失血，給予大量血液製劑，輸血 2～3 小時後突然發燒、嚴重低血氧，兩側肺部浸潤，心臟不大。最可能的診斷是？",
+  "options": [
+   "Acute respiratory distress syndrome",
+   "Transfusion related acute lung injury",
+   "Congestive heart failure",
+   "Acute renal failure"
+  ],
+  "answer": 1,
+  "explain": "輸血 **6 小時內**喘、發燒、兩側白、心臟不大：**TRALI**。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "TRALI 更貼切：和輸血時間有關",
+   "",
+   "心臟會大、BNP 高",
+   "不會這樣"
+  ]
+ },
+ {
+  "id": "cd-inte-o53",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "Which one is not a clinical manifestation of primary spontaneous pneumothorax?",
+  "options": [
+   "often occurring in 3rd to 4th decades of life",
+   "often occurring in thin people",
+   "Male predominance",
+   "Smoking is a risk",
+   "often occurring on exertion"
+  ],
+  "answer": 4,
+  "explain": "原發性自發性氣胸：**高瘦男生、抽菸，多半在休息時**發生。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪個不是原發性自發性氣胸的表現？",
+  "ozh": [
+   "常在 20 到 40 歲",
+   "常見於瘦的人",
+   "男性多",
+   "抽菸是危險因子",
+   "常在用力時發生"
+  ]
+ },
+ {
+  "id": "cd-inte-o54",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "Which one is incorrect about secondary spontaneous pneumothorax?",
+  "options": [
+   "COPD is the most common cause",
+   "Observation only is appropriate on most occasions",
+   "Persistent air-leak is common even following chest tube drainage",
+   "Surgical consultation is needed if air-leak persisted longer than 10 days",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "次發性（COPD）肺本來就差，**多半要放管**，不能只觀察。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "關於次發性自發性氣胸，哪句不對？",
+  "ozh": [
+   "COPD 最常見",
+   "多數情況只觀察就好",
+   "放管後持續漏氣很常見",
+   "漏氣超過 10 天要找外科",
+   "以上皆非"
+  ],
+  "note": "回憶版答案寫 C，但持續漏氣在 COPD 確實常見，錯的是「只觀察」，改成 B。"
+ },
+ {
+  "id": "cd-inte-o70",
+  "source": "歷屆考古 94",
+  "num": 40,
+  "stem": "關於 Tension Pneumothorax，下列何者為非？",
+  "options": [
+   "臨床上可見呼吸困窘、發紺、心跳急速、聽診呼吸聲降低",
+   "必須照 CXR 後，方能得到診斷，處理",
+   "需立即以大號針頭或胸管引流",
+   "使用 high PEEP（Positive end expiratory pressure）呼吸器為其原因之一",
+   "Mediastinum shift to contralateral side"
+  ],
+  "answer": 1,
+  "explain": "張力性氣胸**看人就要動手**，不等 X 光。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o84",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which one of the following patients with spontaneous pneumothorax is indicated for surgical treatment?",
+  "options": [
+   "recurrent",
+   "persisted atelectasis",
+   "prolong air-leakage",
+   "pneumohemothorax",
+   "All of above."
+  ],
+  "answer": 4,
+  "explain": "**復發、一直漏氣、肺撐不開、有血、兩側**：開刀。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "要",
+   "要",
+   "要",
+   "要",
+   ""
+  ],
+  "zh": "自發性氣胸哪種要開刀？",
+  "ozh": [
+   "復發",
+   "肺一直張不開",
+   "漏氣很久",
+   "合併血胸",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "cd-inte-o19",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "肋骨骨折是胸腔外傷最常見的傷害，關於肋骨骨折下列敘述，何者為非？",
+  "options": [
+   "常見於胸壁鈍挫傷",
+   "最常斷裂在第 4 到第 10 根肋骨",
+   "若是斷裂在第 8 到第 12 根肋骨，要注意是否有腹腔內臟器受到傷害",
+   "最常見的斷裂處在肋骨與椎骨交界處",
+   "若是第 1、2 根肋骨骨折，常合併有鎖骨或肩胛骨骨折。"
+  ],
+  "answer": 3,
+  "explain": "肋骨最常斷在**側面、後外角**，不是和脊椎接的地方。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-inte-o18",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "胸部創傷患者之開胸手術適應症，下列敘述何者為非？",
+  "options": [
+   "大量胸腔出血以致血壓不穩者（Initial chest tube output of 1500 ml, or of 300ml/Hr for 3 hours）",
+   "明顯穿刺傷（Penetrating trauma)或創傷性胸腔破開（Traumatic thoracotomy）",
+   "肋骨骨折（< 3 根），無氣血胸",
+   "大量漏氣合併呼吸衰竭（Air leak with respiratory distress）或氣管/支氣管斷裂（Tracheal or bronchial disruption)",
+   "食道破裂（Esophageal perforation）或橫膈膜破裂（Diaphragmatic perforation）"
+  ],
+  "answer": 2,
+  "explain": "三根以下、沒有氣血胸：**止痛、教他深呼吸**就好。",
+  "tags": [
+   "肺栓塞、ARDS、間質性肺病、氣胸"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
  }
 ]

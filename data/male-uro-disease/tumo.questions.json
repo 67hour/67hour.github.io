@@ -113,5 +113,336 @@
    "",
    "看量多少。"
   ]
+ },
+ {
+  "id": "mu-tumo-o87",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "The fascia that lies between the bladder/prostate and rectum is?",
+  "options": [
+   "Colles’ fascia",
+   "Scarpa’s fascia",
+   "Denonvilliers’ fascia",
+   "Endopelvic fascia"
+  ],
+  "answer": 2,
+  "explain": "**Denonvilliers 筋膜**隔開攝護腺、膀胱和直腸，攝護腺癌不容易穿過去。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "會陰淺層",
+   "腹壁淺層",
+   "",
+   "骨盆側壁"
+  ],
+  "zh": "膀胱、攝護腺和直腸之間的筋膜是？"
+ },
+ {
+  "id": "mu-tumo-o75",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "病人在 cystography 檢查中，發現顯影劑跑到腸子和腸子中間，最可能的診斷為下列何者?",
+  "options": [
+   "Bladder-intestinal fistula",
+   "Intraperitoneal bladder rupture",
+   "Extraperitoneal bladder rupture",
+   "Bladder-vagina fistula"
+  ],
+  "answer": 1,
+  "explain": "顯影劑跑到**腸子之間**：膀胱頂破、進腹腔，**要開刀**。腹膜外的像火焰，插尿管就好。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "會跑進腸子裡面",
+   "",
+   "停在骨盆，像火焰",
+   "會從陰道漏"
+  ]
+ },
+ {
+  "id": "mu-tumo-o110",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "腎外傷第 5 級（grade 5 renal injury）病人在什麼情況下，不開刀（nonoperative management）是可行的？",
+  "options": [
+   "老年人併有內科疾患",
+   "血壓穩定的狀況",
+   "電腦斷層攝影疑似腎動靜脈損傷（pedicle injury）",
+   "沒有肉眼可見性血尿",
+   "腎實質呈現無功能"
+  ],
+  "answer": 1,
+  "explain": "腎外傷看**血壓穩不穩**；穩定的，第五級也可以先觀察或栓塞。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "不是理由",
+   "",
+   "要處理血管",
+   "血尿多少和嚴重度不成正比",
+   "不是理由"
+  ]
+ },
+ {
+  "id": "mu-tumo-o76",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "請問下列有關 renal angiomyolipoma 之描述，何者最正確?",
+  "options": [
+   "Renal angiomyolipoma 通常在 unenhanced computed tomography (CT)呈現含 fat density 之 renal parenchymal mass",
+   "Renal angiomyolipoma 通常在 enhanced computed tomography (CT)呈現 high density 之 renal pelvis mass",
+   "Renal angiomyolipoma 通常在 renal sonography 呈現位於 renal pelvis 之 hypoechoic mass",
+   "Renal angiomyolipoma 通常在 renal sonography 呈現位於 renal parenchyma 之 hypoechoic mass"
+  ],
+  "answer": 0,
+  "explain": "血管肌肉脂肪瘤：CT 看到**脂肪**就是它，良性；大於 4 公分怕出血，合併結節性硬化。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "",
+   "不是在腎盂",
+   "超音波是**亮**的，在腎實質",
+   "超音波是**亮**的"
+  ]
+ },
+ {
+  "id": "mu-tumo-o78",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "一位洗腎病人懷疑有 renal cell carcinoma，請問開立下列何檢查，相對而言最合適？",
+  "options": [
+   "Intravenous urography",
+   "Antegrade pyelography",
+   "Retrograde pyelography",
+   "Magnetic resonance imaging"
+  ],
+  "answer": 3,
+  "explain": "腎功能差又懷疑腎癌，用 **MRI**（不用含碘顯影劑）。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "腎不排，看不到",
+   "看腎盂的",
+   "看腎盂的",
+   ""
+  ],
+  "note": "已經洗腎、沒有尿的人，打含碘顯影劑做 CT 其實也可以；第二型釓劑現在也算安全。"
+ },
+ {
+  "id": "mu-tumo-o114",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者不是睪丸癌的腫瘤標幟？",
+  "options": [
+   "甲胚蛋白",
+   "LDH",
+   "PSA",
+   "β-人類絨毛膜促性腺激素"
+  ],
+  "answer": 2,
+  "explain": "睪丸癌：**AFP、β-hCG、LDH**。PSA 是攝護腺。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mu-tumo-o115",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者不是局限性攝護腺癌的治療選項？",
+  "options": [
+   "放射線治療",
+   "化學藥物治療",
+   "攝護腺根除手術",
+   "積極主動追蹤療法"
+  ],
+  "answer": 1,
+  "explain": "局限的攝護腺癌：**觀察、開刀、放療**；化療留給轉移、抗去勢的。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "mu-tumo-o116",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "轉移性透明細胞型腎癌的首選第一線治療為",
+  "options": [
+   "酪胺酸激酶抑制劑之標靶藥物治療",
+   "放射線治療",
+   "雄性素剝奪治療",
+   "順鉑注射劑化學治療"
+  ],
+  "answer": 0,
+  "explain": "透明細胞腎癌靠 VEGF，第一線是**標靶（TKI）**；化療、放療都沒什麼用。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "",
+   "抗放射線",
+   "那是攝護腺癌",
+   "抗化療"
+  ],
+  "note": "現在第一線多用免疫藥加 TKI，或兩種免疫藥。"
+ },
+ {
+  "id": "mu-tumo-o117",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "診斷膀胱癌的檢查方法，下列何者正確率最低？",
+  "options": [
+   "膀胱鏡檢及切片",
+   "尿細胞學檢查",
+   "經尿道膀胱腫瘤切除手術",
+   "膀胱觸診"
+  ],
+  "answer": 3,
+  "explain": "膀胱癌靠**膀胱鏡加切片**；摸只在大腫瘤、麻醉下有用。尿細胞學對高惡性度才準。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "最準",
+   "對高惡性度有用",
+   "可以同時診斷和治療",
+   ""
+  ]
+ },
+ {
+  "id": "mu-tumo-o135",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "何者是膀胱癌病人常見的危險因子？",
+  "options": [
+   "砷與烏腳病",
+   "馬兜鈴酸與中草藥",
+   "骨盆腔放射線治療",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "膀胱癌的危險：**抽菸（第一名）、砷、馬兜鈴酸、芳香胺、cyclophosphamide、骨盆放療**。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "mu-tumo-o74",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "一病人已經組織切片證實有 prostate cancer，請問開立下列何項檢查，最能診斷 prostate cancer 之局部期別(local staging)?",
+  "options": [
+   "Intravenous urography",
+   "Computed tomography",
+   "Magnetic resonance imaging",
+   "Retrograde uretrography"
+  ],
+  "answer": 2,
+  "explain": "攝護腺癌局部分期看 **MRI**（有沒有穿出包膜、到精囊）。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "沒有用",
+   "看淋巴結，看不清攝護腺",
+   "",
+   "看尿道"
+  ]
+ },
+ {
+  "id": "mu-tumo-o109",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "腎外傷懷疑時，下列情況何者較不需要做電腦斷層？",
+  "options": [
+   "24 歲男性與人械鬥，身上多處穿刺傷及鈍傷於手臂及腰部，意識清楚，被送至急診室時血壓 150/70mmHg，無肉眼可見之血尿，U/A 發現 RBC5-10/HPF",
+   "15 歲男性無照駕駛機車超速並跌落田邊，自行走至急診室就診，急診醫師發現右側手臂及背部多處擦傷，並無明顯瘀青，血壓 120/80mmHg，無肉眼可見之血尿，U/A 發現 RBC5-10/HPF",
+   "70歲男性半夜起床上廁所，不慎於浴室中滑倒，右手手臂骨折，送至急診室時血壓120/70mmHg，無肉眼可見之血尿，U/A 發現 RBC5-10/HPF",
+   "65 歲女性駕駛汽車闖紅燈發生車禍喪失意識，被送至急診室時，發現血壓 85/50mmHg，身上並無明顯瘀青及骨折",
+   "24 歲男性於溪流泛舟，溪流湍急造成橡皮艇翻覆，上岸後發現左側腰部瘀青，並帶有明顯血尿現象"
+  ],
+  "answer": 2,
+  "explain": "腎外傷做 CT：**肉眼血尿、休克、穿刺傷、減速很大的受傷**、小孩血尿多。穩定的成人只有顯微血尿，可以不做。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "穿刺傷要做",
+   "高速撞擊要做",
+   "",
+   "休克要做",
+   "肉眼血尿要做"
+  ]
+ },
+ {
+  "id": "mu-tumo-o120",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "一病人懷疑有 renal pelvis urothelial carcinoma，請問下列何種檢查對診斷 renal pelvis urothelial carcinoma 最高?",
+  "options": [
+   "Intravenous urography",
+   "Unenhanced computed tomography",
+   "Renal angiography",
+   "Renal computed tomography urography (CTU)"
+  ],
+  "answer": 3,
+  "explain": "上泌尿道癌用 **CT urography**。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "以前用，比較不準",
+   "沒打藥看不到",
+   "看血管",
+   ""
+  ]
+ },
+ {
+  "id": "mu-tumo-o121",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "70 多歲男性，半年來斷斷續續血尿，最近幾乎天天有，不痛、沒發燒、解尿正常。最優先考慮？",
+  "options": [
+   "尿路結石",
+   "急性膀胱炎",
+   "急性腎盂腎炎",
+   "尿路上皮細胞癌",
+   "攝護腺肥大"
+  ],
+  "answer": 3,
+  "explain": "老人**不痛的血尿**，先當作泌尿上皮癌。",
+  "tags": [
+   "腎、膀胱、攝護腺、睪丸癌"
+  ],
+  "why": [
+   "會痛",
+   "會頻尿痛",
+   "會發燒",
+   "",
+   "會解尿困難"
+  ]
  }
 ]

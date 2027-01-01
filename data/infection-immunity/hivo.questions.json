@@ -159,5 +159,522 @@
    "怕 catalase 陽性菌，B 細胞正常。",
    "怕奈瑟氏菌。"
   ]
+ },
+ {
+  "id": "ii-hivo-o1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Autoimmune diseases are associated with failure of immunologic tolerance. A young patient suffered from cutaneous candidiasis(皮膚念珠菌感染), hypoparathyroidism(副甲狀腺機能低下)and adrenal cortex insufficiency(腎上腺皮質功能低下).The doctor suspected the patient had failure of central immunologic tolerance. Which one of the following genes is most likely mutated in the disease?",
+  "options": [
+   "CTLA4 (cytotoxic T lymphocyte antigen-4)",
+   "Foxp3",
+   "FAS",
+   "HLA-B27",
+   "AIRE (autoimmune regulator)"
+  ],
+  "answer": 4,
+  "explain": "**AIRE** 壞掉，胸腺不教 T 細胞認得自己：念珠菌、副甲狀腺低下、腎上腺不足（APECED）。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "是周邊耐受",
+   "壞了是 IPEX",
+   "壞了是 ALPS",
+   "是僵直性脊椎炎",
+   ""
+  ],
+  "zh": "年輕病人皮膚念珠菌感染、副甲狀腺低下、腎上腺皮質不足，懷疑中樞耐受失敗。哪個基因突變？",
+  "ozh": [
+   "CTLA4",
+   "Foxp3",
+   "FAS",
+   "HLA-B27",
+   "AIRE"
+  ]
+ },
+ {
+  "id": "ii-hivo-o9",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "A 3-year-old boy suffered from recurrent infection in lung, skin and lymph nodes. The pathologic examination of the skin and lymph nodes revealed granulomatous inflammation. No acid-fast positive bacillus was observed. The laboratory values for mycobacteria were negative. Bacteria cultures showed catalase positive bacteria. Which one of the following primary immunodeficiency is most likely related in the disease?",
+  "options": [
+   "Leukocyte adhesion deficiency",
+   "IgA deficiency",
+   "NADPH oxidase deficiency",
+   "Myeloperoxidase deficiency",
+   "Severe combined immunodeficiency"
+  ],
+  "answer": 2,
+  "explain": "反覆 **catalase 陽性菌**、肉芽腫：**NADPH oxidase 缺乏（慢性肉芽腫病）**。DHR 檢查。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "沒有膿、臍帶晚掉",
+   "多沒症狀，腸胃呼吸感染",
+   "",
+   "多沒症狀",
+   "嬰兒就很重，什麼都感染"
+  ],
+  "zh": "3 歲男孩肺、皮膚、淋巴結反覆感染，有肉芽腫、沒有抗酸菌，培養出 catalase 陽性菌。最可能是？",
+  "ozh": [
+   "白血球黏附缺陷",
+   "IgA 缺乏",
+   "NADPH oxidase 缺乏",
+   "myeloperoxidase 缺乏",
+   "嚴重複合型免疫缺乏"
+  ]
+ },
+ {
+  "id": "ii-hivo-o18",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "What is (are) associated with complement 3 deficiency? 1) Viral infection 2) Infections of pyogenic bacteria 3) Parasite infection 4) Immune complex-mediated glomerulonephritis",
+  "options": [
+   "1,2",
+   "2,4",
+   "1,3",
+   "3,4",
+   "1,4"
+  ],
+  "answer": 1,
+  "explain": "補體 **C3** 不夠：**化膿菌**反覆感染，也容易免疫複合體腎炎。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "病毒不是主要",
+   "",
+   "不是",
+   "寄生蟲不是",
+   "病毒不是主要"
+  ],
+  "zh": "C3 缺乏和哪些有關？1 病毒感染　2 化膿菌感染　3 寄生蟲感染　4 免疫複合體腎絲球腎炎",
+  "ozh": [
+   "1、2",
+   "2、4",
+   "1、3",
+   "3、4",
+   "1、4"
+  ]
+ },
+ {
+  "id": "ii-hivo-o48",
+  "source": "歷屆考古 105",
+  "num": 11,
+  "stem": "Which of the following condition most likely has immune complex deposition disease but no obvious increased risk of infection?",
+  "options": [
+   "T lymphocyte deficiency",
+   "B lymphocyte deficiency",
+   "NADPH oxidase deficiency in leukocytes",
+   "Complement 1,2, or 4 deficiency"
+  ],
+  "answer": 3,
+  "explain": "**C1、C2、C4** 缺：清不掉免疫複合體，像 **SLE**。感染比另外三種少，但 **C2 缺乏還是會反覆得肺炎鏈球菌**。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "病毒、黴菌感染多",
+   "細菌感染多",
+   "細菌、黴菌感染多",
+   ""
+  ],
+  "zh": "哪一個最可能有免疫複合體沉積，但感染風險沒有明顯增加？",
+  "ozh": [
+   "T 淋巴球缺乏",
+   "B 淋巴球缺乏",
+   "白血球 NADPH oxidase 缺乏",
+   "補體 1、2 或 4 缺乏"
+  ],
+  "note": "題目說「感染沒有明顯增加」是和其他選項比較；真的缺 C2 的人，有莢膜的菌感染會變多。"
+ },
+ {
+  "id": "ii-hivo-o17",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "Which of the following disease(s) is (are) associated with human herpes virus type 8 in AIDS patients? 1) Kaposi sarcoma 2) Primary central nervous system lymphoma 3) Primary effusion lymphoma 4) Squamous cell carcinoma of the uterine cervix",
+  "options": [
+   "1,2",
+   "2,3",
+   "2,4",
+   "1,3",
+   "1,2,3"
+  ],
+  "answer": 3,
+  "explain": "**HHV-8**：Kaposi 肉瘤、**體腔（原發性積液）淋巴瘤**。腦淋巴瘤是 EBV，子宮頸是 HPV。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "腦淋巴瘤是 EBV",
+   "腦淋巴瘤是 EBV",
+   "都不是",
+   "",
+   "腦淋巴瘤是 EBV"
+  ],
+  "zh": "AIDS 病人哪些病和 HHV-8 有關？1 Kaposi 肉瘤　2 原發性腦淋巴瘤　3 原發性積液淋巴瘤　4 子宮頸鱗狀細胞癌",
+  "ozh": [
+   "1、2",
+   "2、3",
+   "2、4",
+   "1、3",
+   "1、2、3"
+  ]
+ },
+ {
+  "id": "ii-hivo-o8",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "Which microorganism is responsible for body cavity lymphoma (primary effusion lymphoma) in AIDS patients?",
+  "options": [
+   "Human papilloma virus",
+   "Herpes simplex virus",
+   "JC virus",
+   "Cytomegalovirus",
+   "Kaposi sarcoma herpes virus"
+  ],
+  "answer": 4,
+  "explain": "體腔淋巴瘤：**KSHV（HHV-8）**，常和 EBV 一起。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "子宮頸癌",
+   "口唇、生殖器疱疹",
+   "PML",
+   "視網膜、腸炎",
+   ""
+  ],
+  "zh": "AIDS 病人的體腔淋巴瘤（原發性積液淋巴瘤）是哪個微生物？",
+  "ozh": [
+   "人類乳突病毒",
+   "單純疱疹病毒",
+   "JC 病毒",
+   "巨細胞病毒",
+   "KSHV"
+  ]
+ },
+ {
+  "id": "ii-hivo-o46",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "Which of the following microorganism is most commonly associated with lymphoma in AIDS patient?",
+  "options": [
+   "Cytomegalovirus",
+   "Epstein-Barr virus",
+   "Helicobacter pylori",
+   "Human herpes virus type 8"
+  ],
+  "answer": 1,
+  "explain": "AIDS 的淋巴瘤最常和 **EBV** 有關（腦部的幾乎都是）。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "視網膜炎、腸炎",
+   "",
+   "胃 MALT 淋巴瘤",
+   "只有體腔淋巴瘤"
+  ],
+  "zh": "AIDS 病人的淋巴瘤最常和哪個微生物有關？",
+  "ozh": [
+   "巨細胞病毒",
+   "EBV",
+   "幽門螺旋桿菌",
+   "HHV-8"
+  ]
+ },
+ {
+  "id": "ii-hivo-o47",
+  "source": "歷屆考古 105",
+  "num": 10,
+  "stem": "In progressive multifocal leukoencephalopathy of AIDS patients, which of the following cells is infected by JC virus and has ground-glass appearance in their nuclei?",
+  "options": [
+   "Neuron",
+   "Microglial cell",
+   "Oligodendrocyte",
+   "Astrocyte"
+  ],
+  "answer": 2,
+  "explain": "PML：**JC 病毒**感染**寡突膠細胞**，髓鞘掉光、核像毛玻璃。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "不是",
+   "不是",
+   "",
+   "會變大變怪，但不是毛玻璃核"
+  ],
+  "zh": "AIDS 病人的 PML，哪種細胞被 JC 病毒感染、核呈毛玻璃樣？",
+  "ozh": [
+   "神經元",
+   "微膠細胞",
+   "寡突膠細胞",
+   "星狀細胞"
+  ]
+ },
+ {
+  "id": "ii-hivo-o20",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "HIV 感染者接受多種抗病毒藥，病毒量先降到測不到，現在又上升到 5120。最可能是哪個分子的基因突變？",
+  "options": [
+   "CD40 ligand",
+   "Chemokine receptor",
+   "Cytokine receptor γ chain",
+   "p24 antigen",
+   "Protein tyrosine kinase",
+   "Reverse transcriptase"
+  ],
+  "answer": 5,
+  "explain": "吃藥後病毒又升：**反轉錄酶（或蛋白酶）突變**，產生抗藥性。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "是高 IgM 症候群",
+   "CCR5 缺了是抵抗感染",
+   "是 X 性聯 SCID",
+   "是診斷用的抗原",
+   "是 Bruton",
+   ""
+  ],
+  "zh": "HIV 感染者接受多種抗病毒藥，病毒量先降到測不到，現在又上升到 5120。最可能是哪個分子的基因突變？",
+  "ozh": [
+   "CD40 ligand",
+   "趨化因子受體",
+   "細胞激素受體 γ 鏈",
+   "p24 抗原",
+   "酪胺酸激酶",
+   "反轉錄酶"
+  ]
+ },
+ {
+  "id": "ii-hivo-o103",
+  "source": "歷屆考古",
+  "num": 24,
+  "stem": "Which antiretroviral drugs can cause dyslipidemia and hyperglycemia?",
+  "options": [
+   "NRTIs",
+   "NNRTIs",
+   "PIs",
+   "Integrase inhibitors",
+   "fusion inhibitors"
+  ],
+  "answer": 2,
+  "explain": "**蛋白酶抑制劑（-navir）**：血脂高、血糖高、脂肪移位。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "乳酸中毒、貧血",
+   "疹子、惡夢",
+   "",
+   "體重增加、失眠",
+   "注射處反應"
+  ],
+  "zh": "哪一類抗反轉錄病毒藥會造成高血脂、高血糖？",
+  "ozh": [
+   "NRTI",
+   "NNRTI",
+   "蛋白酶抑制劑（PI）",
+   "嵌入酶抑制劑",
+   "融合抑制劑"
+  ]
+ },
+ {
+  "id": "ii-hivo-o115",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "Which anti-retroviral agent can cause dyslipidemia and hyperglycemia?",
+  "options": [
+   "Zidovudine",
+   "Efavirenz",
+   "Saquinavir",
+   "Raltegravir",
+   "Enfuvirtide"
+  ],
+  "answer": 2,
+  "explain": "**Saquinavir** 是 -navir（蛋白酶抑制劑）：高血脂、高血糖。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "NRTI：貧血",
+   "NNRTI：惡夢",
+   "",
+   "嵌入酶抑制劑",
+   "融合抑制劑"
+  ],
+  "zh": "哪一個抗反轉錄病毒藥會造成高血脂、高血糖？",
+  "ozh": [
+   "zidovudine",
+   "efavirenz",
+   "saquinavir",
+   "raltegravir",
+   "enfuvirtide"
+  ]
+ },
+ {
+  "id": "ii-hivo-o10",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which description is wrong for rejection of solid organ transplantation?",
+  "options": [
+   "Deposition of C4d (complement 4d) indicates acute cellular rejection",
+   "Hyperacute rejection is common in multiparous women or patients frequently receiving blood transfusion",
+   "Acute cellular rejection is responsive to immunosuppressive treatment",
+   "Tubulitis indicates acute cellular rejection in kidney transplantation.",
+   "Endothelitis indicates acute cellular rejection"
+  ],
+  "answer": 0,
+  "explain": "**C4d 是抗體型排斥**；急性細胞型看腎小管炎、血管內皮炎。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於實質器官移植排斥，哪一句錯？",
+  "ozh": [
+   "C4d 沉積表示急性細胞型排斥",
+   "多產婦或常輸血的人較易超急性排斥",
+   "急性細胞型對免疫抑制治療有反應",
+   "腎移植的腎小管炎表示急性細胞型排斥",
+   "內皮炎表示急性細胞型排斥"
+  ]
+ },
+ {
+  "id": "ii-hivo-o62",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "In patients receiving kidney transplantation, which of the following rejection reactions is not related to antibody-mediated rejection?",
+  "options": [
+   "Hyperacute rejection",
+   "peritubular capillaritis",
+   "C4d deposition",
+   "inflammation in glomeruli",
+   "Tubulitis"
+  ],
+  "answer": 4,
+  "explain": "**腎小管炎（tubulitis）**是 T 細胞；抗體型看 C4d、微血管炎、腎絲球炎。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "腎移植病人，哪一個和抗體型排斥無關？",
+  "ozh": [
+   "超急性排斥",
+   "腎小管旁微血管炎",
+   "C4d 沉積",
+   "腎絲球發炎",
+   "腎小管炎"
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "ii-hivo-o29",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Which of the following infectious lesions can be found in the immunocompromised patients with candidiasis?",
+  "options": [
+   "Hemorrhagic pneumonia",
+   "Soap-bubble lesion in the brain",
+   "Impetigo",
+   "Chancre"
+  ],
+  "answer": 0,
+  "explain": "免疫差時念珠菌跑進血：**出血性肺炎、多處小膿瘍**。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "",
+   "是隱球菌",
+   "是金葡菌、鏈球菌",
+   "是梅毒"
+  ],
+  "zh": "免疫不全病人的念珠菌感染會看到？",
+  "ozh": [
+   "出血性肺炎",
+   "腦部肥皂泡樣病灶",
+   "膿痂疹",
+   "硬下疳"
+  ]
+ },
+ {
+  "id": "ii-hivo-o37",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "Which of the following lesions can be found in the immunocompromised patients with aspergillosis?",
+  "options": [
+   "Oral thrush",
+   "Soap bubble lesion",
+   "Ecthyma gangrenosum",
+   "Necrotizing pneumonia"
+  ],
+  "answer": 3,
+  "explain": "麴菌**愛鑽血管** → 塞住、出血、**壞死性肺炎**。分岔銳角、有隔。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "是念珠菌",
+   "是隱球菌",
+   "是綠膿桿菌",
+   ""
+  ],
+  "zh": "免疫不全病人的麴菌感染會看到？",
+  "ozh": [
+   "鵝口瘡",
+   "肥皂泡樣病灶",
+   "壞疽性膿瘡",
+   "壞死性肺炎"
+  ]
+ },
+ {
+  "id": "ii-hivo-o33",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "A 40-year-old male had a 2.5 cm-sized nodule in the right upper lung. Resection of the lung lesion was done. There was a well-defined, light brown, and soft lesion. Some fungal yeasts are demonstrated by mucin stain. The inflammatory reaction this lesion is most likely to be:",
+  "options": [
+   "Suppurative inflammation",
+   "Necrotizing inflammation",
+   "Granulomatous inflammation",
+   "Serous inflammation"
+  ],
+  "answer": 2,
+  "explain": "肺結節、黏液染色看到酵母：**隱球菌**，免疫好的人形成**肉芽腫**。",
+  "tags": [
+   "HIV、伺機性感染和免疫缺陷"
+  ],
+  "why": [
+   "是化膿菌",
+   "不典型",
+   "",
+   "是清的液體"
+  ],
+  "zh": "40 歲男性右上肺 2.5 公分結節，界線清楚、淺棕、軟，黏液染色看到酵母菌。最可能是哪種發炎？",
+  "ozh": [
+   "化膿性",
+   "壞死性",
+   "肉芽腫性",
+   "漿液性"
+  ]
  }
 ]

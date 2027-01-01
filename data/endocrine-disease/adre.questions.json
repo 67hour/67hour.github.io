@@ -159,5 +159,762 @@
    "",
    "尿本來就太濃。"
   ]
+ },
+ {
+  "id": "en-adre-o38",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "關於 prolactinoma 的描述，何者錯誤？",
+  "options": [
+   "為最常見的 pituitary functioning adenoma",
+   "Amenorrhea 及 galactorrhea 是 hyperprolactinemia 的常見表現",
+   "男性比女性較常在 microadenoma 的階段被診斷",
+   "Dopamine agonist 的常見副作用包括 postural hypotension 及 nausea",
+   "治療藥物中，cabergoline 與 bromocriptine 相比，cabergoline 效果較佳且副作用機會較低"
+  ],
+  "answer": 2,
+  "explain": "女生月經一亂就來看，所以多在**小腺瘤**就被發現；男生拖到大腺瘤、視野缺損才來。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "en-adre-o103",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "A 36-year-old male patient was diagnosed to have hypertension complicated with hypokalemia and metabolic alkalosis. He claimed that he never used any anti-hypertensive agents before. What disease would you highly suspect from this patient？",
+  "options": [
+   "Essential hypertension",
+   "Coarctation of aorta",
+   "Primary aldosteronism",
+   "Pheochromocytoma",
+   "Graves’ disease"
+  ],
+  "answer": 2,
+  "explain": "高血壓＋低血鉀＋代謝性鹼中毒：**原發性醛固酮症**。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "鉀不會低",
+   "上肢血壓高、下肢低",
+   "",
+   "陣發頭痛、心悸、冒汗",
+   "心跳快，鉀多半正常"
+  ],
+  "zh": "36 歲男性高血壓、低血鉀、代謝性鹼中毒，沒吃過降壓藥。最懷疑？",
+  "ozh": [
+   "本態性高血壓",
+   "主動脈窄縮",
+   "原發性醛固酮症",
+   "嗜鉻細胞瘤",
+   "Graves 病"
+  ]
+ },
+ {
+  "id": "en-adre-o136",
+  "source": "歷屆考古 105",
+  "num": 51,
+  "stem": "Which etiology is NOT in secondary adrenal insufficiency?",
+  "options": [
+   "Drugs",
+   "Autoimmune hypophysitis",
+   "Pituitary tumors",
+   "Pituitary hemorrhage",
+   "Adrenal tumors"
+  ],
+  "answer": 4,
+  "explain": "次發性不足是**腦下垂體的 ACTH 不夠**：垂體瘤、出血、發炎、長期吃類固醇。腎上腺自己壞是原發性。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是次發性腎上腺不足的原因？",
+  "ozh": [
+   "藥物",
+   "自體免疫垂體炎",
+   "垂體腫瘤",
+   "垂體出血",
+   "腎上腺腫瘤"
+  ]
+ },
+ {
+  "id": "en-adre-o14",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列敘述何者正確?",
+  "options": [
+   "Vasopressin 的升壓作用是經由 V2 receptor",
+   "Desmopressin（DDAVP）常用來治療 nephrogenic diabetes insipidus（腎因型尿崩症）",
+   "酒精會促進 vasopressin 的釋放",
+   "Conivaptan 可用來當作治療心衰竭的佐劑",
+   "以上皆非"
+  ],
+  "answer": 3,
+  "explain": "**Conivaptan** 擋 V1a 和 V2：放鬆血管又排水，可以輔助心衰竭、低血鈉。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "升壓是 **V1**",
+   "DDAVP 治**中樞型**；腎因型的腎不理它",
+   "酒精會**壓住** ADH，所以喝酒多尿",
+   "",
+   "D 對"
+  ]
+ },
+ {
+  "id": "en-adre-o15",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列敘述何者正確?",
+  "options": [
+   "Vasopressin 常用來治療 SIADH（syndrome of inappropriate ADH）",
+   "具有冠狀動脈疾病之病人適合用 Terlipressin 治療",
+   "Vasopressin 會抑制凝血因子 VIII 的釋放",
+   "Vasopressin 可促進腎臟集尿管細胞的水通道大量表現，以利水份再吸收",
+   "以上皆非"
+  ],
+  "answer": 3,
+  "explain": "ADH 走 V2，把 **aquaporin-2** 搬到集尿管的膜上，水就回來。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "SIADH 本來就太多",
+   "會收縮冠狀動脈，不能用",
+   "會**促進** VIII 和 vWF 釋放",
+   "",
+   "D 對"
+  ]
+ },
+ {
+  "id": "en-adre-o17",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列關於 oxytocin 和 vasopressin 的敘述，何者正確?",
+  "options": [
+   "皆於腦下垂體後葉合成和釋放",
+   "為 steroid 類之荷爾蒙",
+   "酒精會促進兩者之釋放",
+   "其作用形式屬於 paracrine 形式",
+   "以上皆非"
+  ],
+  "answer": 4,
+  "explain": "兩個都在**下視丘**做、從後葉放；都是九個胺基酸的**胜肽**；酒精會壓住它們。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "後葉只是倉庫",
+   "是胜肽",
+   "酒精會壓住",
+   "走血液，是 endocrine",
+   ""
+  ]
+ },
+ {
+  "id": "en-adre-o18",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "50 歲女性頭痛、鞋子兩年大了兩號、鼻寬手厚，GH 和 IGF-1 高，MRI 有 2.3 公分腦垂腺腫瘤侵犯一側海綿竇。經蝶竇手術後 GH 7.5、IGF-1 610，仍然偏高。哪一種治療最可能在一年內讓它們正常？",
+  "options": [
+   "Cabergoline",
+   "Somatostatin analogue",
+   "再手術",
+   "放射線治療",
+   "A and C"
+  ],
+  "answer": 1,
+  "explain": "手術後 GH、IGF-1 還高，又侵犯海綿竇：用 **somatostatin 類似物**（octreotide）。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "只對輕的有用",
+   "",
+   "包住血管，拿不乾淨",
+   "要好幾年才見效",
+   "cabergoline 效果不夠"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o19",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "38 歲男性陽痿、性慾低 6 個月，prolactin 250 ng/mL，MRI 有 0.8 公分腦垂腺腫瘤。最適當的治療是？",
+  "options": [
+   "Bromocriptine",
+   "經蝶竇手術（transphenoidal surgery）",
+   "γ 刀放射線治療（γ-knife radiotherapy）",
+   "補充睪固酮",
+   "B and D"
+  ],
+  "answer": 0,
+  "explain": "Prolactinoma **先吃藥**：dopamine agonist（cabergoline、bromocriptine），大的也會縮。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "藥沒效才開",
+   "最後才用",
+   "PRL 不降，補了也沒用",
+   "B、D 都不是第一步"
+  ],
+  "note": "現在首選是 cabergoline，效果好、副作用少；bromocriptine 用在準備懷孕的人。",
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o20",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "關於 Syndrome of inappropriate antidiuretic hormone secretion（SIADH）的治療原則，何者錯誤：",
+  "options": [
+   "限制水分攝取",
+   "矯正低血鈉",
+   "治療可能誘發此情形的疾病",
+   "給予 Desmopressin 治療",
+   "None of the above"
+  ],
+  "answer": 3,
+  "explain": "SIADH 是 ADH 太多，**再給 desmopressin 會更糟**。要限水、慢慢補鈉、治原因。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "en-adre-o21",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "關於 Sheehan’s syndrome 的致病機轉，何者錯誤？",
+  "options": [
+   "High-flow nature of portal circulation",
+   "懷孕時 lactotroph hyperplasia",
+   "Obstetric hemorrhage",
+   "Hypotension",
+   "A and B"
+  ],
+  "answer": 0,
+  "explain": "Sheehan：懷孕時垂體長大，門脈是**低壓、低流量**，產後大出血一低血壓就壞死。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o22",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "關於腦垂體疾病的敘述，以下敘述哪一個是正確的?",
+  "options": [
+   "Cushing’s disease 指分泌過多 adrenocorticotropic hormone（ACTH）的 pituitary adenoma 導致之 Cushing’s syndrome",
+   "Dwarfism 是因為青春期結束前 growth hormone 異常過度分泌造成",
+   "Pituitary microadenoma 及 macroadenoma 的分界是 1.5 公分",
+   "Primary hypothyroidism 是指最上游的 hypothalamus 分泌 thyrotropin-releasing hormone（TRH）不足，會導致腦垂體的 thyroid stimulating hormone（TSH）分泌不足",
+   "All of the above"
+  ],
+  "answer": 0,
+  "explain": "Cushing's **disease** 專指腦下垂體的 ACTH 腺瘤；syndrome 是總稱。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "過多是巨人症；不夠才是侏儒",
+   "分界是 **1 公分**",
+   "那是三發性；原發性是甲狀腺自己壞",
+   "B、C、D 都錯"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o23",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "55 歲男性因倦怠及性欲下降來診，病史詢問並無口渴、多尿或體重變化，病人於 6 年前因鼻咽癌接受放射線治療，1 個月前復查並無異常。下列哪一項是最可能診斷?",
+  "options": [
+   "鼻咽癌復發轉移",
+   "糖尿病",
+   "尿崩症",
+   "腦垂腺低能症",
+   "A and D"
+  ],
+  "answer": 3,
+  "explain": "鼻咽癌放療後幾年，垂體慢慢壞：**腦垂腺低能症**，先少 GH、再少性腺、甲狀腺、ACTH。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "剛檢查過沒有",
+   "沒有多尿口渴",
+   "沒有多尿口渴",
+   "",
+   "不是 A"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o37",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "45 歲女性因多尿(每日 6000 mL)輿劇渴來診，理學檢查發現輕微脫水現象，實驗室檢查發現高血鈉、尿液滲透壓過低，water deprivation test 結果為注射 DDAVP 前尿液滲透壓 200 mOsm/kg、注射 DDAVP 後尿液滲透壓 800 mOsm/kg，診斷應為下列何者？",
+  "options": [
+   "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+   "Central diabetes insipidus",
+   "Nephrogenic diabetes insipidus",
+   "Primary polydipsia",
+   "Overuse of diuretics"
+  ],
+  "answer": 1,
+  "explain": "斷水後尿還很稀，**打 DDAVP 馬上變濃**：腦缺 ADH，中樞型尿崩。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "尿會太濃、血鈉低",
+   "",
+   "打了也不會濃",
+   "血鈉偏低，斷水後自己會濃",
+   "沒有吃利尿劑"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o42",
+  "source": "歷屆考古 105",
+  "num": 12,
+  "stem": "下列何者具有較佳的抗利尿作用(anti-diuretic)且對於血壓的影響較小",
+  "options": [
+   "AVP (Arginine vasopressin)",
+   "Conivaptan",
+   "Desmopressin(DDAVP)",
+   "Terlipressin",
+   "以上皆非"
+  ],
+  "answer": 2,
+  "explain": "**DDAVP** 幾乎只作用在 V2，抗利尿強、不升血壓。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "V1、V2 都有，會升壓",
+   "是拮抗劑",
+   "",
+   "主要收縮血管，用在食道靜脈曲張出血",
+   "C 對"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o95",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the following drug can be used for the treatment of pregnant woman with severe Cushing’s syndrome?",
+  "options": [
+   "Metyrapone",
+   "Aldosterone",
+   "Mitotane",
+   "Mifepristone",
+   "A + C"
+  ],
+  "answer": 0,
+  "explain": "懷孕的庫欣：**metyrapone** 擋最後一步 11β-hydroxylase，比較安全。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "是荷爾蒙，不是藥",
+   "會傷胎兒的腎上腺",
+   "擋 progesterone，會流產",
+   "C 不行"
+  ],
+  "zh": "懷孕合併嚴重庫欣症候群，可以用哪一個？"
+ },
+ {
+  "id": "en-adre-o98",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列哪個藥物可運用於 mineralocorticoid 缺乏的治療？",
+  "options": [
+   "Fulvestrant",
+   "Fludrocortisone",
+   "Spironolactone",
+   "Hydrocortisone",
+   "B + D"
+  ],
+  "answer": 4,
+  "explain": "**Fludrocortisone** 補礦物皮質素；大劑量 hydrocortisone 也帶一點。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "擋雌激素受體",
+   "對，但 D 也有",
+   "擋醛固酮，更糟",
+   "對，但 B 才是主角",
+   ""
+  ]
+ },
+ {
+  "id": "en-adre-o101",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Indication for surgery in case of Adrenal Incidentaloma EXCEPT",
+  "options": [
+   "Imaging suggestive of malignancy：Adrenal mass＞4cm with high CT density（＞20HU）or CT contrast wash-out＜40%",
+   "Autonomous cortisol resulting in Cushing’s syndrome",
+   "Catecholamine excess from pheochromocytoma",
+   "Aldosterone secretion resulting in primary hyperaldosteronism",
+   "Imaging suggestive of malignancy：Adrenal mass＜4cm with CT contrast wash-out＞50%"
+  ],
+  "answer": 4,
+  "explain": "偶發瘤要開刀：**>4 公分、CT 密度高、洗出慢（<40%）**，或有分泌荷爾蒙。小又洗得快是良性。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "腎上腺偶發瘤的手術適應症，除了？",
+  "ozh": [
+   "影像像惡性：>4 cm、CT >20 HU 或洗出 <40%",
+   "自主分泌皮質醇造成庫欣",
+   "嗜鉻細胞瘤",
+   "分泌醛固酮",
+   "<4 cm 而且洗出 >50%"
+  ]
+ },
+ {
+  "id": "en-adre-o102",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "A 69 years old male came in with a complaint of pigmentation on the gums, buccal mucosa and palmar creases. Postural hypotension, hyponatremia, hyperkalemia was found during evaluate on. Random plasma cortisol was 1µg/dl. Which of the following diagnosis would you first highly suspect？",
+  "options": [
+   "Cushing’s syndrome",
+   "Diabetes mellitus",
+   "Hemochromatosis",
+   "Adrenal Insufficiency due to Addison’s disease",
+   "Acromegaly"
+  ],
+  "answer": 3,
+  "explain": "黑（牙齦、掌紋）＋站起來暈＋**低鈉高鉀**＋皮質醇低：Addison。ACTH 高才會黑。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "皮質醇高",
+   "不會低鈉高鉀",
+   "會黑，但皮質醇不會這麼低",
+   "",
+   "不是"
+  ],
+  "zh": "69 歲男性牙齦、頰黏膜、掌紋變黑，姿勢性低血壓、低血鈉、高血鉀，隨機 cortisol 只有 1。最懷疑？",
+  "ozh": [
+   "庫欣症候群",
+   "糖尿病",
+   "血鐵沉著症",
+   "Addison 病造成的腎上腺不足",
+   "肢端肥大症"
+  ]
+ },
+ {
+  "id": "en-adre-o124",
+  "source": "歷屆考古 105",
+  "num": 29,
+  "stem": "Which of the following drug can be used for the treatment of aldosteronism induced hypertension?",
+  "options": [
+   "Spironolactone",
+   "Flutamide",
+   "Fulvestrant",
+   "Fludrocortisone",
+   "Cortisone"
+  ],
+  "answer": 0,
+  "explain": "**Spironolactone** 擋醛固酮受體。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "擋雄性素",
+   "擋雌激素",
+   "是醛固酮的作用，更糟",
+   "類固醇"
+  ],
+  "zh": "醛固酮過多造成的高血壓，用哪一個藥？"
+ },
+ {
+  "id": "en-adre-o131",
+  "source": "歷屆考古 105",
+  "num": 45,
+  "stem": "Which method is NOT adequate for diagnosis of Cushing’s syndrome?",
+  "options": [
+   "Overnight 1mg dexamethasone suppression test",
+   "CT scan of adrenal gland",
+   "24hr urine free cortisol excretion",
+   "Liddle’s test",
+   "Midnight plasma or salivary cortisol"
+  ],
+  "answer": 1,
+  "explain": "庫欣先**證明皮質醇太多**（1 mg 壓抑、24 小時尿、半夜唾液），之後才照影像。先照會抓到沒關係的瘤。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "診斷庫欣症候群，哪一個方法不適當？",
+  "ozh": [
+   "過夜 1 mg dexamethasone 壓抑",
+   "腎上腺 CT",
+   "24 小時尿游離皮質醇",
+   "Liddle's test（低劑量兩天）",
+   "半夜血漿或唾液皮質醇"
+  ]
+ },
+ {
+  "id": "en-adre-o132",
+  "source": "歷屆考古 105",
+  "num": 46,
+  "stem": "Which clinical presentation is NOT related to Cushing’s syndrome?",
+  "options": [
+   "Diabetes mellitus",
+   "Hypertension",
+   "Edema",
+   "Osteoporosis",
+   "Hyperkalemia"
+  ],
+  "answer": 4,
+  "explain": "皮質醇太多會像醛固酮：**低**血鉀、高血壓、水腫。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個和庫欣症候群無關？",
+  "ozh": [
+   "糖尿病",
+   "高血壓",
+   "水腫",
+   "骨鬆",
+   "高血鉀"
+  ]
+ },
+ {
+  "id": "en-adre-o134",
+  "source": "歷屆考古 105",
+  "num": 49,
+  "stem": "Mr. Chang, a 55-year-old man, referred from GI specialist because 2x2.5 cm right adrenal tumor was incidentally noted in CT scan of abdomen. He has past history of hypertension treated with anti- hypertensive agents. He felt fatigue and palpitations occasionally. There was no change in his body weight in recent years. Which management is NOT adequate?",
+  "options": [
+   "Check ACTH, cortisol, renin, aldosterone, DHEAs",
+   "Collect 24h urine for VMA and cortisol",
+   "Arrange fine-needle aspiration",
+   "Consider adrenalectomy if tumor grow more than 4 cm during following-up period",
+   "Observation and follow up CT scan one year later"
+  ],
+  "answer": 2,
+  "explain": "沒排除**嗜鉻細胞瘤**前不能用針刺，會引爆高血壓。而且看細胞也分不出皮質的良惡性。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "55 歲男性高血壓，CT 偶然發現右腎上腺 2×2.5 公分腫瘤。哪一個處理不適當？",
+  "ozh": [
+   "驗 ACTH、cortisol、renin、aldosterone、DHEAs",
+   "收 24 小時尿驗 VMA 和 cortisol",
+   "安排細針抽吸",
+   "追蹤長到 4 公分以上就考慮切",
+   "觀察，一年後再做 CT"
+  ]
+ },
+ {
+  "id": "en-adre-o135",
+  "source": "歷屆考古 105",
+  "num": 50,
+  "stem": "Which is NOT the cause of primary hyperaldosteronism?",
+  "options": [
+   "Metastatic carcinoma",
+   "Adrenal (Conn’s) adenoma",
+   "Bilateral adrenal hyperplasia",
+   "Glucocorticoid-remediable hyperaldosteronism",
+   "Adrenocortical adenocarcinoma"
+  ],
+  "answer": 0,
+  "explain": "原發性醛固酮症：**Conn 腺瘤、雙側增生**、可被類固醇壓住的家族型、少數皮質癌。轉移癌不會做醛固酮。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是原發性醛固酮症的原因？",
+  "ozh": [
+   "轉移癌",
+   "Conn 腺瘤",
+   "雙側腎上腺增生",
+   "可被 glucocorticoid 矯正的醛固酮症",
+   "腎上腺皮質癌"
+  ]
+ },
+ {
+  "id": "en-adre-o137",
+  "source": "歷屆考古 105",
+  "num": 52,
+  "stem": "A 32-year-old woman has the history of hypertension and took medicine for 2 years. She had the experience of hypokalemia found incidentally in ER. Her aldosterone-renin ratio showed 28. Which next step is most adequate?",
+  "options": [
+   "Adrenal venous sampling",
+   "CT scan of adrenal gland",
+   "MRI scan of pituitary gland",
+   "Saline loading test",
+   "Angiotensin II receptor blockers for hypertension"
+  ],
+  "answer": 3,
+  "explain": "三步：**ARR 高 → 確認試驗（鹽水輸注）→ CT 和靜脈取樣**。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "最後一步，決定開哪一邊",
+   "確認後才照",
+   "和垂體無關",
+   "",
+   "會干擾 ARR"
+  ],
+  "zh": "32 歲女性高血壓、低血鉀，ARR 28。下一步最適當？",
+  "ozh": [
+   "腎上腺靜脈取樣",
+   "腎上腺 CT",
+   "垂體 MRI",
+   "鹽水輸注試驗",
+   "用 ARB 治高血壓"
+  ]
+ },
+ {
+  "id": "en-adre-o36",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "關於診斷腦垂體疾病的 confirmation test，何者正確？",
+  "options": [
+   "Hypersecretion of growth hormone: insulin tolerance test",
+   "Hyposecretion of growth hormone: oral glucose tolerance test",
+   "Hypersecretion of adrenocorticotropic hormone (ACTH): Cortrosyn test",
+   "Hyposecretion of ACTH: insulin tolerance test",
+   "Hypersecretion of antidiuretic hormone (ADH): water deprivation test"
+  ],
+  "answer": 3,
+  "explain": "太少就**刺激**、太多就**壓抑**。低血糖會逼出 ACTH 和 GH，所以 insulin tolerance test 查「太少」。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "GH 太多用**口服葡萄糖**壓",
+   "GH 太少用 insulin tolerance",
+   "那是查腎上腺不足",
+   "",
+   "是查尿崩，ADH 太少"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "en-adre-o133",
+  "source": "歷屆考古 105",
+  "num": 47,
+  "stem": "Miss Yang, a 52-year-old woman, visited OPD for persisted hypertension. After a series of exam, severe high level of urine vanillymandelic acids was noted. Which anti-hypertensive agent is most adequate for initial management?",
+  "options": [
+   "Alpha-adrenergic blockers",
+   "Beta-adrenergic blockers",
+   "Calcium channel blockers",
+   "Angiotensin II receptor blockers",
+   "Diuretics"
+  ],
+  "answer": 0,
+  "explain": "嗜鉻細胞瘤**先 α 擋、再 β 擋**。先 β 會讓血管全收，血壓飆高。",
+  "tags": [
+   "腎上腺和腦下垂體"
+  ],
+  "why": [
+   "",
+   "第二步，先給會危險",
+   "輔助",
+   "不是首選",
+   "病人本來就缺水"
+  ],
+  "zh": "52 歲女性持續高血壓，尿 VMA 很高。一開始用哪一種降壓藥最適當？"
  }
 ]

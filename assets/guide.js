@@ -67,6 +67,8 @@ window.Guide=(()=>{
       else if(k==="draw"){const [f,h,...r]=x.split("|"),d=el("div",{class:"drw",role:"img","aria-label":h+"。"+r.join("|")});d.innerHTML=html(Draw.svg(f),1);box.append(el("figure",{class:"ax"},d,el("figcaption",{},el("b",{},h),bold(r.join("|")),el("small",{},"圖：本站繪製"))))}
       else if(k==="story"){const [a,b,c]=x.split("||");box.append(el("section",{class:"story"},el("h3",{},"來龍去脈"),el("p",{class:"ask1"},b),el("p",{},el("b",{},"先會這個"),lnk(a)),el("p",{},el("b",{},"接著去"),lnk(c))))}
       else if(k==="because"){const w=box.querySelector(".story")||box;w.querySelector(".ask1")?.after(el("ol",{class:"because"},x.split(" > ").map(t=>el("li",{},bold(t)))))}
+      /* 考古問過的重點：先列 6 條，其餘按了才展開 */
+      else if(k==="pts"){const [t,b]=cut(x,"|"),l=b.split(" || ").map(p=>el("li",{},bold(p))),u=el("ul",{},l.length>8?l.slice(0,6):l);box.append(el("section",{class:"pts"},el("h3",{},t?"考古問過："+t:"考古問過的重點"),u,l.length>8?el("button",{type:"button",class:"moreq",onclick(e){u.append(...l.slice(6));e.currentTarget.remove();l[6].tabIndex=-1;l[6].focus({preventScroll:true})}},`再看 ${l.length-6} 條`):null))}
       else if(k==="ask"){const [q,a]=cut(x,"||");box.append(el("details",{class:"unit think"},el("summary",{},el("small",{},"想一想"),el("b",{},q)),el("p",{},bold(a))))}
     }
     flush();close();

@@ -136,5 +136,74 @@
    "擋膽鹼酯酶。",
    "擋膽鹼酯酶。"
   ]
+ },
+ {
+  "id": "px-cnsd-o142",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列安眠藥中，何者在長期使用後停藥最容易產生反彈性失眠？",
+  "options": [
+   "Triazolam",
+   "Alprazolam",
+   "Chlordiazepoxide",
+   "Clorazepate"
+  ],
+  "answer": 0,
+  "explain": "安眠藥**愈短效，停藥愈容易反彈睡不著**：triazolam 最明顯。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "",
+   "半衰期比 triazolam 長",
+   "長效，慢慢退",
+   "長效，慢慢退"
+  ]
+ },
+ {
+  "id": "px-cnsd-o143",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何種鎮靜安眠藥其排除半衰期(half-life)最長",
+  "options": [
+   "Oxazepam",
+   "Lorazepam",
+   "Temazepam",
+   "Nitrazepam"
+  ],
+  "answer": 3,
+  "explain": "**Oxazepam、lorazepam、temazepam** 都是中短效、只要肝做一次結合；nitrazepam 約一天。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "約 5–15 小時",
+   "約 10–20 小時",
+   "約 8–20 小時",
+   ""
+  ]
+ },
+ {
+  "id": "px-cnsd-o144",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何者不能與 ketoconazole 併用？",
+  "options": [
+   "Oxazepam",
+   "Lorazepam",
+   "Estazolam",
+   "Flurazepam"
+  ],
+  "answer": 2,
+  "explain": "**Ketoconazole 擋 CYP3A4**，triazolam、alprazolam、estazolam 會堆積，不能一起吃。",
+  "tags": [
+   "鎮靜、癲癇、帕金森、失智的藥"
+  ],
+  "why": [
+   "只做結合，不靠 CYP",
+   "只做結合，不靠 CYP",
+   "",
+   "也有一部分靠 CYP3A4，但影響比 estazolam 小"
+  ]
  }
 ]

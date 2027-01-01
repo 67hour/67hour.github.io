@@ -159,5 +159,663 @@
    "黏膜下層也算。",
    "大小不在定義裡。"
   ]
+ },
+ {
+  "id": "gi-stom-o170",
+  "source": "歷屆考古 110",
+  "num": 8,
+  "stem": "下列何者不是 Borchardt triad（胃扭轉）？",
+  "options": [
+   "Fever, chill",
+   "Acute epigastric pain",
+   "Violent ineffective vomiting",
+   "Inability to pass a nasogastric tube"
+  ],
+  "answer": 0,
+  "explain": "胃扭轉 Borchardt 三徵：**上腹突然痛、一直乾嘔、鼻胃管放不進去**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-stom-o47",
+  "source": "歷屆考古",
+  "num": 74,
+  "stem": "下列有關消化性潰瘍手術之敘述，何者錯誤？",
+  "options": [
+   "壁細胞（parietal cell）負責分泌胃酸，所以一定要把壁細胞全部切除",
+   "Vagotomy 只能減少一部分的胃酸分泌",
+   "Antrectomy主要是去除gastrin的分泌",
+   "Postoperative complications包括nutritional disturbance"
+  ],
+  "answer": 0,
+  "explain": "切**迷走神經**或切**胃竇（gastrin）**就能降酸，不用把壁細胞全切掉。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-stom-o81",
+  "source": "歷屆考古 103",
+  "num": 9,
+  "stem": "About “surgical treatment of peptic ulcer”, which one is NOT correct?",
+  "options": [
+   "“Vagotomy” is to remove the stimulation from vagus nerve, is one of the acid reduction procedures.",
+   "“Antrectomy” is to remove G-cells, is one of the acid reduction procedures.",
+   "“Truncal vagotomy” alone is the most effective surgical method for peptic ulcer treatment.",
+   "“Pyloroplasty” is one of the drainage procedures."
+  ],
+  "answer": 2,
+  "explain": "只做全迷走切斷，**胃會排不出去**，復發也多；要加引流或胃竇切除。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於消化性潰瘍的手術，哪句不對？",
+  "ozh": [
+   "切迷走神經是減少刺激，屬於降酸手術",
+   "切胃竇是移除 G 細胞，屬於降酸手術",
+   "單獨做全迷走切斷是最有效的手術",
+   "幽門成形是引流手術"
+  ]
+ },
+ {
+  "id": "gi-stom-o83",
+  "source": "歷屆考古 103",
+  "num": 12,
+  "stem": "After surgical treatment of peptic ulcer, the late complications include the followings, EXCEPT?",
+  "options": [
+   "Afferent loop syndrome",
+   "Dumping syndrome",
+   "Marginal ulcer",
+   "Leakage from suture line"
+  ],
+  "answer": 3,
+  "explain": "縫線處漏是**早期**（一週內）。晚期：輸入環、傾食、吻合口潰瘍、貧血。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "消化性潰瘍手術後的晚期併發症，除了？",
+  "ozh": [
+   "輸入環症候群",
+   "傾食症候群",
+   "邊緣潰瘍",
+   "縫合處滲漏"
+  ]
+ },
+ {
+  "id": "gi-stom-o46",
+  "source": "歷屆考古",
+  "num": 72,
+  "stem": "下列有關afferent loop syndrome（輸入環症候群）之敘述何者為對？",
+  "options": [
+   "接受過胃切除及Billroth-I吻合的手術才會發生",
+   "接受過胃切除及Billroth-II吻合的手術不會發生",
+   "接受過胃切除及Roux-en-Y吻合的手術也會發生",
+   "是胃切除手術後的併發症，一般以內科治療為主，不必手術"
+  ],
+  "answer": 2,
+  "explain": "只要有**一段盲端的小腸**就可能：Billroth II 最多，Roux-en-Y 也會。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "Billroth I 沒有這一段",
+   "最多就是它",
+   "",
+   "多半要再手術"
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-stom-o82",
+  "source": "歷屆考古 103",
+  "num": 10,
+  "stem": "About “afferent loop syndrome”, which one is NOT correct?",
+  "options": [
+   "It is easily misdiagnosed as acute pancreatitis.",
+   "It occurs only after gastrectomy with Billroth I reconstruction.",
+   "Surgical correction of the afferent loop is the only treatment method.",
+   "A distended duodenum can be identified by abdominal sonogram or CT scan."
+  ],
+  "answer": 1,
+  "explain": "Billroth I **沒有**輸入環，所以不會。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於輸入環症候群，哪句不對？",
+  "ozh": [
+   "容易誤診為急性胰臟炎",
+   "只在 Billroth I 重建後發生",
+   "主要治療是手術矯正",
+   "超音波或電腦斷層可看到脹大的十二指腸"
+  ]
+ },
+ {
+  "id": "gi-stom-o138",
+  "source": "歷屆考古 106",
+  "num": 31,
+  "stem": "胃切除手術後，下列哪一項併發症一定會發生？",
+  "options": [
+   "Afferent loop syndrome",
+   "Suture line bleeding",
+   "Marginal ulcer",
+   "Nutritional deficit"
+  ],
+  "answer": 3,
+  "explain": "胃切了，**B₁₂、鐵、鈣**一定吸收變差。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "Billroth I 不會",
+   "不一定",
+   "不一定",
+   ""
+  ]
+ },
+ {
+  "id": "gi-stom-o49",
+  "source": "歷屆考古",
+  "num": 76,
+  "stem": "對於消化性潰瘍（ulcer），下列敘述何者為正確？",
+  "options": [
+   "一般而言十二指腸潰瘍的年齡層較年長，約在四十到六十歲，胃潰瘍的年齡則較年輕，約在二十到四十歲左右",
+   "幽門螺旋桿菌（Helicobacter pylori）的清除（eradication）有助於減少消化性潰瘍的復發",
+   "非類固醇類止痛藥（NSAID）只會造成胃潰瘍，不會引起十二指腸潰瘍",
+   "幽門螺旋桿菌（Helicobacter pylori）在胃潰瘍患者陽性率佔80~90%之間，高於十二指腸潰瘍患者的陽性率（50%）",
+   "當胃鏡追蹤檢查時發現胃潰瘍有自行癒合（healing）現象，此時可以完全排除胃癌的可能"
+  ],
+  "answer": 1,
+  "explain": "除掉幽門桿菌，**潰瘍復發**從七成降到一成以下。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "寫反：十二指腸潰瘍較年輕",
+   "",
+   "十二指腸也會",
+   "寫反：十二指腸更高",
+   "癌也會假裝好一點，要切片"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-stom-o50",
+  "source": "歷屆考古",
+  "num": 77,
+  "stem": "關於消化性潰瘍的治療，下列敘述何者正確？",
+  "options": [
+   "標準藥物治療需使用氫離子阻斷劑（Proton Pump inhibitor）終生服藥",
+   "消化性潰瘍與抽菸（smoking）相關性低，不需戒菸",
+   "因病情需要，需要長期使用非類固醇止痛藥（NSAID），合併使用PPI可以降低消化性潰瘍發生的機會",
+   "消化性潰瘍併發症包含，腸穿孔（Intestinal perforation），腸阻塞（intestinal obstruction），但比較少造成出血",
+   "發現消化性潰瘍只要給予胃藥，不必理會有無合併幽門螺旋桿菌（Helicobacter pylori）感染"
+  ],
+  "answer": 2,
+  "explain": "一定要吃 NSAID 的人，**加 PPI** 保護。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "4–8 週就好",
+   "抽菸更難好",
+   "",
+   "**出血最常見**",
+   "要驗、要殺菌"
+  ]
+ },
+ {
+  "id": "gi-stom-o108",
+  "source": "歷屆考古 105",
+  "num": 22,
+  "stem": "關於消化性潰瘍的治療下列何者為非？",
+  "options": [
+   "(A) 一旦發現有潰瘍時，應該先戒除菸酒性刺激食物，以利潰瘍癒合",
+   "(B) 口服PPI（proton pump inhibitor）是現在治療消化性潰瘍的主流。治療效果良好。",
+   "(C) 傳統制酸劑antacid對於急性症狀會有緩解的效果",
+   "(D) 對於部分頑固性潰瘍，有時必要採取手術治療",
+   "(E) 十二指腸潰瘍惡性比例不小，以PPI治療後三個月，一定需要再追蹤胃鏡檢查，以避免誤診"
+  ],
+  "answer": 4,
+  "explain": "**十二指腸**潰瘍幾乎不是癌，不用例行追蹤；**胃**潰瘍才要。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "gi-stom-o124",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "有關胃潰瘍之敘述何者為非？",
+  "options": [
+   "胃潰瘍一定是良性疾病",
+   "胃潰瘍與幽門螺旋桿菌有關",
+   "胃潰瘍常需要切片檢查",
+   "胃潰瘍和胃酸有關"
+  ],
+  "answer": 0,
+  "explain": "胃潰瘍**可能是胃癌**，要切片，好了再照一次。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-stom-o145",
+  "source": "歷屆考古 107",
+  "num": 29,
+  "stem": "消化性潰瘍的併發症有哪些？A 出血　B 穿孔　C 阻塞",
+  "options": [
+   "A + B",
+   "B + C",
+   "A + C",
+   "None of above",
+   "All of above"
+  ],
+  "answer": 4,
+  "explain": "潰瘍三個併發症：**出血（最多）、穿孔、阻塞**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "少了 C",
+   "少了 A",
+   "少了 B",
+   "都會",
+   ""
+  ]
+ },
+ {
+  "id": "gi-stom-o51",
+  "source": "歷屆考古",
+  "num": 78,
+  "stem": "以下有關胃的敘述，何者正確？",
+  "options": [
+   "胃壁由內而外依序是黏膜下層、黏膜層、肌肉層、漿膜層",
+   "胃壁肌肉層由外而內依序是斜肌、環走肌、縱走肌",
+   "胃在構造上分為賁門（cardia）、胃底（fundus）、胃體（body）、胃竇（antrum）和幽門",
+   "胃酸主要由胃腺 chief cell 分泌"
+  ],
+  "answer": 2,
+  "explain": "胃：賁門、胃底、胃體、胃竇和幽門。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "黏膜才是最裡面",
+   "外到內是縱、環、斜",
+   "",
+   "是壁細胞"
+  ]
+ },
+ {
+  "id": "gi-stom-o105",
+  "source": "歷屆考古 104",
+  "num": 6,
+  "stem": "下列有關幽門螺旋桿菌的敘述何者正確？（1）80% 感染者會有消化性潰瘍　（2）除菌後約 60～75% 的胃 MALToma 可以緩解　（3）與胃賁門癌發生有關　（4）屬於具有尿素酶之格蘭氏陰性菌",
+  "options": [
+   "1＋3",
+   "2＋4",
+   "1＋4",
+   "3＋4",
+   "1＋2"
+  ],
+  "answer": 1,
+  "explain": "幽門桿菌：**有尿素酶的 G(−)**；除菌後 **MALToma 六到七成會消失**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "只有一兩成會潰瘍；賁門癌無關",
+   "",
+   "只有一兩成會潰瘍",
+   "賁門癌無關",
+   "只有一兩成會潰瘍"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "gi-stom-o122",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "下列有關H. pylori（幽門螺旋桿菌）之敘述何者為誤？",
+  "options": [
+   "幽門螺旋桿菌與胃潰瘍及十二指腸潰瘍之復發有關",
+   "幽門螺旋桿菌和慢性胃炎有關",
+   "幽門螺旋桿菌和胃淋巴瘤有關",
+   "無症狀之常人在胃中不可能發現幽門螺旋桿菌"
+  ],
+  "answer": 3,
+  "explain": "很多人有菌但**沒症狀**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108",
+   "歷屆考古 110"
+  ]
+ },
+ {
+  "id": "gi-stom-o104",
+  "source": "歷屆考古 104",
+  "num": 5,
+  "stem": "對於胃癌（gastric cancer）下列敘述何者為錯？",
+  "options": [
+   "胃部惡性腫瘤中以腺癌（adenocarcinoma）最為常見",
+   "胃部淋巴瘤MALToma（Mucosa Associated Lymphoid Tissue lymphoma）與Helicobacter pylori感染無關",
+   "胃腺癌（adenocarcinoma）的發生常見是由萎縮性胃炎（atrophic gastritis），而後腸性化生（intestinal metaplasia）慢慢導致分化不良（dysplasia）最後形成腺癌（adenocarcinoma）",
+   "飲食的習慣與胃癌的發生有相當關係，喜吃燻烤的食物、燒烤的肉類，醬菜鹹魚等醃漬物者，胃癌發生的機率較高",
+   "幽門螺旋桿菌（Helicobacter pylori）的感染，會增加得到胃癌的機會"
+  ],
+  "answer": 1,
+  "explain": "MALToma **就是**幽門桿菌引起的，除菌會好。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-stom-o146",
+  "source": "歷屆考古 107",
+  "num": 32,
+  "stem": "胃腺癌的危險因子？A 慢性萎縮性胃炎　B 幽門螺旋桿菌感染　C Billroth II 次全胃切除",
+  "options": [
+   "A + B",
+   "B + C",
+   "A + C",
+   "All of above",
+   "None of above"
+  ],
+  "answer": 3,
+  "explain": "胃癌的危險：**萎縮性胃炎、幽門桿菌、Billroth II 術後多年**，還有醃製、抽菸。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "少了 C",
+   "少了 A",
+   "少了 B",
+   "",
+   "都有關"
+  ]
+ },
+ {
+  "id": "gi-stom-o48",
+  "source": "歷屆考古",
+  "num": 75,
+  "stem": "下列有關胃癌手術治療之敘述何者為對？",
+  "options": [
+   "D0 gastrectomy是standard operation",
+   "有腹膜轉移（peritoneal metastasis）可考慮使用hyperthermic intraperitoneal chemotherapy, HIPEC",
+   "Total gastrectomy是治療胃癌的胃切除原則",
+   "Principle of surgery = R2 resection"
+  ],
+  "answer": 1,
+  "explain": "胃癌標準是 **D2 淋巴清除、R0（切乾淨）**；腹膜轉移才考慮 HIPEC。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "是 D2",
+   "",
+   "切得夠就好，不一定全切",
+   "是 R0"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 105",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-stom-o172",
+  "source": "歷屆考古 110",
+  "num": 10,
+  "stem": "進行遠端胃癌的 D2 清除，已清第 1、3、4、5、6、7 站，還要清哪些淋巴結？",
+  "options": [
+   "2,8,9,10",
+   "2,8,10,11",
+   "8,9,10,11",
+   "8,9,10,12",
+   "8,9,11,12"
+  ],
+  "answer": 4,
+  "explain": "D2＝1–7 加 **8a、9、11p、12a**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "10 只在全切時",
+   "10 只在全切時",
+   "10 只在全切時",
+   "10 只在全切時",
+   ""
+  ]
+ },
+ {
+  "id": "gi-stom-o115",
+  "source": "歷屆考古 105",
+  "num": 35,
+  "stem": "下列何者術式不是用來治療病態型肥胖的手術？",
+  "options": [
+   "Adjustable gastric banding",
+   "Gastric bypass",
+   "Highly selective vagotomy",
+   "Sleeve gastrectomy",
+   "Vertical banded gastroplasty"
+  ],
+  "answer": 2,
+  "explain": "高選擇性迷走切斷是**治潰瘍**，不是減重。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-stom-o116",
+  "source": "歷屆考古 105",
+  "num": 36,
+  "stem": "下列何種合併症與肥胖沒有高度相關？",
+  "options": [
+   "Type 2 diabetes mellitus",
+   "Hypertension",
+   "Hyperthyroidism",
+   "Hyperlipidemia",
+   "Sleep apnea"
+  ],
+  "answer": 2,
+  "explain": "甲狀腺**亢進會變瘦**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-stom-o107",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "下列有關bariatric surgery敘述，何者是對的？",
+  "options": [
+   "目前最常用的手術是 gastric banding",
+   "最常發生胃酸逆流（GERD）的手術是 duodenal switch",
+   "減重效果最好的是 sleeve gastrectomy",
+   "手術後常會改善糖尿病等代謝症候群"
+  ],
+  "answer": 3,
+  "explain": "減重手術後**糖尿病會好轉**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "現在最多是袖狀",
+   "是袖狀胃切除",
+   "繞道和十二指腸轉位更好",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-stom-o117",
+  "source": "歷屆考古 105",
+  "num": 37,
+  "stem": "病態性肥胖合併五年內發病的第二型糖尿病，術後糖尿病緩解率由高到低？1 Gastric bypass　2 Sleeve gastrectomy　3 Adjustable gastric band",
+  "options": [
+   "3 > 2 > 1",
+   "2 > 3 > 1",
+   "1 > 2 > 3",
+   "3 > 1 > 2",
+   "1 > 3 > 2"
+  ],
+  "answer": 2,
+  "explain": "改善糖尿病：**繞道 > 袖狀 > 束帶**。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "束帶最差",
+   "束帶最差",
+   "",
+   "束帶最差",
+   "束帶最差"
+  ]
+ },
+ {
+  "id": "gi-stom-o118",
+  "source": "歷屆考古 105",
+  "num": 38,
+  "stem": "關於肥胖（obesity）之敘述，下列何者錯誤？",
+  "options": [
+   "在臺灣，肥胖的定義是 BMI 大於等於 30 kg/m²",
+   "在臺灣，腹部肥胖的定義是女性腰圍大於 80 cm，男性大於 90 cm",
+   "肥胖很常見於 Cushing’s syndrome",
+   "Craniopharyngioma 會引發多食症而造成肥胖"
+  ],
+  "answer": 0,
+  "explain": "臺灣肥胖是 **BMI ≥27**，24–27 是過重。腰圍男 90、女 80。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-stom-o171",
+  "source": "歷屆考古 110",
+  "num": 9,
+  "stem": "42 歲女性肥胖 20 年、98 公斤，有高血壓、高血脂，飲食運動控制一年沒有效。關於減重手術，下列何者錯誤？",
+  "options": [
+   "胃袖狀切除（sleeve gastrectomy）切掉胃大彎大部分，併發症較少",
+   "胃繞道手術的小胃袋和剩下的胃完全分離",
+   "Roux-en-Y 要做三次吻合",
+   "胃繞道後，被隔開的胃不能用一般胃鏡檢查"
+  ],
+  "answer": 2,
+  "explain": "Roux-en-Y 只接**兩次**：胃袋接小腸、小腸接小腸。",
+  "tags": [
+   "胃和十二指腸疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
  }
 ]

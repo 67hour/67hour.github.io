@@ -136,5 +136,461 @@
    "",
    "不方便處理氣道。"
   ]
+ },
+ {
+  "id": "cd-infe-o6",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者不會造成 air bronchogram 現象？",
+  "options": [
+   "肺實質化 lung consolidation",
+   "肺水腫 pulmonary edema",
+   "非阻塞性肺塌陷 nonobstructive pulmonary atelectasis",
+   "縱隔腔腫瘤 mediastinal tumor"
+  ],
+  "answer": 3,
+  "explain": "空氣支氣管徵：**肺泡被填滿，氣管還有氣**。肺炎、水腫、出血都會；肺外面的腫瘤不會。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-infe-o155",
+  "source": "歷屆考古",
+  "num": 45,
+  "stem": "關於 Silhouette sign 在肺葉病灶的運用下列何者為誤?",
+  "options": [
+   "RML（右肺中葉）lesion with obliteration of right heart border",
+   "RLL（右肺下葉）lesion with obliteration of right heart border",
+   "Lingular lobe of left upper lobe（左上肺舌葉）lesion with obliteration of left heart border",
+   "以上皆對"
+  ],
+  "answer": 1,
+  "explain": "**右中葉**貼右心緣；右下葉貼橫膈。左舌葉貼左心緣。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "對",
+   "",
+   "對",
+   "B 錯"
+  ]
+ },
+ {
+  "id": "cd-infe-o136",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "肺部 X 光出現心臟左移且左側橫膈膜不明，是因為那一葉肺陷落(Collapse)?",
+  "options": [
+   "左下葉",
+   "左上葉",
+   "左上葉之舌狀葉",
+   "左下葉之內側葉"
+  ],
+  "answer": 0,
+  "explain": "**左下葉**塌掉：左橫膈看不清、心臟往左拉。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "",
+   "會往前上拉",
+   "是左心緣不清",
+   "不夠大"
+  ]
+ },
+ {
+  "id": "cd-infe-o8",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "關於肺炎，以下何者為非？",
+  "options": [
+   "社區肺炎是發生在未住院或住院未滿 48 小時病人的肺實質急性感染。",
+   "健康照護相關肺炎包括在 90 天內曾在急性病醫院住院大於二天以上者。",
+   "Streptococcus pneumoniae 是最常見引起社區肺炎之菌種。",
+   "Mycoplasma pneumoniae 可用 amoxicillin 治療。"
+  ],
+  "answer": 3,
+  "explain": "黴漿菌**沒有細胞壁**，amoxicillin 沒用；用 macrolide、doxycycline。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "健康照護相關肺炎（HCAP）這個分類，2016 年後的美國指引已經拿掉。"
+ },
+ {
+  "id": "cd-infe-o9",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "以下何者為非？",
+  "options": [
+   "臨床上懷疑有院內肺炎，特別是呼吸器相關肺炎者，可以用 Clinical pulmonary infection score (CPIS) 評分，作為治療之準則。",
+   "社區肺炎 CURB-65 評估>2 分的病患可以門診治療。",
+   "Cryptococcosis is caused by the encapsulated yeast Cryptococcus neoformans。",
+   "「Fungus ball」是 masses of fungal mycelia that grow in preexisting lung cavities。"
+  ],
+  "answer": 1,
+  "explain": "CURB-65 **0–1 分門診、2 分住院、3 分以上想加護**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-infe-o48",
+  "source": "歷屆考古 94",
+  "num": 11,
+  "stem": "關於肺炎之定義，以下何者為非？",
+  "options": [
+   "社區肺炎是指發生在未住院或住院未滿 72 小時之病人的肺實質急性感染",
+   "院內肺炎患者胸部 X 光片上有新出現或持續進展之浸潤，同時至少有「1 發熱、2 白血球上升、或 3 膿性氣管抽吸液或痰」三項中之兩項存在",
+   "呼吸相關肺炎是指使用呼吸器 48 小時以後產生的院內肺炎",
+   "健康照護相關肺炎包括在 90 天內曾在急性病醫院住院大於二天以上者"
+  ],
+  "answer": 0,
+  "explain": "社區型的界線是住院 **48 小時內**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-infe-o49",
+  "source": "歷屆考古 94",
+  "num": 12,
+  "stem": "關於社區肺炎，以下何者不是典型（typical）的細菌？",
+  "options": [
+   "Streptococcus pneumoniae",
+   "Haemophilus influenzae",
+   "Klebsiella pneumoniae",
+   "Mycoplasma pneumoniae"
+  ],
+  "answer": 3,
+  "explain": "非典型：**黴漿菌、披衣菌、退伍軍人菌**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-infe-o125",
+  "source": "歷屆考古 100",
+  "num": 20,
+  "stem": "The microscopic finding of accumulation of neutrophils and fibrinopurulent exudates in the alveolar spaces is found in the following pulmonary infections, EXCEPT",
+  "options": [
+   "Lobar pneumonia",
+   "Atypical pneumonia",
+   "Aspiration pneumonia",
+   "Obstructive pneumonia"
+  ],
+  "answer": 1,
+  "explain": "非典型肺炎發炎在**間質**，肺泡裡沒有膿。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "肺泡裡有嗜中性球和纖維化膿滲出，除了哪種肺炎？",
+  "ozh": [
+   "大葉性肺炎",
+   "非典型肺炎",
+   "吸入性肺炎",
+   "阻塞性肺炎"
+  ]
+ },
+ {
+  "id": "cd-infe-o23",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "A 70-year-old man with an 80-pack-year history of smoking and a history of congestive heart failure presents with increasing shortness of breath. He also has aching chest pain on the right side that worsens with deep inspiration. He is afebrile. The chest radiograph reveals bilateral pleural effusions, with much more pleural fluid on the right than on the left. Which approach is most appropriate for the patient？",
+  "options": [
+   "Diuresis and observation.",
+   "Give him empirical antibiotics.",
+   "Thoracentesis of right pleural effusion.",
+   "Arrange chest CT scan.",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "兩邊不一樣多、**單側痛**的積液，不能當心衰竭：先**抽出來看**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "兩邊差不多才可以",
+   "沒有證據",
+   "",
+   "先抽水",
+   "C 對"
+  ],
+  "zh": "70 歲男性抽菸 80 包年、有心衰竭，越來越喘，右側胸痛、吸氣更痛，沒發燒。兩側積液，右邊多很多。最適合？",
+  "ozh": [
+   "利尿觀察",
+   "經驗性抗生素",
+   "右側胸水抽吸",
+   "胸部電腦斷層",
+   "以上皆非"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 98"
+  ]
+ },
+ {
+  "id": "cd-infe-o24",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "A 70-year-old man with unilateral pleuritic chest pain underwent thoracentesis: yellowish, cloudy; pH 7.30; LDH 880 (serum 250) IU/L; protein 5.0 (serum 8.0) g/dL; glucose 60 (serum 120) mg/dL; WBC 1500/uL, neutrophils 95%. What is the most probable diagnosis?",
+  "options": [
+   "Malignant pleural effusion",
+   "Parapneumonic effusion",
+   "Empyema",
+   "Tuberculous effusion",
+   "Transudate"
+  ],
+  "answer": 1,
+  "explain": "Light：蛋白 5÷8 >0.5、LDH 880÷250 >0.6 → **滲出液**；嗜中性球多、pH 7.3 → 肺炎旁積液。**抽出來是膿才叫膿胸**；不是膿但 **pH ≤7.2**，叫複雜性肺炎旁積液，也要放管子引流。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "淋巴球多、有血",
+   "",
+   "抽出來要是膿",
+   "淋巴球多、ADA 高",
+   "蛋白和 LDH 都低"
+  ],
+  "zh": "胸水：黃、混濁，pH 7.30，LDH 880（血 250），蛋白 5.0（血 8.0），葡萄糖 60（血 120），WBC 1500，嗜中性球 95%。最可能是？",
+  "ozh": [
+   "惡性積液",
+   "肺炎旁積液",
+   "膿胸",
+   "結核性積液",
+   "濾出液"
+  ],
+  "rep": [
+   "歷屆考古 98"
+  ]
+ },
+ {
+  "id": "cd-infe-o10",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "關於 tuberculosis，以下何者為非？",
+  "options": [
+   "Acid-fast bacilli (AFB) 不只是 M. tuberculosis，Nocardia、Rhodococcus、Legionella micdadei 等也可能呈現陽性",
+   "感染後會不會發病，主要看自身因素（endogenous factors）",
+   "結核病可能再次感染（reinfection）",
+   "抽菸不是結核病的危險因子"
+  ],
+  "answer": 3,
+  "explain": "**抽菸會**增加結核風險；糖尿病、HIV、矽肺、洗腎也會。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 94"
+  ]
+ },
+ {
+  "id": "cd-infe-o104",
+  "source": "歷屆考古",
+  "num": 44,
+  "stem": "關於 tuberculosis，以下何者為非？",
+  "options": [
+   "Acid-fast bacilli (AFB)不只是 M. Tuberculosis，例如 Norcardia and Rhodococcus, Legionella micdadei 等也可能在 AFB smear 之鏡檢中呈現 positive",
+   "全世界約三分之一到四分之一的人有潛伏結核感染",
+   "結核病不會再次感染",
+   "非感染 HIV 者，結核病以肺結核為主。"
+  ],
+  "answer": 2,
+  "explain": "得過結核**還會再感染**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-infe-o51",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "關於結核病之治療，以下何者為非？",
+  "options": [
+   "目前推薦治療新肺結核病人之處方為 2HRZE/4HRE（Isoniazid, Rifampin, Pyrazinamide & Ethambutol for 2 months, followed by Isoniazid, Rifampin, Ethambutol for 4 months）",
+   "會引起 Hepatitis 之藥物包括 Isoniazid、Rifampin、Pyrazinamide",
+   "引起 optic neuritis 主要是 Pyrazinamide",
+   "Streptomycin 可能有 ototoxicity"
+  ],
+  "answer": 2,
+  "explain": "看不清、紅綠分不清是 **ethambutol**。INH、RIF、PZA 傷肝；streptomycin 傷耳。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-infe-o11",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於結核病之治療，以下何者為非？",
+  "options": [
+   "會引起肝炎的藥物包括 isoniazid、rifampin、pyrazinamide",
+   "最常引起視神經炎的是 ethambutol",
+   "早期殺菌力 isoniazid 比 streptomycin 強",
+   "非結核分枝桿菌感染是人傳人造成"
+  ],
+  "answer": 3,
+  "explain": "非結核分枝桿菌（NTM）在**水和土**裡，不會人傳人，不用隔離。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "cd-infe-o164",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "關於結核病，以下何者為非?",
+  "options": [
+   "會引起 Hepatitis 之藥物，包括 isoniazid, rifampin, pyrazinamide",
+   "最常引起 Optic neuritis 是 Ethambutol",
+   "關於 early bactericidal activity，isoniazid 比 streptomycin 強",
+   "Xpert MTB/RIF test 可檢測 Isoniazid 是否抗藥",
+   "關於肺外結核，最常侵犯的部位是淋巴結"
+  ],
+  "answer": 3,
+  "explain": "**Xpert MTB/RIF** 看的是 **rifampin** 抗藥（rpoB）。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-infe-o50",
+  "source": "歷屆考古 94",
+  "num": 15,
+  "stem": "關於肺部黴菌感染，以下何者為非？",
+  "options": [
+   "Aspergillosis 最常見的菌種是 Aspergillus fumigatus",
+   "Allergic Bronchopulmonary Aspergillosis 之治療常需使用 Glucocorticoid",
+   "Fungus ball 是 masses of fungal mycelia that grow in preexisting lung cavities，最常見症狀是發燒",
+   "Invasive Aspergillosis 大多發生於 immunosuppressed 之病人"
+  ],
+  "answer": 2,
+  "explain": "肺裡的**黴菌球**最常見是**咳血**，不是發燒。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "note": "回憶版答案寫 A，但錯的是 C，改成 C。"
+ },
+ {
+  "id": "cd-infe-o135",
+  "source": "歷屆考古",
+  "num": 32,
+  "stem": "關於後天免疫不全症候群最常感染源為何?",
+  "options": [
+   "Cytomegalovirus",
+   "Mycobacterium avium complex",
+   "Aspergillus",
+   "Pneumocystis jiroveci pneumonia(PJP)"
+  ],
+  "answer": 3,
+  "explain": "AIDS 最經典的機會性感染：**PJP**（CD4 <200）。預防用 TMP-SMX。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "CD4 <50",
+   "CD4 <50",
+   "少見",
+   ""
+  ]
+ },
+ {
+  "id": "cd-infe-o58",
+  "source": "歷屆考古",
+  "num": 26,
+  "stem": "一位 50 歲長期有毒癮的男性患者，因咳嗽和體重減輕於門診就診，患者並無吸煙病史，理學檢查發現病患口腔內有白色念珠菌感染，無血液白血球升高現象，其胸部 X 光有異常發現，則下列何者為可能的診斷？",
+  "options": [
+   "Lymphoma",
+   "Kaposi's sarcoma",
+   "以上兩種診斷皆有可能",
+   "以上兩種診斷皆不可能"
+  ],
+  "answer": 2,
+  "explain": "毒癮＋鵝口瘡 → 想 **HIV**。肺部異常可能是 **Kaposi 肉瘤或淋巴瘤**。",
+  "tags": [
+   "肺炎、肺膿瘍、膿胸和胸部 X 光"
+  ],
+  "why": [
+   "可能",
+   "可能",
+   "",
+   "都可能"
+  ],
+  "note": "回憶版答案寫 B，但 AIDS 病人兩種都會有，改成 C。"
  }
 ]

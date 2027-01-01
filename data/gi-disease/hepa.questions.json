@@ -182,5 +182,303 @@
    "典型三樣。",
    "對。"
   ]
+ },
+ {
+  "id": "gi-hepa-o28",
+  "source": "歷屆考古",
+  "num": 49,
+  "stem": "40 歲女性，腹脹、疲勞、茶色尿、黃疸。ALT 830、bilirubin 11、ALP 145，HBsAg (−)、anti-HBs (+)、anti-HBc (+)、anti-HCV (−)、IgM anti-HAV (−)、AMA (−)、ANA 1:1280 (+)、SMA (+)。最可能之診斷為何？",
+  "options": [
+   "慢性B型肝炎（Chronic hepatitis B）",
+   "慢性C型肝炎（Chronic hepatitis C）",
+   "自體免疫肝炎（Autoimmune hepatitis）",
+   "藥物性肝炎（Drug-induced hepatitis）"
+  ],
+  "answer": 2,
+  "explain": "**ANA 很高＋SMA 陽性**、中年女性、病毒都陰性：自體免疫肝炎，用類固醇。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "HBsAg 陰性，是好了",
+   "抗體陰性",
+   "",
+   "沒有用藥，抗體又高"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-hepa-o158",
+  "source": "歷屆考古 108",
+  "num": 15,
+  "stem": "有關自體免疫性肝炎（AIH）之診斷與治療，以下何者錯誤？",
+  "options": [
+   "遺傳背景方面，AIH的發生與HLA-A2和DR6有相關",
+   "患者對免疫抑制療法的效果是診斷自體免疫性肝炎的評分項目之一",
+   "antinuclear antibody（ANA）是最重要常見的免疫學指標",
+   "診斷自體免疫性肝炎之前需要先排除常見肝臟疾病，包括病毒性肝炎"
+  ],
+  "answer": 0,
+  "explain": "AIH 有關的是 **HLA-DR3、DR4**。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-hepa-o157",
+  "source": "歷屆考古 108",
+  "num": 13,
+  "stem": "32 歲女性全身皮膚癢、膚色變黑，bilirubin（總／直接）3.8／2.9、ALT 235、ALP 312，腹部超音波無特殊。下列何者對診斷沒有幫助？",
+  "options": [
+   "Hepatitis B surface antigen",
+   "Anti-hepatitis A antibody IgG",
+   "Anti-HCV antibody",
+   "Antinuclear antibody"
+  ],
+  "answer": 1,
+  "explain": "Anti-HAV **IgG** 只代表以前得過，沒幫助；要驗 IgM。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "看有沒有 B 肝",
+   "",
+   "看有沒有 C 肝",
+   "看有沒有自體免疫性肝炎"
+  ]
+ },
+ {
+  "id": "gi-hepa-o29",
+  "source": "歷屆考古",
+  "num": 50,
+  "stem": "有關 hereditary hemochromatosis 之敘述，何者錯誤？",
+  "options": [
+   "好發於中老年男生病患",
+   "典型臨床表現包括肝硬化、糖尿病及皮膚色素沉積",
+   "血液transferrin saturation大於45%",
+   "Chelating agents如deferoxamine為首選治療方法"
+  ],
+  "answer": 3,
+  "explain": "血鐵沉積症首選是**放血**；不能放血才用排鐵劑。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-hepa-o30",
+  "source": "歷屆考古",
+  "num": 51,
+  "stem": "16 歲女性 AST／ALT 122／186，HBsAg、anti-HCV 陰性，自體抗體陰性，ceruloplasmin 10 mg/dL（正常 >20）。何者正確？",
+  "options": [
+   "病人必須做肝臟切片才能確定診斷",
+   "病人小便中銅離子（Cu ion）排出量會增加",
+   "病人因腸道吸收過多銅離子導致慢性肝炎",
+   "因無特殊治療藥物，只需作定期追蹤"
+  ],
+  "answer": 1,
+  "explain": "年輕、ceruloplasmin 低：**Wilson**。銅從膽汁排不掉 → **尿銅高**、Kayser–Fleischer 環。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "尿銅、眼睛檢查就能診斷",
+   "",
+   "是**排不出去**",
+   "penicillamine、trientine、鋅"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-hepa-o34",
+  "source": "歷屆考古",
+  "num": 58,
+  "stem": "下列有關代謝性疾病造成肝硬化的敘述，何者為非？",
+  "options": [
+   "Hereditary hemochromatosis是autosomal recessive genetic disorder，與HFE gene如C282Y或H63D突變有關，會在許多器官產生嚴重的鐵質堆積，可用放血或Deferoxamine治療",
+   "Hereditary hemochromatosis可以觀察到皮膚色素沉著、糖尿病、心律不整、關節炎與Kayser-Fleisher ring",
+   "Wilson’s Disease是第13對染色體ATP7B基因突變，導致銅代謝經由膽汁排出體外途徑異常，可能合併有神經或精神症狀",
+   "Wilson’s Disease會造成血清銅藍蛋白（ceruloplasmin）減少與尿銅增加，可用D-Penicillamine治療"
+  ],
+  "answer": 1,
+  "explain": "**Kayser–Fleischer 環是 Wilson**，不是血鐵沉積。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-hepa-o31",
+  "source": "歷屆考古",
+  "num": 52,
+  "stem": "55 歲男性每天喝 2 瓶米酒 15 年，黃疸、食慾不振。AST 320、ALT 104、bilirubin 7.2、γ-GT 1271、albumin 3.0、PT 14.2（對照 11.2）秒，病毒標記皆陰性。何者正確？",
+  "options": [
+   "診斷為酒精性肝炎，計算Maddrey Discriminant Function可預測病情嚴重度",
+   "AST/ALT 比值大於3，表示病人已出現肝硬化",
+   "因病人已出現黃疸，應立即使用prednisolone治療",
+   "當使用prednisolone治療效果不佳時，可以同時加上pentoxifylline治療"
+  ],
+  "answer": 0,
+  "explain": "酒精性肝炎：AST：ALT >2，**Maddrey ≥32** 是嚴重，用類固醇。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "",
+   "只代表酒精",
+   "先算分數、排除感染",
+   "合用沒有更好"
+  ]
+ },
+ {
+  "id": "gi-hepa-o32",
+  "source": "歷屆考古",
+  "num": 53,
+  "stem": "18 歲男性 B 肝帶原，AST 20、ALT 15、HBeAg 陽性、HBV DNA 2 × 10⁷ IU/mL，母親和哥哥也帶原，舅舅 45 歲肝癌。下列敘述何者錯誤？",
+  "options": [
+   "最可能是垂直感染（vertical transmission）",
+   "目前處於免疫耐受期（immune tolerance phase）",
+   "未來發生肝癌的機率比一般 B 肝帶原者高",
+   "現在就應開始接受抗病毒治療"
+  ],
+  "answer": 3,
+  "explain": "免疫耐受期（**年輕、病毒多、ALT 正常**）先追蹤。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "note": "有肝癌家族史、年紀滿 30 歲以上時，新的指引會更早考慮治療；這題 18 歲照考古答。"
+ },
+ {
+  "id": "gi-hepa-o131",
+  "source": "歷屆考古 106",
+  "num": 23,
+  "stem": "18 歲女性上腹不適、噁心、茶色尿、黃疸、肝腫大，ALT 830、bilirubin 4.5。HBsAg (+)、IgM anti-HBc (−)、IgM anti-HAV (+)、anti-HBs (−)、anti-HBc (+)、anti-HCV (−)。最可能之診斷為何？",
+  "options": [
+   "急性A型肝炎",
+   "急性B型肝炎",
+   "急性C型肝炎",
+   "急性A型及急性B型肝炎共同感染"
+  ],
+  "answer": 0,
+  "explain": "IgM anti-HAV 陽性＝**急性 A 肝**；HBsAg 陽性但 IgM anti-HBc 陰性＝本來就是 B 肝帶原。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "",
+   "IgM anti-HBc 會陽性",
+   "C 肝抗體陰性",
+   "IgM anti-HBc 會陽性"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-hepa-o33",
+  "source": "歷屆考古",
+  "num": 57,
+  "stem": "有關C型肝炎之病人敘述何者為誤？",
+  "options": [
+   "為RNA病毒",
+   "干擾素（interferon）治療無效",
+   "目前口服抗病毒藥物效果極佳",
+   "無疫苗可用"
+  ],
+  "answer": 1,
+  "explain": "干擾素以前有用；現在用**口服 DAA**，九成五以上會好。沒有疫苗。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-hepa-o151",
+  "source": "歷屆考古 107",
+  "num": 44,
+  "stem": "有關B、C型肝炎之病人之敘述何者為非？",
+  "options": [
+   "B 型肝炎併黃疸（bilirubin >2 mg/dL）時，建議使用口服抗病毒藥",
+   "B型肝炎必須使用干擾素（Interferon）治療",
+   "C型肝炎已有效果良好之口服抗病毒藥",
+   "C型肝炎仍未發明有效疫苗可用"
+  ],
+  "answer": 1,
+  "explain": "B 肝**不一定要干擾素**，多用 entecavir、tenofovir。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-hepa-o132",
+  "source": "歷屆考古 106",
+  "num": 24,
+  "stem": "引起急性肝炎常見的原因，不包括下列何者？",
+  "options": [
+   "藥物",
+   "A型肝炎",
+   "B型肝炎",
+   "熬夜"
+  ],
+  "answer": 3,
+  "explain": "熬夜**不會造成肝炎**。",
+  "tags": [
+   "肝炎：病毒、藥物、代謝"
+  ],
+  "why": [
+   "會",
+   "會",
+   "會",
+   ""
+  ]
  }
 ]

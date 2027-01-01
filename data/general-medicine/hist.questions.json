@@ -113,5 +113,987 @@
    "多算。",
    "要全部滿分。"
   ]
+ },
+ {
+  "id": "gm-hist-o2",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the following about subjective and objective is WRONG?",
+  "options": [
+   "Chief complaint – subjective",
+   "Greasy stool detected by a doctor – subjective",
+   "Heart rate by checking pulse – objective",
+   "Review of systems – subjective"
+  ],
+  "answer": 1,
+  "explain": "**醫生自己看到、驗到、摸到**的都是客觀（O）；病人說的是主觀（S）。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "主觀和客觀，哪個錯？",
+  "ozh": [
+   "主訴：主觀",
+   "醫師檢查發現油便：主觀",
+   "摸脈搏數心跳：客觀",
+   "系統回顧：主觀"
+  ]
+ },
+ {
+  "id": "gm-hist-o1",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which of the following is NOT an objective finding?",
+  "options": [
+   "The patient says that an NSAID causes skin rash",
+   "Abdomen: right lower quadrant rebounding tenderness",
+   "Chest X ray: left upper lung nodule",
+   "Blood pressure 194/96 mmHg with an auscultatory gap from 166-150"
+  ],
+  "answer": 0,
+  "explain": "病人說「吃止痛藥起疹子」是**聽來的**：主觀。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪個不是客觀發現？",
+  "ozh": [
+   "NSAID 會造成皮疹（病人說的）",
+   "腹部：右下腹反彈痛",
+   "胸部 X 光：左上肺結節",
+   "血壓 194／96，166–150 有聽診間隙"
+  ]
+ },
+ {
+  "id": "gm-hist-o3",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which of the following is the fifth vital sign?",
+  "options": [
+   "Heart rate",
+   "Pain",
+   "Blood pressure",
+   "Respiratory rate"
+  ],
+  "answer": 1,
+  "explain": "第五個生命徵象是**痛**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "本來就有",
+   "",
+   "本來就有",
+   "本來就有"
+  ],
+  "zh": "第五生命徵象是？",
+  "ozh": [
+   "心跳",
+   "疼痛",
+   "血壓",
+   "呼吸次數"
+  ]
+ },
+ {
+  "id": "gm-hist-o5",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Which of the following about the measure of blood pressure and heart rate is wrong?",
+  "options": [
+   "Bladder length: about 80% of upper arm circumference",
+   "If the cuff is too small (narrow), the blood pressure will read high",
+   "If the rate is unusually slow, count it for 30 seconds and multiply by 2",
+   "An auscultatory gap can result in overestimation of diastolic blood pressure"
+  ],
+  "answer": 2,
+  "explain": "心跳很慢或不規則要數**滿 60 秒**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "量血壓和心跳，哪句錯？",
+  "ozh": [
+   "氣囊長度約上臂圍的 80%",
+   "壓脈帶太窄，血壓會量得太高",
+   "心跳太慢時，數 30 秒乘以 2",
+   "聽診間隙會讓舒張壓被高估"
+  ]
+ },
+ {
+  "id": "gm-hist-o19",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "About the procedure of measuring blood pressure (BP), which step is incorrect?",
+  "options": [
+   "Rest for at least 5 minutes before BP measurement",
+   "Inflate to 30 mmHg above the anticipated SBP",
+   "Korotkoff phase 5 marks the diastolic blood pressure (DBP)",
+   "The width of the cuff should be below 30% of arm circumference"
+  ],
+  "answer": 3,
+  "explain": "壓脈帶寬度要約**上臂圍的 40%**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "量血壓的步驟，哪個不對？",
+  "ozh": [
+   "量之前先休息",
+   "從預期收縮壓再加 30 mmHg 開始",
+   "第五期聲音（消失）是舒張壓",
+   "壓脈帶寬度要小於上臂圍的 30%"
+  ]
+ },
+ {
+  "id": "gm-hist-o6",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which of the following situations needs only a focused assessment?",
+  "options": [
+   "New inpatient",
+   "Clinic patient with diabetes and severe obesity",
+   "Clinic patient with chronic knee pain",
+   "New clinic patient with insomnia"
+  ],
+  "answer": 2,
+  "explain": "老病人來看**一個小問題**，重點檢查就好；新病人、複雜的要全部。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "要完整",
+   "問題多，要完整",
+   "",
+   "要看身體和心理"
+  ],
+  "zh": "哪種情況只要重點式評估？",
+  "ozh": [
+   "住院的新病人",
+   "門診嚴重肥胖的糖尿病人",
+   "門診慢性膝痛的病人",
+   "門診新的失眠病人"
+  ],
+  "note": "原本的答案寫 B，但糖尿病加嚴重肥胖要看很多系統；只看單一關節問題才適合重點評估，改成 C。"
+ },
+ {
+  "id": "gm-hist-o4",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Which of the following about physical examination is wrong?",
+  "options": [
+   "A right-handed student examines from the patient’s right side",
+   "A left-handed student also examines from the patient’s right side",
+   "Wash your hands before and after examining the patient",
+   "Adjust the bed to the lowest position during examination"
+  ],
+  "answer": 3,
+  "explain": "檢查時床要**調到你的高度**，不然傷腰又摸不準。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "理學檢查，哪句錯？",
+  "ozh": [
+   "右撇子站病人右側",
+   "左撇子也站病人右側",
+   "檢查前後要洗手",
+   "檢查時把床降到最低"
+  ]
+ },
+ {
+  "id": "gm-hist-o8",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "進行身心評估前，下列何者應最為優先？",
+  "options": [
+   "寒暄建立關係",
+   "確定記憶功能",
+   "量血壓",
+   "詢問個人職業"
+  ],
+  "answer": 0,
+  "explain": "第一步是**打招呼、建立關係**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "後面再做",
+   "不急",
+   "後面再問"
+  ],
+  "rep": [
+   "歷屆考古 97"
+  ]
+ },
+ {
+  "id": "gm-hist-o71",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "與病人第一次碰面進行會談，步驟最正確的開始是？",
+  "options": [
+   "介紹自己",
+   "說明來歷",
+   "詢問對方基本資料",
+   "認識同行者"
+  ],
+  "answer": 0,
+  "explain": "先**介紹自己**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "第二步",
+   "後面",
+   "後面"
+  ]
+ },
+ {
+  "id": "gm-hist-o72",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "要評估最基本的認知功能「注意力」（attention），應如何進行？",
+  "options": [
+   "叫喚其名是否有眼神接觸",
+   "看三件物品，數分鐘後說出",
+   "詢問家中電話",
+   "請個案說出正確的同住者姓名"
+  ],
+  "answer": 0,
+  "explain": "注意力：叫名字**有沒有看你**、數字倒背、100 減 7。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "是短期記憶",
+   "是長期記憶",
+   "是定向感"
+  ]
+ },
+ {
+  "id": "gm-hist-o139",
+  "source": "歷屆考古 104",
+  "num": 41,
+  "stem": "下列何者不包括在 JOMAC 裡面？",
+  "options": [
+   "Orientation",
+   "Memory",
+   "Anxiety assessment",
+   "Calculation"
+  ],
+  "answer": 2,
+  "explain": "JOMAC：**Judgment、Orientation、Memory、Abstract thinking、Calculation**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-hist-o67",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "憂鬱的病人，下列哪一個徵象最典型？",
+  "options": [
+   "臉部有 omega sign",
+   "全身冒冷汗",
+   "白髮蒼蒼",
+   "四肢僵硬"
+  ],
+  "answer": 0,
+  "explain": "憂鬱的眉心皺成 **Ω（omega sign）**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "是焦慮、休克",
+   "無關",
+   "是僵直、帕金森"
+  ]
+ },
+ {
+  "id": "gm-hist-o68",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "評估病患的社會地位，可以詢問其何者較客觀？",
+  "options": [
+   "婚姻",
+   "學歷",
+   "職業",
+   "居住地"
+  ],
+  "answer": 2,
+  "explain": "問**職業**最客觀。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "不能看出",
+   "只是一部分",
+   "",
+   "不能看出"
+  ]
+ },
+ {
+  "id": "gm-hist-o69",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "「詢問」病人下列何者，對了解其社會功能最有幫助？",
+  "options": [
+   "白天活動內容",
+   "睡眠時數",
+   "進食狀況",
+   "同住者"
+  ],
+  "answer": 0,
+  "explain": "問**白天都在做什麼**，最能知道功能。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "是生理",
+   "是生理",
+   "是支持"
+  ]
+ },
+ {
+  "id": "gm-hist-o70",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "評估一位個案的身心健康狀態，除睡眠與活動之外，最好還必須包含下列何者？",
+  "options": [
+   "婚姻",
+   "收入",
+   "表情",
+   "飲食型態"
+  ],
+  "answer": 3,
+  "explain": "生理三件：**睡、吃、動**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "背景",
+   "背景",
+   "是觀察",
+   ""
+  ]
+ },
+ {
+  "id": "gm-hist-o73",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "評估睡眠狀態，不需要例行詢問下列哪一個時間？",
+  "options": [
+   "臥床時間",
+   "宵夜時間",
+   "起床時間",
+   "入睡時間"
+  ],
+  "answer": 1,
+  "explain": "睡眠問：**幾點躺、幾點睡著、幾點醒、幾點起來**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-hist-o135",
+  "source": "歷屆考古 104",
+  "num": 37,
+  "stem": "初次見面會談時，以下何者正確？",
+  "options": [
+   "因為和疾病無關，所以無需了解病患的職業",
+   "若有陪伴者，需要知道關係，及對病患的了解程度",
+   "充分展現專業性，不用理解病患感受",
+   "對於每個病患用相同方式對談，方能有一致性"
+  ],
+  "answer": 1,
+  "explain": "陪來的人是**誰、知道多少**要問。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "職業常常有關",
+   "",
+   "要理解感受",
+   "要看人調整"
+  ]
+ },
+ {
+  "id": "gm-hist-o137",
+  "source": "歷屆考古 104",
+  "num": 39,
+  "stem": "會談的開始，下列何者正確？",
+  "options": [
+   "先觀察病患的儀態、肢體動作、表情和陪伴者的互動狀況",
+   "病患的步態和精神無關，無須考量",
+   "重要的是病患的主訴，儀表不會影響",
+   "肢體語言與非肢體語言不用太在意，不會影響會談進行"
+  ],
+  "answer": 0,
+  "explain": "一進門就**先看**：走路、表情、穿著、和家人的互動。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "步態有關",
+   "儀表也重要",
+   "要注意"
+  ]
+ },
+ {
+  "id": "gm-hist-o138",
+  "source": "歷屆考古 104",
+  "num": 40,
+  "stem": "關於會談的歷程，下列何者正確？",
+  "options": [
+   "無須基本的寒暄",
+   "需告知會談的目的及時間長短，給病患預期的準備",
+   "最好以檢核表方式會談",
+   "結束時，直接告知結束便可離開，不用回饋，以免多說多錯"
+  ],
+  "answer": 1,
+  "explain": "先說**今天要談什麼、多久**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "要寒暄",
+   "",
+   "像審問",
+   "要總結、給回饋"
+  ]
+ },
+ {
+  "id": "gm-hist-o140",
+  "source": "歷屆考古 104",
+  "num": 42,
+  "stem": "關於評估Drive（生理驅力），下列何者正確？",
+  "options": [
+   "評估睡眠時，只須了解夜眠狀況",
+   "24小時活動評估十分重要",
+   "性驅力難以啟齒，所以不需評估，除非病患自己主動提及",
+   "因為沒有相關，所以不用去了解病患的職業內容"
+  ],
+  "answer": 1,
+  "explain": "生理驅力（drive）要看**一整天**：睡、吃、活動、性。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "白天也要問",
+   "",
+   "需要時要問",
+   "職業有關"
+  ]
+ },
+ {
+  "id": "gm-hist-o141",
+  "source": "歷屆考古 104",
+  "num": 43,
+  "stem": "關於會談及病史收集，下列何者正確？",
+  "options": [
+   "專業性最為重要，無須理會病患心情",
+   "需要了解病患對疾病的認知，及對醫療的期待",
+   "為了保護自己，故選擇較壞情形告知作為結束",
+   "了解病患背景是為了疾病本身評估，而非會談姿態調整"
+  ],
+  "answer": 1,
+  "explain": "問他**自己覺得是什麼病、想要什麼**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "要理會",
+   "",
+   "不能嚇他",
+   "也幫助調整說法"
+  ]
+ },
+ {
+  "id": "gm-hist-o142",
+  "source": "歷屆考古 104",
+  "num": 44,
+  "stem": "精神科會談的例行問題，下列何者不正確？",
+  "options": [
+   "自傷傷人史",
+   "一般醫學狀況，物質濫用史",
+   "疾病認知，醫療期待",
+   "不用去理解就醫的時機"
+  ],
+  "answer": 3,
+  "explain": "**為什麼現在來**很重要。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "gm-hist-o166",
+  "source": "歷屆考古 97",
+  "num": 19,
+  "stem": "下列何者不屬於非語言（non-verbal）的訊息？",
+  "options": [
+   "說話流暢度",
+   "眼神",
+   "表情",
+   "身體的姿勢"
+  ],
+  "answer": 0,
+  "explain": "說話流不流暢是**語言**，不是肢體。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gm-hist-o167",
+  "source": "歷屆考古 97",
+  "num": 21,
+  "stem": "若欲了解個案“心理狀態”最好的策略是？",
+  "options": [
+   "詢問生理不適是否影響心理",
+   "了解其身高體重",
+   "詢問飲食狀態",
+   "稱讚病患"
+  ],
+  "answer": 0,
+  "explain": "從**身體的不舒服**切入，最容易談到心情。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "看不出來",
+   "只是一部分",
+   "不是主要"
+  ]
+ },
+ {
+  "id": "gm-hist-o169",
+  "source": "歷屆考古 97",
+  "num": 23,
+  "stem": "詢問病人個人隱私，下列何者最容易增加病人的心理防禦？",
+  "options": [
+   "不直接詢問他，以別人或我們自己為例",
+   "先詢問與“心理”無關的事情",
+   "稱讚病患的表現",
+   "毫無保留直接詢問"
+  ],
+  "answer": 3,
+  "explain": "一開始就**直接逼問**，他會關起來。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "會放鬆",
+   "會放鬆",
+   "會放鬆",
+   ""
+  ]
+ },
+ {
+  "id": "gm-hist-o165",
+  "source": "歷屆考古 97",
+  "num": 18,
+  "stem": "要告知病人重要的病情（如罹患癌症），醫師說話的方式最好是？",
+  "options": [
+   "快",
+   "大聲",
+   "慢",
+   "音調平板"
+  ],
+  "answer": 2,
+  "explain": "告知壞消息：**慢、停、讓他反應**（SPIKES）。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "聽不進去",
+   "像在罵",
+   "",
+   "沒有感情"
+  ]
+ },
+ {
+  "id": "gm-hist-o136",
+  "source": "歷屆考古 104",
+  "num": 38,
+  "stem": "關於會談和醫病關係的敘述，何者正確？",
+  "options": [
+   "會談和醫病關係的建立無關",
+   "要注意自己的習慣性姿態，並加以調整",
+   "會談時要遵照自己的節奏和主軸，而非病患的，以免遺漏",
+   "重要的內在知識，儀表不會有影響"
+  ],
+  "answer": 1,
+  "explain": "注意**自己的姿勢和習慣**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "就是在建立關係",
+   "",
+   "要跟著病人的節奏",
+   "儀表有影響"
+  ]
+ },
+ {
+  "id": "gm-hist-o170",
+  "source": "歷屆考古 97",
+  "num": 24,
+  "stem": "醫師將明知為不實之事項，登載於其病歷上，可能違反哪些法律？",
+  "options": [
+   "刑法",
+   "醫師法",
+   "健保法",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "病歷寫假的：**刑法、醫師法、健保法**都可能違反。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "會",
+   "會",
+   "會",
+   ""
+  ]
+ },
+ {
+  "id": "gm-hist-o171",
+  "source": "歷屆考古 97",
+  "num": 25,
+  "stem": "依據現行醫療之規定，人體試驗的病歷應該保留幾年？",
+  "options": [
+   "10年",
+   "20年",
+   "永久保存",
+   "未成年者，成年後10年"
+  ],
+  "answer": 2,
+  "explain": "人體試驗病歷要**永久保存**；一般病歷 7 年，未成年到成年後 7 年。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "不夠",
+   "不夠",
+   "",
+   "不夠"
+  ]
+ },
+ {
+  "id": "gm-hist-o9",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the following chest discomforts is not due to treatable chronic condition?",
+  "options": [
+   "Esophageal reflux",
+   "Peptic ulcer disease",
+   "Aortic dissection",
+   "Cervical disk disease"
+  ],
+  "answer": 2,
+  "explain": "**主動脈剝離**是急症；其他是可以慢慢治的慢性病。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個胸部不適不是可治療的慢性病造成？",
+  "ozh": [
+   "食道逆流",
+   "消化性潰瘍",
+   "主動脈剝離",
+   "頸椎椎間盤疾病"
+  ]
+ },
+ {
+  "id": "gm-hist-o10",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which of the following chest discomforts is not due to an acute, potentially life-threatening condition that warrants immediate hospitalization and aggressive evaluation?",
+  "options": [
+   "Acute ischemic heart disease",
+   "Pulmonary embolism",
+   "Esophageal spasm",
+   "Spontaneous pneumothorax"
+  ],
+  "answer": 2,
+  "explain": "**食道痙攣**很痛但不會死；心肌梗塞、肺栓塞、氣胸、剝離要馬上處理。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個胸部不適不是會致命、需要立刻住院的？",
+  "ozh": [
+   "急性缺血性心臟病",
+   "肺栓塞",
+   "食道痙攣",
+   "自發性氣胸"
+  ]
+ },
+ {
+  "id": "gm-hist-o82",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列兒童臨床問診與身體檢查之過程的敘述，何者錯誤？",
+  "options": [
+   "在有證據之前，照顧者說的話要先相信",
+   "有時孩童不配合檢查，會花較久時間，假如沒辦法檢查到那個線索，只好從其他線索判斷。",
+   "有些身體檢查會令孩童害怕，要優先去完成檢查。",
+   "使用Open-ended questions，如：問小孩怎麼了？這樣可以得到多一點資訊。"
+  ],
+  "answer": 2,
+  "explain": "會嚇到小孩的（喉嚨、耳朵）**最後做**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "note": "原本的答案寫 B，但小兒檢查的原則是把最不舒服的留到最後，錯的是 C。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-hist-o83",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列有關嬰幼兒發展之敘述，何者為錯誤？",
+  "options": [
+   "嬰幼兒的運動發展（motor development）的成熟過程是先從軀幹到四肢",
+   "足月嬰幼兒出生後3個月大時，脖子可以支撐頭部，並將頭部仰起來（head control）",
+   "足月嬰幼兒 5～6 個月大已經會翻身（roll over）",
+   "妊娠30週出生的早產兒，出生後6~7個月應該可以坐的很穩（sit without support）"
+  ],
+  "answer": 3,
+  "explain": "早產兒要用**矯正年齡**：30 週出生，要再晚 2.5 個月。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-hist-o85",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "下列有關嬰兒的原始反射之敘述，何者為錯誤？",
+  "options": [
+   "抓握反射、尋乳反射、吸吮反射在0～3個月的嬰兒均可以看到其表現",
+   "驚跳反射（Moro reflex）在0～3個月的嬰兒可以透過頭部位置的突然改變誘發出來，若是無法誘發出來，鎖骨骨折或神經學疾病必須列為鑑別診斷",
+   "驚跳反射（Moro reflex），在三個月之後應完全消失",
+   "Babinski sign呈陽性反應在0～3個月的嬰兒是正常的"
+  ],
+  "answer": 2,
+  "explain": "Moro 反射 **4–6 個月**才消失。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gm-hist-o131",
+  "source": "歷屆考古 104",
+  "num": 29,
+  "stem": "下列兒童臨床檢查之過程的敘述，何者為錯誤？",
+  "options": [
+   "足月新生兒平均身長為50cm，體重為3kg，頭圍為34cm",
+   "身高低於第 3 百分位（percentile）、或年生長速率 <4 cm 者為身材矮小（short stature）",
+   "女孩在9歲以前出現第二性徵者為性早熟（precocious puberty）",
+   "Adams forward bend test可以用來檢測脊柱側彎（Scoliosis）"
+  ],
+  "answer": 2,
+  "explain": "女生 **8 歲前**、男生 9 歲前才算性早熟。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gm-hist-o87",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "下列有關新生兒血液檢查值之敘述何者為錯誤？",
+  "options": [
+   "新生兒之白血球正常範圍為9000/μL至30000/μL",
+   "新生兒之neutrophil / lymphocyte ratio約為40 / 60，即lymphocyte predominant",
+   "嬰幼兒之α-fetoprotein（AFP）level較成人高，1歲後才下降至成人的水平",
+   "新生兒大部份之凝血因子較成人低，但第八凝血因子與von Willebrand factor例外，出生時已達成年人濃度"
+  ],
+  "answer": 1,
+  "explain": "新生兒剛出生是**嗜中性球多**；一週後才換淋巴球多。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-hist-o84",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列有關新生兒的描述，何者為錯誤？",
+  "options": [
+   "妊娠週數小於37週的新生兒為早產兒（preterm baby）",
+   "新生兒黃疸照光治療的標準，要看出生時數和危險因子",
+   "嬰幼兒腹瀉而脫水（dehydration），若前囪門（anterior fontanel）明顯凹陷，代表嚴重的脫水",
+   "Barlow test 用來檢查發展性髖關節脫臼，作法是將大腿外展，聽是否有喀聲"
+  ],
+  "answer": 3,
+  "explain": "Barlow 是大腿**內收往後推**，看會不會脫出去；外展推回去是 Ortolani。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "gm-hist-o86",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "下列關於兒童貧血之敘述何者為錯誤？",
+  "options": [
+   "新生兒貧血的定義是血色素< 12 g/dl",
+   "學齡前兒童（3～5 歲）的小球性貧血的定義，必須要MCV < 73-75 fl",
+   "先天性溶血性貧血或後天性溶血性貧血，多半是正球性貧血（Normocytic anemia），但海洋性貧血是小球性",
+   "小球性的貧血的鑑別診斷包括缺鐵性貧血與海洋性貧血（Thalassemia）"
+  ],
+  "answer": 0,
+  "explain": "足月新生兒 Hb **<13–14 g／dL** 就算貧血。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "note": "原題的 C 寫「均是正球性」，海洋性貧血就是例外，所以把 C 改對，讓答案只剩 A。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "gm-hist-o81",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列名詞敘述的年齡，何者為錯誤？",
+  "options": [
+   "Newborn 指 0 至 1 月嬰兒",
+   "Infant指1月至1歲嬰幼兒。",
+   "Toddler指1至3歲幼兒。",
+   "Schoolchild 指 3 至 6 歲兒童"
+  ],
+  "answer": 3,
+  "explain": "學齡兒童約 **6–12 歲**。",
+  "tags": [
+   "問診、溝通和寫病歷"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "考古 D 原寫 5–10 歲、答案卻是 C；各書分法略有不同，這裡把 D 改成明顯錯誤的 3–6 歲。",
+  "rep": [
+   "歷屆考古 104"
+  ]
  }
 ]

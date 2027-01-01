@@ -136,5 +136,1156 @@
    "那是 rituximab。",
    "那是 tocilizumab。"
   ]
+ },
+ {
+  "id": "ii-abxs-o73",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which drug preferentially blocks the de novo guanosine synthesis in lymphocytes by inhibiting IMP dehydrogenase?",
+  "options": [
+   "Mycophenolate mofetil",
+   "Methotrexate",
+   "Azathioprine",
+   "Cyclophosphamide"
+  ],
+  "answer": 0,
+  "explain": "**Mycophenolate**：擋 **IMP dehydrogenase**，淋巴球做不出 guanine。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "擋 DHFR",
+   "變成 6-MP，擋嘌呤合成",
+   "是烷化劑，直接傷 DNA"
+  ],
+  "zh": "哪個藥抑制 IMP dehydrogenase，擋住淋巴球從頭合成 guanosine？",
+  "ozh": [
+   "mycophenolate mofetil",
+   "methotrexate",
+   "azathioprine",
+   "cyclophosphamide"
+  ]
+ },
+ {
+  "id": "ii-abxs-o74",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which drug is an inhibitor of dihydroorotate dehydrogenase that blocks pyrimidine synthesis?",
+  "options": [
+   "Cyclosporine",
+   "Tacrolimus",
+   "6-Mercaptopurine",
+   "Leflunomide"
+  ],
+  "answer": 3,
+  "explain": "**Leflunomide**：擋 dihydroorotate dehydrogenase，做不出**嘧啶**。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "擋 calcineurin",
+   "擋 calcineurin",
+   "擋嘌呤",
+   ""
+  ],
+  "zh": "哪個藥抑制 dihydroorotate dehydrogenase，擋住嘧啶合成？",
+  "ozh": [
+   "cyclosporine",
+   "tacrolimus",
+   "6-mercaptopurine",
+   "leflunomide"
+  ]
+ },
+ {
+  "id": "ii-abxs-o75",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which drug forms a complex with FKBP12 to inhibit mTOR and thus prevents IL-2-dependent lymphocyte activation?",
+  "options": [
+   "Cyclosporine",
+   "Tacrolimus",
+   "Sirolimus",
+   "Methotrexate"
+  ],
+  "answer": 2,
+  "explain": "**Sirolimus** 接 FKBP12 → 擋 **mTOR**，IL-2 叫不動。Tacrolimus 也接 FKBP12，但擋 calcineurin。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "接 cyclophilin",
+   "擋 calcineurin",
+   "",
+   "擋 DHFR"
+  ],
+  "zh": "哪個藥和 FKBP12 結合後抑制 mTOR，擋住 IL-2 引起的淋巴球活化？",
+  "ozh": [
+   "cyclosporine",
+   "tacrolimus",
+   "sirolimus",
+   "methotrexate"
+  ]
+ },
+ {
+  "id": "ii-abxs-o76",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which drug is an antibody against tumor necrosis factor-α (TNF-α) for the treatment of rheumatoid arthritis?",
+  "options": [
+   "Rituximab",
+   "Daclizumab",
+   "Adalimumab",
+   "Anakinra"
+  ],
+  "answer": 2,
+  "explain": "**Adalimumab**：抗 TNF-α 抗體。用前先查結核、B 肝。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "抗 CD20",
+   "抗 IL-2 受體",
+   "",
+   "擋 IL-1 受體"
+  ],
+  "zh": "哪個是治類風濕的抗 TNF-α 抗體？",
+  "ozh": [
+   "rituximab",
+   "daclizumab",
+   "adalimumab",
+   "anakinra"
+  ]
+ },
+ {
+  "id": "ii-abxs-o77",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which immunosuppressant can cause hemorrhagic cystitis with prolonged use, especially together with allopurinol in treating gout?",
+  "options": [
+   "Cyclophosphamide",
+   "Prednisolone",
+   "Rapamycin",
+   "Mycophenolate mofetil"
+  ],
+  "answer": 0,
+  "explain": "**Cyclophosphamide** 的代謝物 acrolein 傷膀胱 → 出血性膀胱炎；喝水、**mesna**。Allopurinol 會加重毒性。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "骨鬆、血糖高",
+   "血脂高、血小板低",
+   "拉肚子、白血球低"
+  ],
+  "zh": "哪個免疫抑制劑長期和治痛風的 allopurinol 一起用，會出血性膀胱炎？",
+  "ozh": [
+   "cyclophosphamide",
+   "prednisolone",
+   "rapamycin",
+   "mycophenolate mofetil"
+  ]
+ },
+ {
+  "id": "ii-abxs-o78",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which monoclonal antibody can be used to deplete both T and B cells?",
+  "options": [
+   "Rituximab",
+   "Adalimumab",
+   "Alemtuzumab",
+   "Trastuzumab"
+  ],
+  "answer": 2,
+  "explain": "**Alemtuzumab** 抗 **CD52**：T、B 都有，全清掉。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "只清 B（CD20）",
+   "抗 TNF",
+   "",
+   "抗 HER2"
+  ],
+  "zh": "哪個單株抗體能同時清掉 T 和 B 細胞？",
+  "ozh": [
+   "rituximab",
+   "adalimumab",
+   "alemtuzumab",
+   "trastuzumab"
+  ]
+ },
+ {
+  "id": "ii-abxs-o80",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "Which drug is a recombinant interleukin 1 receptor antagonist approved for treatment for rheumatoid arthritis?",
+  "options": [
+   "Etanercept",
+   "Infliximab",
+   "Anakinra",
+   "Tacrolimus"
+  ],
+  "answer": 2,
+  "explain": "**Anakinra**：IL-1 受體拮抗劑。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "抓 TNF 的假受體",
+   "抗 TNF",
+   "",
+   "擋 calcineurin"
+  ],
+  "zh": "哪個是治類風濕的重組 IL-1 受體拮抗劑？",
+  "ozh": [
+   "etanercept",
+   "infliximab",
+   "anakinra",
+   "tacrolimus"
+  ]
+ },
+ {
+  "id": "ii-abxs-o81",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "Which immunosuppressant works mainly by the inhibition of inflammatory gene expression?",
+  "options": [
+   "Glucocorticoid",
+   "Rapamycin",
+   "Leflunomide",
+   "Thalidomide"
+  ],
+  "answer": 0,
+  "explain": "**類固醇**進細胞核，關掉發炎基因（NF-κB、細胞激素）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "擋 mTOR",
+   "擋嘧啶合成",
+   "減少 TNF 的 mRNA，不是廣泛關基因"
+  ],
+  "zh": "哪個免疫抑制劑主要靠抑制發炎基因表現？",
+  "ozh": [
+   "類固醇",
+   "rapamycin",
+   "leflunomide",
+   "thalidomide"
+  ]
+ },
+ {
+  "id": "ii-abxs-o82",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which agent blocks costimulation of T cells by induction of anergy?",
+  "options": [
+   "anti-ICAM-1 antibody",
+   "CTLA4-Fc fusion protein",
+   "anti-CD52 antibody",
+   "anti-CD25 antibody"
+  ],
+  "answer": 1,
+  "explain": "**CTLA4-Fc**（abatacept、belatacept）接走 B7，T 細胞少了第二個訊號 → 沒反應（anergy）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "擋黏附",
+   "",
+   "清掉淋巴球",
+   "擋 IL-2 受體"
+  ],
+  "zh": "哪個藥擋住 T 細胞的共同刺激、讓它沒反應？",
+  "ozh": [
+   "抗 ICAM-1 抗體",
+   "CTLA4-Fc 融合蛋白",
+   "抗 CD52 抗體",
+   "抗 CD25 抗體"
+  ],
+  "note": "原本的答案寫 D，但抗 CD25 擋的是 IL-2 受體；擋共同刺激的是 CTLA4-Fc，改成 B。"
+ },
+ {
+  "id": "ii-abxs-o83",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which of the following drug can prolong its action through enterohepatic recirculation?",
+  "options": [
+   "Glucocorticoid",
+   "Thalidomide",
+   "Mycophenolic acid",
+   "Basiliximab"
+  ],
+  "answer": 2,
+  "explain": "**Mycophenolic acid** 變成葡萄糖醛酸 → 膽汁 → 腸裡又拆開吸回來，作用變長。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "不靠這個",
+   "不靠這個",
+   "",
+   "是抗體，不走膽汁"
+  ],
+  "zh": "哪個藥會經腸肝循環延長作用？",
+  "ozh": [
+   "類固醇",
+   "thalidomide",
+   "mycophenolic acid",
+   "basiliximab"
+  ],
+  "note": "原本的 D 是 leflunomide，它也會腸肝循環（所以要用 cholestyramine 洗掉），兩個都對，因此把 D 換掉。"
+ },
+ {
+  "id": "ii-abxs-o79",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Which of the following is not a side effect of glucocorticoid?",
+  "options": [
+   "Hyperglycemia",
+   "Osteoporosis",
+   "Fluid retention",
+   "Body weight loss",
+   "Susceptibility to infection."
+  ],
+  "answer": 3,
+  "explain": "類固醇是**變胖**（月亮臉、水牛肩），不是變瘦。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是類固醇的副作用？",
+  "ozh": [
+   "骨髓抑制",
+   "骨質疏鬆",
+   "水分滯留",
+   "體重減輕",
+   "容易感染"
+  ],
+  "note": "原 A 是 bone marrow suppression，類固醇其實也不會抑制骨髓，兩個都對，因此換成高血糖。"
+ },
+ {
+  "id": "ii-abxs-o88",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "A 55- year- old female has had a heart transplant. She receives cyclosporine as part of immunosuppressant regimen. Which of the following is the main mechanism of cyclosporine’s immunosuppressant effect?",
+  "options": [
+   "Lyses antigen- activated lymphocytes, reduces responsiveness of T lymphocytes to IL-1, reduces IL2 production by lymphocytes and monocytes",
+   "Blocks the CD3 site on T lymphocytes, blocks all T cell function",
+   "Directly destroys proliferating lymphoid cells",
+   "Inhibits calcineurin and resulting IL-2 synthesis that is necessary for B and T cell proliferation"
+  ],
+  "answer": 3,
+  "explain": "**Cyclosporine** 擋 **calcineurin** → 做不出 IL-2。傷腎、高血壓、多毛、牙齦增生。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "比較像類固醇",
+   "是 muromonab",
+   "是細胞毒性藥",
+   ""
+  ],
+  "zh": "55 歲女性換心後用 cyclosporine，主要機轉是？",
+  "ozh": [
+   "溶解活化的淋巴球、減少 IL-1 反應和 IL-2",
+   "擋 CD3，擋掉所有 T 細胞功能",
+   "直接毀掉增生中的淋巴細胞",
+   "抑制 calcineurin 和 IL-2 合成"
+  ],
+  "rep": [
+   "歷屆考古 109",
+   "歷屆考古 110",
+   "歷屆考古 111"
+  ]
+ },
+ {
+  "id": "ii-abxs-o89",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "A 65- year- old female with rheumatoid arthritis (RA) who has been refractory to NSAIDs, such as ibuprofen and indomethacin. Therefore, we start her on therapy with etanercept. Which of the following is the most likely mechanism which etanercept suppresses the symptoms of RA?",
+  "options": [
+   "Inhibits eicosanoid synthesis",
+   "Neutralizes circulating tumor necrosis factor-α",
+   "Inhibits leukocyte migration",
+   "Stimulates collagen synthesis"
+  ],
+  "answer": 1,
+  "explain": "**Etanercept**：假的 TNF 受體，把 TNF-α 抓走。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "是 NSAID",
+   "",
+   "不是主要",
+   "不是"
+  ],
+  "zh": "類風濕病人對 NSAID 沒效，開始用 etanercept，機轉是？",
+  "ozh": [
+   "抑制 eicosanoid 合成",
+   "中和血中 TNF-α",
+   "抑制白血球移動",
+   "刺激膠原蛋白合成"
+  ],
+  "rep": [
+   "歷屆考古 109",
+   "歷屆考古 110",
+   "歷屆考古 111"
+  ]
+ },
+ {
+  "id": "ii-abxs-o90",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "A 54-year-old male who received a renal transplant three months previously and is being maintained on methylprednisolone, cyclosporine, and mycophenolate mofetil is found to have increased creatinine levels, and the biopsy indicates severe rejection. Which of the following courses of the therapy would be appropriate?",
+  "options": [
+   "Increased dose of methylprednisolone",
+   "Hemodialysis",
+   "Treatment with sirolimus",
+   "Treatment with muromonab- CD3"
+  ],
+  "answer": 3,
+  "explain": "嚴重急性排斥：用**清 T 細胞的抗體**（課本寫 muromonab，現在用 ATG）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "輕度先試，嚴重的不夠",
+   "只幫忙洗，不治排斥",
+   "是預防用，不是急救",
+   ""
+  ],
+  "zh": "54 歲男性換腎 3 個月，用類固醇、cyclosporine、mycophenolate，肌酸酐上升，切片是嚴重排斥。適當治療是？",
+  "ozh": [
+   "增加 methylprednisolone",
+   "血液透析",
+   "sirolimus",
+   "muromonab-CD3"
+  ],
+  "note": "回憶版答案寫 C；藥理課本同一題的答案是用抗體。Muromonab 已停產，現在用 anti-thymocyte globulin；輕度排斥則先打高劑量類固醇。",
+  "rep": [
+   "歷屆考古 109",
+   "歷屆考古 110",
+   "歷屆考古 111"
+  ]
+ },
+ {
+  "id": "ii-abxs-o118",
+  "source": "歷屆考古 110",
+  "num": 4,
+  "stem": "Which of the following drugs used to treat multiple sclerosis (MS), it selectively isolates and blocks S1P receptor on lymphocytes?",
+  "options": [
+   "Mycophenolate mofetil",
+   "Fingolimode",
+   "Cyclosporine",
+   "Sirolimus"
+  ],
+  "answer": 1,
+  "explain": "**Fingolimod**：擋 **S1P 受體**，淋巴球關在淋巴結出不來。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "IMP dehydrogenase",
+   "",
+   "calcineurin",
+   "mTOR"
+  ],
+  "zh": "治多發性硬化，擋住淋巴球 S1P 受體的是？",
+  "ozh": [
+   "mycophenolate mofetil",
+   "fingolimod",
+   "cyclosporine",
+   "sirolimus"
+  ]
+ },
+ {
+  "id": "ii-abxs-o121",
+  "source": "歷屆考古 111",
+  "num": 8,
+  "stem": "A 39-year-old male who was sick with MS for six months previously and is being maintained on methylprednisolone and IFNβ is found to have increased weakness in limbs, incontinence and partial loss of vision, indicating possible relapsing. Which of the following drug of therapy would be inappropriate one？",
+  "options": [
+   "Treatment with teriflunomide",
+   "Treatment with fingolimode",
+   "Treatment with tofacitinib",
+   "Treatment with glatiramer"
+  ],
+  "answer": 2,
+  "explain": "MS 用 teriflunomide、fingolimod、glatiramer、interferon；**tofacitinib（JAK）是類風濕**。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "39 歲男性多發性硬化 6 個月，用類固醇和 IFN-β 後又復發。哪個藥不適合？",
+  "ozh": [
+   "teriflunomide",
+   "fingolimod",
+   "tofacitinib",
+   "glatiramer"
+  ]
+ },
+ {
+  "id": "ii-abxs-o122",
+  "source": "歷屆考古 111",
+  "num": 9,
+  "stem": "Which of the following drug is used to treat melanoma, it selectively blocks PD-1 on lymphocytes to reduce tumor-induced immune tolerance？",
+  "options": [
+   "Basiliximab",
+   "Cetuximab",
+   "Pembrolizumab",
+   "Atezolizumab"
+  ],
+  "answer": 2,
+  "explain": "**Pembrolizumab** 擋 **PD-1**；atezolizumab 擋 PD-**L1**。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "IL-2 受體",
+   "EGFR",
+   "",
+   "PD-L1，在腫瘤上"
+  ],
+  "zh": "治黑色素瘤、擋住淋巴球上 PD-1 的是？",
+  "ozh": [
+   "basiliximab",
+   "cetuximab",
+   "pembrolizumab",
+   "atezolizumab"
+  ]
+ },
+ {
+  "id": "ii-abxs-o123",
+  "source": "歷屆考古 111",
+  "num": 10,
+  "stem": "Which of following cellular molecule is the target of Basiliximab？",
+  "options": [
+   "TNF receptor",
+   "IL-2 receptor",
+   "S1P receptor",
+   "IL-6 receptor"
+  ],
+  "answer": 1,
+  "explain": "**Basiliximab** 接 **IL-2 受體（CD25）**，換器官前先打。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "adalimumab 等擋 TNF",
+   "",
+   "fingolimod",
+   "tocilizumab"
+  ],
+  "zh": "Basiliximab 的標的是？",
+  "ozh": [
+   "TNF 受體",
+   "IL-2 受體",
+   "S1P 受體",
+   "IL-6 受體"
+  ]
+ },
+ {
+  "id": "ii-abxs-o92",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "Which of the following about potential toxicities in fetus is incorrect?",
+  "options": [
+   "chloramphenicol–damage eighth nerve to cause ototoxicity",
+   "tetracyclines–chelate with Ca2+ ion to inhibit bone growth",
+   "trimethoprim–alter folate metabolism to cause megaloblastic anemia",
+   "fluoroquinolones–induce cartilage abnormality into arthropathy"
+  ],
+  "answer": 0,
+  "explain": "傷第八對腦神經的是 **aminoglycoside**；chloramphenicol 是**灰嬰症**。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於藥物對胎兒的毒性，哪一個錯？",
+  "ozh": [
+   "chloramphenicol：傷第八對腦神經",
+   "tetracycline：抓鈣，抑制骨頭生長",
+   "trimethoprim：影響葉酸，巨球性貧血",
+   "fluoroquinolone：軟骨異常"
+  ]
+ },
+ {
+  "id": "ii-abxs-o94",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which of the following statements regarding drug resistance is incorrect?",
+  "options": [
+   "enzymatic inactivation – penicillins",
+   "lack of oxygen-dependent transport system – gentamicin",
+   "develop an active efflux pump – tigecycline",
+   "failure to metabolize drug – flucytosine"
+  ],
+  "answer": 2,
+  "explain": "**Tigecycline** 躲得開**一般四環素**常見的兩種抗藥（專門排四環素的幫浦、保護核糖體的蛋白）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於抗藥性，哪一個錯？",
+  "ozh": [
+   "酵素分解：penicillin",
+   "缺少需氧的運輸：gentamicin",
+   "主動排出幫浦：tigecycline",
+   "不能把藥轉成活性：flucytosine"
+  ],
+  "note": "嚴格說 C 不算完全錯：綠膿桿菌、不動桿菌的多重抗藥幫浦還是能把 tigecycline 排出去。考試照「它就是設計來躲幫浦」來答。"
+ },
+ {
+  "id": "ii-abxs-o95",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which one of the following statements about action mechanism is incorrect?",
+  "options": [
+   "fosfomycin inhibits enolpyruvate transferase activity",
+   "daptomycin inhibits membrane depolarization",
+   "ciprofloxacin inhibits DNA topoisomerase II and IV",
+   "linezolid inhibits the formation of 70S initiation complex"
+  ],
+  "answer": 1,
+  "explain": "**Daptomycin 是讓**細菌膜去極化、漏鉀。肺炎不能用（被表面活性劑抓走）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於作用機轉，哪一句錯？",
+  "ozh": [
+   "fosfomycin 抑制 enolpyruvate transferase",
+   "daptomycin 抑制膜去極化",
+   "ciprofloxacin 抑制 DNA topoisomerase II 和 IV",
+   "linezolid 抑制 70S 起始複合體形成"
+  ]
+ },
+ {
+  "id": "ii-abxs-o96",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "Which of the following statements about aminoglycosides is incorrect?",
+  "options": [
+   "have bactericidal effect due to misreading of genetic code",
+   "are used for serious infection of anaerobic G(-) bacilli",
+   "are used parenterally due to its highly polar, polycationic nature",
+   "cannot administer with general anesthetics or neuromuscular blocker"
+  ],
+  "answer": 1,
+  "explain": "Aminoglycoside **要氧氣才進得去**，對厭氧菌沒用；好氧 G(−) 桿菌才用。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 aminoglycoside，哪一句錯？",
+  "ozh": [
+   "讓遺傳密碼讀錯而殺菌",
+   "用於嚴重的厭氧 G(−) 桿菌感染",
+   "極性高帶正電，要用打的",
+   "不能和全身麻醉或肌肉鬆弛劑併用"
+  ]
+ },
+ {
+  "id": "ii-abxs-o97",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "Which antibiotic is the drug of choice for prophylaxis and treatment of anthrax (炭疽病)?",
+  "options": [
+   "Amoxicillin",
+   "Doxycycline",
+   "Ciprofloxacin",
+   "Gentamicin"
+  ],
+  "answer": 2,
+  "explain": "炭疽：**ciprofloxacin**（doxycycline 也可以）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "要確定有效才換",
+   "也是第一線之一",
+   "",
+   "只當輔助"
+  ],
+  "zh": "炭疽病預防和治療的首選抗生素？",
+  "ozh": [
+   "amoxicillin",
+   "doxycycline",
+   "ciprofloxacin",
+   "gentamicin"
+  ],
+  "note": "美國 CDC 把 doxycycline 和 ciprofloxacin 都列為暴露後預防第一線；考古答 ciprofloxacin。"
+ },
+ {
+  "id": "ii-abxs-o98",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "Which one of the following is the drug of choice for Legionellosis (退伍軍人病)?",
+  "options": [
+   "Azithromycin",
+   "Clindamycin",
+   "Daptomycin",
+   "Vancomycin"
+  ],
+  "answer": 0,
+  "explain": "退伍軍人菌躲在細胞裡：**azithromycin**（或 levofloxacin）。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "厭氧菌、G(+)",
+   "肺部無效",
+   "進不了細胞"
+  ],
+  "zh": "退伍軍人病的首選藥？",
+  "ozh": [
+   "azithromycin",
+   "clindamycin",
+   "daptomycin",
+   "vancomycin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o99",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "Which of the following should be used with cilastatin to avoid nephrotoxicity?",
+  "options": [
+   "Imipenem",
+   "Meropenem",
+   "Aztreonam",
+   "Amphotericin"
+  ],
+  "answer": 0,
+  "explain": "**Imipenem** 會被腎的 dehydropeptidase 分解，加 **cilastatin** 擋住。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "不會被分解",
+   "不需要",
+   "是加鹽水"
+  ],
+  "zh": "哪個藥要和 cilastatin 一起用，避免腎毒性？",
+  "ozh": [
+   "imipenem",
+   "meropenem",
+   "aztreonam",
+   "amphotericin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o100",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "Which of the following antimicrobial drugs is contraindicated with arrhythmic patients?",
+  "options": [
+   "Erythromycin",
+   "Vancomycin",
+   "Streptogramins",
+   "Telithromycin"
+  ],
+  "answer": 3,
+  "explain": "**Telithromycin**：QT 延長，心律不整不要用；重症肌無力也禁用。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "也會 QT 延長，要小心",
+   "是紅人、傷腎",
+   "是靜脈炎、關節痛",
+   ""
+  ],
+  "zh": "哪個抗微生物藥在心律不整病人禁用？",
+  "ozh": [
+   "erythromycin",
+   "vancomycin",
+   "streptogramin",
+   "telithromycin"
+  ],
+  "note": "Erythromycin 也會延長 QT，臨床上一樣要避開；考古答案選 telithromycin。"
+ },
+ {
+  "id": "ii-abxs-o101",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "Which one of the antimicrobials can be employed for enterocolitis only per oral?",
+  "options": [
+   "Neomycin",
+   "Vancomycin",
+   "Erythromycin",
+   "Clindamycin"
+  ],
+  "answer": 1,
+  "explain": "**Vancomycin 口服不吸收**，留在腸子裡殺難治梭菌。打針就到不了腸。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "是手術前清腸",
+   "",
+   "會吸收",
+   "是**造成**的兇手"
+  ],
+  "zh": "哪個抗菌藥治腸炎時只能用口服？",
+  "ozh": [
+   "neomycin",
+   "vancomycin",
+   "erythromycin",
+   "clindamycin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o104",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Which of the following combinations can provide synergistic effect?",
+  "options": [
+   "Sulfadiazine + methenamine",
+   "Vancomycin + ampicillin",
+   "Sulfamethoxazole + trimethoprim",
+   "Gentamicin + minocycline"
+  ],
+  "answer": 2,
+  "explain": "**SMX＋TMP**：葉酸同一條路擋兩步，加乘。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "會在尿裡沉澱",
+   "都是細胞壁，不加乘",
+   "",
+   "抑菌的會讓殺菌的變差"
+  ],
+  "zh": "哪個組合有協同作用？",
+  "ozh": [
+   "sulfadiazine＋methenamine",
+   "vancomycin＋ampicillin",
+   "sulfamethoxazole＋trimethoprim",
+   "gentamicin＋minocycline"
+  ]
+ },
+ {
+  "id": "ii-abxs-o107",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which one of the following anti-HCV drugs targets NS5B?",
+  "options": [
+   "Interferon alpha",
+   "Boceprevir",
+   "Sofosbuvir",
+   "Posaconazole"
+  ],
+  "answer": 2,
+  "explain": "**-buvir → NS5B**（聚合酶）；-previr → NS3/4A；-asvir → NS5A。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "靠免疫",
+   "NS3、4A 蛋白酶",
+   "",
+   "是抗黴菌藥"
+  ],
+  "zh": "哪個抗 C 肝藥打 NS5B？",
+  "ozh": [
+   "interferon alpha",
+   "boceprevir",
+   "sofosbuvir",
+   "posaconazole"
+  ]
+ },
+ {
+  "id": "ii-abxs-o108",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "Which one of the following drugs is not the choice for leprosy?",
+  "options": [
+   "Ampicillin",
+   "Thalidomide",
+   "Clofazimine",
+   "Dapsone"
+  ],
+  "answer": 0,
+  "explain": "痲瘋：**dapsone、rifampin、clofazimine**；thalidomide 治痲瘋的結節性紅斑。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個藥不是痲瘋的選擇？",
+  "ozh": [
+   "ampicillin",
+   "thalidomide",
+   "clofazimine",
+   "dapsone"
+  ]
+ },
+ {
+  "id": "ii-abxs-o109",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "Which of the following antifungal antibiotics inhibits β-(1,3)-glucan synthase, and blocks the synthesis of the fungal cell wall?",
+  "options": [
+   "Fluconazole",
+   "Amphotericin B",
+   "Anidulafungin",
+   "Terbinafine"
+  ],
+  "answer": 2,
+  "explain": "**-fungin** 擋 β-(1,3)-葡聚糖合成：黴菌的細胞壁。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "擋 ergosterol 合成",
+   "在膜上打洞",
+   "",
+   "擋 squalene epoxidase"
+  ],
+  "zh": "哪個抗黴菌藥抑制 β-(1,3)-葡聚糖合成酶？",
+  "ozh": [
+   "fluconazole",
+   "amphotericin B",
+   "anidulafungin",
+   "terbinafine"
+  ]
+ },
+ {
+  "id": "ii-abxs-o102",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "Which one of the antifungal agents is best known for inhibiting human steroid synthesis and causing gynecomastia?",
+  "options": [
+   "Fluconazole",
+   "Itraconazole",
+   "Ketoconazole",
+   "Posaconazole"
+  ],
+  "answer": 2,
+  "explain": "**Ketoconazole** 擋人的類固醇合成：男性女乳、性慾低、腎上腺不足。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "影響很小",
+   "高劑量會高血壓、低血鉀，但不是最典型的",
+   "",
+   "會有假性醛固酮增多（高血壓、低血鉀），不是男性女乳"
+  ],
+  "zh": "哪個抗黴菌藥最會擋住人的類固醇合成，造成男性女乳？",
+  "ozh": [
+   "fluconazole",
+   "itraconazole",
+   "ketoconazole",
+   "posaconazole"
+  ],
+  "note": "原題只問「會影響內分泌」，posaconazole、itraconazole 也可能造成高血壓、低血鉀，所以把題目改清楚。"
+ },
+ {
+  "id": "ii-abxs-o110",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Which of the following antibiotics can induce pseudomembranous colitis caused by Clostriidium difficile infection after long-term use?",
+  "options": [
+   "Trimethoprim",
+   "Clindamycin",
+   "Telavancin",
+   "Linezolid",
+   "Erythromycin"
+  ],
+  "answer": 1,
+  "explain": "**Clindamycin** 最有名：殺光腸道厭氧菌，難治梭菌長起來。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "比較少",
+   "",
+   "少",
+   "少",
+   "少"
+  ],
+  "zh": "哪個抗生素長期用會引起難治梭菌的偽膜性腸炎？",
+  "ozh": [
+   "trimethoprim",
+   "clindamycin",
+   "telavancin",
+   "linezolid",
+   "erythromycin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o111",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "Which of the following drugs can be given orally to treat Clostridioides (Clostridium) difficile infection?",
+  "options": [
+   "Teicoplanin",
+   "Minocycline",
+   "Cefazolin",
+   "Erythromycin",
+   "Streptogramins"
+  ],
+  "answer": 0,
+  "explain": "難治梭菌：口服 **vancomycin、fidaxomicin**；teicoplanin 口服也可以。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "",
+   "沒用",
+   "反而會引起",
+   "沒用",
+   "沒用"
+  ],
+  "zh": "哪個藥可以口服治療難治梭菌感染？",
+  "ozh": [
+   "teicoplanin",
+   "minocycline",
+   "cefazolin",
+   "erythromycin",
+   "streptogramin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o112",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "Which of the following drugs cannot be used to treat vancomycin-resistant Enterococcus?",
+  "options": [
+   "Linezolid",
+   "Tigecycline",
+   "Quinupristin-dalfopristin",
+   "Teicoplanin",
+   "Daptomycin"
+  ],
+  "answer": 3,
+  "explain": "VRE（VanA）連 **teicoplanin** 也沒用。用 linezolid、daptomycin、tigecycline。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "可以治 VRE",
+   "可以治 VRE",
+   "可以治 E. faecium（對 E. faecalis 沒效）",
+   "",
+   "可以治 VRE"
+  ],
+  "zh": "哪個藥不能治抗萬古黴素腸球菌（VRE）？",
+  "ozh": [
+   "linezolid",
+   "tigecycline",
+   "quinupristin-dalfopristin",
+   "teicoplanin",
+   "daptomycin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o113",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Which of the following cell wall inhibitors is effective in infection with Pseudomonas aeruginosa?",
+  "options": [
+   "Ampicillin",
+   "Oxacillin",
+   "Carbenicillin",
+   "Vancomycin",
+   "Cefazolin"
+  ],
+  "answer": 2,
+  "explain": "綠膿桿菌：**抗綠膿的 penicillin**（carbenicillin、ticarcillin、piperacillin）、ceftazidime、cefepime、**imipenem、meropenem**。**Ertapenem 沒有綠膿**。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "沒用",
+   "只打金葡菌",
+   "",
+   "只打 G(+)",
+   "第一代，沒用"
+  ],
+  "zh": "哪個細胞壁抑制劑對綠膿桿菌有效？",
+  "ozh": [
+   "ampicillin",
+   "oxacillin",
+   "carbenicillin",
+   "vancomycin",
+   "cefazolin"
+  ]
+ },
+ {
+  "id": "ii-abxs-o114",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which of the following antibiotics is recommended for surgical prophylactic use?",
+  "options": [
+   "Cefepime",
+   "Ceftaroline",
+   "Cefazolin",
+   "Penicillin V",
+   "Ciprofloxacin"
+  ],
+  "answer": 2,
+  "explain": "手術預防：**cefazolin**，劃刀前 1 小時內打。",
+  "tags": [
+   "抗生素和免疫抑制劑怎麼選"
+  ],
+  "why": [
+   "太廣",
+   "太廣，抗 MRSA",
+   "",
+   "太窄",
+   "不是首選"
+  ],
+  "zh": "哪個抗生素建議用在手術預防？",
+  "ozh": [
+   "cefepime",
+   "ceftaroline",
+   "cefazolin",
+   "penicillin V",
+   "ciprofloxacin"
+  ]
  }
 ]

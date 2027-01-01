@@ -90,5 +90,353 @@
    "",
    "鐵劑才會。"
   ]
+ },
+ {
+  "id": "pd-grow-o15",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "關於缺鐵性貧血（iron deficiency anemia），下列敘述何者為錯誤？",
+  "options": [
+   "缺鐵性貧血是世界上最常見的貧血，表現出小球性的貧血",
+   "缺乏鐵質除了可以造成貧血，還可能會有 picky eater, decreased attention, glossitis, angular stomatitis, spoon nail 等的症狀",
+   "好發於 9 個月到 2 歲大的嬰幼兒，與青春期的女性",
+   "鐵劑治療效果通常不太好，需服用 2-3 個月貧血才會改善"
+  ],
+  "answer": 3,
+  "explain": "缺鐵吃鐵劑**很有效**：3–5 天網狀紅血球就上來，1 個月血紅素升；補滿 2–3 個月存鐵。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-grow-o89",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "以下何種 pathogen 目前並無疫苗？",
+  "options": [
+   "Streptococcus pneumoniae",
+   "Mycoplasma pneumoniae",
+   "Varicella",
+   "Rota virus"
+  ],
+  "answer": 1,
+  "explain": "黴漿菌**沒有疫苗**。有的：肺炎鏈球菌、水痘、輪狀、MMR、五合一。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "有",
+   "",
+   "有",
+   "有"
+  ]
+ },
+ {
+  "id": "pd-grow-o104",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "有關腦性麻痺（cerebral palsy），下列何者為非？",
+  "options": [
+   "可能腦部傷害而造成永久性障礙",
+   "可能伴隨感覺及認知障礙",
+   "定義上是發育中的腦受傷（不會再惡化），造成永久的運動及姿勢障礙",
+   "可能行為及運動會逐漸退化",
+   "可能會有癲癇共病發生"
+  ],
+  "answer": 3,
+  "explain": "腦性麻痺是**不會惡化**的傷；會愈來愈退步，要想代謝或退化性疾病。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "note": "原題的 C 寫「只要有運動及姿勢發展障礙就可以診斷」，少了腦傷和不惡化的條件，也是錯的，所以補完整。"
+ },
+ {
+  "id": "pd-grow-o53",
+  "source": "歷屆考古 102",
+  "num": 13,
+  "stem": "有關腦性麻痺，下列何者為非？",
+  "options": [
+   "發生率每 1000 位活產中約為 2.0~3.5 位",
+   "運動及智力為必要的合併傷害",
+   "多胞胎的危險性比較大",
+   "早產是重要危險因子"
+  ],
+  "answer": 1,
+  "explain": "腦性麻痺一定有**動作**問題，**智力不一定**受影響。早產、多胞胎比較多。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-grow-o61",
+  "source": "歷屆考古 102",
+  "num": 21,
+  "stem": "關於 cerebral palsy 的敘述何者為誤？",
+  "options": [
+   "為 non-progressive disorder",
+   "不一定會合併 mental retardation",
+   "男生較多",
+   "遺傳的機率高"
+  ],
+  "answer": 3,
+  "explain": "腦性麻痺**多半不是遺傳**，是早產、缺氧、感染、出血。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-grow-o110",
+  "source": "歷屆考古 105",
+  "num": 14,
+  "stem": "正常六至七個月大的嬰兒可以做何種動作？",
+  "options": [
+   "站立",
+   "爬行",
+   "坐",
+   "走路"
+  ],
+  "answer": 2,
+  "explain": "口訣：**七坐八爬九發牙**，6–7 個月會坐。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "約 9–10 個月扶站",
+   "約 8–9 個月",
+   "",
+   "約 12 個月"
+  ]
+ },
+ {
+  "id": "pd-grow-o116",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "嬰幼兒頭骨之前囟門閉合的時間約是？",
+  "options": [
+   "6-8 個月大",
+   "8-10 個月大",
+   "10-12 個月大",
+   "16-18 個月大"
+  ],
+  "answer": 3,
+  "explain": "前囟門約 **12–18 個月**關；後囟門 2 個月。太早關怕頭縫早閉，太晚關怕甲狀腺低下、佝僂。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "太早",
+   "太早",
+   "太早",
+   ""
+  ]
+ },
+ {
+  "id": "pd-grow-o120",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "Which of the following reflexes will be present in a normal 6-month-old infant?",
+  "options": [
+   "Moro reflex",
+   "Tonic neck reflex",
+   "Landau reflex",
+   "Parachute reflex"
+  ],
+  "answer": 2,
+  "explain": "6 個月還在的是 **Landau**（抱起來會挺直）；Moro、頸部張力反射 4–6 個月就消失；降落傘反射 8–9 個月才出現。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "該消失了",
+   "該消失了",
+   "",
+   "還沒出現"
+  ],
+  "zh": "正常 6 個月嬰兒會有哪一個反射？",
+  "ozh": [
+   "Moro",
+   "頸部張力",
+   "Landau",
+   "降落傘"
+  ]
+ },
+ {
+  "id": "pd-grow-o123",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "A child will be suspected of developmental delay if his developmental milestones lag behind",
+  "options": [
+   "10% of normal age",
+   "20% of normal age",
+   "30% of normal age",
+   "40% of normal age"
+  ],
+  "answer": 1,
+  "explain": "落後同年齡 **20%** 以上（或低於平均 2 個標準差）就懷疑遲緩。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "太嚴",
+   "",
+   "太慢",
+   "太慢"
+  ],
+  "zh": "發展里程碑落後正常年齡多少，要懷疑發展遲緩？"
+ },
+ {
+  "id": "pd-grow-o124",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "兒童發展遲緩之早期發現，下列何者可為警訊？",
+  "options": [
+   "六個月不會坐",
+   "六個月不會叫爸媽",
+   "六個月不會拍手",
+   "六個月嬰兒慣用一手"
+  ],
+  "answer": 3,
+  "explain": "六個月就**只用一隻手**，另一隻可能沒力。慣用手應該 1 歲半以後才出現。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "7 個月才算晚",
+   "叫爸媽約 10–12 個月",
+   "拍手約 9 個月",
+   ""
+  ]
+ },
+ {
+  "id": "pd-grow-o122",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which of the following does not belong to the category of developmental delay?",
+  "options": [
+   "Autistic tendency in an infant of one year",
+   "Being unable to walk in an 18-month-old girl",
+   "Growth retardation in a boy at 3 years of age",
+   "Cognition impairment in a child of 4 years"
+  ],
+  "answer": 2,
+  "explain": "**長不高**是生長問題，不是發展遲緩。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不屬於發展遲緩？",
+  "ozh": [
+   "一歲有自閉傾向",
+   "18 個月還不會走",
+   "3 歲男孩長得慢",
+   "4 歲認知有障礙"
+  ]
+ },
+ {
+  "id": "pd-grow-o121",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which of the following is only tested for motor & mental development of children below 42 months of age?",
+  "options": [
+   "Bayley Scale of Infant Development (BSID)",
+   "Denver Developmental Screening Test (DDST)",
+   "Chinese Child Development Inventory (CCDI)",
+   "Wechsler Intelligence Scale for Children (WISC)"
+  ],
+  "answer": 0,
+  "explain": "**Bayley 嬰幼兒發展量表**：1–42 個月，看動作和認知。Denver 是篩檢到 6 歲；魏氏是大一點的孩子。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "",
+   "篩檢到 6 歲",
+   "到 6 歲多",
+   "6 歲以上"
+  ],
+  "zh": "哪一個只用來測 42 個月以下的動作和認知發展？"
+ },
+ {
+  "id": "pd-grow-o167",
+  "source": "歷屆考古 102",
+  "num": 24,
+  "stem": "A 42-month-old child tested with the Bayley Scale has a motor score of 70 but a mental score of 100. What do you suggest?",
+  "options": [
+   "Repeat Bayley test",
+   "Arrange rehabilitation for motor training",
+   "Arrange rehabilitation for mental training",
+   "Close follow-up"
+  ],
+  "answer": 1,
+  "explain": "Bayley 平均 100、標準差 15；**70 分就差了兩個標準差**，要做動作復健。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "不用再測",
+   "",
+   "認知正常",
+   "不能只等"
+  ],
+  "zh": "42 個月的孩子 Bayley 動作 70 分、認知 100 分，怎麼建議？",
+  "ozh": [
+   "再測一次",
+   "安排動作復健",
+   "安排認知訓練",
+   "追蹤就好"
+  ]
+ },
+ {
+  "id": "pd-grow-o112",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "關於嬰幼兒之生長遲滯（Failure to thrive），下列何者正確？",
+  "options": [
+   "生長（Growth）指標落後不正常，發育（Development）也同時發生問題。",
+   "生長曲線當中的身長、體重、頭圍均小於第三個百分位（< 3rd percentile），表示可能是媽媽懷孕時子宮出現問題。",
+   "生長曲線當中的身長小於第三個百分位（< 3rd percentile），但是體重和頭圍在正常範圍內，表示可能有熱量攝取不足的問題。",
+   "生長曲線當中的體重小於第三個百分位（< 3rd percentile），但是身長和頭圍在正常範圍內，表示可能有內分泌疾病的問題。"
+  ],
+  "answer": 1,
+  "explain": "三個都小（身高、體重、**頭圍**）：多半**從媽媽肚子裡**就有問題；只有體重輕是吃不夠；只有矮是內分泌、遺傳。",
+  "tags": [
+   "長大、發展、疫苗和健檢"
+  ],
+  "why": [
+   "發展不一定慢",
+   "",
+   "只有身高低，想內分泌",
+   "只有體重低，想熱量不夠"
+  ]
  }
 ]

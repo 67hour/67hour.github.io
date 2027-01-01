@@ -113,5 +113,377 @@
    "發炎性腸病。",
    "胰島素阻抗。"
   ]
+ },
+ {
+  "id": "ai-drug-o86",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "以下遺傳疾病與其問題基因的配對，何者正確？",
+  "options": [
+   "Neurofibromatosis type I→NF1gene mutation，對應的蛋白質是 neurofibromin",
+   "Tuberous sclerosis→TSC1 和 TSC2 gene mutation，對應的蛋白質分別是 harmatin 和 tuberin",
+   "Incontinentia pigmenti→NEMO gene mutation",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "NF1 → **neurofibromin**；結節性硬化 → **hamartin、tuberin**；色素失調症 → NEMO。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "ai-drug-o144",
+  "source": "歷屆考古",
+  "num": 34,
+  "stem": "下列 genodermatoses 中，何者不是 autosomal dominant？",
+  "options": [
+   "neurofibromatosis",
+   "tuberous sclerosis",
+   "X-linked ichthyosis",
+   "Ichthyosis vulgaris"
+  ],
+  "answer": 2,
+  "explain": "**X-linked ichthyosis** 看名字就是 X 性聯；其他都是顯性。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-drug-o100",
+  "source": "歷屆考古",
+  "num": 22,
+  "stem": "下列何者是 melanopenic（色素少、細胞還在）的 hypopigmentation？",
+  "options": [
+   "Vitiligo",
+   "Albinism",
+   "Waardenburg Syndrome",
+   "Piebaldism"
+  ],
+  "answer": 1,
+  "explain": "**白化症**：黑色素細胞在，但做不出色素（少黑色素）。白斑、斑駁病是**細胞不見**。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "細胞不見",
+   "",
+   "細胞不見",
+   "細胞不見"
+  ]
+ },
+ {
+  "id": "ai-drug-o154",
+  "source": "歷屆考古",
+  "num": 46,
+  "stem": "下列關於 vitiligo 敘述何者錯誤？",
+  "options": [
+   "是一種自體免疫疾病",
+   "屬於 melanopenic hypopigmentation",
+   "可以使用 UVB 照光治療",
+   "可以使用 topical steroids 治療"
+  ],
+  "answer": 1,
+  "explain": "白斑是**黑色素細胞被免疫打掉（melanocytopenic）**，不是只少色素。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-drug-o92",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "下列何種藥物可能產生藥物疹？",
+  "options": [
+   "Carbamazepine",
+   "Trimethoprim-Sulfamethoxazole",
+   "Diclofenac",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "藥疹常見：**抗癲癇藥、磺胺、allopurinol、NSAID、抗生素**。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "ai-drug-o135",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "下列關於嚴重藥物疹之敘述，何者錯誤？",
+  "options": [
+   "Allopurinol、Carbamazepine、Phenytoin 皆為常見引起史蒂芬-強生症候群（Steven- Johnson syndrome）之藥物",
+   "Sulfamethoxazole、Sulfasalazine 等磺胺類藥物屬於低風險藥物，不太可能引起史蒂芬-強生症候群（Steven- Johnson syndrome）",
+   "毒性表皮壞死症候群（Toxic epidermal necrolysis）侵犯體表面積>30%，且可能有致命風險",
+   "治療毒性表皮壞死症候群（Toxic epidermal necrolysis）時，除了停藥之外，重點是支持性療法如輸液、維持電解質平衡、感染控制、傷口照護等"
+  ],
+  "answer": 1,
+  "explain": "**磺胺類是高風險**，會 SJS。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-drug-o134",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "關於多形性紅斑（erythema multiforme）的敘述，下列何者錯誤？",
+  "options": [
+   "部分病人和單純皰疹病毒的感染相關",
+   "典型表徵為標靶病灶（target lesion）",
+   "發病部位可包括黏膜",
+   "病灶分佈以軀幹為主，較少侵犯肢端"
+  ],
+  "answer": 3,
+  "explain": "多形性紅斑**長在手腳末端**、對稱、靶形；多半是單純疱疹引起。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-drug-o94",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "有關 bullous pemphigoid 與 Pemphigus vulgaris 何者錯誤？（張）",
+  "options": [
+   "兩者均有自體免疫抗體造成水泡",
+   "前者黏膜被侵犯（如眼睛、唇部、陰部）比率比後者高",
+   "前者比後者更常形成 Tense bullae",
+   "前者水泡裂開處在表皮下方 basement membrane zone，後者在基底層上方"
+  ],
+  "answer": 1,
+  "explain": "尋常性天疱瘡**幾乎都有口腔潰瘍**，類天疱瘡少。前者裂在表皮裡（鬆的），後者裂在表皮下（緊的）。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-drug-o139",
+  "source": "歷屆考古",
+  "num": 25,
+  "stem": "關於水泡疾病，下列哪些敘述錯誤？(1) Epidermolysis bullosa acquisita 常為緊的水泡、在手腳、合併口腔潰瘍，但不會留疤和粟粒腫。(2) Dermatitis herpetiformis 和 linear IgA dermatosis 都是表皮下水泡，有嗜中性球浸潤，DIF 以 IgA 為主。(3) Hailey–Hailey disease 是鈣離子幫浦基因異常，常見四肢伸側持續潰爛、指甲異常。(4) 遺傳性表皮鬆解水泡症稍有外力就起水泡。",
+  "options": [
+   "1,2",
+   "1,3",
+   "2,4",
+   "3,4"
+  ],
+  "answer": 1,
+  "explain": "EBA 會**留疤、粟粒腫**；Hailey–Hailey 在**腋下、胯下**，不是伸側。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "2 是對的",
+   "",
+   "2、4 是對的",
+   "4 是對的"
+  ]
+ },
+ {
+  "id": "ai-drug-o88",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "比較 Darier disease 和 Hailey–Hailey disease，何者錯誤？",
+  "options": [
+   "兩者的遺傳形式皆是 autosomal dominant",
+   "Darier's Disease 好發於頭部，前頸，前胸等脂漏部位（seborrheic area）；Hailey-Hailey disease 好發於腋下，胯下等對磨部位（intertriginous area）",
+   "Darier's Disease 相關的基因是 ATP2A2 gene，Hailey-Hailey disease 相關的基因是 ATP2C1 Gene，與細胞內的鈣離子濃度調控有關，進而影響細胞間的黏著力（cell adhension），臨床上皆易出現皮膚破損",
+   "兩者皆是角化性疾病，不影響黏膜和指甲"
+  ],
+  "answer": 3,
+  "explain": "Darier 會**影響指甲（紅白線、V 形缺口）和黏膜**。Darier 是 ATP2A2、Hailey–Hailey 是 ATP2C1，都是鈣幫浦。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-drug-o101",
+  "source": "歷屆考古",
+  "num": 23,
+  "stem": "以下疾病和常見指甲變化配對何者錯誤？",
+  "options": [
+   "Yellow nail syndrome-iron deficiency anemia",
+   "Pitting-psoriasis",
+   "Pterygium-Lichen planus",
+   "Splinter hemorrhage-infective endocarditis"
+  ],
+  "answer": 0,
+  "explain": "缺鐵是**湯匙指**；黃指甲症候群是**淋巴水腫、肋膜積水**。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-drug-o112",
+  "source": "歷屆考古",
+  "num": 52,
+  "stem": "67 歲男性，臉部有大片凹陷性斑塊兩年，切片是 sclerosing basal cell carcinoma。最適當的治療是？",
+  "options": [
+   "雷射治療（laser）",
+   "冷凍治療（cryosurgery）",
+   "電傷治療（electrosurgery）",
+   "莫氏手術（Mohs micrographic surgery）"
+  ],
+  "answer": 3,
+  "explain": "臉上、邊界不清的硬化型基底細胞癌：**莫氏手術**，邊切邊看，最不會復發。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "看不到深度",
+   "看不到深度",
+   "看不到深度",
+   ""
+  ]
+ },
+ {
+  "id": "ai-drug-o113",
+  "source": "歷屆考古",
+  "num": 53,
+  "stem": "哪一種兒童 neurocutaneous syndrome 臉上會有 port-wine stain 及腦部血管瘤？",
+  "options": [
+   "Von Hipple-Lindau disease",
+   "tuberous sclerosis",
+   "Sturge Weber disease",
+   "Linear nevus syndrome"
+  ],
+  "answer": 2,
+  "explain": "**Sturge–Weber**：三叉神經 V1 區葡萄酒色斑＋同側腦膜血管瘤＋癲癇、青光眼。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "視網膜、小腦血管瘤，腎癌",
+   "臉部血管纖維瘤、白斑",
+   "",
+   "皮脂痣"
+  ]
+ },
+ {
+  "id": "ai-drug-o141",
+  "source": "歷屆考古",
+  "num": 29,
+  "stem": "下列關於皮膚腫瘤的敘述，何者正確？(1) Leser–Trélat sign 是突然出現很多 seborrheic keratoses，要考慮腸胃道癌。(2) Actinic keratosis 跟砷中毒很相關，尤其在非日曬處。(3) 基底細胞癌遠端轉移可以用針對 BRAF 的 vemurafenib。(4) 亞洲人的黑色素瘤最常見的是 acral lentiginous melanoma。",
+  "options": [
+   "1, 2",
+   "1, 2, 4",
+   "1, 3, 4",
+   "1, 4",
+   "2, 3"
+  ],
+  "answer": 3,
+  "explain": "突然長很多脂漏性角化（**Leser–Trélat**）要查胃腸癌；亞洲人黑色素瘤多在**手腳末端**。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "2 錯：光化性角化是**曬**的，砷角化才在沒曬到的地方",
+   "2 錯",
+   "3 錯：vemurafenib 是黑色素瘤的藥",
+   "",
+   "2、3 錯"
+  ]
+ },
+ {
+  "id": "ai-drug-o142",
+  "source": "歷屆考古",
+  "num": 30,
+  "stem": "下列關於皮膚腫瘤，哪些敘述錯誤？(1) Port-wine stain 是惡性血管瘤，會持續長大。(2) 老年男性陰囊長期潰瘍、搔癢，要考慮 extramammary Paget's disease。(3) Sebaceous nevus 成年後會自然消失。(4) 老年男性下肢的 Kaposi's sarcoma 最常和 AIDS 相關。",
+  "options": [
+   "1, 2",
+   "1, 2, 4",
+   "1, 3, 4",
+   "3, 4",
+   "1, 2, 3, 4"
+  ],
+  "answer": 2,
+  "explain": "葡萄酒色斑是**微血管畸形，不是惡性，但也不會自己消**；皮脂痣長大**不會消失**；老人腿上的 Kaposi 是**經典型**，和 AIDS 無關。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "2 是對的、3 也錯",
+   "2 是對的",
+   "",
+   "1 也錯",
+   "2 是對的"
+  ]
+ },
+ {
+  "id": "ai-drug-o152",
+  "source": "歷屆考古",
+  "num": 43,
+  "stem": "以下疾病及皮膚常見病灶配對何者錯誤？",
+  "options": [
+   "Hyperthyroidism：generalized myxedema",
+   "Diabetes：acanthosis nigricans",
+   "Chronic renal disease：acquired perforating dermatoses",
+   "HCV：lichen planus"
+  ],
+  "answer": 0,
+  "explain": "甲狀腺**低下**才全身黏液水腫；**亢進**（Graves）是**脛骨前**局部水腫。",
+  "tags": [
+   "皮膚科二：嚴重藥疹、水泡、皮膚癌、全身病的皮膚"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
  }
 ]

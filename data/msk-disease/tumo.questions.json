@@ -136,5 +136,417 @@
    "軟骨幾天就壞。",
    "沒有結晶。"
   ]
+ },
+ {
+  "id": "mk-tumo-o44",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which of the following descriptors for an osteoarthritic knee is MOST correct?",
+  "options": [
+   "Marginal spur formation and joint space narrowing",
+   "Periarticular osteoporosis and subchondral cyst formation",
+   "Periosteal reaction and soft tissue swelling",
+   "Tophus formation and marginal bone erosion"
+  ],
+  "answer": 0,
+  "explain": "退化性關節炎 X 光：**邊緣骨刺、間隙變窄**、軟骨下硬化和囊腫。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "",
+   "是類風濕",
+   "是感染、腫瘤",
+   "是痛風"
+  ],
+  "zh": "退化性膝關節炎的 X 光，哪個最對？",
+  "ozh": [
+   "邊緣骨刺、關節間隙變窄",
+   "關節旁骨質疏鬆、軟骨下囊腫",
+   "骨膜反應、軟組織腫",
+   "痛風石、邊緣侵蝕"
+  ]
+ },
+ {
+  "id": "mk-tumo-o141",
+  "source": "歷屆考古 100",
+  "num": 68,
+  "stem": "Which of the following is the MOST reliable indicator in diagnosing a benign bone tumor?",
+  "options": [
+   "Smooth tumor border",
+   "Narrow transition zone",
+   "Young age",
+   "Tumor size < 5 cm"
+  ],
+  "answer": 1,
+  "explain": "分良惡最可靠：**交界窄不窄（zone of transition）**。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "不夠可靠",
+   "",
+   "猜種類用",
+   "不可靠"
+  ],
+  "zh": "診斷良性骨腫瘤最可靠的指標？",
+  "ozh": [
+   "邊緣光滑",
+   "過渡區窄",
+   "年輕",
+   "小於 5 公分"
+  ]
+ },
+ {
+  "id": "mk-tumo-o142",
+  "source": "歷屆考古 100",
+  "num": 69,
+  "stem": "Which of the following is the MOST significant advantage of radiography in the detection of bone lesion?",
+  "options": [
+   "Good bone marrow details",
+   "good cortical details",
+   "good soft-tissue details",
+   "good tissue characterization"
+  ],
+  "answer": 1,
+  "explain": "X 光看**皮質**最好；骨髓、軟組織要 MRI。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "MRI 才好",
+   "",
+   "MRI 才好",
+   "要 MRI、切片"
+  ],
+  "zh": "X 光看骨病灶最大的優點？",
+  "ozh": [
+   "骨髓細節",
+   "皮質細節",
+   "軟組織細節",
+   "組織特性"
+  ]
+ },
+ {
+  "id": "mk-tumo-o45",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "Which of the following radiographic sign for osteosarcoma is MOST correct?",
+  "options": [
+   "Involve long bone diaphysis and joint cavity",
+   "Bone formation tumor and wide transition zone",
+   "Codman’s triangle and narrow transition zone",
+   "Osteolytic tumor with sclerotic margin"
+  ],
+  "answer": 1,
+  "explain": "骨肉瘤：**會長骨、邊界很模糊**，Codman 三角、日光放射。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "在骨骺端（metaphysis）",
+   "",
+   "過渡區是寬的",
+   "是良性的樣子"
+  ],
+  "zh": "骨肉瘤的 X 光，哪個最對？",
+  "ozh": [
+   "侵犯骨幹和關節腔",
+   "造骨腫瘤、過渡區寬",
+   "Codman 三角、過渡區窄",
+   "溶骨、邊緣硬化"
+  ]
+ },
+ {
+  "id": "mk-tumo-o90",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "關於骨腫瘤之好發年紀及部位，下列組合何者正確？",
+  "options": [
+   "Simple bone cyst：小於 20 歲，tibia",
+   "Chordoma：大於 30 歲，sacrococcygeal region",
+   "Non-ossifying fibroma：大於 20 歲，femur",
+   "Parosteal osteosarcoma：大於 40 歲，tibia"
+  ],
+  "answer": 1,
+  "explain": "**脊索瘤**：30 歲以上，薦尾骨或顱底。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "多在肱骨近端",
+   "",
+   "小孩",
+   "20–40 歲，股骨後下方"
+  ],
+  "rep": [
+   "歷屆考古 100",
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o93",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "關於軟骨性腫瘤（cartilaginous tumor），下列敘述何者正確？",
+  "options": [
+   "大多數chondrosarcoma病患是靠手術切除治療，不需進行化學治療",
+   "Chondrosarcoma大多發生於青少年",
+   "Chondroblastoma好發於metaphysis，X光下常見到sclerotic border及calcification，大多發生於生長板關閉之前",
+   "Multiple osteochondromatosis 約 20% 會惡性變化，所以須盡早切除"
+  ],
+  "answer": 0,
+  "explain": "一般的軟骨肉瘤**對化療、放療反應差**，要靠**切乾淨**。去分化型、切不乾淨或轉移的，才會加上其他治療。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "",
+   "40 歲以上",
+   "在**骨骺（epiphysis）**",
+   "惡化約 1–5%，有變化才切"
+  ],
+  "rep": [
+   "歷屆考古 100",
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o95",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "關於 Ewing’s sarcoma，下列敘述何者正確？",
+  "options": [
+   "約 85% 病患可見到第 11 及 22 對染色體 translocation",
+   "於台灣是第二常見之原發性惡性骨腫瘤",
+   "目前之治療只靠放射治療加上手術",
+   "使用的化學治療藥物和 osteosarcoma 完全相同"
+  ],
+  "answer": 0,
+  "explain": "Ewing 肉瘤：**t(11;22)**，EWS-FLI1，小圓藍細胞，洋蔥皮。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "",
+   "較少見",
+   "化療最重要",
+   "藥不一樣"
+  ]
+ },
+ {
+  "id": "mk-tumo-o108",
+  "source": "歷屆考古 100",
+  "num": 28,
+  "stem": "18 歲男性右上臂疼痛數月，偶有發燒、CRP 高，X 光見肱骨幹病灶併洋蔥皮樣骨膜反應，切片為原發性惡性骨腫瘤（小圓藍細胞）。最可能的診斷是？",
+  "options": [
+   "Osteosarcoma",
+   "Chondrosarcoma",
+   "Ewing’s sarcoma",
+   "Chordoma"
+  ],
+  "answer": 2,
+  "explain": "年輕、骨幹痛、**發燒、CRP 高像感染**：Ewing 肉瘤。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "會長骨、在幹骺端",
+   "40 歲以上",
+   "",
+   "在薦尾骨"
+  ],
+  "note": "考古附有影像；網站沒有放原圖，所以把影像看到的重點寫進題幹。",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o91",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於肌肉骨骼腫瘤之診斷，下列敘述何者正確？",
+  "options": [
+   "Biopsy（切片）檢查，為傷口美觀，最好行橫向切口",
+   "切片時為了減少污染，應由單一 compartment 進入",
+   "X 光下如見到 distal femur 出現 Codman’s triangle，懷疑為 osteosarcoma，切片時應盡量切取 Codman’s triangle 之組織",
+   "Primary bone tumor最好發於long bone之diaphysis"
+  ],
+  "answer": 1,
+  "explain": "切片要**直的切、只走一個腔室**，以後好一起切掉。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "要**縱向**",
+   "",
+   "那裡是反應的骨頭，不是腫瘤",
+   "在 **metaphysis**"
+  ],
+  "rep": [
+   "歷屆考古 100",
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o92",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列哪些骨腫瘤大多不需手術？I giant cell tumor　II non-ossifying fibroma　III osteoblastoma　IV chondroblastoma　V fibrous dysplasia",
+  "options": [
+   "I＋II＋III＋IV＋V",
+   "II＋III＋IV",
+   "I＋III",
+   "II＋V",
+   "II＋III＋V"
+  ],
+  "answer": 3,
+  "explain": "**非骨化纖維瘤、纖維性失養症**大多不用開。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "I、III、IV 要刮除",
+   "III、IV 要刮除",
+   "都要手術",
+   "",
+   "III 要手術"
+  ],
+  "rep": [
+   "歷屆考古 100",
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o110",
+  "source": "歷屆考古 100",
+  "num": 30,
+  "stem": "12 歲女孩膝部疼痛一個月，晚上也痛，切片為 osteosarcoma。關於治療及預後，下列敘述何者正確？",
+  "options": [
+   "如無肺部或其他遠處轉移，目前積極治療，5年存活率約50%左右",
+   "如肺已有轉移，積極治療 5 年存活率一定不到 10%",
+   "目前存活率大幅提升的重要原因是化學治療的進步",
+   "確定診斷應該先手術切除腫瘤，不需先做化學治療"
+  ],
+  "answer": 2,
+  "explain": "骨肉瘤存活變好是靠**化療**（先化療、手術、再化療），五年約六到七成。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "現在約 60–70%",
+   "約二到四成，肺轉移可以切",
+   "",
+   "先化療"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o94",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "關於轉移性骨癌，下列敘述何者正確？",
+  "options": [
+   "主要經由淋巴系統轉移至骨骼",
+   "Femur 中段轉移，病灶 1 公分就應預防性固定",
+   "Mirels’ score 5 分以上應盡早預防性固定",
+   "Thyroid cancer 轉移至骨骼，X 光下大多呈現 lytic lesion"
+  ],
+  "answer": 3,
+  "explain": "**甲狀腺、腎、肺**轉移多是**溶骨**；攝護腺造骨；乳癌兩種都有。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "走**靜脈**（Batson）",
+   "太小",
+   "要 **9 分**",
+   ""
+  ]
+ },
+ {
+  "id": "mk-tumo-o111",
+  "source": "歷屆考古 100",
+  "num": 32,
+  "stem": "女性左上臂疼痛數月，X 光疑似骨轉移，切片為腺癌（adenocarcinoma）。下列敘述何者正確？",
+  "options": [
+   "最可能來源為hepatoma",
+   "若病患之病灶，使用Mirels’ score 做為評估為9分，要盡早予以手術",
+   "接受積極藥物治療，這類病患平均存活也只有 3–6 個月",
+   "轉移至骨骼之腫瘤細胞，大多數是經由lymphatic system發生轉移。"
+  ],
+  "answer": 1,
+  "explain": "**Mirels ≥9 分**：先固定，免得斷。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "多是乳癌、肺癌",
+   "",
+   "看原發，乳癌可以好幾年",
+   "多是血行"
+  ],
+  "note": "回憶版答案寫 C，但 Mirels 9 分以上建議預防性固定是確定的，乳癌骨轉移存活常有數年，所以改成 B。",
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "mk-tumo-o35",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列有關骨科感染的菌種何者錯誤？",
+  "options": [
+   "最常見的骨髓炎菌種為 S. aureus",
+   "兒童骨髓炎最主要的菌種為 E. coli",
+   "年輕、性活躍者的化膿性關節炎常見淋病雙球菌",
+   "靜脈注射毒品者要想到 P. aeruginosa"
+  ],
+  "answer": 1,
+  "explain": "小孩骨髓炎最多也是**金黃色葡萄球菌**。鐮刀型貧血想沙門氏菌。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-tumo-o139",
+  "source": "歷屆考古 100",
+  "num": 66,
+  "stem": "Which of the following imaging modalities is most sensitive for demonstrating localized air trapping close to the wound of osteomyelitis?",
+  "options": [
+   "Frog-leg view radiograph",
+   "Bone scan",
+   "MRI",
+   "CT scan"
+  ],
+  "answer": 3,
+  "explain": "找**一點點氣體**、死骨：CT 最好；早期骨髓炎：MRI。",
+  "tags": [
+   "骨腫瘤和骨頭感染"
+  ],
+  "why": [
+   "太粗",
+   "看代謝",
+   "看骨髓水腫",
+   ""
+  ],
+  "zh": "哪種影像最能看出骨髓炎傷口旁的一點點氣體？",
+  "ozh": [
+   "蛙腿位 X 光",
+   "骨掃描",
+   "MRI",
+   "電腦斷層"
+  ]
  }
 ]

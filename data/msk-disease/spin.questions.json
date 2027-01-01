@@ -136,5 +136,320 @@
    "不會一受傷就這樣。",
    "皮膚冷。"
   ]
+ },
+ {
+  "id": "mk-spin-o72",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "What is the main mechanism for nutrition of the adult disc?",
+  "options": [
+   "Diffusion through nerves in the dorsal root ganglion",
+   "Diffusion through pores in the end plates",
+   "Capillary network from the arterioles in the vertebral body",
+   "Capillary network from the adjacent segmental arteries"
+  ],
+  "answer": 1,
+  "explain": "大人的椎間盤**沒有血管**，營養從**終板**滲進去。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "不是",
+   "",
+   "成人沒有血管進去",
+   "不是"
+  ],
+  "zh": "成人椎間盤主要靠什麼得到營養？",
+  "ozh": [
+   "經背根神經節擴散",
+   "經終板的孔擴散",
+   "椎體小動脈的微血管網",
+   "鄰近節段動脈的微血管網"
+  ]
+ },
+ {
+  "id": "mk-spin-o74",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which of the following body position is associated with the highest intradiscal pressure?",
+  "options": [
+   "Supine, lateral decubitus",
+   "Standing, bending forward",
+   "Standing, bending back",
+   "Sitting, bending forward",
+   "Sitting, bending back"
+  ],
+  "answer": 3,
+  "explain": "椎間盤壓力最大：**坐著往前彎**；最小：躺平。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "很小",
+   "第二",
+   "小",
+   "",
+   "較小"
+  ],
+  "zh": "哪個姿勢椎間盤壓力最大？",
+  "ozh": [
+   "側躺",
+   "站著往前彎",
+   "站著往後仰",
+   "坐著往前彎",
+   "坐著往後仰"
+  ]
+ },
+ {
+  "id": "mk-spin-o76",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "If a laminectomy for spinal stenosis is performed, which of the following is an indication for concomitant arthrodesis (fusion) at that level?",
+  "options": [
+   "Ten degrees of degenerative scoliosis",
+   "Prior laminectomy at an adjacent level",
+   "Removal of 25% of each facet joint at surgery",
+   "Degenerative spondylolisthesis at the level of laminectomy",
+   "Foraminal stenosis at the level of laminectomy"
+  ],
+  "answer": 3,
+  "explain": "椎板切除那一節**有退化性滑脫**，要順便固定融合。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "太輕",
+   "不一定",
+   "切超過一半才不穩",
+   "",
+   "減壓就好"
+  ],
+  "zh": "腰椎狹窄做椎板切除時，哪個要同時融合？",
+  "ozh": [
+   "退化性側彎 10 度",
+   "鄰近節段做過椎板切除",
+   "每側小面關節切除 25%",
+   "該節有退化性滑脫",
+   "該節椎孔狹窄"
+  ],
+  "note": "這是舊的考試答案。新的隨機試驗（Nordsten-DS）發現，退化性滑脫的病人只減壓、不融合，結果差不多；要不要融合看那一節穩不穩。"
+ },
+ {
+  "id": "mk-spin-o75",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "Which of the following factors has the greatest effect on the pull-out strength of a lumbar pedicle screw?",
+  "options": [
+   "Tapping of the pedicle",
+   "Screw diameter",
+   "Depth of vertebral body penetration",
+   "Bone mineral density",
+   "Percentage of pedicle filled by the screw"
+  ],
+  "answer": 3,
+  "explain": "椎弓根螺釘抓不抓得住，最看**骨密度**。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "小",
+   "第二",
+   "小",
+   "",
+   "小"
+  ],
+  "zh": "影響腰椎椎弓根螺釘拉出力最大的因素？",
+  "ozh": [
+   "攻牙",
+   "螺釘直徑",
+   "進入椎體的深度",
+   "骨密度",
+   "螺釘佔椎弓根的比例"
+  ]
+ },
+ {
+  "id": "mk-spin-o199",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "脊椎側彎病人在理學檢查中發現咖啡牛奶斑（café-au-lait spot），常見於？",
+  "options": [
+   "Idiopathic scoliosis",
+   "Marfan’s type scoliosis",
+   "Neurofibromatosis scoliosis",
+   "Poliomyelitis scoliosis"
+  ],
+  "answer": 2,
+  "explain": "側彎＋**咖啡牛奶斑**：神經纖維瘤病。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "沒有斑",
+   "高、手指長",
+   "",
+   "腳無力"
+  ]
+ },
+ {
+  "id": "mk-spin-o200",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "依據美國 Scoliosis Research Society，脊椎側彎的定義是 Cobb 角？",
+  "options": [
+   "5度以上",
+   "10度以上",
+   "15度以上",
+   "20度以上"
+  ],
+  "answer": 1,
+  "explain": "Cobb 角 **≥10 度**才叫側彎。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "太小",
+   "",
+   "太大",
+   "太大"
+  ]
+ },
+ {
+  "id": "mk-spin-o201",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "有關congenital scoliosis(CS)之敘述，何者正確?",
+  "options": [
+   "CS以hemivertebral type最常見",
+   "CS出現hemivertebra加上對側有脊柱bar formation者較易惡化",
+   "CS 常合併心臟、腎臟或脊髓病變，評估時要小心",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "先天側彎：**半椎體最多**；半椎體＋對側骨橋最會惡化；要查**心、腎、脊髓**。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   ""
+  ]
+ },
+ {
+  "id": "mk-spin-o202",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "有關Adolescent Idiopathic Scoliosis(AIS)之敘述，何者不正確?",
+  "options": [
+   "AIS較易見於胸椎段",
+   "AIS以女性多於男性",
+   "AIS大多要用手術矯正治療",
+   "AIS於發育仍未成熟者Cobb’s Angle大於40度者，可考慮手術矯正"
+  ],
+  "answer": 2,
+  "explain": "青少年側彎**多半觀察或背架**，少數才開刀。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-spin-o203",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "有關Idiopathic Scoliosis之描述，何者不正確?",
+  "options": [
+   "Idiopathic Scoliosis約佔所有scoliosis之75-80%",
+   "Idiopathic Scoliosis以Adolescent type(>10yo)最多見，約佔50%",
+   "Idiopathic Scoliosis以Juvenile type(3-10yo)最容易惡化",
+   "Idiopathic Scoliosis因可能與genetic因素有關"
+  ],
+  "answer": 1,
+  "explain": "原因不明的側彎裡，**青少年型約八到九成**。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-spin-o238",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "12 歲（尚未發育成熟）脊椎側彎女童，胸椎 Cobb 角 45 度，下列何種處置最適合？",
+  "options": [
+   "運動治療加電刺激",
+   "穿戴Milwaukee背架",
+   "穿戴Boston背架",
+   "手術治療"
+  ],
+  "answer": 3,
+  "explain": "還在長、Cobb **45 度以上**：開刀；25–40 度背架；<25 度觀察。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "沒有證據",
+   "太彎了，擋不住",
+   "太彎了，擋不住",
+   ""
+  ]
+ },
+ {
+  "id": "mk-spin-o210",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "關於 Denis three-column theory，何者正確？",
+  "options": [
+   "Pedicle屬於middle column",
+   "Posterior longitudinal ligament屬於middle column",
+   "Transverse process屬於middle column",
+   "Spinous process 屬於 middle column"
+  ],
+  "answer": 1,
+  "explain": "Denis 三柱：**後縱韌帶**是中柱（椎體後半＋椎間盤後半）。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "後柱",
+   "",
+   "後柱",
+   "後柱"
+  ]
+ },
+ {
+  "id": "mk-spin-o211",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "關於胸腰脊椎骨折surgical indication何者正確？",
+  "options": [
+   "Segmental kyphosis >10 度須手術治療",
+   "Canal compromise >45% 須手術治療",
+   "手術治療的話，前開（Anterior approach）優先考量",
+   "有神經損傷但不嚴重者可先保守治療"
+  ],
+  "answer": 1,
+  "explain": "胸腰椎骨折要不要開，看**骨折型態、後面的韌帶有沒有斷、有沒有神經症狀**。考試的數字：椎管被擠掉 **>45–50%**、後凸 >30 度。",
+  "tags": [
+   "脊椎：椎間盤、狹窄、側彎、外傷"
+  ],
+  "why": [
+   "要 >30 度",
+   "",
+   "多從後面",
+   "有神經症狀就要開"
+  ],
+  "note": "這是舊的考試標準。現在的指引說，神經正常又穩定的爆裂性骨折，就算椎管被擠到，也可能不用開刀。"
  }
 ]

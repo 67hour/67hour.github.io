@@ -113,5 +113,427 @@
    "較少。",
    "心包膜炎。"
   ]
+ },
+ {
+  "id": "er-resu-o0",
+  "source": "歷屆考古 104",
+  "num": 1,
+  "stem": "Pulseless electrical activity is treated with _____?",
+  "options": [
+   "Epinephrine",
+   "Magnesium",
+   "Atropine",
+   "Unsynchronized cardioversion"
+  ],
+  "answer": 0,
+  "explain": "PEA（有電沒有脈）**不能電**：CPR＋epinephrine，找 5H5T。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "",
+   "是 torsades",
+   "指引已拿掉",
+   "只電 VF、無脈 VT"
+  ],
+  "zh": "無脈性電氣活動（PEA）用什麼治療？",
+  "ozh": [
+   "Epinephrine",
+   "鎂",
+   "Atropine",
+   "非同步電擊"
+  ]
+ },
+ {
+  "id": "er-resu-o2",
+  "source": "歷屆考古 104",
+  "num": 3,
+  "stem": "After the first shock for pulseless VF/VT you should:",
+  "options": [
+   "Give 1 mg epinephrine IV/IO",
+   "Immediately resume CPR",
+   "Check for pulse",
+   "Check for rhythm"
+  ],
+  "answer": 1,
+  "explain": "電完**馬上接著壓胸 2 分鐘**，不先摸脈、不看螢幕。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "第二次電擊後才給",
+   "",
+   "兩分鐘後再看",
+   "兩分鐘後再看"
+  ],
+  "zh": "無脈 VF／VT 第一次電擊後應該？",
+  "ozh": [
+   "給 1 mg epinephrine",
+   "馬上繼續 CPR",
+   "檢查脈搏",
+   "檢查心律"
+  ]
+ },
+ {
+  "id": "er-resu-o3",
+  "source": "歷屆考古 104",
+  "num": 4,
+  "stem": "If using a monophasic defibrillator for pulseless VF/VT, the first and all subsequent doses should be ___ J.",
+  "options": [
+   "200",
+   "260",
+   "300",
+   "360"
+  ],
+  "answer": 3,
+  "explain": "單相 **360 J**；雙相照機器，多半 120–200 J。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "是雙相",
+   "不是",
+   "不是",
+   ""
+  ],
+  "zh": "單相去顫器用在無脈 VF／VT，第一次和之後都用幾焦耳？"
+ },
+ {
+  "id": "er-resu-o4",
+  "source": "歷屆考古 104",
+  "num": 5,
+  "stem": "The primary ACLS treatment for VF and pulseless VT is:",
+  "options": [
+   "Lidocaine",
+   "High-energy unsynchronized shocks",
+   "synchronized shocks",
+   "Epinephrine"
+  ],
+  "answer": 1,
+  "explain": "VF、無脈 VT 第一件事是**電（不同步、高能量）**加 CPR。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "第三次電擊後的選擇",
+   "",
+   "有脈才用同步",
+   "第二次電擊後"
+  ],
+  "zh": "VF 和無脈 VT 的主要治療是？",
+  "ozh": [
+   "Lidocaine",
+   "高能量非同步電擊",
+   "同步電擊",
+   "Epinephrine"
+  ]
+ },
+ {
+  "id": "er-resu-o1",
+  "source": "歷屆考古 104",
+  "num": 2,
+  "stem": "At what heart rate does tachycardia usually become symptomatic?",
+  "options": [
+   "100 bpm",
+   "60 bpm",
+   "150 bpm",
+   "50 bpm"
+  ],
+  "answer": 2,
+  "explain": "心跳快到**超過 150** 才比較會是心律本身造成不舒服；沒超過要先找別的原因（發燒、脫水）。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "多半是反應",
+   "正常",
+   "",
+   "偏慢"
+  ],
+  "zh": "心跳大約超過多少，才常因心搏過速而有症狀？"
+ },
+ {
+  "id": "er-resu-o13",
+  "source": "歷屆考古 104",
+  "num": 14,
+  "stem": "請問敗血性休克是屬於下列何種休克分類？",
+  "options": [
+   "Cardiogenic shock",
+   "Distributive shock",
+   "Hypovolemic shock",
+   "Obstructive shock"
+  ],
+  "answer": 1,
+  "explain": "敗血性是**分布性**休克：血管鬆掉。同類還有過敏性、神經性。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "心臟沒力",
+   "",
+   "水不夠",
+   "被塞住"
+  ]
+ },
+ {
+  "id": "er-resu-o29",
+  "source": "歷屆考古 106",
+  "num": 5,
+  "stem": "下列何者不屬於分布性休克（distributive shock）？",
+  "options": [
+   "張力性氣胸導致休克(pneumothorax induced shock)",
+   "過敏性休克(Anaphylaxis shock)",
+   "敗血性休克(Septic shock )",
+   "神經性休克（neurogenic shock）"
+  ],
+  "answer": 0,
+  "explain": "張力性氣胸是**阻塞性**休克（還有心包填塞、大片肺栓塞）。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "",
+   "是",
+   "是",
+   "是"
+  ]
+ },
+ {
+  "id": "er-resu-o14",
+  "source": "歷屆考古 104",
+  "num": 15,
+  "stem": "關於休克病人處置順序，下列敘述何者正確？",
+  "options": [
+   "早期救命治療介入→維持呼吸道→建立靜脈管路及輸液→穩定後找原因",
+   "建立靜脈管路及輸液→維持呼吸道→早期救命治療介入→穩定後找原因",
+   "維持呼吸道→建立靜脈管路及輸液→早期救命治療介入→穩定後找原因",
+   "維持呼吸道→穩定後找原因→建立靜脈管路及輸液→早期救命治療介入"
+  ],
+  "answer": 2,
+  "explain": "休克順序：**呼吸道 → 管路和輸液 → 早期救命處置 → 穩定後找原因**。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "先顧呼吸道",
+   "先顧呼吸道",
+   "",
+   "先救再找原因"
+  ]
+ },
+ {
+  "id": "er-resu-o12",
+  "source": "歷屆考古 104",
+  "num": 13,
+  "stem": "關於休克的定義，下列何者正確？",
+  "options": [
+   "四肢冰冷伴隨少尿(oliguria)",
+   "收縮壓小於 90 mmHg",
+   "抽血有上升的 lactate levels",
+   "組織氧氣供需失衡以致循環不足"
+  ],
+  "answer": 3,
+  "explain": "休克不是「血壓低」，是**組織的氧不夠用**。血壓可以還正常。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "是表現",
+   "是表現，不是定義",
+   "是表現",
+   ""
+  ]
+ },
+ {
+  "id": "er-resu-o28",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "關於 neurogenic shock 的說明，下列何者錯誤？",
+  "options": [
+   "血壓降低",
+   "心跳不快",
+   "皮膚乾溫",
+   "脈壓(pulse pressure)變窄"
+  ],
+  "answer": 3,
+  "explain": "神經性休克：血管全鬆，**血壓低、心跳不快、皮膚乾熱**，舒張壓掉更多，脈壓**不會變窄**。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "note": "回憶版答案寫 C，但皮膚乾溫正是神經性休克的特徵；變窄的是低血容，改成 D。"
+ },
+ {
+  "id": "er-resu-o31",
+  "source": "歷屆考古 106",
+  "num": 7,
+  "stem": "55 歲急診病人，呼吸急促、兩肺濕囉音、頸靜脈怒張、四肢冰冷，心跳 100、血壓 75／50。最適宜優先處理的是？",
+  "options": [
+   "給予快速輸液提升血壓",
+   "設法讓病患平躺並將腳抬高",
+   "給予注射利尿劑",
+   "給予強心升壓藥，如 dopamine"
+  ],
+  "answer": 3,
+  "explain": "肺濕、手腳冷、頸靜脈脹、血壓 75：**心因性休克**，先給**升壓強心藥**，不能灌水。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "肺會更溼",
+   "會更喘",
+   "血壓太低還不能利尿",
+   ""
+  ],
+  "note": "現在首選 norepinephrine，dopamine 心律不整比較多。"
+ },
+ {
+  "id": "er-resu-o26",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "病人腸胃道出血約 1000 mL（20% 血量），最先出現的臨床表徵是？",
+  "options": [
+   "血壓降低",
+   "意識不清",
+   "尿量減少",
+   "心跳加快"
+  ],
+  "answer": 3,
+  "explain": "流掉 **15–30%（第二級）**：心跳快、脈壓變小；血壓還正常。30% 以上才掉血壓、迷糊。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "第三級才掉",
+   "第三、四級",
+   "第三級才明顯",
+   ""
+  ]
+ },
+ {
+  "id": "er-resu-o16",
+  "source": "歷屆考古 104",
+  "num": 12,
+  "stem": "急性肺栓塞最常見之 12 lead ECG 呈現為何？",
+  "options": [
+   "Sinus Tachycardia",
+   "Right Bundle Branch Block (RBBB)",
+   "S1Q3T3 in lead I&II",
+   "前壁導程（V1-4）ST 段下降或倒置"
+  ],
+  "answer": 0,
+  "explain": "肺栓塞心電圖最常見是**竇性心搏過速**；S1Q3T3 有名但不常見。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "",
+   "有時",
+   "有名，但只有一兩成",
+   "有時"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "er-resu-o17",
+  "source": "歷屆考古 104",
+  "num": 13,
+  "stem": "急性胸病焦點式評估及身體檢查，下列配對可能不符合？",
+  "options": [
+   "昏厥：大量肺栓塞",
+   "高血壓、肢體脈壓差：主動脈剝離",
+   "心包膜填塞：張力性氣胸",
+   "肋膜性胸痛：肺炎"
+  ],
+  "answer": 2,
+  "explain": "心包填塞和張力性氣胸是**兩種病**，不是配對。兩個都頸靜脈脹，看呼吸音和超音波。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "er-resu-o19",
+  "source": "歷屆考古 104",
+  "num": 15,
+  "stem": "有關急性胸痛病人之檢查，下列何者敘述為非？",
+  "options": [
+   "主動脈剝離心電圖可能呈現心肌缺氧或心肌梗塞變化",
+   "肺栓塞會有 D-dimer 異常及 EKG 會有 Left Bundle Branch Block",
+   "床邊超音波檢查可用於診斷張力性氣胸、急性肺栓塞和主動脈剝離",
+   "氣胸心電圖會有胸前導程 R 波不見和 T 波倒置"
+  ],
+  "answer": 1,
+  "explain": "肺栓塞是**右**束支阻滯，不是左。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "er-resu-o49",
+  "source": "歷屆考古 106",
+  "num": 31,
+  "stem": "下列何種抗心律不整藥物亦用作局部麻醉劑",
+  "options": [
+   "Lidocaine",
+   "Propranolol",
+   "Tocainide",
+   "Verapamil"
+  ],
+  "answer": 0,
+  "explain": "**Lidocaine**：一藥兩用，IB 類抗心律不整＋局部麻醉，都是擋鈉通道。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "",
+   "β 阻斷劑",
+   "口服 IB，不做局麻",
+   "鈣離子阻斷劑"
+  ]
+ },
+ {
+  "id": "er-resu-o51",
+  "source": "歷屆考古 106",
+  "num": 33,
+  "stem": "Epinephrine 與局部麻醉劑合用的目的是",
+  "options": [
+   "維持血壓",
+   "使局部麻醉劑可到達全身",
+   "減輕焦慮緊張等中樞系統不適",
+   "使血管收縮，藥物作用於局部時間延長"
+  ],
+  "answer": 3,
+  "explain": "局麻加 epinephrine：**血管縮 → 藥留在原地久、流血少、毒性低**。",
+  "tags": [
+   "急救：心跳停止、休克、過敏"
+  ],
+  "why": [
+   "不是目的",
+   "剛好相反",
+   "不是",
+   ""
+  ]
  }
 ]

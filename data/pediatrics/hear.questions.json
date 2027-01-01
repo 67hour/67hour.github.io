@@ -113,5 +113,719 @@
    "病毒。",
    "沒用。"
   ]
+ },
+ {
+  "id": "pd-hear-o131",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Turner syndrome 的性染色體 X 少一個為 XO，其最容易引發的先天性心臟病為下列何者？",
+  "options": [
+   "Tetralogy of Fallot",
+   "Pulmonary stenosis",
+   "Total anomalous pulmonary venous return",
+   "Coarctation of aorta or bicuspid aortic valve"
+  ],
+  "answer": 3,
+  "explain": "**Turner：主動脈窄縮、二葉主動脈瓣**。Down：心內膜墊。DiGeorge：弓部、法洛。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "Down、DiGeorge",
+   "Noonan",
+   "無關",
+   ""
+  ]
+ },
+ {
+  "id": "pd-hear-o208",
+  "source": "歷屆考古 102",
+  "num": 42,
+  "stem": "Which statement about critical congenital heart screening after birth is correct？",
+  "options": [
+   "the result can only be judged by pediatric cardiologist",
+   "always measure the O2 saturation at left hand",
+   "to detect those PDA dependent congenital heart disease",
+   "to detect congenital heart disease with L-R shunt"
+  ],
+  "answer": 2,
+  "explain": "出生 24 小時後量**右手和一隻腳**的血氧，找**要靠動脈導管活**的心臟病。任何一處 **<90%** 馬上算不通過；**90–94%** 或兩處**差 >3%**，隔一小時再量，還是這樣才算不通過，要做心臟超音波。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "護理師就能判讀",
+   "要量**右手**和腳",
+   "",
+   "左到右分流血氧正常，篩不到"
+  ],
+  "zh": "出生後的危急型先天心臟病篩檢，哪一句對？",
+  "ozh": [
+   "只有小兒心臟科能判讀",
+   "都量左手血氧",
+   "找靠動脈導管存活的心臟病",
+   "找左到右分流"
+  ]
+ },
+ {
+  "id": "pd-hear-o192",
+  "source": "歷屆考古 102",
+  "num": 20,
+  "stem": "Which statement about anaphylaxis is wrong?",
+  "options": [
+   "Plasma β tryptase remains elevated for several hours but is usually not elevated in food induced anaphylactic reactions.",
+   "Quantitative allergen specific serum IgE assays are available for multiple allergens that help to find the cause of anaphylaxis.",
+   "Elevated serum levels of tryptase can be used to confirm the diagnosis of anaphylaxis.",
+   "Plasma histamine is elevated in anaphylaxis and easy to measure in a clinical setting."
+  ],
+  "answer": 3,
+  "explain": "Histamine 幾分鐘就沒了，**很難量**；臨床驗 **tryptase**（1–2 小時）。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於過敏性休克，哪一句錯？",
+  "ozh": [
+   "β-tryptase 會高幾小時，但食物引起的常不高",
+   "可驗過敏原專一 IgE 找原因",
+   "Tryptase 高可支持診斷",
+   "Histamine 會升高，臨床上很容易量"
+  ]
+ },
+ {
+  "id": "pd-hear-o93",
+  "source": "歷屆考古 105",
+  "num": 9,
+  "stem": "有關 acute bronchiolitis 的敘述，下列何者為非？",
+  "options": [
+   "Treatment or prevention 含 Oxygen tent, hydration, Palivizumab",
+   "最常見 pathogen 為 adenovirus",
+   "病人年紀 4M/O-2Y/O",
+   "病人會 cough, rhinorrhea, dyspnea"
+  ],
+  "answer": 1,
+  "explain": "細支氣管炎最多是 **RSV**。小於 2 歲、冬天、咻咻聲，靠氧和補水。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-hear-o145",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "不屬於 Type I hypersensitivity 所引發的疾病為何?",
+  "options": [
+   "Asthma",
+   "Allergic rhinitis",
+   "Contact dermatitis",
+   "Cow milk allergy"
+  ],
+  "answer": 2,
+  "explain": "接觸性皮膚炎是**第四型**（T 細胞，1–3 天）。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "第一型",
+   "第一型",
+   "",
+   "第一型（有 IgE 的）"
+  ]
+ },
+ {
+  "id": "pd-hear-o149",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "下列哪個細胞和過敏反應較無關？",
+  "options": [
+   "eosinophil",
+   "mast cell",
+   "Th1(Type 1 helper T cell)",
+   "Th2(Type 2 helper T cell)"
+  ],
+  "answer": 2,
+  "explain": "過敏靠 **Th2、mast cell、嗜酸性球**；Th1 是打細胞內細菌的。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "pd-hear-o147",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "下列何種細胞在 oral tolerance 的機轉扮演最重要的角色？",
+  "options": [
+   "Type 1 helper T cells",
+   "Type 2 helper T cells",
+   "Regulatory T cells",
+   "B cells"
+  ],
+  "answer": 2,
+  "explain": "吃進去不過敏（口服耐受）靠**調節型 T 細胞（Treg）**。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "打細菌",
+   "推過敏",
+   "",
+   "做抗體"
+  ]
+ },
+ {
+  "id": "pd-hear-o175",
+  "source": "歷屆考古 102",
+  "num": 44,
+  "stem": "Serum sickness 的 pathogenesis 屬於何類的 hypersensitivity？",
+  "options": [
+   "Type I hypersensitivity",
+   "Type II hypersensitivity",
+   "Type III hypersensitivity",
+   "Type IV hypersensitivity"
+  ],
+  "answer": 2,
+  "explain": "血清病是**第三型**：免疫複合物，1–2 週後發燒、疹子、關節痛。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "第一型是 IgE，幾分鐘內發作",
+   "第二型是抗體直接打細胞",
+   "",
+   "第四型是 T 細胞，要兩三天"
+  ]
+ },
+ {
+  "id": "pd-hear-o200",
+  "source": "歷屆考古 102",
+  "num": 33,
+  "stem": "Which statement about serum sickness is correct?",
+  "options": [
+   "The erythrocyte sedimentatuin rate（ESR）is usually normal",
+   "elevated acute phase reactants, elevated IgG levels, and occasionally increase circulating immune complexes.",
+   "Urinalysis usually reveals proteinuria and hyaline casts",
+   "Increase serum complemeny（C3 and CH50）"
+  ],
+  "answer": 1,
+  "explain": "血清病：**發炎指數高、IgG 高、補體低**。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "ESR 會升高",
+   "",
+   "多半正常或輕微",
+   "C3、CH50 會**降低**"
+  ],
+  "zh": "關於血清病，哪一句對？",
+  "ozh": [
+   "ESR 多正常",
+   "急性期反應物和 IgG 升高，有時免疫複合物增加",
+   "尿液多有蛋白尿和透明圓柱",
+   "血清補體升高"
+  ]
+ },
+ {
+  "id": "pd-hear-o174",
+  "source": "歷屆考古 102",
+  "num": 43,
+  "stem": "下列何者不是引起 Urticaria 的可能原因",
+  "options": [
+   "Epstein-Barr virus infection",
+   "Hereditary angioedema",
+   "Neoplasms",
+   "Nonsteroidal anti-inflammatory agents"
+  ],
+  "answer": 1,
+  "explain": "遺傳性血管水腫**沒有蕁麻疹、不癢**，抗組織胺沒用。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "會",
+   "",
+   "會",
+   "會"
+  ]
+ },
+ {
+  "id": "pd-hear-o185",
+  "source": "歷屆考古 102",
+  "num": 8,
+  "stem": "About hereditary angioedema (HAE) in children which statement is wrong?",
+  "options": [
+   "Urticaria does not occur in HAE",
+   "Unopposed C1 activation results in consumption of C4 and C2",
+   "C3 levels are low, and fall during attacks",
+   "HAE is characterized by deficiency of C1 esterase inhibitor activity"
+  ],
+  "answer": 2,
+  "explain": "遺傳性血管水腫 **C4 低、C3 正常**；缺 C1 酯酶抑制劑。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於遺傳性血管水腫，哪一句錯？",
+  "ozh": [
+   "不會有蕁麻疹",
+   "C1 失控，耗掉 C4、C2",
+   "C3 低，發作時更低",
+   "缺 C1 酯酶抑制劑活性"
+  ]
+ },
+ {
+  "id": "pd-hear-o176",
+  "source": "歷屆考古 102",
+  "num": 45,
+  "stem": "下列何者不是 anaphylaxis 的臨床症狀？",
+  "options": [
+   "Diffuse flushing",
+   "Stridor",
+   "Abdominal pain",
+   "Hypertension"
+  ],
+  "answer": 3,
+  "explain": "過敏性休克血壓是**低**。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-hear-o186",
+  "source": "歷屆考古 102",
+  "num": 9,
+  "stem": "About treatment of atopic dermatitis in children, which choice is not appropriate?",
+  "options": [
+   "Oral glucocorticoid treatments",
+   "Topical immunomodulatory",
+   "Birch tar preparations",
+   "Cutaneous hydration"
+  ],
+  "answer": 0,
+  "explain": "異位性皮膚炎**不常規用口服類固醇**：停了會反彈。靠保濕、外用類固醇、外用免疫調節劑。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "兒童異位性皮膚炎的治療，哪一個不適當？",
+  "ozh": [
+   "口服類固醇",
+   "外用免疫調節劑",
+   "焦油製劑",
+   "皮膚保濕"
+  ]
+ },
+ {
+  "id": "pd-hear-o144",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "下列那一項不是氣喘(asthma)的特點?",
+  "options": [
+   "氣喘 85%和過敏相關",
+   "咳嗽症狀大多在晚上睡覺時與清晨起床後比較容易發作",
+   "可能合併有長期打噴嚏、流鼻水的症狀",
+   "氣喘是過敏反應，不是發炎反應，因此咳嗽不會有痰"
+  ],
+  "answer": 3,
+  "explain": "氣喘**就是**慢性發炎，會有痰；半夜、清晨比較咳。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-hear-o196",
+  "source": "歷屆考古 102",
+  "num": 27,
+  "stem": "About the mechanism of asthma in children, which one is wrong?",
+  "options": [
+   "Acute inflammation",
+   "Acute bronchoconstriction",
+   "Airway hyperresponsiveness",
+   "Airway edema"
+  ],
+  "answer": 0,
+  "explain": "氣喘是**慢性**氣道發炎，加上收縮、水腫、太敏感。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "關於小兒氣喘的機轉，哪一個錯？",
+  "ozh": [
+   "急性發炎",
+   "急性支氣管收縮",
+   "氣道過度反應",
+   "氣道水腫"
+  ],
+  "note": "發作時當然也有急性發炎，題目要考的是「本質是慢性發炎」。"
+ },
+ {
+  "id": "pd-hear-o152",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "5 個月大男嬰有 tetralogy of Fallot，打完預防針哭鬧、唇色發紺。下列處理何者錯誤？",
+  "options": [
+   "給予 O2 supplement",
+   "Keep knee chest position",
+   "減少鎮定劑的使用，也不要給予 morphine",
+   "給予 β-blocker，以減少右心出口收縮情形"
+  ],
+  "answer": 2,
+  "explain": "法洛發作（tet spell）要**讓他安靜：膝胸、氧、morphine、輸液、β 阻斷劑、phenylephrine**。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "pd-hear-o153",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "下列何種先天性心臟病有猝死的危險性：",
+  "options": [
+   "Aortic stenosis",
+   "Pulmonary stenosis",
+   "Endocardiocushion defect",
+   "Patent ductus arteriosus"
+  ],
+  "answer": 0,
+  "explain": "**主動脈瓣狹窄**運動時會昏倒、猝死，嚴重的不能劇烈運動。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "",
+   "輕的沒事",
+   "會心衰竭",
+   "會心衰竭"
+  ]
+ },
+ {
+  "id": "pd-hear-o154",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "下列哪一種 VSD 最容易發生主動脈瓣脫垂，合併主動脈瓣閉鎖不全？",
+  "options": [
+   "Perimembranous type VSD",
+   "Muscular type VSD",
+   "Endocardial cushion defect type VS",
+   "Doubly committed type VSD"
+  ],
+  "answer": 3,
+  "explain": "**雙動脈下型（doubly committed）** VSD 就在主動脈瓣下面，瓣膜會掉進洞裡，漏得愈來愈嚴重，要早點關；亞洲人比較多。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "也會，但比較少",
+   "多半自己關",
+   "在下面，靠房室瓣",
+   ""
+  ],
+  "note": "回憶版答案寫 A（膜周圍型）。它也會，但比例最高的是雙動脈下型，改成 D。"
+ },
+ {
+  "id": "pd-hear-o155",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "關於先天性心臟病的描述，何者有誤？",
+  "options": [
+   "最常見的先天性心臟病為 ventricular septal defect",
+   "需要預防感染性心内膜炎(infectious endocarditis)",
+   "只要罹患先天性心臟病，日常活動與運動均須嚴格限制",
+   "發生率約為每 1000 個活產 6–10 個"
+  ],
+  "answer": 2,
+  "explain": "**多數先天心臟病可以正常活動**；只有少數要限制。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-hear-o172",
+  "source": "歷屆考古 102",
+  "num": 34,
+  "stem": "最常見的先天性心臟病為：",
+  "options": [
+   "開放性動脈導管(patent ductus arteriosus, PDA)",
+   "心室中膈缺損(ventricular septal defect, VSD)",
+   "心房中膈缺損(atrial septal defect, ASD)",
+   "法洛氏四重症(tetralogy of Fallot, TOF)"
+  ],
+  "answer": 1,
+  "explain": "**VSD** 最多，約三成。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "早產兒多",
+   "",
+   "排第二、三",
+   "發紺型裡最多"
+  ]
+ },
+ {
+  "id": "pd-hear-o181",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "The severity of cyanosis in patient of Tetralogy of Fallot is not related to following item",
+  "options": [
+   "degree of pulmonary stenosis",
+   "contractility of left ventricle",
+   "degree of stenosis at right ventricular outflow tract",
+   "hypoplasia of pulmonary artery"
+  ],
+  "answer": 1,
+  "explain": "法洛多紫，看**右心出口多窄、肺動脈多小**；左心收縮不是關鍵。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "法洛氏四重症的發紺程度和哪一個無關？",
+  "ozh": [
+   "肺動脈瓣狹窄程度",
+   "左心室收縮力",
+   "右心室出口狹窄程度",
+   "肺動脈發育不良"
+  ]
+ },
+ {
+  "id": "pd-hear-o187",
+  "source": "歷屆考古 102",
+  "num": 10,
+  "stem": "Which statement about large ventricular septal defect is wrong",
+  "options": [
+   "can be treated with digoxin",
+   "can be treated with surgery",
+   "left ventricle is not dilated",
+   "may cause heart failure"
+  ],
+  "answer": 2,
+  "explain": "大 VSD 的血繞回左心，**左心房和左心室會變大**。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於大的 VSD，哪一句錯？",
+  "ozh": [
+   "可用 digoxin",
+   "可以手術",
+   "左心室不會變大",
+   "會心衰竭"
+  ]
+ },
+ {
+  "id": "pd-hear-o191",
+  "source": "歷屆考古 102",
+  "num": 19,
+  "stem": "Which cardiac structure is not enlarged in a 10-year-old with a large atrial septal defect?",
+  "options": [
+   "Pulmonary artery",
+   "Right ventricle",
+   "Left atrium",
+   "Right atrium"
+  ],
+  "answer": 2,
+  "explain": "ASD 血往右跑：**右心房、右心室、肺動脈變大**，左心房不會。第二心音固定分裂。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "10 歲大 ASD 病人，哪一個不會變大？",
+  "ozh": [
+   "肺動脈",
+   "右心室",
+   "左心房",
+   "右心房"
+  ]
+ },
+ {
+  "id": "pd-hear-o193",
+  "source": "歷屆考古 102",
+  "num": 23,
+  "stem": "Which statement about small ventricular septal defect is wrong？",
+  "options": [
+   "cause heart failure",
+   "may closed spontaneously",
+   "cause heart mumur",
+   "cause the infectious endocarditis"
+  ],
+  "answer": 0,
+  "explain": "**小 VSD 雜音很大聲，卻不會心衰竭**，多半自己關；要小心心內膜炎。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "關於小的 VSD，哪一句錯？",
+  "ozh": [
+   "會造成心衰竭",
+   "可能自己關",
+   "有心雜音",
+   "可能引起感染性心內膜炎"
+  ]
+ },
+ {
+  "id": "pd-hear-o206",
+  "source": "歷屆考古 102",
+  "num": 40,
+  "stem": "Which statement is wrong",
+  "options": [
+   "Tetralogy of Fallot is related to central cyanosis",
+   "ventricular septal defect causes cyanosis frequently",
+   "atrial septal defect causes left to right shunt",
+   "D-transposition of great vessel may cause cyanosis"
+  ],
+  "answer": 1,
+  "explain": "**VSD、ASD、PDA 是左到右，不紫**；法洛、大血管轉位才紫。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "法洛氏四重症有中樞性發紺",
+   "VSD 常造成發紺",
+   "ASD 是左到右分流",
+   "大血管轉位會發紺"
+  ]
+ },
+ {
+  "id": "pd-hear-o207",
+  "source": "歷屆考古 102",
+  "num": 41,
+  "stem": "A 1 year old infant with large VSD, which medication is not proper for the treatment",
+  "options": [
+   "digoxin",
+   "diuretics",
+   "beta-blocker",
+   "vasodilator"
+  ],
+  "answer": 2,
+  "explain": "大 VSD 心衰竭用 **digoxin、利尿劑、降後負荷**；急性期不用 β 阻斷劑。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "1 歲大 VSD 的嬰兒，哪個藥不適合？",
+  "ozh": [
+   "Digoxin",
+   "利尿劑",
+   "β 阻斷劑",
+   "血管擴張劑"
+  ]
+ },
+ {
+  "id": "pd-hear-o182",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which statement about patent duct arteriosus (PDA) is wrong",
+  "options": [
+   "large PDA can induce heart failure",
+   "PDA can be treated with device embolization",
+   "oxygenation can close PDA",
+   "PGE1 can close PDA"
+  ],
+  "answer": 3,
+  "explain": "**PGE1 是打開** PDA；要關用 indomethacin、ibuprofen。氧也會讓它關。",
+  "tags": [
+   "先天性心臟病、川崎病和小兒氣喘"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於 PDA，哪一句錯？",
+  "ozh": [
+   "大的會心衰竭",
+   "可用導管封堵",
+   "氧氣會讓它關",
+   "PGE1 會讓它關"
+  ]
  }
 ]

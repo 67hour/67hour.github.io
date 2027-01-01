@@ -136,5 +136,1041 @@
    "不是感染。",
    ""
   ]
+ },
+ {
+  "id": "ii-auto-o2",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "What autoantibody or antibodies is/are specific for systemic lupus erythematous? 1)anti-Smith 2)anti-centromere 3)anti-double stranded DNA 4)anti-RO 5)anti CCP",
+  "options": [
+   "1,2",
+   "1,3",
+   "1,4",
+   "1,5",
+   "1,3,4"
+  ],
+  "answer": 1,
+  "explain": "**anti-Smith、anti-dsDNA** 對 SLE 最專一；anti-Ro 是乾燥症也會有，anti-CCP 是類風濕。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "著絲點是硬皮症",
+   "",
+   "anti-Ro 不專一",
+   "CCP 是類風濕",
+   "anti-Ro 不專一"
+  ],
+  "zh": "哪些自體抗體對 SLE 專一？1 anti-Smith　2 anti-centromere　3 anti-dsDNA　4 anti-Ro　5 anti-CCP",
+  "ozh": [
+   "1、2",
+   "1、3",
+   "1、4",
+   "1、5",
+   "1、3、4"
+  ]
+ },
+ {
+  "id": "ii-auto-o3",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "What is / are associated with type II hypersensitivity? 1) Incompatibility of Rh blood type between fetus and mother. 2) Pemphigus vulgaris 3) Myanthenia gravis 4) Erythema multiforme 5) Post streptococcal glomerulonephritis",
+  "options": [
+   "1,2",
+   "1,2,3",
+   "2,3",
+   "2,3,4",
+   "1,2,3,4,5"
+  ],
+  "answer": 1,
+  "explain": "第二型是**抗體打在細胞或組織上**：Rh 不合、天疱瘡、重症肌無力、Graves、Goodpasture。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "少了 3",
+   "",
+   "少了 1",
+   "多形性紅斑是第四型",
+   "鏈球菌後腎炎是第三型"
+  ],
+  "zh": "哪些是第二型過敏？1 母子 Rh 不合　2 尋常性天疱瘡　3 重症肌無力　4 多形性紅斑　5 鏈球菌後腎絲球腎炎",
+  "ozh": [
+   "1、2",
+   "1、2、3",
+   "2、3",
+   "2、3、4",
+   "全部"
+  ]
+ },
+ {
+  "id": "ii-auto-o4",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "Which of the following findings is right for systemic sclerosis?",
+  "options": [
+   "Vacuolar degeneration of the basal layer of the epidermis",
+   "Biopsy of lip is helpful in the diagnosis",
+   "Presence of anti-centromere antibody indicates late involvement of visceral organs",
+   "Infection is the major cause of death",
+   "Glomerulonephritis is a common renal manifestation"
+  ],
+  "answer": 2,
+  "explain": "**anti-centromere**：局限型（CREST），內臟很晚才壞。瀰漫型是 anti-Scl-70。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "是 SLE、皮肌炎",
+   "是乾燥症",
+   "",
+   "是腎危象、肺纖維化和肺高壓",
+   "是血管病變，不是腎絲球腎炎"
+  ],
+  "zh": "關於全身性硬化，哪一句對？",
+  "ozh": [
+   "表皮基底層空泡變性",
+   "嘴唇切片有助診斷",
+   "有 anti-centromere 表示內臟較晚侵犯",
+   "感染是主要死因",
+   "腎絲球腎炎是常見腎臟表現"
+  ]
+ },
+ {
+  "id": "ii-auto-o5",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Which one of the following autoantibodies do you expect to see in a patient with inflammatory myopathy?",
+  "options": [
+   "Anti-dsDNA antibody",
+   "Anti Jo-1 antibody",
+   "Anti- CD79 antibody",
+   "Anti- Ro",
+   "Anti- Smith antibody"
+  ],
+  "answer": 1,
+  "explain": "發炎性肌病：**anti-Jo-1**（肌炎＋間質性肺病＋技工手）。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "SLE",
+   "",
+   "是 B 細胞的標記",
+   "乾燥症、SLE",
+   "SLE"
+  ],
+  "zh": "發炎性肌病的病人最可能有哪一種自體抗體？",
+  "ozh": [
+   "anti-dsDNA",
+   "anti-Jo-1",
+   "anti-CD79",
+   "anti-Ro",
+   "anti-Smith"
+  ]
+ },
+ {
+  "id": "ii-auto-o7",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Regarding Sjögren syndrome, which of the following are right? 1) enlargement of salivary gland 2) Increased risk of B cell lymphoma 3) Anti SSA and anti SSB autoantibodies are specific for that disease. 4) Glomerulonephritis is the main manifestation of kidney",
+  "options": [
+   "1,2",
+   "1,3",
+   "2,4",
+   "1,2,3",
+   "1,2,4"
+  ],
+  "answer": 0,
+  "explain": "乾燥症：腮腺**腫大**，得 **B 細胞淋巴瘤**的機會高很多；腎臟是**間質性腎炎**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "",
+   "SSA、SSB 不專一",
+   "腎絲球腎炎少見",
+   "SSA、SSB 不專一",
+   "腎絲球腎炎少見"
+  ],
+  "zh": "關於乾燥症，哪些對？1 唾液腺腫大　2 B 細胞淋巴瘤風險高　3 anti-SSA、SSB 專一　4 腎絲球腎炎是主要腎病",
+  "ozh": [
+   "1、2",
+   "1、3",
+   "2、4",
+   "1、2、3",
+   "1、2、4"
+  ]
+ },
+ {
+  "id": "ii-auto-o14",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "What is (are) the clinical or pathologic feature(s) of Sjogren syndrome? 1) Anti-SS-A and anti-SS-B antibodies are specific for Sjogren syndrome 2) Malignant hypertension is the major cause of death 3) Focal lymphocyte infiltrate in the minor salivary glands is an important diagnostic finding 4) The patients have an increased risk of marginal zone lymphoma 5) Many patients also have systemic sclerosis",
+  "options": [
+   "1,2,3",
+   "3,4",
+   "3,4,5",
+   "2,3",
+   "4,5"
+  ],
+  "answer": 1,
+  "explain": "乾燥症要看**小唾液腺有成堆的淋巴球**；會變邊緣區淋巴瘤（MALT）。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "抗體不專一",
+   "",
+   "多半合併類風濕",
+   "惡性高血壓是硬皮症",
+   "多半合併類風濕"
+  ],
+  "zh": "乾燥症的特徵有哪些？1 anti-SSA、SSB 專一　2 惡性高血壓是主要死因　3 小唾液腺局部淋巴球浸潤是診斷重點　4 邊緣區淋巴瘤風險高　5 多數合併硬皮症",
+  "ozh": [
+   "1、2、3",
+   "3、4",
+   "3、4、5",
+   "2、3",
+   "4、5"
+  ]
+ },
+ {
+  "id": "ii-auto-o53",
+  "source": "歷屆考古",
+  "num": 19,
+  "stem": "Lip biopsy is important for the diagnosis of",
+  "options": [
+   "Systemic lupus erythematosus",
+   "Systemic sclerosis",
+   "Sjogren syndrome",
+   "Graft-versus-host disease"
+  ],
+  "answer": 2,
+  "explain": "嘴唇切片（小唾液腺）是診斷**乾燥症**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "看抗體、腎切片",
+   "看皮膚、抗體",
+   "",
+   "看皮膚、腸、肝"
+  ],
+  "zh": "嘴唇切片對哪個病的診斷很重要？",
+  "ozh": [
+   "SLE",
+   "硬皮症",
+   "乾燥症",
+   "移植物抗宿主病"
+  ]
+ },
+ {
+  "id": "ii-auto-o11",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "In a patient with ankylosing spondylitis, which type of HLA do you expect to find in this patient?",
+  "options": [
+   "HLA-DR2",
+   "HLA-DR3",
+   "HLA-DQ5",
+   "HLA-DR4",
+   "HLA-B27"
+  ],
+  "answer": 4,
+  "explain": "僵直性脊椎炎：**HLA-B27**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "多發性硬化",
+   "SLE、第一型糖尿病",
+   "乳糜瀉是 DQ2、DQ8",
+   "類風濕",
+   ""
+  ],
+  "zh": "僵直性脊椎炎病人最可能有哪一型 HLA？",
+  "ozh": [
+   "HLA-DR2",
+   "HLA-DR3",
+   "HLA-DQ5",
+   "HLA-DR4",
+   "HLA-B27"
+  ]
+ },
+ {
+  "id": "ii-auto-o12",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which of the following immune reactions is a type II hypersensitivity reaction?",
+  "options": [
+   "Grave’s disease",
+   "Contact dermatitis",
+   "Shock after injection of contrast medium",
+   "Post-streptococcal glomerulonephritis",
+   "Allergic rhinitis"
+  ],
+  "answer": 0,
+  "explain": "Graves：**抗體按住 TSH 受體**一直催，是第二型。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "",
+   "第四型",
+   "多是直接刺激肥大細胞或第一型",
+   "第三型",
+   "第一型"
+  ],
+  "zh": "哪一個是第二型過敏反應？",
+  "ozh": [
+   "Graves 病",
+   "接觸性皮膚炎",
+   "打顯影劑後休克",
+   "鏈球菌後腎絲球腎炎",
+   "過敏性鼻炎"
+  ]
+ },
+ {
+  "id": "ii-auto-o50",
+  "source": "歷屆考古",
+  "num": 15,
+  "stem": "Which of the following condition is not associated to type II hypersensitivity?",
+  "options": [
+   "Goodpasture syndrome",
+   "Graves disease of thyroid",
+   "Blood type Rh factor incompatibility in newborn",
+   "Lupus nephritis"
+  ],
+  "answer": 3,
+  "explain": "狼瘡腎炎是**免疫複合體卡住**：第三型。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是第二型過敏？",
+  "ozh": [
+   "Goodpasture 症候群",
+   "Graves 病",
+   "新生兒 Rh 不合",
+   "狼瘡腎炎"
+  ]
+ },
+ {
+  "id": "ii-auto-o61",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "Which of the following hypersensitivity reactions is most likely responsible for lupus nephritis?",
+  "options": [
+   "Type I hypersensitivity",
+   "Type II hypersensitivity",
+   "Type III hypersensitivity",
+   "Type IV hypersensitivity"
+  ],
+  "answer": 2,
+  "explain": "狼瘡腎炎：抗原＋抗體卡在腎絲球，補體來：**第三型**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "IgE、肥大細胞",
+   "抗體打在細胞上",
+   "",
+   "T 細胞"
+  ],
+  "zh": "狼瘡腎炎最可能是哪一型過敏？",
+  "ozh": [
+   "第一型",
+   "第二型",
+   "第三型",
+   "第四型"
+  ],
+  "rep": [
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "ii-auto-o66",
+  "source": "歷屆考古 108",
+  "num": 2,
+  "stem": "Poststreptococcal glomerulonephritis is most likely caused by",
+  "options": [
+   "Type I hypersensitivity",
+   "Type II hypersensitivity",
+   "Type III hypersensitivity",
+   "Type IV hypersensitivity",
+   "None of the above"
+  ],
+  "answer": 2,
+  "explain": "鏈球菌感染後 1–3 週，免疫複合體卡在腎絲球：**第三型**，補體 C3 低。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "IgE、肥大細胞",
+   "抗體打在細胞上",
+   "",
+   "T 細胞",
+   "C 對"
+  ],
+  "zh": "鏈球菌後腎絲球腎炎最可能由哪一型造成？",
+  "ozh": [
+   "第一型",
+   "第二型",
+   "第三型",
+   "第四型",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "ii-auto-o67",
+  "source": "歷屆考古 108",
+  "num": 3,
+  "stem": "Which of the following immune reactions is associated with type II hypersensitivity?",
+  "options": [
+   "Transfusion reaction related to blood type Rh incompatibility",
+   "Rheumatoid arthritis",
+   "Arthus reaction",
+   "Allergic contact dermatitis",
+   "All the above"
+  ],
+  "answer": 0,
+  "explain": "Rh 不合的輸血反應是第二型；Arthus 和類風濕偏第三型，接觸性皮膚炎第四型。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "",
+   "第三、四型為主",
+   "第三型",
+   "第四型",
+   "只有 A"
+  ],
+  "zh": "哪一個和第二型過敏有關？",
+  "ozh": [
+   "Rh 不合的輸血反應",
+   "類風濕性關節炎",
+   "Arthus 反應",
+   "過敏性接觸性皮膚炎",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "ii-auto-o0",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Which of the followings plays a major role in the development of immune hydrops caused by blood group incompatibility between the mother and fetus?",
+  "options": [
+   "Anti-A IgM",
+   "Anti-B IgM",
+   "Anti-Rh IgM",
+   "Anti-Rh IgG"
+  ],
+  "answer": 3,
+  "explain": "只有 **IgG 過得了胎盤**，IgM 太大。Rh 陰性的媽媽**先被致敏**（懷過 Rh 陽性寶寶、輸過血）才會有，所以多半是後面的胎次嚴重；打 anti-D 預防。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "IgM 過不去",
+   "IgM 過不去",
+   "IgM 過不去",
+   ""
+  ],
+  "zh": "母子血型不合造成免疫性胎兒水腫，主要是哪一種抗體？",
+  "ozh": [
+   "anti-A IgM",
+   "anti-B IgM",
+   "anti-Rh IgM",
+   "anti-Rh IgG"
+  ]
+ },
+ {
+  "id": "ii-auto-o6",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "A patient suffered from poisonous snake bites. The doctor prescribed anti-venom. 12 days after treatment, the patient developed proteinuria, fever, skin rashes, and arthritis. The microscopic examination of skin showed vasculitis with fibrinous necrosis of the vascular wall. Which one of the following findings is found in the skin?",
+  "options": [
+   "Activation of mast cells",
+   "Numerous eosinophilia",
+   "Interferon gamma activated macrophages",
+   "Complement deposition in vascular wall",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "打馬血清後 1–2 週發燒、疹子、關節痛、蛋白尿：**血清病，第三型**，血管壁有補體。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "第一型",
+   "第一型",
+   "第四型",
+   "",
+   "只有 D"
+  ],
+  "zh": "蛇咬後打抗蛇毒血清，12 天後蛋白尿、發燒、疹子、關節炎，皮膚血管壁有纖維素樣壞死。皮膚還會看到？",
+  "ozh": [
+   "肥大細胞活化",
+   "很多嗜酸性球",
+   "IFN-γ 活化的巨噬細胞",
+   "血管壁有補體沉積",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "ii-auto-o13",
+  "source": "歷屆考古",
+  "num": 16,
+  "stem": "Which of the following inflammatory cells and chemical mediators are important for type I hypersensitivity? (1) Interleukin-4 (2) Mast cell (3) Eosinophil (4) TH1 cell (5) Cytotoxic T cells",
+  "options": [
+   "1,2",
+   "1,2,3",
+   "2,3",
+   "2,3,4",
+   "1,2,3,4,5"
+  ],
+  "answer": 1,
+  "explain": "第一型：**Th2（IL-4 → IgE、IL-5 → 嗜酸性球）、肥大細胞**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "少了嗜酸性球",
+   "",
+   "少了 IL-4",
+   "TH1 是第四型",
+   "後兩個是第四型"
+  ],
+  "zh": "第一型過敏重要的是哪些？1 IL-4　2 肥大細胞　3 嗜酸性球　4 TH1　5 毒殺性 T 細胞",
+  "ozh": [
+   "1、2",
+   "1、2、3",
+   "2、3",
+   "2、3、4",
+   "全部"
+  ]
+ },
+ {
+  "id": "ii-auto-o19",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "第一型過敏反應中，刺激 B 細胞做 IgE、促進肥大細胞生長、招來嗜酸性球的細胞激素，主要由誰分泌？",
+  "options": [
+   "CD4+ lymphocytes",
+   "Dendritic cells",
+   "Macrophages",
+   "Natural killer cells",
+   "Neutrophils"
+  ],
+  "answer": 0,
+  "explain": "叫 B 細胞做 IgE 的 IL-4、叫嗜酸性球的 IL-5，都是 **CD4⁺（Th2）** 出的。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "",
+   "負責呈現抗原",
+   "出 IL-1、IL-12、TNF",
+   "出 IFN-γ",
+   "不出這些"
+  ],
+  "zh": "第一型過敏反應中，刺激 B 細胞做 IgE、促進肥大細胞生長、招來嗜酸性球的細胞激素，主要由誰分泌？",
+  "ozh": [
+   "CD4⁺ 淋巴球",
+   "樹突細胞",
+   "巨噬細胞",
+   "自然殺手細胞",
+   "嗜中性球"
+  ]
+ },
+ {
+  "id": "ii-auto-o52",
+  "source": "歷屆考古",
+  "num": 18,
+  "stem": "Which of the following cells or cytokine is not associated with pathogenesis of asthma?",
+  "options": [
+   "TH2 cells",
+   "Interleukin 17",
+   "Mast cells",
+   "Interleukin 4"
+  ],
+  "answer": 1,
+  "explain": "典型過敏氣喘是 **Th2、IL-4、IL-5、IL-13、肥大細胞**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個和氣喘的致病機轉無關？",
+  "ozh": [
+   "TH2 細胞",
+   "IL-17",
+   "肥大細胞",
+   "IL-4"
+  ],
+  "note": "有些很嚴重、嗜中性球為主的氣喘會有 Th17 參與；考試照典型的過敏氣喘答。"
+ },
+ {
+  "id": "ii-auto-o65",
+  "source": "歷屆考古 108",
+  "num": 1,
+  "stem": "Which of the following cells is most important for development of clinical presentations of immediate type I hypersensitivity reaction?",
+  "options": [
+   "Th2 lymphocytes",
+   "Mast cells",
+   "Eosinophils",
+   "Neutrophils",
+   "Plasma cells"
+  ],
+  "answer": 1,
+  "explain": "立刻的症狀（起疹、喘、休克）是**肥大細胞**放出組織胺。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "幫忙做 IgE",
+   "",
+   "晚一點才來",
+   "不是主角",
+   "做 IgE"
+  ],
+  "zh": "第一型立即性過敏的臨床表現，哪一種細胞最重要？",
+  "ozh": [
+   "Th2 淋巴球",
+   "肥大細胞",
+   "嗜酸性球",
+   "嗜中性球",
+   "漿細胞"
+  ]
+ },
+ {
+  "id": "ii-auto-o59",
+  "source": "歷屆考古 106",
+  "num": 11,
+  "stem": "Which of the following immune reactions is most likely associated with allergic contact dermatitis?",
+  "options": [
+   "In situ immune complex deposition in skin",
+   "Interaction between Langerhans cells/APCs and CD4+ T lymphocytes",
+   "Antibody mediated cell dysfunction",
+   "Antigen binding to IgE presented on mast cell or basophils",
+   "None of above"
+  ],
+  "answer": 1,
+  "explain": "接觸性皮膚炎：**蘭格漢細胞拿給 CD4⁺ T 細胞看**，24–72 小時才發作，第四型。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "第三型",
+   "",
+   "第二型",
+   "第一型",
+   "B 對"
+  ],
+  "zh": "過敏性接觸性皮膚炎最可能是哪一種免疫反應？",
+  "ozh": [
+   "免疫複合體在皮膚沉積",
+   "蘭格漢細胞（抗原呈現細胞）和 CD4⁺ T 細胞作用",
+   "抗體讓細胞功能異常",
+   "抗原接上肥大細胞上的 IgE",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "ii-auto-o16",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "Which of the following descriptions regarding amyloidosis is correct?",
+  "options": [
+   "Kappa light chain deposition is more common than lambda light chain in AL type amyloidosis (primary amyloidosis)",
+   "Most patients with AL type amyloidosis have plasma cell neoplasms",
+   "AA type amyloidosis (secondary amyloidosis) is seen in the patients with chronic inflammation",
+   "Hematuria is the main clinical presentation of amyloidosis",
+   "None of above"
+  ],
+  "answer": 2,
+  "explain": "**AA**：發炎很久（類風濕、結核）；**AL**：漿細胞出的輕鏈，**λ 比 κ 多**。主要是蛋白尿。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "λ 比較多",
+   "多半只有少量異常漿細胞，不是明顯的骨髓瘤",
+   "",
+   "是**蛋白尿**",
+   "C 對"
+  ],
+  "zh": "關於類澱粉沉積症，哪一句對？",
+  "ozh": [
+   "AL 型裡 κ 輕鏈比 λ 多",
+   "多數 AL 型病人有漿細胞腫瘤",
+   "AA 型見於慢性發炎病人",
+   "血尿是主要表現",
+   "以上皆非"
+  ]
+ },
+ {
+  "id": "ii-auto-o15",
+  "source": "歷屆考古",
+  "num": 20,
+  "stem": "Which of the following histochemical stains is important for the diagnosis of amyloidosis?",
+  "options": [
+   "PAS stain",
+   "Hematoxylin and eosin stain",
+   "Iron stain",
+   "Acid fast stain",
+   "Congo red stain"
+  ],
+  "answer": 4,
+  "explain": "**Congo red**，偏光下變**蘋果綠**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "看黴菌、肝醣",
+   "一般染色，只看到粉紅一片",
+   "看鐵",
+   "看結核菌",
+   ""
+  ],
+  "zh": "診斷類澱粉沉積症重要的染色是？",
+  "ozh": [
+   "PAS",
+   "蘇木紫伊紅（H&E）",
+   "鐵染色",
+   "抗酸染色",
+   "Congo red"
+  ]
+ },
+ {
+  "id": "ii-auto-o71",
+  "source": "歷屆考古 108",
+  "num": 9,
+  "stem": "The following diseases increase the incidence of amyloidosis, EXCEPT",
+  "options": [
+   "Multiple myeloma",
+   "Renal failure (long-term dialysis)",
+   "Chronic inflammation",
+   "Alzheimer disease",
+   "None of the above (all of them increase it)"
+  ],
+  "answer": 4,
+  "explain": "四個都會：骨髓瘤（AL）、洗腎（β₂-microglobulin）、慢性發炎（AA）、Alzheimer（Aβ）。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "會，AL",
+   "會，β₂-microglobulin",
+   "會，AA",
+   "會，Aβ",
+   ""
+  ],
+  "zh": "下列疾病都會讓類澱粉沉積變多，除了？",
+  "ozh": [
+   "多發性骨髓瘤",
+   "腎衰竭（長期洗腎）",
+   "慢性發炎",
+   "Alzheimer 病",
+   "沒有例外，四個都會"
+  ]
+ },
+ {
+  "id": "ii-auto-o45",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "A 50-year-old female patient was suspected to have autoimmune diseases. The serum anti-nuclear antibody was positive (1：640(+)) and had a centromere pattern. Which of the following symptom is most likely found in the patient?",
+  "options": [
+   "Proteinuria",
+   "Dry mouth",
+   "Malar rash",
+   "Sclerosis of fingers"
+  ],
+  "answer": 3,
+  "explain": "著絲點型 ANA → **CREST**：手指皮變硬、雷諾、鈣化、食道、血管擴張。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "SLE",
+   "乾燥症",
+   "SLE",
+   ""
+  ],
+  "zh": "50 歲女性懷疑自體免疫病，ANA 1:640，著絲點型。最可能有哪個症狀？",
+  "ozh": [
+   "蛋白尿",
+   "口乾",
+   "蝴蝶斑",
+   "手指硬化"
+  ]
+ },
+ {
+  "id": "ii-auto-o51",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "Which of the following condition is most likely found in systemic sclerosis?",
+  "options": [
+   "Vacuolar degeneration of the basal layer of the epidermis",
+   "Vascular injury",
+   "Lymphocyte infiltration and fibrosis in salivary glands",
+   "Immune complex deposition in glomeruli"
+  ],
+  "answer": 1,
+  "explain": "硬皮症三件事：**血管受傷、免疫亂、纖維化**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "SLE",
+   "",
+   "乾燥症",
+   "SLE"
+  ],
+  "zh": "全身性硬化最可能看到？",
+  "ozh": [
+   "表皮基底層空泡變性",
+   "血管損傷",
+   "唾液腺淋巴球浸潤和纖維化",
+   "腎絲球免疫複合體沉積"
+  ]
+ },
+ {
+  "id": "ii-auto-o58",
+  "source": "歷屆考古 106",
+  "num": 10,
+  "stem": "Which of the following presentations regarding systemic sclerosis is not commonly found?",
+  "options": [
+   "Fibrosis occurs in skin and GI tract",
+   "Raynaud phenomenon",
+   "Glomerulonephritis",
+   "Reflux esophagitis",
+   "malignant hypertension"
+  ],
+  "answer": 2,
+  "explain": "硬皮症的腎是**血管變窄 → 惡性高血壓**，不是腎絲球腎炎。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "全身性硬化哪一個不常見？",
+  "ozh": [
+   "皮膚和腸胃道纖維化",
+   "雷諾現象",
+   "腎絲球腎炎",
+   "食道逆流",
+   "惡性高血壓"
+  ]
+ },
+ {
+  "id": "ii-auto-o70",
+  "source": "歷屆考古 108",
+  "num": 6,
+  "stem": "“R” in CREST syndrome means",
+  "options": [
+   "Rheumatoid arthritis",
+   "Renal failure",
+   "Episodic vasoconstriction of arteries",
+   "Hypertension",
+   "Respiratory insufficiency"
+  ],
+  "answer": 2,
+  "explain": "R＝**Raynaud**：手指小動脈一陣一陣縮，白 → 紫 → 紅。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "不是",
+   "不是",
+   "",
+   "不是",
+   "不是"
+  ],
+  "zh": "CREST 症候群的 R 是指？",
+  "ozh": [
+   "類風濕性關節炎",
+   "腎衰竭",
+   "動脈陣發性收縮",
+   "高血壓",
+   "呼吸衰竭"
+  ]
+ },
+ {
+  "id": "ii-auto-o49",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Which of the following autoantibodies is most likely associated with recurrent thrombosis and abortion in SLE patients?",
+  "options": [
+   "Anti-Smith antibody",
+   "Anti-phospholipid antibody",
+   "Anti-centromere antibody",
+   "Anti-cyclic citrullinated peptides antibody"
+  ],
+  "answer": 1,
+  "explain": "SLE 反覆**血栓和流產**：抗磷脂抗體（aPTT 反而延長、VDRL 偽陽性）。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "專一但和血栓無關",
+   "",
+   "硬皮症",
+   "類風濕"
+  ],
+  "zh": "哪一種自體抗體和 SLE 病人反覆血栓、流產最有關？",
+  "ozh": [
+   "anti-Smith",
+   "抗磷脂抗體",
+   "anti-centromere",
+   "anti-CCP"
+  ]
+ },
+ {
+  "id": "ii-auto-o60",
+  "source": "歷屆考古 106",
+  "num": 12,
+  "stem": "Skin diseases are common presentations of lupus erythematous. Which of the following pathologic changes is less commonly found in skin in patients with lupus erythematosus?",
+  "options": [
+   "Amyloid deposition",
+   "Vacuolar degeneration of basal layer of epidermis",
+   "Lymphocyte infiltrate around hair follicles and sweat gland",
+   "Proteoglycan deposition (mucin deposition) in skin",
+   "Lymphocyte infiltrate around vessels"
+  ],
+  "answer": 0,
+  "explain": "SLE 皮膚：基底層空泡、血管和毛囊旁淋巴球、黏液素。**沒有類澱粉**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "",
+   "表皮基底層空泡變性，常見",
+   "毛囊和汗腺旁邊有淋巴球，常見",
+   "真皮有黏液素，常見",
+   "血管旁邊有淋巴球，常見"
+  ],
+  "zh": "SLE 的皮膚病理，哪一個比較少見？",
+  "ozh": [
+   "類澱粉沉積",
+   "表皮基底層空泡變性",
+   "毛囊和汗腺旁淋巴球浸潤",
+   "黏液素沉積",
+   "血管旁淋巴球浸潤"
+  ]
+ },
+ {
+  "id": "ii-auto-o69",
+  "source": "歷屆考古 108",
+  "num": 5,
+  "stem": "Which of the following descriptions is WRONG for systemic lupus erythematosus?",
+  "options": [
+   "Acute flare ups are associated with increased complement serum levels.",
+   "Renal failure and coronary artery diseases are main causes of deaths.",
+   "Class V lupus nephritis is associated with severe proteinuria (protein loss in urine).",
+   "Immunoglobulin and complement deposition is found at the dermo-epidermal junction of the skin.",
+   "Anti-dsDNA antibody is relatively specific for the disease."
+  ],
+  "answer": 0,
+  "explain": "發作時補體被用掉，**C3、C4 下降**。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 SLE，哪一句錯？",
+  "ozh": [
+   "急性發作時血清補體上升",
+   "腎衰竭和冠狀動脈病是主要死因",
+   "第五型狼瘡腎炎有嚴重蛋白尿",
+   "皮膚表皮真皮交界有免疫球蛋白和補體沉積",
+   "anti-dsDNA 對此病比較專一"
+  ]
+ },
+ {
+  "id": "ii-auto-o68",
+  "source": "歷屆考古 108",
+  "num": 4,
+  "stem": "Which of the following autoantibodies is relatively specific for rheumatoid arthritis?",
+  "options": [
+   "Rheumatoid factor",
+   "Anti-Smith antigen",
+   "Anti centromeric protein",
+   "Anti dsDNA antibody",
+   "Anti-cyclic citrullinated peptides (anti-CCP)"
+  ],
+  "answer": 4,
+  "explain": "類風濕最專一：**anti-CCP**；RF 敏感但很多病都會有。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "不專一",
+   "SLE",
+   "硬皮症",
+   "SLE",
+   ""
+  ],
+  "zh": "哪一種自體抗體對類風濕性關節炎比較專一？",
+  "ozh": [
+   "類風濕因子",
+   "anti-Smith",
+   "anti-centromere",
+   "anti-dsDNA",
+   "anti-CCP"
+  ]
+ },
+ {
+  "id": "ii-auto-o120",
+  "source": "歷屆考古 110",
+  "num": 7,
+  "stem": "What is the target of rare autoimmune response by Guillain-Barre syndrome (GBS) after COVID-19 vaccination?",
+  "options": [
+   "Channels of skeletal muscle",
+   "Phospholipids of motor nerve",
+   "Myelins of motor nerve",
+   "Nicotinic receptors"
+  ],
+  "answer": 2,
+  "explain": "GBS：抗體和 T 細胞打**周邊神經的髓鞘**（感染或少數疫苗後）。",
+  "tags": [
+   "自體免疫：紅斑性狼瘡、乾燥症、硬皮症"
+  ],
+  "why": [
+   "不是",
+   "軸突型才打神經節苷脂",
+   "",
+   "是重症肌無力"
+  ],
+  "zh": "疫苗後少見的 Guillain-Barré 症候群，自體免疫打的是？",
+  "ozh": [
+   "骨骼肌的通道",
+   "運動神經的磷脂",
+   "運動神經的髓鞘",
+   "菸鹼受體"
+  ],
+  "rep": [
+   "歷屆考古 111"
+  ]
  }
 ]

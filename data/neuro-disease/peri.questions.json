@@ -136,5 +136,415 @@
    "會麻、反射弱。",
    ""
   ]
+ },
+ {
+  "id": "nd-peri-o49",
+  "source": "歷屆考古 103",
+  "num": 10,
+  "stem": "To differentiate myopathy from neuropathy, which of the following is true?",
+  "options": [
+   "Myopathy often cause decreased muscle tone",
+   "Myopathy often presents with proximal weakness",
+   "Myopathy often causes muscle fasciculation",
+   "Myopathy often cause hyporeflexia"
+  ],
+  "answer": 1,
+  "explain": "肌肉病是**近端**沒力（蹲下站不起來）；神經病是遠端，會肌束顫動、反射掉。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "張力多半正常，晚期才低",
+   "",
+   "那是運動神經元的病",
+   "反射到後期才掉"
+  ],
+  "zh": "分辨肌肉病和神經病，哪一句對？",
+  "ozh": [
+   "肌肉病常使張力下降",
+   "肌肉病常是近端沒力",
+   "肌肉病常有肌束顫動",
+   "肌肉病常反射變弱"
+  ]
+ },
+ {
+  "id": "nd-peri-o92",
+  "source": "歷屆考古 105",
+  "num": 22,
+  "stem": "Which one has best prognosis according to Seddon’s Classification System of peripheral nerve injury",
+  "options": [
+   "Neurapraxia",
+   "Axonotmesis",
+   "Neurotmesis",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "**Neurapraxia** 只是髓鞘壓壞，幾週到三個月就好；axonotmesis 軸突斷、外殼在；neurotmesis 全斷，要手術。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "",
+   "軸突每天長約 1 mm，慢",
+   "最差",
+   "不對"
+  ],
+  "zh": "依 Seddon 分類，哪一種周邊神經損傷預後最好？"
+ },
+ {
+  "id": "nd-peri-o51",
+  "source": "歷屆考古 103",
+  "num": 12,
+  "stem": "Which statement about Guillain-Barré syndrome is wrong?",
+  "options": [
+   "Acute progressive quadriparesis for less than 4 weeks",
+   "Always accompanied by diabetes",
+   "No fever or bladder dysfunction at onset",
+   "Mild or rare sensory signs or symptoms"
+  ],
+  "answer": 1,
+  "explain": "GBS 和**感染後的免疫**有關（Campylobacter），和糖尿病沒關係。四週內到谷底。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 GBS，哪一句錯？",
+  "ozh": [
+   "急性進行性四肢無力，少於四週",
+   "一定合併糖尿病",
+   "一開始不會發燒、膀胱沒問題",
+   "感覺症狀輕或少"
+  ]
+ },
+ {
+  "id": "nd-peri-o64",
+  "source": "歷屆考古 103",
+  "num": 37,
+  "stem": "測試患者感覺功能時，患者手掌無顯著痛覺，溫覺，觸覺異常，但出現無法辨認寫在手掌上數字 (graphesthesia)的現象，請問病灶最可能在何處？",
+  "options": [
+   "正中神經 median nerve",
+   "臂神經叢 brachial plexus",
+   "視丘 thalamus",
+   "大腦感覺皮質 sensory cortex"
+  ],
+  "answer": 3,
+  "explain": "基本感覺都好，卻認不出寫在手上的字：**頂葉感覺皮質**。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "手掌會麻",
+   "整隻手感覺都差",
+   "半身感覺都差",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-peri-o71",
+  "source": "歷屆考古 103",
+  "num": 45,
+  "stem": "下列何者關於 subacute combined degeneration（SCD）的描述是正確的？ 1. 與 vitamin B12 的缺乏相關 2. 如儘早治療神經學症狀有機會回復 3. 因為造成 spinal cord lesion 所以肌腱反射都會增強 4. 患者可能會有失智症的症狀 5. B12 在體內的儲存並不多，只要短暫時間攝取不足即有可能發生此病",
+  "options": [
+   "1,3,5",
+   "1,2,3",
+   "1,2,4",
+   "1,2,5"
+  ],
+  "answer": 2,
+  "explain": "缺 B12 傷**後柱＋皮質脊髓徑＋周邊神經**，反射可以升也可以降，還會失智。早治會好。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "3、5 錯",
+   "3 錯",
+   "",
+   "5 錯：肝存好幾年"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "nd-peri-o77",
+  "source": "歷屆考古 103",
+  "num": 59,
+  "stem": "Which statement about chronic inflammatory demyelinating polyradiculoneuropathy is WRONG？",
+  "options": [
+   "Developing less than 1 month",
+   "Albuminocytologic dissociation in CSF",
+   "No respiratory or gastrointestinal antecedent infection",
+   "Monophasic, relapsing, or progressive course"
+  ],
+  "answer": 0,
+  "explain": "CIDP 是**慢慢來、超過 8 週**；少於 4 週是 GBS。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於慢性發炎性脫髓鞘多發性神經病變（CIDP），哪一句錯？",
+  "ozh": [
+   "不到一個月就發展完",
+   "CSF 蛋白高、細胞不高",
+   "沒有呼吸道或腸胃道前驅感染",
+   "單相、復發或進行性都有"
+  ]
+ },
+ {
+  "id": "nd-peri-o52",
+  "source": "歷屆考古 103",
+  "num": 13,
+  "stem": "Which statement about carpal tunnel syndrome is wrong?",
+  "options": [
+   "The most common entrapment neuropathy",
+   "Compression of median nerve at wrist",
+   "Positive Straight-leg-raising test",
+   "Decreased pinprick in the thumb, index and middle fingers"
+  ],
+  "answer": 2,
+  "explain": "腕隧道看 **Tinel、Phalen**；直腿抬高是查腰椎神經根。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於腕隧道症候群，哪一句錯？",
+  "ozh": [
+   "最常見的壓迫性神經病變",
+   "正中神經在手腕受壓",
+   "直腿抬高試驗陽性",
+   "拇指、食指、中指針刺感變差"
+  ]
+ },
+ {
+  "id": "nd-peri-o48",
+  "source": "歷屆考古 103",
+  "num": 9,
+  "stem": "Which of the following is NOT a neuromuscular junction disorder?",
+  "options": [
+   "Botulinum intoxication",
+   "Myasthenia gravis",
+   "Eaton-Lambert myasthenic syndrome",
+   "Periodic paralysis"
+  ],
+  "answer": 3,
+  "explain": "神經肌肉接合處的病：**重症肌無力、LEMS、肉毒桿菌**。週期性麻痺是肌肉的離子通道病。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是神經肌肉接合處的病？",
+  "ozh": [
+   "肉毒桿菌中毒",
+   "重症肌無力",
+   "Lambert–Eaton 症候群",
+   "週期性麻痺"
+  ]
+ },
+ {
+  "id": "nd-peri-o50",
+  "source": "歷屆考古 103",
+  "num": 11,
+  "stem": "To differentiate myopathy from a neuromuscular junction disorder (myasthenia gravis), which of the following is true?",
+  "options": [
+   "Myopathy often causes ocular bulbar symptoms.",
+   "Myopathy often presents with distal weakness.",
+   "Myopathy is often associated with muscle atrophy.",
+   "Myopathy often causes diurnal fluctuation"
+  ],
+  "answer": 2,
+  "explain": "肌肉病**會萎縮、一直沒力**；重症肌無力不萎縮、**愈用愈沒力、早上比較好**、先眼皮。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "那是重症肌無力",
+   "是近端",
+   "",
+   "那是重症肌無力"
+  ],
+  "zh": "分辨肌肉病和重症肌無力，哪一句對？",
+  "ozh": [
+   "肌肉病常有眼睛、延髓症狀",
+   "肌肉病常遠端沒力",
+   "肌肉病常合併肌肉萎縮",
+   "肌肉病常早晚起伏"
+  ]
+ },
+ {
+  "id": "nd-peri-o53",
+  "source": "歷屆考古 103",
+  "num": 14,
+  "stem": "Which statement about diabetic neuropathy is wrong?",
+  "options": [
+   "Distal symmetric polyneuropathy is the most common form of diabetic neuropathy",
+   "Diabetic ophthalmoplegia is characterized by oculomotor palsy with pupillary dilatation",
+   "Common with increasing severity and duration of diabetes",
+   "Predominantly sensory involvement in distal symmetric polyneuropathy"
+  ],
+  "answer": 1,
+  "explain": "糖尿病的第三對神經麻痺**瞳孔正常**（小血管壞，外圈的副交感沒事）。瞳孔放大要想動脈瘤壓迫。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於糖尿病神經病變，哪一句錯？",
+  "ozh": [
+   "最常見的是遠端對稱性多發性神經病變",
+   "糖尿病眼肌麻痺是動眼神經麻痺加瞳孔放大",
+   "糖尿病愈久愈重愈常見",
+   "遠端對稱性以感覺為主"
+  ]
+ },
+ {
+  "id": "nd-peri-o62",
+  "source": "歷屆考古 103",
+  "num": 35,
+  "stem": "病患主述感覺異常，神經學檢查發現本體感覺消失，但溫痛覺正常，可能是下列哪個神經路徑受到影響？",
+  "options": [
+   "Lateral spinothalamic tract",
+   "Lateral lemniscus",
+   "Lateral corticospinal tract",
+   "Posterior column"
+  ],
+  "answer": 3,
+  "explain": "本體覺和震動走**後柱**；痛溫覺走脊髓視丘徑。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "是痛溫覺",
+   "是聽覺",
+   "是運動",
+   ""
+  ]
+ },
+ {
+  "id": "nd-peri-o76",
+  "source": "歷屆考古 103",
+  "num": 58,
+  "stem": "Which one is NOT symptom or sign of polyneuropathy？",
+  "options": [
+   "Decreased deep tendon reflex",
+   "Distal muscle weakness and atrophy",
+   "Stocking-and-glove like sensory impairment",
+   "Positive Babinski sign"
+  ],
+  "answer": 3,
+  "explain": "多發性神經病變是**下**運動神經元：反射掉、遠端先、手套襪子。Babinski 是上運動神經元。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一個不是多發性神經病變的徵象？",
+  "ozh": [
+   "反射變弱",
+   "遠端沒力、萎縮",
+   "手套襪子型感覺異常",
+   "Babinski 陽性"
+  ]
+ },
+ {
+  "id": "nd-peri-o130",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何項疾病較不會產生自律神經異常？",
+  "options": [
+   "糖尿病周邊神經病變(diabetic polyneuropathy)",
+   "多發性系統退化(multiple system atrophy, MSA)",
+   "運動神經元疾病(amyotrophic lateral sclerosis, ALS)",
+   "類澱粉沉積症(amyloidosis)"
+  ],
+  "answer": 2,
+  "explain": "**ALS** 只壞運動神經元；眼睛、膀胱、感覺多半沒事。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "nd-peri-o102",
+  "source": "歷屆考古 105",
+  "num": 33,
+  "stem": "下列何路徑主要掌管溫及痛覺功能？",
+  "options": [
+   "lateral spinothalamic tract",
+   "medial lemniscus",
+   "lateral corticospinal tract",
+   "fasciculus cuneatus"
+  ],
+  "answer": 0,
+  "explain": "痛和溫度走**外側脊髓視丘徑**，進脊髓一兩節就交叉。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "",
+   "觸覺、本體覺",
+   "運動",
+   "上肢的本體覺"
+  ]
+ },
+ {
+  "id": "nd-peri-o128",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者是自律神經病變時可能會出現的症狀",
+  "options": [
+   "暈厥(syncope)",
+   "流汗異常",
+   "排尿困難",
+   "胃排空困難(gastroparesis)",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "自律神經病變：**昏倒、流汗怪、尿不出來、胃不動、陽痿、心跳固定**。",
+  "tags": [
+   "周邊神經、神經肌肉接合處和肌肉"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
  }
 ]

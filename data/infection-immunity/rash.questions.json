@@ -159,5 +159,516 @@
    "",
    "乳癌。"
   ]
+ },
+ {
+  "id": "ii-rash-o24",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "A 30-year-old female found a painful ulcerated vesicle on her vulva for 3 days. Biopsy（切片檢查） showed abnormal squamous epithelial cells with large glassy nuclei. Which of the following is the most possible diagnosis?",
+  "options": [
+   "Chancre",
+   "Genital herpes",
+   "Condyloma lata",
+   "Candidiasis"
+  ],
+  "answer": 1,
+  "explain": "**痛＋毛玻璃核、多核**：生殖器疱疹。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "不痛",
+   "",
+   "不痛的扁平濕疣",
+   "是癢、白色分泌物"
+  ],
+  "zh": "30 歲女性外陰疼痛潰瘍水泡 3 天，切片見鱗狀上皮細胞有大的毛玻璃核。最可能是？",
+  "ozh": [
+   "硬下疳",
+   "生殖器疱疹",
+   "扁平濕疣",
+   "念珠菌感染"
+  ]
+ },
+ {
+  "id": "ii-rash-o31",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "A 30-year-old male found a painless ulcerated papule on the penis for 3 days. Biopsy of the lesion showed plasma cell infiltration and endothelial cell swelling. The most possible diagnosis is:",
+  "options": [
+   "Genital herpes",
+   "Chancre",
+   "Gonorrhea",
+   "Candidiasis"
+  ],
+  "answer": 1,
+  "explain": "**漿細胞＋血管內皮腫脹**是梅毒的病理；硬下疳**不痛**。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "會痛，有多核毛玻璃核",
+   "",
+   "是流膿",
+   "是紅、癢"
+  ],
+  "zh": "30 歲男性陰莖不痛的潰瘍丘疹 3 天，切片見漿細胞浸潤和內皮細胞腫脹。最可能是？",
+  "ozh": [
+   "生殖器疱疹",
+   "硬下疳",
+   "淋病",
+   "念珠菌感染"
+  ],
+  "note": "回憶版寫 painful、答案 A，但病理描述是梅毒。照醫學內容改成 painless、答案 B；考試若真的寫 painful 又沒給病理，就選疱疹。",
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "ii-rash-o30",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "Pelvic inflammatory disease and tubo-ovarian abscess in female patients are usually caused by:",
+  "options": [
+   "Syphilis",
+   "Herpes simplex virus",
+   "Tuberculosis",
+   "Gonorrhea"
+  ],
+  "answer": 3,
+  "explain": "骨盆腔發炎多半從**淋病雙球菌、披衣菌**往上跑開始；形成輸卵管卵巢**膿瘍**時常是**混合菌，有厭氧菌**，用藥要蓋到。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "是潰瘍",
+   "是水泡",
+   "少見，慢性",
+   ""
+  ],
+  "zh": "女性骨盆腔發炎、輸卵管卵巢膿瘍通常由什麼造成？",
+  "ozh": [
+   "梅毒",
+   "單純疱疹病毒",
+   "結核",
+   "淋病"
+  ]
+ },
+ {
+  "id": "ii-rash-o23",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "下列有關梅毒的敘述，何者錯誤？",
+  "options": [
+   "第三期梅毒的橡膠腫（gumma），是一種肉芽性炎症反應",
+   "梅毒性主動脈炎的部位主要發生在腹主動脈",
+   "第二期梅毒的病變為全身性皮疹",
+   "第三期梅毒由於阻塞性動脈內膜炎（obliterative endarteritis）造成主動脈血管壁的破壞"
+  ],
+  "answer": 1,
+  "explain": "梅毒主動脈炎在**升主動脈**（樹皮樣、主動脈瓣逆流）；腹主動脈是粥狀硬化。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ii-rash-o27",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "The following infectious lesions can appear in various clinical stages of syphilis, EXCEPT:",
+  "options": [
+   "Gumma",
+   "Hutchinson’s teeth",
+   "Chancre",
+   "Gas gangrene"
+  ],
+  "answer": 3,
+  "explain": "氣性壞疽是**梭菌**。硬下疳第一期、gumma 第三期、Hutchinson 牙是先天。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "下列都會出現在梅毒各期，除了？",
+  "ozh": [
+   "梅毒腫（gumma）",
+   "Hutchinson 牙",
+   "硬下疳",
+   "氣性壞疽"
+  ]
+ },
+ {
+  "id": "ii-rash-o56",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "Which of the following lesions is not present in the tertiary syphilis?",
+  "options": [
+   "Tabes dorsalis",
+   "Gumma",
+   "Aortitis",
+   "Hutchinson teeth"
+  ],
+  "answer": 3,
+  "explain": "**Hutchinson 牙**是先天梅毒：牙、耳聾、間質性角膜炎三個。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不在第三期梅毒出現？",
+  "ozh": [
+   "脊髓癆",
+   "梅毒腫",
+   "主動脈炎",
+   "Hutchinson 牙"
+  ]
+ },
+ {
+  "id": "ii-rash-o21",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "關於感染性單核球症（infectious mononucleosis）的敘述，下列何者錯誤？",
+  "options": [
+   "巨細胞病毒（cytomegalovirus）亦可引起類似的臨床表現",
+   "病毒可感染上呼吸道上皮細胞與 B 淋巴球",
+   "在血液中可發現許多非典型淋巴球，主要是被感染的 B 淋巴球",
+   "主要為 Epstein-Barr 病毒引起"
+  ],
+  "answer": 2,
+  "explain": "非典型淋巴球是**CD8⁺ T 細胞**，在打被感染的 B 細胞。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ii-rash-o32",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "Which of the following statements about infectious mononucleosis is WRONG?",
+  "options": [
+   "It is a lympho-proliferative disease caused by the Epstein-Barr virus infection",
+   "The causing agent can infect respiratory epithelium in the upper airway",
+   "The atypical cells in the peripheral blood are T cells in nature",
+   "Heterophile anti-sheep RBC antibody is produced by infected T-lymphocytes"
+  ],
+  "answer": 3,
+  "explain": "Heterophile 抗體是**B 細胞**做的（EBV 感染 B 細胞）。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於傳染性單核球增多症，哪一句錯？",
+  "ozh": [
+   "是 EBV 感染造成的淋巴增生病",
+   "病原會感染上呼吸道上皮",
+   "周邊血的非典型細胞是 T 細胞",
+   "抗羊紅血球的異嗜性抗體由感染的 T 淋巴球製造"
+  ]
+ },
+ {
+  "id": "ii-rash-o72",
+  "source": "歷屆考古 108",
+  "num": 14,
+  "stem": "Which of the following descriptions of infectious mononucleosis is CORRECT?",
+  "options": [
+   "In the latent infection, EBNA 1 is a latency-associated gene and can induce viral DNA replication.",
+   "EBNA 2 binds to TNF-receptor associated factor to cause polyclonal B cell proliferation.",
+   "The atypical cells in the peripheral blood are macrophages in nature.",
+   "The viral agents infect both T lymphocytes and respiratory epithelia of upper respiratory tract."
+  ],
+  "answer": 0,
+  "explain": "潛伏期的 **EBNA1** 讓病毒 DNA 跟著細胞複製；叫 B 細胞一直長的是 **LMP1**。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "",
+   "是 LMP1 接 TRAF",
+   "是 CD8⁺ T 細胞",
+   "是 B 細胞和口咽上皮"
+  ],
+  "zh": "關於傳染性單核球增多症，哪一句對？",
+  "ozh": [
+   "潛伏感染時 EBNA1 能引導病毒 DNA 複製",
+   "EBNA2 接 TRAF 造成 B 細胞增生",
+   "非典型細胞是巨噬細胞",
+   "病毒感染 T 淋巴球和呼吸道上皮"
+  ]
+ },
+ {
+  "id": "ii-rash-o25",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Reactivation of varicella-zoster virus, which is latent in the dorsal root ganglion after previous exposure to chickenpox, can cause:",
+  "options": [
+   "Infectious mononucleosis",
+   "Herpes simplex encephalitis",
+   "Shingles",
+   "Scarlet fever"
+  ],
+  "answer": 2,
+  "explain": "水痘病毒躲在**背根神經節**，再出來就是帶狀疱疹。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "是 EBV",
+   "是 HSV-1",
+   "",
+   "是 A 群鏈球菌"
+  ],
+  "zh": "水痘後潛伏在背根神經節的病毒再活化會造成？",
+  "ozh": [
+   "傳染性單核球增多症",
+   "單純疱疹腦炎",
+   "帶狀疱疹",
+   "猩紅熱"
+  ]
+ },
+ {
+  "id": "ii-rash-o26",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "A 50-year-old man suffered from fever and dyspnea. Chest X-ray demonstrated a pattern of interstitial pneumonia. Intranuclear and intracytoplasmic inclusions were observed in the endothelial cells and alveolar epithelial cells. Which of the following is the most possible infectious agent?",
+  "options": [
+   "Herpes simplex virus",
+   "Epstein-Barr virus",
+   "Varicella-zoster virus",
+   "Cytomegalovirus"
+  ],
+  "answer": 3,
+  "explain": "**核內（貓頭鷹眼）＋細胞質都有包涵體**、細胞變很大：CMV。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "只有核內、多核",
+   "沒有這種包涵體",
+   "只有核內、多核",
+   ""
+  ],
+  "zh": "50 歲男性發燒、喘，間質性肺炎，內皮和肺泡上皮有核內和細胞質包涵體。最可能是？",
+  "ozh": [
+   "單純疱疹病毒",
+   "EBV",
+   "水痘帶狀疱疹病毒",
+   "巨細胞病毒"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "ii-rash-o35",
+  "source": "歷屆考古",
+  "num": 14,
+  "stem": "Warthin-Finkeldey cells are multinucleate giant cells with eosinophilic nuclear and cytoplasmic inclusion bodies, and are found in hyperplastic lymph nodes of the patients with:",
+  "options": [
+   "Herpes zoster",
+   "Infectious mononucleosis",
+   "Measles",
+   "Syphilis"
+  ],
+  "answer": 2,
+  "explain": "**Warthin–Finkeldey** 多核巨細胞：麻疹。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "多核、毛玻璃核",
+   "是非典型淋巴球",
+   "",
+   "是漿細胞"
+  ],
+  "zh": "Warthin–Finkeldey 多核巨細胞（核和細胞質都有嗜酸包涵體）見於哪種病人的淋巴結？",
+  "ozh": [
+   "帶狀疱疹",
+   "傳染性單核球增多症",
+   "麻疹",
+   "梅毒"
+  ]
+ },
+ {
+  "id": "ii-rash-o36",
+  "source": "歷屆考古",
+  "num": 17,
+  "stem": "After one episode of acute upper respiratory infection, inflammatory lesions showing chronic inflammatory cell infiltration, dilation of blood vessels, and edema were microscopically noted on the generalized skin rash in a 24-year-old young female. The most possible cause of this skin rash is:",
+  "options": [
+   "Pyogenic bacterial infection",
+   "Viral infection",
+   "Mycobacterial infection",
+   "Fungal infection"
+  ],
+  "answer": 1,
+  "explain": "感冒後全身起疹：**病毒疹**，血管擴張、水腫、淋巴球。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "會是嗜中性球",
+   "",
+   "是肉芽腫",
+   "是局部、有菌絲"
+  ],
+  "zh": "24 歲女性上呼吸道感染後全身起疹，切片見慢性發炎細胞、血管擴張、水腫。最可能是？",
+  "ozh": [
+   "化膿菌",
+   "病毒",
+   "分枝桿菌",
+   "黴菌"
+  ]
+ },
+ {
+  "id": "ii-rash-o34",
+  "source": "歷屆考古",
+  "num": 13,
+  "stem": "A 20-year-old male developed emotional and behavioral changes and memory loss for two months. A brain CT-scan revealed necrosis and hemorrhage on the right temporal lobe and frontal lobe. Which of the following infections is most likely?",
+  "options": [
+   "Measles virus",
+   "Herpes simplex virus",
+   "Cytomegalovirus",
+   "Varicella-zoster virus"
+  ],
+  "answer": 1,
+  "explain": "HSV 腦炎愛**顳葉、額葉**，會出血壞死；馬上打 acyclovir。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "是幾年後的 SSPE",
+   "",
+   "免疫差、腦室旁",
+   "多是血管炎、小腦"
+  ],
+  "zh": "20 歲男性兩個月情緒行為改變、記憶喪失，電腦斷層右顳葉和額葉壞死出血。最可能是？",
+  "ozh": [
+   "麻疹病毒",
+   "單純疱疹病毒",
+   "巨細胞病毒",
+   "水痘帶狀疱疹病毒"
+  ]
+ },
+ {
+  "id": "ii-rash-o55",
+  "source": "歷屆考古",
+  "num": 21,
+  "stem": "About the carcinogenesis of human papilloma virus in cervical cancer, which of the following statements is correct?",
+  "options": [
+   "Most of the virus in carcinoma is at episomal form.",
+   "During the virus integration, the E6 and E7 would be disrupted.",
+   "It is related to inactivate the Rb and p53 gene",
+   "Tax gene is a potential oncogene in human papilloma virus"
+  ],
+  "answer": 2,
+  "explain": "**E6 拆 p53、E7 綁 Rb**。癌裡的病毒是**插進**人的 DNA，斷的是 E2。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "癌裡是插進去的",
+   "斷的是 E2，E6、E7 反而變多",
+   "",
+   "Tax 是 HTLV-1"
+  ],
+  "zh": "關於 HPV 造成子宮頸癌，哪一句對？",
+  "ozh": [
+   "癌中的病毒多為游離型",
+   "插入時 E6、E7 會斷掉",
+   "和讓 Rb、p53 失去功能有關",
+   "Tax 是 HPV 的致癌基因"
+  ]
+ },
+ {
+  "id": "ii-rash-o38",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "成人發燒、流鼻水、打噴嚏、咳嗽，幾天後自己好了。這個病原最可能靠結合 ICAM-1 進入細胞？",
+  "options": [
+   "Mycoplasma pneumonia",
+   "Haemophilus influenzae",
+   "Rhinovirus",
+   "Epstein-Barr virus",
+   "Neisseria meningitides"
+  ],
+  "answer": 2,
+  "explain": "一般感冒：**鼻病毒**接 **ICAM-1**。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "是接呼吸道上皮的 P1",
+   "不是接這個",
+   "",
+   "接 CD21",
+   "用菌毛接鼻咽"
+  ],
+  "zh": "成人發燒、流鼻水、打噴嚏、咳嗽，幾天後自己好了。這個病原最可能靠結合 ICAM-1 進入細胞？",
+  "ozh": [
+   "肺炎黴漿菌",
+   "流感嗜血桿菌",
+   "鼻病毒",
+   "EBV",
+   "腦膜炎雙球菌"
+  ]
+ },
+ {
+  "id": "ii-rash-o39",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "15 歲男孩被蜱咬，幾天後軀幹、四肢、手掌腳掌出血疹，手指腳趾有小壞死。最可能的病原是？",
+  "options": [
+   "Rickettsia rickettsii",
+   "Mycobacterium leprae",
+   "Yersinia pestis",
+   "Borrelia burgdorferi",
+   "Leishmania braziliensis"
+  ],
+  "answer": 0,
+  "explain": "蜱咬後發燒、**手掌腳掌也有**出血疹：落磯山斑疹熱（**Rickettsia rickettsii**），打血管內皮。Doxycycline。",
+  "tags": [
+   "病毒發疹、性病和愛考的病理樣子"
+  ],
+  "why": [
+   "",
+   "皮膚變淡、沒感覺",
+   "腹股溝大淋巴結",
+   "是牛眼紅斑",
+   "是慢性潰瘍"
+  ],
+  "ozh": [
+   "立克次體（落磯山斑疹熱）",
+   "痲瘋桿菌",
+   "鼠疫桿菌",
+   "萊姆病螺旋體",
+   "巴西利什曼原蟲"
+  ],
+  "note": "原題寫咬的地方有焦痂。落磯山斑疹熱**通常沒有焦痂**，有焦痂要想其他斑點熱群或恙蟲病，所以拿掉。"
  }
 ]

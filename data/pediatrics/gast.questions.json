@@ -113,5 +113,1277 @@
    "不會。",
    ""
   ]
+ },
+ {
+  "id": "pd-gast-o19",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "關於海洋性貧血，下列敘述何者錯誤？",
+  "options": [
+   "Hb electrophoresis could make the diagnosis of β-thalassemias",
+   "The diagnosis of silent carrier of α-thalassemia needs DNA sequencing",
+   "There are two α gene deletions in Hb H disease",
+   "α-thalassemia major can lead to hydrop fetalis and spontaneous abortion"
+  ],
+  "answer": 2,
+  "explain": "**Hb H 是少三個 α 基因**；少兩個是帶因；少四個是胎兒水腫。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於海洋性貧血，哪一句錯？",
+  "ozh": [
+   "血紅素電泳可以診斷 β 型",
+   "α 型沉默帶因要靠 DNA",
+   "Hb H 病少兩個 α 基因",
+   "重型 α 會胎兒水腫和流產"
+  ]
+ },
+ {
+  "id": "pd-gast-o101",
+  "source": "歷屆考古 105",
+  "num": 19,
+  "stem": "About Alpha-thalassemia, which one is NOT correct?",
+  "options": [
+   "Alpha-thalassemia trait comprised 4-5% population in Taiwan",
+   "Forming Hb H and Hb Bart’s",
+   "Two gene deletion type, most are α-/α-",
+   "Most are due to deletion of α-globin gene in chromosome 16"
+  ],
+  "answer": 2,
+  "explain": "臺灣 α 帶因多是**同一條染色體少兩個（−−／αα，東南亞型）**，所以會生出重型。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 α 海洋性貧血，哪一句錯？",
+  "ozh": [
+   "臺灣帶因約 4–5%",
+   "會形成 Hb H、Hb Bart's",
+   "少兩個基因的多是 α−／α−",
+   "多是第 16 對染色體 α 基因缺失"
+  ]
+ },
+ {
+  "id": "pd-gast-o16",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "關於 β 型重度海洋性貧血（β-thalassemia major），以下何者為錯誤？",
+  "options": [
+   "病患在妊娠時期通常無症狀，出生 3-6 個月後貧血症狀逐漸明顯",
+   "病患由於發展出髓外造血，以致 X-ray of skull 可以見到”hair-on-end”的現象",
+   "由於需要長期輸血治療，會造成鐵質沉積在組織特別是肺部，以致最後造成呼吸衰竭而死亡",
+   "血色素電泳（Hb electrophoresis）可以發現 HbF（α2γ2）與 HbA2（α2δ2）明顯上升"
+  ],
+  "answer": 2,
+  "explain": "重度 β 海洋性貧血長期輸血，鐵沉在**心臟、肝、內分泌**，最後多死於**心衰竭**；要打排鐵劑。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o68",
+  "source": "歷屆考古 104",
+  "num": 14,
+  "stem": "Which one of the following statements about acute lymphoblastic leukemia（ALL）and acute myeloid leukemia（AML）of children is NOT correct?",
+  "options": [
+   "AML is more common than ALL",
+   "About cure rate, ALL is better than AML",
+   "AML（except M6 or M7）reveal CD13 positive, CD33 positive and Precursor B-ALL reveal CD19 positive, CD22 positive and TdT positive",
+   "ALL and AML have similar manifestations"
+  ],
+  "answer": 0,
+  "explain": "小孩白血病 **ALL 最多（約 75–80%）**，治癒率也比 AML 好。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於小兒 ALL 和 AML，哪一句不對？",
+  "ozh": [
+   "AML 比 ALL 多",
+   "ALL 治癒率較好",
+   "AML 多 CD13、CD33 陽性，前驅 B-ALL 是 CD19、CD22、TdT 陽性",
+   "兩者表現相似"
+  ]
+ },
+ {
+  "id": "pd-gast-o67",
+  "source": "歷屆考古 104",
+  "num": 13,
+  "stem": "Which is NOT a good prognostic factor in childhood ALL?",
+  "options": [
+   "Diagnosis WBC count more than 50000/cubic mm",
+   "2-7 years old",
+   "Hyperdiploidy",
+   "ETV6-RUNX1 or t（12；21）"
+  ],
+  "answer": 0,
+  "explain": "ALL 預後好：**1–10 歲、白血球 <50,000、超二倍體、ETV6–RUNX1（t(12;21)）**、殘留少。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "ALL 預後好的因子，哪一個不對？",
+  "ozh": [
+   "診斷時白血球 >50,000",
+   "2–7 歲",
+   "超二倍體",
+   "ETV6–RUNX1（t(12;21)）"
+  ]
+ },
+ {
+  "id": "pd-gast-o143",
+  "source": "歷屆考古 102",
+  "num": 8,
+  "stem": "Which one is wrong about Bartter and Bartter-like syndrome?",
+  "options": [
+   "Sodium wasting",
+   "Hypokalemia metabolic alkalosis",
+   "Hyper-reninemic hyperaldosteronism",
+   "High blood pressure"
+  ],
+  "answer": 3,
+  "explain": "Bartter 雖然醛固酮高，**血壓正常或偏低**，因為一直漏鈉。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於 Bartter 症候群，哪一個錯？",
+  "ozh": [
+   "漏鈉",
+   "低血鉀代謝性鹼中毒",
+   "高 renin、高醛固酮",
+   "高血壓"
+  ]
+ },
+ {
+  "id": "pd-gast-o8",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "Regarding cancer in children versus adults, which statement is NOT correct?",
+  "options": [
+   "In histopathology, adult cancer originated commonly from epithelial tissue and children from mesenchymal tissue such as sarcoma, blastoma.",
+   "About cure rate, children are better than adult.",
+   "Genetic and congenital condition play more important roles in children than in adult.",
+   "Incidences of cancer in children and adult are same."
+  ],
+  "answer": 3,
+  "explain": "小孩的癌**少很多**，不到全部的 1%，但治得比大人好；多是胚胎組織來的（blastoma）。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "小孩和大人癌症的差別，哪一句不對？",
+  "ozh": [
+   "大人多是上皮癌，小孩多是間葉或胚胎腫瘤",
+   "小孩治癒率較好",
+   "遺傳和先天因素在小孩比較重要",
+   "兩者發生率一樣"
+  ]
+ },
+ {
+  "id": "pd-gast-o10",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "Which statement about acute promyelocytic leukemia (APL) is wrong?",
+  "options": [
+   "APL is associated with a balanced translocation t（15,17 RARA gene）",
+   "APL is associated with coagulopathy（DIC, disseminated intravascular coagulopathy）",
+   "APL can be treated with ATRA（all-trans retinoic acid）or Arsenic",
+   "Comparing with other type of AML, prognosis of APL is poorer."
+  ],
+  "answer": 3,
+  "explain": "APL **預後最好**，用 ATRA 加 arsenic，但一開始 DIC 會死。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於 APL（M3），哪一句錯？",
+  "ozh": [
+   "有 t(15;17)、RARA",
+   "會 DIC",
+   "可用 ATRA 或砷",
+   "預後比其他 AML 差"
+  ]
+ },
+ {
+  "id": "pd-gast-o13",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "關於兒童骨癌，下列何者為非？",
+  "options": [
+   "惡性骨肉瘤（osteosarcoma）好發於骨骺端（metaphysis）的位置",
+   "伊汶式（Ewing sarcoma）肉瘤容易合併全身性症狀",
+   "Sunburst pattern 為伊汶式肉瘤最常見的 X 光變化",
+   "惡性骨肉瘤對化學藥物治療的效果好"
+  ],
+  "answer": 2,
+  "explain": "**日光放射狀（sunburst）是骨肉瘤**；Ewing 是**洋蔥皮**，會發燒。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o97",
+  "source": "歷屆考古 105",
+  "num": 14,
+  "stem": "關於兒童骨癌，下列何者為非?",
+  "options": [
+   "Osteosarcoma 最好發的骨頭為 humerus",
+   "伊汶式(Ewing sarcoma)肉瘤容易合併全身性症狀",
+   "Osteosarcoma 常見的症狀為局部疼痛",
+   "惡性骨肉瘤對化學藥物治療的效果好"
+  ],
+  "answer": 0,
+  "explain": "骨肉瘤最常在**股骨遠端、脛骨近端（膝蓋旁）**，不是肱骨。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "pd-gast-o17",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "關於免疫性血小板低下紫斑症（ITP），下列敘述何者錯誤？",
+  "options": [
+   "The cause of immune thrombocytopenia purpura（ITP）is thought associated with anti-platelet antibody",
+   "Physical examination often shows well-looking with negative findings, except petechiae and small purpura on the skin",
+   "The platelet count could downhill to 4000/uL, and risk of intracranial hemorrhage is as high as 20%",
+   "The treatments for ITP are prednisolone or IVIG（intravenous immunoglobin）"
+  ],
+  "answer": 2,
+  "explain": "ITP 腦出血**不到 1%**。小孩多半病毒後，八成 6 個月內自己好；沒出血可以觀察。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於 ITP，哪一句錯？",
+  "ozh": [
+   "和抗血小板抗體有關",
+   "除了瘀點，看起來都很好",
+   "血小板會掉到 4000，腦出血高達 20%",
+   "用 prednisolone 或 IVIG"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o95",
+  "source": "歷屆考古 105",
+  "num": 12,
+  "stem": "Which disease is NOT presenting with thrombocytopenia?",
+  "options": [
+   "Immune thrombocytopenic purpura",
+   "Henoch–Schönlein purpura",
+   "Kasabach–Merritt syndrome",
+   "Wiskott-Aldrich Syndrome"
+  ],
+  "answer": 1,
+  "explain": "HSP 的紫斑是**血管發炎，血小板正常**。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個病不會血小板低？",
+  "ozh": [
+   "ITP",
+   "Henoch–Schönlein 紫斑",
+   "Kasabach–Merritt",
+   "Wiskott–Aldrich"
+  ]
+ },
+ {
+  "id": "pd-gast-o18",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "關於血友病（hemophilia），下列敘述何者為錯誤？",
+  "options": [
+   "A 型血友病為先天性基因缺陷造成第八凝血因子缺乏，造成凝血功能障礙",
+   "B 型血友病的遺傳模式為 X-linked recessive 故以男性患者為主",
+   "重型血友病患者之凝血因子濃度少於正常濃度的 1%，容易自發性急性關節出血（acute hemarthrosis）",
+   "重型血友病患者遭遇危及生命的出血事件（例如：顱內出血）時，補充治療（replacement therapy）凝血因子的濃度目標應拉抬到 40-50%，以利及時止血"
+  ],
+  "answer": 3,
+  "explain": "致命出血要把因子拉到 **80–100%**；一般關節出血 40–50%。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o99",
+  "source": "歷屆考古 105",
+  "num": 16,
+  "stem": "About Hodgkin lymphoma, which one is NOT correct?",
+  "options": [
+   "In Taiwan, Hodgkin lymphoma comprises 40% of Lymphoma",
+   "80-90% survival rate",
+   "Conventional treatment：chemotherapy with or without radiotherapy",
+   "Symptoms include cold sweating, fever, body weight loss"
+  ],
+  "answer": 0,
+  "explain": "臺灣何杰金只占淋巴瘤**約一成**。八到九成治得好。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於何杰金淋巴瘤，哪一句不對？",
+  "ozh": [
+   "臺灣占淋巴瘤 40%",
+   "存活 80–90%",
+   "化療加或不加放療",
+   "症狀有盜汗、發燒、變瘦"
+  ]
+ },
+ {
+  "id": "pd-gast-o69",
+  "source": "歷屆考古 104",
+  "num": 15,
+  "stem": "Which is the most common pathologic type of Classic Hodgkin lymphoma?",
+  "options": [
+   "Lymphocyte rich",
+   "Lymphocyte depleted",
+   "Nodular sclerosis",
+   "Mixed cellularity"
+  ],
+  "answer": 2,
+  "explain": "最多是**結節硬化型**：年輕人、縱膈。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "預後最好",
+   "少、最差",
+   "",
+   "第二，EBV、開發中國家"
+  ],
+  "zh": "典型何杰金淋巴瘤最常見的病理型是？",
+  "ozh": [
+   "淋巴球豐富",
+   "淋巴球耗竭",
+   "結節硬化",
+   "混合細胞"
+  ]
+ },
+ {
+  "id": "pd-gast-o70",
+  "source": "歷屆考古 104",
+  "num": 17,
+  "stem": "關於再生不良性貧血（Aplastic anemia），下列敘述何者為錯誤？",
+  "options": [
+   "骨髓中白血球、紅血球、血小板的製造有問題，造成全血球低下（pancytopenia）",
+   "真正的原因不明，可能與化學或放射治療、環境中的毒素，例如甲苯相關，也有因免疫相關問題而造成的，例如急性肝炎後發生的再生不良性貧血",
+   "臨床上可能會造成嚴重感染、敗血症、面色蒼白、頭暈、皮膚小出血點或瘀斑、黏膜出血、甚至顱內出血等",
+   "治療上只有進行骨髓移殖或造血幹細胞移植才有機會治癒"
+  ],
+  "answer": 3,
+  "explain": "再生不良性貧血除了移植，還有**免疫抑制（ATG＋cyclosporine）加 eltrombopag**。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-gast-o12",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "關於神經母細胞瘤的敘述，以下何者為非？",
+  "options": [
+   "好發於嬰幼兒",
+   "一定是從腎上腺長出來",
+   "以腹部腫瘤為最常見的臨床表現",
+   "所謂的 4S 期，是指年齡小於一歲，腫瘤分期為二期以下，轉移部位受限於肝臟、皮膚和骨髓為主"
+  ],
+  "answer": 1,
+  "explain": "神經母細胞瘤**沿著交感神經**都能長，不只腎上腺（胸、頸也會，Horner）。驗尿 VMA、HVA。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o100",
+  "source": "歷屆考古 105",
+  "num": 18,
+  "stem": "關於神經母細胞腫瘤的敘述，下列何者為非?",
+  "options": [
+   "有 MYCN amplification 預後差",
+   "小於 12 個月大預後差",
+   "有 Horner’s syndrome 的臨床表現",
+   "所謂的 4S 期，是指年齡小於一歲，腫瘤分期為二期以下，轉移部位受限於肝臟、皮膚和骨髓為主"
+  ],
+  "answer": 1,
+  "explain": "**小於 18 個月**預後**比較好**；MYCN 放大差。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "pd-gast-o14",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "關於兒童固態腫瘤的敘述，下列何者為非？",
+  "options": [
+   "普遍來說，治療效果好，預後佳",
+   "嬰幼兒腹部腫瘤最常見的是神經母細胞腫瘤",
+   "威廉氏腎臟腫瘤常合併生殖器官的病變",
+   "視網膜細胞瘤和橫紋肌肉瘤為嬰兒時期最常見的惡性腫瘤"
+  ],
+  "answer": 3,
+  "explain": "嬰兒時期最常見的惡性腫瘤是**神經母細胞瘤**；橫紋肌肉瘤大一點才多。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o11",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "下列哪一組兒童腫瘤具有 bimodal distribution 的特性？",
+  "options": [
+   "生殖細胞腫瘤（Germ cell tumor）和橫紋肌肉瘤",
+   "橫紋肌肉瘤（Rhabdomyosarcoma）和神經母細胞腫瘤（Neuroblastoma）",
+   "兒童腦瘤和兒童骨癌",
+   "威廉氏腎臟腫瘤（Wilms’ tumor）和視網膜細胞瘤（Retinoblastoma）"
+  ],
+  "answer": 0,
+  "explain": "有兩個年齡高峰：**生殖細胞瘤（嬰幼兒、青春期）、橫紋肌肉瘤（2–6 歲、青少年）**。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "神經母細胞瘤只在小",
+   "不是",
+   "只在小"
+  ]
+ },
+ {
+  "id": "pd-gast-o102",
+  "source": "歷屆考古 105",
+  "num": 20,
+  "stem": "About the correlation between age range and common pediatric cancers, which is NOT correct?",
+  "options": [
+   "3-10 Y/O：germ cell tumor",
+   "Younger than 3 Y/O：blastoma",
+   "Older than 10 Y/O：osteogenic sarcoma",
+   "Older than 10 Y/O：soft tissue sarcoma"
+  ],
+  "answer": 0,
+  "explain": "生殖細胞瘤在**小嬰兒和 10 歲以後**，3–10 歲反而少。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "年齡和常見兒癌，哪一個不對？",
+  "ozh": [
+   "3–10 歲：生殖細胞瘤",
+   "<3 歲：母細胞瘤",
+   ">10 歲：骨肉瘤",
+   ">10 歲：軟組織肉瘤"
+  ]
+ },
+ {
+  "id": "pd-gast-o65",
+  "source": "歷屆考古 104",
+  "num": 4,
+  "stem": "下列哪一個腫瘤不是主要好發於嬰幼兒時期？",
+  "options": [
+   "神經母細胞瘤（neuroblastoma）",
+   "惡性骨肉瘤（osteosarcoma）",
+   "生殖細胞腫瘤（germ cell tumor）",
+   "視網膜細胞瘤（retinoblastoma）"
+  ],
+  "answer": 1,
+  "explain": "**骨肉瘤**在青春期長最快的時候。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "嬰幼兒",
+   "",
+   "嬰幼兒有一個高峰",
+   "嬰幼兒"
+  ]
+ },
+ {
+  "id": "pd-gast-o98",
+  "source": "歷屆考古 105",
+  "num": 15,
+  "stem": "下列哪一個不是 Wilms’ tumor 相關的先天異常？",
+  "options": [
+   "Aniridia",
+   "Defect of penis",
+   "Beckwith-Wiedemann syndrome",
+   "Cleft palate"
+  ],
+  "answer": 3,
+  "explain": "Wilms 合併：**無虹膜、生殖器異常、智能（WAGR）、Beckwith–Wiedemann、半邊肥大**。唇顎裂不是。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-gast-o109",
+  "source": "歷屆考古 105",
+  "num": 13,
+  "stem": "Which disease is NOT X-linked?",
+  "options": [
+   "Hereditary spherocytosis",
+   "Hemophilia A and B",
+   "Wiskott-Aldrich disease",
+   "G-6PD deficiency (其他)"
+  ],
+  "answer": 0,
+  "explain": "遺傳性球形紅血球是**顯性**；X 性聯：血友病、G6PD、Wiskott–Aldrich。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是 X 性聯？"
+ },
+ {
+  "id": "pd-gast-o20",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "一歲女嬰解綠色黏血便兩天，每天 2–3 次，培養是非傷寒沙門氏桿菌（nontyphoidal Salmonella）。下列處置何者為非？",
+  "options": [
+   "若無高燒等毒性症狀，應開給口服抗生素。",
+   "若有高燒等毒性症狀，應住院給予靜脈抗生素。",
+   "若無脫水，可以給予電解質口服液或稀飯湯。",
+   "若有脫水，應該住院打點滴並禁食。"
+  ],
+  "answer": 0,
+  "explain": "非傷寒沙門氏菌**健康孩子不用抗生素**，會帶更久。要給：3 個月以下、免疫差、高燒毒性。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o88",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "有關沙門氏菌（Salmonella）感染的敘述，下列何者為非？",
+  "options": [
+   "其抗生素首選是 Ampicillin 或 Trimethoprim/Sulfamethoxazole。",
+   "第一代及第二代 Cephalosporin 對 Salmonella 是無效的。",
+   "Salmonella typhi 為法定傳染病，需要通報。",
+   "若無慢性病之 3 歲幼兒感染 Salmonella 腸胃炎，需要抗生素治療。"
+  ],
+  "answer": 3,
+  "explain": "沙門氏菌腸胃炎，**健康的 3 歲孩子不用抗生素**。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-gast-o21",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "關於兒童之急性闌尾炎（Acute appendicitis）與感染型腸炎（Infectious enteritis）下列何者正確？",
+  "options": [
+   "大部分兒童急性闌尾炎兒童之腹部 X 光片可見右下腹糞石（Fecalith）。",
+   "沙門氏菌（Salmonella）或痢疾桿菌（Shigella）感染性腸炎也會引起兒童急性闌尾炎。",
+   "前者先嘔吐後腹痛，後者先腹痛後嘔吐。",
+   "兒童之急性闌尾炎造成腹部膿瘍一定要開刀治療。"
+  ],
+  "answer": 1,
+  "explain": "闌尾炎**先痛後吐**，腸胃炎先吐後拉。細菌性腸炎的淋巴腫大也會塞住闌尾。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "只有一兩成看到",
+   "",
+   "剛好相反",
+   "可以先抗生素加引流"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o22",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "有關梅克爾氏憩室（Meckel’s diverticulum）與腸道複製畸型（Intestinal duplication），下列何者錯誤？",
+  "options": [
+   "前者較常見，後者較少見。",
+   "前者位於腸道的 antimesenteric border，後者位於腸道的 mesenteric border。",
+   "兩者皆可因潰瘍而造成血便",
+   "前者可用梅克爾氏憩室核子醫學攝影（Tc-99m Meckel’s diverticulum nuclear scan）診斷，後者不可。"
+  ],
+  "answer": 3,
+  "explain": "Meckel 和腸道重複**裡面有胃黏膜的都會亮**（Tc-99m），所以重複畸形也可能掃得到。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "pd-gast-o23",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "有關先天性巨腸症（Hirschsprun’s Disease）與腸道神經發育不全（Intestinal Neuronal Dysplasia），下列何者正確？",
+  "options": [
+   "前者病灶（緊縮的結腸段）無 ganglion cell，後者病灶有 ganglion cell",
+   "前者直腸切片染色 nerve trunk 可發現 acetylcholinesterase activity 減少，後者可發現 acetylcholinesterase activity 增加。",
+   "前者脹大的結腸無 ganglion cell，後者脹大的結腸有 ganglion cell。",
+   "前者診斷後需開刀將緊縮的結腸段切除，後者診斷後須將脹大的結腸段切除。"
+  ],
+  "answer": 0,
+  "explain": "Hirschsprung：**縮小的那段沒有神經節細胞**，脹大的那段是正常的；切掉沒神經的那段。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "前者乙醯膽鹼酯酶是**增加**",
+   "脹大的那段有神經節",
+   "後者多半先保守"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o71",
+  "source": "歷屆考古 104",
+  "num": 22,
+  "stem": "關於胃食道逆流（gastroesophageal reflux）與肥厚性幽門狹窄（hypertrophic pyloric stenosis）之比較，下列何者正確？",
+  "options": [
+   "胃食道逆流沒有男女性比的差異，肥厚性幽門狹窄則是女生比男生多",
+   "胃食道逆流的嬰兒大多會影響到體重增加，肥厚性幽門狹窄未治療大多會嚴重嘔吐甚至脫水",
+   "胃食道逆流嬰兒的嘔吐物多不含膽汁，肥厚性幽門狹窄的嬰兒的嘔吐物多含有膽汁",
+   "胃食道逆流的嬰兒大多隨年齡增長而自行改善，肥厚性幽門狹窄的嬰兒確診後需要手術或藥物治療"
+  ],
+  "answer": 3,
+  "explain": "逆流的寶寶**一歲左右自己好**；幽門狹窄 3–6 週開始噴射、**不含膽汁**、男生多，要開刀。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "幽門狹窄**男生**多",
+   "逆流的多半長得好",
+   "幽門狹窄**不含**膽汁",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-gast-o77",
+  "source": "歷屆考古 104",
+  "num": 30,
+  "stem": "Which is the most common etiology of congenital GI obstruction in infancy?",
+  "options": [
+   "Esophageal atresia",
+   "Idiopathic hypertrophic pyloric stenosis",
+   "Malrotation",
+   "Imperforated anus"
+  ],
+  "answer": 1,
+  "explain": "嬰兒期（出生後幾週）最常見的腸胃阻塞是**幽門狹窄**。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "一出生就口水多",
+   "",
+   "綠色嘔吐，急",
+   "一出生就看得到"
+  ],
+  "zh": "嬰兒期先天性腸胃道阻塞最常見的是？",
+  "ozh": [
+   "食道閉鎖",
+   "肥厚性幽門狹窄",
+   "腸扭轉不良",
+   "無肛"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-gast-o72",
+  "source": "歷屆考古 104",
+  "num": 25,
+  "stem": "關於兒童腸套疊（intussusception），下列敘述何者正確？",
+  "options": [
+   "通常在 1 至 2 歲腸套疊的病童，大都在發病前可問到有病毒感染，以至於淋巴增生產生引導點 （lead point）",
+   "病童多為急性持續性腹痛，中間不停歇，膝蓋彎曲朝向腹部，臉色蒼白表情痛苦",
+   "除了腹痛嘔吐和草莓醬樣大便（currant jelly stools）之外，右上腹可摸到硬塊，病童會有腹痛，病程之間可能會有嗜睡的現象",
+   "以顯影劑或生理食鹽水或空氣從肛門導入大腸回灌將腸套疊灌通後，復發的機率可降至 5% 以下"
+  ],
+  "answer": 2,
+  "explain": "腸套疊：**一陣一陣哭、嘔吐、草莓果醬便、右上腹香腸、變得嗜睡**。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "多在 **5–9 個月**到 2 歲，多半找不到引導點",
+   "是**一陣一陣**，中間正常",
+   "",
+   "復發約 **10%**"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-gast-o111",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "Select the main diagnosis (A) and management (B) of intussusception: (1) plain abdominal X-ray, (2) air or barium reduction, (3) ultrasonography, (4) computed tomography, (5) operation",
+  "options": [
+   "A（1）、B（5）",
+   "A（3）、B（2）",
+   "A（2）、B（5）",
+   "A（4）、B（2）"
+  ],
+  "answer": 1,
+  "explain": "腸套疊：**超音波診斷（甜甜圈）、空氣灌腸治療**；破了、灌不開才開刀。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "X 光看不準",
+   "",
+   "不是第一步",
+   "輻射大"
+  ],
+  "zh": "腸套疊主要的診斷（A）和治療（B）方法是？(1) 腹部 X 光 (2) 空氣或鋇劑復位 (3) 超音波 (4) CT (5) 手術",
+  "ozh": [
+   "A(1)、B(5)",
+   "A(3)、B(2)",
+   "A(2)、B(5)",
+   "A(4)、B(2)"
+  ]
+ },
+ {
+  "id": "pd-gast-o73",
+  "source": "歷屆考古 104",
+  "num": 26,
+  "stem": "Which system is usually not involved in Henoch–Schönlein purpura?",
+  "options": [
+   "Gastrointestinal system",
+   "Renal system",
+   "Nervous system",
+   "Joint system"
+  ],
+  "answer": 2,
+  "explain": "HSP 四樣：**皮膚、關節、腸胃、腎**。神經很少。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "Henoch–Schönlein 紫斑通常不侵犯哪個系統？",
+  "ozh": [
+   "腸胃",
+   "腎",
+   "神經",
+   "關節"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-gast-o74",
+  "source": "歷屆考古 104",
+  "num": 27,
+  "stem": "Which one is not cause for upper GI hemorrhage in infancy and children?",
+  "options": [
+   "Peptic ulcer",
+   "Mallory-Weiss syndrome",
+   "Hemorrhagic gastritis",
+   "Malrotation"
+  ],
+  "answer": 3,
+  "explain": "腸扭轉不良是**吐綠色膽汁**，不是上消化道出血的常見原因。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是小兒上消化道出血的原因？",
+  "ozh": [
+   "消化性潰瘍",
+   "Mallory–Weiss",
+   "出血性胃炎",
+   "腸扭轉不良"
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "pd-gast-o163",
+  "source": "歷屆考古 102",
+  "num": 7,
+  "stem": "有關嬰幼兒腹痛敘述,何者有誤?",
+  "options": [
+   "沒有發燒卻腹痛劇烈要考慮機械性效應如糞便阻滯、腫瘤等",
+   "有合併嘔吐或腹瀉必為感染造成",
+   "嬰兒因嘔吐入院,突於夜間劇烈哭鬧,可能是外科腹部急症如腸穿孔等",
+   "若合併有長期食慾減退,要考慮惡性疾病"
+  ],
+  "answer": 1,
+  "explain": "吐和拉**不一定是感染**：腸套疊、腦壓高、酮酸中毒、尿道感染都會。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "pd-gast-o136",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which one is wrong about primary vesicoureteral reflux (VUR)?",
+  "options": [
+   "Short submucosal tunnel",
+   "Lateral displacement",
+   "About 50-70% children with febrile urinary tract infection have VUR",
+   "High grade VUR is related to the occurrence of acute pyelonephritis"
+  ],
+  "answer": 2,
+  "explain": "發燒的尿路感染小孩約 **30–40%** 有 VUR，不是五到七成。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於原發性 VUR，哪一句錯？",
+  "ozh": [
+   "黏膜下隧道短",
+   "開口偏外側",
+   "發燒性尿路感染的孩子約 50–70% 有 VUR",
+   "高級數和急性腎盂腎炎有關"
+  ]
+ },
+ {
+  "id": "pd-gast-o137",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "Which test has the highest specificity for predicting urinary tract infection?",
+  "options": [
+   "Leukocyte esterase",
+   "Nitrite",
+   "Occult blood",
+   "Pyuria (>5/HPF)"
+  ],
+  "answer": 1,
+  "explain": "**Nitrite 專一性最高**（約 98%）；leukocyte esterase 比較敏感。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "敏感、不專一",
+   "",
+   "不專一",
+   "敏感、不專一"
+  ],
+  "zh": "哪一個尿液檢查預測尿路感染的專一性最高？",
+  "ozh": [
+   "白血球酯酶",
+   "亞硝酸鹽",
+   "潛血",
+   "膿尿（>5／HPF）"
+  ]
+ },
+ {
+  "id": "pd-gast-o6",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "有關幼兒尿路感染的敘述，下列何者為非？",
+  "options": [
+   "可從恥骨上穿刺或單次導尿方式來收集尿液培養檢體。",
+   "主要致病菌是 E.coli, Klebsiella pneumonia, Proteus mirabilis 等細菌。",
+   "敏感的菌可用 amoxicillin 治療",
+   "病人只會呈現頻尿、解尿困難、腰痠痛的症狀。"
+  ],
+  "answer": 3,
+  "explain": "小小孩尿路感染常**只有發燒**、吐、不吃，不會說頻尿。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "pd-gast-o190",
+  "source": "歷屆考古 102",
+  "num": 18,
+  "stem": "Which one is wrong about pathogens of urinary tract infection in children？",
+  "options": [
+   "Phimosis-related infection is often caused by Proteus species",
+   "Enterococcus is the most common gram-positive bacteria in children.",
+   "E. Coli. is the most common pathogen, accounting for more than 80% of pathogens.",
+   "Klebsiella specie is the most common bacteria to cause struvite stone."
+  ],
+  "answer": 3,
+  "explain": "做 struvite 結石的是 **Proteus**，不是 Klebsiella 最多。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於小兒尿路感染的菌，哪一句錯？",
+  "ozh": [
+   "包莖相關感染多是 Proteus",
+   "腸球菌是最常見的革蘭氏陽性菌",
+   "大腸桿菌超過八成",
+   "Klebsiella 是 struvite 結石最常見的菌"
+  ]
+ },
+ {
+  "id": "pd-gast-o138",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which one is not a complication of nephrotic syndrome?",
+  "options": [
+   "Spontaneous peritonitis",
+   "Bleeding tendency",
+   "Hyperlipidemia",
+   "Hypocalcemia"
+  ],
+  "answer": 1,
+  "explain": "腎病症候群會**血栓**，不是出血。還有腹膜炎、血脂高、低鈣。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪一個不是腎病症候群的併發症？",
+  "ozh": [
+   "自發性腹膜炎",
+   "出血傾向",
+   "高血脂",
+   "低血鈣"
+  ]
+ },
+ {
+  "id": "pd-gast-o139",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which one is not symptom/sign of hypovolemia caused by nephrotic syndrome?",
+  "options": [
+   "Hyponatremia",
+   "Abdominal pain",
+   "Inappropriate high BUN/Cr",
+   "Pleural effusion"
+  ],
+  "answer": 3,
+  "explain": "腎病症候群血管裡其實**缺水**：肚子痛、低鈉、BUN 高。肋膜積水是水跑出去，不是缺水的徵象。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不是腎病症候群低血容的徵象？",
+  "ozh": [
+   "低血鈉",
+   "腹痛",
+   "BUN÷Cr 不成比例升高",
+   "肋膜積水"
+  ]
+ },
+ {
+  "id": "pd-gast-o140",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "Which one is wrong about acute post-streptococcal glomerulonephritis (APSGN)?",
+  "options": [
+   "Gross hematuria occurs 7-14 days after tonsillitis",
+   "Hypertension is a common clinical finding",
+   "C3 is always low at acute stage",
+   "Recurrent gross hematuria is the common presentation"
+  ],
+  "answer": 3,
+  "explain": "鏈球菌後腎炎**一次就好**；**反覆**血尿要想 IgA 腎病。C3 低，8 週回來。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於鏈球菌後腎絲球腎炎，哪一句錯？",
+  "ozh": [
+   "扁桃腺炎後 7–14 天血尿",
+   "高血壓常見",
+   "急性期 C3 低",
+   "反覆肉眼血尿是常見表現"
+  ]
+ },
+ {
+  "id": "pd-gast-o141",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "Which one is correct about IgA nephropathy?",
+  "options": [
+   "More than 50% children with Ig A nephropathy have elevated IgA",
+   "Gross hematuria occurs about 7-14 days after upper respiratory tract infection",
+   "Gross hematuria always persists for 7-14 days",
+   "The pathology of purpura nephritis is similar to IgA nephropathy"
+  ],
+  "answer": 3,
+  "explain": "**HSP 腎炎和 IgA 腎病的病理一樣**，都是 IgA 堆在 mesangium。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "只有一兩成 IgA 高",
+   "感冒**1–2 天**就血尿",
+   "幾天就好",
+   ""
+  ],
+  "zh": "關於 IgA 腎病，哪一句對？",
+  "ozh": [
+   "一半以上的孩子 IgA 升高",
+   "感冒後 7–14 天才血尿",
+   "血尿一定持續 7–14 天",
+   "紫斑腎炎的病理和它相似"
+  ]
+ },
+ {
+  "id": "pd-gast-o142",
+  "source": "歷屆考古 102",
+  "num": 7,
+  "stem": "Which one is wrong about renal tubular acidosis (RTA)?",
+  "options": [
+   "Distal RTA is always associated with Fanconi syndrome",
+   "Hyperchloremic, normal anion gap metabolic acidosis",
+   "Distal RTA is always associated with hypercalciuria and nephrocalcinosis",
+   "Type IV RTA is associated with hyperkalemia"
+  ],
+  "answer": 0,
+  "explain": "**Fanconi 是近端（第二型）**；遠端（第一型）會高尿鈣、腎鈣化。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於腎小管酸中毒，哪一句錯？",
+  "ozh": [
+   "遠端型都合併 Fanconi",
+   "高氯、正常陰離子間隙",
+   "遠端型合併高尿鈣、腎鈣化",
+   "第四型合併高血鉀"
+  ]
+ },
+ {
+  "id": "pd-gast-o162",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "有關解尿疼痛(dysuria),以下敘述何者有誤?",
+  "options": [
+   "合併不明熱的原因可能是尿道細菌感染",
+   "病毒 virus 感染不會引起解尿疼痛",
+   "包覆尿布的嬰孩要考慮皮膚炎",
+   "先天性肛門構造異常很少引起解尿困難"
+  ],
+  "answer": 1,
+  "explain": "病毒**會**解尿痛，例如腺病毒的出血性膀胱炎。",
+  "tags": [
+   "小兒腸胃和腎：吐、肚子痛、血便、水腫"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
  }
 ]

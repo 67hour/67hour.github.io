@@ -113,5 +113,492 @@
    "要 M 蛋白 3 以上或漿細胞 10% 以上。",
    "IgM 且有淋巴漿細胞。"
   ]
+ },
+ {
+  "id": "ho-lymp-o33",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "Which of the followings is the most crucial method in diagnosing malignant lymphoma?",
+  "options": [
+   "Physical examination",
+   "Image examination",
+   "Pathologic examination of the lesion",
+   "Immunochemistry"
+  ],
+  "answer": 2,
+  "explain": "淋巴瘤一定要**切下來看病理**。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "只能懷疑",
+   "只能分期",
+   "",
+   "是病理的一部分，不能只看它"
+  ],
+  "zh": "診斷惡性淋巴瘤最關鍵的是？",
+  "ozh": [
+   "理學檢查",
+   "影像",
+   "病灶的病理檢查",
+   "免疫化學染色"
+  ]
+ },
+ {
+  "id": "ho-lymp-o2",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "下列各微生物感染及其相關之淋巴瘤對應中，何者是錯誤的？",
+  "options": [
+   "Helicobacter pylori: gastric MALT lymphoma",
+   "HTLV-1: adult T-cell leukemia/lymphoma",
+   "Epstein-Barr virus: nasal NK/T cell lymphoma",
+   "HIV: diffuse large B cell lymphoma",
+   "Human herpes virus 8: Burkitt lymphoma"
+  ],
+  "answer": 4,
+  "explain": "HHV-8 是 **Kaposi 肉瘤、原發性滲液淋巴瘤**。Burkitt 是 EBV。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-lymp-o4",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "以下敘述何者不正確？",
+  "options": [
+   "Diffuse large B cell lymphoma 是占最大比例的非何杰金氏淋巴瘤",
+   "T cell lymphoma 在台灣約估所有非何杰金氏淋巴瘤三成左右",
+   "B 細胞淋巴瘤預後較 T 細胞為佳",
+   "濾泡性 B 淋巴瘤（follicular B cell lymphoma）為一種低惡性度的淋巴瘤",
+   "Nasal NK/T cell lymphoma 被認為與 EB 病毒無關"
+  ],
+  "answer": 4,
+  "explain": "鼻型 NK/T 淋巴瘤幾乎都有 **EBV**。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "臺灣 T／NK 細胞淋巴瘤約占一到兩成多，比歐美高；「三成」是考古的寫法。",
+  "rep": [
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-lymp-o5",
+  "source": "歷屆考古 102",
+  "num": 6,
+  "stem": "Which of the following statements about lymphoma is correct?",
+  "options": [
+   "Lymphomas are polyclonal lymphocytic neoplasms",
+   "Most lymphomas arise outside lymph nodes",
+   "Low grade lymphomas are mostly indolent and incurable",
+   "Lymphomas never involve bone marrow"
+  ],
+  "answer": 2,
+  "explain": "低惡性度長得慢、**活得久，但很難斷根**。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "是單株（monoclonal）",
+   "多半從淋巴結長",
+   "",
+   "常跑到骨髓"
+  ],
+  "zh": "關於淋巴瘤哪一句對？",
+  "ozh": [
+   "是多株的淋巴球腫瘤",
+   "多半長在淋巴結外",
+   "低惡性度多半長得慢但治不斷根",
+   "從不侵犯骨髓"
+  ]
+ },
+ {
+  "id": "ho-lymp-o6",
+  "source": "歷屆考古 102",
+  "num": 8,
+  "stem": "Which of the following is the most common type of lymphoma in adults?",
+  "options": [
+   "Small lymphocytic lymphoma",
+   "Nodular sclerosis type Hodgkin lymphoma",
+   "Mantle cell lymphoma",
+   "Diffuse large B cell lymphoma"
+  ],
+  "answer": 3,
+  "explain": "成人最多的是 **DLBCL**，約三成。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "約 5–7%",
+   "何杰金只占一成",
+   "約 5%",
+   ""
+  ],
+  "zh": "成人最常見的淋巴瘤是？",
+  "ozh": [
+   "小淋巴球淋巴瘤",
+   "結節硬化型何杰金",
+   "被套細胞淋巴瘤",
+   "瀰漫性大 B 細胞淋巴瘤"
+  ]
+ },
+ {
+  "id": "ho-lymp-o8",
+  "source": "歷屆考古 102",
+  "num": 10,
+  "stem": "Which of the following surface markers will present on the surface of tumor cells of HTLV-1 related lymphoma?",
+  "options": [
+   "CD4",
+   "CD8",
+   "CD20",
+   "CD56"
+  ],
+  "answer": 0,
+  "explain": "HTLV-1 住在 **CD4** T 細胞裡。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "",
+   "細胞毒 T 細胞",
+   "B 細胞",
+   "NK 細胞"
+  ],
+  "zh": "HTLV-1 相關的淋巴瘤，細胞表面會有哪一個標記？"
+ },
+ {
+  "id": "ho-lymp-o9",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "A 75 y/o man went to hospital due to low back pain and progressive weakness of lower limbs. The X-ray of lumbar spine showed compression fracture of L2 vertebral body. Emergent decompression surgery was done due to neurological symptoms. The pathological report showed plasmacytoma. According to the statement above, which of the following is RIGHT?",
+  "options": [
+   "If we cannot detect the monoclonal gammopathy in this patient’s serum, the diagnosis of this patient is solitary plasmacytoma.",
+   "If monoclonal gammopathy was detected in this patient’s serum, the diagnosis of this patient is multiple myeloma regardless the plasma cell percentage in the bone marrow.",
+   "If no monoclonal protein is found in serum or urine but the bone marrow shows 10% or more clonal plasma cells, non-secretory myeloma should be considered.",
+   "The diagnosis of monoclonal gammopathy of uncertain significance or smoldering myeloma is possible since he has symptoms."
+  ],
+  "answer": 2,
+  "explain": "漿細胞瘤要先分**單發**還是**骨髓瘤**：做**骨髓**、全身影像、血尿蛋白和**游離輕鏈**。骨髓乾淨、只有一處是單發；骨髓有 10% 以上卻驗不到蛋白是**不分泌型**。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "還要骨髓漿細胞 <10%、沒有其他 CRAB 才能說單發",
+   "有 M 蛋白還要看骨髓和 CRAB",
+   "",
+   "MGUS、smoldering 都是**沒症狀**的"
+  ],
+  "zh": "75 歲男性下背痛、腳無力，L2 壓迫性骨折，病理是漿細胞瘤。哪一句對？",
+  "ozh": [
+   "血清沒有單株蛋白，就是單發性漿細胞瘤",
+   "有單株蛋白，不管骨髓比例都是多發性骨髓瘤",
+   "血和尿都沒有單株蛋白，但骨髓有 10% 以上的單株漿細胞，要想不分泌型骨髓瘤",
+   "他有症狀，所以可能是 MGUS 或 smoldering"
+  ],
+  "note": "原題的 C 只寫「血清沒有單株蛋白就是不分泌型骨髓瘤」，條件不夠（也可能是單發），所以補完整。",
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 105"
+  ]
+ },
+ {
+  "id": "ho-lymp-o12",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "About the POEMS syndrome, which of the following is TRUE?",
+  "options": [
+   "It is a very rare form of multiple myeloma, accounts for about 1% of multiple myeloma.",
+   "It is the acronym of polyneuropathy, organomegaly, endocrinopathy, multiple myeloma, and syndactyly.",
+   "The most common site of organomegaly is cardiomegaly and hepatomegaly.",
+   "The bone lesion in POEMS syndrome is typical osteolytic lesion.",
+   "Plasmapheresis is beneficial since it can remove the circulating immunoglobulin."
+  ],
+  "answer": 0,
+  "explain": "POEMS 很少見，約是骨髓瘤的 1%。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "",
+   "M 是單株蛋白，S 是皮膚變化",
+   "是肝、脾、淋巴結大",
+   "是**硬化**性病灶",
+   "洗血漿沒用"
+  ],
+  "zh": "關於 POEMS 症候群，哪一句對？",
+  "ozh": [
+   "是很少見的漿細胞病，約占骨髓瘤 1%",
+   "M 是多發性骨髓瘤、S 是併指",
+   "器官腫大最常是心臟和肝",
+   "骨頭是典型的溶骨病灶",
+   "血漿置換有效"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "ho-lymp-o24",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "有關多發性骨髓瘤的敘述，何者正確?",
+  "options": [
+   "血清球蛋白（globulin）不高，可以排除骨髓瘤之可能性",
+   "分期檢查項目中，以核醫骨髓檢查（whole body bone scan）最重要，藉以準確評估骨頭破壞的程度",
+   "高劑量治療合併自體或異體骨髓移植是根治骨髓瘤的唯一辦法",
+   "“CRAB”症狀，包括：高血鈣，腎功能異常，貧血和骨頭病灶"
+  ],
+  "answer": 3,
+  "explain": "**CRAB**：高血鈣、腎壞、貧血、骨頭破。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "不分泌型、輕鏈型的球蛋白可以不高",
+   "骨掃描看的是造骨，骨髓瘤**看不清楚**，要用低劑量全身 CT、PET、MRI",
+   "多半還是會復發，不算根治",
+   ""
+  ]
+ },
+ {
+  "id": "ho-lymp-o35",
+  "source": "歷屆考古 102",
+  "num": 7,
+  "stem": "A 60-year-old man suffered from some enlarged nodes at left neck. Biopsy of one of the nodes revealed diffuse proliferation of medium-sized atypical lymphocytes showing scant cytoplasm and irregular nuclei. The atypical lymphocytes express CD5, CD20, and cyclin D1. Which of the followings is the most appropriate diagnosis?",
+  "options": [
+   "Follicular lymphoma",
+   "Mantle cell lymphoma",
+   "Small lymphocytic lymphoma",
+   "Marginal zone lymphoma"
+  ],
+  "answer": 1,
+  "explain": "CD5＋、**cyclin D1＋** 就是被套細胞，t(11;14)。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "CD10、BCL2",
+   "",
+   "CD5、CD23，cyclin D1 陰性",
+   "CD5 陰性"
+  ],
+  "zh": "60 歲男性左頸淋巴結腫大，中等大小細胞、核不規則，CD5、CD20、cyclin D1 陽性。最可能是？",
+  "ozh": [
+   "濾泡淋巴瘤",
+   "被套細胞淋巴瘤",
+   "小淋巴球淋巴瘤",
+   "邊緣區淋巴瘤"
+  ]
+ },
+ {
+  "id": "ho-lymp-o38",
+  "source": "歷屆考古 102",
+  "num": 11,
+  "stem": "Which of the following tumors is not usually associated with Epstein-Barr virus (EBV)?",
+  "options": [
+   "Endemic Burkitt’s lymphoma",
+   "Mixed cellularity type Hodgkin lymphoma",
+   "Extranodal NK/T cell lymphoma",
+   "Diffuse large B cell lymphoma"
+  ],
+  "answer": 3,
+  "explain": "一般的 DLBCL **多半和 EBV 無關**（老人、免疫差的有一部分有關）。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一種腫瘤通常和 EBV 無關？",
+  "ozh": [
+   "非洲型 Burkitt",
+   "混合細胞型何杰金",
+   "結外 NK 或 T 細胞淋巴瘤",
+   "瀰漫性大 B 細胞淋巴瘤"
+  ]
+ },
+ {
+  "id": "ho-lymp-o39",
+  "source": "歷屆考古 102",
+  "num": 12,
+  "stem": "Which of the followings genetic changes is most frequently involved in follicular lymphoma?",
+  "options": [
+   "t(3;17)",
+   "t(10;20)",
+   "t(11;15)",
+   "t(14;18)"
+  ],
+  "answer": 3,
+  "explain": "**t(14;18)**：BCL2 被開起來，細胞不會死。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "不是",
+   "不是",
+   "不是",
+   ""
+  ],
+  "zh": "濾泡淋巴瘤最常見的基因變化是？"
+ },
+ {
+  "id": "ho-lymp-o42",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "下列有關胸腺的敘述，何者為誤？",
+  "options": [
+   "其每一小葉(lobule)皆分為皮質部和髓質部",
+   "製造 T 淋巴球",
+   "具有輸入淋巴管",
+   "具有輸出淋巴管"
+  ],
+  "answer": 2,
+  "explain": "胸腺**沒有輸入淋巴管**，因為 T 細胞是從血液來的。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ho-lymp-o53",
+  "source": "歷屆考古 103",
+  "num": 10,
+  "stem": "Which of the following statements about lymphoma is wrong?",
+  "options": [
+   "lymphocyte neoplasm may present as leukemia and lymphoma simultaneously",
+   "about 90% of lymphoma is non-Hodgkin lymphoma",
+   "in general，patients with low grade lymphoma have longer survival",
+   "Hodgkin lymphoma is derived from T lymphocytes"
+  ],
+  "answer": 3,
+  "explain": "何杰金的 Reed–Sternberg 細胞是從**生發中心的 B 細胞**變的。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於淋巴瘤，哪一句錯？",
+  "ozh": [
+   "可以同時像白血病又像淋巴瘤",
+   "約九成是非何杰金",
+   "低惡性度的通常活比較久",
+   "何杰金是從 T 細胞來的"
+  ]
+ },
+ {
+  "id": "ho-lymp-o66",
+  "source": "歷屆考古 104",
+  "num": 19,
+  "stem": "有關多發性骨髓瘤的敘述，何者錯誤？",
+  "options": [
+   "貧血、骨頭痛和腎功能不全是最常見三個症狀",
+   "週邊血液可見紅血球出現 rouleaux formation（錢幣串狀）",
+   "核醫全身骨頭檢查（whole body bone scan）無法準確評估骨頭破壞的程度，因此不屬於此病必要的檢查",
+   "若病人的血中球蛋白（globulin）正常，應可排除罹患此病之可能性"
+  ],
+  "answer": 3,
+  "explain": "球蛋白正常**不能排除**：輕鏈型、不分泌型。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "回憶版答案寫 A，但 A 是對的（貧血、骨頭痛、腎不好最常見）。D 才錯，已改。"
+ },
+ {
+  "id": "ho-lymp-o7",
+  "source": "歷屆考古 102",
+  "num": 9,
+  "stem": "Which of the following statements about small lymphocytic lymphoma is correct?",
+  "options": [
+   "It is a T cell neoplasm",
+   "The clinical course of this tumor is highly aggressive",
+   "The tumor composes of mainly small-sized lymphocytes",
+   "The tumor cells are derived from germinal center cells"
+  ],
+  "answer": 2,
+  "explain": "名字就是答案：都是**小顆**的成熟 B 細胞。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "是 B 細胞",
+   "長很慢",
+   "",
+   "不是從生發中心來，濾泡淋巴瘤才是"
+  ],
+  "zh": "關於小淋巴球淋巴瘤，哪一句對？",
+  "ozh": [
+   "是 T 細胞腫瘤",
+   "很兇",
+   "主要是小淋巴球",
+   "從生發中心來"
+  ]
+ },
+ {
+  "id": "ho-lymp-o37",
+  "source": "歷屆考古 102",
+  "num": 10,
+  "stem": "Which of the followings about Hodgkin lymphoma is wrong?",
+  "options": [
+   "Reed-Sternberg cell is the tumor cell",
+   "Lacunar cell is one of variants of tumor cell",
+   "Surgical excision is the mainly therapeutic modality",
+   "Tumor cells make up a minor fraction in the tumor lesion"
+  ],
+  "answer": 2,
+  "explain": "何杰金靠**化療（ABVD）加放療**，不靠開刀。",
+  "tags": [
+   "淋巴瘤和多發性骨髓瘤"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於何杰金淋巴瘤，哪一句錯？",
+  "ozh": [
+   "Reed–Sternberg 是腫瘤細胞",
+   "Lacunar cell 是它的變型",
+   "主要靠手術切除",
+   "腫瘤細胞只占一小部分"
+  ]
  }
 ]

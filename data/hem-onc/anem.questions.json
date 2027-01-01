@@ -113,5 +113,371 @@
    "會死。",
    "蓋不到綠膿。"
   ]
+ },
+ {
+  "id": "ho-anem-o17",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Koilonychia is a sign of which of the following?",
+  "options": [
+   "Lead poisoning",
+   "Iron deficiency anemia",
+   "Anemia of chronic disease",
+   "Thalassemia"
+  ],
+  "answer": 1,
+  "explain": "**湯匙指（koilonychia）** 是缺鐵很久、指甲變薄凹下去。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "看牙齦藍線、周邊神經",
+   "",
+   "指甲不會變",
+   "指甲不會變"
+  ],
+  "zh": "湯匙指是哪一個的徵象？",
+  "ozh": [
+   "鉛中毒",
+   "缺鐵性貧血",
+   "慢性病貧血",
+   "海洋性貧血"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "ho-anem-o18",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "Which of the following is NOT microcytic anemia?",
+  "options": [
+   "Iron deficiency anemia",
+   "Thalassemia",
+   "Anemia of chronic disorder",
+   "Alcoholism"
+  ],
+  "answer": 3,
+  "explain": "酒精會讓紅血球**變大**。小紅血球想 TAIL：海洋性貧血、慢性病、缺鐵、鉛（鐵芽球）。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "小紅血球",
+   "小紅血球",
+   "可以是小或正常",
+   ""
+  ],
+  "zh": "哪一個不是小紅血球貧血？",
+  "ozh": [
+   "缺鐵性貧血",
+   "海洋性貧血",
+   "慢性病貧血",
+   "酒癮"
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "ho-anem-o19",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "An MCV (mean corpuscular volume) of 120fL indicates the patient may have which of the following?",
+  "options": [
+   "Vitamin B12 deficiency",
+   "Hereditary spherocytosis",
+   "Aplastic anemia",
+   "Thalassemia"
+  ],
+  "answer": 0,
+  "explain": "MCV 120 是**大紅血球**，先想 B12、葉酸不夠。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "",
+   "球形，MCV 正常或偏低",
+   "多半正常，也可以稍大，但不會先想它",
+   "小紅血球"
+  ],
+  "zh": "MCV 120 fL 的病人最可能是？",
+  "ozh": [
+   "維生素 B12 缺乏",
+   "遺傳性球形紅血球症",
+   "再生不良性貧血",
+   "海洋性貧血"
+  ]
+ },
+ {
+  "id": "ho-anem-o26",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "有關慢性病貧血（anemia of chronic disease）的敘述，何者錯誤？",
+  "options": [
+   "常見於慢性發炎，慢性感染或轉移性癌症病人",
+   "多屬 microcytic 或 normocytic anemia",
+   "Ferritin 正常或偏高，Serum iron (Fe)偏低，TIBC 也低",
+   "治療方面，施打紅血球生長素（erythropoietin, EPO），絕大部分病人（80%以上）具有極佳的療效，可以有效提升血色素至正常"
+  ],
+  "answer": 3,
+  "explain": "EPO 不是八成都有效，而且先**治原本的病**。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "慢性病貧血對 EPO 的反應大約一半，不是「絕大部分」。"
+ },
+ {
+  "id": "ho-anem-o27",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "下列何者在慢性病貧血（anemia of chronic disease）扮演重要角色？",
+  "options": [
+   "TNF",
+   "PDGF",
+   "IL-6",
+   "TGF-β"
+  ],
+  "answer": 2,
+  "explain": "**IL-6** 讓肝做 hepcidin，hepcidin 把鐵關在細胞裡。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "會壓骨髓，但主角是 IL-6",
+   "讓纖維母細胞長",
+   "",
+   "和纖維化有關"
+  ]
+ },
+ {
+  "id": "ho-anem-o28",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which of the following statements about the thalassemia syndrome is wrong?",
+  "options": [
+   "The clinical symptoms of thalassemia syndrome are due to hemoglobin deficiency and relative excess of non-defect globin chain",
+   "Free β and γ chains are more soluble than free α chain",
+   "Hemoglobin H and hemoglobin Barts are usually seen within the peripheral blood of β thalassemia patients",
+   "The anemia manifests 6 to 9 months after birth of β thalassemia patients as hemoglobin synthesis switches"
+  ],
+  "answer": 2,
+  "explain": "Hb H（β4）和 Hb Barts（γ4）是 **α** 海洋性貧血：α 不夠，剩下的 β、γ 自己湊。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於海洋性貧血，哪一句錯？",
+  "ozh": [
+   "症狀來自血紅素不夠，加上沒壞的鏈太多",
+   "游離的 β、γ 鏈比游離的 α 鏈好溶",
+   "Hb H、Hb Barts 常見於 β 海洋性貧血",
+   "β 型出生 6–9 個月才貧血，因為血紅素換班"
+  ]
+ },
+ {
+  "id": "ho-anem-o65",
+  "source": "歷屆考古 104",
+  "num": 18,
+  "stem": "有關俗稱〝蠶豆症〞的敘述，何者正確？",
+  "options": [
+   "屬於 X-linked 遺傳性疾病，患者多為男性",
+   "患者常有身材短小，耳垂如蠶豆狀的特徵",
+   "與紅血球內 G6PD（六磷酸葡萄糖去氫酶）過高導致血球容易被蠶豆等強氧化物質氧化有關",
+   "經 vital stain 後，顯微鏡下可見顆粒性白血球內出現粗大顆粒的 Heinz bodies"
+  ],
+  "answer": 0,
+  "explain": "G6PD 缺乏是 **X 性聯**，男生多。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "",
+   "和耳垂無關",
+   "是 G6PD **不夠**",
+   "Heinz bodies 在**紅血球**裡"
+  ]
+ },
+ {
+  "id": "ho-anem-o69",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "關於缺鐵與貧血的敘述，下列何者正確？",
+  "options": [
+   "TIBC↓，Serum Iron↓",
+   "80 ≤ MCV < 98",
+   "Iron saturation>10%",
+   "Ferritin↓"
+  ],
+  "answer": 3,
+  "explain": "缺鐵：**ferritin 低**、TIBC 高、鐵低、飽和度低。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "TIBC 會**升高**",
+   "MCV 會 <80",
+   "飽和度會 <10–15%",
+   ""
+  ]
+ },
+ {
+  "id": "ho-anem-o70",
+  "source": "歷屆考古 105",
+  "num": 7,
+  "stem": "有關 VitB12 缺乏的敘述，下列何者最正確？",
+  "options": [
+   "會發生在胃全切除的人",
+   "血中 Methylmalonic acid 濃度會正常",
+   "不會發生神經病變",
+   "肝功能及血中 LDH 濃度正常"
+  ],
+  "answer": 0,
+  "explain": "胃壁細胞做內因子（intrinsic factor），胃切掉就吸不到 **B12**。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "",
+   "MMA 會**升高**",
+   "會傷脊髓後柱",
+   "在骨髓裡就破，LDH 高"
+  ]
+ },
+ {
+  "id": "ho-anem-o77",
+  "source": "歷屆考古 105",
+  "num": 17,
+  "stem": "溶血性貧血實驗室檢查，可能可見？",
+  "options": [
+   "Reticulocytes（網狀紅血球）增加",
+   "LDH 和 total bilirubin 上升",
+   "Haptoglobulin 下降",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "溶血三件：**網狀紅血球高、LDH 和間接膽紅素高、haptoglobin 低**。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "ho-anem-o78",
+  "source": "歷屆考古 105",
+  "num": 18,
+  "stem": "PNH（paroxysmal nocturnal hemoglobinuria）何者為錯？",
+  "options": [
+   "和 PIG-A gene 相關",
+   "無法產生 CD55 和 CD59",
+   "溶血的產生是和補體相關",
+   "只會影響紅血球"
+  ],
+  "answer": 3,
+  "explain": "PIG-A 壞在**造血幹細胞**，所以紅血球、白血球、血小板都少了 CD55、CD59，還會血栓。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-anem-o84",
+  "source": "歷屆考古 105",
+  "num": 25,
+  "stem": "一 28 歲女性，近期曾減重，在例行體檢時發現血紅素為 9.1gm/dL，MCV 為 64f1，白血球及血小板數正常。病人 2 年前體檢時血紅素值為 12.5gm/dL，MCV 為 82fL。請問此婦女目前最可能是有什麼病?",
+  "options": [
+   "海洋性貧血",
+   "溶血性貧血",
+   "再生不良性貧血",
+   "Vit B12 缺乏性貧血",
+   "缺鐵性貧血"
+  ],
+  "answer": 4,
+  "explain": "兩年前 MCV 還正常，現在 64，是**後天的缺鐵**。天生的海洋性貧血 MCV 不會中途才變小。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "一出生就小",
+   "多半正常大小",
+   "三種血球都低",
+   "大紅血球",
+   ""
+  ]
+ },
+ {
+  "id": "ho-anem-o71",
+  "source": "歷屆考古 105",
+  "num": 8,
+  "stem": "下列檢驗方法不是被用來檢測發生溶血性貧血病人的檢驗？",
+  "options": [
+   "Direct Coomb’s test",
+   "Hemoglobin electrophoresis",
+   "Osmotic fragility test",
+   "Schilling test"
+  ],
+  "answer": 3,
+  "explain": "Schilling test 查的是 **B12 吸收**。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "ho-anem-o20",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which of the following is most useful to make an initial differentiation of anemia in CBC (complete blood count) results?",
+  "options": [
+   "RBC numbers",
+   "Mean corpuscular volume",
+   "Mean corpuscular hemoglobin",
+   "Mean corpuscular hemoglobin concentration"
+  ],
+  "answer": 1,
+  "explain": "看到貧血先看 **MCV**：小、正常、大，三條路。",
+  "tags": [
+   "貧血和骨髓衰竭"
+  ],
+  "why": [
+   "不能分原因",
+   "",
+   "跟著 MCV 走",
+   "幫助小"
+  ],
+  "zh": "看 CBC 初步分辨貧血，哪一個最有用？",
+  "ozh": [
+   "紅血球數",
+   "平均紅血球體積",
+   "平均血紅素量",
+   "平均血紅素濃度"
+  ]
  }
 ]

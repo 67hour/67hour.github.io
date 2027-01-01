@@ -136,5 +136,363 @@
    "",
    "最晚。"
   ]
+ },
+ {
+  "id": "nd-move-o140",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which one is the second common cause of dementia？",
+  "options": [
+   "Normal pressure hydrocephalus",
+   "Vascular dementia",
+   "Vitamin B12 insufficiency",
+   "Traumatic brain injury"
+  ],
+  "answer": 1,
+  "explain": "失智第一名 **Alzheimer**，第二名**血管性**。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "少見，但可治",
+   "",
+   "可治的原因之一",
+   "少見"
+  ],
+  "zh": "失智症第二常見的原因是？",
+  "ozh": [
+   "常壓性水腦",
+   "血管性失智",
+   "缺維生素 B12",
+   "腦外傷"
+  ]
+ },
+ {
+  "id": "nd-move-o139",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Treatable dementia include",
+  "options": [
+   "Subdural hematoma（SDH）",
+   "Vitamin B12 or folate deficiency",
+   "Central nervous system（CNS）infection",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "可以治的失智：**慢性硬腦膜下出血、缺 B12 或葉酸、甲狀腺低下、常壓性水腦、梅毒等感染、憂鬱**。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "可以治療的失智包括？",
+  "ozh": [
+   "硬腦膜下出血",
+   "缺維生素 B12 或葉酸",
+   "中樞神經感染",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "nd-move-o16",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "目前下列何種動作障礙病人不是深部腦刺激手術的常見適應症？",
+  "options": [
+   "Parkinson’s disease",
+   "Essential tremor",
+   "Dystonia",
+   "Huntington’s disease"
+  ],
+  "answer": 3,
+  "explain": "深部腦刺激用在 **Parkinson、原發性顫抖、肌張力不全**，不用在 Huntington。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "nd-move-o18",
+  "source": "歷屆考古 106",
+  "num": 3,
+  "stem": "下列何者爲原發性顫抖（Essential tremor）病患最常用來執行深部腦刺激術的腦内標的（target）？",
+  "options": [
+   "Globus pallidus internus, GPi",
+   "Globus pallidus externus, GPe",
+   "Ventral intermediate nucleus of thalamus, Vim",
+   "Subthalamic nucleus, STN"
+  ],
+  "answer": 2,
+  "explain": "原發性顫抖打 **視丘 Vim**；Parkinson 打 STN 或 GPi。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "用在肌張力不全、Parkinson",
+   "不是標的",
+   "",
+   "用在 Parkinson"
+  ]
+ },
+ {
+  "id": "nd-move-o19",
+  "source": "歷屆考古 106",
+  "num": 4,
+  "stem": "巴金森氏病患中，下列何種情況最適合做深部腦刺激術治療？",
+  "options": [
+   "病患服用 L-dopa 沒有效果",
+   "病患服用藥物後產生 on-off 現象",
+   "病患症狀以步態不穩最爲嚴重",
+   "病患合併有認知功能障礙"
+  ],
+  "answer": 1,
+  "explain": "開 DBS 的條件：**L-dopa 還有效，但出現 on-off、異動**。藥完全沒效、失智、只有走不穩，都不適合。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "沒效就多半不是 Parkinson",
+   "",
+   "走不穩效果差",
+   "開了會更糊塗"
+  ]
+ },
+ {
+  "id": "nd-move-o20",
+  "source": "歷屆考古 106",
+  "num": 9,
+  "stem": "Which of the following concerning the diagnosis of “Parkinson’s disease” is WRONG?",
+  "options": [
+   "Bradykinesia and at least one of the following, including rest tremor, muscular spasticity, and posture instability.",
+   "Unilateral onset of motor symptoms.",
+   "Excellent response of levodopa.",
+   "Constipation may precede the onset of motor symptoms."
+  ],
+  "answer": 0,
+  "explain": "Parkinson 是**僵硬（rigidity）**，不是痙攣（spasticity）。動作慢加上顫抖或僵硬，先從一側開始，吃 L-dopa 很有效。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 Parkinson 病的診斷，哪一句錯？",
+  "ozh": [
+   "動作遲緩加上靜止顫抖、肌肉痙攣、姿勢不穩至少一項",
+   "從單側開始",
+   "對 levodopa 反應很好",
+   "便秘可以比動作症狀早出現"
+  ],
+  "note": "回憶版答案寫 C，但對 levodopa 反應好是支持診斷的條件。A 的 spasticity 應該是 rigidity，所以錯的是 A。"
+ },
+ {
+  "id": "nd-move-o36",
+  "source": "歷屆考古 106",
+  "num": 2,
+  "stem": "目前是巴金森氏症的動物模式中主流是採用何種方法產生巴金森症狀？",
+  "options": [
+   "基因突變（transgenic model）",
+   "神經毒素（MPTP, 6-OHDA）",
+   "外傷（Trauma）",
+   "發炎（Inflammation）"
+  ],
+  "answer": 1,
+  "explain": "動物實驗用 **MPTP、6-OHDA** 殺黑質細胞。人吃到 MPTP 也會變 Parkinson。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "也有，但不是主流",
+   "",
+   "腦外傷模式",
+   "不是主流"
+  ]
+ },
+ {
+  "id": "nd-move-o45",
+  "source": "歷屆考古 103",
+  "num": 6,
+  "stem": "Motor symptoms of Parkinson’s disease",
+  "options": [
+   "occur suddenly and precede the non-motor symptoms",
+   "begin frequently on one side of body",
+   "include bradykinesia, spasticity, tremor, and postural instability",
+   "respond equally to dopaminergic therapy"
+  ],
+  "answer": 1,
+  "explain": "動作症狀**從一側開始**，便秘、嗅覺差、REM 睡眠行為異常反而早好幾年。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "慢慢來，非動作症狀先",
+   "",
+   "是**僵硬**，不是痙攣",
+   "走不穩對藥反應差"
+  ],
+  "zh": "Parkinson 病的動作症狀？",
+  "ozh": [
+   "突然發生，比非動作症狀早",
+   "常從身體一側開始",
+   "包括動作慢、痙攣、顫抖、姿勢不穩",
+   "對多巴胺治療反應都一樣好"
+  ]
+ },
+ {
+  "id": "nd-move-o46",
+  "source": "歷屆考古 103",
+  "num": 7,
+  "stem": "Parkinson’s disease is characterized by the accumulation of",
+  "options": [
+   "amyloid β protein",
+   "α-synuclein protein",
+   "prion protein",
+   "Tau protein"
+  ],
+  "answer": 1,
+  "explain": "**α-synuclein** 堆成 Lewy body。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "Alzheimer",
+   "",
+   "普里昂病",
+   "Alzheimer、PSP"
+  ],
+  "zh": "Parkinson 病堆積的是哪一種蛋白？"
+ },
+ {
+  "id": "nd-move-o47",
+  "source": "歷屆考古 103",
+  "num": 8,
+  "stem": "Which of the following is WRONG?",
+  "options": [
+   "10-15% of Parkinson’s disease patients may have a positive family history",
+   "there are five Hoehn and Yahr stages of Parkinson’s disease",
+   "progressive supranuclear palsy (PSP) often presents with early onset of vertical gaze palsy and unexplained falls",
+   "dementia of Lewy body (DLB) is often accompanied with dementia in the late disease stage"
+  ],
+  "answer": 3,
+  "explain": "路易體失智（DLB）**失智在早期**就出現（動作症狀前或一年內），還有清楚的幻視、時好時壞。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "哪一句錯？",
+  "ozh": [
+   "10–15% 的 Parkinson 病人有家族史",
+   "Hoehn and Yahr 分五期",
+   "PSP 常早期就有垂直凝視麻痺和不明原因跌倒",
+   "DLB 常在疾病後期才失智"
+  ]
+ },
+ {
+  "id": "nd-move-o138",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "About behavioral psychological symptoms of dementia(BPSD), which one is NOT correct？",
+  "options": [
+   "BPSD result in premature institutionalization.",
+   "BPSD include hoarding.",
+   "Anti-psychotic drugs always are necessary.",
+   "BPSD diminish quality of life in patients and care-givers."
+  ],
+  "answer": 2,
+  "explain": "失智的行為問題**先找原因、改環境**，抗精神病藥最後才用（增加中風和死亡）。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於失智的行為精神症狀（BPSD），哪一句不對？",
+  "ozh": [
+   "會讓病人提早住機構",
+   "包括囤積",
+   "一定要用抗精神病藥",
+   "降低病人和照顧者的生活品質"
+  ]
+ },
+ {
+  "id": "nd-move-o141",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Which disease belongs to syneuclainopathy？",
+  "options": [
+   "Multiple system atrophy",
+   "Progressive supranuclear palsy",
+   "Corticobasal ganglia degeneration",
+   "Alzheimer’s disease"
+  ],
+  "answer": 0,
+  "explain": "都是 α-synuclein：**Parkinson、DLB、MSA**。都是 tau：PSP、CBD、Pick、Alzheimer（加 amyloid）。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "",
+   "tau",
+   "tau",
+   "amyloid 和 tau"
+  ],
+  "zh": "哪一個是 synuclein 病？",
+  "ozh": [
+   "多發性系統退化症",
+   "進行性上核麻痺",
+   "皮質基底核退化",
+   "Alzheimer 病"
+  ]
+ },
+ {
+  "id": "nd-move-o164",
+  "source": "歷屆考古",
+  "num": 58,
+  "stem": "About Alzheimer’s disease, which one is correct?",
+  "options": [
+   "Amyloid-removing therapy is the standard treatment at present.",
+   "The symptoms always include behavioral disturbances",
+   "Patients could be caused by amyloid precursor protein gene (APP) mutation.",
+   "The concentrations of amyloid increase and tau decrease in cerebrospinal fluid."
+  ],
+  "answer": 2,
+  "explain": "早發家族型 Alzheimer：**APP、PSEN1、PSEN2**；晚發的危險基因是 APOE4。",
+  "tags": [
+   "帕金森、失智和動作障礙"
+  ],
+  "why": [
+   "不是一線標準",
+   "不一定，早期只有記性差",
+   "",
+   "CSF 是 **amyloid 低、tau 高**"
+  ],
+  "zh": "關於 Alzheimer 病，哪一句對？",
+  "ozh": [
+   "清除 amyloid 是目前標準治療",
+   "一定會有行為障礙",
+   "可由 APP 基因突變引起",
+   "CSF 的 amyloid 升高、tau 降低"
+  ],
+  "note": "Lecanemab、donanemab 這幾年已核准給早期病人，但有腦水腫和出血風險，不是每個人都適合。"
  }
 ]

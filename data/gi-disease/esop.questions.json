@@ -159,5 +159,653 @@
    "大量吐血，不會有皮下氣腫。",
    ""
   ]
+ },
+ {
+  "id": "gi-esop-o20",
+  "source": "歷屆考古",
+  "num": 40,
+  "stem": "下列關於食道憩室（esophageal diverticulum）之描述，何者為非？",
+  "options": [
+   "與肺結核淋巴腫（swollen lymph tuberculosis）有關之食道憩室是traction type",
+   "Zenker’s diverticulum是pulsion type",
+   "Epiphrenic diverticulum之手術，除了切開憩室及肌肉切開外，不建議加做anti-reflux operation",
+   "Zenker’s diverticulum之手術，除了切開憩室及肌肉切開外，不建議加做anti-reflux operation"
+  ],
+  "answer": 2,
+  "explain": "橫膈上憩室是因為**下食道括約肌太緊**，切開肌肉後會逆流，所以**要加**防逆流手術。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-esop-o24",
+  "source": "歷屆考古",
+  "num": 44,
+  "stem": "關於與食道憩室（esophageal diverticulum）有關的敘述，下列何者為是？",
+  "options": [
+   "不可能會產生惡性病變",
+   "氣管分支附近的食道憩室多屬於traction type",
+   "頸部最常見的Zenker’s diverticulum是屬於traction type",
+   "一經診斷需馬上手術"
+  ],
+  "answer": 1,
+  "explain": "氣管旁的是**牽引型**（結核淋巴結拉的）；Zenker 和橫膈上是**推出型**。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "泡久了也可能長癌",
+   "",
+   "Zenker 是推出型",
+   "沒症狀先觀察"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-esop-o21",
+  "source": "歷屆考古",
+  "num": 41,
+  "stem": "下列哪種防逆流手術（anti-reflux operation）不是約 180 度包圍 EG junction？",
+  "options": [
+   "Hill repair",
+   "Belsey Mark IV operation",
+   "Toupet repair",
+   "Dor repair"
+  ],
+  "answer": 1,
+  "explain": "**Belsey 包 270 度**；Hill、Dor 180 度，Toupet 後面 180–270 度，Nissen 360 度。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "180 度",
+   "",
+   "後側 180 度起",
+   "前側 180 度"
+  ]
+ },
+ {
+  "id": "gi-esop-o25",
+  "source": "歷屆考古",
+  "num": 45,
+  "stem": "下列哪種anti-reflux operation是唯一360度包覆的手術？",
+  "options": [
+   "Hill repair",
+   "Belsey Mark IV operation",
+   "Nissen fundoplication",
+   "Dor repair"
+  ],
+  "answer": 2,
+  "explain": "**Nissen** 包一整圈 360 度。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "180 度",
+   "270 度",
+   "",
+   "180 度"
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-esop-o22",
+  "source": "歷屆考古",
+  "num": 42,
+  "stem": "近年西方國家食道腺癌的案例已超過鱗狀細胞癌，美國最常見的食道癌手術方式是？",
+  "options": [
+   "Ivor Lewis esophagectomy",
+   "Transhiatal esophagectomy",
+   "Left thoracoabdominal esophagectomy",
+   "McKeown (Three-holer) esophagectomy"
+  ],
+  "answer": 0,
+  "explain": "美國多是下段腺癌：**Ivor Lewis**（開肚子＋右胸，在胸部接）。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "不開胸，清淋巴較少",
+   "少用",
+   "給上中段"
+  ]
+ },
+ {
+  "id": "gi-esop-o26",
+  "source": "歷屆考古",
+  "num": 46,
+  "stem": "50 歲男性剛診斷胸腔中上段食道鱗狀細胞癌，疑似右側氣管旁淋巴結轉移。若要手術，下列何者最合適？",
+  "options": [
+   "Ivor Lewis esophagectomy",
+   "Transhiatal esophagectomy",
+   "Left thoracoabdominal esophagectomy",
+   "McKeown (Three-holer) esophagectomy"
+  ],
+  "answer": 3,
+  "explain": "中上段：**McKeown 三個切口**（右胸、肚子、脖子），在**脖子**接，才切得夠高。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "給中下段",
+   "清不到胸部淋巴",
+   "給下段",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103",
+   "歷屆考古 104",
+   "歷屆考古 106",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-esop-o27",
+  "source": "歷屆考古",
+  "num": 47,
+  "stem": "Endoscopic submucosal dissection（ESD）主要是用來治療哪種食道疾病？",
+  "options": [
+   "食道癌（Esophageal cancer）",
+   "食道弛緩不能（Achalasia）",
+   "食道平滑肌瘤（Esophageal leiomyoma）",
+   "胃食道逆流（Gastroesophageal reflux disease, GERD）"
+  ],
+  "answer": 0,
+  "explain": "ESD 用內視鏡把**早期癌**（只在黏膜）整塊剝下來。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "用 POEM",
+   "多觀察或摘除",
+   "吃藥、胃底折疊"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-esop-o23",
+  "source": "歷屆考古",
+  "num": 43,
+  "stem": "下列哪種先天性氣管食道異常最常見？",
+  "options": [
+   "Isolated esophageal atresia",
+   "Esophageal atresia with proximal TE fistula",
+   "Esophageal atresia with proximal and distal TE fistula",
+   "Esophageal atresia with distal TE fistula"
+  ],
+  "answer": 3,
+  "explain": "最常見（85%）：上面食道是盲端，**下面接氣管**。一喝奶就嗆、肚子有氣。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "約 8%，肚子沒氣",
+   "很少",
+   "很少",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 103"
+  ]
+ },
+ {
+  "id": "gi-esop-o71",
+  "source": "歷屆考古",
+  "num": 100,
+  "stem": "下列哪一種不是食道的發育異常（developmental anomalies）？",
+  "options": [
+   "Esophageal Varices",
+   "Esophageal Web",
+   "Esophageal Duplications",
+   "Esophageal Rings",
+   "Congenital Esophageal Stenosis"
+  ],
+  "answer": 0,
+  "explain": "靜脈瘤是**肝硬化**後天來的。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "gi-esop-o75",
+  "source": "歷屆考古",
+  "num": 104,
+  "stem": "下列哪一種不是食道的發育異常？",
+  "options": [
+   "Chagas Disease",
+   "Esophageal Web",
+   "Esophageal Duplications",
+   "Heterotopic Gastric Mucosa (Inlet Patch)"
+  ],
+  "answer": 0,
+  "explain": "Chagas 是**錐蟲感染**，像弛緩不能。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-esop-o76",
+  "source": "歷屆考古",
+  "num": 105,
+  "stem": "下列都是食道上皮下腫瘤（subepithelial tumor），除了：",
+  "options": [
+   "Lymphoma",
+   "Papilloma",
+   "Hamartoma",
+   "Lipoma",
+   "Sarcoma"
+  ],
+  "answer": 1,
+  "explain": "**乳突瘤是上皮長的**；其他在上皮下面。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106",
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-esop-o163",
+  "source": "歷屆考古 108",
+  "num": 53,
+  "stem": "下列哪種疾病不會造成吞嚥困難？",
+  "options": [
+   "逆流性食道炎（Gastroesophageal reflux disease）",
+   "食道靜脈曲張（Esophageal varices）",
+   "藥物性食道炎（Pill-related esophagitis）",
+   "食道蹼（Esophageal web）",
+   "食道腫瘤（Esophageal tumor）"
+  ],
+  "answer": 1,
+  "explain": "**靜脈瘤不會卡**，只會大吐血。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-esop-o164",
+  "source": "歷屆考古 108",
+  "num": 54,
+  "stem": "下列哪個病變發生在食道上段（upper third）？",
+  "options": [
+   "Barrett’s esophagus",
+   "Web (Plummer-Vinson syndrome)",
+   "Schatzki’s ring",
+   "Mallory-Weiss syndrome (tear)"
+  ],
+  "answer": 1,
+  "explain": "**Plummer–Vinson**：上段有薄膜、缺鐵貧血、舌炎。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "在下段",
+   "",
+   "在下段交界",
+   "在胃食道交界"
+  ]
+ },
+ {
+  "id": "gi-esop-o72",
+  "source": "歷屆考古",
+  "num": 101,
+  "stem": "下列是 GERD 的食道外表現（extra-esophageal manifestations），除了：",
+  "options": [
+   "Chronic Cough",
+   "Globus Sensation",
+   "Body Weight Loss",
+   "Laryngitis",
+   "Hoarseness"
+  ],
+  "answer": 2,
+  "explain": "變瘦是**警訊**，不是 GERD 的食道外症狀。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "gi-esop-o79",
+  "source": "歷屆考古",
+  "num": 108,
+  "stem": "下列何者不是 GERD 的警訊（alarm features）？",
+  "options": [
+   "Anemia",
+   "Body Weight Loss",
+   "Heart Burning Sensation",
+   "Dysphagia",
+   "Abdominal Mass"
+  ],
+  "answer": 2,
+  "explain": "警訊：**貧血、變瘦、吞不下、摸到東西、吐血** → 做胃鏡。胃灼熱是典型症狀。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "gi-esop-o77",
+  "source": "歷屆考古",
+  "num": 106,
+  "stem": "下列何者不會增加下食道括約肌壓力（LESP）？",
+  "options": [
+   "Prokinetics (e.g., Metoclopramide, Domperidone)",
+   "Substance P",
+   "Gastrin",
+   "Fat",
+   "Protein"
+  ],
+  "answer": 3,
+  "explain": "**油、巧克力、薄荷、酒、咖啡、菸**讓括約肌變鬆。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 105",
+   "歷屆考古 107"
+  ]
+ },
+ {
+  "id": "gi-esop-o166",
+  "source": "歷屆考古 110",
+  "num": 1,
+  "stem": "下列何者不能降低下食道括約肌壓力？",
+  "options": [
+   "Motilin",
+   "Dopamine",
+   "Fats",
+   "Secretin",
+   "Cholinergic antagonist"
+  ],
+  "answer": 0,
+  "explain": "**Motilin、gastrin** 讓括約肌變緊。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "會變鬆",
+   "會變鬆",
+   "會變鬆",
+   "會變鬆"
+  ]
+ },
+ {
+  "id": "gi-esop-o85",
+  "source": "歷屆考古 103",
+  "num": 29,
+  "stem": "下列何種藥物治療胃食道逆流（GERD）效果最好？",
+  "options": [
+   "Pirenzepine",
+   "Proglumide",
+   "Papaverine",
+   "Pantoprazole"
+  ],
+  "answer": 3,
+  "explain": "GERD 最有效的是 **PPI（pantoprazole）**。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "抗膽鹼，反而變鬆",
+   "擋 gastrin，弱",
+   "放鬆平滑肌",
+   ""
+  ]
+ },
+ {
+  "id": "gi-esop-o167",
+  "source": "歷屆考古 110",
+  "num": 5,
+  "stem": "Stretta procedure用於治療哪種疾病？（重製）",
+  "options": [
+   "Gastroesophageal reflux (GERD)",
+   "Achalasia",
+   "Barrett’s esophagus",
+   "Zollinger-Ellison syndrome"
+  ],
+  "answer": 0,
+  "explain": "Stretta：用**射頻**讓下食道括約肌變厚，治 GERD。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "要變鬆不是變緊",
+   "用射頻燒黏膜（RFA）",
+   "切腫瘤、PPI"
+  ]
+ },
+ {
+  "id": "gi-esop-o73",
+  "source": "歷屆考古",
+  "num": 102,
+  "stem": "Achalasia之症狀敘述，何者為非？",
+  "options": [
+   "發生率男、女性均等。",
+   "發生於60歲到70歲。",
+   "主要症狀為吞嚥困難。",
+   "胸痛（Chest Pain）症狀常見。"
+  ],
+  "answer": 1,
+  "explain": "弛緩不能多在 **25–60 歲**，男女一樣。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-esop-o74",
+  "source": "歷屆考古",
+  "num": 103,
+  "stem": "下列是食道蠕動異常（motility disorders），除了：",
+  "options": [
+   "食道弛緩不能（Achalasia）",
+   "巴瑞特氏食道症（Barrett’s Esophagus）",
+   "瀰漫性食道痙攣（Diffuse Esophageal Spasm）",
+   "高壓性蠕動（Hypertensive Peristalsis）",
+   "全身性硬皮症（Systemic Sclerosis）"
+  ],
+  "answer": 1,
+  "explain": "Barrett 是**黏膜變了**，不是動的問題。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-esop-o121",
+  "source": "歷屆考古 106",
+  "num": 1,
+  "stem": "下列有關 achalasia 及 GERD 之敘述何者為非？",
+  "options": [
+   "GERD之病人食道下端括約肌張力太鬆",
+   "GERD之病人上消化道攝影常見bird beak configuration",
+   "Achalasia之病人食道下端括約肌對吞嚥之放鬆反射異常",
+   "Achalasia之病人食道中段可見蠕動消失"
+  ],
+  "answer": 1,
+  "explain": "**鳥嘴**是弛緩不能，不是 GERD。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 107",
+   "歷屆考古 108"
+  ]
+ },
+ {
+  "id": "gi-esop-o80",
+  "source": "歷屆考古",
+  "num": 111,
+  "stem": "下列何者為Achalasia之錯誤敘述？",
+  "options": [
+   "年齡＜40歲之Achalasia病患建議接受Surgical Myotomy治療。",
+   "Achalasia治療方式包括Pneumatic Dilation、Botulinum Toxin Injection、Surgical Myotomy及Peroral Endoscopic Myotomy（POEM）。",
+   "Peroral Endoscopic Myotomy（POEM）之併發症包括出血、穿孔及縱膈腔感染。",
+   "Pneumatic Dilation之穿孔併發症高達10%。",
+   "對於Pneumatic Dilation之治療有效高達80%。"
+  ],
+  "answer": 3,
+  "explain": "氣球擴張穿孔約 **2–5%**。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-esop-o78",
+  "source": "歷屆考古",
+  "num": 107,
+  "stem": "下列何者為 Barrett’s esophagus 之錯誤敘述？",
+  "options": [
+   "Barrett’s Esophagus病例每年約10% 左右會進展為Adenocarcinoma，危險性高。",
+   "Biopsy需要Expert Pathologist Confirmation。",
+   "Metaplasia → Dysplasia (Low Grade → High Grade) → Adenocarcinoma是GERD演變為Esophageal Adenocarcinoma之模式。",
+   "和Esophageal Adenocarcinoma有關。"
+  ],
+  "answer": 0,
+  "explain": "Barrett 每年變癌約 **0.1–0.5%**，不是 10%。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "gi-esop-o84",
+  "source": "歷屆考古 103",
+  "num": 28,
+  "stem": "關於食道解剖，下列敘述何者為非？",
+  "options": [
+   "Abdominal esophagus的動脈來源為right gastric artery及inferior phrenic artery的分支",
+   "Cervical esophagus的動脈來源為inferior thyroid artery的分支",
+   "正常情況下食道有三個相對狹窄處",
+   "Cervical esophagus有一部分只有striated muscle fiber"
+  ],
+  "answer": 0,
+  "explain": "腹部食道是**左胃動脈**和左下膈動脈。",
+  "tags": [
+   "食道疾病"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
  }
 ]

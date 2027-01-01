@@ -13,6 +13,7 @@
 | **trazodone** | | **擋 5-HT₂** | **很想睡**，拿來助眠；陰莖一直硬 |
 | **MAO 抑制劑** | phenelzine | 不讓它拆 | **起司 → 高血壓** |
 **serotonin 症候群**：SSRI ＋ MAO 抑制劑、tramadol、triptan、linezolid。發燒、抖、反射太強、肌肉一直抽。用 **cyproheptadine**。
+::pts |Fluoxetine 是 SSRI：擋住 **serotonin 的回收**，不是擋受體。
 ::q px-psyc-1,px-psyc-2
 ## 2. 抗精神病藥
 ::vs 第一代：**haloperidol**、chlorpromazine、fluphenazine|緊緊擋住 **D₂**;對幻覺有效;**錐體外症候群最明顯** || 第二代：**clozapine**、risperidone、olanzapine、quetiapine|擋 **5-HT₂A**，D₂ **擋得鬆**;**變胖、血糖高**
@@ -25,6 +26,7 @@
 | **遲發性運動不能**（嘴巴一直動） | 幾年 | 停藥、valbenazine；**benztropine 會更糟** |
 | **惡性症候群 NMS** | 隨時 | 發燒、**像鉛管一樣硬**、CK 高；停藥、dantrolene |
 D₂ 被擋，**泌乳素也會升高**（乳汁、沒月經）。**止吐藥 metoclopramide 也擋 D₂**，一樣會錐體外症狀。
+::pts |傳統抗精神病藥的姿勢性低血壓是擋 **α₁**，不是 β₁。想睡是擋組織胺，口乾是擋毒蕈鹼，手抖僵硬是擋多巴胺。
 ::q px-psyc-3,px-psyc-4
 ## 3. 躁鬱
 **lithium、valproate、carbamazepine**、第二代抗精神病藥。**躁期不要單獨給抗憂鬱藥（fluoxetine）**，會更躁。
@@ -42,6 +44,7 @@ D₂ 被擋，**泌乳素也會升高**（乳汁、沒月經）。**止吐藥 me
 | | bupropion、貼片 | |
 容易成癮：鴉片、cocaine、尼古丁、安非他命。**迷幻藥和 ketamine 相對比較低**，但不是沒有。
 （metronidazole、某些頭孢菌素配酒也會像 disulfiram。）
+::pts |**Theophylline 放鬆**支氣管（擋 PDE 和 adenosine 受體），也會讓腦子興奮。 || 大麻的 **THC 是「活化」CB1**，讓前面的神經少放 GABA；不是抑制 CB1。 || Methadone 成癮風險**比 buprenorphine 高**；varenicline 是**尼古丁受體**的部分促效劑；bupropion 用來**戒菸**，不是戒海洛因。 || Rimonabant **擋住 CB1**，把大麻的作用壓下來；因為會憂鬱、想自殺，已經下市。 || 安非他命會讓人**沒胃口**，以前拿來減肥。 || 戒菸三招：**尼古丁貼片或嚼錠、bupropion、varenicline**，都有用。 || Benzodiazepine 作用在 **GABA-A，是離子通道**；大麻的受體是 **G 蛋白**那種；methadone 要**每天**吃。
 ::q px-psyc-5,px-psyc-6
 ## 5. 國考還會問
 排順序：SSRI → SNRI → TCA → 單環：**citalopram、duloxetine、imipramine、bupropion**。

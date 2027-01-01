@@ -113,5 +113,1147 @@
    "對。",
    "對。"
   ]
+ },
+ {
+  "id": "ai-infc-o1",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者是錯誤的結核病院內隔離措施？",
+  "options": [
+   "高效率空氣清淨網（HEPA），應該裝在病室的氣流進氣口，而病室的出氣口不需要裝 HEPA。",
+   "醫護人員要佩戴 N95 口罩才能進入病室照顧病人。",
+   "結核病是空氣傳播疾病，要實施空氣隔離措施。",
+   "病人應該住在負壓隔離病房。"
+  ],
+  "answer": 0,
+  "explain": "負壓病房：空氣**往裡面流，排出去的那一口要裝 HEPA**。人員戴 N95，病人戴外科口罩。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o2",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列有關現行我國常見醫護人員的結核病感管措施哪些是正確？",
+  "options": [
+   "未戴外科口罩且與病人接觸時間累計超過 8 小時，需要進行意外暴露造冊追蹤。",
+   "未戴外科口罩的情況下協助病人執行侵入性治療，需要進行意外暴露造冊追蹤。",
+   "新進人員須做胸部 X 光檢查。",
+   "以上皆正確。"
+  ],
+  "answer": 3,
+  "explain": "沒戴口罩和傳染性結核病人相處**累計 8 小時**，或做**會噴痰的處置**，都要造冊追蹤。新人要照胸部 X 光。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o3",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "醫療照護相關感染（healthcare associated infection，HAI），可藉由打斷感染鏈來防止，其中包括",
+  "options": [
+   "感染源",
+   "傳染途徑",
+   "易感宿主",
+   "以上皆是"
+  ],
+  "answer": 3,
+  "explain": "感染鏈三環：**感染源、傳染途徑、易感宿主**，斷一環就好。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o4",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "醫院的中心靜脈導管血流感染率偏高，下列何種措施成果可能最好？",
+  "options": [
+   "最大面積鋪單與洗手政策",
+   "規定頸部靜脈放置與使用酒精性碘酒消毒",
+   "執行技術前洗手與規定頸部靜脈放置",
+   "訂定中心靜脈導管的 care bundle"
+  ],
+  "answer": 3,
+  "explain": "中心導管感染用**組合照護（bundle）** 最有效：洗手、最大無菌面、chlorhexidine 消毒、選好位置、每天問要不要拔。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "是組合裡的一部分",
+   "是組合裡的一部分",
+   "是組合裡的一部分",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o5",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "手部衛生是感染管制很重要的概念，歷史上發現石灰水洗手可以減少孕婦產褥熱是？",
+  "options": [
+   "Ignaz Semmelweis，1846 年",
+   "Alexandre Yersin，1894 年",
+   "Filippo Pacini，1854 年",
+   "Alexandre Fleming，1928 年"
+  ],
+  "answer": 0,
+  "explain": "**Semmelweis**：1846–47 年要醫師用含氯石灰水洗手，產褥熱大減。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "發現鼠疫桿菌",
+   "發現霍亂弧菌",
+   "發現青黴素"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o6",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "有關抗藥性細菌，何者正確？(1) 都在院內發生，不會造成國際疫情　(2) 大多數抗藥比率都在上升　(3) carbapenem 對 NDM-1 Klebsiella pneumoniae 無效　(4) 使用 fluoroquinolone 容易引發抗藥",
+  "options": [
+   "1+2",
+   "2+3+4",
+   "2+4",
+   "1+2+3"
+  ],
+  "answer": 1,
+  "explain": "抗藥菌到處在增加；**NDM-1 連 carbapenem 都能分解**；常用 fluoroquinolone 會養出抗藥菌。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "1 錯：會跨國傳",
+   "",
+   "少了 3",
+   "1 錯"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o7",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "抗生素管理團隊的成員，下列何者為非？",
+  "options": [
+   "病患",
+   "臨床藥師",
+   "醫檢師",
+   "感染科醫師"
+  ],
+  "answer": 0,
+  "explain": "抗生素管理團隊：**感染科醫師、臨床藥師、醫檢師、感管師、資訊**。病人不在團隊裡。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o8",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "如何有效抗生素管理的重要性和方式，何者為非？",
+  "options": [
+   "文化建立和監測細菌抗藥性及抗微生物製劑的適當使用",
+   "新抗生素不易研發但抗藥性細菌全世界在增加",
+   "盡量避免跟臨床醫師衝突，百利無一害，所以不需要管制後線抗生素開立",
+   "降低醫療相關感染，即可降低抗生素的使用"
+  ],
+  "answer": 2,
+  "explain": "後線抗生素**一定要管制**，該溝通就溝通。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o9",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "預防旅遊相關感染症最好的方法為何？ (1) Vaccine (2) Avoid raw food (3) Prolong vacation days (4) Hand washing",
+  "options": [
+   "1+2",
+   "1+2+3",
+   "1+2+3+4",
+   "1+2+4"
+  ],
+  "answer": 3,
+  "explain": "旅遊前：**打疫苗、不吃生食、勤洗手**、防蚊。玩久一點只會更危險。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "少了洗手",
+   "延長假期沒有用",
+   "延長假期沒有用",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o10",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者為最常見的旅遊相關感染症？",
+  "options": [
+   "流感",
+   "狂犬病",
+   "瘧疾",
+   "傳染性腹瀉"
+  ],
+  "answer": 3,
+  "explain": "最常見的旅遊感染是**腹瀉**（產毒性大腸桿菌）。最怕的是瘧疾。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "也多，但排後面",
+   "很少",
+   "危險但沒那麼多",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o11",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "有關 Zika virus(茲卡)何者為非？",
+  "options": [
+   "容易引發重症",
+   "懷孕婦女感染可能會生出小頭症的嬰兒",
+   "可能會經由無症狀的人捐血或性行為傳染",
+   "目前有亞洲型及非洲型兩型，主要流行於中南美洲的國家如巴西"
+  ],
+  "answer": 0,
+  "explain": "茲卡**多半很輕**，怕的是孕婦和 GBS。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o13",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "有關 SARS 和 MERS 之敘述，何者為非？",
+  "options": [
+   "SARS 的起源來自蝙蝠，MERS 的起源來自駱駝",
+   "是 RNA 病毒",
+   "兩者都由 corona-Virus 感染引起",
+   "兩者皆是社區感染，沒有院內感染"
+  ],
+  "answer": 3,
+  "explain": "SARS、MERS **很多是院內感染**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o14",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "有關茲卡病毒(Zika virus)的敘述，下列何者為非？",
+  "options": [
+   "茲卡病毒亦會引起 Guillain-Barre syndrome",
+   "茲卡病毒 1947 年先在烏干達的獼猴身上發現，1952 年才確認有人感染",
+   "茲卡病毒會造成孕婦生出“小頭症”的嬰兒",
+   "茲卡病毒是經由班蚊叮咬傳染",
+   "茲卡病毒與登革熱病毒是不同科的病毒"
+  ],
+  "answer": 4,
+  "explain": "茲卡和登革熱都是**黃病毒科**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "原題的 B 寫「1947 年在亞洲、非洲發現感染個案」。1947 年是在猴子身上找到，所以改對。"
+ },
+ {
+  "id": "ai-infc-o15",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者不是 spirochetal infection？",
+  "options": [
+   "Scrub typhus",
+   "Syphilis",
+   "Lyme disease",
+   "Leptospirosis",
+   "以上皆非螺旋體"
+  ],
+  "answer": 0,
+  "explain": "**恙蟲病是立克次體**。螺旋體三個：梅毒、萊姆病、勾端螺旋體。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-infc-o16",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列何者較不會有 relative bradycardia？",
+  "options": [
+   "Pseudomonas aeruginosa sepsis",
+   "Typhoid fever",
+   "Staphylococcus aureus cellulitis",
+   "Legionella infection"
+  ],
+  "answer": 2,
+  "explain": "發燒但心跳不快（相對性徐脈）：**傷寒、退伍軍人症、恙蟲病、登革熱、藥物熱**。一般的皮膚感染心跳會跟著快。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "可能",
+   "典型",
+   "",
+   "典型"
+  ]
+ },
+ {
+  "id": "ai-infc-o18",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列藥物何者可用來治療 MRSA 感染？",
+  "options": [
+   "Meropenem",
+   "Cefazolin",
+   "Vancomycin",
+   "Penicillin"
+  ],
+  "answer": 2,
+  "explain": "MRSA 用 **vancomycin**、teicoplanin、linezolid、daptomycin。一般 β-lactam 都沒用。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "沒用",
+   "沒用",
+   "",
+   "沒用"
+  ]
+ },
+ {
+  "id": "ai-infc-o19",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列情況何者必須使用抗生素治療？",
+  "options": [
+   "患者發燒但只有一套血液培養長出革蘭氏染色陰性桿菌",
+   "腹瀉患者自糞便培養找到 MRSA",
+   "生命徵象，意識狀態皆與平常一樣，但尿袋中小便呈現紫色",
+   "中暑體溫居高不下，血壓偏低意識不清"
+  ],
+  "answer": 0,
+  "explain": "發燒又有**血液培養長革蘭氏陰性菌，一套就算數**。只有菌住著、沒有感染，不用治。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "糞便有 MRSA 多半只是住著，不能只靠這個就說是腸炎",
+   "紫尿袋，換尿管就好",
+   "是熱，要降溫"
+  ],
+  "note": "原本的答案寫 B。血液長出革蘭氏陰性桿菌，就算只有一套也幾乎都是真的感染，要馬上治，所以改成 A。"
+ },
+ {
+  "id": "ai-infc-o20",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列致病菌與治療用抗生素，何者配對適當？",
+  "options": [
+   "退伍軍人桿菌–Amoxicillin/Clavulanate",
+   "非傷寒沙門氏菌–Cefazolin",
+   "肺炎黴漿菌–Ceftriaxone",
+   "勾端螺旋體–Penicillin"
+  ],
+  "answer": 3,
+  "explain": "勾端螺旋體：輕的 doxycycline，重的 **penicillin 或 ceftriaxone**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "在細胞裡，用 macrolide 或 quinolone",
+   "在細胞裡，用 ceftriaxone 或 quinolone",
+   "沒有細胞壁，用 macrolide 或 doxycycline",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o21",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "一位 18 歲男性經匿名篩檢驗出 HIV 感染，CD4 482、病毒量 62,804，請問下列何者正確？",
+  "options": [
+   "若病人口腔有 candida，應視為發病的 AIDS condition",
+   "病人沒有症狀則不需治療",
+   "病人有意願即可以開始使用抗病毒藥物治療",
+   "台灣目前最常見的 HIV 傳染途徑為靜脈藥癮者共用針頭所致"
+  ],
+  "answer": 2,
+  "explain": "HIV **不管 CD4 多少，都建議馬上開始吃藥**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "**食道**念珠菌才算 AIDS，口腔不算",
+   "沒症狀也要治",
+   "",
+   "主要是**性行為**"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o22",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "30 歲男性發燒數日、扁桃腺化膿、淋巴腫，抗生素反應不佳，懷疑 acute HIV syndrome。以下何者錯誤？",
+  "options": [
+   "可能是兩三周前的無防護性行為導致",
+   "通常此時病人 CD4 極低易有伺機性感染，病毒量及高具有高度傳染性",
+   "此時 anti-HIV(ELISA)和是 western blot 檢查可能為陰性，但加有 P24 Ag 檢查的第四代 anti-HIV 則可能為陽性",
+   "若不治療大多數病人也會自行痊癒進入臨床無症狀的潛伏期"
+  ],
+  "answer": 1,
+  "explain": "急性期**病毒量最高、最會傳**，但 CD4 只是暫時掉，多半不會低到伺機感染。要驗**抗原抗體（四代）或病毒量**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o23",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "34 歲 HIV 感染者兩年沒有追蹤和服藥，CD4 62、病毒量 180,000。以下何者最正確？",
+  "options": [
+   "若病人眼睛突然發紅視力模糊，可能為 CMV retinitis，需使用 ganciclovir 治療",
+   "病人需使用口服 fluconazole 預防 Pneumocystis Jiroveci Pneumonia(PJP)感染至 CD4> 200/µL 為止",
+   "若病人頭痛意識不清腦壓升高，可能為 cryptococcal meningitis。需使用 amphotericin B 治療，並且積極使用降腦壓藥物與類固醇改善腦壓",
+   "應盡速使用以兩種 NNRTIs(Non-nucleoside Reverse Transcriptase Inhibitors)加上另外一種抗病毒藥物的雞尾酒療法(Highly active antiretroviral therapy：HAART)"
+  ],
+  "answer": 0,
+  "explain": "CD4 <50 眼睛看不清：**CMV 視網膜炎**，用 ganciclovir。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "PJP 預防用 **TMP-SMX**",
+   "隱球菌腦膜炎**不用類固醇**，靠腰椎穿刺放水降壓",
+   "要兩種 **NRTI** 加一種（多半是 INSTI）"
+  ],
+  "note": "回憶版答案寫 C，但隱球菌腦膜炎用類固醇反而有害（CryptoDex 試驗）；A 是標準處置，改成 A。CMV 視網膜炎多半不紅不痛，題幹的「發紅」不典型。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o71",
+  "source": "歷屆考古 106",
+  "num": 34,
+  "stem": "關於 HIV 感染以下何者為非？",
+  "options": [
+   "未防護的陰道性行為感染 HIV 的機會比肛門性行為要低",
+   "空窗期是指已被感染但因抗體尚未產生故檢驗不出，此時具有傳染力",
+   "Acute HIV syndrome 往往於暴露後數日產生，症狀類似感冒通常會自我緩解",
+   "與 HIV 感染者一同用餐並不會被感染 HIV"
+  ],
+  "answer": 2,
+  "explain": "急性 HIV 症狀在暴露後 **2–4 週**，不是幾天。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o72",
+  "source": "歷屆考古 106",
+  "num": 35,
+  "stem": "40 歲 HIV 感染者兩年未追蹤，CD4 58。以下何者不正確？",
+  "options": [
+   "病人身上有咖啡色微凸起斑塊可能是 kaposi’s sarcoma，是與曾感染 HHV6 有關",
+   "若病人眼睛突然發紅視力模糊，可能為 CMV retinitis，需使用 ganciclovir 治療",
+   "若病人頭痛意識不清腦壓升高，可能為 cryptococcal meningitis，需使用 amphotericin B + flucytosine 治療",
+   "若病患持續發燒，身上有似小火山口的皮膚病灶，可能為 penicillium marneffei 感染，需使用 amphotericin B 治療"
+  ],
+  "answer": 0,
+  "explain": "Kaposi 肉瘤是 **HHV-8**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o73",
+  "source": "歷屆考古 106",
+  "num": 36,
+  "stem": "45 歲男性 HIV，CD4 110、病毒量 171,854，HBsAg 陽性、anti-HCV 陰性。用藥何者正確？",
+  "options": [
+   "建議使用 Triumeq（Abacavir/Emtricitabine/Dolutegravir）治療",
+   "建議使用 Odefsey（Tenofovir-TAF/Emtricitabine/Rilpivirine）治療",
+   "若病人已有 opportunistic infection 如 cryptococcal meningitis 須盡快在兩週內開始給予 antiretroviral therapy",
+   "需使用 TMP-SMX 1#qd 作為 Pneumocystis jiroveci pneumonia 之 prophylaxis"
+  ],
+  "answer": 3,
+  "explain": "CD4 <200 要用 **TMP-SMX 每天一顆**預防 PJP。有 B 肝，藥裡要有 tenofovir。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "沒有 tenofovir，不夠治 B 肝",
+   "病毒量 >100,000 不能用 rilpivirine",
+   "隱球菌腦膜炎要**等 4–6 週**再開始",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o30",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "In the epidemiologic history “TOCC”, what does T mean?",
+  "options": [
+   "Transportation",
+   "Travel",
+   "Translocation",
+   "Transit"
+  ],
+  "answer": 1,
+  "explain": "問診 TOCC：**旅遊（Travel）、職業、接觸、群聚**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "不是",
+   "",
+   "不是",
+   "不是"
+  ],
+  "zh": "感染症問診的 TOCC，T 是什麼？",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o40",
+  "source": "歷屆考古 104",
+  "num": 8,
+  "stem": "目前台灣市面上的抗生素中，下列何者治療 methicillin-resistant Staphylococcus aureus（MRSA）感染失敗率最高？",
+  "options": [
+   "Beta-lactam",
+   "Quinolone",
+   "Aminoglycoside",
+   "oxazolidone"
+  ],
+  "answer": 0,
+  "explain": "MRSA 的 PBP2a 讓**所有傳統 β-lactam** 都抓不住。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "有時有效",
+   "有時有效",
+   "linezolid 有效"
+  ],
+  "note": "例外：ceftaroline 是能抓 PBP2a 的頭孢。"
+ },
+ {
+  "id": "ai-infc-o46",
+  "source": "歷屆考古 104",
+  "num": 18,
+  "stem": "有關敗血症指引（Surviving Sepsis Campaign 2016），下列何者錯誤？",
+  "options": [
+   "如果輸液和升壓劑都給夠了，血壓還是穩不住，可以考慮靜脈注射 hydrocortisone 每天 200 mg（例如 50 mg every 6 hours）",
+   "給予休克病人體液補充時，需矯正至病人：內頸靜脈中央靜脈導管壓力值約 8-12 mmHg，或 SevO2 值大於 72%，乃為最佳之生理狀況",
+   "只要高度懷疑病人有敗血症，在做完必要的培養之後，越早使用適當劑量的抗生素治療，病人的預後(Prognosis)將會越有機會改善",
+   "Polymyxin B 的透析(hemoperfusion, clearing endotoxemia)治療，可以清除革蘭氏陰性及革蘭氏陽性細菌的血流感染"
+  ],
+  "answer": 3,
+  "explain": "Polymyxin B 血液灌洗**沒有證明降低死亡**，也不能清掉菌血症。敗血症：1 小時內抗生素、30 mL／kg 輸液、MAP ≥65。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "note": "原題的 A 寫「一到院血壓不好就先給類固醇」，不是 2016 年版的建議，所以改對。2021 年版也不再要求用 CVP 或 ScvO₂ 當目標（選項 B 是舊的講法），改看乳酸和微血管回填。"
+ },
+ {
+  "id": "ai-infc-o48",
+  "source": "歷屆考古 104",
+  "num": 20,
+  "stem": "下列敘述何者錯誤？",
+  "options": [
+   "Scrub typhus 流行於東南亞、中國等地，和 flea 叮咬有關；治療以 ampicillin、gentamicin、TMP-SMX 最有效",
+   "侵入性念珠菌感染(invasive candidiasis)可以使用 candida score 來判斷病人發生問題的危險性高 (>3)或低，但其實臨床上還有一些其他的臨床因素，如果存在的話，仍然會讓病人容易得到 invasive candidiasis",
+   "肺炎鏈球菌或結核菌造成的腦膜炎，可以考慮加入靜脈類固醇改善預後",
+   "Necrotizing fasciitis 如果與接觸海洋生物有關連，需考慮 Vibrio vulnificus 為感染源，當然也要盡快安排做清瘡"
+  ],
+  "answer": 0,
+  "explain": "恙蟲病是**恙蟎幼蟲**咬的，有焦痂，用 **doxycycline**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o49",
+  "source": "歷屆考古 104",
+  "num": 21,
+  "stem": "有關炭疽病的感染，下列何者不正確？",
+  "options": [
+   "最常見的相關感染，很罕見職業接觸的傷口感染，大多以恐怖攻擊產生的死傷為主，而且有人傳人造成的感染案例，被文獻報導到",
+   "炭疽病細菌的包子，可以被製作為生化武器，以吸入型態攻擊敵人，且死亡率剖高，但是部會有人傳人接觸感染狀況產生",
+   "吸入型炭疽病的初期臨床表現，很類似感冒症狀，但很快地會演變成呼吸衰竭；休克；及出血性縱膈腔發炎，及肋膜腔積血等嚴重併發症，Penicillin, doxycycline, ciprofloxacin 為最有效的抗生素",
+   "死亡率因感染類型的不同而有所差異"
+  ],
+  "answer": 0,
+  "explain": "炭疽**不會人傳人**；最常見是**皮膚型**（職業接觸，黑痂）；吸入型會縱膈出血、死亡率高。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o50",
+  "source": "歷屆考古 104",
+  "num": 22,
+  "stem": "下列何者不是不明熱的原因？",
+  "options": [
+   "Infection",
+   "Heat stroke",
+   "Autoimmune disease",
+   "Malignancy"
+  ],
+  "answer": 1,
+  "explain": "不明熱三大類：**感染、癌、自體免疫**。中暑是體溫過高，不是發燒。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o51",
+  "source": "歷屆考古 104",
+  "num": 23,
+  "stem": "下列何者不是 Infectious mononucleosis syndrome 的原因？",
+  "options": [
+   "EB 病毒",
+   "HIV 人類免疫缺乏病毒",
+   "Rickettsia 立克次體",
+   "CMV 巨細胞病毒"
+  ],
+  "answer": 2,
+  "explain": "像單核球增多症：**EBV、CMV、急性 HIV、弓形蟲**。立克次體不是。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o52",
+  "source": "歷屆考古 104",
+  "num": 24,
+  "stem": "缺乏脾臟的病人（asplenic patients），哪一種菌的感染風險沒有特別增加？",
+  "options": [
+   "Pseudomonas aeruginosa",
+   "Streptococcus pneumoniae",
+   "Meningococcus",
+   "H. influenzae"
+  ],
+  "answer": 0,
+  "explain": "沒脾臟怕**有莢膜的菌**：肺炎鏈球菌、腦膜炎球菌、b 型流感桿菌。要打疫苗、發燒馬上吃藥。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "有莢膜",
+   "有莢膜",
+   "有莢膜"
+  ],
+  "rep": [
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o53",
+  "source": "歷屆考古 104",
+  "num": 25,
+  "stem": "有關麻疹的敘述，何者為非？",
+  "options": [
+   "會發燒",
+   "口腔有科氏斑",
+   "只會接觸感染，不會飛沫傳染",
+   "是 RNA 病毒"
+  ],
+  "answer": 2,
+  "explain": "麻疹是**空氣傳染**，非常會傳。先有科氏斑，再從臉往下長疹。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o54",
+  "source": "歷屆考古 104",
+  "num": 26,
+  "stem": "有關狂犬病的敘述，何者為非？",
+  "options": [
+   "是人畜共通傳染疾病",
+   "又稱恐水症",
+   "是沿著血液循環在體內傳播的病毒",
+   "可打疫苗作為咬傷後預防"
+  ],
+  "answer": 2,
+  "explain": "狂犬病毒**沿著神經**往上爬到腦，不走血。咬傷後馬上沖洗 15 分鐘、打疫苗（重的加免疫球蛋白）。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o56",
+  "source": "歷屆考古 104",
+  "num": 29,
+  "stem": "有關狂犬病以下何者為非？",
+  "options": [
+   "全球性的疾病",
+   "由狂犬病病毒引起的一種急性病毒性腦脊髓炎，病後致死率高達 100%",
+   "亞洲地區發生率最高",
+   "幼童罹病所佔比率不到 10%"
+  ],
+  "answer": 3,
+  "explain": "狂犬病死的人約 **40% 是 15 歲以下**的小孩。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o62",
+  "source": "歷屆考古",
+  "num": 45,
+  "stem": "有關酒精乾洗手液對於下列哪種微生物效果上比較好？",
+  "options": [
+   "抗藥性金黃色葡萄球菌（MRSA.Methicillin-resistant Staphylococcus Aureus）",
+   "炭疽桿菌（Bacilllus anthracis）的內孢子",
+   "困難梭狀桿菌（Clostridium difficile）的內孢子",
+   "腸病毒（Enterovirus）"
+  ],
+  "answer": 0,
+  "explain": "酒精殺得掉 **MRSA**；**孢子（困難梭菌、炭疽）和沒有外套膜的病毒（腸病毒、諾羅）**要用肥皂洗手。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "孢子，要洗手",
+   "孢子，要洗手",
+   "沒有外套膜，要洗手"
+  ]
+ },
+ {
+  "id": "ai-infc-o67",
+  "source": "歷屆考古 106",
+  "num": 28,
+  "stem": "有關新冠肺炎，何者為非？",
+  "options": [
+   "為西元 2020 全世界大流行的新型冠狀病毒",
+   "是從 2003 流行於亞洲的 SARS 病毒演變而來",
+   "目前已有有效疫苗",
+   "台灣初期疫情控制主要靠邊境管制和防疫新生活"
+  ],
+  "answer": 1,
+  "explain": "SARS-CoV-2 和 2003 年的 SARS 是**親戚**，不是從它演變來的。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "ai-infc-o74",
+  "source": "歷屆考古 106",
+  "num": 40,
+  "stem": "有關 COVID-19（新冠肺炎)的效述，何者為非？",
+  "options": [
+   "是由 SARS-CoV-2 病毒所引起",
+   "為 DNA 病毒",
+   "患者可能為輕度或無症狀感染者",
+   "患者可能味覺、嗅覺異常"
+  ],
+  "answer": 1,
+  "explain": "冠狀病毒是**單股正向 RNA** 病毒。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o75",
+  "source": "歷屆考古 106",
+  "num": 41,
+  "stem": "有關 COVID-19（新冠肺炎)疫苗之效述，何者為非？",
+  "options": [
+   "是一種減毒疫苗",
+   "牛津 AZ 疫苗是以 Adeno virus 為載體",
+   "Moderna(莫德納)疫苗是一種 mRNA 疫苗",
+   "輝瑞 BNT 疫苗需打二劑"
+  ],
+  "answer": 0,
+  "explain": "新冠疫苗：**mRNA（莫德納、BNT）、腺病毒載體（AZ）、蛋白次單元**；沒有減毒的。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "ai-infc-o76",
+  "source": "歷屆考古 106",
+  "num": 42,
+  "stem": "有關 A 型流感（influenza A）歷史上的大流行，不包括下列何者？",
+  "options": [
+   "H3N3",
+   "H1N1",
+   "H2N2",
+   "H3N2"
+  ],
+  "answer": 0,
+  "explain": "A 型流感大流行：1918 **H1N1**、1957 **H2N2**、1968 **H3N2**、2009 H1N1。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "1918、2009",
+   "1957",
+   "1968"
+  ],
+  "note": "回憶版答案寫 D，但 1968 年香港流感就是 H3N2；沒有大流行過的是 H3N3，改成 A。"
+ },
+ {
+  "id": "ai-infc-o107",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "下列哪一項是主動性免疫（Active immunity）？",
+  "options": [
+   "施打預防注射（Vaccination）",
+   "胎兒經由母親胎盤得到的 IgG 抗體",
+   "嬰兒經由母乳得到的分泌性 IgA 抗體",
+   "施打抗蛇毒血清（anti-toxin）",
+   "以上皆非"
+  ],
+  "answer": 0,
+  "explain": "**打疫苗**是主動免疫，自己做抗體，慢但久。母親給的、免疫球蛋白、抗蛇毒是被動，快但短。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "",
+   "被動",
+   "被動",
+   "被動",
+   "A 是"
+  ]
+ },
+ {
+  "id": "ai-infc-o148",
+  "source": "歷屆考古",
+  "num": 38,
+  "stem": "下列何者的對應是正確的？",
+  "options": [
+   "S.aureus --- exfoliatin type A --- toxic shock syndrome",
+   "S.pyogenes --- toxic shock syndrome toxin 1（TSST-1）--- toxic shock syndrome",
+   "S.aureus --- Staphylococcal enterotoxin --- SSSS",
+   "S.pyogenes --- Streptococcal pyrogenic exotoxin --- toxic shock syndrome"
+  ],
+  "answer": 3,
+  "explain": "中毒性休克：金黃葡萄球菌 **TSST-1**、A 群鏈球菌 **SPE**。脫皮毒素（exfoliatin）是 **SSSS**。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "脫皮毒素是 SSSS",
+   "TSST-1 是金黃葡萄球菌的",
+   "腸毒素是食物中毒",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o31",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "The most useful method for diagnosis of Leptospirosis is?",
+  "options": [
+   "Stain",
+   "Culture",
+   "Antigen detection",
+   "Antibody detection",
+   "PCR"
+  ],
+  "answer": 3,
+  "explain": "勾端螺旋體最常用**抗體（MAT，兩次比）**診斷。直接找菌看時間：**第一週驗血**，一週後改**驗尿**（PCR、培養）。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "看不清楚",
+   "慢，要幾週",
+   "少用",
+   "",
+   "很有用，但要看時間：第一週驗血，之後驗尿"
+  ],
+  "zh": "勾端螺旋體病最有用的診斷方法是？",
+  "ozh": [
+   "染色",
+   "培養",
+   "抗原",
+   "抗體",
+   "PCR"
+  ],
+  "rep": [
+   "歷屆考古 104",
+   "歷屆考古 106"
+  ]
+ },
+ {
+  "id": "ai-infc-o34",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列敘述何者正確？",
+  "options": [
+   "病人如果感染後，出現 Disseminated intravascular coagulation (DIC)，或 Adult onset respiratory disease syndrome(ARDS)，會產生很易出血，乏尿，嚴重低血氧的併發症，增加死亡率。",
+   "Sepsis-related organ failure assessment(SOFA)score 主要的用處，乃是評估不同時間的分數，如果增加超過兩分。死亡率也會遽增",
+   "Quick SOFA score，應用於急診病人是否有 systemic sepsis 的評估，頗為方便。",
+   "以上皆正確"
+  ],
+  "answer": 3,
+  "explain": "敗血症看 **SOFA 增加 ≥2 分**；急診先用 qSOFA（意識、呼吸 ≥22、收縮壓 ≤100）。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "note": "2021 年指引不建議**只**用 qSOFA 篩檢，因為會漏掉。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "ai-infc-o41",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "下列何者情況需考慮停用抗生素？",
+  "options": [
+   "抑制骨隨功能或誘發抗體",
+   "懷疑藥物不良反應引起的發燒（drug fever）",
+   "僅有細菌移生而沒有感染",
+   "以上皆是停用抗生素的時機"
+  ],
+  "answer": 3,
+  "explain": "停抗生素的理由：**副作用、藥物熱、只有菌住著沒感染**、療程夠了。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "ai-infc-o47",
+  "source": "歷屆考古 104",
+  "num": 19,
+  "stem": "關於腦膜炎，下列何者錯誤？",
+  "options": [
+   "最常見的致病細菌菌種還是以 Streptococcus pneumoniae 為主，其次是 Klebsiella pneumonia or Haemophilus influenza",
+   "如果是黴菌造成的腦膜炎，以 Aspergillus 或者是 Zygomycetes species 比較多，且通常還會合併肺部的感染",
+   "台灣地區是肺結核的高流行區域，故需小心相關感染，其慢性中樞神經感染，牽涉的病灶部位，以顱底部(skull base)的大腦皮質為主",
+   "腦脊髓液的乳酸(lactic acid)濃度，有助於分辨感染病毒或是其他類病原菌的腦膜炎"
+  ],
+  "answer": 1,
+  "explain": "黴菌腦膜炎最多是**隱球菌（Cryptococcus）**，不是麴菌。",
+  "tags": [
+   "感染控制、結核、愛滋和人畜共通"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ]
  }
 ]

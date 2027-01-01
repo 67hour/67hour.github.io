@@ -136,5 +136,1160 @@
    "太細。",
    ""
   ]
+ },
+ {
+  "id": "mk-frac-o13",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "Hyaline cartilage中的collagen fiber主為第幾型？",
+  "options": [
+   "Type I",
+   "Type II",
+   "Type IX",
+   "Type X"
+  ],
+  "answer": 1,
+  "explain": "透明軟骨是**第二型**膠原蛋白；骨頭、肌腱是第一型。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "骨、肌腱、皮膚",
+   "",
+   "少量",
+   "肥大區才有"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o19",
+  "source": "歷屆考古",
+  "num": 10,
+  "stem": "骨的組成何者為誤？",
+  "options": [
+   "Organic phase佔了35-40%，其中matrix就佔了98%",
+   "Inorganic phase佔了60%，其中主要為Hydroxyapatite佔了95%",
+   "細胞在organic phase中的2%，其中製造骨頭的細胞稱為osteocytes",
+   "Osteoclasts負責吸收骨骼"
+  ],
+  "answer": 2,
+  "explain": "造骨的是 **osteoblast**；osteocyte 是住在骨頭裡的老細胞。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o20",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "關節軟骨又稱為Hyaline cartilage其組成成分下列何者所佔的比例最高？",
+  "options": [
+   "Collagen fiber",
+   "Proteoglycans",
+   "Chondrocytes",
+   "Water"
+  ],
+  "answer": 3,
+  "explain": "關節軟骨最多的是**水（65–80%）**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "約一到兩成",
+   "約一成",
+   "不到 5%",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o71",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "Collagen orientation is parallel to the joint surface in what articular cartilage zone?",
+  "options": [
+   "Superficial",
+   "Middle",
+   "Deep",
+   "Diagonal",
+   "Calcified"
+  ],
+  "answer": 0,
+  "explain": "軟骨**表層**膠原和表面**平行**（抗剪力），深層垂直（抗壓）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "斜的",
+   "垂直",
+   "不是正式分層",
+   "鈣化了"
+  ],
+  "zh": "膠原纖維和關節面平行的是哪一層？",
+  "ozh": [
+   "表層",
+   "中層",
+   "深層",
+   "斜層",
+   "鈣化層"
+  ]
+ },
+ {
+  "id": "mk-frac-o17",
+  "source": "歷屆考古",
+  "num": 8,
+  "stem": "皮質骨由無數個osteon所形成，其中心有血管通道稱為",
+  "options": [
+   "Volkmann’s canal",
+   "Haversian canal",
+   "Howship’s lacuna",
+   "Lacuna"
+  ],
+  "answer": 1,
+  "explain": "一個骨元中心的血管通道：**哈氏管（Haversian canal）**；橫的是 Volkmann 管。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "橫的，連接骨元",
+   "",
+   "是破骨細胞咬的凹洞",
+   "是骨細胞住的洞"
+  ]
+ },
+ {
+  "id": "mk-frac-o159",
+  "source": "歷屆考古 100",
+  "num": 10,
+  "stem": "在骨小樑中可見到osteoclast位於何lacuna?",
+  "options": [
+   "Howship’s",
+   "Haversian’s",
+   "Volkmann’s",
+   "Hawshin’s"
+  ],
+  "answer": 0,
+  "explain": "破骨細胞咬出的凹洞：**Howship 凹**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "是骨元中心管",
+   "是橫的管",
+   "沒有這個"
+  ]
+ },
+ {
+  "id": "mk-frac-o12",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Osteoblast 製造出的有機物稱為 osteoid，要經過礦物化才會變成骨組織，過程中需要哪一種維生素？",
+  "options": [
+   "維他命A",
+   "維他命C",
+   "維他命D",
+   "維他命E"
+  ],
+  "answer": 2,
+  "explain": "類骨質要變硬需要**維生素 D**（鈣、磷）。缺了是佝僂症、軟骨症。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "看視力",
+   "做膠原蛋白用",
+   "",
+   "抗氧化"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o14",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "骨骼礦物是以calcium hydroxyapatite的形式存在，其分子式為：",
+  "options": [
+   "Ca₁₀(PO₄)₆(OH)₃",
+   "Ca₁₀(PO₆)₄(OH)₂",
+   "Ca₁₀(PO₄)₆(OH)₂",
+   "Ca₁₀(POH₄)₆(OH)₂"
+  ],
+  "answer": 2,
+  "explain": "骨頭的礦物是 **Ca₁₀(PO₄)₆(OH)₂**（hydroxyapatite）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "OH 是 2 個",
+   "磷酸根是 PO₄，有 6 個",
+   "",
+   "磷酸根寫錯了"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o147",
+  "source": "歷屆考古 100",
+  "num": 77,
+  "stem": "Which of the following stages of fracture healing involves endochondral ossification?",
+  "options": [
+   "Inflammatory phase",
+   "Soft callus phase",
+   "hard callus phase",
+   "remodeling phase"
+  ],
+  "answer": 2,
+  "explain": "軟骨痂先長軟骨，**變硬骨痂時靠軟骨內骨化**變成編織骨。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "是血腫、發炎",
+   "是長出軟骨",
+   "",
+   "編織骨換成板狀骨"
+  ],
+  "zh": "骨折癒合哪一期靠軟骨內骨化？",
+  "ozh": [
+   "發炎期",
+   "軟骨痂期",
+   "硬骨痂期",
+   "重塑期"
+  ],
+  "note": "原本的答案寫 B（軟骨痂期）；軟骨是在軟骨痂期長出來，但「骨化」發生在轉成硬骨痂時，所以改成 C。"
+ },
+ {
+  "id": "mk-frac-o134",
+  "source": "歷屆考古 100",
+  "num": 61,
+  "stem": "有關小兒骨折的再塑，下列敘述何者為非?",
+  "options": [
+   "Rotational deformity can remodel, but the amount is controversial.",
+   "Remodeling potential is greater if the plane of the deformity is perpendicular to the major plane of motion of the adjacent joint.",
+   "Fast-growing physis has greater remodeling potential.",
+   "Remodeling potential is greater if the fracture near the growth plate."
+  ],
+  "answer": 1,
+  "explain": "小孩**靠近生長板、和關節活動同一個平面**的歪，最會自己長直；轉歪不會。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於小兒骨折再塑，哪句不對？",
+  "ozh": [
+   "旋轉變形能不能再塑有爭議",
+   "變形平面和關節主要活動平面垂直時，再塑較好",
+   "長得快的生長板再塑能力較好",
+   "靠近生長板再塑較好"
+  ]
+ },
+ {
+  "id": "mk-frac-o133",
+  "source": "歷屆考古 100",
+  "num": 60,
+  "stem": "有關小兒骨骼的特殊性，下列敘述何者正確?",
+  "options": [
+   "關節軟骨很厚，因此X光較易顯像。",
+   "骨外膜很厚，癒合很快，",
+   "較少的骨膠原，較易發生骨折",
+   "韌帶軟骨骼柔弱，較容易發生脫臼。"
+  ],
+  "answer": 1,
+  "explain": "小孩**骨膜厚**，好得快、常只裂一邊（青枝骨折）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "軟骨 X 光看不到",
+   "",
+   "膠原比較多，比較軟",
+   "韌帶比骨頭強，先斷骨頭"
+  ],
+  "note": "回憶版答案寫 C，但小孩骨頭的特點是骨膜厚、癒合快，改成 B。"
+ },
+ {
+  "id": "mk-frac-o15",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "打籃球造成右脛骨旋轉性（螺旋形）骨折，受傷當時脛骨承受何種力量？",
+  "options": [
+   "張力與壓力",
+   "剪力與張力",
+   "剪力、張力與壓力",
+   "剪力與壓力"
+  ],
+  "answer": 2,
+  "explain": "扭斷時同時有**剪力、張力、壓力**，所以是螺旋形。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "少了剪力",
+   "少了壓力",
+   "",
+   "少了張力"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o140",
+  "source": "歷屆考古 100",
+  "num": 67,
+  "stem": "Which of the following is TRUE?",
+  "options": [
+   "Insufficiency fractures are breaks in abnormal bone under normal force",
+   "Insufficiency fractures are breaks in normal bone under abnormal force",
+   "Fatigue fracture is due to abnormal stress applied to abnormal bone",
+   "Metatarsal insufficiency fracture is termed march fracture"
+  ],
+  "answer": 0,
+  "explain": "**Insufficiency**：骨頭不好、力量正常；**fatigue**：骨頭正常、力量太多次。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "這是 fatigue",
+   "fatigue 是正常骨頭",
+   "行軍骨折是 fatigue"
+  ],
+  "zh": "哪句對？",
+  "ozh": [
+   "insufficiency fracture 是異常的骨頭在正常力量下斷",
+   "insufficiency fracture 是正常骨頭在異常力量下斷",
+   "fatigue fracture 是異常力量加在異常骨頭",
+   "蹠骨 insufficiency fracture 叫行軍骨折"
+  ]
+ },
+ {
+  "id": "mk-frac-o16",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "20 歲新兵接受 3 週長跑體能訓練中，發生右股骨下端橫向骨折，診斷可能為：",
+  "options": [
+   "肌腱炎",
+   "疲勞性骨折",
+   "骨腫瘤",
+   "骨髓炎"
+  ],
+  "answer": 1,
+  "explain": "新兵突然跑很多，正常骨頭**累到裂**：疲勞性骨折（行軍骨折）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "不會骨折",
+   "",
+   "沒有腫瘤徵象",
+   "沒有發燒"
+  ]
+ },
+ {
+  "id": "mk-frac-o176",
+  "source": "歷屆考古 100",
+  "num": 62,
+  "stem": "An elderly woman presented to the emergency room with hip pain after a fall on standing height. An anteroposterior hip radiography of the patient showed subtrochanteric fracture. Which of the following is the MOST likely diagnosis？",
+  "options": [
+   "Greenstick fracture",
+   "Fatigue fracture",
+   "Insufficiency fracture",
+   "Pathological fracture"
+  ],
+  "answer": 2,
+  "explain": "老人**站著跌倒**就斷：骨質疏鬆的不足性骨折。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "小孩才有",
+   "正常骨頭、太多次",
+   "",
+   "通常指腫瘤"
+  ],
+  "zh": "老婦人從站立高度跌倒後髖部痛，X 光是轉子下骨折。最可能是哪一種？",
+  "ozh": [
+   "青枝骨折",
+   "疲勞性骨折",
+   "不足性骨折",
+   "病理性骨折"
+  ]
+ },
+ {
+  "id": "mk-frac-o173",
+  "source": "歷屆考古 100",
+  "num": 44,
+  "stem": "關於開放性骨折（open fracture），下列敘述何者錯誤？",
+  "options": [
+   "依 Gustilo-Anderson 分類，傷口大於 10 公分且合併嚴重軟組織及血管損傷，屬於第 II 型",
+   "病人送達急診室時，應立即給予適當的抗生素",
+   "較大傷口應儘速至手術室徹底清洗及清創，不建議在急診室探查傷口",
+   "第 I 型傷口通常可初級縫合，第 III 型則不應初級縫合"
+  ],
+  "answer": 0,
+  "explain": "Gustilo：I **<1 公分**、II 1–10 公分、**III >10 公分或組織爛、血管斷**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "mk-frac-o63",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "About open fracture treatment, which is wrong?",
+  "options": [
+   "Gustilo open fracture classification: type III wound is more than 10 cm",
+   "Skeletal stabilization",
+   "Antibiotics impregnated beads are not helpful",
+   "Antibiotics treatment as early as possible",
+   "Meticulous debridement and irrigation"
+  ],
+  "answer": 2,
+  "explain": "抗生素珠子（局部放）**有幫助**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "開放性骨折的處理，哪句錯？",
+  "ozh": [
+   "第三型傷口大於 10 公分",
+   "骨骼固定",
+   "含抗生素的珠子沒有幫助",
+   "越早給抗生素越好",
+   "仔細清創和沖洗"
+  ]
+ },
+ {
+  "id": "mk-frac-o61",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "Which is not an indication for emergency operation in orthopedic injury?",
+  "options": [
+   "Compartment syndrome",
+   "Popliteal artery injury",
+   "Open fracture type 2",
+   "Knee dislocation",
+   "Intertrochanteric closed fracture"
+  ],
+  "answer": 4,
+  "explain": "不能等：**腔室症候群、膕動脈傷、開放性、膝脫臼**。轉子間骨折可以等一兩天。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪個不是骨科急診手術的適應症？",
+  "ozh": [
+   "腔室症候群",
+   "膕動脈損傷",
+   "第二型開放性骨折",
+   "膝關節脫臼",
+   "閉鎖性轉子間骨折"
+  ]
+ },
+ {
+  "id": "mk-frac-o34",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "年輕人femoral neck fracture ORIF及open fracture處理的黃金期是？",
+  "options": [
+   "3天",
+   "24小時",
+   "6小時",
+   "2星期"
+  ],
+  "answer": 2,
+  "explain": "年輕人股骨頸骨折、開放性骨折：越快越好，考古答**6 小時**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "太晚",
+   "現在多說 24 小時內也可以",
+   "",
+   "太晚"
+  ],
+  "note": "現在的說法：開放性骨折最重要的是**一小時內給抗生素**。清創的時間看嚴重度：很髒或沒血流的**馬上**，高能量的 12 小時內，其他 24 小時內。",
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o38",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "28 歲男性左小腿脛骨骨折，石膏固定後回家，左下肢疼痛難忍而且感覺異常，回到急診。最先要做什麼？",
+  "options": [
+   "開刀固定手術",
+   "筋膜切開術",
+   "切開石膏",
+   "冰敷止痛消腫"
+  ],
+  "answer": 2,
+  "explain": "打石膏後越來越痛、麻：先**把石膏和裡面的棉都剪開**，沒好就切筋膜。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "不是第一步",
+   "拆開沒好再做",
+   "",
+   "冰會更缺血"
+  ]
+ },
+ {
+  "id": "mk-frac-o64",
+  "source": "歷屆考古 102",
+  "num": 4,
+  "stem": "Which of the following about compartment syndrome is wrong?",
+  "options": [
+   "Needs emergent wound closure",
+   "Pain, pallor, paralysis, paresthesia, pulselessness",
+   "An air splint may cause compartment syndrome",
+   "Tibial shaft fracture has a higher incidence",
+   "Reperfusion injury of an ischemic limb may cause it"
+  ],
+  "answer": 0,
+  "explain": "腔室症候群要**打開**傷口，不能縫起來。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於腔室症候群，哪句錯？",
+  "ozh": [
+   "需要緊急把傷口縫合",
+   "5P：痛、白、癱、麻、沒脈搏",
+   "充氣夾板可能造成",
+   "脛骨幹骨折較常發生",
+   "缺血肢體再灌流可能造成"
+  ],
+  "note": "回憶版題幹不完整、答案寫 B；依內容補成「何者錯」，錯的是 A。"
+ },
+ {
+  "id": "mk-frac-o39",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "哪一種骨折併發症與所述骨折部位的關聯性不大？",
+  "options": [
+   "Fat embolism－Femoral shaft fracture",
+   "Avascular necrosis－Femoral neck fracture",
+   "Compartment syndrome－Intertrochanteric fracture",
+   "Hypovolemic shock－Pelvic fracture"
+  ],
+  "answer": 2,
+  "explain": "腔室症候群最常在**小腿、前臂**，轉子間很少。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o40",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "有關骨盆骨折的敘述，下列何者為非？",
+  "options": [
+   "骨盆骨折最危險的併發症為出血（hemorrhage）",
+   "骨盆骨折病患死亡最常見的原因是因為腹部同時傷害（abdominal injury）",
+   "約15%骨盆骨折病患合併泌尿生殖系統傷害（urologic injuries）",
+   "在男性骨盆骨折病患者尿道口有出血時，施行逆行膀胱尿道攝影（retrograde cystourethrogram）可診斷尿道受傷與否"
+  ],
+  "answer": 1,
+  "explain": "骨盆骨折死最多是**流血**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o62",
+  "source": "歷屆考古 102",
+  "num": 2,
+  "stem": "About orthopedic injury, which is not correct?",
+  "options": [
+   "Distal radius fracture: femoral nerve injury",
+   "Posterior hip dislocation: sciatic nerve injury",
+   "Knee dislocation: peroneal nerve injury",
+   "Tibial shaft fracture: compartment syndrome",
+   "Proximal tibial fracture: popliteal artery injury"
+  ],
+  "answer": 0,
+  "explain": "橈骨遠端傷的是**正中神經**，股神經在大腿。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "骨科傷害，哪個配對不對？",
+  "ozh": [
+   "橈骨遠端骨折：股神經",
+   "髖後脫臼：坐骨神經",
+   "膝脫臼：腓神經",
+   "脛骨幹骨折：腔室症候群",
+   "脛骨近端骨折：膕動脈"
+  ]
+ },
+ {
+  "id": "mk-frac-o37",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "長骨骨折可併發脂肪栓塞，下列哪一項不是診斷脂肪栓塞的主要症狀？",
+  "options": [
+   "胸痛",
+   "呼吸困難",
+   "意識混亂",
+   "胸壁皮下點狀出血"
+  ],
+  "answer": 0,
+  "explain": "脂肪栓塞三徵：**喘、糊塗、腋下胸口小紅點**。胸痛不是。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o172",
+  "source": "歷屆考古 100",
+  "num": 43,
+  "stem": "20 歲機車騎士左側股骨骨折住院，隔天呼吸加快、神智不清，PaO₂ 55 mmHg、體溫 38 ℃，皮膚出現斑點狀出血。最可能的診斷是？",
+  "options": [
+   "脂肪栓塞症候群（Fat embolism syndrome）",
+   "腔室症候群（Compartment syndrome）",
+   "無法認定的頭受傷（Unrecognized head trauma）。",
+   "肺炎"
+  ],
+  "answer": 0,
+  "explain": "骨折隔天**喘、神智不清、小紅點**：脂肪栓塞。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "是小腿很痛",
+   "不會有出血點",
+   "不會這麼快"
+  ]
+ },
+ {
+  "id": "mk-frac-o36",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "術後發生肺部栓塞的危險因素，不包括下列何項？",
+  "options": [
+   "漫長的手術過程",
+   "病人術後長久不動",
+   "肥胖病人",
+   "長期未進食"
+  ],
+  "answer": 3,
+  "explain": "肺栓塞：**手術久、躺著不動、胖、老、癌**。沒吃飯不算。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-frac-o65",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "Which is the early complication of tibial plateau fracture?",
+  "options": [
+   "Surgical site infection",
+   "Nonunion",
+   "Malunion",
+   "Knee joint stiffness",
+   "Post-traumatic osteoarthritis"
+  ],
+  "answer": 0,
+  "explain": "早期是**感染**；不癒合、長歪、僵硬、關節炎都是晚期。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "晚期",
+   "晚期",
+   "晚期",
+   "晚期"
+  ],
+  "zh": "脛骨平台骨折的早期併發症是？",
+  "ozh": [
+   "手術部位感染",
+   "不癒合",
+   "癒合不良",
+   "膝關節僵硬",
+   "創傷後關節炎"
+  ]
+ },
+ {
+  "id": "mk-frac-o32",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "下列何者不是 fracture treatment（AO）的重要原則？",
+  "options": [
+   "Anatomical reduction",
+   "Direct bone healing",
+   "Preservation of blood supply",
+   "Active-pain-free mobilization"
+  ],
+  "answer": 1,
+  "explain": "AO 四原則：**復位、穩固固定、保護血流、早點動**；直接骨癒合是結果，不是原則。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o41",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列何者為治療成人股骨幹骨折（Femoral shaft fracture）經常使用的方法？",
+  "options": [
+   "骨髓內釘（Intramedullary nail）",
+   "動態性壓迫性鋼板（Dynamic compression plate）",
+   "骨骼牽引（Skeletal traction）",
+   "外固定（External fixator）"
+  ],
+  "answer": 0,
+  "explain": "成人股骨幹：**髓內釘**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "少用",
+   "暫時用",
+   "開放性、不穩時暫時用"
+  ]
+ },
+ {
+  "id": "mk-frac-o60",
+  "source": "歷屆考古",
+  "num": 12,
+  "stem": "Forearm fracture（radial shaft or ulnar shaft fracture）手術固定的優先選擇為何？",
+  "options": [
+   "骨髓內釘",
+   "鋼板",
+   "外固定",
+   "Tension band wire"
+  ],
+  "answer": 1,
+  "explain": "前臂兩根骨頭要**鋼板**，才能恢復旋轉。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "小孩可以",
+   "",
+   "開放性才用",
+   "用在鷹嘴、髕骨"
+  ]
+ },
+ {
+  "id": "mk-frac-o18",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "骨折固定使用的石膏，何者錯誤？",
+  "options": [
+   "Plaster of Paris稱為巴黎灰泥",
+   "Plaster of Paris又稱熟石膏",
+   "也就是生石膏加水變熱後稱為熟石膏",
+   "熟石膏化學名稱為半水合硫酸鈣"
+  ],
+  "answer": 2,
+  "explain": "**生石膏加熱去水**變熟石膏；熟石膏加水才會硬，還會發熱。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 100"
+  ]
+ },
+ {
+  "id": "mk-frac-o82",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "關於elastic modulus定義，下列何者正確？",
+  "options": [
+   "Stress ÷ Strain",
+   "Force ÷ Area",
+   "Force ÷ Displacement",
+   "Stress ÷ Displacement"
+  ],
+  "answer": 0,
+  "explain": "彈性係數（Young’s modulus）＝**應力÷應變**，愈大愈硬。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "",
+   "這是應力",
+   "這是剛度",
+   "沒有這個"
+  ]
+ },
+ {
+  "id": "mk-frac-o83",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列常用骨科材料，何者Young’s modulus最大？",
+  "options": [
+   "PMMA bone cement",
+   "Titanium alloy",
+   "Stainless steel",
+   "Cobalt chrome"
+  ],
+  "answer": 3,
+  "explain": "最硬到最軟：**鈷鉻 > 不銹鋼 > 鈦 > 骨水泥**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "最軟",
+   "約不銹鋼一半，較接近骨頭",
+   "第二",
+   ""
+  ]
+ },
+ {
+  "id": "mk-frac-o84",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "下列關於ideal implant material的描述，何者為非？",
+  "options": [
+   "Chemically inert",
+   "Non-toxic to the body",
+   "Great strength",
+   "High elastic modulus"
+  ],
+  "answer": 3,
+  "explain": "太硬（彈性係數高）會**把力都扛走，骨頭變弱**（應力遮蔽）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-frac-o85",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "下列關於ideal implant material的描述，何者為非？",
+  "options": [
+   "High fatigue resistance",
+   "Absolutely corrosion-proof",
+   "Good wear resistance",
+   "Expensive"
+  ],
+  "answer": 3,
+  "explain": "理想材料：耐疲勞、不生鏽、耐磨、**便宜**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ]
+ },
+ {
+  "id": "mk-frac-o86",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "常用於骨科材料的stainless steel形式為？",
+  "options": [
+   "315L",
+   "316L",
+   "317L",
+   "318L"
+  ],
+  "answer": 1,
+  "explain": "**316L**（L＝低碳，不易生鏽）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "不是骨科常用的型號",
+   "",
+   "鉬比較多，骨科少用",
+   "不是骨科常用的型號"
+  ]
+ },
+ {
+  "id": "mk-frac-o87",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "下列何者骨科材料組合的磨耗率最低？",
+  "options": [
+   "Metal/Polyethylene",
+   "Ceramic/Polyethylene",
+   "Metal/Metal",
+   "Ceramic/Ceramic"
+  ],
+  "answer": 3,
+  "explain": "磨耗最少：**陶瓷對陶瓷**；最多是金屬對塑膠。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "最多",
+   "較少",
+   "少，但有金屬離子",
+   ""
+  ]
+ },
+ {
+  "id": "mk-frac-o78",
+  "source": "歷屆考古",
+  "num": 9,
+  "stem": "Joint contact pressure in normal or artificial joints can best be minimized by what mechanism?",
+  "options": [
+   "Increasing joint force and contact area",
+   "Increasing joint force and decreasing contact area",
+   "Decreasing joint force and contact area",
+   "Decreasing joint force and increasing contact area",
+   "Decreasing joint force only"
+  ],
+  "answer": 3,
+  "explain": "壓力＝力÷面積：**力小、面積大**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "力變大",
+   "最糟",
+   "面積變小",
+   "",
+   "還可以加大面積"
+  ],
+  "zh": "怎樣讓關節接觸壓力最小？",
+  "ozh": [
+   "增加力量和面積",
+   "增加力量、減少面積",
+   "減少力量和面積",
+   "減少力量、增加面積",
+   "只減少力量"
+  ]
+ },
+ {
+  "id": "mk-frac-o48",
+  "source": "歷屆考古 102",
+  "num": 5,
+  "stem": "Which of the following exam is MOST appropriate to evaluate tendon injury?",
+  "options": [
+   "X-rays",
+   "CT scan",
+   "Arthrography",
+   "MRI"
+  ],
+  "answer": 3,
+  "explain": "看肌腱、韌帶：**MRI**（超音波也可以）。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "看骨頭",
+   "看骨頭細節",
+   "看關節內",
+   ""
+  ],
+  "zh": "評估肌腱傷最適合的檢查？",
+  "ozh": [
+   "X 光",
+   "電腦斷層",
+   "關節攝影",
+   "MRI"
+  ]
+ },
+ {
+  "id": "mk-frac-o143",
+  "source": "歷屆考古 100",
+  "num": 70,
+  "stem": "Which of the following is TRUE about musculoskeletal imaging?",
+  "options": [
+   "Non-union fracture is defined as fracture failed to unite at 4 weeks postoperatively shown on radiographs",
+   "Prostate cancer is the most common type of osteolytic bone metastasis",
+   "CT scan can be very helpful for diagnosing anterior cruciate ligament tears",
+   "Use 3-view radiographic studies to make a diagnosis of a wrist fracture"
+  ],
+  "answer": 3,
+  "explain": "手腕骨折要照**三個角度**。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "要 6–9 個月",
+   "攝護腺是**造骨性**",
+   "要 MRI",
+   ""
+  ],
+  "zh": "哪句對？",
+  "ozh": [
+   "術後 4 週沒癒合就叫不癒合",
+   "攝護腺癌是最常見的溶骨性轉移",
+   "電腦斷層很適合診斷前十字韌帶",
+   "手腕骨折用三個角度的 X 光診斷"
+  ]
+ },
+ {
+  "id": "mk-frac-o46",
+  "source": "歷屆考古 102",
+  "num": 3,
+  "stem": "Which of the following statement is MOST correct?",
+  "options": [
+   "Greenstick fracture：two sides of a bone are broken and bent.",
+   "Bone Scintigraphy：indicates area of inflammation and bone turnover",
+   "Ultrasound：very operator independent",
+   "Radiograph：a single view X-ray can reliably diagnose cortical details"
+  ],
+  "answer": 1,
+  "explain": "骨掃描看**哪裡在發炎、在換骨**，敏感但不專一。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "只有一邊斷",
+   "",
+   "非常看操作者",
+   "至少兩張"
+  ],
+  "zh": "哪句最對？",
+  "ozh": [
+   "青枝骨折：兩側皮質都斷且彎",
+   "骨掃描：顯示發炎和骨代謝的地方",
+   "超音波：和操作者無關",
+   "X 光：一張就能可靠看清皮質"
+  ]
+ },
+ {
+  "id": "mk-frac-o68",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "Which fracture is known as lover’s fracture and Don Juan fracture?",
+  "options": [
+   "Radius bone fracture",
+   "Skull bone fracture",
+   "Tibia bone fracture",
+   "Calcaneal fracture"
+  ],
+  "answer": 3,
+  "explain": "從高處跳下，**腳跟骨（calcaneus）** 斷；要順便查脊椎。",
+  "tags": [
+   "骨折總論和要馬上處理的急症"
+  ],
+  "why": [
+   "手撐地",
+   "頭撞到",
+   "小腿撞到",
+   ""
+  ],
+  "zh": "哪個骨折叫 lover’s fracture（Don Juan fracture）？",
+  "ozh": [
+   "橈骨",
+   "頭骨",
+   "脛骨",
+   "跟骨"
+  ]
  }
 ]

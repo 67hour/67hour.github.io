@@ -113,5 +113,487 @@
    "",
    "血壓會高。"
   ]
+ },
+ {
+  "id": "fr-preg-o0",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Regarding carbohydrate metabolism in pregnancy, which of the following is correct?",
+  "options": [
+   "Fasting hypoglycemia, postprandial hypoglycemia, hyperinsulinemia",
+   "Fasting hyperglycemia, postprandial hypoglycemia, hyperinsulinemia",
+   "Fasting hypoglycemia, postprandial hyperglycemia, hyperinsulinemia",
+   "Fasting hypoglycemia, postprandial hyperglycemia, hypoinsulinemia"
+  ],
+  "answer": 2,
+  "explain": "懷孕要把糖留給寶寶：**空腹血糖低、飯後血糖高、胰島素多**但沒那麼聽話（胎盤的 hPL）。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "飯後會高",
+   "空腹是低",
+   "",
+   "胰島素是多"
+  ],
+  "zh": "懷孕的醣類代謝，哪一個對？",
+  "ozh": [
+   "空腹低、飯後低、胰島素高",
+   "空腹高、飯後低、胰島素高",
+   "空腹低、飯後高、胰島素高",
+   "空腹低、飯後高、胰島素低"
+  ]
+ },
+ {
+  "id": "fr-preg-o1",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which of the following is decreased in pregnancy?",
+  "options": [
+   "Respiratory rate",
+   "Tidal volume",
+   "Functional residual capacity",
+   "Inspiratory capacity"
+  ],
+  "answer": 2,
+  "explain": "子宮把橫膈往上頂：**FRC 變少**；潮氣容積變大，呼吸次數差不多，所以會有點呼吸性鹼。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "不太變",
+   "變大",
+   "",
+   "變大"
+  ],
+  "zh": "懷孕時哪一個減少？",
+  "ozh": [
+   "呼吸次數",
+   "潮氣容積",
+   "功能肺餘量",
+   "吸氣容量"
+  ]
+ },
+ {
+  "id": "fr-preg-o2",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "For pregnant woman, left lateral recumbent position increase",
+  "options": [
+   "Stroke volume",
+   "Cardiac output",
+   "Fetal oxygen saturation",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "**左側躺**讓子宮不壓下腔靜脈，回心血、心輸出、胎兒的氧都上來。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ],
+  "zh": "孕婦左側躺會增加什麼？",
+  "ozh": [
+   "每搏輸出量",
+   "心輸出量",
+   "胎兒血氧",
+   "以上皆是"
+  ]
+ },
+ {
+  "id": "fr-preg-o12",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Which one is not included in fetal biophysical profile?",
+  "options": [
+   "Muscle tone",
+   "NST",
+   "Fetal breathing movement",
+   "Fetal scalp pH"
+  ],
+  "answer": 3,
+  "explain": "生物物理評分五項：**NST、呼吸、動、張力、羊水**，各 2 分。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   ""
+  ],
+  "zh": "哪一個不在胎兒生物物理評分裡？",
+  "ozh": [
+   "肌肉張力",
+   "無壓力試驗",
+   "胎兒呼吸運動",
+   "胎兒頭皮 pH"
+  ]
+ },
+ {
+  "id": "fr-preg-o13",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Duodenal atresia 比較容易合併以下哪一種染色體異常？",
+  "options": [
+   "Turner syndrome",
+   "Down syndrome",
+   "Patau syndrome",
+   "Edward syndrome",
+   "None of the above"
+  ],
+  "answer": 1,
+  "explain": "十二指腸閉鎖約三成是**唐氏症**，超音波看到兩個泡泡、羊水多。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "水囊瘤、主動脈窄縮",
+   "",
+   "全前腦、唇裂",
+   "握拳、搖椅腳",
+   "B 才對"
+  ]
+ },
+ {
+  "id": "fr-preg-o16",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Penicillin, cephalosporin and erythromycin belong to which FDA pregnancy category?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": 1,
+  "explain": "懷孕能用的抗生素：**penicillin、cephalosporin、erythromycin** 屬 B 級。避開 tetracycline、quinolone。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "有人體試驗證明安全的很少",
+   "",
+   "動物有害、人不清楚",
+   "對胎兒有害的證據"
+  ],
+  "zh": "Penicillin、cephalosporin、erythromycin 在 FDA 懷孕用藥分級是哪一級？",
+  "note": "美國 2015 年起已改用文字說明，不再用 A–X 分級，但考試還是會出。"
+ },
+ {
+  "id": "fr-preg-o35",
+  "source": "歷屆考古 102",
+  "num": 1,
+  "stem": "A 35 years old women complained with delay menstruation for one month，which is the most common diagnosis for this women?",
+  "options": [
+   "Polycystic ovary syndrome",
+   "Premature ovarian failure",
+   "Pregnancy",
+   "Uterine abnormality"
+  ],
+  "answer": 2,
+  "explain": "育齡女性月經晚來，**先驗懷孕**。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "也會，先排除懷孕",
+   "少見",
+   "",
+   "不會突然這樣"
+  ],
+  "zh": "35 歲女性月經晚了一個月，最常見的診斷是？",
+  "ozh": [
+   "多囊性卵巢",
+   "卵巢早衰",
+   "懷孕",
+   "子宮異常"
+  ]
+ },
+ {
+  "id": "fr-preg-o44",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "If both the wife and the husband are carriers of beta-thalassemia， the risk of the fetus being also a carrier of beta-thalassemia is",
+  "options": [
+   "0%",
+   "25%",
+   "50%",
+   "75%",
+   "100%"
+  ],
+  "answer": 2,
+  "explain": "兩個都帶因：**1/4 正常、1/2 帶因、1/4 重型**。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "不會",
+   "是重型或正常的機率",
+   "",
+   "是帶因加重型",
+   "不會"
+  ],
+  "zh": "夫妻都是 β 海洋性貧血帶因者，胎兒也是帶因者的機率是？"
+ },
+ {
+  "id": "fr-preg-o46",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which is CORRECT?",
+  "options": [
+   "Fetal movement has 4 states, more than 75% movements are stage 3 and 4",
+   "The positive contraction stress test result means normal status of fetus",
+   "Non-stress test can use the nipple stimulation of produce uterine contraction",
+   "Contraction stress test is a marker of biophysical profile",
+   "Combined three fetal vascular circuits: umbilical artery, middle cerebral artery and ductus venosus is one of currently assessments of fetal status"
+  ],
+  "answer": 4,
+  "explain": "三條血管一起看：**臍動脈、中大腦動脈、靜脈導管**，用在長不大的胎兒。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "大多在 1F、2F（安靜睡和動眼期）",
+   "陽性代表**不好**",
+   "刺激乳頭是做**收縮**試驗",
+   "評分用的是 NST",
+   ""
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "胎動有四種狀態，75% 以上在第三、四期",
+   "收縮壓力試驗陽性代表胎兒正常",
+   "無壓力試驗可用刺激乳頭產生收縮",
+   "收縮壓力試驗是生物物理評分的一項",
+   "合併臍動脈、中大腦動脈、靜脈導管三條血管是目前評估方法之一"
+  ]
+ },
+ {
+  "id": "fr-preg-o47",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Which is CORRECT?",
+  "options": [
+   "Amniotic fluid index ranges from 5-25cm",
+   "Late deceleration means the fetal head compressed, could always turn back to normal status",
+   "Biophysical profile is the most powerful tools of fetal assessment, needs to be performed every 2 weeks",
+   "Non-reactive non-stress test is an abnormal fetal status, emergent delivery is highly recommended",
+   "Contraction stress test use the medication of ergometrine to produce uterine contractions"
+  ],
+  "answer": 0,
+  "explain": "羊水指數（AFI）正常 **5–25 公分**；太少 <5、太多 >25。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "",
+   "是胎盤**缺氧**；頭被壓是早期減速",
+   "不是每個人都要做",
+   "先叫醒、延長做，再看評分",
+   "用的是 **oxytocin**"
+  ],
+  "zh": "哪一句對？",
+  "ozh": [
+   "羊水指數 5–25 公分",
+   "晚期減速是胎頭受壓，會自己好",
+   "生物物理評分最有力，每兩週要做一次",
+   "無反應型 NST 就要緊急生產",
+   "收縮壓力試驗用 ergometrine"
+  ]
+ },
+ {
+  "id": "fr-preg-o87",
+  "source": "歷屆考古 103",
+  "num": 52,
+  "stem": "26 歲 D 女士懷孕 34 週、抽菸。胎兒體重在第 5 百分位，NST 變異性小，生物物理評分 6 分，AFI 5 公分，臍動脈舒張末期血流消失。下列敘述何者正確？",
+  "options": [
+   "檢查結果顯示胎兒一切都很正常",
+   "隨著妊娠週數增加，正常孕婦臍動脈血流的 systolic / Diastolic velocity 的比值(S/D ratio)會逐漸上升",
+   "正常足月孕婦進行臍動脈血流檢查時常會見到 reversed end-diastolic flow 的情形",
+   "Biophysical profile 的項目有 AFI、fetal breathing movement、fetal body tone、fetal body movement、 contraction stress test",
+   "需安排更密集的產檢，必要時提前引產"
+  ],
+  "answer": 4,
+  "explain": "臍動脈**舒張期沒有血流**，代表胎盤阻力太高，胎兒危險。週數小要密集看；**到了 33–34 週就建議生出來**，像這一題就該安排。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "很不正常",
+   "S÷D 會慢慢**下降**",
+   "正常不會看到",
+   "第五項是 NST，不是收縮試驗",
+   ""
+  ]
+ },
+ {
+  "id": "fr-preg-o88",
+  "source": "歷屆考古 103",
+  "num": 53,
+  "stem": "關於雙胞胎妊娠的敘述，何者正確？",
+  "options": [
+   "如果胎兒性別相同，則此雙胞胎必定為 monozygotic twins",
+   "如果受精卵在 72 小時內分裂為兩個受精卵，則會形成雙羊膜雙絨毛膜的雙胞胎",
+   "在超音波下看到有兩個分開的胎盤，則此雙胞胎必定為 dizygotic twins",
+   "如果在超音波下看到”T”sign，則此雙胞胎必定為雙絨毛膜的雙胞胎",
+   "大部分的雙胞胎都是 monozygotic twin"
+  ],
+  "answer": 1,
+  "explain": "同卵愈早分，隔得愈開：**3 天內是兩絨毛膜兩羊膜**、4–8 天是一絨毛膜兩羊膜、8 天後同一個羊膜腔。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "異卵也可能同性別",
+   "",
+   "同卵早分也有兩個胎盤",
+   "T 是**單**絨毛膜，λ 才是雙",
+   "多數是**異**卵"
+  ]
+ },
+ {
+  "id": "fr-preg-o10",
+  "source": "歷屆考古 103",
+  "num": 5,
+  "stem": "下列有關雙胞胎妊娠的敘述，何者正確？(1) 同卵的發生和種族、家族史無關。(2) 有兩個胎盤一定是異卵。(3) 單絨毛膜雙胞胎中期後一個羊水過多、一個過少，要小心雙胞胎輸血症候群。(4) 建議 11 至 14 週用超音波判斷絨毛膜數，因為單絨毛膜的併發症比較多。",
+  "options": [
+   "1+2+3",
+   "2+3+4",
+   "1+3+4",
+   "1+2+3+4"
+  ],
+  "answer": 2,
+  "explain": "兩個胎盤也可能是**早分的同卵**。11–14 週看絨毛膜數：單絨毛膜要小心**雙胞胎輸血症候群**（一個羊水多、一個少）。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "2 錯",
+   "2 錯",
+   "",
+   "2 錯"
+  ],
+  "note": "原題的 (1) 還寫「和人工生殖無關」。人工生殖（尤其輔助孵化、養到囊胚）會讓同卵稍微變多，所以拿掉。"
+ },
+ {
+  "id": "fr-preg-o18",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "To prevent congenital syphilis, the treatment of pregnant infected woman should start before __________ of gestation.",
+  "options": [
+   "12 weeks",
+   "16 weeks",
+   "24 weeks",
+   "28 weeks"
+  ],
+  "answer": 1,
+  "explain": "懷孕的梅毒**一發現就馬上治**，愈早愈好；用 benzathine penicillin，過敏也要減敏後用它。考試的數字是 **16 週前**。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "也可以，但問的是最晚期限",
+   "",
+   "舊考點的期限是 16 週；晚了還是要治",
+   "舊考點的期限是 16 週；晚了還是要治"
+  ],
+  "zh": "要預防先天性梅毒，感染的孕婦最好在幾週前開始治療？",
+  "note": "16 週是舊課本的說法。現在知道更晚治療一樣有用，只要**生產前至少 30 天**開始、療程對，多半能保護胎兒。"
+ },
+ {
+  "id": "fr-preg-o83",
+  "source": "歷屆考古 103",
+  "num": 48,
+  "stem": "To confirm a diagnosis of a fetus with genomic disease, the next laboratory test is",
+  "options": [
+   "Chromosome study",
+   "Quantitation of maternal urinary hCG level",
+   "Quantitation of maternal alpha-fetoprotein level",
+   "aCGH analysis of the amniotic fluid",
+   "comparison of the maternal and fetal short tandem repeats"
+  ],
+  "answer": 3,
+  "explain": "染色體看不到的小缺失，用**晶片（aCGH）**：抽羊水驗。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "只看得到大的變化",
+   "看懷孕",
+   "篩神經管缺損",
+   "",
+   "看親子或母血污染"
+  ],
+  "zh": "要確認胎兒有沒有基因體疾病，下一個檢查是？",
+  "ozh": [
+   "染色體檢查",
+   "母親尿液 hCG 定量",
+   "母親 AFP 定量",
+   "羊水 aCGH",
+   "比對母胎短片段重複"
+  ]
+ },
+ {
+  "id": "fr-preg-o43",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "The most common indication for amniocentesis is",
+  "options": [
+   "history of recurrent abortion",
+   "exposure to X-ray in early pregnancy",
+   "increased nuchal translucency (NT) in early pregnancy",
+   "vaginal bleeding during early pregnancy",
+   "advanced maternal age (>34 years old)"
+  ],
+  "answer": 4,
+  "explain": "抽羊水最常見的理由是**高齡（≥34 歲）**，16–18 週做。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "少一點",
+   "不用",
+   "也是，但人數少",
+   "不是",
+   ""
+  ],
+  "zh": "羊膜穿刺最常見的適應症是？",
+  "ozh": [
+   "反覆流產",
+   "早期照過 X 光",
+   "早期頸部透明帶增厚",
+   "早期出血",
+   "高齡（>34 歲）"
+  ]
+ },
+ {
+  "id": "fr-preg-o14",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "超音波發現“Frog face”sign 是以下哪一種異常的特徵",
+  "options": [
+   "Anencephaly",
+   "Acrania",
+   "Meningocele",
+   "Meningomyelocele",
+   "None of the above"
+  ],
+  "answer": 0,
+  "explain": "**無腦症**：頭蓋骨沒長，眼睛凸得像青蛙。補葉酸可以預防。",
+  "tags": [
+   "懷孕的身體和產檢"
+  ],
+  "why": [
+   "",
+   "腦還在，沒有頭骨",
+   "背後膨出",
+   "背後膨出",
+   "A 對"
+  ]
  }
 ]

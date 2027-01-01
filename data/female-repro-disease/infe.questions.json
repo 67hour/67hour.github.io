@@ -113,5 +113,719 @@
    "在骨盆裡。",
    "會馬上休克。"
   ]
+ },
+ {
+  "id": "fr-infe-o98",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "Which statement in the following about the ultrasound imaging in comparison with CT or MRI is not correct?",
+  "options": [
+   "A fast, high-resolution, and dynamic tool",
+   "Non-radiation effect",
+   "Highly operator-dependent",
+   "High soft tissue contrast",
+   "Coronal and sagittal multiplanar reconstructions could be achieved"
+  ],
+  "answer": 3,
+  "explain": "超音波快、沒有輻射、看操作的人；**軟組織對比最好的是 MRI**。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "超音波和 CT、MRI 比，哪一句不對？",
+  "ozh": [
+   "快、解析度高、可以看動態",
+   "沒有輻射",
+   "很看操作者",
+   "軟組織對比高",
+   "可以重建冠狀、矢狀切面"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-infe-o103",
+  "source": "歷屆考古 104",
+  "num": 8,
+  "stem": "下列何種疾病會出現頻尿症狀？",
+  "options": [
+   "Overactive bladder syndrome(膀胱過動症)",
+   "Interstitial cystitis(間質性膀胱炎)",
+   "Much fluid drinking(喝水過量)",
+   "Compression syndrome of uterine myoma(子宮肌瘤壓迫症)",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "頻尿不一定是發炎：**膀胱過動、間質性膀胱炎、水喝太多、肌瘤壓著**。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   "對，但不只這個",
+   ""
+  ]
+ },
+ {
+  "id": "fr-infe-o100",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "下列何者是子宮鏡手術可能之併發症",
+  "options": [
+   "低血鉀症",
+   "高血鉀症",
+   "低血鈉症",
+   "高血鈉症",
+   "以上皆非"
+  ],
+  "answer": 2,
+  "explain": "子宮鏡用不含鹽的膨脹液，吸收太多會**低血鈉**、腦水腫。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "不會",
+   "不會",
+   "",
+   "相反",
+   "C 才對"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o148",
+  "source": "歷屆考古 104",
+  "num": 5,
+  "stem": "Which statement about transvaginal versus transabdominal ultrasound of the female pelvis is incorrect?",
+  "options": [
+   "Transabdominal examination need full bladder preparation",
+   "Transabdominal examination provides view of entire pelvis",
+   "Transvaginal examination is able to evaluate large masses",
+   "Transvaginal examination provides a better resolution"
+  ],
+  "answer": 2,
+  "explain": "陰道超音波清楚但**看不遠**，大腫瘤要從肚子看（要漲膀胱）。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "比較陰道超音波和腹部超音波，哪一句不對？",
+  "ozh": [
+   "腹部超音波要漲膀胱",
+   "腹部可以看到整個骨盆",
+   "陰道超音波能評估大腫塊",
+   "陰道超音波解析度比較好"
+  ]
+ },
+ {
+  "id": "fr-infe-o163",
+  "source": "歷屆考古 104",
+  "num": 52,
+  "stem": "下列哪一條不是提肛肌的一部分？",
+  "options": [
+   "Iliococcygeus（腸骨尾骨肌）",
+   "Ischiocavernosus（坐骨海綿體肌）",
+   "Pubococcygeus（恥骨尾骨肌）",
+   "Puborectalis（恥骨直腸肌）"
+  ],
+  "answer": 1,
+  "explain": "提肛肌三條：**恥骨直腸肌、恥骨尾骨肌、髂骨尾骨肌**。坐骨海綿體肌在淺層。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-infe-o93",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "病人解尿速度慢、解不乾淨，選哪一項尿動力學檢查幫助診斷？",
+  "options": [
+   "Uroflowmetry",
+   "Urethral pressure profilometry(UPP)",
+   "Cystometry(CMG)",
+   "Pressure/flow study",
+   "以上皆可"
+  ],
+  "answer": 3,
+  "explain": "尿慢又不乾淨，要分「出口塞住」還是「膀胱沒力」，做**壓力尿流檢查**：壓力高尿慢是塞，壓力低尿慢是沒力。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "只知道慢，不知道為什麼",
+   "看尿道括約肌",
+   "看存尿期",
+   "",
+   "不是都可以"
+  ]
+ },
+ {
+  "id": "fr-infe-o101",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "下列何者非子宮鏡手術之適應症",
+  "options": [
+   "雙角子宮",
+   "子宮內膜瘜肉",
+   "黏膜下肌瘤",
+   "子宮腔黏連",
+   "子宮中膈"
+  ],
+  "answer": 0,
+  "explain": "**雙角子宮**是外面凹進去，子宮鏡從裡面修不了；**中膈**才可以切。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "",
+   "可以",
+   "可以",
+   "可以",
+   "可以"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o19",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "婦科微創手術時，常會在腹壁上打洞，在鏡頭進入腹腔之後，發現 trocar(套管)腹腔內孔洞出血，下列何者為可能傷害到的血管?",
+  "options": [
+   "Superficial epigastric a.",
+   "Inferior epigastric a.",
+   "Superficial circumflex iliac a.",
+   "External iliac a."
+  ],
+  "answer": 1,
+  "explain": "側邊的套管最怕戳到**腹壁下動脈（inferior epigastric）**，在腹直肌外側、從裡面看得到。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "在皮下，用光照就能避開",
+   "",
+   "在皮下",
+   "不在腹壁"
+  ],
+  "rep": [
+   "歷屆考古 102",
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o21",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which of the following is not an indication for laparoscopic hysterectomy?",
+  "options": [
+   "Incomplete abortion",
+   "Uterine myoma with anemia",
+   "Adenomyosis with severe dysmenorrhea",
+   "Recurrent CIN III after LEEP when repeat excision is not feasible"
+  ],
+  "answer": 0,
+  "explain": "不完全流產是**清空子宮**，不用切除。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪一個不是腹腔鏡子宮切除的適應症？",
+  "ozh": [
+   "不完全流產",
+   "肌瘤合併貧血",
+   "腺肌症嚴重經痛",
+   "CIN III 切除後又復發，而且不能再切一次"
+  ],
+  "note": "原題的 D 是「LEEP 邊緣陽性」。邊緣陽性通常先追蹤或再切一次，不會馬上拿子宮，所以補上條件。"
+ },
+ {
+  "id": "fr-infe-o26",
+  "source": "歷屆考古 103",
+  "num": 1,
+  "stem": "Which part of the endopelvic fascia is related to the development of rectocele?",
+  "options": [
+   "pubocervical fascia",
+   "rectovaginal septum",
+   "cardinal ligament",
+   "uterosacral ligament",
+   "round ligament"
+  ],
+  "answer": 1,
+  "explain": "直腸膨出是**直腸陰道膈**破了；膀胱膨出是恥骨子宮頸筋膜；子宮下垂是主韌帶和子宮薦韌帶。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "是膀胱膨出",
+   "",
+   "是子宮下垂",
+   "是子宮下垂",
+   "不撐骨盆底"
+  ],
+  "zh": "骨盆內筋膜的哪一部分和直腸膨出有關？",
+  "ozh": [
+   "恥骨子宮頸筋膜",
+   "直腸陰道膈",
+   "主韌帶",
+   "子宮薦韌帶",
+   "圓韌帶"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o27",
+  "source": "歷屆考古 103",
+  "num": 2,
+  "stem": "Which is the correct definition of urodynamic stress incontinence (USI)?",
+  "options": [
+   "The involuntary leakage of urine during filling cystometry, associated with increased abdominal pressure, in the absence of pelvic floor muscle contraction.",
+   "The involuntary leakage of urine during filling cystometry, associated with increased abdominal pressure, in the absence of anal sphincter contraction.",
+   "The involuntary leakage of urine during filling cystometry, associated with increased abdominal pressure, in the absence of urethral sphincter contraction.",
+   "The involuntary leakage of urine during filling cystometry, associated with increased abdominal pressure, in the absence of diaphragmatic contraction.",
+   "The involuntary leakage of urine during filling cystometry, associated with increased abdominal pressure, in the absence of detrusor contraction."
+  ],
+  "answer": 4,
+  "explain": "尿動力學應力性尿失禁：肚子用力就漏，而**逼尿肌沒有收縮**。逼尿肌有收縮是急迫型。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "定義看的是膀胱的逼尿肌，不是骨盆底肌",
+   "不是肛門括約肌",
+   "不是尿道括約肌",
+   "不是橫膈",
+   ""
+  ],
+  "zh": "尿動力學應力性尿失禁（USI）的定義：充盈期腹壓增加時不自主漏尿，而且沒有什麼收縮？",
+  "ozh": [
+   "骨盆底肌",
+   "肛門括約肌",
+   "尿道括約肌",
+   "橫膈",
+   "逼尿肌"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o28",
+  "source": "歷屆考古 103",
+  "num": 3,
+  "stem": "Commonly, the angle between the upper and lower vagina is:",
+  "options": [
+   "20 degrees",
+   "50 degrees",
+   "80 degrees",
+   "100 degrees",
+   "130 degrees"
+  ],
+  "answer": 4,
+  "explain": "陰道上段和下段夾角約 **130 度**，用力時才會壓扁、不往下掉。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "太小",
+   "太小",
+   "太小",
+   "太小",
+   ""
+  ],
+  "zh": "陰道上段和下段的夾角大約是？",
+  "note": "原題 C、D 沒有拍到，依考點補上數字。",
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o94",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "病人主訴為運動時會漏尿，你的診斷是",
+  "options": [
+   "SUI",
+   "USI",
+   "UUI",
+   "Mixed SUI",
+   "以上皆錯"
+  ],
+  "answer": 0,
+  "explain": "「運動會漏」是**症狀**，叫 SUI；做了尿動力學才能叫 USI。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "",
+   "要做尿動力學才能說",
+   "是突然急、來不及",
+   "兩種都有才是",
+   "A 對"
+  ]
+ },
+ {
+  "id": "fr-infe-o95",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "病人有用力(腹壓增加)時漏尿問題，做 Q tip test 檢查，幾度以上時表示陽性?",
+  "options": [
+   "15°",
+   "30°",
+   "45°",
+   "60°",
+   "90°"
+  ],
+  "answer": 1,
+  "explain": "Q-tip 試驗棒子擺動 **>30 度**：尿道太會跑。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "太小",
+   "",
+   "太大",
+   "太大",
+   "太大"
+  ]
+ },
+ {
+  "id": "fr-infe-o96",
+  "source": "歷屆考古 105",
+  "num": 4,
+  "stem": "膀胱過動症(OAB)不包括下列哪一項症狀?",
+  "options": [
+   "Frequency",
+   "Nocturia",
+   "Urgency",
+   "Dysuria",
+   "以上皆包括"
+  ],
+  "answer": 3,
+  "explain": "膀胱過動：**急、頻、夜尿**，可以漏也可以不漏。**痛**要想感染。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。"
+  ]
+ },
+ {
+  "id": "fr-infe-o97",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "控制膀胱逼尿肌（detrusor）過度收縮的藥物，是哪一種機轉？",
+  "options": [
+   "Anti-sympathetic drugs",
+   "Anti-muscarnic drugs",
+   "Alpha sympathetic agonist",
+   "Cholinergic agonist",
+   "以上皆可"
+  ],
+  "answer": 1,
+  "explain": "逼尿肌靠副交感的 M3 收縮，用**抗毒蕈鹼藥**擋；β3 作用劑也可以。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "沒有用",
+   "",
+   "會讓出口更緊，不會讓逼尿肌放鬆",
+   "會更縮",
+   "不是都可以"
+  ],
+  "note": "原題的 C 只寫 sympathetic agonist。β3 作用劑也能放鬆逼尿肌，所以改成 α 才不會兩個都對。"
+ },
+ {
+  "id": "fr-infe-o102",
+  "source": "歷屆考古 104",
+  "num": 7,
+  "stem": "下列何種下泌尿道症狀(lower urinary tract symptoms)不屬於膀胱儲存期(storage phase)",
+  "options": [
+   "Day time frequency and urgency(頻尿/急尿症)",
+   "Nocturia or enuresis(夜尿症/夜間尿床)",
+   "Stress urinary incontinence(應力性尿失禁)",
+   "Urge urinary incontinence(急迫性尿失禁)",
+   "Slow urinary stream and hesitation of void(尿流速慢/排尿滯留)"
+  ],
+  "answer": 4,
+  "explain": "存尿期：頻、急、夜、漏。**排尿期：慢、等很久、斷**。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "fr-infe-o104",
+  "source": "歷屆考古 104",
+  "num": 9,
+  "stem": "膀胱過動症的藥作用在毒蕈鹼受體。膀胱主要是哪些亞型？",
+  "options": [
+   "M1/M2",
+   "M2/M3",
+   "M3/M4",
+   "M4/M5",
+   "M1/M5"
+  ],
+  "answer": 1,
+  "explain": "膀胱 **M2 最多、M3 管收縮**，所以選 M2／M3。M1 在腦（會糊塗）。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "M1 在腦",
+   "",
+   "M4 在腦",
+   "在腦",
+   "M1 在腦"
+  ]
+ },
+ {
+  "id": "fr-infe-o110",
+  "source": "歷屆考古 103",
+  "num": 7,
+  "stem": "下列關於陰道分泌物與陰道環境，下列何者敘述錯誤",
+  "options": [
+   "正常的陰道環境呈現酸性是因為 Lactobacilli 的原因",
+   "Clue cell 是指 Superficial vaginal epithelial cells with adherent bacteria",
+   "針於 Bartholin cyst 處理，通常會施行完整切除手術(cyst excision surgery)",
+   "排卵期時子宮頸分泌物的 Ferning crystallization，是由於體內 Estrogen 濃度造成的",
+   "Vulvovaginal Candidiasis 的分泌物通常是 cheese-like 的"
+  ],
+  "answer": 2,
+  "explain": "巴氏腺囊腫**不用整個切**：袋狀縫合或放 Word 導管。40 歲以上才要切片排除癌。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o111",
+  "source": "歷屆考古 103",
+  "num": 8,
+  "stem": "下列關於陰道感染，下列何者敘述錯誤?",
+  "options": [
+   "正常的陰道環境為 PH<4.5 以及 rare clue cells",
+   "bacterial vaginitis 會有 positive whiff test",
+   "內診時發現子宮頸有草莓紅斑,最可能的診斷為陰道滴蟲感染",
+   "治療念珠菌陰道炎通常使用 Flagyl(metronidazol)陰道藥膏",
+   "性伴侶一起治療是治療陰道滴蟲感染的要點"
+  ],
+  "answer": 3,
+  "explain": "念珠菌用 **azole（clotrimazole、fluconazole）**；metronidazole 是滴蟲和細菌性陰道炎。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o112",
+  "source": "歷屆考古 103",
+  "num": 9,
+  "stem": "38yr 小花,G2P1A1,來急診主述下腹疼痛並陰道分泌物多日，前幾日有至診所求診，懷疑骨盆腔感染並給予口服藥物，但症狀持續並且開始發燒,因此來本院急診，關於以下敘述何者錯誤?",
+  "options": [
+   "陰道內診檢查發現,小花有明顯的 mucopurulent endocervicitis,其最常見的致病原是 Chlamydia trachomatis",
+   "承 A 選項，我們婦產科醫師可以在小花的子宮頸施行 NAAT,以確認 Clamydial 或是 Gonacoccus 的感染",
+   "陰道內診與手指觸診時,若是有發現 Cervical motion tenderness 與 Adnexal tenderness,就可以完全確診小花有骨盆腔感染 PID",
+   "對於小花的 PID,收治住院並使用 intravenously Clindamycin 與 Gentamicin 是合理的做法",
+   "從小花的急診超音波影像(如下)推測她可能合併有 Hydrosalpinx"
+  ],
+  "answer": 2,
+  "explain": "壓痛三個有一個就先**當作 PID 治**，但**不能完全確診**；最準是腹腔鏡或內膜切片。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "rep": [
+   "歷屆考古 104"
+  ]
+ },
+ {
+  "id": "fr-infe-o145",
+  "source": "歷屆考古 102",
+  "num": 32,
+  "stem": "Which of the following is WRONG about patients with pelvic inflammatory disease (PID) or tubo-ovarian abscess (TOA)?",
+  "options": [
+   "Signs of PID include cervical motion tenderness or uterine tenderness or adnexal tenderness.",
+   "Pregnant patient with PID requires hospitalization.",
+   "Most specific diagnosis is by endometrial biopsy or imaging or laparoscopy",
+   "Sequeale of PID include ectopic pregnancy.",
+   "TOA should be treated by laparotomy first for its life-threatening nature."
+  ],
+  "answer": 4,
+  "explain": "輸卵管卵巢膿瘍**先打抗生素**，七成五會好；破掉、沒反應、很大才引流或開刀。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於 PID 或輸卵管卵巢膿瘍，哪一句錯？",
+  "ozh": [
+   "徵象有子宮頸搖動痛、子宮壓痛或附屬器壓痛",
+   "懷孕合併 PID 要住院",
+   "最專一的診斷是內膜切片、影像或腹腔鏡",
+   "後遺症有子宮外孕",
+   "膿瘍會致命，要先剖腹手術"
+  ]
+ },
+ {
+  "id": "fr-infe-o156",
+  "source": "歷屆考古 104",
+  "num": 39,
+  "stem": "Which of the following is a contraindication for minimally invasive surgery?",
+  "options": [
+   "Obesity",
+   "Severe medical disease—Cardiac/pulmonary disease, coagulopathy",
+   "Malignancy",
+   "Previous abdominal surgery"
+  ],
+  "answer": 1,
+  "explain": "腹腔鏡不適合：**心肺很差、凝血異常**（灌氣會壓橫膈、CO₂ 升高）。胖、開過刀、癌症都不是絕對禁忌。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "不是禁忌",
+   "",
+   "不是禁忌",
+   "要小心，但不是禁忌"
+  ],
+  "zh": "哪一個是微創手術的禁忌？",
+  "ozh": [
+   "肥胖",
+   "嚴重內科病（心肺、凝血異常）",
+   "惡性腫瘤",
+   "以前開過腹部手術"
+  ]
+ },
+ {
+  "id": "fr-infe-o138",
+  "source": "歷屆考古 102",
+  "num": 10,
+  "stem": "Which of the following statement about Cervicitis is incorrect?",
+  "options": [
+   "Two major diagnostic signs characterize cervicitis:a green or yellow colored purulent or mucopurulent endocervical exudate and sustained endocervical bleeding easily induced by gentle passage of a cotton swab through the cervical os",
+   "N.gonorrhoeae culture is required to evaluate suspected cases of gonorrhea treatment failure and to monitor developing resistance to current treatment regimens.",
+   "The microbial etiology of cervicitis is unknown in about 50% of cases which neither gonococcal nor chlamydia is detected.",
+   "Tests for gonorrhea and chlamydia, preferably using nucleic acid amplification tests(NAAT), should be performed only when the presence of gram negative intracellular diplococci on Gram stain of endocervical fluid is found.",
+   "Treatment for chlamydial cervicitis should be started before confirmatory test results in high-risk patients"
+  ],
+  "answer": 3,
+  "explain": "子宮頸發炎**每個人都要做 NAAT**，不用等抹片看到雙球菌。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "關於子宮頸炎，哪一句不對？",
+  "ozh": [
+   "兩個徵象：黃綠色膿和一碰就流血",
+   "淋病治療失敗要做培養看抗藥性",
+   "約一半找不到淋病或披衣菌",
+   "抹片看到細胞內雙球菌才做 NAAT",
+   "高危險的人可以先治療披衣菌"
+  ]
+ },
+ {
+  "id": "fr-infe-o164",
+  "source": "歷屆考古 104",
+  "num": 53,
+  "stem": "泌尿生殖三角（urogenital triangle）不包括下列哪一構造？",
+  "options": [
+   "Ischiocavernosus（坐骨海綿體肌）",
+   "Coccygeus（尾骨肌）",
+   "Bulbocavernosus（球海綿體肌）",
+   "Superficial transverse perineal muscle（會陰淺橫肌）"
+  ],
+  "answer": 1,
+  "explain": "泌尿生殖三角的肌肉：**球海綿體肌、坐骨海綿體肌、會陰淺橫肌**。尾骨肌在骨盆底後面。",
+  "tags": [
+   "婦科感染、骨盆鬆弛和尿失禁"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ]
  }
 ]

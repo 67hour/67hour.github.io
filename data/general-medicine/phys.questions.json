@@ -113,5 +113,590 @@
    "間隙有 28。",
    ""
   ]
+ },
+ {
+  "id": "gm-phys-o11",
+  "source": "歷屆考古 97",
+  "num": 1,
+  "stem": "Which one is correct for Cheyne-Stokes respiration?",
+  "options": [
+   "Irregular breathing with long periods of apnea",
+   "Deep and fast respiration",
+   "Increase and decrease in depth and rate with periods of apnea",
+   "Prolonged inhalation and prolonged exhalation"
+  ],
+  "answer": 2,
+  "explain": "**Cheyne–Stokes**：愈來愈深、愈來愈淺、停一下，再來。心衰竭、腦病變。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "是 Biot",
+   "是 Kussmaul",
+   "",
+   "是阻塞"
+  ],
+  "zh": "哪個是 Cheyne–Stokes 呼吸？",
+  "ozh": [
+   "不規則、長時間停止",
+   "又深又快",
+   "深度和速度漸增漸減，中間停止",
+   "吸氣和吐氣都拉長"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "gm-phys-o13",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "糖尿病病人呼吸呈Kussmaul時，呼吸形式為?",
+  "options": [
+   "深慢",
+   "淺快",
+   "深快",
+   "淺慢"
+  ],
+  "answer": 2,
+  "explain": "Kussmaul：**又深又快**，要把酸吐掉（糖尿病酮酸）。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "不是",
+   "是限制型、疼痛",
+   "",
+   "是鴉片"
+  ]
+ },
+ {
+  "id": "gm-phys-o14",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "胸骨有缺陷而突出時，稱其為?",
+  "options": [
+   "漏斗胸",
+   "桶狀胸",
+   "鷄胸"
+  ],
+  "answer": 2,
+  "explain": "胸骨凸：**雞胸**；凹：漏斗胸；圓桶：COPD。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "是凹的",
+   "是前後徑變大",
+   ""
+  ]
+ },
+ {
+  "id": "gm-phys-o16",
+  "source": "歷屆考古 97",
+  "num": 1,
+  "stem": "Which one is wrong?",
+  "options": [
+   "Inspiratory stridor is the sign of partial obstruction of the upper airway",
+   "Fine rale is the sign of a lung mass",
+   "Sibilant rhonchus is the sign of obstruction of small lower airway",
+   "Auscultation of pneumothorax reveals decreased breath sound"
+  ],
+  "answer": 1,
+  "explain": "細濕囉音（fine crackles）是**水或纖維化**，不是腫塊。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪句錯？",
+  "ozh": [
+   "吸氣喘鳴代表上氣道部分阻塞",
+   "細囉音代表肺腫塊",
+   "高音喘鳴代表小氣道阻塞",
+   "氣胸聽診呼吸音變小"
+  ]
+ },
+ {
+  "id": "gm-phys-o17",
+  "source": "歷屆考古 97",
+  "num": 2,
+  "stem": "Physical examination revealed absent fremitus, absent breath sounds and dullness on percussion over the right lower lung. What is the most probable impression?",
+  "options": [
+   "Pulmonary edema",
+   "Pneumonia",
+   "Pleural effusion",
+   "Pneumothorax"
+  ],
+  "answer": 2,
+  "explain": "**震顫沒了、呼吸音沒了、敲起來悶**：肋膜積液。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "兩邊濕囉音",
+   "震顫**變強**",
+   "",
+   "敲起來像鼓"
+  ],
+  "zh": "右下肺：語音震顫消失、呼吸音消失、叩診濁音。最可能是？",
+  "ozh": [
+   "肺水腫",
+   "肺炎",
+   "肋膜積液",
+   "氣胸"
+  ]
+ },
+ {
+  "id": "gm-phys-o18",
+  "source": "歷屆考古",
+  "num": 11,
+  "stem": "Please interpret the following ABG data (room air): pH 7.25, PaCO₂ 60 mmHg, HCO₃⁻ 25 mEq/L, PaO₂ 60 mmHg.",
+  "options": [
+   "Acute metabolic acidosis",
+   "Acute respiratory acidosis",
+   "Chronic metabolic acidosis",
+   "Chronic respiratory acidosis"
+  ],
+  "answer": 1,
+  "explain": "pH 低、CO₂ 高、**HCO₃⁻ 還沒動**：**急性**呼吸性酸中毒。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "HCO₃⁻ 會低",
+   "",
+   "HCO₃⁻ 會低",
+   "HCO₃⁻ 會升到 30 以上"
+  ],
+  "zh": "判讀動脈血：pH 7.25、PaCO₂ 60、HCO₃⁻ 25、PaO₂ 60",
+  "ozh": [
+   "急性代謝性酸中毒",
+   "急性呼吸性酸中毒",
+   "慢性代謝性酸中毒",
+   "慢性呼吸性酸中毒"
+  ]
+ },
+ {
+  "id": "gm-phys-o20",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "Which statement is wrong in regards to the auscultations on heart sounds?",
+  "options": [
+   "S1 was created by closing of atrioventricular valves",
+   "S2 was created by closing of semilunar valves",
+   "The cardiac cycle after S1 is the systolic phase",
+   "If a patient has mitral valve regurgitation, a diastolic murmur should be heard"
+  ],
+  "answer": 3,
+  "explain": "二尖瓣逆流是**收縮期**雜音。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   ""
+  ],
+  "zh": "關於心音，哪句錯？",
+  "ozh": [
+   "S1 是房室瓣關",
+   "S2 是半月瓣關",
+   "S1 之後是收縮期",
+   "二尖瓣逆流會聽到舒張期雜音"
+  ]
+ },
+ {
+  "id": "gm-phys-o21",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "A 70-year old male visited our Emergency Department with the chief complaint of dyspnea and short of breath. On cardiac auscultations, a harsh Gr IV/VI systolic murmur was heard over his right upper sternal border. Which is the most possible tentative diagnosis?",
+  "options": [
+   "Mitral valve stenosis",
+   "Mitral valve regurgitation",
+   "Aortic valve stenosis",
+   "Pulmonary valve stenosis"
+  ],
+  "answer": 2,
+  "explain": "右上胸骨旁、粗糙**收縮期**雜音：主動脈狹窄。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "心尖舒張期",
+   "心尖，傳到腋下",
+   "",
+   "左上胸骨旁"
+  ],
+  "zh": "70 歲男性喘，右上胸骨旁聽到粗糙 IV／VI 級收縮期雜音。最可能？",
+  "ozh": [
+   "二尖瓣狹窄",
+   "二尖瓣逆流",
+   "主動脈瓣狹窄",
+   "肺動脈瓣狹窄"
+  ]
+ },
+ {
+  "id": "gm-phys-o23",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "A patient had chest pain for hours. ECG was normal, but CK was 320 IU/L, CK-MB 32 U/L, and troponin T 0.6 ng/mL. Which statement is wrong?",
+  "options": [
+   "He could be diagnosed with acute myocardial infarction (AMI)",
+   "The CKMB relative index (RI) is 10%",
+   "CK elevation should be resulted from muscle contusion, AMI is less likely due to normal ECG Finding",
+   "The elevation of Troponin T has high specificity for the diagnosis of AMI"
+  ],
+  "answer": 2,
+  "explain": "心電圖正常**不能排除**心肌梗塞，要**重複抽 troponin 看有沒有上升再下降**，加上胸痛這類缺血的證據。troponin 高代表心肌受傷，心肌炎、敗血症、腎衰竭也會高。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "",
+   "這句是對的。"
+  ],
+  "zh": "胸痛數小時，心電圖正常，但 CK 320、CK-MB 32、troponin T 0.6 ng／mL。哪句錯？",
+  "ozh": [
+   "可以診斷急性心肌梗塞",
+   "CK-MB 相對指數是 10%",
+   "CK 上升是肌肉挫傷，心電圖正常所以不像心梗",
+   "troponin T 上升對心梗專一性高"
+  ]
+ },
+ {
+  "id": "gm-phys-o27",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "How can echocardiography help clinical physicians to detect cardiac abnormality? Which is incorrect?",
+  "options": [
+   "To detect myocardial ischemia",
+   "To detect the stenosis severity of distal coronary vessels",
+   "To detect the severity of valvular regurgitation or stenosis",
+   "To evaluate atrial septic defect"
+  ],
+  "answer": 1,
+  "explain": "超音波看**肌肉、瓣膜、洞**；遠端冠狀動脈要做血管攝影或 CT。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "心臟超音波，哪個不對？",
+  "ozh": [
+   "看心肌缺血（動得不好）",
+   "看遠端冠狀動脈狹窄程度",
+   "看瓣膜逆流或狹窄",
+   "看心房中隔缺損"
+  ]
+ },
+ {
+  "id": "gm-phys-o25",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "About the statements on brain type natriuretic peptide (BNP) and hsCRP, which is wrong?",
+  "options": [
+   "BNP could be used to differentiate cardiogenic or non-cardiogenic pulmonary edema",
+   "BNP was secreted from the kidney",
+   "hsCRP could predict future cardiovascular events",
+   "BNP could also be used as a guide to monitor the efficacy of heart failure therapy"
+  ],
+  "answer": 1,
+  "explain": "BNP 是**心室**撐大時放的，不是腎臟。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "關於 BNP 和 hsCRP，哪句錯？",
+  "ozh": [
+   "BNP 可區分心因性和非心因性肺水腫",
+   "BNP 由腎臟分泌",
+   "hsCRP 可預測未來心血管事件",
+   "BNP 可用來追蹤心衰竭治療"
+  ]
+ },
+ {
+  "id": "gm-phys-o0",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "A 56-year-old man has a productive cough. Temperature 38.5 ℃, pulse 120, blood pressure 88/55, respiratory rate 28, with labored breathing. These are signs of",
+  "options": [
+   "Pain from the cough",
+   "Respiratory distress",
+   "Anxiety about the visit",
+   "White coat syndrome"
+  ],
+  "answer": 1,
+  "explain": "燒、快、血壓低、**喘得很用力**：呼吸窘迫，快處理。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "不會血壓低",
+   "",
+   "不會發燒、低血壓",
+   "血壓會高"
+  ],
+  "zh": "56 歲男性咳痰，38.5 ℃、脈搏 120、血壓 88／55、呼吸 28 次、呼吸費力。這代表？",
+  "ozh": [
+   "咳嗽造成的痛",
+   "呼吸窘迫",
+   "看診焦慮",
+   "白袍症候群"
+  ]
+ },
+ {
+  "id": "gm-phys-o12",
+  "source": "歷屆考古 97",
+  "num": 2,
+  "stem": "Which one is the most common site of lymph node metastasis by lung cancer?",
+  "options": [
+   "Auricular area",
+   "Submandibular area",
+   "Posterior neck triangle",
+   "Supraclavicular fossa"
+  ],
+  "answer": 3,
+  "explain": "肺癌的淋巴結：先摸**鎖骨上窩**。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "頭皮、臉",
+   "口腔",
+   "鼻咽癌",
+   ""
+  ],
+  "zh": "肺癌最常轉移的體表淋巴結在？",
+  "ozh": [
+   "耳旁",
+   "下頜下",
+   "後頸三角",
+   "鎖骨上窩"
+  ],
+  "rep": [
+   "歷屆考古 102"
+  ]
+ },
+ {
+  "id": "gm-phys-o28",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "有一位50歲女性因腹脹入院，理學檢查發現患者有shifting dullness，請問患者之腹脹最可能是何原因引起?",
+  "options": [
+   "腸阻塞",
+   "多囊腎",
+   "腹水",
+   "懷孕"
+  ],
+  "answer": 2,
+  "explain": "翻身後濁音會移動：**腹水**。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "敲起來鼓音",
+   "不會移動",
+   "",
+   "在中間、不會移動"
+  ]
+ },
+ {
+  "id": "gm-phys-o29",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "下列哪一種疾病最易出現Murphy sign陽性?",
+  "options": [
+   "急性膽囊炎",
+   "胃潰瘍",
+   "急性闌尾炎",
+   "急性胰臟炎"
+  ],
+  "answer": 0,
+  "explain": "**Murphy 徵**：壓右上腹、吸氣突然停。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "",
+   "壓上腹痛",
+   "是 McBurney、Rovsing",
+   "壓上腹、痛到背"
+  ]
+ },
+ {
+  "id": "gm-phys-o30",
+  "source": "歷屆考古",
+  "num": 3,
+  "stem": "常人在右鎖骨中線之肝幅(liver span)之寬度為?",
+  "options": [
+   "4~8 cm",
+   "5~10 cm",
+   "6~10 cm",
+   "6~12 cm"
+  ],
+  "answer": 3,
+  "explain": "鎖骨中線肝幅 **6–12 公分**。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "太小",
+   "太小",
+   "上限太小",
+   ""
+  ]
+ },
+ {
+  "id": "gm-phys-o31",
+  "source": "歷屆考古",
+  "num": 4,
+  "stem": "A patient complains of right upper quadrant (RUQ) pain. How should you palpate the abdomen?",
+  "options": [
+   "Palpate RUQ first",
+   "Palpate LUQ, RUQ, LLQ, then RLQ last.",
+   "Palpate RLQ, RUQ, LUG, then LLQ last.",
+   "Palpate RLQ, LLQ, LUQ, then RUQ last."
+  ],
+  "answer": 3,
+  "explain": "**痛的地方最後摸**。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "會繃緊，後面都摸不準",
+   "太早摸到痛處",
+   "太早摸到痛處",
+   ""
+  ],
+  "zh": "病人右上腹痛，四個象限觸診順序？",
+  "ozh": [
+   "先摸右上",
+   "左上、右上、左下、右下",
+   "右下、右上、左上、左下",
+   "右下、左下、左上，最後右上"
+  ]
+ },
+ {
+  "id": "gm-phys-o32",
+  "source": "歷屆考古",
+  "num": 5,
+  "stem": "The organ which is not located in the right upper quadrant (RUQ) is",
+  "options": [
+   "Liver",
+   "Descending colon",
+   "Gallbladder",
+   "Duodenum"
+  ],
+  "answer": 1,
+  "explain": "降結腸在**左邊**。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。"
+  ],
+  "zh": "哪個器官不在右上腹？",
+  "ozh": [
+   "肝",
+   "降結腸",
+   "膽囊",
+   "十二指腸"
+  ]
+ },
+ {
+  "id": "gm-phys-o34",
+  "source": "歷屆考古",
+  "num": 7,
+  "stem": "The correct sequence of physical examination of the abdomen is: 1 inspection, 2 auscultation, 3 percussion, 4 palpation",
+  "options": [
+   "1 → 2 → 3 → 4",
+   "1 → 3 → 2 → 4",
+   "1 → 4 → 2 → 3",
+   "1 → 3 → 4 → 2"
+  ],
+  "answer": 0,
+  "explain": "肚子：**視 → 聽 → 叩 → 觸**，先摸會改變腸音。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "",
+   "先聽再叩",
+   "摸最後",
+   "先聽"
+  ],
+  "zh": "腹部理學檢查順序？1 視　2 聽　3 叩　4 觸",
+  "ozh": [
+   "1 → 2 → 3 → 4",
+   "1 → 3 → 2 → 4",
+   "1 → 4 → 2 → 3",
+   "1 → 3 → 4 → 2"
+  ]
+ },
+ {
+  "id": "gm-phys-o45",
+  "source": "歷屆考古",
+  "num": 2,
+  "stem": "當一個病人出現脹痛，而我們希望能分辨其疼痛是否來源自於腎臟之時，最常做的理學檢查，下列何者最適當？",
+  "options": [
+   "以手電筒照射（translumination）",
+   "肋脊角的敲擊（costovertebral angle knocking）",
+   "腹部的敲診（percussion）",
+   "後腹部的聽診（auscultation）"
+  ],
+  "answer": 1,
+  "explain": "腎臟痛敲**肋脊角**（CVA）。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "看陰囊積水",
+   "",
+   "看腹水",
+   "聽血管雜音"
+  ]
+ },
+ {
+  "id": "gm-phys-o44",
+  "source": "歷屆考古",
+  "num": 1,
+  "stem": "病人下腹脹痛，七、八個小時解不出小便，懷疑急性尿滯留。要確立診斷，下列檢查何者最不恰當？",
+  "options": [
+   "視診，直接觀察下腹部膀胱處是否有隆起",
+   "叩診，敲擊下腹部來判斷膀胱是否脹尿",
+   "下腹部超音波檢查",
+   "尿液常規檢查"
+  ],
+  "answer": 3,
+  "explain": "尿不出來時**沒有尿可以驗**；先看、敲、掃超音波。",
+  "tags": [
+   "理學檢查：胸、心、腹、血管"
+  ],
+  "why": [
+   "這句是對的。",
+   "這句是對的。",
+   "這一項符合，不是答案。",
+   ""
+  ]
  }
 ]

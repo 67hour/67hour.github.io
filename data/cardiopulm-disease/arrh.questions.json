@@ -136,5 +136,374 @@
    "",
    "沒用。"
   ]
+ },
+ {
+  "id": "cd-arrh-o190",
+  "source": "歷屆考古 105",
+  "num": 5,
+  "stem": "下列何者是心臟電生理檢查的 indication？",
+  "options": [
+   "Syncope",
+   "Palpitations",
+   "Documented tachycardia",
+   "Suspected SA or AVN disease",
+   "以上皆是"
+  ],
+  "answer": 4,
+  "explain": "昏倒、心悸、有記錄到的心跳快、懷疑竇房結或房室結有病。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "是",
+   "是",
+   "是",
+   "是",
+   ""
+  ]
+ },
+ {
+  "id": "cd-arrh-o299",
+  "source": "歷屆考古",
+  "num": 83,
+  "stem": "請問下列何者並非安排 Holter EKG 的適應症？",
+  "options": [
+   "The relationship of palpitation and arrhythmia",
+   "Detect and diagnose coronary heart disease",
+   "Syncope evaluation",
+   "Check the function of a pacemaker"
+  ],
+  "answer": 1,
+  "explain": "Holter 抓**心律**，不能診斷冠心病。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。"
+  ],
+  "zh": "哪個不是 24 小時心電圖的適應症？",
+  "ozh": [
+   "心悸和心律不整的關係",
+   "診斷冠心病",
+   "昏倒的評估",
+   "檢查心律調節器功能"
+  ]
+ },
+ {
+  "id": "cd-arrh-o191",
+  "source": "歷屆考古 105",
+  "num": 6,
+  "stem": "下列有關病竇症候群（sick sinus syndrome）的敘述，何者為非？",
+  "options": [
+   "Intermittent or sustained bradycardia",
+   "Sudden SA node arrest",
+   "Periods of bradycardia with tachycardia (Brady-Tachy syndrome)",
+   "Symptoms including lightheadedness, dizziness, presyncope, or syncope",
+   "以上皆對"
+  ],
+  "answer": 4,
+  "explain": "病竇：**慢、突然停、一下快一下慢、頭暈昏倒**。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "對",
+   "對",
+   "對",
+   "對",
+   ""
+  ]
+ },
+ {
+  "id": "cd-arrh-o240",
+  "source": "歷屆考古",
+  "num": 65,
+  "stem": "Which of the following statements is wrong?",
+  "options": [
+   "Ablation target for AVNRT is fast AVN",
+   "Mobitz type I AV block is usually supra-His block",
+   "Mobitz type II AV block is usually infra-His block",
+   "Ablation target for AVRT is accessory pathway",
+   "Ablation target for typical AFL is TA-IVC isthmus"
+  ],
+  "answer": 0,
+  "explain": "AVNRT 燒的是**慢徑（slow pathway）**。燒快徑容易完全阻斷。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。",
+   "這句是對的。"
+  ],
+  "zh": "哪句錯？",
+  "ozh": [
+   "AVNRT 燒的是快徑",
+   "一型房室阻斷在 His 束上面",
+   "二型在 His 束下面",
+   "AVRT 燒的是旁道",
+   "典型心房撲動燒三尖瓣到下腔靜脈峽部"
+  ]
+ },
+ {
+  "id": "cd-arrh-o253",
+  "source": "歷屆考古",
+  "num": 31,
+  "stem": "病患為規則、窄 QRS 的陣發性上心室頻脈，血壓 130/76 mmHg，除心悸外無其他不適。何種治療最恰當？",
+  "options": [
+   "靜脈注射 Digoxin",
+   "靜脈注射 Lidocaine",
+   "Direct-current cardioversion",
+   "靜脈注射 Adenosine"
+  ],
+  "answer": 3,
+  "explain": "穩定的 PSVT：先**憋氣（迷走刺激）**，再 **adenosine 6 mg** 快推。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "太慢",
+   "是心室的",
+   "血壓不穩才電",
+   ""
+  ]
+ },
+ {
+  "id": "cd-arrh-o239",
+  "source": "歷屆考古",
+  "num": 64,
+  "stem": "Which of the following mechanisms accounts for most cardiac tachyarrhythmias?",
+  "options": [
+   "Normal automaticity",
+   "Abnormal automaticity",
+   "Early afterdepolarization",
+   "Delayed afterdepolarization",
+   "Reentry"
+  ],
+  "answer": 4,
+  "explain": "心跳快最多是**繞圈圈（reentry）**。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "少",
+   "較少",
+   "TdP",
+   "毛地黃",
+   ""
+  ],
+  "zh": "大多數心搏過速的機轉？",
+  "ozh": [
+   "正常自動性",
+   "異常自動性",
+   "早期後去極化",
+   "延遲後去極化",
+   "折返"
+  ]
+ },
+ {
+  "id": "cd-arrh-o192",
+  "source": "歷屆考古 105",
+  "num": 1,
+  "stem": "下列何種心律不整藥物可能造成 delayed afterdepolarization？",
+  "options": [
+   "Propranolol",
+   "Amiodarone",
+   "Digitalis Glycoside",
+   "Quinidine",
+   "Procainamide"
+  ],
+  "answer": 2,
+  "explain": "毛地黃 → 細胞鈣太多 → **延遲後去極化（DAD）**。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "不會",
+   "少見",
+   "",
+   "是早期（EAD）",
+   "是早期（EAD）"
+  ]
+ },
+ {
+  "id": "cd-arrh-o193",
+  "source": "歷屆考古 105",
+  "num": 2,
+  "stem": "下列抗心律不整藥物中，何者較不會引起 Torsade de Pointes 的副作用?",
+  "options": [
+   "Amiodarone",
+   "Quinidine",
+   "Sotalol",
+   "Dofetilide",
+   "Ibutilide"
+  ],
+  "answer": 0,
+  "explain": "**Amiodarone** QT 會長，但**很少** TdP。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "",
+   "IA，會",
+   "III，會",
+   "III，會",
+   "III，會"
+  ]
+ },
+ {
+  "id": "cd-arrh-o194",
+  "source": "歷屆考古 105",
+  "num": 3,
+  "stem": "當使用毛地黃（digitalis）產生心跳過快的副作用時，可用下列何種藥物治療最恰當?",
+  "options": [
+   "Amiodarone",
+   "Lidocaine",
+   "Atropine",
+   "Propranolol",
+   "Quinidine"
+  ],
+  "answer": 1,
+  "explain": "毛地黃引起的心室快：**lidocaine（或 phenytoin）**，補鉀、抗體。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "會讓 digoxin 更高",
+   "",
+   "是給心跳慢的",
+   "會更阻斷",
+   "會讓 digoxin 更高"
+  ]
+ },
+ {
+  "id": "cd-arrh-o258",
+  "source": "歷屆考古",
+  "num": 66,
+  "stem": "下列何種藥物無法作為毛地黃 Digitalis 中毒時的解毒劑？",
+  "options": [
+   "Anti-digoxin antibody",
+   "Lidocaine",
+   "Atropine",
+   "Furosemide",
+   "Class IB 抗心律不整藥（phenytoin）"
+  ],
+  "answer": 3,
+  "explain": "**Furosemide** 會掉鉀，更毒。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "這一項符合，不是答案。",
+   "",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-arrh-o215",
+  "source": "歷屆考古",
+  "num": 6,
+  "stem": "下列哪一項敘述對 wide QRS tachycardia 是不正確的？",
+  "options": [
+   "Ventricular tachycardia 是可能之診斷",
+   "一定是發自心室的心律不整",
+   "QRS 的寬度大於 120ms",
+   "QRS 波的高度不一定會是一致的",
+   "病人可能需要直流電擊（DC shock）治療"
+  ],
+  "answer": 1,
+  "explain": "寬 QRS 也可能是**上面來的加束支阻斷**；但先當 VT 處理。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "這句是對的。",
+   "",
+   "這一項符合，不是答案。",
+   "這句是對的。",
+   "這句是對的。"
+  ]
+ },
+ {
+  "id": "cd-arrh-o257",
+  "source": "歷屆考古",
+  "num": 65,
+  "stem": "下列敘述，何者正確？",
+  "options": [
+   "Class IB 抗心律不整藥較易結合於去活化態的鈣離子通道",
+   "Class IA 抗心律不整藥會延長心肌細胞動作電位之再極化期（phase 3）",
+   "Phenytoin 可用於治療 digitalis 所引起的心跳過慢",
+   "Atropine 屬於 class IB 抗心律不整用藥，常用於治療 TdP arrhythmia",
+   "Lidocaine 的口服生體可用率極高"
+  ],
+  "answer": 1,
+  "explain": "**IA**（quinidine、procainamide）擋 Na⁺ 也擋 K⁺：動作電位**變長**。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "是**鈉**通道",
+   "",
+   "用 atropine",
+   "是抗膽鹼",
+   "首渡效應大，要打針"
+  ]
+ },
+ {
+  "id": "cd-arrh-o259",
+  "source": "歷屆考古",
+  "num": 68,
+  "stem": "下列關於心血管之敘述，何者正確？",
+  "options": [
+   "若基因 SCN5A 異常時，會因心肌細胞鈣離子通道發育不全而造成先天性心律不整",
+   "Ibutilide 會抑制鉀離子通道並活化鈣離子通道，過度延長再極化期",
+   "Verapamil 因可影響鈉離子通道而會造成便秘副作用",
+   "Class IA 抗心律不整藥對不活化態（inactivated state）的鈉離子通道親合力較強",
+   "Procainamide 會在體內代謝成選擇性抑制鉀離子通道之代謝產物"
+  ],
+  "answer": 4,
+  "explain": "Procainamide → **NAPA**，擋 K⁺（第三類）。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "SCN5A 是**鈉**通道",
+   "是活化慢鈉流",
+   "是擋鈣",
+   "IA 愛**打開**的，IB 才愛不活化的",
+   ""
+  ]
+ },
+ {
+  "id": "cd-arrh-o244",
+  "source": "歷屆考古",
+  "num": 73,
+  "stem": "用 Quinidine 治療心律不整時，常併用 digitalis 的目的在於？",
+  "options": [
+   "增加細胞內鈣離子",
+   "減小 Quinidine 的 anti-adrenergic 作用",
+   "減小 Quinidine 的 anti-cholinergic 作用",
+   "增強 Quinidine 抑制鈉離子通道的作用",
+   "抑制鈉離子交換通道"
+  ],
+  "answer": 2,
+  "explain": "Quinidine 的**抗膽鹼**作用會讓房室結傳得更快；先給 digoxin 擋住。",
+  "tags": [
+   "心電圖和心律不整"
+  ],
+  "why": [
+   "不是目的",
+   "不是",
+   "",
+   "不是",
+   "不是"
+  ]
  }
 ]
