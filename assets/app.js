@@ -197,6 +197,8 @@ function newRun(items,o){
   const R={id:Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36),title:o.title||runName(items),back:o.back||["#/","首頁"],note:o.note||"",after:o.after||null,at:reading(),more:o.more||null,total:items.length,fresh:items.filter(x=>x.q&&!S.q[x.q.key]).length,cleared:0,hit:0,miss:0,first:{ok:0,n:0},ms:0,t:Date.now(),bad:[],cur:null,q:items.map(x=>({k:keyOf(x),need:1,flip:x.flip}))};
   S.runs=[...runs().filter(x=>!x.done).sort((a,b)=>b.t-a.t).slice(0,7),R];save();return R.id;
 }
+/* 章節做題頁的題池：平時全部，衝刺只出考古（沒有考古才出本站練習）。做題頁和「再來一組」要用同一個 */
+const chPool=d=>{const p=d.qs.filter(isPast);return S.mode==="calm"||!p.length?d.qs:p};
 /* 做完可以原地再來一組：[網址, 幾題, 範圍裡還沒做過的題數] */
 const again=(h,qs,n)=>[h,Math.min(n,qs.length),qs.filter(q=>!S.q[q.key]).length];
 /* 按鈕用 goRun（會多一筆瀏覽紀錄）；整頁就是一組題目時用 openRun（把網址換成題組的） */
@@ -386,7 +388,7 @@ function quiz(qs,after,fin){
 /* 章節的做題頁：先給短的，整份作答放在最後 */
 function chQuiz(k,c,qs,nx){
   const w=el("div"),did=qs.filter(q=>S.q[q.key]).length,ok=qs.filter(q=>S.q[q.key]?.l===1).length,all=did===qs.length;if(all&&!S.step[k]?.quiz)mark(k,"quiz");
-  const go=n=>goRun(byNeed(qs).slice(0,n).map(q=>({q})),{title:c.title,back:["#/"+k+"/quiz","回做題頁"],after:{k,step:"quiz"},more:again("#/more/"+k+"/"+n,qs,n)});
+  const go=n=>goRun(byNeed(qs).slice(0,n).map(q=>({q})),{title:c.title,back:["#/"+k+"/quiz","回做題頁"],after:{k,step:"quiz"},more:again("#/more/"+k+"/"+Math.min(n,20),qs,Math.min(n,20))});
   w.append(el("section",{class:"start"},el("p",{},el("b",{},did?`做過 ${did} / ${qs.length} 題，目前答對 ${ok} 題`:`${qs.length} 題，還沒做過`)),el("span",{class:"track pg"},el("i",{style:`width:${did/qs.length*100}%`})),
     el("p",{class:"mut"},"一次一題，馬上看解析。先出沒做過的，再出答錯過的。"),
     el("div",{class:"tabs"},[5,10].filter(n=>n<qs.length).map((n,i)=>el("button",{class:i?null:"pri",onclick:()=>go(n)},n+" 題")),el("button",{class:qs.length>5?null:"pri",onclick:()=>go(qs.length)},`全部 ${qs.length} 題`)),
@@ -1159,7 +1161,7 @@ const V={
   },
   /* 做完一組，同一章再來一組 */
   async more(id,cid,n){
-    const s=subject(id),c=s&&chapters(s).find(x=>x.id===cid),k=id+"/"+cid;if(!c?.ready)return V.none();const qs=(await chapter(id,cid)).qs,m=Math.max(1,Math.min(50,+n||10));if(!qs.length)return V.none();
+    const s=subject(id),c=s&&chapters(s).find(x=>x.id===cid),k=id+"/"+cid;if(!c?.ready)return V.none();const qs=chPool(await chapter(id,cid)),m=Math.max(1,Math.min(50,+n||10));if(!qs.length)return V.none();
     return openRun(byNeed(qs).slice(0,m).map(q=>({q})),{title:c.title,back:["#/"+k+"/quiz","回做題頁"],after:{k,step:"quiz"},more:again("#/more/"+k+"/"+m,qs,m)});
   },
   async mix(id,n){const {s,qs}=await bank(id,partOf(subject(id)));return qs.length?openRun(evenly(qs,+n||10).map(q=>({q})),{title:s.title+"：暖身",back:["#/"+id,s.title],more:again(`#/mix/${id}/${+n||10}`,qs,+n||10)}):V.none()},
@@ -1187,7 +1189,7 @@ const V={
     if(!c.ready)return [...head,el("p",{},"這一章還沒有教材。拿到講義後，做成教材包從「教材」頁匯入，這裡就會出現內容。"),el("a",{class:"btn",href:"#/data"},"前往教材頁")];
     if(c.nat||c.notes===false){location.replace("#/practice/"+k);return head}
     const past0=d.qs.filter(isPast);const g=await Guide.load(s),kn=g?g.know.filter(x=>x.ch.includes(cid)):[],les=g?g.lessons.map((l,i)=>[l,i]).filter(([l])=>l.ch.includes(cid)):[],aim=["aim","考點",kn.length||d.teach&&past0];
-    const past=past0,qs=calm||!past.length?d.qs:past,short=calm?"":condense(d.notes);
+    const past=past0,qs=chPool(d),short=calm?"":condense(d.notes);
     const tabs=(calm?[...(d.teach?[["","上課",1],["read","重點",d.notes]]:[["","重點",d.notes],["flow","圖解",d.flow]]),aim,["map","心智圖",d.notes],["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${d.figs.length+new Set(d.occ?.map(q=>q.occ.f)).size}`,d.figs.length+(d.occ?.length||0)],["pics",`真實圖 ${pics(d).length}`,pics(d).length],["quiz",`做題 ${d.qs.length}`,d.qs.length]]
       :[["","考點速讀",d.notes],["flow","圖解",d.flow],aim,["cards",`必背卡 ${d.cards.length}`,d.cards.length],["fig",`認圖 ${new Set(d.occ?.map(q=>q.occ.f)).size}`,d.occ?.length],["pics",`真實圖 ${pics(d).length}`,pics(d).length],["quiz",past.length?`考古題 ${past.length}`:`選擇題 ${qs.length}`,qs.length]]).filter(t=>t[2]);
     /* 分成讀、背、練三組，只攤開正在用的那組 */
